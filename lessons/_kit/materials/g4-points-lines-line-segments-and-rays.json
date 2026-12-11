@@ -1,0 +1,168 @@
+{
+ "slug": "g4-points-lines-line-segments-and-rays",
+ "title": "Points, lines, line segments and rays",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "straws",
+  "string",
+  "grid_paper",
+  "counters",
+  "plates",
+  "ruler",
+  "shapes_2d"
+ ],
+ "materials": [
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Make the house with 6 straws: 4 for the square, 2 for the roof.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 7)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay string from P through Q and off the far edge: it keeps going.",
+   "sources": [
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Rulers, dot paper, sticky dots for points, string for a line.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Share 20 counters into 4 cups, 1 at a time.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Share 20 counters into 4 cups, 1 at a time.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a ruler along each. It fits the straw only.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "shapes_2d",
+   "item": "2D shapes (pattern blocks, shape cut-outs)",
+   "amount": "6 shapes per student (66 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 6,
+   "class_total": 66,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Hold a hexagon pattern block.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-points-lines-line-segments-and-rays/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-points-lines-line-segments-and-rays/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "dots",
+   "name": "Dot paper / dot cards"
+  },
+  {
+   "id": "shapes2d",
+   "name": "2D shapes"
+  },
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  }
+ ],
+ "support_line": "Rulers, dot paper, sticky dots for points, string for a line.",
+ "problems_scanned": 37
+}

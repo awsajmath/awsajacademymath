@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiplicative-comparison-times-as-many",
+ "scripts": {
+  "01f80b3668": "6 eights is / 5 eights and *1 more* eight. | 40 + 8 = 48. / 6 × 8 = [48].",
+  "d43ca210ae": "I count on / to the *next hour* first. / 30 minutes, then 10 more. | 30 minutes after 2:30 / is 3:00. / 10 more is [3:10].",
+  "ed0496fc52": "10 ones make 1 ten. / I *exchange* when a column / has 10 or more. | 8 + 5 = 13. / 5 + 7 + 1 = 13. / 458 + 375 = [833].",
+  "a39c053784": "The digit's *place* / gives its value. / The 3 is in the hundreds. | The 3 is / worth [300].",
+  "e50f06f25e": "*Multiply* is equal groups. / 3 groups of 5. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
+  "c671d60c9b": "6 × 4 is / 4 *groups of 6*. | 6 × 4 = [24].",
+  "90598b5d74": "*Double* means 2 times. | 2 × 8 = [16]. / Double 8 is [16].",
+  "13decb97f0": "*Times as many* means / copies of the small amount. | 12 = 4 × 3. / 12 is [4] times / as many as 3.",
+  "a1c4a8ebcf": "Ben's bar is / 4 *copies* of Ali's bar. | 12 = [4] × [3]. / 12 is [4] times / as many as 3.",
+  "2ed7f1a8c1": "35 is 5 sevens / and also 7 fives. / *One equation*, two ways. | 35 is [5] times / as many as 7, / and [7] times as many as 5.",
+  "cfec8497aa": "*Is* means =. / *Times as many as* / means ×. | 24 = [6] × [4].",
+  "c14dc6e48f": "Blue is 5 *copies* of 2. | 10 is [5] times / as many as 2. / 10 = [5] × [2].",
+  "66874c366a": "18 is 3 sixes / and also 6 threes. / *One equation*, two ways. | 18 is [3] times / as many as 6, / and [6] times as many as 3.",
+  "727021c758": "5 *times as much* means / 5 copies of QR 4. | b = 5 × 4 = [20]. / The book costs QR [20].",
+  "8aaecfd82e": "Times as many / is *copies*, not more. / B is 3 more. | 12 = [3] × [4]. / [A] is right.",
+  "b0e015de7e": "The big bar is / 4 *copies* of 7. | [28] = 4 × 7.",
+  "6677a76db7": "The big bar is / 4 *copies* of 5. | 20 is [4] times / as many as 5.",
+  "6331e01368": "*One equation*, / two sentences. | 42 is [6] times / as many as 7, / and [7] times as many as 6.",
+  "5280126e66": "Times as many / is *copies*, not more. / 3 more than 4 is 7. | 12 is 3 times / as many as 4. / It is [false].",
+  "3dd8ff3f48": "*One equation*, / two sentences. | 30 is [6] times / as many as 5, / and [5] times as many as 6.",
+  "2d505f3694": "4 *times as much* means / 4 copies of 9. | d = 4 × 9. / The big dog weighs / [36] pounds.",
+  "29f0de80c4": "*Is* means =. / *Times as many as* / means ×. | [15 = 3 × 5]. / I circle [b].",
+  "9d2f37abc9": "4 *times as much* means / 4 copies of QR 8. | j = 4 × 8 = [32]. / Joe has QR [32].",
+  "dbc9669d0a": "Every cell is 7. / Leo's bar is / 3 *copies* of Mia's. | l = 3 × 7 = [21]. / Leo has [21] stickers.",
+  "c8afd0dfc8": "I find the fact. / 56 = 7 × 8. / *One equation*, two ways. | 56 is [7] times / as many as 8, / and [8] times as many as 7."
+ }
+}

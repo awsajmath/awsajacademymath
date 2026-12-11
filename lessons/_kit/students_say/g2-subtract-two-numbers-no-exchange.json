@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-two-numbers-no-exchange",
+ "scripts": {
+  "6e36e1b72e": "*Take away* / makes it less. / I count back 4. | 8, 7, 6, [5]. / 9 − 4 = [5].",
+  "59a5277536": "*Ones* add to ones, / *tens* add to tens. | 1 + 6 = [7]. / 4 + 3 = [7]. / 41 + 36 = [77].",
+  "fcad82376b": "I count the / *greatest* coins first, / then count on. | 25, 50, 60, [61]. / There are [61] dirhams.",
+  "a1ff237965": "The *0* holds / the tens place. | 3 hundreds, 0 tens, / 6 ones = [306].",
+  "6cfb29356a": "The digit's *place* / gives its value. | 769 has [6] tens.",
+  "0c52d06a46": "*Take away* / makes it less. | 8 − 4 = [4].",
+  "062fc24b1e": "*Ones under ones*, / tens under tens. / Ones first. | 9 − 4 = [5]. / 7 − 2 = [5]. / 79 − 24 = [55].",
+  "23ac41b50f": "I make *only* / the first number. / I take away from it. | Do we make both? / [No].",
+  "e472e4af29": "*Ones from ones*, / tens from tens. | 8 − 5 = [3]. / 3 − 2 = [1]. / 438 − 325 = [113].",
+  "099711dd4d": "0 ones to take, / so the *2 ones stay*. | 2 − 0 = [2]. / 5 − 4 = [1]. / 652 − 340 = [312].",
+  "af8f5a6ab4": "Each column / is its *own subtraction*. | 6 − 3 = [3]. / 8 − 4 = [4]. / 586 − 243 = [343].",
+  "6070c5da80": "*Ones under ones*, / tens under tens. / Tiny did not line up. | 476 − 52 = [424]. / Tiny is wrong: [No].",
+  "1e6120de15": "I work / *one column* at a time. | 8 − [3] = 5. / [5] − 3 = 2. / 758 − 433 = [325].",
+  "e7eeaf1a50": "The *difference* is / the gap between the bars. | 365 − 142 = [223]. / The difference is [223].",
+  "93d4f9691b": "*Ones from ones*, / tens from tens. | 4 − 1 = [3]. / 6 − 3 = [3]. / 764 − 231 = [533].",
+  "b5ee17d626": "36 has *no hundreds*. / The 8 hundreds stay. | 9 − 6 = 3. / 4 − 3 = 1. / 849 − 36 = 813: [true].",
+  "0333742f31": "*Add undoes subtract*. / I check with add. | 7 − [4] = 3. / [6] − 2 = 4. / 543 + 324 = [867].",
+  "e474358645": "*Ones from ones*, / tens from tens. | 8 − 5 = [3]. / 7 − 4 = [3]. / 678 − 345 = [333].",
+  "e87ceee88b": "*Ones under ones*, / tens under tens. / Ones first. | 58 − 23 = [35]. / 697 − 254 = [443].",
+  "485ef89372": "0 tens to take, / so the *7 tens stay*. | 5 − 5 = [0]. / 7 − 0 = [7]. / 975 − 605 = [370].",
+  "1910401868": "*No exchange* when / each top digit / is the same or greater. | I circle [685 − 432] / and [394 − 160].",
+  "1899878000": "*Cuts off* means / take away. | 386 − 154 = [232]. / The rope is [232] cm.",
+  "0106ef00f6": "I take away *two times*. / I start from / the last answer. | 486 − 125 = [361]. / 361 − 140 = [221]. / There are [221] books.",
+  "afd210ade3": "Each top digit / is *greater* / than the digit under it. | 9 > 6, 7 > 3. / 5 > 2. / 579 − 236 = [343]."
+ }
+}

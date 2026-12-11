@@ -1,0 +1,30 @@
+{
+ "slug": "g4-prime-numbers",
+ "scripts": {
+  "3332533a07": "8 × 7 is 5 sevens / and *3 more* sevens. | 35 + 21 = [56]. / 8 × 7 = [56].",
+  "985af5af24": "10 hundreds / make *1 thousand*. / 3 thousands are 30 hundreds. | 30 + 6 = [36]. / 3,600 is [36] hundreds.",
+  "9b02a91134": "Ones under ones. / I *exchange* 10 ones / for 1 ten. | 7 + 6 = 13. / 527 + 346 = [873].",
+  "99111cf50a": "1 kilogram is / *1,000 grams*. | 1 kg = [1,000] g.",
+  "7049aff753": "A *factor* divides / with nothing left over. | 1 has [1] factor, / just 1.",
+  "c893cb1765": "I find factors / in *pairs*. / 1 × 9 and 3 × 3. | The factors of 9 / are [1, 3 and 9].",
+  "97d92e5236": "I find factors / in *pairs*. / Only 1 × 17 works. | The factors of 17 / are [1 and 17].",
+  "7cb28e9a05": "*Prime* means exactly 2 factors. / *Composite* means more than 2. | The only factors of 5 / are [1 and 5]. / 5 is [prime].",
+  "1e4967b465": "A *prime* has exactly 2 factors: / 1 and itself. | Only 1 × 5 works. / The factors are [1 and 5]. / 5 is [prime].",
+  "1d4ffdc8bd": "More than 2 factors / is *composite*. | 1 × 6 and 2 × 3. / Factors: [1, 2, 3, 6]. / 6 is [composite].",
+  "508a8dafab": "A prime needs / *exactly 2* factors. / 1 has only 1 factor. | 1 is [not prime].",
+  "4dbbe2da76": "*Prime* means exactly 2 factors. | 9: [1, 3, 9], [not prime]. / 11: [1, 11], [prime]. / 14: [1, 2, 7, 14], [not prime].",
+  "6a69be0d1e": "A *prime* has exactly 2 factors: / 1 and itself. | The primes are [2, 3, 5, 7], / [11, 13, 17, 19].",
+  "aee959be6d": "One more factor / means *not prime*. | 126 and 2,378 are [even]. / 175 ends in [5]. / 777 is a multiple of [3].",
+  "f75030bf81": "2 has exactly / 2 factors: 1 and 2. / 2 is *prime* and even. | I circle [Disagree].",
+  "77c6488f74": "A *prime* has exactly 2 factors: / 1 and itself. | The factors of 7 / are [1 and 7]. / 7 is [prime].",
+  "fb11ceeb10": "1 × 25 and 5 × 5. / More than 2 factors / is *composite*. | Factors: [1, 5, 25]. / 25 is [not prime].",
+  "7bd374e4f1": "I use each *clue*. / 1 more than a multiple of 6. / 3 less than a multiple of 10. | 36 + 1 = 37. / 40 − 3 = 37. / Teddy's number is [37].",
+  "9daeb69220": "More than 2 factors / is *composite*. | Factors: [1, 3, 5, 15]. / 15 is [not prime].",
+  "66cf847450": "1 × 14 and 2 × 7. / More than 2 factors / is *composite*. | Factors: [1, 2, 7, 14]. / 14 is [not prime].",
+  "9abf090875": "A *prime* has exactly 2 factors: / 1 and itself. | 13 is prime: [True]. / 21 is prime: [False]. / 2 is prime: [True].",
+  "c236071f12": "I test each number / for *factors*. | The missing primes / are [17] and [23].",
+  "cdcfa0bf60": "Even and ends in 5: / *not prime*. / I check 3 and 7. | The primes are [53, 59, 61], / [67, 71, 73, 79].",
+  "ed43df73e0": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Kim's number is [23].",
+  "63b93f5ee9": "2 has exactly / 2 factors: 1 and 2. / 2 is the *only even prime*. | I circle [2]."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "g1-write-numbers-to-100-in-words",
+ "lines": {
+  "bc6a66f940": "Give the split: 4 is 1 and 3 is written. Student does 9 + 1, then 10 + 3.",
+  "e898eaf185": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
+  "4396d8dc69": "Smaller: 1 ten and 7 ones first (17). Then 4 tens: 47.",
+  "86590d5184": "Say it first: 10, 20 ... 40 together. Then 50, 60, and say the next ten.",
+  "8c5a15d24b": "Choice of 2: show only the cards nine and six. Ask, which is 9?",
+  "a4e128bf4a": "Say it first: say 17 together, seventeen. Then find it in the word bank.",
+  "b4271cdf3a": "Smaller: 1 rod and 5 cubes first. Say tens, then ones.",
+  "8b587cdade": "Smaller: 20 and 26 first, twenty and twenty-six. Then 76.",
+  "8e2e429e33": "Give the first step: seventy is written. Student adds the ones word with a hyphen.",
+  "5db95ebc06": "Give the first step: eighty is written. Student adds three with a hyphen.",
+  "789d7d71c2": "Prerequisite first: fifty is 5 tens. Then 5 tens and 8 ones.",
+  "778757c05a": "Give the first step: fifty and four are written. Student joins them with a hyphen.",
+  "453d7181e3": "Fewer: write the numeral 45 only. Then say it in words together.",
+  "f80d479ffa": "Give the first step: thirty is written. Student adds nine with a hyphen.",
+  "40006a84fe": "Smaller: 1 row of 10 and 8 more first (18). Then 4 rows.",
+  "17fbd3c5d2": "Prerequisite first: count 27, 28, 29 together, then say the next number. Then true or false.",
+  "5285748b1f": "Pair it: 7 is seven, then 70 is seventy. Ask, what is the same?",
+  "0b10e850f8": "Give the first step: twenty is written. Student adds one with a hyphen.",
+  "dee3aac8ae": "Give the first step: sixty is written. Student adds two with a hyphen.",
+  "367f40d3a7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7589974d7f": "Prerequisite first: sixty is 6 tens. Then 6 tens and 4 ones.",
+  "254f615bf8": "Smaller: 1 row of 10 and 6 more first (16). Then 3 rows.",
+  "fc23ae9d02": "Give the first step: eighty is written. Student adds seven with a hyphen.",
+  "cb71fc5bfc": "Choice of 2: show only b) 42 and c) 24. Ask, which has 4 tens?",
+  "120cfe54bd": "Fewer: check forty and fourty only. Match each with the word bank.",
+  "ae93fc5543": "Prerequisite first: 5 tens is fifty. Then say 57 together, then true or false.",
+  "cfbe9edd1a": "Prerequisite first: ninety is 9 tens. Then 9 tens and 1 one."
+ }
+}

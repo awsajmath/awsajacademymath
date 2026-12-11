@@ -1,0 +1,31 @@
+{
+ "slug": "g4-regular-and-irregular-polygons",
+ "scripts": {
+  "00c08187fc": "8 × 9 is 8 tens / *take away 8*. | 80 − 8 = [72]. / 8 × 9 = [72].",
+  "1e71737e91": "1 hour is / *60 minutes*. / 12 jumps of 5. | 1 hour = [60] minutes.",
+  "d58be9884a": "*Equivalent* means / the same amount. | 1 half = [2 fourths].",
+  "801372f1c8": "Halfway is 4,650. / 4,672 is *past halfway*. | 4,672 rounds / to [4,700].",
+  "08d03b7b61": "*Equivalent* means / the same amount. | 1 half = [2 fourths].",
+  "8638f46e6c": "A *polygon* has / straight sides. / A circle is curved. | A circle is [not] a polygon.",
+  "3701c4b492": "*Hexa* means 6. | A hexagon has [6] sides.",
+  "04b7d2fe9f": "*Acute* means / less than a right angle. | 60° is less than 90°. / 60° is acute: [yes].",
+  "a50f613ce4": "*Regular* means / all sides equal / and all angles equal. | B is [irregular]. / Its sides and angles / are [not all equal].",
+  "c7e5254c7c": "*Regular* means / all sides equal / and all angles equal. | A is [regular]. / B has 6 cm and 3 cm. / B is [irregular].",
+  "14e4e41971": "*Regular* means / all sides equal / and all angles equal. | The sides are equal. / The angles are [not equal]. / It is [irregular].",
+  "df93ed5b6f": "*Regular* means / all sides equal / and all angles equal. | 5 equal sides. / Every angle is 108°. / It is [regular].",
+  "af6585e4bc": "*Acute* means / less than a right angle. / *Parallel* lines never meet. | Acute: [A, C, D]. / Parallel: [A, D].",
+  "38dd756f93": "*Regular* means / all sides equal / and all angles equal. | Regular: [A, C]. / Irregular: [B, D].",
+  "afe8829626": "*Regular* means / all sides equal / and all angles equal. | Only an equilateral triangle / is regular. / I circle [False].",
+  "5d388c50c3": "*Regular* means / all sides equal / and all angles equal. | The angles are 90°, / 150° and 60°: [not equal]. / It is [irregular].",
+  "41cbc4fad3": "*Regular* means / all sides equal / and all angles equal. | Sides equal, angles equal. / It is [regular].",
+  "175f487f34": "*Regular* means / all sides equal / and all angles equal. | The angles are equal. / The sides are [not equal]. / It is [irregular].",
+  "e71ba0ff32": "*Regular* means / all sides equal / and all angles equal. | The square and the octagon. / I circle [A] and [C].",
+  "4e6edb05b9": "*Irregular* means / the sides or angles / are not all equal. | I draw [4] straight sides, / [not all equal].",
+  "1d3972b617": "*Regular* means / all sides equal / and all angles equal. | All the sides are [equal]. / All the angles are [equal].",
+  "1ce7f5cde1": "*Regular* means / all sides equal / and all angles equal. | The angles are not equal. / It is [irregular].",
+  "40cbb83ab8": "*Regular* means / all sides equal / and all angles equal. | I circle [b].",
+  "30bd21b4f6": "*Regular* means / all sides equal / and all angles equal. | The sides are equal. / The angles are [not equal]. / It is [irregular].",
+  "6f33e51c42": "A regular octagon / has *8 equal sides*. | 8 × 4 = [32]. / The perimeter is [32] cm.",
+  "eda7634a50": "*Regular* means / all sides equal / and all angles equal. | 4 equal sides, / angles not 90°. / It is a [rhombus]."
+ }
+}

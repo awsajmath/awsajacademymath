@@ -1,0 +1,177 @@
+{
+ "slug": "g4-solve-problems-with-multiplication-and-division",
+ "title": "Solve problems with multiplication and division",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "base10_rods",
+  "base10_units",
+  "mult_chart",
+  "coins_notes",
+  "plates"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 615 with place value counters: 6 hundreds, 1 ten, 5 ones.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "You Do (slide 23)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 47 counters. Make bags of 5.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 7",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
+    "3 · ★★",
+    "You Do (slide 20)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 6 ten rods: exchange to share fairly. Each gets 15.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 14)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "4 · ★★★",
+    "You Do (slide 22)",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 8 groups of 25 with base 10 (2 rods, 5 cubes). 4 groups make 100.",
+   "sources": [
+    "I Do (slide 7)",
+    "You Do (slide 14)",
+    "1 · ★",
+    "You Do (slide 22)",
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count out 150 in 8s on the multiplication chart: 18 groups is 144.",
+   "sources": [
+    "We Do (slide 11)",
+    "Exit 1",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Pay QR 4 for each of the 7 boxes with play notes: QR 28.",
+   "sources": [
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "warm-up or check only",
+   "example": "Put 6 counters in each of 4 cups.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-solve-problems-with-multiplication-and-division/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-solve-problems-with-multiplication-and-division/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  }
+ ],
+ "support_line": "Times table square, place value counters, × and ÷ operation cards.",
+ "problems_scanned": 36
+}

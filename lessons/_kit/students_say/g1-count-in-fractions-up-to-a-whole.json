@@ -1,0 +1,30 @@
+{
+ "slug": "g1-count-in-fractions-up-to-a-whole",
+ "scripts": {
+  "a71c29f50e": "4 and 6 *make 10*. | 10 − 4 = [6].",
+  "dca94b6c29": "4 *equal parts*. / 1 part is shaded. | [1 fourth] is shaded.",
+  "c0b76e83da": "Count in *10s*: / the tens go up 1. | 40, 50, / [60].",
+  "d36ae02e04": "The line counts / in *10s*. | The arrow is on / [70].",
+  "69ed99af5b": "4 *equal parts*. / 1 part is shaded. | [1 fourth] is shaded.",
+  "743eb824f6": "4 *equal parts*. / 1 part is shaded. | [1 fourth] is shaded.",
+  "e06333256e": "I count each part *once*. | The circle has / [3] equal parts.",
+  "7f78819ea6": "All the parts shaded / is *1 whole*. | 2 halves make 1 whole. / I circle [yes].",
+  "39c7cd3818": "The bottom number / is the *equal parts*. / The top counts shaded parts. | [3 fourths] are shaded.",
+  "dfa84511b6": "The bottom *stays 4*. / The top counts up. | [1 fourth], [2 fourths], / [3 fourths], [4 fourths]. / 4 fourths make [1 whole].",
+  "0cb425962b": "0 to 1 has / 4 *equal jumps*. / Each jump is 1 fourth. | 1 fourth, [2 fourths], / [3 fourths], 1.",
+  "71db954fbb": "3 *equal parts*. / I color 2 parts. | [2 thirds] are colored.",
+  "4b8146e3f8": "Count in *fourths*: / the bottom stays 4. | 1 fourth, 2 fourths, / [3 fourths], 4 fourths.",
+  "e9aec8dbda": "2 halves make / *1 whole*. | [6] halves / make [3] whole apples.",
+  "728dcd0036": "All 4 parts shaded / is *1 whole*. | 4 fourths make 1 whole. / It is [true].",
+  "0b32ec6388": "The bottom *stays 3*. / The top counts up. | [0 thirds], [1 third], / [2 thirds], [3 thirds].",
+  "7fd7b926e4": "4 *equal parts*. / I color 3 parts. | [3 fourths] are colored.",
+  "d07775fa52": "Count in *fifths*: / the bottom stays 5. | 1, 2, 3 fifths, / [4 fifths], 5 fifths.",
+  "3e397a87e0": "0 to 1 has / 3 *equal jumps*. / Each jump is 1 third. | [1 third], [2 thirds], / 1 whole.",
+  "e8db5a9d5d": "2 halves make / *1 whole*. | [8] halves / make [4] whole apples.",
+  "60455459a5": "The bottom *stays 4*. / The top counts up. | [1 fourth], [2 fourths], / [3 fourths], [4 fourths]. / 4 fourths make [1 whole].",
+  "a2fba0229f": "Count in *fourths*: / the bottom stays 4. | After 3 fourths / comes [4 fourths].",
+  "8151994495": "The top number / goes 5, 4, 3, 2. / It gets *less*. | The pattern counts / [down].",
+  "41e29f161b": "All the parts shaded / is *1 whole*. | 3 equal parts, / [all 3] are shaded. / 3 thirds make [1 whole].",
+  "fec594e307": "2 equal parts / make *1 whole*. | [2] halves / make 1 whole."
+ }
+}

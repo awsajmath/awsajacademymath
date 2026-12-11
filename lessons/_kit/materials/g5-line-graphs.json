@@ -1,0 +1,217 @@
+{
+ "slug": "g5-line-graphs",
+ "title": "Line graphs",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "ruler",
+  "string",
+  "grid_paper",
+  "objects",
+  "pv_counters",
+  "base10_rods",
+  "base10_units",
+  "paper_to_fold"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 20 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Check 5",
+    "Check 6",
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "5 · ★★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "14 cubes added.",
+   "sources": [
+    "Check 7",
+    "You Do (slide 16)",
+    "4 · ★★",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a ruler upright on 2 hours on the bottom axis.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 9 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Join the counters in order with string.",
+   "sources": [
+    "We Do (slide 12)",
+    "You Do (slide 17)",
+    "5 · ★★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Rulers, the coordinate grid tool, squared paper, a key card in 2 colors.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "lesson",
+   "example": "A toy car on a track: push, stop, push.",
+   "sources": [
+    "I Do (slide 8)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show both numbers with place value counters.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "5 rods per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 18 and 32 with ten rods and cubes.",
+   "sources": [
+    "Warm-up 3",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 18 and 32 with ten rods and cubes.",
+   "sources": [
+    "Check 7"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "2 pieces per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Lay 2 paper strips on a straight line, meeting at a point.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-line-graphs/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-line-graphs/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "coordgrid",
+   "name": "Coordinate grid"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  }
+ ],
+ "support_line": "Rulers, the coordinate grid tool, squared paper, a key card in 2 colors.",
+ "problems_scanned": 35
+}

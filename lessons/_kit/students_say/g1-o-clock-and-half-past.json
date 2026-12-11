@@ -1,0 +1,29 @@
+{
+ "slug": "g1-o-clock-and-half-past",
+ "scripts": {
+  "9d2e8ee50a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "4549ed4580": "A *fourth* is 1 / of 4 equal parts. | 1 of 4 equal parts / is shaded. / I circle [yes].",
+  "d5604b7b1e": "*Clockwise* is the way / clock hands move. | This turn / is [counterclockwise].",
+  "7a5131645f": "Add *tens* like ones. / 5 + 3 = 8. | 5 tens + 3 tens / = [8] tens / = [80].",
+  "f3888bf511": "Minute hand on 12 / is *o’clock*. | It is [8] o’clock.",
+  "394c7315e3": "The *hour hand* / is the short hand. | The hour hand / is [short].",
+  "277c1979a1": "6 is at the *bottom*, / half way round from 12. | The bottom number / is [6].",
+  "299d4c62a1": "Minute hand on 12 / is o’clock. / On 6 is *half past*. | It is [half past 2].",
+  "a862af8156": "Minute hand on 6 / is *half past*. / The hour hand passed 2. | It is [half past 2].",
+  "4f6afd6dc3": "4:30 is *half past 4*. | Long hand to [6]. / Short hand between / [4] and [5].",
+  "af17b3fc5e": "*Half past*: / minute hand on 6, / hour hand passed 7. | I circle [A].",
+  "b60a445b1c": "Half past 10 is / 10 hours and *30 minutes*. | It is [half past 10]. / I write [10:30].",
+  "7d44efff5d": "Minute hand on 12 / is *o’clock*. | Long hand to [12]. / Short hand to [11].",
+  "bd255c8d55": "At *half past*, / the hour hand is / between 2 numbers. | It is [false]. / It goes between / [11] and [12].",
+  "bf089bb064": "Minute hand on 6 / is *half past*. | It is half past [1].",
+  "8f081b2d70": "Minute hand on 12 / is *o’clock*. | It is [4] o’clock.",
+  "4ec74b1872": "9:30 is *half past 9*. | Long hand to [6]. / Short hand between / [9] and [10].",
+  "0617da637d": "*O’clock* comes before / half past the same hour. | [2 o’clock], [3 o’clock], / [half past 3].",
+  "1d96f82d62": "6:30 is *half past 6*. | Long hand to [6]. / Short hand between / [6] and [7].",
+  "809baca13f": "*O’clock* is 0 minutes. | 2 o’clock / is [2:00].",
+  "a84f298676": "*Half past* has / the minute hand on 6. | I circle [A] and [C].",
+  "f3aab74cef": "The hour hand / has *passed 12*. | It is [half past 12] / because the hour hand / has passed [12].",
+  "5934a26a63": "Minute hand on 6 / is *half past*. | It is [half past 8]. / I write [8:30].",
+  "78efd96035": "Minute hand on 6 / is *half past*. / The hour hand passed 5. | It is [half past 5]. / I circle [b]."
+ }
+}

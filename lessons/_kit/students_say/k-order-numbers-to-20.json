@@ -1,0 +1,31 @@
+{
+ "slug": "k-order-numbers-to-20",
+ "scripts": {
+  "857e336ad4": "2 rows of 3. / 3 and 3 *make 6*. | There are [6] dots.",
+  "fe274b926e": "A *triangle* has / 3 sides and 3 corners. | The [middle shape] / is the triangle.",
+  "f8156ac992": "*1 more* is / the next number. | 1 more than 5 / is [6].",
+  "9758c248e8": "The *arrow* points / to a number. | The arrow is on [18].",
+  "cb3edff8eb": "The *greater* number / comes later / when we count. | [16] is greater / than 14.",
+  "fb7f97a949": "A full frame is *10*. / I count on. | 1 ten and 9 ones / is [19].",
+  "86ddf6179d": "*Fewest* means / the least. | 5, 2, 7. / [2] is the fewest. / I circle [the 2nd tower].",
+  "19ff119f86": "On the number line, / numbers get *greater* / to the right. | Greatest means / [the most].",
+  "3aa4767422": "8 has *no ten*. / 11 and 19: / compare the ones. | In order: / [8], [11], [19].",
+  "c5db624c5c": "Numbers get *greater* / to the right. / 15 stays in the middle. | [18], [15], [13]. / [13], [15], [18].",
+  "b50a74e7c2": "7 has no ten. / 12 and 16: / compare the *ones*. | 2 ones is less / than 6 ones. / [7], [12], [16].",
+  "9e3f2edc85": "*Zero* is / the smallest number. | zero is [0]. / In order: / [0], [15], [19].",
+  "414b08c13a": "I check / the *tens* first. / 8 has no ten. | 14 and 17: compare the ones. / [8], [14], [17].",
+  "bb7b7afb88": "It is *less* than 17 / and greater than 13. | It can be / [14], [15] or [16].",
+  "aba341135b": "I order it / both ways. / The *middle* stays. | [3], [10], [15]. / [15], [10], [3]. / It is [true].",
+  "c7d018e980": "*Smallest first*. / 8 has no ten. | In order: / [8], [12], [15].",
+  "9ceba73845": "9 has no ten. / 13 has 1 ten. / 20 has *2 tens*. | In order: / [9], [13], [20].",
+  "71245e89b2": "6 has no ten. / 11 and 14: / compare the *ones*. | In order: / [6], [11], [14].",
+  "57df6973dd": "All have *1 ten*. / I compare the ones. | In order: / [16], [17], [18].",
+  "a656d1050a": "7 has no ten. / 12 and 15: / compare the *ones*. | [15] is the greatest.",
+  "de23d4fd3d": "I count each row. / *Greatest first*. | [17], [14], [9].",
+  "5228e30392": "*Greatest first*. / Smallest last. | [16], [13], [7].",
+  "b9e308141a": "I write the *number* / for each word. | eleven is [11]. / eighteen is [18]. / In order: [11], [18], [19].",
+  "0474a4adc5": "The number is *between* / 9 and 17. | I can draw / [10] to [16] counters.",
+  "5620b3b24f": "9 has *no ten*. / 9 is the smallest. | Greatest first: / [15], [12], [9]. / I circle [No].",
+  "3599471d43": "*Greatest first*. / 20 has 2 tens. / 9 has no ten. | [20], [19], [9]."
+ }
+}

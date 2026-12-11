@@ -8,6 +8,8 @@ from defs._yb39 import (BOX, SFB, big, fr, vis, fbar, choices, mc, tf_rows, done
 
 FD = lambda d: f'<span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">{d}</span></span>'
 
+from defs._g5_pics import timeline as _tl  # noqa: E402
+
 L = dict(
     id="G5_Fraction_of_an_amount", warm_h=30, check_h=48,
     tools=["barmodel", "fractionbar", "multchart", "column"],
@@ -17,11 +19,11 @@ L = dict(
     ccss="5.NF.B.4",
     wrm="WRM Year 6 · Autumn Block 4 · Step 6",
     student_intro="In this lesson we will find fractions of amounts, like 5/6 of 30. We find one part, then the parts we need.",
-    warm4=[
+    warm4=[      # picture fixes (G5): the time problem shows a labeled time line (the sheet drew a bare line)
         C("56 ÷ 8 =", "7", "Divide", "fluency"),
         Wb(f'Convert to grams.{big(f"3 kg = {BOX} g")}', "3,000", "3 kg = ___ g", "Measurement", "last month"),
         Wb(f'Write 11/4 as a mixed number.{big(f"11/4 = {BOX} {SFB}")}', "2 3/4", "Write 11/4 as a mixed number.", "Fractions", "last month"),
-        Wb(f'How many minutes from 2:45 to 3:30?{big(f"{BOX} minutes")}', "45", "How many minutes from 2:45 to 3:30?", "Time", "last term"),
+        Wb(f'How many minutes from 2:45 to 3:30?<div class="vis">{_tl("2:45", "3:30", ["3:00"])}</div>{big(f"{BOX} minutes")}', "45", "How many minutes from 2:45 to 3:30?", "Time", "last term"),
     ],
     prereq=[
         dict(q=f'2,100 ÷ 7 = ? Circle.{choices(["30", "300", "3,000"])}', a="300", slide="2,100 ÷ 7 = ? 30, 300 or 3,000?"),

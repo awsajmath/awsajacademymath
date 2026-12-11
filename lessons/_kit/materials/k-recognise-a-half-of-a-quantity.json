@@ -1,0 +1,145 @@
+{
+ "slug": "k-recognise-a-half-of-a-quantity",
+ "title": "Recognize a half of a quantity",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "plates",
+  "whiteboard",
+  "straws"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put 10 counters in a row.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "We Do (slide 8)",
+    "We Do (slide 9)",
+    "You Do (slide 13)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "... 6 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a tower of 5 cubes.",
+   "sources": [
+    "Warm-up 1",
+    "You Do (slide 15)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "2 plates per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 2 hoops on the table with 2 stars in each.",
+   "sources": [
+    "Warm-up 4",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "whiteboard",
+   "item": "Mini whiteboard and pen",
+   "amount": "1 board per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": "laminated blank card",
+   "used_in": "lesson",
+   "example": "Counters, string rings or hoops, plates, mini whiteboards.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "10 straws per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "warm-up or check only",
+   "example": "Build 12 and 21 with bundles of 10 straws and single straws.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-recognise-a-half-of-a-quantity/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-recognise-a-half-of-a-quantity/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-recognise-a-half-of-a-quantity/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "objects",
+   "name": "Picture counters"
+  },
+  {
+   "id": "dotcards",
+   "name": "Dot cards"
+  }
+ ],
+ "support_line": "Counters, string rings or hoops, plates, mini whiteboards.",
+ "problems_scanned": 35
+}

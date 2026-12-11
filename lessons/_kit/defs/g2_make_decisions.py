@@ -50,11 +50,11 @@ L = dict(
              notes="ASK: 'Where is the whole?' (64, on top). SAY: '64 is the whole and 26 is a part, so I need to subtract.' Count back 20 to 44, then 6 to 38."),
     ],
     wedo=[
-        dict(prompt="Filip has 56 dirhams. Filip has 18 dirhams more than Nijah. Find how much Nijah has.", svg=cmp("Nijah", "?", "Filip", 56, diff=18, wa=38, wb=56),
-             work=OP() + eqn("56 {S} 18 = {B}"), a="Subtract: 56 − 18 = 38 dirhams",
+        dict(prompt="Filip has 56 riyals. Filip has 18 riyals more than Nijah. Find how much Nijah has.", svg=cmp("Nijah", "?", "Filip", 56, diff=18, wa=38, wb=56),
+             work=OP() + eqn("56 {S} 18 = {B}"), a="Subtract: 56 − 18 = 38 riyals",
              notes="Draw Filip's longer bar. ASK: 'Who has more?' (Filip.) 'So Nijah's bar is shorter by 18.' SAY: '56 is the whole and 18 is a part, so I subtract.' Quick way: −20 then +2."),
         dict(wide=True, prompt="Circle + (add) or − (subtract).", svg="",
-             work=frame("A. 34 red, 25 blue. How many altogether?") + frame("B. I had 50 dirhams. I spent 20 dirhams. How much is left?")
+             work=frame("A. 34 red, 25 blue. How many altogether?") + frame("B. I had 50 riyals. I spent 20 riyals. How much is left?")
              + frame("C. What is the difference between 72 and 43?") + frame("A " + pick("+", "−") + " &nbsp; B " + pick("+", "−")) + frame("C " + pick("+", "−")),
              a="add · subtract · subtract",
              notes="For each one ASK: 'Do we know the whole?' Partners draw a bar and point to the ?. No calculating, just decide."),
@@ -73,7 +73,7 @@ L = dict(
         dict(stars=1, prompt="Circle + (add) or − (subtract).", svg="",
              work=frame("A. 26 red cups and 41 blue cups. How many cups in total? " + pick("+", "−"))
              + frame("B. 70 dates. 30 are eaten. How many dates are there now? " + pick("+", "−"))
-             + frame("C. Sara has 52 dirhams. Ben has 24 dirhams. How much more does Sara have? " + pick("+", "−")), a="A add · B subtract · C subtract"),
+             + frame("C. Sara has 52 riyals. Ben has 24 riyals. How much more does Sara have? " + pick("+", "−")), a="A add · B subtract · C subtract"),
         dict(stars=2, prompt="Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.", svg=cmp("Car A", 45, "Car B", "?", diff=26, wa=45, wb=71),
              work=OP() + eqn("45 {S} 26 = {B} miles"), a="Add: 45 + 26 = 71 miles"),
         dict(stars=2, prompt="Mia has 92 dirhams. Mia spends 39 dirhams. Find how much is left.", svg=bm(92, [39, "?"], W=300),
@@ -264,7 +264,7 @@ _up(L, {
                dict(intro="In this problem we find a missing part.", tools=[NLJ(52, (52, 60, "+8"))])],
     "ido": [dict(intro="In this problem Ron scores points 2 times.", tools=[BMT(95, [67, 28]), NLJ(67, (67, 97, "+30"), (97, 95, "−2"))]),
             dict(intro="In this problem a baker sells cookies.", tools=[BMT(64, [26, 38]), NLJ(64, (64, 44, "−20"), (44, 38, "−6"))])],
-    "wedo": [dict(intro="In this problem Filip has more than Nijah.", steps=["Filip's bar is longer: 56.", "Nijah's bar is shorter by 18.", "56 − 18 = 38 dirhams."],
+    "wedo": [dict(intro="In this problem Filip has more than Nijah.", steps=["Filip's bar is longer: 56.", "Nijah's bar is shorter by 18.", "56 − 18 = 38 riyals."],
                   tools=[CMPB("Filip", 56, "Nijah", "?", 18)]),
              dict(intro="In this problem we decide for 3 stories.", steps=["Draw a bar for each story.", "Find the ? on each bar.", "? on the whole: circle +.", "? on a part: circle −.", "Why? Point to the ? on each bar."]),
              dict(intro="In this problem 3 factories pack boxes.", steps=["3 parts: add.", "Tens: 30 + 20 + 10 = 60.", "Ones: 7 + 8 + 6 = 21.", "60 + 21 = 81."], tools=[BMT(81, [37, 28, 16])]),
@@ -381,7 +381,7 @@ set_best(L, {
         [{"k": "barmodel", "mode": "partwhole", "whole": 64, "parts": [26, 38]}, {"k": "barbuilder", "story": "A baker has 64 cookies. The baker sells 26. Find how many are left.", "target": {"mode": "partwhole", "whole": 64, "parts": [26, 38]}}, {"k": "numberline", "from": 33, "to": 69, "open": True, "jumps": [[64, 44, "−20"], [44, 38, "−6"]]}],
     ],
     "wedo": [
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}, {"k": "barbuilder", "story": "Filip has 56 dirhams. Filip has 18 dirhams more than Nijah. Find how much Nijah has.", "target": {"mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}}, {"k": "numberline", "from": 10, "to": 56, "step": 1, "labels": [10, 20, 30, 40, 50, 55, 56], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 55, "+5"], [55, 56, "+1"]]}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}, {"k": "barbuilder", "story": "Filip has 56 riyals. Filip has 18 riyals more than Nijah. Find how much Nijah has.", "target": {"mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}}, {"k": "numberline", "from": 10, "to": 56, "step": 1, "labels": [10, 20, 30, 40, 50, 55, 56], "jumps": [[10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 55, "+5"], [55, 56, "+1"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25]}, {"k": "barbuilder", "story": "Circle + (add) or − (subtract).", "target": {"mode": "partwhole", "whole": "?", "parts": [34, 25]}}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}, {"k": "barbuilder", "story": "Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", "target": {"mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}}],
         [{"k": "numberline", "from": 57, "to": 97, "open": True, "jumps": [[62, 92, "+30"], [92, 91, "−1"]]}, {"k": "pvchart", "digits": 62}],
@@ -389,7 +389,7 @@ set_best(L, {
     "youdo": [
         [{"k": "barmodel", "mode": "partwhole", "whole": 77, "parts": [45, 32]}, {"k": "barbuilder", "story": "Mo scores 45 points, then 32 points. Find Mo's total.", "target": {"mode": "partwhole", "whole": 77, "parts": [45, 32]}}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [35, 45]}, {"k": "barbuilder", "story": "There are 80 cookies. 35 are eaten. Find how many are left.", "target": {"mode": "partwhole", "whole": 80, "parts": [35, 45]}}, {"k": "numberline", "from": 40, "to": 85, "open": True, "jumps": [[80, 50, "−30"], [50, 45, "−5"]]}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}, {"k": "barbuilder", "story": "Sara has 52 dirhams. Ben has 24 dirhams. Circle the number sentence for how much more Sara has.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}, {"k": "barbuilder", "story": "Sara has 52 riyals. Ben has 24 riyals. Circle the number sentence for how much more Sara has.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Car A", "value": 45}, {"label": "Car B", "value": "?"}], "diff": 26}, {"k": "barbuilder", "story": "Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.", "target": {"mode": "compare", "bars": [{"label": "Car A", "value": 45}, {"label": "Car B", "value": "?"}], "diff": 26}}, {"k": "numberline", "from": 40, "to": 76, "open": True, "jumps": [[45, 65, "+20"], [65, 71, "+6"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 92, "parts": [39, 53]}, {"k": "barbuilder", "story": "Mia has 92 dirhams. Mia spends 39 dirhams. Find how much is left.", "target": {"mode": "partwhole", "whole": 92, "parts": [39, 53]}}, {"k": "numberline", "from": 47, "to": 97, "open": True, "jumps": [[92, 52, "−40"], [52, 53, "+1"]]}],
         [{"k": "numberline", "from": 53, "to": 83, "open": True, "jumps": [[58, 78, "+20"], [78, 77, "−1"]]}, {"k": "pvchart", "digits": 58}],
@@ -419,7 +419,7 @@ set_support_tools(L, {
         ({"k": "barmodel", "mode": "partwhole", "whole": 64, "parts": [26, "?"]}, {"k": "numberline", "from": 33, "to": 69, "open": True, "jumps": [[64, 44, "−20"], [44, 38, "−6"]]}),
     ],
     "wedo": [
-        ({"k": "coins", "coins": [10, 10, 10, 10, 10, 5, 1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}),
+        ({"k": "coins", "bills": [10, 10, 10, 10, 10, 5, 1], "coins": [], "grade": "Grade 2"}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Filip", "value": 56}, {"label": "Nijah", "value": "?"}], "diff": 18}),
         ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25]}, [{"k": "barbuilder", "story": "Circle + (add) or − (subtract).", "target": {"mode": "partwhole", "whole": "?", "parts": [34, 25]}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [34, 25]}]),
         ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [37, 28, 16]}, [{"k": "barbuilder", "story": "Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", "target": {"mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}}, {"k": "barmodel", "mode": "partwhole", "whole": 81, "parts": [37, 28, 16]}]),
         ({"k": "numberline", "from": 57, "to": 97, "open": True, "jumps": [[62, 92, "+30"], [92, 91, "−1"]]}, {"k": "numberline", "from": 57, "to": 97, "open": True, "jumps": [[62, 92, "+30"], [92, 91, "−1"]]}),
@@ -427,7 +427,7 @@ set_support_tools(L, {
     "youdo": [
         ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [45, 32]}, [{"k": "barbuilder", "story": "Mo scores 45 points, then 32 points. Find Mo's total.", "target": {"mode": "partwhole", "whole": 77, "parts": [45, 32]}}, {"k": "barmodel", "mode": "partwhole", "whole": 77, "parts": [45, 32]}]),
         ({"k": "barmodel", "mode": "partwhole", "whole": 80, "parts": [35, "?"]}, {"k": "numberline", "from": 40, "to": 85, "open": True, "jumps": [[80, 50, "−30"], [50, 45, "−5"]]}),
-        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}, [{"k": "barbuilder", "story": "Sara has 52 dirhams. Ben has 24 dirhams. Circle the number sentence for how much more Sara has.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}]),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}, [{"k": "barbuilder", "story": "Sara has 52 riyals. Ben has 24 riyals. Circle the number sentence for how much more Sara has.", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}}, {"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 52}, {"label": "Ben", "value": 24}], "diff": "?"}]),
         ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Car A", "value": 45}, {"label": "Car B", "value": "?"}], "diff": 26}, {"k": "numberline", "from": 40, "to": 76, "open": True, "jumps": [[45, 65, "+20"], [65, 71, "+6"]]}),
         ({"k": "coins", "coins": [50, 25, 10, 5, 1, 1], "grade": "Grade 2"}, {"k": "barmodel", "mode": "partwhole", "whole": 92, "parts": [39, 53]}),
         ({"k": "numberline", "from": 53, "to": 83, "open": True, "jumps": [[58, 78, "+20"], [78, 77, "−1"]]}, {"k": "numberline", "from": 53, "to": 83, "open": True, "jumps": [[58, 78, "+20"], [78, 77, "−1"]]}),
@@ -461,7 +461,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[37, 38, 39], answer=38, correct_when='Shows 38 (the number cards): 64 − 26 = 38', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 64, 'parts': [26, 38]}),
     ],
     "wedo": [
-        dict(mode='tap', card='word', prompt='Point to how much money.', choices=['28 dirhams', '38 dirhams', '48 dirhams'], answer='38 dirhams', correct_when='Points to or taps 38 dirhams: 56 − 18 = 38 dirhams', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Filip', 'value': 56}, {'label': 'Nijah', 'value': '?'}], 'diff': 18}),
+        dict(mode='tap', card='word', prompt='Point to how much money.', choices=['28 riyals', '38 riyals', '48 riyals'], answer='38 riyals', correct_when='Points to or taps 38 riyals: 56 − 18 = 38 riyals', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Filip', 'value': 56}, {'label': 'Nijah', 'value': '?'}], 'diff': 18}),
         dict(mode='point', prompt='Point to + (add) or − (subtract).', correct_when='Points to add · subtract · subtract', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [34, 25]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[80, 81, 82], answer=81, correct_when='Shows 81 (the number cards): 81', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 81, 'parts': [37, 28, 16]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 62 + 29 with your number cards.', choices=[90, 91, 92], answer=91, correct_when='Shows 91 (the number cards): 62 → 92 → 91. 62 + 29 = 91', tool={'k': 'numberline', 'from': 57, 'to': 97, 'open': True, 'jumps': [[62, 92, '+30'], [92, 91, '−1']]}),
@@ -469,7 +469,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[76, 77, 78], answer=77, correct_when='Shows 77 (the number cards): 77', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 77, 'parts': [45, 32]}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 80, 'parts': [35, 45]}),
-        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[27, 28, 29], answer=28, correct_when='Points to or taps 28: 52 − 24 (subtract: 28 dirhams more)', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Sara', 'value': 52}, {'label': 'Ben', 'value': 24}], 'diff': '?'}),
+        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[27, 28, 29], answer=28, correct_when='Points to or taps 28: 52 − 24 (subtract: 28 riyals more)', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Sara', 'value': 52}, {'label': 'Ben', 'value': 24}], 'diff': '?'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[70, 71, 72], answer=71, correct_when='Shows 71 miles (the number cards): 45 + 26 = 71 miles', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Car A', 'value': 45}, {'label': 'Car B', 'value': '?'}], 'diff': 26}),
         dict(mode='tap', card='word', prompt='Point to how much money.', choices=['43 dirhams', '53 dirhams', '63 dirhams'], answer='53 dirhams', correct_when='Points to or taps 53 dirhams: 53 dirhams (92 − 40 = 52, + 1 = 53)', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 92, 'parts': [39, 53]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 58 + 20 with your number cards.', choices=[77, 78, 79], answer=78, correct_when='Shows 78 (the number cards): 78 · 78 − 1 = 77', tool={'k': 'numberline', 'from': 53, 'to': 83, 'open': True, 'jumps': [[58, 78, '+20'], [78, 77, '−1']]}),

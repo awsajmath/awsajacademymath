@@ -1,0 +1,31 @@
+{
+ "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+ "scripts": {
+  "c5ef1bd32e": "*Divide undoes multiply*. / 7 × 6 = 42. | 42 ÷ 6 = [7].",
+  "e148acb8b4": "1 hour is / 1 full turn / of the *minute hand*. | 1 hour is [60] minutes.",
+  "810e20ba37": "Same numerator. / *More equal parts* / means smaller parts. | 2 fifths is [greater] / than 2 ninths.",
+  "51192c7d2d": "*Ones under ones*, / tens under tens. / No exchange. | 151 + 426 = [577].",
+  "fb4f676c0f": "10 of one place / is *1 of the next* place. | [10] tens make 1 hundred.",
+  "d024769f1d": "10 tens make *1 hundred*. / I exchange 10 of the 16. | 16 tens is 1 hundred / and [6] tens.",
+  "bcac93ec59": "12 ones: / I *exchange* 10 ones for 1 ten. | 345 + 437 = [782].",
+  "70e6d72e5c": "Each place holds / *one digit*. / 10 or more? I exchange. | [Yes], so I check / every column.",
+  "351e718cb0": "10 ones make 1 ten. / 10 tens make *1 hundred*. | 13 ones, 12 tens: / I exchange twice. / 348 + 275 = [623].",
+  "96feb8cb7c": "*Ones under ones*. / 86 has no hundreds. | 11 ones, 12 tens: / 2 exchanges. / 735 + 86 = [821].",
+  "d85b78b5bb": "In every column: / 10 or more? / I *exchange*. | 12 ones, 12 tens, / 8 hundreds. / 357 + 465 = [822].",
+  "07ff64144b": "The small 1 / can *make 10*. / 4 + 5 + 1 = 10. | 12 ones, 10 tens. / I write 0. / 345 + 57 = [402].",
+  "b4ef954dff": "10 or more? / I *exchange*. / Then I check the next column. | 14 ones, 12 tens. / 248 + 376 = [624].",
+  "6b10979d88": "The *small 1* / makes the tens 11. / 6 + 4 + 1 = 11. | [2] exchanges: [false]. / 567 + 345 = [912].",
+  "da51135543": "*Altogether* means / add the parts. | 368 + 456 = [824]. / There are [824] birds.",
+  "5c07f5b930": "10 or more? / I *exchange*. | 12 ones, 12 tens. / 457 + 365 = [822].",
+  "414cc1216e": "10 or more? / I *exchange*. | 17 ones, 12 tens. / 679 + 248 = [927].",
+  "4122446d03": "*Ones under ones*, / tens under tens. / 10 or more? I exchange. | 11 ones, 13 tens. / 586 + 245 = [831].",
+  "ac4a320255": "10 tens: / I write *0* / and exchange. | 15 ones, 10 tens. / 658 + 247 = [905].",
+  "29dea14def": "*Two steps*: / add May, then add June. | 285 + 346 = [631]. / 631 + 268 = [899]. / There are [899] books.",
+  "25d28b12dd": "10 or more? / I *exchange*. | 15 ones, 12 tens. / 268 + 457 = [725].",
+  "8fd2a9d4de": "I check the ones / and tens of *each sum*. | 14 ones, 13 tens. / I circle [278 + 456]. / It is [734].",
+  "4e6b3524d1": "I work it out, / then *compare*. | 15 ones, 13 tens. / 476 + 259 = 735. / It is [true].",
+  "b3fd03592a": "I start with the *ones*. / 14 ones, 12 tens: / 2 exchanges. | [1] + 1 + 1 = 3. / The missing digit is [1]. / 178 + 146 = 324.",
+  "f7ed879c52": "In every column: / 10 or more? / I *exchange*. | 12 ones, 12 tens. / [2] exchanges. / 294 + 528 = [822].",
+  "eff8360f74": "*Altogether* means / add the parts. / I exchange 10 ones, then 10 tens. | 368 + 456 = [824]. / There are [824] birds."
+ }
+}

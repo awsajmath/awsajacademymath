@@ -37,8 +37,11 @@ async function lessonPage(b, slug, theme, dsf) {
   await p.waitForTimeout(600);
   return { ctx, p, errs };
 }
-const openPanel = async p => { await p.evaluate(() => { if (!document.getElementById('navPrintBox').classList.contains('open')) window.AwsajNav.openPrint(); }); await p.waitForSelector('#navPrintBox.open'); };
-const setBox = async (p, sel, on) => { const c = p.locator(sel); if (await c.count() && (await c.isChecked()) !== on) { await c.evaluate(el => el.click()); await p.waitForTimeout(60); } };
+const openPanel = async p => { await p.evaluate(() => { if (!document.getElementById('navPrintBox').classList.contains('open')) window.AwsajNav.openPrint(); }); await p.waitForSelector('#navPrintBox.open'); await expandAll(p); };
+// the print menu (M19): both drop menus and every row's own drop menu open, so every switch is on screen
+const expandAll = async p => { for (let i = 0; i < 8; i++) { const b = p.locator('#navPrintBox [data-dd][aria-expanded="false"], #navPrintBox [data-ro][aria-expanded="false"]').first();
+  if (!(await b.count())) break; await b.evaluate(el => el.click()); await p.waitForTimeout(60); } };
+const setBox = async (p, sel, on) => { const c = p.locator(sel); if (await c.count() && (await c.isChecked()) !== on) { await c.evaluate(el => el.click()); await p.waitForTimeout(60); await expandAll(p); } };
 const has = async (p, sel) => (await p.locator(sel).count()) > 0;
 // open the one document; return counts of the markers in it
 async function gen(ctx, p, keepOpen) {
@@ -49,6 +52,7 @@ async function gen(ctx, p, keepOpen) {
     Object.entries(TW_SEC).forEach(([k, ss]) => { out.sec[k] = ss.reduce((n, s) => n + c(`.twdoc [data-sec="${s}"]`), 0); });
     Object.entries(TW_CLS).forEach(([k, s]) => { out.cls[k] = c('.twdoc ' + s); });
     ['warm', 'ido', 'wedo', 'youdo', 'exit', 'extra'].forEach(k => { out.st[k] = c(`[data-st="${k}"]`); });
+    document.querySelectorAll('[data-st^="mp_"]').forEach(e => { out.st[e.dataset.st] = (out.st[e.dataset.st] || 0) + 1; });
     out.st.nowrite = c('.st-nowrite'); out.st.visual = c('.st-visual'); out.tw = c('.twdoc');
     return out;
   }, [TW_SEC, TW_CLS]);
@@ -78,11 +82,12 @@ async function lessonLight(b, slug) {
   await openPanel(p);
   for (const k of ['warm', 'lesson', 'twl']) await setBox(p, `#navPrintBox input[data-k="${k}"]`, true);
   await setBox(p, '#navPrintBox input[data-k="extra"]', true);
-  await p.locator('#navPrintBox [data-twpre="all"]').evaluate(el => el.click()); await p.waitForTimeout(100);
+  await setBox(p, '#navPrintBox input[data-k="cards"]', true);   // M19: answer cards and the concrete/visual pages are their own row
+  await p.locator('#navPrintBox [data-twpre="all"]').evaluate(el => el.click()); await p.waitForTimeout(100); await expandAll(p);
   const twKeys = await p.$$eval('#navPrintBox input[data-tw]', a => a.map(x => x.dataset.tw));
   const stKeys = await p.$$eval('#navPrintBox input[data-st]', a => a.map(x => x.dataset.st));
   ok(['sup', 'ell', 'tier2', 'visual', 'nowrite', 'toolnotes', 'toolpics'].every(k => twKeys.includes(k)), `${slug}: teacher wording has the tool and 5 support switches (${twKeys})`);
-  ok(stKeys.includes('warm') && stKeys.includes('extra'), `${slug}: student pages switches (${stKeys})`);
+  ok(stKeys.includes('warm'), `${slug}: student pages switches (${stKeys})`);
   const panelTxt = await p.locator('#navPrintBox').innerText();
   NAMES.forEach(n => ok(panelTxt.includes(n), `${slug}: panel says "${n}"`));
   for (const k of stKeys.filter(k => k === 'nowrite' || k === 'visual')) await setBox(p, `#navPrintBox input[data-st="${k}"]`, true);
@@ -108,11 +113,11 @@ async function lessonLight(b, slug) {
     ok(base.st[k] > 0, `${slug}: st ${k} kept when on (${base.st[k]})`);
     await setBox(p, sel, false);
     const r = await gen(ctx, p);
-    ok(r.st[k] === 0, `${slug}: st ${k} removed when off`);
+    ok(!r.st[k], `${slug}: st ${k} removed when off`);
     await setBox(p, sel, true);
   }
   // presets
-  await p.locator('#navPrintBox [data-twpre="core"]').evaluate(el => el.click()); await p.waitForTimeout(100);
+  await p.locator('#navPrintBox [data-twpre="core"]').evaluate(el => el.click()); await p.waitForTimeout(100); await expandAll(p);
   const coreState = await p.$$eval('#navPrintBox input[data-tw]', a => Object.fromEntries(a.map(x => [x.dataset.tw, x.checked])));
   ok(Object.entries(coreState).every(([k, v]) => v === !!TW_SEC[k]), `${slug}: Core only = lesson parts on, tools and supports off`);
   const core = await gen(ctx, p);
@@ -121,7 +126,7 @@ async function lessonLight(b, slug) {
   // remembered after a reload
   await p.reload(); await p.waitForFunction(() => window.AwsajNav && window.AwsajNav.openPrint); await p.waitForTimeout(400); await openPanel(p);
   ok(!(await p.locator('#navPrintBox input[data-tw="ell"]').isChecked()) && (await p.locator('#navPrintBox input[data-tw="ido"]').count() === 0 || await p.locator('#navPrintBox input[data-tw="ido"]').isChecked()), `${slug}: choices remembered after reload`);
-  await p.locator('#navPrintBox [data-twpre="all"]').evaluate(el => el.click()); await p.waitForTimeout(100);
+  await p.locator('#navPrintBox [data-twpre="all"]').evaluate(el => el.click()); await p.waitForTimeout(100); await expandAll(p);
   ok(await p.$$eval('#navPrintBox input[data-tw]', a => a.every(x => x.checked)), `${slug}: Everything turns every switch on`);
   const all = await gen(ctx, p);
   ok(Object.keys(TW_CLS).every(k => all.cls[k] === base.cls[k]), `${slug}: Everything document has every support again`);
@@ -135,7 +140,7 @@ async function lessonDark(b, slug, theme, shots) {
   for (const k of ['warm', 'lesson', 'extra', 'twl']) await setBox(p, `#navPrintBox input[data-k="${k}"]`, true);
   const g = await p.evaluate(() => {
     const box = document.getElementById('navPrintBox'), r = box.getBoundingClientRect(), sc = [box, ...box.querySelectorAll('*')].find(e => e.scrollHeight > e.clientHeight + 2 && /auto|scroll/.test(getComputedStyle(e).overflowY));
-    const small = [...box.querySelectorAll('label.tw-sw, label.st-row, .tw-pre button')].filter(e => e.getBoundingClientRect().height < 56).length;
+    const small = [...box.querySelectorAll('label.tw-sw, label.pm-chip, .pm-row, .tw-pre button')].filter(e => e.getBoundingClientRect().height < 56).length;
     const cs = getComputedStyle(box.querySelector('.tw-sw b') || box);
     return { bottom: r.bottom, sc: !!sc, small, n: box.querySelectorAll('[data-tw],[data-st]').length, color: cs.color, bg: getComputedStyle(box.querySelector('.tw-sw') || box).backgroundColor };
   });
@@ -147,7 +152,7 @@ async function lessonDark(b, slug, theme, shots) {
     await p.locator('#navPrintBox .tw-opts').scrollIntoViewIfNeeded();
     await p.locator('#navPrintBox').screenshot({ path: path.join(SHOTS, `panel_${theme}_switches.png`) });
     if (theme === 'light') {
-      await p.locator('#navPrintBox [data-twpre="core"]').evaluate(el => el.click()); await p.waitForTimeout(100);
+      await p.locator('#navPrintBox [data-twpre="core"]').evaluate(el => el.click()); await p.waitForTimeout(100); await expandAll(p);
       const { doc } = await gen(ctx, p, true);
       await doc.setViewportSize({ width: 1366, height: 768 }); await doc.waitForTimeout(500);
       await doc.screenshot({ path: path.join(SHOTS, 'document_top.png') });

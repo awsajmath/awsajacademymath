@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-from-mixed-numbers",
+ "lines": {
+  "2aa97ac486": "Prerequisite first: 12 − 5 = 7 alone. Then 72 − 35, exchange 1 ten.",
+  "ef30f41502": "Smaller: 2 rows of 5 first (10). Then 4 rows of 5.",
+  "18c4fb1648": "Fewer: count the coins only: 50, 60 dh. Then add the QR 1 note.",
+  "4c89a0a79a": "Smaller: read 8 o'clock first. Then move the minute hand to 15 minutes past.",
+  "33a15b0e3d": "Point: point to the 3 wholes, then the 2 sixths. Say whole, fraction.",
+  "5042eaf9ee": "Smaller: 1 and 2 thirds first (5 thirds). Then 2 and 2 thirds.",
+  "560b838d15": "Smaller: 2 sixths − 1 sixth first. Then 5 sixths − 4 sixths.",
+  "063984e126": "Choice of 2: show 3 and 2 sixths − 2. Ask, am I taking a whole or a fraction? Student points.",
+  "40ddbaed8e": "Smaller: 3 and 3 fourths − 1 first. Then − 2. Ask, what stays?",
+  "0b6a319d48": "Smaller: 9 tenths − 3 tenths first, with no whole. Then 1 and 9 tenths − 3 tenths.",
+  "4d95ac004f": "Prerequisite first: 1 whole is 4 fourths, so 1 and 1 fourth is 5 fourths. Then take 3 fourths.",
+  "b4de86bae1": "Say it first: taking a whole, the fraction stays. Then 2 and 2 fifths − 1.",
+  "848b5b0774": "Choice of 2: does the whole change, yes or no? Then 5 sevenths − 3 sevenths.",
+  "885fc0703a": "Prerequisite first: 1 whole is 8 eighths, so 1 and 4 eighths is 12 eighths. Then take 7.",
+  "4aae119870": "Give the split: 5 sixths is 2 sixths and 3 sixths is written. Student jumps back twice.",
+  "a4892fbc44": "Smaller: 4 − 2 with whole numbers first. Then keep the 1 third.",
+  "9c895704e0": "Pair it: 2 − 2 = 0, then 2 and 5 eighths − 2. Ask, what is left?",
+  "36bf3c5a61": "Fewer: do 3 and 5 sevenths − 2 sevenths only. Student points to WHOLE or FRACTION first.",
+  "65f10f8143": "Give the split: 7 ninths is 2 ninths and 5 ninths is written. Student takes 2 ninths, then 5.",
+  "7c202ea46c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f462b29315": "Smaller: 7 eighths − 4 eighths first. Then keep the 2 wholes.",
+  "7f0c506307": "Partly done: the 3 eighths are crossed out. Student crosses out 3 more from a whole bar.",
+  "95a0212b5e": "Give the split: 4 fifths is 2 fifths and 2 fifths is written. Student takes each part.",
+  "5f754209cc": "Smaller: 3 and 2 eighths − ? = 2 and 7 eighths first (3 eighths). Then the sixteenths.",
+  "08497f80bc": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

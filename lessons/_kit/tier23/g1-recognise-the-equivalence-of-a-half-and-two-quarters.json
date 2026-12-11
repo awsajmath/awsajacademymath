@@ -1,0 +1,31 @@
+{
+ "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+ "lines": {
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student does 8 + 2, then 10 + 5.",
+  "82870074e8": "Smaller: 1 ten and 7 ones first (17), then 3 tens and 7 ones.",
+  "48222c6d63": "Smaller: count 10 and 5 first (15). Then 10, 10, 5 and 1.",
+  "37352c0f9a": "Give the split: 8 is 5 and 3 is written. Student does 15 − 5, then 10 − 3.",
+  "b965c77679": "Choice of 2: 1 half or 1 fourth? Count the equal parts first: 2.",
+  "dd74ebe60f": "Choice of 2: 1 half or 1 fourth? Count the equal parts first: 4.",
+  "f290027499": "Fewer: count only the equal parts (4). Then count the shaded parts.",
+  "d6a52733cd": "Choice of 2: 1 half or 1 fourth? Count the equal parts first: 4.",
+  "40b1191dde": "Prerequisite first: fold a strip in 2, then fold it again to make 4. Ask, how many fourths fill 1 half?",
+  "775bfa2555": "Pair it: show 1 half, then 2 fourths under it. Ask, do they end at the same place?",
+  "563df77774": "Smaller: color 1 of 2 parts first. Then color 2 of 4 parts and compare.",
+  "fad5f97f87": "Fewer: find 1 half of 8 only (4). Then ask, is 2 fourths of 8 the same?",
+  "9ac8303376": "Choice of 2: same or not the same? Point to where each shaded part ends.",
+  "8262a449ab": "Choice of 2: 1 half or 1 fourth? Count the 4 triangles and the 2 shaded first.",
+  "3a69532a04": "Smaller: 2 fourths of 8 first (2 + 2 = 4). Then 2 fourths of 16.",
+  "4ce432104f": "Say it first: more equal parts means smaller parts. Then ask, is 2 fourths more than 1 half?",
+  "b94acc968a": "Fewer: check 2 shapes, A and C. Ask, is it 1 of 2, 2 of 4, or neither?",
+  "bccf9f698a": "Smaller: 1 half of 4 first (2), then 1 half of 12.",
+  "8df5fb8268": "Partly done: a line is drawn in each half to make 4 parts. Student colors 2 fourths.",
+  "74c19457f4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "22d9900d91": "Smaller: color 1 of 4 parts first. Then color 2 of 4.",
+  "1065f4b5c7": "Fewer: color the half circle only. Then color 2 fourths next to each other.",
+  "c248d22402": "Give the first step: 12 in 4 groups of 3 is shown. Student takes 2 groups: 3, 6.",
+  "0a1f295e79": "Smaller: 2 fourths of 4 dirhams first (2). Then 2 fourths of 8.",
+  "de6ceb3c2a": "Fewer: find 1 half of 20 only (10). Then ask, is 2 fourths of 20 the same?",
+  "6bcc84a257": "Point: point to each shaded fourth under the half and count: 1, 2."
+ }
+}

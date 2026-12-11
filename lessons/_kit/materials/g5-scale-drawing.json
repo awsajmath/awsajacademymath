@@ -1,0 +1,171 @@
+{
+ "slug": "g5-scale-drawing",
+ "title": "Scale drawing",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "cubes",
+  "string",
+  "tiles",
+  "grid_paper",
+  "pv_counters",
+  "counters",
+  "ruler"
+ ],
+ "materials": [
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "10 cubes, so 10 squares.",
+   "sources": [
+    "I Do (slide 7)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "2 · ★★",
+    "... 4 more"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Walk a string round: 40 + 25 + 40 + 25 = 130 cm.",
+   "sources": [
+    "You Do (slide 16)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "12 tiles per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make a 6 by 6 square with tiles.",
+   "sources": [
+    "Warm-up 2",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "Exit 2",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Squared paper, rulers, a squares-to-cm strip for each key.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Make 1,205 with place value counters 4 times.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 48 counters. Make rows of 6: 8 rows.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 3",
+    "Check 5",
+    "Check 7"
+   ]
+  },
+  {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a ruler along the long side of the shape.",
+   "sources": [
+    "Check 6",
+    "Support line (Student sheet note)"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-scale-drawing/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-scale-drawing/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "ruler",
+   "name": "Ruler"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "Squared paper, rulers, a squares-to-cm strip for each key.",
+ "problems_scanned": 35
+}

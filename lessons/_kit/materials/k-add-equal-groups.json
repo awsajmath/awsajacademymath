@@ -1,0 +1,180 @@
+{
+ "slug": "k-add-equal-groups",
+ "title": "Add equal groups",
+ "grade": "K",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "base10_rods",
+  "cubes",
+  "ten_frames",
+  "number_line",
+  "hundred_chart",
+  "plates"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill 4 ten frames with 10 counters.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "Check 5",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "4 · ★★",
+    "You Do (slide 19)",
+    "You Do (slide 21)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay each tower next to a rod.",
+   "sources": [
+    "We Do (slide 9)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 3 towers of 10 cubes.",
+   "sources": [
+    "Check 6",
+    "We Do (slide 9)",
+    "You Do (slide 22)",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "ten_frames",
+   "item": "Ten frames",
+   "amount": "4 frames per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Fill 4 ten frames with 10 counters.",
+   "sources": [
+    "Warm-up 4",
+    "You Do (slide 16)",
+    "4 · ★★"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Paper plates, counters, a number line to 40, a hundred square with the 2s, 5s and 10s shaded.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "hundred_chart",
+   "item": "Hundred square (100 or 120 chart)",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Paper plates, counters, a number line to 40, a hundred square with the 2s, 5s and 10s shaded.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "5 plates per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Put 5 paper plates on the table.",
+   "sources": [
+    "Warm-up 3",
+    "Check 5",
+    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "... 10 more"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/k-add-equal-groups/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/k-add-equal-groups/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/k-add-equal-groups/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "equalgroups",
+   "name": "Equal groups"
+  },
+  {
+   "id": "counters",
+   "name": "Two-color counters"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "hundred",
+   "name": "100 square / 120 chart"
+  }
+ ],
+ "support_line": "Paper plates, counters, a number line to 40, a hundred square with the 2s, 5s and 10s shaded.",
+ "problems_scanned": 35
+}

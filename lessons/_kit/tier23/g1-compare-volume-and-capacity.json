@@ -1,0 +1,30 @@
+{
+ "slug": "g1-compare-volume-and-capacity",
+ "lines": {
+  "79de49c767": "Give the split: 6 is 1 and 5 is written. Student does 9 + 1, then 10 + 5.",
+  "7cd6b346cb": "Prerequisite first: 3 + 2 = 5. Then say it as tens: 3 tens + 2 tens.",
+  "37d57fa588": "Act it out: trace a triangle with a finger and stop at each corner. Say 1, 2, 3.",
+  "d8fa3891e2": "Smaller: show 2 equal parts and 2 unequal parts first. Ask, which is equal? Then A and B.",
+  "47c62c0dbf": "Choice of 2: show a full glass and an empty glass. Ask, which is full?",
+  "09d85a81e2": "Point: point to the top of the water in each glass. Ask, which is higher?",
+  "cde5504fac": "Choice of 2: show 7 and 4 on a number line. Ask, which is further along?",
+  "ea74e265b2": "Say it first: point and say volume, capacity, full with a real cup of water.",
+  "e7d011d2ed": "Choice of 2: show a full glass and a half full glass. Ask, which is half full?",
+  "fa5d1e5d19": "Point: point to the top of the water in each glass. Ask, which is higher?",
+  "bdaaea5f09": "Act it out: pour 1 cup of water into the bucket. Ask, is the bucket full? Which holds more?",
+  "26611c938a": "Choice of 2: show only B and a full glass. Ask, which has a little water?",
+  "fc3b7f314a": "Choice of 2: say more or less for A first. Then write the sign.",
+  "b9adee07e4": "Act it out: pour water from a tall bottle into a wide pot. Ask, did it fit?",
+  "44d11b5872": "Fewer: order A and B only. Then add C.",
+  "0ed2b9b210": "Choice of 2: show only B and a full glass. Ask, which has nothing in it?",
+  "f41e4be3e8": "Point: lay a ruler across both water lines. Ask, the same height?",
+  "41f11c3eab": "Fewer: order the spoon and the bucket only. Then add the cup.",
+  "13dae187fd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c18ea137c0": "Point: point to the top of the juice in each glass. Ask, which is higher?",
+  "64267afec6": "Act it out: show a mug and talk about a bath. Ask, which holds more water?",
+  "e041e6db94": "Point: point to the top of the water in each glass. Ask, which is lower?",
+  "ad9e3a6cc7": "Fewer: compare A with B only, then A with C. Ask, higher or lower?",
+  "79c4c0df44": "Fewer: check A < B only. Point to the 2 water lines.",
+  "b13bdd16c1": "Act it out: pour water from a tall glass into a wide glass. Ask, did it fit?"
+ }
+}

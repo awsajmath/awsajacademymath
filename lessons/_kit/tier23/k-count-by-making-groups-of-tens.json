@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-by-making-groups-of-tens",
+ "lines": {
+  "7f00901ed5": "Smaller: count 4 stars first, then all 7. Touch each once.",
+  "a4c29ea553": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "ea4ccdc5d5": "Say it first: heavy goes down. Then point to the side that is down.",
+  "5686886bcd": "Smaller: 3 take away 1 first, then 5 take away 2.",
+  "8e3e8af70a": "Prerequisite first: count 1 row (5) first. Then count on to 10.",
+  "4c8a92be6e": "Smaller: 10, 20 and the next first. Then 10, 20, 30 and the next.",
+  "64956369a1": "Smaller: count 5 balls first, then all 10.",
+  "c31fc0afaa": "Fewer: teach ten first. Add ones and in all after.",
+  "237b836044": "Fewer: count 2 loops in tens first (10, 20). Then all 4 and the ones.",
+  "57bc12be64": "Partly done: 1 ten is circled. Student circles 1 more ten and counts on.",
+  "313a90ba83": "Give the first step: say 10, 20 together. Student counts on the 6 ones.",
+  "e95862fc30": "Smaller: 1 pack and 4 pencils first (14). Then 3 packs and 4.",
+  "c00187133b": "Partly done: 2 tens are circled. Student circles 2 more, then counts.",
+  "5ce345cf47": "Smaller: 1 pack and 2 loose, or 12 loose, first. Ask, the same? Then 24.",
+  "ec6b62381a": "Prerequisite first: count the second group alone. Ask, is it 10?",
+  "7da8e99edc": "Fewer: count the loops only first (3 tens). Then the ones.",
+  "d513594d2c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6c8e2ebe6f": "Choice of 2: 2 or 5. Point to each loop and say ten.",
+  "06f722e7be": "Smaller: 1 ten, then 2 tens first. Say 10, 20. Then 30.",
+  "a95954bd98": "Give the first step: say 10, 20, 30, 40 together. Student counts on 3.",
+  "ffa3b80532": "Partly done: 1 ten is circled. Student circles 2 more and counts.",
+  "ceef9a6362": "Choice of 2: 27 and one wrong answer only. Count the tens first.",
+  "9148c51805": "Smaller: 1 full frame and 6 (16) first. Then 3 frames and 6.",
+  "1623afad44": "Prerequisite first: is a frame of 8 a ten? Then check Tiny.",
+  "e96d4fb9fa": "Smaller: 1 ten and 5 ones (15) first. Then 4 tens and 5.",
+  "971c7cd008": "Smaller: 1 rod and 5 cubes (15) first. Then 3 rods and 5."
+ }
+}

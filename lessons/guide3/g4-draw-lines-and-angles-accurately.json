@@ -129,47 +129,47 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Put the corner of a square or ruler on the red dot.",
+   "ask": "How do you know your angle is 90°?",
    "look_for": {
     "right": "a right angle (90°)",
-    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+    "mistake": "Draws a line that leans a little: does not check the square corner."
    }
   },
   {
    "n": 16,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "An angle smaller than 90° is acute.",
+   "ask": "Is 35° more or less than 90°?",
    "look_for": {
     "right": "acute",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Circles obtuse: mixes up acute (less than 90°) and obtuse."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Line up the center and 0°, then count from 0 to 65.",
+   "ask": "Which scale starts at 0 on your line?",
    "look_for": {
     "right": "an acute angle of 65°",
-    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+    "mistake": "Draws 115°: reads the wrong scale on the protractor."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "145° is more than 90°, so the angle must open wide.",
+   "ask": "Will your 145° angle be acute or obtuse?",
    "look_for": {
     "right": "an obtuse angle of 145°",
-    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+    "mistake": "Draws 35°: reads the wrong scale on the protractor."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Draw the 6 cm line first, then put the protractor at its right end.",
+   "ask": "Where does the center of the protractor go?",
    "look_for": {
     "right": "a 6 cm line, a 50° angle, a 4 cm arm",
-    "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
+    "mistake": "Draws 130°: reads the wrong scale at the right end of the line."
    }
   },
   {

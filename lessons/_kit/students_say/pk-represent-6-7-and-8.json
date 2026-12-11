@@ -1,0 +1,26 @@
+{
+ "slug": "pk-represent-6-7-and-8",
+ "scripts": {
+  "22ab3b0aba": "The last number / is *how many*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "3ef8cebb84": "Bigger inside / holds *more*. | The [jug] / holds more.",
+  "1ce25dd4df": "The *heavier* side / goes down. | The [bucket] / is heavier.",
+  "597705cef3": "A *circle* is round. / No corners. | I circle / the [circle].",
+  "5d5f7201da": "I touch each / *once*. | 1 to 7. / [7] cars.",
+  "41365405c4": "A *full row* is 5. / No counting. | A full row. / That is [5].",
+  "a68d72a525": "Fill the *top row* first. / A full row is 5. | There are [6]. / 5 and 1 more.",
+  "02b10f6903": "Fill the *top row* first. / A full row is 5. | There are [6]. / 5 and [1] more.",
+  "d7dbecddd4": "A full top row / is 5. / Then *count on*. | 6, 7, 8. / [8] is 5 and [3] more.",
+  "b2b140903c": "The top row / is 5. / Then *count on*. | 6, 7, [8]. / [8] is 5 and 3 more.",
+  "f3b466f70c": "A full top row / is 5. / Then *count on*. | 6, 7. / [7] is 5 and [2] more.",
+  "7fe643bb1a": "The dots look *different*. / Still 7. | [7] is / 5 and [2] more.",
+  "ed2747017d": "*Mark* where I start. / Count each once. | 1 to 8. / [8] is 5 and [3] more.",
+  "079df747e6": "Top row first. / 6 always / *looks the same*. | [6] is / 5 and [1] more.",
+  "97b612b1fe": "Color the *top row* first. / A full row is 5. | 5, then 6, 7. / [7] is 5 and [2] more.",
+  "a28185a3cb": "Color the *top row* first. / A full row is 5. | 5, then 6. / [6] is 5 and [1] more.",
+  "7a804c7c50": "Color the *top row* first. / A full row is 5. | 5, then 6, 7, 8. / [8] is 5 and [3] more.",
+  "4853087bed": "Fill the *top row* first. / A full row is 5. | [7] is / 5 and [2] more.",
+  "d096959c9f": "The top row / is 5. / Then *count on*. | 5, then 6. / There are [6].",
+  "8e214c91c1": "The *same number* / can look different. | Plate 8 to / ten frame [8]. / Plate 6 to [6].",
+  "8c8705bed8": "There are 6. / *Count on* to 8. | 7, 8. / I draw [2] more. / 5 and 3 more."
+ }
+}

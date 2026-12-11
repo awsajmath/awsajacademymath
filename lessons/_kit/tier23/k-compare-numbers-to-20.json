@@ -1,0 +1,32 @@
+{
+ "slug": "k-compare-numbers-to-20",
+ "lines": {
+  "f118c86b1b": "Smaller: count the row of 5 first. Then count on 6, 7, 8.",
+  "a7e64f7bc2": "Smaller: say circle, square once with real shapes. Ask, what comes again? Then the picture.",
+  "be73638418": "Smaller: 3 take away 1 first, then 9 take away 1. Say the number before.",
+  "ff7828c2f2": "Smaller: find 11 first, 1 tick from 10. Then count on to the arrow.",
+  "dcf3066ade": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 6.",
+  "b49cdfe784": "Smaller: towers of 1 and 8 first. Ask, which has more? Then 3 and 8.",
+  "99c0434e4e": "Prerequisite first: build towers of 6 and 9. Ask, which is taller? Then the numbers.",
+  "7a168ba27c": "Say it first: teach only greater than and less than with hands high and low. Then 2 numbers.",
+  "aed868b698": "Prerequisite first: compare 7 and 3 alone. Then 17 and 13: both have 1 ten.",
+  "b8882df034": "Smaller: find 3 and 9 on the line first. Then 13 and 19.",
+  "3939209da2": "Prerequisite first: 1 ten or 2 tens, which is more? Then 15 and 20.",
+  "0d49feb263": "Choice of 2: greater than or less than? Count each first.",
+  "4e75d75e20": "Give the first step: 20 is written under the word twenty. Student says the sign word.",
+  "197830e831": "Smaller: 9 and 10 on the line first. Then 19 and 20.",
+  "83868fe30f": "Choice of 2: 14 or 18? Which is between 12 and 17 on the line?",
+  "4e2dcf1bbd": "Prerequisite first: compare 1 and 8 alone. Then 11 and 18: both have 1 ten.",
+  "b3a429d0a8": "Prerequisite first: compare 4 and 9 alone. Then 14 and 19: both have 1 ten.",
+  "11fc7f91ce": "Prerequisite first: compare 6 and 2 alone. Then 16 and 12: both have 1 ten.",
+  "17fa1315dc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3e179f952c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5803c86412": "Smaller: find 2 and 9 on the line first. Then 12 and 19.",
+  "41ed107c93": "Prerequisite first: build 16 on 2 frames, 8 on 1 frame. Ask, which has a full ten?",
+  "55c9b89037": "Give the first step: 1 ten and 3 ones is 13 is written. Student compares 13 and 14.",
+  "cc3ddb2f29": "Smaller: 9 and 10 on the line first. Then 9 and 11.",
+  "68fcbd9a3b": "Give the first step: the number is written under each word. Student finds the greatest.",
+  "a7cfba651f": "Fewer: do 17 only. Point to 17 on the line and pick any number before it.",
+  "7c457da4dd": "Prerequisite first: build 8 and 14 on frames. Ask, which has a full ten? Then check Tiny."
+ }
+}

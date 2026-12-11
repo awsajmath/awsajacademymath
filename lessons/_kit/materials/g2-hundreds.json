@@ -1,0 +1,191 @@
+{
+ "slug": "g2-hundreds",
+ "title": "Hundreds",
+ "grade": "G2",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "straws",
+  "pv_chart",
+  "coins_notes",
+  "clock"
+ ],
+ "materials": [
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "10 rods is the same as 1 flat: 100.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 9 rods. Add 1 more: 10 rods.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "Exit 1",
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 26. Take away 9: take 6, exchange a rod, take 3 more: 17.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 6",
+    "You Do (slide 20)",
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "straws",
+   "item": "Straws (with rubber bands for bundles of 10)",
+   "amount": "50 straws per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "real",
+   "print_instead": "base 10 rod cards",
+   "used_in": "lesson",
+   "example": "Use base 10 flats (or bags of 100 straws). Count them: 100, 200, 300.",
+   "sources": [
+    "Warm-up 1",
+    "Check 7",
+    "I Do (slide 7)",
+    "We Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "pv_chart",
+   "item": "Place value chart or mat",
+   "amount": "1 mat per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Base 10 flats and rods; a place value chart with a Hundreds column.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Use play coins. Count on: 25, 35, 40, 41.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Set a clock to 7:00. Move the long hand to 6.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g2-hundreds/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "No-pencil cards",
+   "file": "lessons/g2-hundreds/cards.pdf",
+   "amount": "1 set per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g2-hundreds/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "flat",
+   "name": "Hundred flat (base-10)"
+  },
+  {
+   "id": "rod",
+   "name": "Ten rods (base-10)"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  },
+  {
+   "id": "bundles",
+   "name": "Tens and ones bundles"
+  }
+ ],
+ "support_line": "Base 10 flats and rods; a place value chart with a Hundreds column.",
+ "problems_scanned": 37
+}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multi-step problems",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Multi_step_problems-exit-1",
+   "n": 1,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the answer.\" Point to the picture.",
+   "ccss": "5.NF.A.2",
+   "source_lesson": {
+    "title": "Multi-step problems",
+    "url": "lessons/g5-multi-step-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+   "answer_full": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 437 98\" width=\"437\" height=\"98\"><line x1=\"16.05\" y1=\"48.2\" x2=\"46.45\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"31.25\" y=\"39.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"31.25\" y=\"81.52000000000001\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"78.85\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><text x=\"115.74000000000001\" y=\"63.5\" font-family=\"Andika, sans-serif\" font-size=\"42\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"142.33\" y1=\"48.2\" x2=\"172.73\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"157.53\" y=\"39.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"157.53\" y=\"81.52000000000001\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"205.13\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">−</text><line x1=\"237.53000000000003\" y1=\"48.2\" x2=\"267.93\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"252.73000000000002\" y=\"39.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"252.73000000000002\" y=\"81.52000000000001\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"300.33000000000004\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"326.68\" y=\"19.300000000000004\" width=\"43.599999999999994\" height=\"57.8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"378.28\" y1=\"48.2\" x2=\"429.0799999999999\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"382.42999999999995\" y=\"7.5\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"382.42999999999995\" y=\"53.2\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "Add and subtract.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G5_Multi_step_problems-exit-2",
+   "n": 2,
+   "prompt": "How much more water than milk does Noor drink?",
+   "kind": "text",
+   "answer_line": "___ cup",
+   "read_aloud": "Say: \"How much more water than milk does Noor drink?\" Point to the picture.",
+   "ccss": "5.NF.A.2",
+   "source_lesson": {
+    "title": "Multi-step problems",
+    "url": "lessons/g5-multi-step-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
+   "answer_full": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 479.0 88.0\" width=\"479.0\" height=\"88.0\"><svg x=\"0\" y=\"0.0\" width=\"479\" height=\"88.0\" viewBox=\"0 0 479 88\"><text x=\"52.25\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">Milk:</text><line x1=\"111.25\" y1=\"43.0\" x2=\"139.25\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"125.25\" y=\"35.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"125.25\" y=\"72.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"247.75\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">cup. Water:</text><line x1=\"356.25\" y1=\"43.0\" x2=\"384.25\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"370.25\" y=\"35.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"370.25\" y=\"72.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"435.0\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">cup.</text></svg></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cup</p>",
+   "teacher": {
+    "introduce": "Find how much more water.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

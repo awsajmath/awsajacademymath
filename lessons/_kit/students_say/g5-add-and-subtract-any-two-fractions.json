@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-and-subtract-any-two-fractions",
+ "scripts": {
+  "a48ef3608f": "8 × 7 is / 8 groups of 7. / 7 is *5 and 2*. | 8 × 5 = 40. / 8 × 2 = 16. / 8 × 7 = [56].",
+  "724b102bec": "I *divide* top and bottom / by the same number, 4. / Same amount, bigger parts. | 8 twelfths = [2 thirds].",
+  "ebab24dcb3": "4,672 is between / 4,600 and 4,700. / It is past the *middle*, 4,650. | 4,672 rounds to [4,700].",
+  "765b511d12": "I *share* each place / into 4 equal groups. | 1,248 ÷ 4 = [312].",
+  "d0cb0c3e70": "A *common multiple* / is in both lists. / 4, 8, 12. 6, 12. | [12] is a common multiple / of 4 and 6.",
+  "3ac10dccbf": "3 × 4 = 12. / I multiply *top and bottom* by 4. | 1 third = [4] twelfths.",
+  "218e03e3bc": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 5 eighths + 2 eighths / = [7 eighths].",
+  "7cc29b0bfa": "12 is a *common multiple*. / 1 fourth = 3 twelfths. / 1 sixth = 2 twelfths. | Same size parts: / 3 twelfths + 2 twelfths / = [5 twelfths].",
+  "b107d25439": "12 is a *common multiple*. / 1 third = 4 twelfths. / 1 fourth = 3 twelfths. | Same size parts: / 4 twelfths + 3 twelfths / = [7 twelfths].",
+  "a32b988f5c": "12 is a *common multiple*. / 1 fourth = 3 twelfths. / 5 sixths = 10 twelfths. | 3 twelfths + 10 twelfths / = [13 twelfths] / = [1 and 1 twelfth].",
+  "3a29dbaf10": "20 is a *common multiple*. / 3 fourths = 15 twentieths. / 2 fifths = 8 twentieths. | Same size parts: / 15 twentieths − 8 twentieths / = [7 twentieths].",
+  "c00690d668": "15 is a *common multiple*. / 2 thirds = 10 fifteenths. / 1 fifth = 3 fifteenths. | Same size parts: / 10 fifteenths + 3 fifteenths / = [13 fifteenths].",
+  "a7edda2fe9": "12 is a *common multiple*. / 5 sixths = 10 twelfths. / 1 fourth = 3 twelfths. | Same size parts: / 10 twelfths − 3 twelfths / = [7 twelfths].",
+  "50846b6bf5": "Tiny added / the *denominators*. / Fourths and thirds are different sizes. | 3 twelfths + 4 twelfths / = [7 twelfths], not 2 sevenths. / I circle [No].",
+  "a5703ebafd": "Any *common multiple* works. / 12 is the smallest. | 13 twelfths = [1 1/12]. / 26 twenty-fourths = [1 1/12]. / I circle [Yes].",
+  "f321633933": "6 is a *common multiple*. / 1 half = 3 sixths. / 1 third = 2 sixths. | Same size parts: / 3 sixths + 2 sixths / = [5 sixths].",
+  "af3b1e55db": "12 is a *common multiple*. / 3 fourths = 9 twelfths. / 1 third = 4 twelfths. | Same size parts: / 9 twelfths − 4 twelfths / = [5 twelfths].",
+  "0572077fee": "12 is a *common multiple*. / 1 fourth = 3 twelfths. / 5 sixths = 10 twelfths. | 3 twelfths + 10 twelfths / = [13 twelfths] / = [1 and 1 twelfth].",
+  "cd219b2983": "20 is a *common multiple*. / 4 fifths = 16 twentieths. / 5 fourths = 25 twentieths. | 16 + 25 = [41]. / [41 twentieths] / = [2 and 1 twentieth].",
+  "b2c752e963": "20 is a *common multiple*. / 1 fifth = 4 twentieths. / 3 fourths = 15 twentieths. | Same size parts: / 4 twentieths + 15 twentieths / = [19 twentieths].",
+  "4a003b5a6a": "12 is a *common multiple*. / 2 thirds = 8 twelfths. / 3 fourths = 9 twelfths. | 8 twelfths + 9 twelfths / = [17 twelfths] / = [1 and 5 twelfths].",
+  "ebb43f582c": "10 is a *common multiple*. / 1 fifth = 2 tenths. / 1 half = 5 tenths. | 2 tenths + 5 tenths / = [7 tenths]. / I circle [7 tenths].",
+  "99edb60c33": "24 is a *common multiple*. / 7 eighths = 21 twenty-fourths. / 2 thirds = 16 twenty-fourths. | 21 − 16 = [5]. / The answer is / [5 twenty-fourths].",
+  "c6aa72424b": "In all means *add*. / 1 fifth = 4 twentieths. / 3 fourths = 15 twentieths. | 4 + 15 = 19. / Noor drinks [19 twentieths] / of a liter.",
+  "335c5bf360": "12 is a *common multiple*. / 5 sixths − 1 fourth / = 10 twelfths − 3 twelfths. | That is [7 twelfths]. / 7 twelfths + 4 twelfths / = [11 twelfths] full."
+ }
+}

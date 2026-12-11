@@ -1,0 +1,30 @@
+{
+ "slug": "g1-compare-amounts-of-money",
+ "scripts": {
+  "94d17b0977": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "d0cedafe0c": "I count the *value*. / I start with / the greatest coin. | 25, 35, [36]. / There is [36 dh].",
+  "a320c0e9f6": "Each count / is *1 more ten*. | 40, 50, 60, / [70], [80].",
+  "07d3a0cdf6": "50 is 5 tens. / I *take away* 2 tens. | 5 − 2 = 3. / So 50 − 20 = [30].",
+  "5a00bd9616": "I count the *value* / in 10s. | 10, 20, [30]. / There is [30 dh].",
+  "c1dbd2f90c": "I compare / the *tens* first. / 6 tens is greater. | [65] is greater / than 56.",
+  "12113c2916": "Riyals are *notes*. / Dirhams are coins. | The riyal note / is [QR 5].",
+  "8f4aa204ca": "I *compare* the value, / not the number of coins. | A is 25 dh. / B is 50 dh. / [B] is more than A.",
+  "9842d6fdfe": "I count each amount. / I compare the *value*, / not the number of coins. | A is [25 dh]. / B is [50 dh]. / [B] is greater.",
+  "0d566584a1": "I count each amount. / Then I *compare*. | A is [QR 6]. / B is QR 10. / QR 6 is [less than] QR 10.",
+  "eea743869a": "I compare / the *riyals* first. | QR 5 is greater / than QR 2. / So I write [>].",
+  "bb3854c721": "*Equal* means / the same amount. | A is [40 dh]. / B is [40 dh]. / A [is equal to] B.",
+  "f918340a7f": "The riyals are the same. / So I compare / the *dirhams*. | 9 dh is less / than 20 dh. / So I write [<].",
+  "bd0409380a": "A riyal is worth more / than a dirham. / Look at the *unit*. | QR 23 is more / than 23 dh. / [Ann] has more.",
+  "e222ce7a15": "I check each amount. / Is it *more than* 50 dh? | [60 dh] / and [QR 1] / are more than 50 dh.",
+  "dd30873698": "I count each amount. / Then I *compare*. | A is [20 dh]. / B is [10 dh]. / [A] is greater.",
+  "312bc74f7d": "I *compare* the value. | 5 is less than 10. / [A], QR 5, / is less.",
+  "f2b33db8ab": "The riyals are the same. / So I compare / the *dirhams*. | 20 dh is less / than 27 dh. / So I write [<].",
+  "672cfe1e6a": "I count each amount. / I *compare*. / Then I find the difference. | Ali has [60 dh]. / Sara has [55 dh]. / Ali has [5 dh] more.",
+  "d4c933fea3": "I compare / the *riyals* first. / If the same, the dirhams. | QR 4 is [less than] QR 7. / 30 dh is [greater than] 3 dh.",
+  "343e0f4290": "I compare / the *tens* first. | 3 tens is less / than 5 tens. / 35 dh is [less than] 53 dh.",
+  "5e98aa2960": "*Equal* means / the same amount. | 25 + 25 = [50]. / A [is equal to] B.",
+  "c8142db17f": "I compare / the *riyals* first. / If the same, the dirhams. | QR 5 is the most. / 20 dh is more than 2 dh. / I circle [d].",
+  "2c941300ab": "More coins / is not *more money*. | A is [20 dh]. / B is [35 dh]. / I circle [No].",
+  "c2f39e3e70": "A riyal is worth more / than a dirham. / Look at the *unit*. | QR 3 is more / than 30 dh. / [Ali] has more."
+ }
+}

@@ -1198,6 +1198,26 @@ def _fix_pictures():
 _fix_pictures()
 
 
+# ---------- word problems G1 and G3 (L3, Tim 11 Dec): the same rewrite as G2 ----------
+# Read, Circle, Draw, Write, Solve on every one-step story the routine can write (defs/_wordprob.auto; lessons that
+# set it by hand keep theirs), and the house words "groups of" (not "lots of") and "jump" (not "hop") in every text.
+# The multiply and divide by 10 and 100 lessons keep "hops": that is the name of their digit pictures (DESIGN_RULES 4).
+def _wordprob_g1_g3():
+    import re as _re
+    try:
+        import defs._wordprob as _WP
+    except Exception as _e:
+        import sys as _s; print(f'  word problems skipped: {type(_e).__name__}: {_e}', file=_s.stderr); return
+    for _L in LESSONS:
+        g = {'Grade 1': 'g1', 'Grade 3': 'g3'}.get(_L.get('grade'))
+        if not g:
+            continue
+        _WP.auto(_L, g)
+        keep = g == 'g3' and _re.search(r'(?i)\b(multiply|divide)\b.*\bby 10', _L.get('title', ''))
+        _WP.house(_L, hops=not keep)
+_wordprob_g1_g3()
+
+
 # ---------- spaced warm-ups (spaced.py, SPACED.md): rows from last week, last month, last term and a fluency fact.
 # The hand-made warm-up stays in L['warm_hand']. SPACED=1 turns it on (off by default until the samples are checked).
 SPACED = __import__('os').environ.get('SPACED', '0') == '1'   # OFF until checked: run with SPACED=1

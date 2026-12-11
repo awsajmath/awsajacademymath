@@ -1,0 +1,33 @@
+{
+ "slug": "k-1-less",
+ "scripts": {
+  "53f75fb0c7": "The last number / tells *how many*. | There are [5] apples.",
+  "245ee820e7": "A *square* has 4 sides, / all the same. | The square is / [in the middle].",
+  "24a4eef22d": "*1 more* is / the next number. | 1 more than 4 / is [5].",
+  "9f0a2a73ee": "A number word / says the number / in letters. | The word for 3 / is [three].",
+  "9d74ff828b": "I *count back* / 1 at a time. | 5, 4, [3], 2.",
+  "f1df79c149": "*1 more* is / the next number. | 1 more than 3 / is [4].",
+  "11f85bc09e": "*Before* is / 1 step back. | Before 5 / is [4].",
+  "c0fd1e5611": "*1 less* means / 1 is taken away. | 1 less than 7 / is [6]. / 6 comes before 7.",
+  "a8260d7290": "I take 1 cube away. / The tower is *1 less*. | 1 less than 7 / is [6].",
+  "8c3cbee3b0": "1 crossed out / is *1 less*. | [8] is 1 less / than 9.",
+  "541d813d6a": "*1 less* is / 1 step back. | 1 less than 3 / is [2].",
+  "b92f7723a4": "1 cube off / is *1 less*. | 1 less than 8 / is [7].",
+  "d9c39611b8": "*1 less* is / the number before. | 1 less than 5 / is [4].",
+  "aeb17fb8d7": "Each tower is / *1 less*. | 6, 5, 4, [3].",
+  "ad9144ab10": "*1 less* is / the number before. | 1 less than 8 / is [7].",
+  "ec17bec442": "*1 less* is / the number before. | 1 less than 6 / is [5], not 7. / Tiny is [false].",
+  "975e7a6a4d": "I lift 1 off. / It is *1 less*. | 1 less than 5 / is [4].",
+  "10a58e0c9c": "I lift 1 off. / It is *1 less*. | There are [5] left.",
+  "c7ee9d15ff": "I lift 1 off. / It is *1 less*. | 1 less than 9 / is [8].",
+  "b3867b4ab7": "I lift 1 off. / It is *1 less*. | 1 less than 3 / is [2].",
+  "a87e0782f9": "1 crossed out / is *1 less*. | 1 less than 4 / is [3].",
+  "3664cfe33d": "*1 less* is / 1 step back. | 1 less than 8 / is [7].",
+  "6fb8855877": "*1 less* is / the number before. | 1 less than 10 / is [9], not 11.",
+  "a5d9f463cd": "*1 less* is / the number before. | 1 less than 6 is [5]. / 1 less than 2 is [1].",
+  "b2b5b4d413": "1 take away 1 / leaves *none*. | 1 less than 1 / is [0]. / Tiny is [true].",
+  "2f817c1752": "*1 less* is / the number before. | 1 less than 9 / is [8].",
+  "c26d4515d8": "Each step is / *1 less*. | 10, 9, [8], 7, / [6], [5].",
+  "30540fc67d": "I say it / the *other way*. | [2] is 1 less / than 3."
+ }
+}

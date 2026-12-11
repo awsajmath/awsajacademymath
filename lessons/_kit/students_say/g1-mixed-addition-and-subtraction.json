@@ -1,0 +1,32 @@
+{
+ "slug": "g1-mixed-addition-and-subtraction",
+ "scripts": {
+  "9872fe9149": "8 needs 2 / to *make 10*. / 8 is 2 and 6. | 8 + 2 = 10. / 10 + 6 = [16]. / So 8 + 8 = [16].",
+  "76a4ec6a78": "Minute hand on 12 / means *o'clock*. | The hour hand is on 3. / It is [3] o'clock.",
+  "2baa76b5f9": "I count on / *1 more* each time. | 97, 98, / [99], [100].",
+  "4bb1bd629e": "*10 more*: / the tens digit / goes up 1. | 4 tens and 6 ones. / 1 more ten is 5 tens. / 10 more than 46 is [56].",
+  "490abaf991": "I read / the *symbol* first. | The symbol is −. / So I [subtract].",
+  "bc0347d945": "*Ones* with ones, / *tens* with tens. | Ones: 1 + 6 = 7. / Tens: 3 + 2 = 5. / 31 + 26 = [57].",
+  "43d5413d8e": "10 ones / make *1 ten*. | 1 ten / is [10] ones.",
+  "e2a326b520": "+ means *add*: jump on. / − means *subtract*: / jump back. | The symbol is −, / so I jump [back].",
+  "a8073a42fe": "*Add* makes it more: / jump on. / *Subtract* makes it less: jump back. | 58 + 5 = [63]. / 61 − 6 = [55].",
+  "29eef9c512": "2 − 6? No. / I *exchange* / 1 ten for 10 ones. | Ones: 12 − 6 = 6. / Tens: 6 − 4 = 2. / 72 − 46 = [26].",
+  "dc8a57a185": "I read / the *symbol*, / then I jump. | 37 + 6 = [43]. / 44 − 7 = [37].",
+  "170d5a7276": "Same numbers, / different *symbol*, / different answer. | 45 + 23 = [68]. / 45 − 23 = [22].",
+  "a4fdc72df9": "A *part* is missing, / so I subtract. | Whole 48, part 13. / 48 − 13 = [35].",
+  "29b4fe3634": "Omar has 23 / and *14 more*, / so I add. | 23 + 14 = [37]. / Omar scored [37] goals.",
+  "1ac6e34043": "+ means *jump on*. / − means *jump back*. | 37 + 2 = [39]. / 44 − 3 = [41].",
+  "50e7f0111b": "The whole is 56. / A *part* is missing, / so I subtract. | 56 [−] 23 = [33].",
+  "3c73c3ce9d": "Green is 34 / and *17 more*, / so I add. | 34 + 17 = [51]. / There are [51] green.",
+  "e4fb56a2c4": "I read / the *symbol* first. / Then I exchange. | 45 + 16 = [61]. / 45 − 16 = [29].",
+  "7f2a030659": "I read / the *symbol* first. / Ones first, then tens. | 36 + 21 = [57]. / 36 − 21 = [15].",
+  "59a4986547": "The *whole* / is missing, / so I add. | 6 + 5 = 11. I exchange. / 6 tens and 1 one. / 26 + 35 = [61].",
+  "ea284965fc": "A *part* is missing, / so I subtract. / I exchange 1 ten. | Ones: 12 − 6 = 6. / Tens: 7 − 3 = 4. / 82 − 36 = [46].",
+  "bd52ac10bc": "One step / at a time. / *Less* subtract, *more* add. | Noor: 35 − 16 = [19]. / Huda: 19 + 28 = [47].",
+  "cbe029ddd5": "68 is the *whole*. / A part is missing, / so I subtract. | 68 − 11 = [57]. / Fatima's number is [57].",
+  "2d1e6e4575": "*The rest* / is the missing part, / so I subtract. | 34 − 17 = [17]. / [17] are green.",
+  "25bbd4945b": "Omar has 23 / and *14 more*, / so I add. | 23 [+] 14 = [37]. / Omar scored [37] goals.",
+  "f7db4b5a24": "Green is 34 / and *17 more*, / so I add. | 34 [+] 17 = [51]. / There are [51] green.",
+  "45b67e0b30": "*The rest* / is the missing part, / so I subtract. | 34 [−] 17 = [17]. / [17] are green."
+ }
+}

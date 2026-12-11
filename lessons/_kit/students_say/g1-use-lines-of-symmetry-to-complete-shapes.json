@@ -1,0 +1,29 @@
+{
+ "slug": "g1-use-lines-of-symmetry-to-complete-shapes",
+ "scripts": {
+  "944f005b1c": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "0c7b0ff98d": "A *side* / is a straight edge. / I count each side once. | The hexagon / has [6] sides.",
+  "45cd258f51": "Take away *tens* / like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens / = [30].",
+  "ee68023d4a": "I *count in 2s*. / Add 2 each time. | 2, 4, 6, [8].",
+  "d35389f90f": "*Vertical* means / straight up and down. | The line is vertical. / I circle [Yes].",
+  "203773a5b0": "I *fold* on the line. / Both halves match. | The halves [match]. / I circle [Yes].",
+  "a42880f827": "I count the *squares* / from the line. | 1, 2, 3. / The dot is [3] squares / from the line.",
+  "3933e3b8f2": "Each vertex has a *partner* / the same distance / on the other side. | The vertex is 2 squares / from the line. / I count [2] on the other side.",
+  "e1a81f2fc1": "I count the squares. / The *same* on / the other side. | Each vertex is 2 squares / from the line. / I count [2] on the other side.",
+  "920a2b23c0": "I mark the *vertex* first. / Then I join. | The vertex is 2 squares / from the line. / I count [2] on the other side.",
+  "f75755cf6d": "Every vertex / has a *partner* / the same distance away. | I mark each vertex. / I join them. / It is a [T shape].",
+  "3bf85ea1fc": "A *reflection* / is the mirror picture. / Tiny made a copy. | The halves [do not match]. / I circle [No].",
+  "f0fdb554ad": "A *line of symmetry*: / both halves match / when I fold. | I circle [B], [C] and [E].",
+  "8507e54417": "The *line of symmetry* / goes down the middle. / Both halves match. | I draw a [vertical line] / down the middle.",
+  "13f80e8230": "I count the squares. / The *same* on / the other side. | Each vertex is 2 squares / from the line. / I count [2] on the other side.",
+  "4820e96ba5": "I count the squares. / The *same* on / the other side. | The vertex is 1 square / from the line. / I count [1] on the other side.",
+  "e9fdd3b27b": "The *line of symmetry* / goes down the middle. / Both halves match. | I draw a [vertical line] / down the middle.",
+  "68dca110ba": "Every vertex / has a *partner* / the same distance away. | The vertices are / [2] and [1] squares / from the line.",
+  "00a234b541": "I count the squares. / The *same* on / the other side. | The vertices are 2 squares / from the line. / I count [2] on the other side.",
+  "f40361de0d": "The *line of symmetry* / goes down the middle. / Both halves match. | I draw a [vertical line] / down the middle.",
+  "9fba349ed1": "I count the squares. / The *same* on / the other side. | The top is [1] square away. / The bottom is [2] squares away.",
+  "3af6be5113": "A *line of symmetry*: / both halves match / when I fold. | I circle [A], [C] and [E].",
+  "55a946148a": "I count to *every vertex*, / the inside corners too. | I mark each one / and join them. / It is an [I shape].",
+  "fba8c3c958": "A *reflection* keeps / the same distance / from the line. | 2 squares, then [2] squares. / It is [true]."
+ }
+}

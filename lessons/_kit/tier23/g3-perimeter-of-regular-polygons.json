@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-of-regular-polygons",
+ "lines": {
+  "76ebfe9315": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more 8s.",
+  "0a11c24c73": "Smaller: 1 row of 6 first, then 2 rows, then 3 rows.",
+  "be562f72c7": "Give the fact: 3 × 9 = 27 is written. Student says 27 ÷ 3.",
+  "8b1a1de4e3": "Prerequisite first: round 46 to the nearest 10. Then 846.",
+  "4998660604": "Pattern first: count in 5s to 30 on fingers. Then say 5 × 6 = 30.",
+  "86711abca9": "Smaller: count a triangle's sides first (3). Then the hexagon.",
+  "a628420d21": "Give the first step: 5 + 2 = 7 is written. Student doubles 7.",
+  "5dc2fff0c1": "Smaller: a square with 2 cm sides first: 4 × 2 = 8. Then 5 × 6.",
+  "1005c22e2d": "Prerequisite first: point to the 3 marks and say equal. Then add 5 three times.",
+  "3a27165e82": "Give the first step: 4 + 4 + 4 + 4 + 4 = 20 is written. Student writes it as 5 × 4.",
+  "8a61540fcf": "Fewer: count the sides only first (6). Then 6 × 4 with the teacher.",
+  "f2fcf35d3f": "Give the fact: 8 sides is written. Student does 8 × 3.",
+  "cfd57887bf": "Fewer: look at A and B only. Ask, are the sides equal? Are the angles equal?",
+  "bc9a975d86": "Give the fact: 6 × 4 = 24 is written. Student says 24 ÷ 6.",
+  "c821a19834": "Choice of 2: a square and this rhombus. Ask, which has equal angles?",
+  "46c334f72a": "Smaller: 3 sides of 2 cm first (2 + 2 + 2). Then 3 sides of 7 cm.",
+  "8a8c04bb47": "Partly done: an octagon with 5 on each side is drawn. Student does 8 × 5.",
+  "59267cec03": "Fewer: do the square only first: 24 ÷ 4. Then the triangle.",
+  "0638221646": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6244ed58de": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "17ee05f268": "Smaller: a square with 2 cm sides first (4 × 2). Then 4 × 9.",
+  "237f665f26": "Pattern first: count in 8s 5 times: 8, 16, 24, 32, 40.",
+  "8fa4b54592": "Choice of 2: show only b) 25 cm and c) 30 cm. Student does 6 × 5, then chooses.",
+  "bc0866b1e0": "Give the fact: 5 × 7 = 35 is written. Student says 35 ÷ 5.",
+  "19bdfacb38": "Give the first step: octagon 8 × 2 = 16 cm is written. Student finds the square, then compares."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-a-triangle",
+ "lines": {
+  "2f03ea453c": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "e510e0cf38": "Choice of 2: show only 35° and 120°. Hold a paper square corner on each.",
+  "57c215b376": "Smaller: a 3 cm by 2 cm rectangle first (6 squares). Then 7 by 4.",
+  "b5a7ce2899": "Say it first: 5 apples + 2 apples = 7 apples. Then 5 ninths + 2 ninths.",
+  "aa94a75982": "Give the first step: 92 + 40 = 132 is written. Student adds 7.",
+  "b0895811fd": "Give the first step: 139 + 1 = 140 is written. Student counts on to 180.",
+  "788036f74a": "Prerequisite first: a straight line is 180°. Then 180 − 125.",
+  "e307a54ede": "Act it out: tear the 3 corners of a paper triangle and line them up. Ask, what do they make?",
+  "cd898e15bd": "Give the first step: 70 + 50 = 120 is written. Student adds 60.",
+  "21f491bc8b": "Give the first step: 92 + 47 = 139 is written. Student finds 180 − 139.",
+  "470d6dde1a": "Prerequisite first: the square corner is 90°. Then 90 + 32 = 122, then 180 − 122.",
+  "c2f0b51df6": "Give the first step: 65 + 45 = 110 is written. Student finds 180 − 110.",
+  "023708ce9a": "Give the first step: 90 + 28 = 118 is written. Student finds 180 − 118.",
+  "94fa0ebfef": "Give the first step: 100° + 100° = 200° is written. Student compares 200 with 180.",
+  "7f6fca7296": "Fewer: add sets a) and b) only. Ask, which makes 180?",
+  "abe02f5645": "Give the first step: 50 + 60 = 110 is written. Student finds 180 − 110.",
+  "fb779c114d": "Give the first step: 40 + 100 = 140 is written. Student finds 180 − 140.",
+  "b26b969389": "Give the first step: 35 + 75 = 110 is written. Student finds 180 − 110.",
+  "c34dce5ce6": "Give the first step: 180 − 90 = 90 is written. Student shares 90 into 2 equal angles.",
+  "51cf091fd1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bbea11e4f3": "Give the first step: 90 + 45 = 135 is written. Student finds 180 − 135.",
+  "7cfc82ecc7": "Fewer: add 2 sets only, 50, 60, 70 and 90, 80, 20. Then the rest.",
+  "d53e49c125": "Give the first step: 45 + 60 = 105 is written. Student finds x, then checks Tiny.",
+  "e6b6be9fed": "Give the first step: x + y = 120 is written. Student shares 120 into 3 equal parts.",
+  "0fa65c508c": "Give the first step: 90 + 37 = 127 is written. Student finds 180 − 127."
+ }
+}

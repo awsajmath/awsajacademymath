@@ -1,0 +1,28 @@
+{
+ "slug": "k-make-equal-groups-grouping",
+ "scripts": {
+  "f3e2e49e85": "The top row is *5*. / I count on: 6, 7, 8, 9. | There are [9] counters.",
+  "71bf416316": "A circle is *round*. / It has no corners. | The circle is / [on the right].",
+  "4bb3e76dd5": "11 comes *first* / when we count. | [11] is less / than 14.",
+  "30549b55d4": "After 89 / I make a *new ten*. | After 89 comes [90].",
+  "4cf246a57b": "Count in 2s: / each step is *2 more*. | 2, 4, 6, [8].",
+  "9fe867d32e": "*Equal groups* / have the same number. | There are [3] / in each group.",
+  "e6cb496397": "I touch each star *once*. | There are [8] stars.",
+  "9d0ea6db16": "*Grouping* means / putting things / into equal groups. | 8 balls in groups of 2. / 2, 4, 6, 8. / There are [4] groups.",
+  "7d085112eb": "I keep the groups / the *same size*: 2. | 2, 4, 6, 8. / There are [4] groups of 2. / [8] in all.",
+  "292202bd4f": "3 and 3 make 6. / Each group has *3*. | There are [2] groups of 3.",
+  "0643abdc65": "4 and 4 make 8. / Each group has *4*. | There are [2] groups of 4.",
+  "283d548121": "Each ring has *2*. / I count the rings. | There are [6] groups of 2. / It is [true].",
+  "30dec14032": "Each group has *5*. / 5, 10, 15, 20. | There are [4] groups of 5.",
+  "00446b0f2c": "Each group has *2*. / 2, 4, 6. | There are [3] groups of 2.",
+  "50ae57c027": "I count the *rings*. | There are [3] groups of 3.",
+  "9bac631cf6": "*Equal groups* / have the same number. | 3, 2, 3: / not the same. / I circle [No].",
+  "960bdbce7a": "Each group has *5*. / 5, 10, 15. | There are [3] groups of 5.",
+  "ca684ae202": "Each group has *5*. / 5 and 5 make 10. | There are [2] groups of 5.",
+  "b49da8d756": "Each group has *3*. / 3, 6, 9, 12. | There are [4] groups of 3.",
+  "c4105abbec": "Each group has *2*. / 2, 4, 6, 8, 10. | There are [5] groups. / I circle [b].",
+  "1ad7cd3a78": "Each group has *10*. / Each row is 10. | There are [2] groups of 10.",
+  "44109f82f9": "Each group has *2*. / 2, 4, 6, 8. | There are [4] groups of 2. / It is [true].",
+  "8b13ba27d2": "Each group has *10*. / 10, 20, 30. | There are [3] groups of 10."
+ }
+}

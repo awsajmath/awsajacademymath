@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "The whole minus one part gives the other part.",
+   "say": "The whole take away one part gives the other part.",
    "ask": "What is 9/10 − 2/5?",
    "look_for": {
     "right": "9/10 − 4/10 = 5/10 = 1/2",

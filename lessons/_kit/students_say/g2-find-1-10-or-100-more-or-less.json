@@ -1,0 +1,31 @@
+{
+ "slug": "g2-find-1-10-or-100-more-or-less",
+ "scripts": {
+  "a48eeb4841": "8 needs 2 / to *make 10*. / 6 is 2 and 4. | 8 + 2 = 10. / 10 + 4 = [14]. / So 6 + 8 = [14].",
+  "4424236236": "The long hand / on 12 is *o'clock*. | The short hand / is on 9. / It is [9 o'clock].",
+  "932655e5aa": "25 and 25 / *make 50*. | 25 + 25 = 50. / 50 + 10 = [60]. / There are [60] dirhams.",
+  "b19bbae621": "I take away *tens*. / The 3 ones stay. | 8 tens − 5 tens / = 3 tens. / So 83 − 50 = [33].",
+  "950402ea56": "10 ones make 1 ten. / I *exchange*. | 1 more than 49 / is [50].",
+  "818f2206a7": "10 less: / the *tens* digit changes. | 7 tens − 1 ten / = [6] tens. / 10 less than 70 is [60].",
+  "12ee687974": "The digit's *place* / gives its value. | 2 hundreds, 4 tens, / 1 one is [241].",
+  "2ee5e8ab43": "10 more: / the *tens* digit changes. | 10 more than 132 / is [142]. / The [tens] digit changes.",
+  "ad2871435d": "The amount picks / the *column*. | 10 more than 132 / is [142]. / 100 more is [232].",
+  "915687044b": "*Less* means take away. | 1 less than 354 / is [353]. / 10 less is [344].",
+  "ec523efa8f": "10 ones make 1 ten. / I *exchange*. | 1 more than 239 / is [240].",
+  "449d085cfb": "10 more: / the *tens* digit changes. | 4 tens become [5] tens. / 10 more than 245 / is [255].",
+  "a3db4cd4a2": "10 more: / the *tens* digit changes. | 10 more than 461 / is [471].",
+  "eafb75e53c": "100 less: / the *hundreds* digit changes. | 100 less than 586 / is [486].",
+  "98307eca72": "There are 0 tens. / I *exchange* 1 hundred / for 10 tens. | 10 less than 208 / is [198].",
+  "335d3066d7": "0 ones, 0 tens. / I *count back* 1. | 1 less than 400 / is [399].",
+  "74a43c8f18": "1 more: / the *ones* digit changes. | 1 more than 325 / is [326].",
+  "a41c7e3fce": "10 less: / the *tens* digit changes. | 10 less than 547 / is [537].",
+  "1bf90e047c": "There are 0 tens. / I *exchange* 1 hundred. | 10 less than 109 / is [99].",
+  "677f9873b3": "1 less: / the *ones* digit changes. | [698] is 1 less / than 699. / The [ones] digit changes.",
+  "0878c8b8db": "100 more: / the *hundreds* digit changes. | 100 more than 362 / is [462].",
+  "deeb1d3059": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | 1 more than 299 / is [300].",
+  "f4c570ca48": "There are 0 tens. / I *exchange* 1 hundred / for 10 tens. | 10 less than 504 / is [494].",
+  "440eb89ae7": "100 more: / the *hundreds* digit changes. | 100 more than 718 / is [818]. / I circle [hundreds].",
+  "821f3a3959": "I work *backwards*. / 10 less undoes 10 more. | 10 less than 297 / is [287]. / 10 more than [287] is 297.",
+  "16fe7b717d": "10 ones make 1 ten. / I *exchange*. | 1 more than 459 / is [460], not 4510. / I circle [No]."
+ }
+}

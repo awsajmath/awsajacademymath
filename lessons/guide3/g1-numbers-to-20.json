@@ -23,7 +23,7 @@
   {"n": 21, "say": "There is more than 1 answer.", "ask": "Is 41 the same as 14?", "look_for": {"right": "1 ten and 4 ones, fourteen, 10 + 4", "mistake": "Circles 41 too: swaps the tens and the ones."}},
   {"n": 22, "say": "A full ten frame is 10.", "ask": "What is 10 + 2?", "look_for": {"right": "12", "mistake": "Writes 3, counting the frame as 1."}},
   {"n": 23, "say": "A rod is worth 10.", "ask": "What is 10 + 10?", "look_for": {"right": "False. Each rod is 1 ten. 2 tens is 20.", "mistake": "Agrees with Tiny that it is 2."}},
-  {"n": 24, "say": "Add, then add again.", "ask": "What is 15 + 3?", "look_for": {"right": "18 dirhams (10 + 5 = 15; 15 + 3 = 18)", "mistake": "Writes 15, forgetting the last 3 dirhams."}},
+  {"n": 24, "say": "Add, then add again.", "ask": "What is 15 + 3?", "look_for": {"right": "18 riyals (10 + 5 = 15; 15 + 3 = 18)", "mistake": "Writes 15, forgetting the last 3 riyals."}},
   {"n": 25, "say": "Write the ten first.", "ask": "What is fifteen in numerals?", "look_for": {"right": "15; 18", "mistake": "Writes 51 for fifteen."}},
   {"n": 26, "say": "Add the ones first, then write the tens.", "ask": "What is 1 ten and 4 ones?", "look_for": {"right": "14 (1 ten and 4 ones)", "mistake": "Writes 5, adding the 1 as a one."}},
   {"n": 27, "say": "Count the bundle of 10, then count on the other straws.", "ask": "Is ten seven a number name?", "look_for": {"right": "False. 1 ten and 7 ones is seventeen: 17.", "mistake": "Agrees with Tiny that it is ten seven."}},

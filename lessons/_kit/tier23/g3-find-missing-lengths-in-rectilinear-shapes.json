@@ -1,0 +1,30 @@
+{
+ "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+ "lines": {
+  "227886dfff": "Prerequisite first: 3 × 4 = 12. Then double it: 12 + 12 for 6 × 4.",
+  "c8fe4b4cd6": "Smaller: read 3:45 first, counting in 5s. Then count on 2 more for 3:47.",
+  "244def64ce": "Give the first step: 532 is shown as 5 hundreds, 2 tens, 12 ones. Student subtracts each column.",
+  "61014eecfd": "Smaller: half of 10 first (5 + 5 = 10). Then half of 20.",
+  "c150d46830": "Smaller: 8 − 6 first (count on 7, 8). Then 11 − 6.",
+  "fff74ed3ea": "Give the fact: 3 and 6 make 9. Student says the other part.",
+  "2be1c64eed": "Point: student points to the side opposite the bottom, then says its length.",
+  "8e6a5d2fb4": "Prerequisite first: show only the sides going across. Student points to the 2 parts, then the whole. Then up and down.",
+  "4b6b7467c7": "Give the first step: point to the 4 and the 3. Say, these parts make the left side. Student adds.",
+  "4ff7be4a5e": "Prerequisite first: a bar model, whole 8, part 4. Then find the side on the shape.",
+  "afc5665cdc": "Smaller: whole 10, part 7 first. Then whole 12, part 7.",
+  "cf8bd58a0f": "Give the first step: the whole 10 and the part 6 are labeled. Student subtracts.",
+  "ec147e3ad1": "Prerequisite first: 5 + 4 = 9 alone. Then point to the 2 parts and the whole side.",
+  "88af638287": "Fewer: do side a only (12 − 5). Then side b as a new problem.",
+  "b3ce110efe": "Choice of 2: show only b) 10 − 2 and one adding choice. Ask, is the top a part or the whole?",
+  "34521cb761": "Give the first step: point to the 3 and the 5. Say, these parts make the side. Student adds.",
+  "069ec0d0a5": "Prerequisite first: a bar model, whole 9, part 5. Then find the side on the shape.",
+  "7e157dd722": "Smaller: a rectangle with a 5 m top first. Ask the bottom. Then the 15 m top.",
+  "c0c7baeacb": "Prerequisite first: 6 + 7 = 13 (6 + 4 = 10, 10 + 3). Then point to the 2 parts across.",
+  "84f0f80578": "Fewer: do side a only (15 − 9). Then side b as a new problem.",
+  "b4545fb7a6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1853610161": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "eaafc0ca67": "Smaller: whole 6, part 4 first. Then whole 11, part 4.",
+  "d5cb44d12d": "Choice of 2: show only b) 14 − 6 and 14 + 6. Ask, is the step a part or the whole?",
+  "da7232f988": "Prerequisite first: a bar model, whole 13, part 9. Ask, can a part be 22?"
+ }
+}

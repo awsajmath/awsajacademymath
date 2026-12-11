@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-the-difference",
+ "scripts": {
+  "1e54da64bb": "9 × 6 is 1 six / *less than* 10 × 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "92b8a56c60": "Same *denominator*: / same size parts. / More parts is greater. | [5 eighths] is greater / than 3 eighths.",
+  "020730b7b7": "486 is between 480 and 490. / It is *past halfway*, 485. | 486 rounds to [490].",
+  "981604437c": "A square has / *4 equal sides*. | 4 × 7 = [28]. / The perimeter is [28] cm.",
+  "ed346f8525": "I *count back* from 0. / −1, −2, −3. | The missing number / is [−3].",
+  "0306452ff3": "I count *jumps*, / not numbers. | 2 to 6 is [4] jumps.",
+  "c5550072f1": "*Add* makes it more. / I count on from 3. | 3 + 4 = [7].",
+  "52f68d769d": "The *difference* is / how far apart 2 numbers are. | −2 to 0 is [2]. / 0 to 3 is [3]. / The difference is [5].",
+  "acc6aa4721": "I count the *jumps*. / −1, 0, 1, 2, 3. | The difference is [5].",
+  "79025e61b7": "I *jump to 0*, / then from 0. | 8 + 9 = [17]. / The difference is [17].",
+  "78bd485062": "I *jump to 0*, / then from 0. | 7 + 8 = [15]. / London is [15] °C warmer.",
+  "f4cb46c158": "I count the *jumps* / from −1 to 2. | 0, 1, 2. / The difference is [3].",
+  "c7072cd9be": "I *jump to 0*, / then from 0. | 5 + 7 = [12]. / The difference is [12].",
+  "22a3292006": "I count *jumps*, / not numbers. | −3 to 1 is [4] jumps. / It is [false].",
+  "13c07775ac": "Both are *below 0*. / A difference is never negative. | −11 to −7: / [4] jumps. / I circle [a) 4].",
+  "3afb03311a": "I count the *jumps* / from −3 to 2. | 3 + 2 = [5]. / The difference is [5].",
+  "10a1c7e40d": "I *jump to 0*, / then from 0. | 4 + 8 = [12]. / The difference is [12].",
+  "b18975511d": "I *jump to 0*, / then from 0. | 32 + 65 = [97]. / The difference is [97].",
+  "7a08df5ce5": "I *jump to 0*, / then from 0. | 4 + 5 = [9]. / The difference is [9].",
+  "411e63c1f0": "I *jump to 0*, / then from 0. | 2 + 5 = [7]. / The difference is [7].",
+  "6501b1b671": "3 and −3 are / *both 3 from 0*. | 3 + 3 = [6]. / The difference is [6].",
+  "9ca6fe432d": "I *jump to 0*, / then from 0. | 3 + 18 = [21]. / It is [21] floors up.",
+  "6962675387": "I *jump to 0* / for each pair. | 4 + 6 = [10]. / I circle [a) −4 and 6].",
+  "c48990efd4": "Counting back in 1s is slow. / I *jump to 0*, / then from 0. | 54 + 47 = [101]. / The difference is [101].",
+  "c7347193a9": "Both are *below 0*. / I count the jumps. | −11 to −7: / [4] jumps."
+ }
+}

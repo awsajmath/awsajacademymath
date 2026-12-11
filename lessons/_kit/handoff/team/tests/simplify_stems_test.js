@@ -8,8 +8,8 @@ const argv = process.argv.slice(2), si = argv.indexOf('--shots'), SHOTS = si >= 
 const PORT = +(argv[0] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-// [slug, slide (1-based), its ELL frame or '' ]
-const CASES = [['pk-compare-mass', 9, 'is lighter than the'], ['g3-add-and-subtract-1s-10s-100s-and-1000s', 11, 'The tens digit goes up by'],
+// [slug, slide (1-based), text from its Class echo script (blanks hidden) or '' ]
+const CASES = [['pk-compare-mass', 9, 'is lighter.'], ['g3-add-and-subtract-1s-10s-100s-and-1000s', 11, 'I exchange.'],
   ['g1-add-across-a-10', 0, null], ['g5-multiply-fractions-by-fractions', 0, null], ['k-part-whole-model', 0, null]];
 const GEO = `() => {
   const st = document.querySelector('#stage').getBoundingClientRect(), k = st.width / 1600;
@@ -49,14 +49,16 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       if (g.grid) { ok(!g.layer, `${tag} s${s}: no stems on a grid slide`); continue; }
       if (!g.area) continue;
       checked++;
-      ok(g.layer && g.ican && g.say, `${tag} s${s}: I can and Say it shown`);
+      // Students say (Tim, 11 Dec): the strip shows only when the problem has an ELL sentence; no general stem. Its room is
+      // kept only while it shows (Ana, 11 Dec): a slide whose sentence waits for the answer keeps its full height until then
+      ok(g.layer && g.ican && (g.say || !n), `${tag} s${s}: I can and Students say shown`);
       ok(g.icanT === g.titleIcan && g.icanT.length > 3, `${tag} s${s}: the lesson's objective as I can (${g.icanT})`);
-      ok(/I know\s*because\s*\./.test(g.sayT.replace(/\s+/g, ' ')), `${tag} s${s}: general stem (${g.sayT})`);
+      ok(!/I know\s*because\s*\./.test(g.sayT.replace(/\s+/g, " ")), `${tag} s${s}: no general stem (${g.sayT})`);
       ok(!g.bar || g.ican.y >= g.bar.y + g.bar.h - 1, `${tag} s${s}: I can under the title bar`);
-      ok(g.say.y + g.say.h <= 900 && g.ican.y >= 0, `${tag} s${s}: inside the slide`);
-      ok(g.area.y >= g.ican.y + g.ican.h - 1 && g.area.y + g.area.h <= g.say.y + 1, `${tag} s${s}: the fill area leaves their room ${JSON.stringify([g.area, g.ican, g.say])}`);
+      ok((!g.say || g.say.y + g.say.h <= 900) && g.ican.y >= 0, `${tag} s${s}: inside the slide`);
+      ok(g.area.y >= g.ican.y + g.ican.h - 1 && g.area.y + g.area.h <= (g.say ? g.say.y : 900 - 14) + 1, `${tag} s${s}: the fill area leaves their room ${JSON.stringify([g.area, g.ican, g.say])}`);
       if (g.ink) {
-        ok(!meets(g.ink, g.say) && !meets(g.ink, g.ican), `${tag} s${s}: the problem does not touch the stems`);
+        ok(!(g.say && meets(g.ink, g.say)) && !meets(g.ink, g.ican), `${tag} s${s}: the problem does not touch the stems`);
         const cx = g.ink.x + g.ink.w / 2, ax = g.area.x + g.area.w / 2;
         ok(g.list || Math.abs(cx - ax) < g.area.w * 0.12, `${tag} s${s}: the problem is centered (${Math.round(cx)} vs ${Math.round(ax)})`);
         ok(g.ink.w >= g.area.w * 0.5 || g.ink.h >= g.area.h * 0.5, `${tag} s${s}: the problem fills the area (${Math.round(g.ink.w)}x${Math.round(g.ink.h)} of ${Math.round(g.area.w)}x${Math.round(g.area.h)})`);
@@ -99,15 +101,15 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       await p.click('#sbar [data-sb=ican]'); await p.waitForTimeout(400);
       ok((await st()).ican, `${tag}: the pinned I can button works`);
       await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape');
-      // Say it starts ON with the ELL group in My class, OFF without, until the teacher sets it
-      for (const [groups, want] of [[['ell', 'tier23'], true], [['tier23'], false], [[], false]]) {
+      // Class echo (Tim, 11 Dec) starts ON for every class, whatever the groups, until the teacher sets it
+      for (const [groups, want] of [[['ell', 'tier23'], true], [['tier23'], true], [[], true]]) {
         await p.evaluate(g => localStorage.setItem('awsaj_class', JSON.stringify({ grade: 'G3', groups: g })), groups);
         await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&stems=auto&g=${groups.join('-') || 'none'}#slide=${n}`); await p.waitForTimeout(2600);   // a new URL each time: a full load
         const s3 = await st(); ok(s3.ican && s3.say === want, `${tag}: groups ${groups.join(',') || 'none'} -> I can on, Say it ${want ? 'on' : 'off'} ${JSON.stringify(s3)}`);
       }
-      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sayit]'); await p.waitForTimeout(400);       // the teacher sets it: no ELL, but on
+      await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sayit]'); await p.waitForTimeout(400);       // the teacher sets it: off
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&again=1#slide=${n}`); await p.waitForTimeout(2600);
-      ok((await st()).say, `${tag}: the teacher's choice wins after that`);
+      ok(!(await st()).say, `${tag}: the teacher's choice (off) wins after that`);
       await p.evaluate(() => localStorage.removeItem('awsaj_class'));
       // the pen still draws through the layer
       await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple&stems=1#slide=${n}`); await p.waitForTimeout(2600);

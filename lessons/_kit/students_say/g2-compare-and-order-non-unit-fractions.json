@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-and-order-non-unit-fractions",
+ "scripts": {
+  "60b6d0514d": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
+  "37605d6f70": "I start with / the *greatest* coin. | 25, 50, 60, 61. / There are [61] dirhams.",
+  "f461b1e3fb": "The digit's *place* / gives its value. | The 4 is in the tens. / It is worth [40].",
+  "e499664f27": "I take away 17 / in *parts*: 10, 2, 5. | 52 − 10 = 42. / 42 − 2 = 40. / 40 − 5 = [35].",
+  "04fd594edf": "The *denominator* is / all the equal parts. | 3 of 7 parts / are shaded. / The fraction is [3 sevenths].",
+  "d36bff65b7": "The *numerator* is / the top number. / It counts the parts we have. | In 5 eighths, / the numerator is [5].",
+  "24b480a719": "More equal parts / means *smaller parts*. | 1 fourth is [greater] / than 1 sixth.",
+  "8e00032f7a": "More equal parts / means *smaller parts*. | 1 fourth is [greater] / than 1 sixth.",
+  "c99bdef21d": "Same denominator: / *more parts* is greater. | 4 sevenths is [greater] / than 2 sevenths.",
+  "7cefa4b655": "Same-size parts: / *more parts* is greater. | 4 sevenths is [greater] / than 2 sevenths.",
+  "c0490c492b": "Same numerator. / More equal parts / means *smaller parts*. | 3 eighths is [less] / than 3 fifths.",
+  "f4ce57862e": "Same-size parts: / *more parts* is greater. | 5 ninths is [less] / than 7 ninths.",
+  "f0576c5093": "Same numerator. / Thirds are *bigger parts* / than fifths. | 2 thirds is [greater] / than 2 fifths.",
+  "2576ee9d21": "The denominator names / the *size of the parts*. / Eighths are smaller parts. | 5 eighths is [less] / than 5 sixths. / Dexter's idea is [false].",
+  "96057afdab": "Same-size parts: / *more parts* is greater. | [1 tenth], [3 tenths], / [7 tenths], [9 tenths].",
+  "13485f6801": "Same-size parts: / *more parts* is greater. | 4 sixths is [greater] / than 1 sixth.",
+  "e7859a13a4": "Same-size parts: / *more parts* is greater. | 2 fifths is [less] / than 4 fifths.",
+  "61083e5e19": "Same-size parts: / *more parts* is greater. / Same fraction is *equal*. | 5 sevenths [>] 2 sevenths. / 3 eighths [=] 3 eighths.",
+  "76d583f73b": "Same numerator. / Fourths are *bigger parts* / than eighths. | 3 fourths is [greater] / than 3 eighths.",
+  "f3523b88ea": "Same numerator. / More equal parts / means *smaller parts*. | 2 ninths [<] 2 fifths. / 4 sevenths [>] 4 twelfths.",
+  "b1a1499f97": "Same numerator. / More equal parts / means *smaller parts*. | [2 ninths], [2 sevenths], / [2 fifths], [2 thirds].",
+  "dfd3d523a2": "Same-size parts: / *more parts* is greater. / Same fraction is *equal*. | 6 eighths [>] 3 eighths. / 4 ninths [=] 4 ninths.",
+  "4a216a0344": "All eighths. / *More parts* is greater. | [5 eighths] and [7 eighths] / are greater than 3 eighths.",
+  "b791ad2b52": "Same numerator. / Sixths are *bigger parts* / than ninths. | [5 sixths] is greater / than 5 ninths.",
+  "e855ddce9a": "Same numerator. / Fifths are *bigger parts* / than sevenths. | [3 fifths] is greater / than 3 sevenths."
+ }
+}

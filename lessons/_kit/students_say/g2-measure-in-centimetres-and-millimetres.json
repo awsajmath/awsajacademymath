@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-in-centimetres-and-millimetres",
+ "scripts": {
+  "c61b84577c": "46 needs 4 / to *make 50*. / 7 is 4 and 3. | 46 + 4 = 50. / 50 + 3 = [53]. / 46 + 7 = [53].",
+  "84de7522f4": "I count the *greatest* coins first. / Then I count on. | 25, 35, 40, 41, [42]. / There are [42] dirhams.",
+  "03ce48c189": "4 *groups* of 3. / Multiply is equal groups. | 3, 6, 9, 12. / 4 × 3 = [12].",
+  "88d727333f": "1 hour is 60 minutes. / *Half* of 60 is 30. | Half an hour / is [30] minutes.",
+  "4071459007": "I *start at 0*. / I read the end. | The pencil is / [4] cm long.",
+  "0ef5ab67e7": "10 small spaces / fill *1 cm*. | 1 cm = [10] mm.",
+  "1cef5d2574": "Both say 5. / cm is the *longer unit*. / 1 cm is 10 mm. | [5 cm] is longer / than 5 mm.",
+  "aa4bd547e5": "1 cm is *10 mm*. / Whole cm first, / then the *extra mm*. | I say the [cm] first, / then the [mm].",
+  "7de4f6c3cc": "It ends on a cm mark. / *Exactly* 5 cm, / no extra mm. | The eraser is / exactly [5] cm long.",
+  "ba497c27d8": "Whole *cm* first, / then the extra *mm*. / I count on from 5 mm. | 5, 6, 7, 8. / The crayon is / [2] cm and [8] mm long.",
+  "2ff0dd2f0a": "The ruler shows *mm*. / 10 mm is 1 cm. | 95 mm is / [9] cm and [5] mm, / not 95 cm.",
+  "e9fda0a2c4": "Whole *cm* first, / then the extra *mm*. / 5 mm is halfway. | The pencil is / [4] cm and [5] mm long.",
+  "6689404de1": "Whole *cm* first, / then the extra *mm*. / I count on from 5 mm. | 5, 6, 7. / The ribbon is / [3] cm and [7] mm long.",
+  "4fa7c321f7": "I *start at 0*. / I count 5 cm, / then 6 small spaces. | My line is / [5] cm and [6] mm long.",
+  "ac8bcb5c9b": "1 cm is *10 mm*. / 4 cm is 40 mm. | 40 + 5 = [45]. / 4 cm and 5 mm / is [45 mm].",
+  "1078e3b10d": "Whole *cm* first, / then the extra *mm*. | The pencil is / [8] cm and [5] mm long.",
+  "817d9a7341": "Each one *starts at 0*. / Whole cm first, / then the extra mm. | A is [6] cm and [4] mm. / B is [2] cm and [3] mm.",
+  "3a87dfefb0": "It *starts at 6 mm*, / not 0. / I count from the start. | 64 − 6 = [58] mm. / It is [5] cm and [8] mm. / Tiny is [not right].",
+  "d95f07ad61": "Whole *cm* first, / then the extra *mm*. | The straw is / [3] cm and [5] mm long.",
+  "c60928a415": "Whole *cm* first, / then the extra *mm*. / I count on from 5 mm. | 6, 7, 8, 9. / The crayon is / [4] cm and [9] mm long.",
+  "3cac98860c": "Whole *cm* first, / then the extra *mm*. | 1, 2. / The marker is / [3] cm and [2] mm long.",
+  "c848f489f5": "I *start at 0*. / I count 5 cm, / then 7 small spaces. | My line is / [5] cm and [7] mm long.",
+  "ac3a423a36": "The ruler shows *mm*. / 10 mm is 1 cm. / 60 mm is 6 cm. | 63 mm is / [6] cm and [3] mm.",
+  "5983df7193": "*Shorter* means take away. / 5 cm and 4 mm / is 54 mm. | 54 − 5 = [49] mm. / Omar's line is / [4] cm and [9] mm.",
+  "4832c7a52d": "1 cm is *10 mm*. / 8 cm is 80 mm. | 80 + 5 = [85]. / It is the same. / I circle [yes]."
+ }
+}

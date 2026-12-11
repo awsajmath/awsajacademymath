@@ -1,0 +1,28 @@
+{
+ "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+ "scripts": {
+  "8b3ca7bd7a": "9 × 7 is 10 × 7 / *take away* one 7. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "0c2205ba75": "The digit's place / gives its *value*. / The 6 is in the ten thousands. | The 6 is worth [60,000].",
+  "03f6a06a5f": "*Perimeter* is the distance / all the way around. | 12 + 5 = 17. / 17 + 17 = [34]. / The perimeter is [34] cm.",
+  "a2d3c4d089": "Ones under ones. / I *exchange* 10 ones / for 1 ten. | 4,562 + 3,819 = [8,381].",
+  "1542e9935d": "I multiply *each place* by 6. / I exchange 10 for 1. | 147 × 6 = [882].",
+  "b20f5e992f": "× 60 is × 6, / then *× 10*. | 12 × 6 = 72. / 12 × 60 = [720].",
+  "e1555d5f99": "Ones under ones, / *tens under tens*. | 7,242 + 36,210 = [43,452].",
+  "be96f85bb8": "36 is *6 ones and 3 tens*. / Each row is / a *partial product*. | 1,207 × 6 = [7,242].",
+  "240c276d8a": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 1,207 × 6 = [7,242]. / 1,207 × 30 = [36,210]. / 1,207 × 36 = [43,452].",
+  "0847dabe12": "I *estimate* first. / Then I multiply by the ones, / then the tens. | 4,000 × 30 = [120,000]. / [17,068] + [128,010] / = [145,078].",
+  "46302adeed": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 356 × 7 = [2,492]. / 356 × 40 = [14,240]. / 356 × 47 = [16,732].",
+  "9e1dc1bbe1": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 1,235 × 3 = [3,705]. / 1,235 × 50 = [61,750]. / 1,235 × 53 = [65,455].",
+  "dd25af9dff": "Only the *ones digits* / make the ones. | 7 × 4 = 28. / The ones digit is [8]. / Eva is correct: [true].",
+  "513a02ec6d": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 4,036 × 4 = [16,144]. / 4,036 × 20 = [80,720]. / 4,036 × 24 = [96,864].",
+  "66151219b1": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 2,413 × 3 = [7,239]. / 2,413 × 20 = [48,260]. / 2,413 × 23 = [55,499].",
+  "15caaf5230": "I *estimate* first: / 5,000 × 30 = 150,000. | 4,958 × 6 = [29,748]. / 4,958 × 20 = [99,160]. / 4,958 × 26 = [128,908].",
+  "a3e6041ab2": "I *round* each number. / 2,031 is about 2,000. / 29 is about 30. | 2,000 × 30 = [60,000]. / I circle [c].",
+  "03e1ccfbb6": "First the *number* of tiles. / Then the cost. | 25 × 25 = [625] tiles. / 625 × 18 = [11,250]. / The cost is QR [11,250].",
+  "701944ce4a": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 312 × 3 = [936]. / 312 × 20 = [6,240]. / 312 × 23 = [7,176].",
+  "f5edc7a912": "× 60 is × 6, / then *× 10*. | 43 × 6 = 258. / 43 × 60 = [2,580].",
+  "f041b55ad6": "I *estimate*, / then work out both. | 1,247 × 37 = [46,139]. / 2,031 × 29 = [58,899]. / 46,139 is [less than] 58,899.",
+  "97d79dcc65": "First all the *spaces*. / Then take away the cars. | 230 × 17 = [3,910]. / 3,910 − 1,250 = [2,660]. / [2,660] spaces are empty.",
+  "ddfd247e15": "I try the *least* numbers. / 1,000 is the least 4-digit. / 10 is the least 2-digit. | 1,000 × 10 = [10,000]. / It has [5] digits. / It is [false]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-area-of-any-triangle",
+ "scripts": {
+  "591afb2d70": "8 × 12 is 8 × 10 / and *8 × 2*. | 80 + 16 = [96]. / 8 × 12 = [96].",
+  "a761a8ea5b": "*Area* is rows / times squares in a row. | 7 × 4 = [28]. / The area is [28] square cm.",
+  "836b498042": "Line up the points. / I *exchange* 1 one / for 10 tenths. | 12 tenths − 5 tenths / = [7] tenths. / 6.2 − 2.5 = [3.7].",
+  "feb7df0bce": "The *denominator* 4 / shares 20 into 4 equal parts. | 20 ÷ 4 = [5]. / 3 × 5 = [15]. / 3 fourths of 20 is [15].",
+  "2b668de8ff": "A right-angled triangle / is *half* a rectangle. | 4 × 3 = 12. / 12 ÷ 2 = [6] square cm.",
+  "55224d218a": "I multiply, / then *halve*. | 9 × 4 = 36. / 36 ÷ 2 = [18].",
+  "55b0de8c36": "I *halve* the tens, / then the ones. | Half of 40 is 20. / Half of 2 is 1. / Half of 42 is [21].",
+  "9eb186c311": "A triangle is *half* / a rectangle / with the same base and height. | The height goes / straight up from the base, / at a [right angle].",
+  "e7983f434a": "A triangle is *half* / a rectangle / with the same base and height. | 6 × 3 = 18. / 18 ÷ 2 = [9] square cm.",
+  "1117d3ded9": "The height meets the base / at a *right angle*. / The triangle is half. | 6 cm is slanted. / 7 × 4 ÷ 2 = [14]. / Tiny is [not right].",
+  "f79f700cd7": "The height meets the base / at a *right angle*. / The triangle is half. | Base [6], height [4]. / 6 × 4 ÷ 2 = [12].",
+  "d8961d462c": "A triangle is *half* / a rectangle / with the same base and height. | 8 × 5 = 40. / 40 ÷ 2 = [20] square cm.",
+  "9604ce49a1": "A triangle is *half* / a rectangle / with the same base and height. | 10 × 6 = 60. / 60 ÷ 2 = [30] square m.",
+  "66edfa129b": "The height meets the base / at a *right angle*. / The triangle is half. | 9 × 4 ÷ 2 = [18]. / 5 cm is slanted. / I circle [a].",
+  "1e050e3aa7": "The triangle is half, / so the *rectangle* is double. | 12 × 2 = [24]. / 8 × [3] = 24. / The height is [3] cm.",
+  "32a1ac2171": "A triangle is *half* / a rectangle / with the same base and height. | 6 × 4 = 24. / 24 ÷ 2 = [12] square cm.",
+  "372fd197b9": "The height meets the base / at a *right angle*. / 7 is not used. | 12 × 5 = 60. / 60 ÷ 2 = [30] square cm.",
+  "bdf07b4468": "The triangle is half, / so the *rectangle* is double. | 24 × 2 = [48]. / 12 × [4] = 48. / The height is [4] cm.",
+  "de5e73d058": "A triangle is *half* / a rectangle / with the same base and height. | 8 × 6 = 48. / 48 ÷ 2 = [24] square cm.",
+  "7fa8dde17a": "A triangle is *half* / a rectangle / with the same base and height. | 10 × 3 = 30. / 30 ÷ 2 = [15] square cm.",
+  "c03a3916b7": "The height meets the base / at a *right angle*. / The triangle is half. | Base [8] cm, / height [3] cm. / 5 cm is slanted.",
+  "0b81c0e8c9": "A triangle is *half* / a rectangle / with the same base and height. | 9 × 8 = 72. / 72 ÷ 2 = [36] square m.",
+  "6fc2482741": "A triangle is *half* / a rectangle / with the same base and height. | 6 × 4 = 24. / 24 is [false]. / 12 is [true].",
+  "4c205faba7": "The height can be *outside*. / It meets the base line / at a right angle. | 4 × 6 = 24. / 24 ÷ 2 = [12] square cm.",
+  "3f95801aec": "A triangle is *half* / a rectangle / with the same base and height. | 5 × 4 = 20. / 20 ÷ 2 = [10] square cm."
+ }
+}

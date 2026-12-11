@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-the-difference",
+ "lines": {
+  "1e54da64bb": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "92b8a56c60": "Smaller: 1 eighth or 2 eighths first. Ask, which has more parts? Then 3 eighths and 5 eighths.",
+  "020730b7b7": "Choice of 2: is 486 closer to 480 or 490? Point on a line from 480 to 490.",
+  "981604437c": "Pattern first: count in 7s: 7, 14, 21, 28. Then 4 sides of 7 cm.",
+  "ed346f8525": "Pattern first: count back 3, 2, 1, 0. Then keep going: −1, −2, −3.",
+  "0306452ff3": "Smaller: jumps from 2 to 3, then 2 to 4. Then 2 to 6.",
+  "c5550072f1": "Smaller: count on 1 from 3 (4), then 2 (5). Then count on 4.",
+  "52f68d769d": "Smaller: 0 to 3 first (3 jumps), then −2 to 0 (2 jumps). Then add 2 + 3.",
+  "acc6aa4721": "Smaller: 0 to 3 first (3 jumps). Then start at −2.",
+  "79025e61b7": "Give the split: −8 to 0 is 8 and 0 to 9 is 9 are written. Student adds.",
+  "78bd485062": "Give the split: −7 to 0 is 7 and 0 to 8 is 8 are written. Student adds.",
+  "f4cb46c158": "Smaller: 0 to 2 first (2 jumps). Then start at −1.",
+  "c7072cd9be": "Give the first step: −5 to 0 is 5 is written. Student jumps 0 to 7 and adds.",
+  "22a3292006": "Smaller: 0 to 1 first. Count the jumps (1) and the numbers (2). Ask, which is the difference? Then −3 to 1.",
+  "13c07775ac": "Choice of 2: show only a) 4 and c) −4. Ask, can a distance be negative?",
+  "3afb03311a": "Smaller: 0 to 2 first (2 jumps). Then −3 to 0 (3 jumps). Add.",
+  "10a1c7e40d": "Give the first step: −4 to 0 is 4 is written. Student jumps 0 to 8 and adds.",
+  "b18975511d": "Smaller: −3 and 6 first (3 + 6 = 9). Then −32 and 65.",
+  "7a08df5ce5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "411e63c1f0": "Give the first step: −2 to 0 is 2 is written. Student jumps 0 to 5 and adds.",
+  "6501b1b671": "Smaller: 1 and −1 first (1 + 1 = 2). Then 3 and −3.",
+  "9ca6fe432d": "Smaller: floor −3 to floor 2 first (3 + 2 = 5). Then floor 18.",
+  "6962675387": "Fewer: check a) and c) only. Jump to 0 for a): 4 + 6.",
+  "c48990efd4": "Smaller: 5 to −4 first. Count back in 1s, then jump: 5 + 4 = 9. Ask, which is faster?",
+  "c7347193a9": "Smaller: −3 to −1 first (2 jumps). Then −11 to −7."
+ }
+}

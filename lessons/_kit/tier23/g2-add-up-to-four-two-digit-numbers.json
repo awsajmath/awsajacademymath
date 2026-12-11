@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-up-to-four-two-digit-numbers",
+ "lines": {
+  "624cfc810f": "Smaller: 2 groups of 2, then 5 groups of 2. Count in 2s each time.",
+  "0b058021cf": "Prerequisite first: count in 5s to 60 together. Then ask, how many minutes in 1 hour?",
+  "1031b86bd8": "Choice of 2: show a cake in 2 equal parts and one in 3. Ask, which shows thirds?",
+  "1f2abb4f2d": "Choice of 2: a pencil or a bus. Ask, which is measured in m?",
+  "d8daa2b356": "Smaller: 9 and ? make 10, then 7 and ? make 10.",
+  "55f66ac19e": "Prerequisite first: 4 + 3 + 2 = 9. Then say it as tens: 9 tens is 90.",
+  "b0f4c37605": "Smaller: 13 first (1 ten, 3 ones). Then 23.",
+  "5b6b6db24f": "Fewer: add 2 numbers first, 23 + 14. Tens, then ones.",
+  "8ef73f398d": "Fewer: 23 + 14 first. Then add 31.",
+  "ea560dea76": "Give the first step: 6 + 4 = 10 is circled. Student adds the other ones, 5 and 2.",
+  "b4e3f8180c": "Fewer: 32 + 15 first. Then add 21.",
+  "e009718994": "Give the fact: 4 and 6 make 10 is written. Student adds 3, then the tens.",
+  "dbf4ae9825": "Give the first step: ones total 18 is written. Student writes 8 and moves 1 ten.",
+  "2dfbc2c903": "Fewer: count 2 coins first, 25 + 10. Then add the next coin.",
+  "69f914240c": "Fewer: 12 + 23 first. Then add 31.",
+  "0d16895eb2": "Give the fact: 7 + 3 = 10 is written. Student adds 5, then the tens.",
+  "625542cd4d": "Fewer: check 2 sums only, 20 + 25 + 15 and 25 + 25 + 5.",
+  "fcc74fdd56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3a697cb9f0": "Prerequisite first: 2 + 3 + 1 + 2 = 8. Then ask, is 8 tens 80?",
+  "19e347fb2d": "Fewer: add the ones column only (1 + 5 + 2). Then the tens.",
+  "a3e00b8a48": "Choice of 2: show only 74 and 64. Give the first step: ones make 14.",
+  "bda16f6951": "Smaller: 25 + 32 first. Then add 19.",
+  "b1f2b09488": "Prerequisite first: 6 + 4 + 5 = 15 ones. Ask, is that more than 1 ten?",
+  "f432570758": "Give the fact: 9 and 1 make 10 is circled. Student adds 6, then the tens."
+ }
+}

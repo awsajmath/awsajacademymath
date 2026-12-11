@@ -1,0 +1,29 @@
+{
+ "slug": "k-count-objects",
+ "lines": {
+  "f0dc9a9828": "Smaller: count 3 stars first, then all 5.",
+  "0dd1e98fdc": "Point: touch one corner and say corner. Then count the 3 corners: 1, 2, 3.",
+  "ab94299362": "Prerequisite first: say 7, 8, 9, 10. Then 17, 18, 19, 20.",
+  "aab04157f1": "Smaller: 1 ten and 3 ones first (13). Then 2 tens and 3 ones.",
+  "32f2c02681": "Say it first: count 1 to 8 together, then say the next number.",
+  "14de177e32": "Smaller: count 3 dots first, then 5.",
+  "7c207dfd50": "Smaller: count 2 cubes first, then 4.",
+  "0e1792c282": "Smaller: count 3 cubes first. Ask, what was the last number? That is the total.",
+  "984ed12422": "Smaller: count 3 cubes, then 6. Ask each time, what was the last number?",
+  "bce40e6128": "Smaller: count 2 apples both ways first, then 4. Ask, is the total the same?",
+  "380b2ecae6": "Partly done: 1 to 7 are given. Student counts only the last cube: 8.",
+  "089a4539bb": "Prerequisite first: count 3 apples starting at 1. Then count the 7 and say true or false.",
+  "01c3854c28": "Smaller: count the top row of 5 first. Then go on: 6, 7, 8, 9.",
+  "93da565352": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e8f1232bb3": "Choice of 2: is it 9 or 10? Count the cars together, then say true or false.",
+  "948255a922": "Smaller: count 3 balls first, then 5.",
+  "e0dd5bad43": "Smaller: count the top row of 4 first. Then go on: 5, 6, 7.",
+  "88b105c36c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0e415d59d9": "Smaller: count the top row of 5 first. Then go on: 6 to 10.",
+  "11a777172e": "Smaller: count the top row of 4 first. Then go on: 5 to 8.",
+  "cbe26afbc9": "Smaller: draw 3 counters first, then 6. Say each number as you draw.",
+  "bd4aede4eb": "Choice of 2: show only A and B. Count each, then circle the one with 7.",
+  "78c808165d": "Prerequisite first: count the 8 spaces in the frame. Then count the cars and say true or false.",
+  "6c7cb4b5e0": "Smaller: count the top row of 5 first. Then go on: 6 to 9."
+ }
+}

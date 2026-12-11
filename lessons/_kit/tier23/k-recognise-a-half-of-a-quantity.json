@@ -1,0 +1,28 @@
+{
+ "slug": "k-recognise-a-half-of-a-quantity",
+ "lines": {
+  "ab21be8873": "Smaller: count 3 cubes first, then all 5.",
+  "a4c29ea553": "Choice of 2: show only the triangle and one other shape. Ask, which has 3 corners?",
+  "a041662ed3": "Prerequisite first: 2 or 1, which is greater? Then 21 or 12: look at the tens.",
+  "2be2d950c5": "Smaller: double 2 first: 2 and 2. Then double 4.",
+  "8e9b8c3f5d": "Smaller: count 3 apples first, then all 5.",
+  "11e5c52e2e": "Pair it: 2 and 2 first, then 3 and 2. Ask, which is the same?",
+  "7b0ddbd756": "Point: student touches each ring and says 1 group. Then counts them.",
+  "980b7833ce": "Act it out: share 6 counters between 2 students, 1 each in turn. Ask, is it fair?",
+  "be58afd7a8": "Smaller: 4 in 2 groups of 2 first. Then 6 in 3 and 3.",
+  "1da92c732e": "Pair it: 3 and 3, then 2 and 4. Ask, which is equal?",
+  "9239172c63": "Fewer: compare A and B only. Then look at C: how many groups?",
+  "5f4b1e49ca": "Smaller: 4 stars with 2 circled first. Then 8 stars.",
+  "e895c5f97a": "Pair it: 2 and 2, then 2 and 3. Ask, which is equal?",
+  "50f9232463": "Pair it: 1 and 1, then 2 and 2. Ask, are they equal?",
+  "137f2c35b9": "Pair it: 2 and 2, then 1 and 3. Ask, which is equal?",
+  "a40e417067": "Smaller: 2 plates of 2 first: 4 in all. Then 2 plates of 4.",
+  "c4ad5dd12c": "Fewer: compare A and B only. Ask, which has 2 equal groups?",
+  "59f52456dd": "Smaller: 4 counters with 2 circled first. Then 10 counters.",
+  "e696e11341": "Pair it: 3 and 3, then 4 and 2. Ask, which is equal?",
+  "2047b16b5d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c1c8cfc3f": "Pair it: 3 and 3, then 3 and 4. Ask, which is equal?",
+  "96a9905cee": "Smaller: circle half of 4 first. Then half of 10.",
+  "cd6ac9df2b": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

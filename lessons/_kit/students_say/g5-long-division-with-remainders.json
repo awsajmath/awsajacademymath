@@ -1,0 +1,30 @@
+{
+ "slug": "g5-long-division-with-remainders",
+ "scripts": {
+  "012614c773": "12 is 10 and 2. / I multiply *each part*. | 9 × 10 = 90. / 9 × 2 = 18. / 90 + 18 = [108].",
+  "080bc046d4": "I share each place. / I *exchange* what is left. / 9 ÷ 4 = 2, 1 left. | 13 ÷ 4 = [3], 1 left. / 16 ÷ 4 = [4]. / 936 ÷ 4 = [234].",
+  "388db95264": "The digit's *place* / gives its value. / The 4 is in ten thousands. | 4 ten thousands / = [40,000].",
+  "5e30d66c7a": "*Perimeter* is the distance / all the way round. | 12 + 7 + 12 + 7 / = [38] cm.",
+  "f72c0aefc2": "A *multiple* of 16 / is in the 16 times table. / I add 16 each time. | 32 + 16 = [48]. / Then [64], [80], [96], / [112], [128].",
+  "b65e6610c8": "3 groups of 4 use 12. / 1 is *left over*. | 13 ÷ 4 = [3] r [1].",
+  "661840b12b": "I *round* each number. / 834 is about 800. / 18 is about 20. | 800 ÷ 20 = [40]. / The answer is about [40].",
+  "31b5319c7a": "The *remainder* is / what is left over. / It is less than the divisor. | 359 ÷ 16 = [22 r 7]. / I round up when leftovers / need [1 more group].",
+  "70cf59db95": "*Divide, multiply,* / *subtract, bring down*. / 7 is less than 16. | 35 ÷ 16 = 2, [3] left. / 39 ÷ 16 = 2, [7] left. / 359 ÷ 16 = [22 r 7].",
+  "bcf7527684": "The 5 are *people*. / They need a table. / I *round up*. | 215 ÷ 14 = [15 r 5]. / I need [16] tables.",
+  "476185a160": "4 stickers / do not fill a bag. / I *round down*. | 200 ÷ 14 = [14 r 4]. / There are [14] full bags.",
+  "e57b975e16": "*Divide, multiply,* / *subtract, bring down*. / 8 is less than 14. | 76 ÷ 14 = 5, [6] left. / 64 ÷ 14 = 4, [8] left. / 764 ÷ 14 = [54 r 8].",
+  "c669b28e76": "The *remainder* must be / less than the divisor. / 19 is greater than 17. | 1 more group fits. / 835 ÷ 17 = [49 r 2]. / Tiny is [false].",
+  "6db1af4836": "Every cupcake / needs a box. / I *round up*. | 380 ÷ 15 = [25 r 5]. / I need [26] boxes. / I circle [c].",
+  "976880b63a": "*Divide, multiply,* / *subtract, bring down*. / 4 is too small: I write 0. | 18 ÷ 18 = [1]. / 40 ÷ 18 = 2, [4] left. / 1,840 ÷ 18 = [102 r 4].",
+  "784474ee50": "*Divide, multiply,* / *subtract, bring down*. / 10 is too small: I write 0. | 76 ÷ 15 = 5, [1] left. / 10 ÷ 15 = [0]. / 760 ÷ 15 = [50 r 10].",
+  "33b5374da5": "*Divide, multiply,* / *subtract, bring down*. / 1 is less than 15. | 94 ÷ 15 = 6, [4] left. / 46 ÷ 15 = 3, [1] left. / 946 ÷ 15 = [63 r 1].",
+  "b2f3ac236b": "The *remainder* is always / less than the divisor. | Less than 12: [5] and [11]. / 12 and 15 make / 1 more group.",
+  "d787442cfc": "*Divide, multiply,* / *subtract, bring down*. / 0 left: no remainder. | 292 ÷ 68 = 4, [20] left. / 204 ÷ 68 = [3]. / 2,924 ÷ 68 = [43] r [0].",
+  "ddefb4e0e8": "I add the people first. / 8 people need a seat. / I *round up*. | 380 + 24 = [404]. / 404 ÷ 12 = [33 r 8]. / I need [34] tables.",
+  "0af9a56d93": "2 balloons / do not fill a bag. / I *round down*. | 650 ÷ 24 = [27 r 2]. / There are [27] full bags.",
+  "d2c78ab639": "Mona needs 5 more balloons. / I *round up*, / then multiply. | 650 ÷ 15 = [43 r 5]. / [44] packs. / 44 × 12 = QR [528].",
+  "c63534f5c8": "I take away / the *remainder* first. | 1,571 − 3 = [1,568]. / 1,568 ÷ 49 = [32]. / ★ = [32].",
+  "104511142f": "*Divide, multiply,* / *subtract, bring down*. / 6 is less than 18. | 83 ÷ 18 = 4, [11] left. / 114 ÷ 18 = 6, [6] left. / 834 ÷ 18 = [46 r 6].",
+  "0d4277f312": "14 cookies / still need a box. / I *round up*. | 500 ÷ 18 = [27 r 14]. / I need [28] boxes."
+ }
+}

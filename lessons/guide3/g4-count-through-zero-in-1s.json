@@ -111,29 +111,29 @@
   },
   {
    "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count back 1 each time: after 1 comes 0, then −1.",
+   "ask": "What comes after 1 when you count back?",
    "look_for": {
     "right": "0, −1",
-    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
+    "mistake": "Writes 1, −1: skips 0."
    }
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count up 1 each time from −5 and fill each gap.",
+   "ask": "What number comes between −5 and −3?",
    "look_for": {
     "right": "−1 and −4",
-    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
+    "mistake": "Writes −6 after −5: counts back, but this count goes up."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The numbers get smaller, so keep counting back 1.",
+   "ask": "What comes after −9?",
    "look_for": {
     "right": "−10, −11",
-    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
+    "mistake": "Writes −8, −7: counts up again instead of back."
    }
   },
   {

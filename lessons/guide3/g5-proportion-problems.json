@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "2 stickers is a quarter of 8 stickers.",
+   "say": "2 stickers is a fourth (quarter) of 8 stickers.",
    "ask": "What do 2 stickers cost?",
    "look_for": {
     "right": "b) QR 1",
-    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a quarter of 8."
+    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a fourth of 8."
    }
   },
   {
@@ -174,15 +174,24 @@
   },
   {
    "n": 20,
-   "say": "2 stickers is a quarter of 8 stickers.",
-   "ask": "What do 2 stickers cost?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "b) QR 1",
-    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a quarter of 8."
+    "right": "84",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 21,
+   "say": "2 stickers is a fourth of 8 stickers.",
+   "ask": "What do 2 stickers cost?",
+   "look_for": {
+    "right": "b) QR 1",
+    "mistake": "Chooses a) QR 2: halves QR 4, but 2 stickers are a fourth of 8."
+   }
+  },
+  {
+   "n": 22,
    "say": "2 tickets is half of 4 tickets.",
    "ask": "What do 2 tickets cost?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Multiply QR 6 by the kilograms.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find the cost of 3 eggs first.",
    "ask": "What do 9 eggs cost?",
    "look_for": {
@@ -209,11 +218,11 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find the cost of 1 pen at each shop.",
    "ask": "Which shop is cheaper for 1 pen?",
    "look_for": {
-    "right": "Shop B. A: QR 1.50 for 1 pen. B: QR 1.40 for 1 pen.",
+    "right": "QR 1.40 at Shop B",
     "mistake": "Choosing Shop A because QR 6 is less."
    }
   }

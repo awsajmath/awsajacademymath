@@ -1,0 +1,30 @@
+{
+ "slug": "g3-round-to-the-nearest-whole-number",
+ "lines": {
+  "6876f8e4a8": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 group of 6.",
+  "396af5a27b": "Smaller: 1 tenth is 0.1 first. Then 7 tenths.",
+  "13891f3070": "Prerequisite first: 3 × 4 = 12. Then say it with tens: 3 × 4 tens.",
+  "db81be9842": "Smaller: 50 − 23 first (exchange 1 ten for 10 ones). Then 500 − 236.",
+  "5c32ad657e": "Choice of 2: 30 or 40. Count the steps: 2 back, 8 on.",
+  "39c875af60": "Point: student points to 4.3 on a tenths line, then to the closer end. Count 3 steps back, 7 on.",
+  "3646b6ceba": "Choice of 2: 6 or 7. Point to the decimal point first, then the digit after it.",
+  "0796a9dbb7": "Prerequisite first: count in tenths from 6 to 7 on the floor line. Stop at 6.5 and say halfway.",
+  "7e4814d7f2": "Choice of 2: 6 or 7. Count the tenths: 7 back to 6, 3 on to 7.",
+  "4f4f57071b": "Choice of 2: 3 or 4. Count the tenths: 2 back, 8 on.",
+  "7973b37cb0": "Say it first: halfway rounds up. Then 9.5, then 2.5.",
+  "39e62ed81e": "Choice of 2: 4 or 5. Count the tenths: 3 back, 7 on.",
+  "6e054522be": "Give the first step: 7 and 8 are written at the ends. Student rounds 7.4.",
+  "3fdffc7342": "Choice of 2: 8 or 9. Ask first, is 8.2 more or less than 8?",
+  "d7e4a95576": "Choice of 2: 21 or 22 (cross out 21.9: not a whole number). Count the tenths to each end.",
+  "71b497f24b": "Choice of 2: 2 or 3. Count the tenths: 4 back, 6 on.",
+  "06a1f3b6f3": "Fewer: check 4.6 and 4.4 only. Ask, closer to 4 or 5?",
+  "26e804d745": "Fewer: write 1 number only. Give 32.1 as a model: is it closer to 32?",
+  "60e94ac541": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "85b0be9f6b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "17adb0f945": "Choice of 2: 15 or 16. Count the tenths: 8 back, 2 on.",
+  "b9e60e3b7c": "Fewer: do 1.8 only. Sketch a line from 1 to 2 first.",
+  "db042de4fc": "Smaller: 9.8 first (rounds to 10). Then 99.8.",
+  "efdb74f68f": "Choice of 2: QR 3 or QR 4. Ask first, is 3.6 before or after 3.5?",
+  "865d69ed0d": "Say it first: halfway rounds up. Then 9.5 rounds to 10, then 3.5."
+ }
+}

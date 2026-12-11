@@ -1,0 +1,29 @@
+{
+ "slug": "g3-make-a-whole-with-hundredths",
+ "lines": {
+  "b8ecfcdd3c": "Give the first step: ones 5 + 8 = 13 is done, 1 ten exchanged. Student adds the tens.",
+  "4c89a0a79a": "Prerequisite first: count the minute hand in 5s: 5, 10, 15. Then read the hour.",
+  "a7a40e3184": "Fewer: add the 2 coins of 25 dh first (50). Then count on 10 and 5.",
+  "72c3f9f8d7": "Point: student points to 1 row and counts it. Then say 15 ÷ 3 = 5.",
+  "0b9bb52e24": "Give the fact: 6 + 4 = 10. Student says 6 tens + 4 tens = 10 tens.",
+  "d7e618f880": "Give the fact: 7 + 3 = 10. Student says 7 tenths + 3 tenths = 1 whole.",
+  "20aeb62899": "Smaller: count 1 column of 10 squares first. Then count the columns in 10s to 100.",
+  "bb0f6778c2": "Prerequisite first: 65 + 35 = 100 with numbers only. Then say it in hundredths.",
+  "75cff8c6cf": "Give the first step: 91 shaded is written. Student counts the 9 white squares.",
+  "f063582bb7": "Give the first step: 23 shaded is written. Student finds 23 + ? = 100.",
+  "354c933b76": "Give the first step: 34 on the left is written. Student finds 34 + ? = 100.",
+  "8e60ce2fa5": "Prerequisite first: 85 + ? = 100 with numbers only. Then write it in hundredths.",
+  "2fd9992756": "Prerequisite first: 6 tenths is 60 hundredths. Then 60 + ? = 100.",
+  "54c6e82361": "Fewer: one cut only: 100 − 36 = 64 cm. Then write 0.64 m.",
+  "4239469d42": "Give the first step: 0.45 shaded is written. Student finds 45 + ? = 100.",
+  "0039e47a1f": "Prerequisite first: 7 + 3 = 10, so 70 + 30 = 100. Then 75 + 25.",
+  "db3f221ea5": "Fewer: do ? + 19 = 100 only. Then write 0.81.",
+  "b7e6c7ba98": "Give the first step: QR 1 is 100 dirhams is written. Student finds 45 + ? = 100.",
+  "3c9714869a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "241a333cc1": "Prerequisite first: 4 + 6 = 10, so 40 + 60 = 100. Then fill the hundredths.",
+  "28579026e8": "Give the first step: 52 on the left is written. Student finds 52 + ? = 100.",
+  "2470249935": "Choice of 2: show only 0.4 + 0.6 and 0.04 + 0.6. Say each in hundredths first.",
+  "0c3c14a0bb": "Give the first step: 0.25 + 0.25 = 0.50 is written. Student finds the bond to 1.",
+  "1b839e24b4": "Prerequisite first: 8 tenths is 80 hundredths. Then 80 + ? = 100."
+ }
+}

@@ -129,65 +129,65 @@
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Start at 40 and count back 2 at a time.",
+   "ask": "What is the 4th number if we start at 40 and subtract 2?",
    "look_for": {
     "right": "a) 34 (40, 38, 36, 34)",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Circles b) 32: subtracts 2 four times and does not count 40 as the 1st number."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Start at 12 and jump 2 on the number line each time.",
+   "ask": "What are the next 4 numbers after 12?",
    "look_for": {
     "right": "14, 16, 18, 20",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Writes 13, 14, 15, 16: adds 1 each time, not 2."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Subtract 7 from 70 to get the next number.",
+   "ask": "What are the next 3 numbers after 77, 70?",
    "look_for": {
     "right": "63, 56, 49",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Writes 60, 50, 40: thinks 77 to 70 means count back in 10s."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find how much each number goes up by, then keep adding that.",
+   "ask": "What is the rule for 3, 6, 9, 12?",
    "look_for": {
     "right": "Rule: add 3. 15, 18",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Writes 13, 14: adds 1, not 3."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Check every jump in each pattern, not just the first one.",
+   "ask": "Which pattern does not follow its rule?",
    "look_for": {
     "right": "True. False (30, 27, 24, 21). True.",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Circles True for 30, 27, 23, 21: does not check each jump."
    }
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "48 to 45 is subtract 3, so keep subtracting 3.",
+   "ask": "What are the 2 missing numbers?",
    "look_for": {
     "right": "Rule: subtract 3. 42 and 36",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Says the rule is subtract 6: misses the box between 45 and 39."
    }
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Keep adding 4 from 7 until you pass 30.",
+   "ask": "Will 30 be in the pattern 7, 11, 15, and so on?",
    "look_for": {
     "right": "No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
-    "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
+    "mistake": "Says yes: guesses without listing the numbers past 27."
    }
   },
   {

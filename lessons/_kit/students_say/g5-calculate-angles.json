@@ -1,0 +1,30 @@
+{
+ "slug": "g5-calculate-angles",
+ "scripts": {
+  "88b87c53b8": "9 × 8 is 10 eights / *take away* 1 eight. | 80 − 8 = [72]. / 9 × 8 = [72].",
+  "5da0d8e700": "The *mean* shares / the total equally. | 4 + 6 + 8 = [18]. / 18 ÷ 3 = [6]. / The mean is [6].",
+  "21e11d12b7": "*Area* is length / times width. | 8 × 5 = [40]. / The area is [40] square cm.",
+  "749a034fb9": "The *denominator* 4 / shares 28 into 4 equal parts. | 28 ÷ 4 = [7]. / 3 × 7 = [21]. / 3 fourths of 28 is [21].",
+  "05aa041929": "I *count on* / from 98 to 180. | 2 + 80 = [82]. / 180 − 98 = [82].",
+  "c432dff774": "I *count on* / from 275 to 360. | 25 + 60 = [85]. / 360 − 275 = [85].",
+  "086e10d9c4": "A straight line / is *2 right angles*. | 90 + 90 = [180]. / I circle [180°].",
+  "4eb47ad778": "I *name the fact*: / 90°, 180° or 360°. / A straight line is 180°. | 180° − 65° = [115°]. / a = [115°].",
+  "e9ed7b030d": "The square corner / is a *right angle*: 90°. | a + 23 = 90. / 90° − 23° = [67°]. / a = [67°].",
+  "cbf20869ca": "Angles on a straight line / make *180°*. | 180° − 98° = [82°]. / a = [82°].",
+  "3b143d5044": "Angles around a point / make *360°*. | 162 + 113 = [275]. / 360° − 275° = [85°]. / a = [85°].",
+  "d4193c5bd5": "The rays go / *all the way around* / 1 point. | A full turn / is [360°].",
+  "0cf5943f10": "Angles on a straight line / make *180°*. / All 3 angles add to 180°. | 35 + 70 = [105]. / 180° − 105° = [75°]. / a = [75°].",
+  "b2dabe65df": "Angles around a point / make *360°*. / The square corner is 90°. | 90 + 125 = [215]. / 360° − 215° = [145°]. / a = [145°].",
+  "c9c625c96e": "The 2 parts / make the *whole angle*. | 155° − 75° = [80°]. / a = [80°].",
+  "ab2954e093": "The square corner / is a *right angle*: 90°. | 90° − 62° = [28°]. / a = [28°].",
+  "b8f9dfdaf1": "Angles on a straight line / make *180°*. | 180° − 47° = [133°]. / a = [133°].",
+  "cfda3f1930": "Angles around a point / make *360°*. | 130 + 120 = [250]. / 360° − 250° = [110°]. / a = [110°].",
+  "5ff684c92d": "180° works only / for angles *next to each other* / at 1 point. | These angles are / at 2 points. / Tiny is [false].",
+  "e2025d10c5": "Angles on a straight line / make *180°*. | 180° − 58° = [122°]. / a = [122°].",
+  "00460e70c2": "The 2 angles / share a *straight line*. | I circle [180°]. / 180° − 60° = [120°]. / a = [120°].",
+  "92f1028b60": "Angles on a straight line / make *180°*. / All 3 angles add to 180°. | 28 + 72 = [100]. / 180° − 100° = [80°]. / a = [80°].",
+  "eb9f1ec1b1": "The 2 parts / make the *whole angle*. | 70° − 30° = [40°]. / a = [40°].",
+  "8e5ee97a72": "a is 3 parts, / b is 1 part. / *4 equal parts* make 180°. | 180 ÷ 4 = [45]. / b = [45°]. / a = [135°].",
+  "89157aba77": "Angles around a point / make *360°*. | 150 + 115 = [265]. / 360° − 265° = [95°]. / a = [95°]."
+ }
+}

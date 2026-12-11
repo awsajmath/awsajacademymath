@@ -1,0 +1,29 @@
+{
+ "slug": "k-before-and-after",
+ "scripts": {
+  "66ee08b248": "The *last number* / tells how many. | There are [8] stars.",
+  "386c360d08": "I *count* the cups / that fill the jug. | [3] cups / fill the jug.",
+  "f696236c41": "After 29, / *3 tens* make 30. | After 29 / comes [30].",
+  "056929b1a3": "*Add* puts 2 parts / together. | 6 and 3 / make [9].",
+  "932f122197": "*First* is earlier. | I [wake up] / first.",
+  "72bd2f7089": "*After* means / the next number. | After 6 / comes [7].",
+  "4b152a11f2": "*Before* means / the number just behind. | Before 9 / comes [8].",
+  "071c34101e": "*Before* happens earlier. / *After* happens later. | I wake up / [before] breakfast.",
+  "75d8ef325b": "Earlier is *before*. | I eat [breakfast] / before school.",
+  "b46d910772": "*First*, next, / then last. | Wake up is [1]. / Breakfast is [2]. / School is [3].",
+  "3d1bec8f99": "Later is *after*. | After breakfast, / I go to [school].",
+  "04868da516": "Bed is *last*, / not first. | It is [false]. / Breakfast, school, / then [bed].",
+  "33d0b45a0f": "A dark sky / is the *evening*. | I go to bed / in the [evening].",
+  "9df07cda36": "I brush my teeth, / *then* I go to bed. | I brush my teeth / [before] bed.",
+  "41a4b92f26": "*First* is earlier. | I [wake up] / first.",
+  "769d1dee3a": "*First*, next, / then last. | Wake up is [1]. / Breakfast is [2]. / School is [3].",
+  "ec25eb85ac": "*Before* happens earlier. | Before school, / I [wake up].",
+  "6ce9c5e9fd": "Breakfast is *earlier* / than school. | I eat breakfast / [before] school.",
+  "42c0265bbb": "The sun comes up / in the *morning*. | I eat breakfast / in the [morning].",
+  "d5279aa6ea": "I wake up / *before* school. | It is [false].",
+  "cc2dcac27b": "Bed is in the evening. / The rest are / in the *morning*. | I circle [wake up], / [breakfast] / and [school].",
+  "20f1874255": "*First*, next, / then last. | Wake up is [1]. / Play is [2]. / Bed is [3].",
+  "4bfbb23f5e": "*First*, next, / then last. | Wake up is [1]. / Breakfast is [2]. / Bed is [3].",
+  "29e5e2f769": "*After* school / is later. | For example, / after school, / I [play]."
+ }
+}

@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is a if a + 15 = 42?",
    "look_for": {
-    "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
+    "right": "1: 56 · 2: 27 · 3: 3 fourths · 4: 36",
     "mistake": "Writing 57 for box 2: adds 15."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake.",
    "ask": "What is 3.6 × 10?",
    "look_for": {
-    "right": "1: 56 · 2: 27 · 3: 3 quarters · 4: 36",
+    "right": "1: 56 · 2: 27 · 3: 3 fourths · 4: 36",
     "mistake": "Writes 3.60 for 4: adds a zero instead of moving the digits."
    }
   },
@@ -88,7 +88,7 @@
    "ask": "What is 100% − 38%?",
    "look_for": {
     "right": "38%. 62%.",
-    "mistake": "Writes 72% for not shaded: does not regroup when taking 38 from 100."
+    "mistake": "Writes 72% for not shaded: does not exchange when taking 38 from 100."
    }
   },
   {
@@ -111,24 +111,42 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "How many squares are shaded in 1?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
-    "mistake": "Writing 75% for 3: stops after adding."
+    "right": "81 parts",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 100% − 36%?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
-    "mistake": "Writes 74% not shaded for 2: does not regroup when taking 36 from 100."
+    "right": "3 columns and 6 squares shaded",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What percent come by car?",
+   "look_for": {
+    "right": "45% + 30% = 75%",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 100% − 36%?",
+   "look_for": {
+    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
+    "mistake": "Writes 74% not shaded for 2: does not exchange when taking 36 from 100."
+   }
+  },
+  {
+   "n": 17,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is each of the 5 parts worth?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Check each way to make 75%.",
    "ask": "What is 100% − 20%?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Each part is 10%.",
    "ask": "What percent is shaded?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Each part is 10%, so 5% is half a part.",
    "ask": "How many whole parts make 80%?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Count the parts in the bar.",
    "ask": "How many parts does the bar have?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Check each way to make 80%.",
    "ask": "What is 8 × 1%?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Use adding and subtracting to make 65%.",
    "ask": "What plus 15% makes 65%?",
    "look_for": {

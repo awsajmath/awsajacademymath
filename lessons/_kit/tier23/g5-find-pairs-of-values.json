@@ -1,0 +1,28 @@
+{
+ "slug": "g5-find-pairs-of-values",
+ "lines": {
+  "333b5e8607": "Give the split: 12 is 10 and 2 is written. Student does 10 × 12 and 2 × 12.",
+  "f8d78f1574": "Choice of 2: is 7,350 nearer 7,000 or 8,000? Say: 3 is less than 5.",
+  "5aa5678f98": "Smaller: 1 kg = 1,000 g first. Then 2 kg = 2 groups of 1,000.",
+  "bbdf1cf5cb": "Give the fact: a right angle is 90° is written. Student does 90 − 35.",
+  "03154f9ad8": "Give the fact: 3 × 6 = 18 is written. Student says 18 ÷ 3.",
+  "4004206d0d": "Smaller: a + 1 = 3 first. Then a + 3 = 10.",
+  "2a9f57b0ff": "Choice of 2: 3 × 4 or 6 + 6. Ask, which multiplies to 12?",
+  "2d3f8b6968": "Smaller: a + b = 3 first, every pair in order. Then a + b = 5.",
+  "71834619d2": "Smaller: a + b = 3 first (4 pairs). Then a + b = 5.",
+  "14f18433e6": "Prerequisite first: the factor pairs of 6 (1 × 6, 2 × 3). Then 15.",
+  "a5928dd9fd": "Give the first step: e = 6, f = 0 is written. Student does e = 7, 8.",
+  "acef28d51d": "Say it first: ab means a × b. Then 1 × ? = 18.",
+  "776b628c86": "Fewer: test only a) and b). Say: 2a means 2 × a.",
+  "335555fe2b": "Smaller: a + b = 2 first (0 and 2, 1 and 1, 2 and 0). Then 4.",
+  "b0af533039": "Give the first step: 1 × 12 is written. Student finds 2 × ? and 3 × ?",
+  "de29f0fd52": "Smaller: x + y = 5 with x = 3 first. Then x + y = 10.",
+  "82264fead0": "Fewer: test only a) and c). Ask, which one makes 5?",
+  "88f25261ef": "Fewer: do only the first 2 rows. Say ab means a × b.",
+  "360dbe1081": "Give the first step: 1 pen costs QR 2, so QR 5 is left. Student finds the pencils.",
+  "edf2286f73": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e3e2966548": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ade14f8788": "Give the first step: 3 × a is written for each a. Student does 12 − 3a.",
+  "8f275ca1dc": "Give the first step: 2 × 6 = 12 is written. Student adds 6 and checks if 2 and 6 are odd."
+ }
+}

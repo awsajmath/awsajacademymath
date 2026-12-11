@@ -1,0 +1,311 @@
+{
+ "slug": "g5-problem-solving-across-strands",
+ "title": "Problem solving across strands",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "pv_counters",
+  "counters",
+  "base10_rods",
+  "cubes",
+  "plates",
+  "coins_notes",
+  "clock",
+  "calendar",
+  "meter_stick",
+  "string",
+  "containers",
+  "tiles",
+  "grid_paper",
+  "nonstandard_units",
+  "weights"
+ ],
+ "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 14 groups of 125 with place value counters: 1,750.",
+   "sources": [
+    "You Do (slide 19)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take 30 counters. Make 5 equal groups of 6.",
+   "sources": [
+    "Warm-up 1",
+    "Warm-up 4",
+    "We Do (slide 10)",
+    "We Do (slide 13)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "25 rods per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 24 ten rods (240) into 4 equal groups: 60 in Grade 5.",
+   "sources": [
+    "Warm-up 3",
+    "You Do (slide 21)",
+    "8 · ★★★"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "50 cubes per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Stack 3 layers: 60 cubes.",
+   "sources": [
+    "Warm-up 2",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
+    "3 · ★"
+   ]
+  },
+  {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "12 plates per student (132 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 12,
+   "class_total": 132,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Pour 2 liters of water into 250 ml cups.",
+   "sources": [
+    "I Do (slide 9)"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay out QR 5 in notes.",
+   "sources": [
+    "Check 6",
+    "I Do (slide 7)",
+    "You Do (slide 17)",
+    "4 · ★★",
+    "Exit 1"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Set a clock to 8:45. Move the hands 1 hour: 9:45.",
+   "sources": [
+    "We Do (slide 11)",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "calendar",
+   "item": "Calendar",
+   "amount": "1 for the class",
+   "per": "class",
+   "per_amount": 1,
+   "class_total": 1,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Count 14 days on a calendar (2 weeks).",
+   "sources": [
+    "You Do (slide 19)",
+    "6 · ★★"
+   ]
+  },
+  {
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
+   "used_in": "lesson",
+   "example": "Lay 3 meter sticks: 300 cm.",
+   "sources": [
+    "You Do (slide 15)",
+    "2 · ★",
+    "Exit 2",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "string",
+   "item": "String or ribbon",
+   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut a 300 cm string into 6 equal pieces: 50 cm.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
+    "2 · ★",
+    "5 · ★★"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Show a 1 kg bag of rice and a 1 g paper clip.",
+   "sources": [
+    "Check 5",
+    "I Do (slide 9)",
+    "You Do (slide 20)",
+    "7 · ★★★"
+   ]
+  },
+  {
+   "id": "tiles",
+   "item": "Square tiles",
+   "amount": "48 tiles per student (528 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 48,
+   "class_total": 528,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 48 tiles in rows of 8: 6 rows.",
+   "sources": [
+    "Check 7",
+    "I Do (slide 8)",
+    "You Do (slide 18)",
+    "5 · ★★"
+   ]
+  },
+  {
+   "id": "grid_paper",
+   "item": "Grid or dot paper",
+   "amount": "1 sheet per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Bar model strips, squared paper, a clock, a meter stick, a place value header.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "nonstandard_units",
+   "item": "Small objects to measure with (paper clips, blocks, hand spans)",
+   "amount": "20 objects per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "real",
+   "print_instead": "paper clip strip cards",
+   "used_in": "warm-up or check only",
+   "example": "1,000 paper clips weigh about 1 kg.",
+   "sources": [
+    "Check 5"
+   ]
+  },
+  {
+   "id": "weights",
+   "item": "Weights or mass objects (1 kg, 100 g ...)",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Show a 1 kg bag of rice and a 1 g paper clip.",
+   "sources": [
+    "Check 5"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-problem-solving-across-strands/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-problem-solving-across-strands/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "grid",
+   "name": "Grid paper"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  },
+  {
+   "id": "clock",
+   "name": "Clock"
+  }
+ ],
+ "support_line": "Bar model strips, squared paper, a clock, a meter stick, a place value header.",
+ "problems_scanned": 39
+}

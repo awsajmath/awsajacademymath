@@ -1,0 +1,29 @@
+{
+ "slug": "k-measure-length-in-centimetres",
+ "scripts": {
+  "47dab0fb85": "The *last number* / tells how many. | There are [7] stars.",
+  "c78447551d": "A square has *4 sides*, / all the same length. | The square is / [in the middle].",
+  "c876fadfe6": "*Add* makes it more. / I count on from 4. | 5, 6, 7. / 4 and 3 more / is [7].",
+  "287b7ee87d": "Counting back, / each number is *1 less*. | 20, 19, [18].",
+  "7105597416": "I line up / the *ends*. | The [top] pencil / is longer.",
+  "916f79d75f": "I count / each cube *once*. | The train is / [6] cubes long.",
+  "6ec7de596e": "I *count on* / 1 more. | 6, 7, [8].",
+  "6486ebe11a": "A *centimeter* / is a small unit / of length. | I start on [0] / and read the end.",
+  "a21e1b0e1f": "Start on *0*. / Read the end number. | Start on 0. / End on 8. / It is [8] cm long.",
+  "4d08c2b432": "A length must / *start on 0*. | It starts on 2. / I circle [No]. / It is [4] cm long.",
+  "b835103788": "Start on *0*. / Read the end number. | Start on 0. / End on 6. / It is [6] cm long.",
+  "e786937307": "The *greater number* / is longer. | A is 7 cm. / B is 10 cm. / [B] is longer.",
+  "a59e33d9a1": "The end is / between 2 marks. / I choose the *nearer* one. | It is nearer to 5. / It is about [5] cm long.",
+  "1b5785c0c9": "*Longer* than 7, / *shorter* than 10. | It could be [8] cm.",
+  "d724994282": "Start on *0*. / Read the end number. | It is [4] cm long.",
+  "92bb66bfb7": "Start on *0*. / Read the end number. | It is [3] cm long.",
+  "7f14c6b0c8": "Start on *0*. / Read the end number. | It is [9] cm long.",
+  "04469c1b5b": "*0 is at the bottom*. / Read the top number. | It is [7] cm tall.",
+  "afd647c3f0": "Start on *0*. / Read the end number. | It is [11] cm long.",
+  "c4a1050b2d": "The *greater number* / is longer. | A is 6 cm. / B is 11 cm. / [B] is longer.",
+  "7c9d660ae5": "The end is / between 2 marks. / I choose the *nearer* one. | It is about [7] cm long.",
+  "3c4a3f5e5a": "A length must / *start on 0*. | It starts on 1. / It is [false]. / It is [9] cm long.",
+  "f5bdf4b45b": "*Taller* than 5, / *shorter* than 9. | Sam's tower could be [7] cm.",
+  "1fd6bf0f98": "The *greater number* / is longer. | A is 5 cm. / B is 8 cm. / [B] is longer."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "k-find-a-quarter-of-a-quantity",
+ "lines": {
+  "0f5ad2fc60": "Smaller: 3 take away 1 first, then 5 take away 1.",
+  "b8e78124fe": "Smaller: 2 or 8 first. Ask, which comes first? Then 8 or 12.",
+  "0b0828943b": "Smaller: 6 + 1 first, then 6 + 2. Count on from 6.",
+  "da0722d050": "Smaller: double 1 on fingers first, then double 3.",
+  "2bffe33279": "Choice of 2: show A and one shape with unequal parts. Ask, which has 4 equal parts?",
+  "5cd8aeb8aa": "Smaller: half of 4 first, 1 on each plate. Then 8.",
+  "11b906ddf5": "Give the first step: say the top row number. Student counts on.",
+  "7faa1ad836": "Choice of 2: show A and one shape with unequal parts. Ask, which has 4 equal parts?",
+  "596896ada8": "Act it out: deal 4 counters onto 4 plates, 1 each. Say \"a fourth of 4 is 1\". Then 8.",
+  "fde8df39a0": "Smaller: a fourth of 4 first, 1 on each plate. Then 12.",
+  "13c5a4c515": "Give the first step: half of 8 is 4 is written. Student halves 4.",
+  "be766b4efa": "Point: cover 3 plates. Student counts the plate left.",
+  "7f73619501": "Smaller: share 4 first, 1 on each plate. Then 8.",
+  "f2475ebd6a": "Point: cover 3 plates. Ask, how many on 1 plate? Then is it 4?",
+  "324ed7337c": "Give the first step: 5 cubes are on 1 part. Student checks each part has 5.",
+  "8cd0beb7f5": "Act it out: 4 children, 4 cubes. Give 1 each and count 1 child's cubes.",
+  "1a90eb3695": "Point: cover 3 plates. Student counts the plate left.",
+  "5bd5ec910b": "Smaller: 2 plates first, 1 and 3. Ask, the same? Then all 4.",
+  "e99563ce5f": "Smaller: share 8 first, 2 on each plate. Then 12.",
+  "e1c1a5c2b2": "Give the first step: 4 cubes are on 1 part. Student checks each part has 4.",
+  "e1db8d5a15": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "082898759e": "Point: cover 3 plates. Student circles the plate left and counts it.",
+  "4b8ae7c040": "Prerequisite first: 2 groups of 2 make 4. Then 4 groups of 2.",
+  "71c650aaf5": "Give the first step: half of 12 is 6 is written. Student halves 6.",
+  "32d03813fd": "Prerequisite first: count in 5s to 20 on fingers. Then 4 groups of 5."
+ }
+}

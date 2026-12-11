@@ -1,0 +1,30 @@
+{
+ "slug": "g2-partition-numbers-to-1000",
+ "scripts": {
+  "caf8531740": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "e23682926a": "The minute hand on 6 / is *half past*. | It is [half past 3].",
+  "cde80d0ebc": "I start with / the *greatest* coin, / then count on. | 25, 35, 40. / There are [40] dirhams.",
+  "5435312e2d": "20 is *2 tens*. / Only the tens change. | 46, 36, [26]. / 46 − 20 = [26].",
+  "1f4988d457": "The 2 in 24 / is worth *20*. | 24 = 20 + [4].",
+  "9746edf53c": "The digit's *place* / gives its value. | The 3 in 38 / is worth [30].",
+  "205a9cd400": "I write the *hundreds* first, / then tens, then ones. | 1 hundred, 2 tens, 5 ones / is [125].",
+  "85ca5e04a0": "Each part is / the *value* of a digit. / The parts make the whole. | 343 = 300 + [40] + 3.",
+  "f13501e4ad": "Flats, rods, cubes: / each part is / the *value* of a digit. | 343 = [300] + [40] + [3].",
+  "d6f554b1a1": "The *whole* is on top. / The parts are below. | 257 = [200] + [50] + [7].",
+  "57d15d4879": "A *0 keeps* the place. / There is no tens part. | 406 = [400] + [6].",
+  "79828d4d7b": "The 5 is / in the *ones* place. | 425 = 400 + 20 + [5].",
+  "398ad53e7e": "Each column / gives the *value*. | The number is [261]. / 261 = [200] + [60] + [1].",
+  "4e1e1d4ddc": "Same digit, / different *place*, / different value. | The 6 in 462 / is worth [60].",
+  "89625b5e9c": "The 3 is / in the *tens* place. | 738 = 700 + [30] + 8.",
+  "3346494f20": "The 5 is in / the *tens* place. | 157 = 100 + [50] + [7].",
+  "15e98c0213": "Each column / gives the *value*. | The number is [315]. / 315 = [300] + [10] + [5].",
+  "c5c92c8265": "Each block / has its own *value*. | 234 = [200] + [30] + [4].",
+  "c799322abc": "The digit's *place* / gives its value. | 518 = [500] + [10] + 8.",
+  "92bb38b973": "The 7 is / in the *tens* place. | 673 = 600 + [70] + 3.",
+  "32c14385a3": "A *0 keeps* the place. / There is no tens part. | 206 = [200] + [6].",
+  "a3200fb63e": "The digit's *place* / gives its value. | In 137, the 3 is worth [30]. / In 390, it is worth [300].",
+  "d2a0b766ae": "The 3 is in the *tens* place, / so it is worth 30. | 500 + 3 + 8 is [false]. / 538 = 500 + [30] + 8.",
+  "937759b807": "Each part / tells its own *place*. / Hundreds first. | 700 + 5 = [705]. / 60 + 2 + 400 = [462].",
+  "490296aab4": "The 3 is in / the *hundreds* place. | The 3 in 390 / is worth [300]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-scale-drawing",
+ "scripts": {
+  "135202aaf1": "*Divide undoes* multiply. / 6 × 8 = 48. | 48 ÷ 6 = [8].",
+  "90baf978ec": "6 rows of 6 / make a *square*. | 6 × 6 = [36].",
+  "4ebba7e6ee": "Angles on a *straight line* / make 180°. | 180 − 60 = 120. / 120 − 5 = [115].",
+  "3b73e80f6e": "I multiply *each place*, / then add. | 4,000 + 800 + 20 / = [4,820].",
+  "b9929393c6": "*Divide* is sharing equally. / How many 5s make 30? | 30 ÷ 5 = [6].",
+  "eafe843859": "I *count* each square / along the long side. | The long side / is [4] squares.",
+  "f41a57f6da": "*Half* of 14 is 7. / Half of 1 is 0.5. | 15 ÷ 2 = [7.5].",
+  "e92565a612": "Each square / *represents* 2 m. / Every length changes the same way. | 4 squares is 8 m. / 12 ÷ 2 = [6] squares.",
+  "ddc2071b65": "Each square / *represents* 2 cm. | 12 ÷ 2 = [6]. / [6] squares on each side.",
+  "87695e429c": "A scale drawing / changes *both sides* / the same way. | A is 3 by 2. / B is 6 by 4. / [B] is the scale drawing.",
+  "ca8f709cd7": "Each square / *represents* 5 m. | 4 × 5 = [20] m. / 3 × 5 = [15] m.",
+  "ef833038b1": "Each square / *represents* 3 cm. | 30 ÷ 3 = [10]. / 6 ÷ 3 = [2]. / [10] squares by [2] squares.",
+  "81bb6bc80d": "*Turning* keeps the shape. / Both sides are × 2. | A is 3 by 1. / B is 6 by 2. / Tiny is [false].",
+  "0491c18024": "I divide 12 / by *each scale*. | 12 ÷ 3 = [4]. / 12 ÷ 4 = [3]. / 12 ÷ 12 = [1].",
+  "4e69a5cc79": "Each square / *represents* 4 m. | 5 × 4 = [20]. / I circle [b) 20 m].",
+  "4fc8199be4": "Each square / *represents* 2 cm. | 10 ÷ 2 = [5] squares.",
+  "4b7c2bec19": "Each square / *represents* 4 m. | 20 ÷ 4 = [5]. / 8 ÷ 4 = [2]. / [5] squares by [2] squares.",
+  "015dcacd25": "I add the 4 sides / in *squares*. / Then I use the scale. | 8 + 5 + 8 + 5 / = 26 squares. / 26 × 5 = [130] cm.",
+  "e5c8f8a7bd": "Each square / *represents* 2 cm. | 8 ÷ 2 = [4] squares.",
+  "7f88bec3c1": "A scale drawing / changes *both sides* / the same way. | Only the height changed. / I circle [No].",
+  "1d77645388": "Each square / *represents* 5 cm. | 15 ÷ 5 = [3]. / [3] squares on each side.",
+  "02365da51d": "Each square / *represents* 10 m. | 6 × 10 = [60] m.",
+  "85f159deeb": "A scale drawing / changes *both sides* / the same way. | [B], [C] and [E] / are scale drawings. / [D] is stretched.",
+  "0d2152a328": "Each square / *represents* 2 m. / Half squares are fine. | 3 ÷ 2 is / [1 and 1 half] squares. / Tiny is [false].",
+  "567303ce40": "Each square / *represents* 2 m. | 6 × 2 = [12] m. / 4 × 2 = [8] m."
+ }
+}

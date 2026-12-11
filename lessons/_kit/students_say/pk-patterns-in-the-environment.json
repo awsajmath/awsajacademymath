@@ -1,0 +1,23 @@
+{
+ "slug": "pk-patterns-in-the-environment",
+ "scripts": {
+  "cd8cca213d": "The last number / is *how many*. | 1, 2, 3, 4, 5, 6, 7. / [7] counters.",
+  "ab6d71bfbd": "A *sphere* is / round all over. / It rolls. | I circle / the [sphere].",
+  "b6894bb379": "The *lighter* side / goes up. | I circle / the [cat].",
+  "3a3521e3bc": "A *double* is / the same on both sides. | 3 and [3]. / I circle / that ladybug.",
+  "d108a51091": "Red, blue / *repeats*. | Red, blue, red, blue, red, / [blue].",
+  "70cba0e7fb": "Copy in the / *same order*. | Yellow, green, green, / [yellow, green, green].",
+  "dc380c196b": "A *pattern* has / a part that repeats. | Heart, star, heart, star. / [Heart] comes next.",
+  "9d0bf57a69": "A *pattern* has / a part that repeats. | Red, white, red, white. / [Red] comes next.",
+  "7cdffcf77c": "A pattern / *repeats* / again and again. | Heart, star, heart, star. / The [top] one / is a pattern.",
+  "4fe9b7977d": "Find the part / that *repeats*. | Blue, yellow, blue, yellow. / Next: [blue], [yellow].",
+  "f272d1ad8d": "Find the part / that *repeats*. | [Red, black, white]. / Then it starts again.",
+  "03b4bca157": "The same part / *repeats* / all the way around. | Red, yellow, / [red], [yellow].",
+  "7eac8964b7": "I choose a part. / I *repeat* it. | Star, heart, / [star], [heart].",
+  "fd30b7c68b": "A *pattern* has / a part that repeats. | Circle, triangle, / circle, triangle. / I circle the [top] one.",
+  "3a8351f5a9": "The pattern / *keeps going*. | Red, green, red, / [green], [red], [green].",
+  "ddfa0fdb41": "A *pattern* has / a part that repeats. | Star, moon, star, moon. / This is a [star, moon] pattern.",
+  "5df4b8855e": "Blue, yellow / *repeats*. | The last is blue. / [Yellow] comes next.",
+  "ee73f0d4fa": "Blue, blue, yellow / *repeats*. | Next: [blue], [blue], [yellow]."
+ }
+}

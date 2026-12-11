@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-10s-across-a-100",
+ "lines": {
+  "b6f1383f6d": "Give the split: 7 is 1 and 6 is written. Student does 9 + 1 = 10, then 10 + 6.",
+  "e75c33d893": "Prerequisite first: count the equal parts, 2. Then say: 2 equal parts are halves.",
+  "a13b83f018": "Say it first: the long hand is on 12, so it is o'clock. Student reads only the short hand.",
+  "a1c313a886": "Smaller: count in 3s from 3 first: 3, 6, 9, 12. Then 15, 18, and the next.",
+  "3fe5b0cb79": "Prerequisite first: 7 + ? = 10. Then 70 + ? = 100.",
+  "132af7c0f1": "Smaller: count in 10s past 100 first: 80, 90, 100, 110. Then 280, 290.",
+  "98e4c71fa4": "Prerequisite first: 5 is 2 and ?. Then 50 is 20 and ?",
+  "648f63bd67": "Prerequisite first: count in 10s to 100 aloud. Say: 10 tens make 1 hundred. Then the 3 words.",
+  "1c0a41f490": "Smaller: count on 3 tens from 70 first: 80, 90, 100. Then 6 tens from 270.",
+  "f5accdf35e": "Give the split: 50 is 20 and 30 is written. Student does 583 + 20, then + 30.",
+  "7236876101": "Prerequisite first: 8 + 5 = 13. Then say it in tens: 8 tens + 5 tens = 13 tens.",
+  "6d479038ef": "Prerequisite first: 5 + ? = 10. Then 50 + ? = 100. Then 250 to 300.",
+  "a9857b2a8e": "Give the first step: the jump 465 + 40 = 505 is drawn. Student jumps to 525 and adds the jumps.",
+  "2153318327": "Prerequisite first: 7 + 5 = 12, so 7 tens + 5 tens = 12 tens. Then 271 + 50.",
+  "40cce09218": "Smaller: 61 + 50 first (11 tens is 1 hundred and 1 ten). Then 261 + 50.",
+  "7af5be0cc1": "Give the split: 60 is 20 and 40 is written. Student jumps + 20 to 404, then + 40.",
+  "34b90bb67e": "Choice of 2: show only 3 and 4. Student tries 772 + 30, then 772 + 40.",
+  "cea863d057": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "69f00d7d42": "Smaller: 10 more than 90 first (100). Then 10 more than 490.",
+  "61cc9093eb": "Prerequisite first: 6 + 4 = 10, so 560 + 40 = 600. Then 90 is 40 and ?",
+  "e5d5371413": "Prerequisite first: 5 + 7 = 12. Then 5 tens + 7 tens = 12 tens, 1 hundred and 2 tens.",
+  "77e62e9451": "Prerequisite first: 1 + ? = 10. Then 10 + ? = 100. Then 610 + ? = 700.",
+  "73a846fe1b": "Fewer: do step 1 only, 175 + 40. Then give 215 and do step 2.",
+  "b1a03baaf2": "Prerequisite first: 6 + 7 = 13. Then 6 tens + 7 tens = 13 tens, 1 hundred and 3 tens."
+ }
+}

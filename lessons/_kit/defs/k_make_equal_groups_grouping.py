@@ -32,7 +32,7 @@ L = dict(
     student_intro="In this lesson we will put things into equal groups. Then we count the groups.",
     warm4=W4, warm=WARM, warm_domains=["Counting", "Shape", "Compare", "Count to 100"],
     prereq=[
-        dict(q=f'Count in 2s.{big("2, 4, 6,")}{big("{B}")}', a="8",
+        dict(q=f'Count in 2s.{big("2, 4, 6, {B}")}', a="8",
              slide="Count in 2s: 2, 4, 6, ___"),
         dict(q=f'How many in each group?{vis(ring_rows([3, 3, 3], "apple", s=48))}{big("{B}")}', a="3",
              slide="How many apples in each group?"),

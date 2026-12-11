@@ -1,0 +1,30 @@
+{
+ "slug": "g4-count-through-zero-in-multiples",
+ "lines": {
+  "3003d6793e": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "2a01386987": "Smaller: 53 − 48 first (one exchange). Then 653 − 248.",
+  "9e9d2c3d2b": "Choice of 2: is 347 closer to 340 or 350? Point on a line with 345 marked.",
+  "b2a1cb1e74": "Smaller: a 3 cm by 2 cm rectangle first (3 × 2 = 6). Then 6 cm by 4 cm.",
+  "0d5042e3d7": "Act it out: step back on a floor number line from 2, saying each number.",
+  "ff298583a5": "Prerequisite first: 3 + 3 = 6. Then 6 + 3.",
+  "23bb019489": "Give the fact: 4 × 5 = 20 is written. Student says 20 ÷ 4.",
+  "9c81ed8409": "Prerequisite first: count back through 0 in 1s, 2, 1, 0, −1, −2. Then in 2s.",
+  "2078e7befd": "Smaller: count back in 2s from 2 to −2 first. Then from 6 to −8.",
+  "92a6c8dc07": "Give the first step: the step is 5, written. Student counts back from 0 in 5s.",
+  "b7a2657d15": "Give the split: 5 is 2 and 3 is written. Student jumps 2 to 0, then 3 more.",
+  "6d98eedaef": "Smaller: count back in 3s from 3 to −3 first. Then on to −12.",
+  "206ac731cf": "Prerequisite first: −22, −24, −26 on a number line. Ask, going up or down?",
+  "16915143f7": "Fewer: check −1 to 2 only. Count the jumps on a number line.",
+  "75e7bf5444": "Smaller: from −6 m to 0 m first (2 minutes). Then from −15 m.",
+  "80e148c3c7": "Give the first step: 0 is written. Student counts back in 2s past 0.",
+  "801a3dbc38": "Give the first step: the step is 6, written. Student counts back from 12.",
+  "8bdb4c77be": "Prerequisite first: count back 4 from 1 on a number line, hop by hop. Then from −3.",
+  "05e16ee6d0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "098b9b84dc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fd4919d92b": "Smaller: count on in 4s from −4 to 4 first. Then from −16.",
+  "9e50ce49cb": "Give the first step: −12 + 2 = −10 is written. Student counts on 2 more times.",
+  "7ef29e89e2": "Choice of 2: show only a) −1 and b) −3. Count 4 hops back from 1.",
+  "9525999743": "Partly done: 15, 10, 5, 0 are written. Student counts on back past 0, then circles.",
+  "f7eff0deaf": "Give the split: 5 is 2 and 3 is written. Student jumps 2 to 0, then 3 more."
+ }
+}

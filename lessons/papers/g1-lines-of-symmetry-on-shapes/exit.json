@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Lines of symmetry on shapes",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Lines_of_symmetry_on_shapes-exit-1",
+   "n": 1,
+   "prompt": "Draw the vertical line of symmetry.",
+   "kind": "text",
+   "answer_line": "Both sides are the ________",
+   "read_aloud": "Say: \"Draw the vertical line of symmetry.\" Point to the picture.",
+   "ccss": "1.G.A.1, 4.G.A.3",
+   "source_lesson": {
+    "title": "Lines of symmetry on shapes",
+    "url": "lessons/g1-lines-of-symmetry-on-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "a vertical line down the middle of the rectangle and of the triangle. Both sides are the same.",
+   "answer_full": "a vertical line down the middle of the rectangle and of the triangle. Both sides are the same.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296.0 156.0\" width=\"296.0\" height=\"156.0\"><svg x=\"0\" y=\"0\" width=\"101.0\" height=\"156.0\" viewBox=\"0 0 101 156\"><polygon points=\"18.0,18.0 83.5,18.0 83.5,138.0 18.0,138.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg><svg x=\"151.0\" y=\"0\" width=\"145.0\" height=\"156.0\" viewBox=\"0 0 145 156\"><polygon points=\"72.5,18.0 127.1,138.0 18.0,138.0\" fill=\"#ffd9b0\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg></svg>",
+   "work": "<p class=\"frame\">Both sides are the ________</p>",
+   "teacher": {
+    "introduce": "In this problem we draw lines of symmetry on 2 shapes.",
+    "ell": "Read the prompt aloud and gesture “vertical”.",
+    "tier2": "Allow a ruler and a mirror."
+   }
+  },
+  {
+   "id": "G1_Lines_of_symmetry_on_shapes-exit-2",
+   "n": 2,
+   "prompt": "Does this triangle have a vertical line of symmetry? Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "Yes No\nWhen I fold it, the sides do not ____",
+   "read_aloud": "Say: \"Does this triangle have a vertical line of symmetry? Circle Yes or No.\" Point to the picture.",
+   "ccss": "1.G.A.1, 4.G.A.3",
+   "source_lesson": {
+    "title": "Lines of symmetry on shapes",
+    "url": "lessons/g1-lines-of-symmetry-on-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. When I fold it, the two sides do not match.",
+   "answer_full": "No. When I fold it, the two sides do not match.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 166 166\" width=\"166\" height=\"166\"><polygon points=\"18.0,18.0 18.0,148.0 148.0,148.0\" fill=\"#cdeac0\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">When I fold it, the sides do not ____</p>",
+   "teacher": {
+    "introduce": "In this problem we check a triangle for a line of symmetry.",
+    "ell": "Frame given on the sheet.",
+    "tier2": "Allow a cut-out to fold."
+   }
+  }
+ ]
+}

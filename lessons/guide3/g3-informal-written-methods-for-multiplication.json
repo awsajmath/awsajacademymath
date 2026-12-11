@@ -1,7 +1,7 @@
 {"slug": "g3-informal-written-methods-for-multiplication",
  "slides": [
   {"n": 1, "say": "Today we multiply a 2-digit number by a 1-digit number in parts.", "ask": "What are the parts of 24?", "look_for": {"right": "20 and 4: 2 tens and 4 ones.", "mistake": "Says 2 and 4: forgets the 2 is worth 20."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 56 + 37?", "look_for": {"right": "1: 93 · 2: 5/8 · 3: 9:20 · 4: 85 dh", "mistake": "Writes 813 for 56 + 37: does not regroup 13 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 56 + 37?", "look_for": {"right": "1: 93 · 2: 5/8 · 3: 9:20 · 4: 85 dh", "mistake": "Writes 813 for 56 + 37: does not exchange 13 ones."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 5/8 greater than 3/8?", "look_for": {"right": "1: 93 · 2: 5/8 · 3: 9:20 · 4: 85 dh", "mistake": "Writes 3 dh for the coins: counts the coins, not their values."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is the 2 in 24 worth?", "look_for": {"right": "5: 20 · 6: 60 · 7: 72", "mistake": "Writes 6 for 20 × 3: forgets 2 tens × 3 is 6 tens."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "Why is 20 × 3 equal to 60?", "look_for": {"right": "5: 20 · 6: 60 · 7: 72", "mistake": "Writes 612 for 60 + 12: puts the numbers side by side."}},

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-equivalent-lengths-centimetres-and-millimetres",
+ "scripts": {
+  "086171f7c7": "7 groups of *10* / is 7 tens. | 7 × 10 = [70].",
+  "3f31a067ea": "1 m is *100 cm*. / 4 m is 4 hundreds. | 4 m = [400] cm.",
+  "0dbb5b9b34": "*Ones* from ones, / tens from tens. | 6 − 3 = [3] ones. / 8 − 4 = [4] tens. / 86 − 43 = [43].",
+  "6c967c95dd": "Each step / adds *1 ten*. | 30, 40, 50, [60].",
+  "95ab08d3ef": "1 cm has / 10 small marks. / 1 cm is *10 mm*. | 1 cm = [10] mm.",
+  "aff58b615f": "60 is 6 *tens*. | 60 ÷ 10 = [6].",
+  "5c7d7df8bc": "52 is *50 and 2*. | 52 is 50 / and [2].",
+  "586f2a40df": "1 cm is *10 mm*. / I count the cm in 10s. | 10, 20, 30, 40. / 4 cm = [40] mm.",
+  "c5e8d14c55": "One length, / *two names*. / Each cm is 10 mm. | 8 cm is equivalent / to [80] mm.",
+  "8e1c542a01": "Each cm is *10 mm*. / cm to mm is × 10. | 4 × 10 = [40]. / 4 cm = [40] mm.",
+  "f5035c25de": "52 is *50 and 2*. / 50 mm is 5 cm. | 52 mm / = [5] cm [2] mm.",
+  "be7380aeee": "Each bar is 1 cm, / *10 mm*. | 10, 20, 30. / 3 cm = [30] mm.",
+  "249a2ad2df": "20 mm is / 2 *tens* of mm. | 20 mm = [2] cm.",
+  "b8514b928a": "5 cm is *50 mm*. / Then add 3 mm. | 50 + 3 = [53]. / 5 cm 3 mm = [53] mm.",
+  "6a05e5e645": "70 mm is *7 cm*, / not 70 cm. | 72 mm = [7] cm [2] mm. / Tiny is [not right].",
+  "a048e3a69d": "Each cm is *10 mm*. / The line ends at 6 cm. | 6 cm = [60] mm.",
+  "cb9091e410": "7 cm is *70 mm*. / Then add 5 mm. | 70 + 5 = [75]. / 7 cm 5 mm = [75] mm.",
+  "3e06ccf1f1": "5 cm is *50 mm*. / 4 cm 10 mm / is 40 + 10 = 50. | I circle [50 mm] / and [4 cm 10 mm].",
+  "0b98d469ac": "Each cm is *10 mm*. | 7 × 10 = [70]. / 7 cm = [70] mm.",
+  "03a7509e47": "64 is *60 and 4*. / 60 mm is 6 cm. | 64 mm / = [6] cm [4] mm.",
+  "1e0a307bf4": "Each cm is *10 mm*. | 9 × 10 = [90]. / 9 cm = [90] mm.",
+  "07abc50e8c": "40 is 4 *tens*. / mm to cm is ÷ 10. | 40 mm = [4] cm.",
+  "0b6af120c5": "38 is *30 and 8*. / 30 mm is 3 cm. | 38 mm / = [3] cm [8] mm.",
+  "3c5727e612": "4 cm is *40 mm*, / not 400. | 40 + 6 = 46. / 4 cm 6 mm = [46] mm. / It is [False].",
+  "fabd0e970a": "Use the *same unit* first. / 9 cm is 90 mm. | 90 − 65 = [25]. / The pencil is [25] mm longer."
+ }
+}

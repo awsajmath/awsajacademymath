@@ -120,29 +120,29 @@
   },
   {
    "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Even + 2 is always even.",
+   "ask": "Are the numbers all odd, all even, or do they alternate?",
    "look_for": {
     "right": "6, 8, 10: all even",
-    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+    "mistake": "Circles Alternate: does not check each number in the pattern."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Odd + 4 is always odd, because 4 is even.",
+   "ask": "Are the numbers all odd, all even, or do they alternate?",
    "look_for": {
     "right": "13, 17, 21: all odd",
-    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+    "mistake": "Circles Alternate: thinks adding always changes odd to even."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Look at the units digits: 2, 6, 0, 4, 8 are all even.",
+   "ask": "Will 47 be in the pattern, and why?",
    "look_for": {
     "right": "No. Every number is even, and 47 is odd.",
-    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+    "mistake": "Circles Yes: thinks the pattern could reach any number."
    }
   },
   {
@@ -165,8 +165,8 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Keep adding 5: the units digit goes 3, 8, 3, 8.",
+   "ask": "Which units digits are in the pattern?",
    "look_for": {
     "right": "13, 18, 23",
     "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."

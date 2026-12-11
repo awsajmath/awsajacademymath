@@ -1,0 +1,29 @@
+{
+ "slug": "g2-divide-by-3",
+ "scripts": {
+  "8e787f100d": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
+  "a2f4ac2949": "*Count in 3s* / adds 3 each time. | 3, 6, [9], 12, [15].",
+  "526f1291a7": "I take away 6 / in *2 parts*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
+  "7d8934ad78": "Add 3 tens. / Only the *tens* change. | 56, 66, [76]. / 46 + 30 = [76].",
+  "177967c3df": "*Multiply* is equal groups. / 6 groups of 3. | 6 × 3 = [18].",
+  "6035970851": "*Multiples* of 3 / are in the 3 times table. | 3, 6, 9, 12, 15. / [6] and [15] / are multiples of 3.",
+  "300967084c": "Each ring / is a *group of 3*. | There are [4] groups. / 12 ÷ 3 = [4].",
+  "b630068b00": "*Divide* is sharing equally. / Share into 3 groups, / or make groups of 3. | 12 ÷ 3 = [4].",
+  "1c321ce410": "*Share* 1 to each team / in turn. | [2] in each team. / 6 ÷ 3 = [2].",
+  "5658a037f5": "How many *groups of 3* / make 21? | 7 × 3 = 21. / 21 ÷ 3 = [7] plates.",
+  "b93e49480a": "Each jump is 3. / I count the *jumps*. | [8] jumps. / 24 ÷ 3 = [8] boxes.",
+  "6c56ac388c": "I circle / *groups of 3*. | [6] groups of 3. / 18 ÷ 3 = [6].",
+  "aded6fe5c6": "30 shared into / 3 *equal parts*. / 3 × 10 = 30. | Each part is [10]. / 30 ÷ 3 = [10].",
+  "b84912cda3": "*Divide undoes multiply*. / I check with 3 times facts. | [True], [false], [true]. / 27 ÷ 3 = [9], not 8.",
+  "9ef543b8b6": "*Share* 1 to each pot / in turn. | [5] in each pot. / 15 ÷ 3 = [5].",
+  "1d6529c65c": "Each jump is 3. / I count the *jumps*. | [9] jumps to 27. / 27 ÷ 3 = [9] boxes.",
+  "ac18adf48f": "15 ÷ 3 is / *groups of 3*, / not take away 3. | Tiny is [not right]. / 15 ÷ 3 = [5].",
+  "d74277d5aa": "*Share* into 3 bags. / 7 × 3 = 21. | [7] in each bag. / 21 ÷ 3 = [7].",
+  "b61922cbfc": "How many *groups of 3* / make 30? / 10 × 3 = 30. | 30 ÷ 3 = [10].",
+  "a74ec64fa1": "Each ring / is a *group of 3*. | There are [4] groups. / 12 ÷ 3 = [4].",
+  "8995ec8e71": "*Divide undoes multiply*. / 3 × 3 = 9. | 9 ÷ 3 = [3].",
+  "033a02539e": "*Divide undoes multiply*. / 8 × 3 = 24. | [8] groups of 3. / 24 ÷ 3 = [8].",
+  "70a525e1e4": "*Divide undoes multiply*. / 6 × 3 = 18. | 18 ÷ 3 = [6]. / I circle [b].",
+  "81ce2fd17f": "First find / *all the children*. / Then make teams of 3. | 15 + 12 = [27]. / 27 ÷ 3 = [9]. / There are [9] teams."
+ }
+}

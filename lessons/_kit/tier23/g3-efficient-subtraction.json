@@ -1,0 +1,31 @@
+{
+ "slug": "g3-efficient-subtraction",
+ "lines": {
+  "d34b9d57c9": "Give the split: 5 × 8 = 40 is written. Student does 2 × 8 and adds.",
+  "936e18c5f1": "Give the fact: say 1 meter is 100 centimeters. Student writes 100.",
+  "b5d6d587c9": "Act it out: put 4 fourths of a paper circle together. Ask, how many wholes?",
+  "93740b247a": "Prerequisite first: count in 5s from 12 to 4 on a clock. Then read the hour.",
+  "4c3ab49b0b": "Act it out: put 4 fourths of a paper circle together. Ask, how many wholes?",
+  "00521a5953": "Smaller: 15 − ? = 10 first, then 105 − ? = 100.",
+  "00127f2309": "Smaller: 1 less than 20, then 200, then 2,000.",
+  "4236a1fe2d": "Smaller: 70 − 38 first (one exchange). Then 700 − 348.",
+  "ce17da6576": "Say it first: show 2 cube towers. Point to the gap and say difference.",
+  "5bf945414a": "Smaller: 18 − 9 by counting on (9 to 10 to 18) first. Then 2,990 to 3,008.",
+  "e31a2efea9": "Act it out: 2 cube towers. Take 1 off each and ask, is the gap the same?",
+  "6048f28d07": "Give the first step: 699 − 347 is written. Student subtracts with no exchange.",
+  "02ffa66677": "Give the first step: 696 to 700 is +4, written. Student jumps to 704.",
+  "16cb627b4a": "Give the first step: 5,899 − 1,651 is written. Student subtracts with no exchange.",
+  "cb5eff0fce": "Smaller: 85 − 19 first (85 − 20, add 1). Then 7,385 − 1,999.",
+  "6eb6cedb21": "Act it out: 2 cube towers. Take 1 off each; ask, is the gap the same?",
+  "dcf370ad90": "Give the first step: 897 to 900 is +3, written. Student jumps to 902.",
+  "3f3a62d68b": "Give the first step: 5,999 − 2,144 is written. Student subtracts with no exchange.",
+  "2acf348886": "Give the first step: 2,999 − 1,782 is written. Student subtracts.",
+  "e5d4eda927": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d7e0e4eda9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e0a9d38574": "Give the first step: 1,894 to 1,900 is +6, written. Student jumps to 1,902.",
+  "fc3ffbbd13": "Give the first step: 2,027 − 2,000 = 27 is written. Student adds 1 back.",
+  "4fbe04a394": "Fewer: check 2 cards only: 2,999 − 1,275 and 2,999 − 1,276. Did both numbers change?",
+  "4ab00cc080": "Give the first step: 5,147 − 1,000 = 4,147 is written. Student adds 3 back.",
+  "90e2fd4917": "Pair it: 10 − 9 as 10 − 10 + 1 first. Then explain Eva."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-1-digit-number-by-10",
+ "scripts": {
+  "9b4bdf707e": "*Multiply* is / equal groups. | 7 groups of 4. / 7 × 4 = [28].",
+  "0f730e1f7a": "*Tenths* are the first place / after the decimal point. | 3 tenths / is [0.3].",
+  "e3d2c9bbb1": "Ones under ones. / 10 ones make 1 ten. / I *exchange* in the ones. | 2,436 + 1,258 / = [3,694].",
+  "a7a40e3184": "I count the *greatest* coins first, / then count on. | 25, 50, 60, 65. / The total is [65] dh.",
+  "6a05e11c9d": "30 is 3 tens. / ÷ 10 moves the 3 / *1 place right*. | 3 tens ÷ 10 / is 3 ones. / 30 ÷ 10 = [3].",
+  "2307c0db49": "1 one split / into 10 *equal parts*. / Each part is 1 tenth. | 1 one = [10] tenths.",
+  "41603f94e2": "300 is 3 hundreds. / ÷ 10 moves the 3 / *1 place right*. | 3 hundreds ÷ 10 / is 3 tens. / 300 ÷ 10 = [30].",
+  "a8d6f7877b": "1 one is 10 tenths. / Every digit moves / *1 place right*. | 3 ÷ 10 = [0.3]. / 3 ones become [3 tenths].",
+  "8838016448": "1 one is / *10 tenths*. / I share into 10 groups. | 1 ÷ 10 = [0.1].",
+  "bfa5850ae0": "5 ones are / *50 tenths*. / 10 equal groups. | Each group is [5] tenths. / 5 ÷ 10 = [0.5].",
+  "3148ec4c60": "÷ 10 moves the digit / *1 place right*. / 0 holds the ones. | 3 ones ÷ 10 / is [3 tenths]. / 3 ÷ 10 = [0.3].",
+  "d20552dc01": "4 ones are / *40 tenths*. / 10 equal groups. | Each group is [4] tenths. / 4 ÷ 10 = [0.4].",
+  "4b5d9f9120": "÷ 10 moves the digit / *1 place right*. / 0 holds the ones. | 7 ÷ 10 = [0.7].",
+  "abaefa7a57": "Share into 10 parts / or move 1 place right. / *Same answer*. | 4 ÷ 10 = 0.4 / both ways. / I circle [c], [both].",
+  "f37a02b196": "I work out / *each side*. | 2 ÷ 10 = [0.2]. / 10 ÷ 2 = [5]. / 0.2 is [less] than 5.",
+  "8b24b5af53": "÷ 10 moves the digit / *1 place right*. / 0 holds the ones. | 6 ÷ 10 = [0.6].",
+  "cf4552bd26": "2 ones are / *20 tenths*. / 10 equal groups. | Each group is [2] tenths. / 2 ÷ 10 = [0.2].",
+  "d2452ed1f5": "0.8 is *8 tenths*. / 8 tenths came / from 8 ones. | 7 ÷ 10 = [0.7]. / [8] ÷ 10 = 0.8.",
+  "d1607bdbe2": "0.5 is / *5 tenths*. | 5 ÷ 10 is [yes]. / 5 tenths is [yes]. / 50 ÷ 10 and 0.05 are [no].",
+  "5cfa8001a1": "0.8 is *8 tenths*. / 8 tenths came / from 8 ones. | 7 ÷ 10 = [0.7]. / [8] ÷ 10 = 0.8.",
+  "2dbf5aebbe": "6 ones ÷ 10 / is *6 tenths*. | 6 ÷ 10 = [0.6].",
+  "672bac4489": "9 ones ÷ 10 / is *9 tenths*. | [9 tenths]. / 9 ÷ 10 = [0.9].",
+  "56a48275eb": "Divide by 10: / the digit moves / *1 place right*. | 4 ÷ 10 = 0.4 is [true]. / 6 ÷ 10 = 60 is [false]. / 1 ÷ 10 = 0.1 is [true].",
+  "a2150b54c5": "I work out each side, / then *compare the tenths*. | 0.7 is [greater] than 0.3. / 0.4 [=] 0.4.",
+  "305ee0bdb9": "First add, / then *share* into 10 bags. | 4 + 3 = [7] kg. / 7 ÷ 10 = [0.7] kg / in each bag."
+ }
+}

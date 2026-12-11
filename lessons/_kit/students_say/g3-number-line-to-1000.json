@@ -1,0 +1,32 @@
+{
+ "slug": "g3-number-line-to-1000",
+ "scripts": {
+  "971076fa97": "× 4 is *double*, / then double again. | Double 7 is 14. / Double 14 is [28]. / 7 × 4 = [28].",
+  "e24e14a966": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 14 − 7 = [7]. / 7 − 3 = [4] tens. / 84 − 37 = [47].",
+  "14d16b9c93": "I count the *riyals* first, / then the dirhams. | The note is QR 5. / The coin is [50] dirhams. / It is [QR 5 and 50 dh].",
+  "5408f78ad2": "The short hand / shows the *hour*. / I count the minutes in 5s. | 8 × 5 = [40] minutes. / It is [3:40].",
+  "2ca191dd74": "*100 less* changes / the hundreds digit. | 7 hundreds become 6 hundreds. / 100 less than 700 / is [600].",
+  "04068ef48c": "*Divide* is sharing equally. / 10 groups of 100 / make 1,000. | 1,000 ÷ 10 = [100].",
+  "f707d858aa": "The *difference* is 100. / There are 5 intervals. | 100 ÷ 5 = [20]. / Each interval is worth [20].",
+  "e2f76a3457": "An *interval* is the gap / between two marks. / Difference ÷ intervals. | Then I [count on].",
+  "1fc7e0193f": "The *difference* is 1,000. / There are 10 intervals. | 1,000 ÷ 10 = [100]. / Each interval is worth 100. / [100], [200], [300] ... [900].",
+  "4c14f92a27": "Each *interval* is worth 100. / I count on to each arrow. | 100, 200, 300. / The arrows point / to [300] and [700].",
+  "e716da7a3b": "The *midpoint* is halfway / between two marks. | 350 is halfway / from 300 to 400. / The arrows are [350] and [550].",
+  "d19f13d268": "The *difference* is 500. / There are 5 intervals. / 500 ÷ 5 = 100 each. | 500, [600], [700], / [800], [900].",
+  "76722a4b72": "The *difference* is 100. / There are 10 intervals. | 100 ÷ 10 = [10] each. / [310], [320] ... [390].",
+  "c96ff053c6": "The *difference* is 500. / There are 10 intervals. | 500 ÷ 10 = [50] each. / The arrows are [150], / [350] and [450].",
+  "eb39b3603c": "Each *interval* is worth 100. / The *midpoint* is halfway. | 250 is halfway / from [200] to [300]. / 650: [600] to [700].",
+  "82dafed4b5": "The *midpoint* is halfway. / The difference is 100. | 100 ÷ 2 = [50]. / 500 + 50 = [550].",
+  "37ff2a2dd4": "The *difference* is 500. / There are 5 intervals. | 500 ÷ 5 = [100] each. / The arrows are [200] / and [400].",
+  "15b1e54385": "I *start* at 500. / The difference is 500. / There are 5 intervals. | 500 ÷ 5 = [100] each. / The arrows are [600] / and [900].",
+  "9d0e447437": "The *difference* is 1,000. / There are 10 intervals. | 1,000 ÷ 10 = [100] each. / The arrows are [400] / and [900].",
+  "e9cf73afc7": "The *difference* is 1,000. / There are 10 intervals. | 1,000 ÷ 10 = [100] each. / The arrow is on [800].",
+  "76ded3df7d": "The *midpoint* is halfway. / The difference is 100. | 100 ÷ 2 = [50]. / 800 + 50 = [850].",
+  "1d8437bf98": "Each *interval* / is worth 100. | 0, 100, [200], [300].",
+  "b721d64142": "Each *interval* is worth 250. / I jump 1 interval from 0. | 0 + 250 = [250]. / B = [250].",
+  "8510ee3d97": "The *difference* is 200. / There are 10 intervals. | 200 ÷ 10 = [20]. / Each interval is worth [20]. / Tiny is [not] correct.",
+  "a2cf893ef0": "The *difference* is 100. / There are 10 intervals. / 100 ÷ 10 = 10 each. | I count on in 10s. / The arrows are [420], / [450] and [480].",
+  "c3125ba22c": "The *midpoint* is 500. / Halfway to 500 is 250. / I *estimate*. | The arrows are / about [250] / and about [900].",
+  "0e0923965e": "A scale is / a *number line*. / 1,000 ÷ 10 = 100 g. | 100, 200, 300. / The arrow goes / on the [3rd] mark."
+ }
+}

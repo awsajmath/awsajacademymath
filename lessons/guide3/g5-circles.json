@@ -16,7 +16,7 @@
    "ask": "What comes after 0.25, 0.5, 0.75?",
    "look_for": {
     "right": "1: 96 · 2: 1 · 3: 8 · 4: 3.5",
-    "mistake": "Writes 0.100 for 2: adds 75 + 25 hundredths but does not regroup to 1."
+    "mistake": "Writes 0.100 for 2: adds 75 + 25 hundredths but does not exchange to 1."
    }
   },
   {
@@ -111,15 +111,42 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is the diameter when the radius is 4 cm?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 8 · 2: 6 · 3: 7 km; 4.5 mm; 6.3 cm; 8 cm · 4: Yes. The diameter is 2 radii, so it is 2 times as long as the radius.",
-    "mistake": "Halving: 2 cm."
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "7 km",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "” Is Dana right?",
+   "look_for": {
+    "right": "Yes. The diameter is 2 radii, so it is 2 times as long as the radius.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is the diameter always longer than the radius?",
    "look_for": {
@@ -128,7 +155,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is half of 7?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "A diameter goes through the center.",
    "ask": "Which circle shows a diameter?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "The diameter is 2 times the radius.",
    "ask": "What is 2 × 15?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Check each sentence.",
    "ask": "Is every line across a circle a diameter?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Look at both parts of the big radius.",
    "ask": "What is the big radius?",
    "look_for": {

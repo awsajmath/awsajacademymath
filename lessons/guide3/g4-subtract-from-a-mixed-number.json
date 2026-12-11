@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "say": "5/14 is more than 4/14, so keep the whole and subtract the fractions.",
+   "ask": "Can you take 4/14 from 5/14?",
    "look_for": {
     "right": "No. Keep the whole: 5/14 − 4/14 = 1/14 , so 2 1/14 .",
-    "mistake": "Answers without using the picture or the numbers in the problem."
+    "mistake": "Says Yes: changes 2 5/14 to 33/14 when there is no need."
    }
   },
   {

@@ -43,7 +43,7 @@
    "ask": "What is 180 − 70?",
    "look_for": {
     "right": "5: 48 · 6: 110° · 7: Yes",
-    "mistake": "Item 5: writes 58: regroups the ones but does not take 1 from the tens."
+    "mistake": "Item 5: writes 58: exchanges the ones but does not take 1 from the tens."
    }
   },
   {
@@ -120,15 +120,42 @@
   },
   {
    "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "Which angle is opposite the 48°?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: a = 48° · 2: a = 105° · 3: a = 116°, b = 64°, c = 116° · 4: a = 140 ÷ 2 = 70°; b = 180 − 70 = 110°",
-    "mistake": "Writing a = 132° for 1: uses the straight line."
+    "right": "a = 48°",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "a = 105°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "a = 116°, b = 64°, c = 116°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "a = 140 ÷ 2 = 70°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 140 ÷ 2?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Which angle is on a straight line with 132°?",
    "look_for": {
@@ -146,16 +173,7 @@
    }
   },
   {
-   "n": 17,
-   "say": "Use the straight line, then opposite angles.",
-   "ask": "What is 180° − 125°?",
-   "look_for": {
-    "right": "x = 55°, y = 125°, z = 55°",
-    "mistake": "Writing x = 125°: thinks x is opposite."
-   }
-  },
-  {
-   "n": 18,
+   "n": 20,
    "say": "Look at where a and 30° sit on the lines.",
    "ask": "What is 180° − 30°?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Look at where a and b sit on the lines.",
    "ask": "What do a and b add up to?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Check each picture for 2 straight lines that cross.",
    "ask": "Do the lines in C cross?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "a and b make 180°, and b is 2 times a.",
    "ask": "How many equal parts make 180°?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Look across the crossing point from a.",
    "ask": "Which angle is opposite the 140°?",
    "look_for": {

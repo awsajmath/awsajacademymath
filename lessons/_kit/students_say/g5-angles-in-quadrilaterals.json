@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-quadrilaterals",
+ "scripts": {
+  "dc1da7d54b": "12 × 8 is 10 eights / and *2 more* eights. | 80 + 16 = [96]. / 12 × 8 = [96].",
+  "86cdaa136b": "*Vertically opposite* angles / are equal. | The opposite angle / is [40°].",
+  "d727352d30": "*Volume* is 1 layer / times the number of layers. | 5 × 3 = [15]. / 15 × 2 = [30]. / The volume is [30] cm³.",
+  "62cf9a3b55": "The *denominator* 4 / shares 20 into 4 equal parts. | 20 ÷ 4 = [5]. / 3 × 5 = [15]. / 3 fourths of 20 is [15].",
+  "9fb3936def": "The 3 angles of a triangle / make a straight line. | They *sum to* [180°].",
+  "0737f7d6df": "A triangle's angles / *sum to 180°*. | 70 + 50 = [120]. / 180° − 120° = [60°].",
+  "89e8611025": "I *count on* / from 285 to 360. | 15 + 60 = [75]. / 360 − 285 = [75].",
+  "b4e8545455": "1 line splits a *quadrilateral* / into 2 triangles. | 2 × 180° = [360°]. / The angles sum to [360°].",
+  "89dac3ad8e": "A square has / 4 *right angles*. | 4 × 90° = [360°].",
+  "e2c2415ece": "1 line makes / *2 triangles*. / Each triangle is 180°. | 2 × 180° = [360°].",
+  "9b1cbf451b": "A quadrilateral's angles / *sum to 360°*. / I add, then subtract. | 90 + 90 + 105 = [285]. / 360° − 285° = [75°].",
+  "31021131f2": "A quadrilateral's angles / *sum to 360°*. / I add, then subtract. | 87 + 113 + 91 = [291]. / 360° − 291° = [69°].",
+  "d7df66d925": "In a parallelogram, / *opposite angles* / are equal. | x is opposite 80°. / x = [80°].",
+  "08be1dc0c5": "3 right angles make 270°. / The angles *sum to 360°*. | 360° − 270° = [90°]. / 4 right angles, / so Tiny is [false].",
+  "f492fb11f7": "The 4 angles / must *sum to 360°*. | 100 + 80 = 180. / 2 × 180 = [360]. / I circle [b].",
+  "caedc84287": "A quadrilateral's angles / *sum to 360°*. | 90 + 63 + 90 = [243]. / 360° − 243° = [117°].",
+  "cf52d8ebca": "A quadrilateral's angles / *sum to 360°*. | 70 + 110 + 80 = [260]. / 360° − 260° = [100°].",
+  "af994d5d6c": "A quadrilateral's angles / *sum to 360°*. | 57 + 123 + 123 = [303]. / 360° − 303° = [57°].",
+  "e919731474": "In a parallelogram, / *opposite angles* / are equal. | c is opposite 45°. / c = [45°].",
+  "40e333d68a": "A set works / when it *sums to 360°*. | Yes: [90, 90, 90, 90], / [100, 100, 80, 80] / and [150, 30, 150, 30].",
+  "d61f4393fe": "104 + 68 = 172. / The 2 *equal angles* / share the rest. | 360 − 172 = [188]. / 188 ÷ 2 = [94]. / x = [94°].",
+  "e80cd05b92": "A quadrilateral's angles / *sum to 360°*. | 64 + 156 + 43 = [263]. / 360° − 263° = [97°].",
+  "89b337bb02": "A quadrilateral's angles / *sum to 360°*. | 90 + 90 + 130 = [310]. / 360° − 310° = [50°].",
+  "44d0916bb3": "A quadrilateral's angles / *sum to 360°*. | 85 + 95 + 120 = [300]. / 360° − 300° = [60°]. / x = [60°].",
+  "1635f04e52": "*Equal sides* do not make / right angles. | The angles are 61° and 119°. / Tiny is [false]. / It is a [rhombus]."
+ }
+}

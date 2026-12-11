@@ -79,7 +79,7 @@ section{{background:var(--paper);border:1px solid var(--line);border-radius:14px
 h2{{font-size:22px;margin:0 0 6px}} p{{margin:4px 0}}
 .model{{display:flex;gap:14px;align-items:flex-start}} .model .pic{{flex:0 0 34%}} .pic>svg{{display:block;width:100%;height:240px}}
 .rule{{font-weight:700;background:var(--hi);border-radius:8px;padding:4px 8px}} .voc b{{font-weight:700}}
-ol.q{{list-style:none;margin:0;padding:0;display:grid;gap:8px}} ol.q li{{display:flex;gap:10px}} ol.q .n{{font-weight:700;min-width:26px;height:26px;border-radius:13px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:15px}}
+ol.q{{list-style:none;margin:0;padding:0;display:grid;gap:8px}} ol.q li{{display:flex;gap:10px}} ol.q .n{{font-weight:700;min-width:30px;width:30px;height:30px;border-radius:50%;background:#1f4e8c;color:#fff;display:grid;place-items:center;font-size:16px;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 ol.q .pic{{max-width:420px}} ol.q .pic>svg{{height:150px}} .a{{color:#2E5D34}}
 .script p{{margin:3px 0}} .script b{{display:inline-block;min-width:110px}} .time{{color:var(--ink2);font-size:17px}}
 .bar{{display:flex;gap:10px;margin:0 0 10px}} .bar a,.bar button{{font:inherit;font-size:17px;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}}
@@ -94,7 +94,7 @@ body:not(.long) .l{{display:none}} body.long .s{{display:none}}
  body{{background:#fff;font-size:10.5pt;line-height:1.3}} main{{padding:0;max-width:none}} .bar{{display:none}} .more{{font-size:9pt;margin:0 0 4px}} .more a{{text-decoration:none}}
  h1{{font-size:17pt}} .lv{{font-size:12pt}} .meta{{font-size:9pt}} .ican{{font-size:11.5pt}} h2{{font-size:12pt;margin-bottom:3px}}
  header{{margin-bottom:6px;padding-bottom:4px}} .grid{{gap:6px}} section{{padding:5px 8px;border-radius:8px;break-inside:avoid}}
- .grid{{grid-template-columns:1fr 1fr}} .pic>svg{{height:110px}} ol.q .pic{{float:right;margin:0 0 2px 6px;width:36%}} ol.q .pic>svg{{height:66px}} ol.q li>div{{flex:1;overflow:hidden}} ol.q{{gap:3px}} .model{{flex-direction:column;gap:4px}} .model .pic{{flex:none;width:60%}} ol.q .n{{min-width:18px;height:18px;font-size:9pt}}
+ .grid{{grid-template-columns:1fr 1fr}} .pic>svg{{height:110px}} ol.q .pic{{float:right;margin:0 0 2px 6px;width:36%}} ol.q .pic>svg{{height:66px}} ol.q li>div{{flex:1;overflow:hidden}} ol.q{{gap:3px}} .model{{flex-direction:column;gap:4px}} .model .pic{{flex:none;width:60%}} ol.q .n{{min-width:6mm;width:6mm;height:6mm;font-size:10pt}}
  .time{{font-size:9pt}} .script b{{min-width:0}}
 }}
 </style>

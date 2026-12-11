@@ -1,0 +1,28 @@
+{
+ "slug": "g2-subtract-1s-across-a-10",
+ "scripts": {
+  "0992c41c6c": "7 and 3 *make 10*. | 10 − 3 = [7].",
+  "31f7c7253a": "There are *enough ones*, / so only the ones digit changes. | 6 − 4 = [2]. / So 76 − 4 = [72].",
+  "cba96fc736": "The digit's *place* / gives its value. / 2 tens is 20. | 520 = 500 + [20].",
+  "2f823431ee": "Subtract *tens* like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens. / 50 − 20 = [30] dirhams.",
+  "4fd3e4cd87": "36 is 30 and 6. / I take *all the ones*. | 36 − [6] = 30.",
+  "db22681506": "The 2 *parts* / make the whole. | 5 and [3] make 8. / 8 = 5 + [3].",
+  "826200932e": "I take 3 / *from a ten*. / 10 − 3 = 7. | 4 tens are left. / 50 − 3 = [47].",
+  "0e592f9eb9": "The ones *run out*. / I jump back to 240 first. / 8 is 5 and 3. | 245 − 5 = [240]. / 240 − 3 = [237].",
+  "9821128002": "The ones *run out*. / 5 is 2 and 3. / I take 3 from a ten. | 32 − 2 = [30]. / 30 − 3 = [27].",
+  "fc04b8021b": "I jump back / to the *ten* first. / 8 is 5 and 3. | 245 − 5 = [240]. / 240 − 3 = [237].",
+  "2f0e2f2595": "I take the *ones* first. / 7 is 3 and 4. | 43 − 3 = [40]. / 40 − 4 = [36].",
+  "28e9319140": "I jump back / to the *ten* first. / 5 is 1 and 4. | 341 − 1 = [340]. / 340 − 4 = [336].",
+  "5380a83c61": "It *crosses a 10* / when there are fewer ones / than I take. | I circle [a], [b] / and [d].",
+  "5c3a0c190f": "I jump back / to the *ten* first. / 5 is 3 and 2. | 63 − 3 = 60. / 60 − 2 = [58]. / 63 − 5 = [58].",
+  "113808e28a": "I jump back / to the *ten* first. / 9 is 6 and 3. | 526 − 6 = [520]. / 520 − 3 = [517].",
+  "76707ed898": "I take away *two times*. / I start from / the last answer. | 72 − 5 = [67]. / 67 − 4 = [63]. / [63] dirhams are left.",
+  "81be7b2829": "I jump back / to the *ten* first. / 6 is 2 and 4. | 452 − 2 = [450]. / 450 − 4 = [446].",
+  "f2249328e9": "The ones *run out*. / 6 is 4 and 2. / I take 2 from a ten. | 24 − 4 = [20]. / 20 − 2 = [18].",
+  "0e23610594": "I jump back / to the *ten* first. / 4 is 1 and 3. | 371 − 1 = [370]. / 370 − 3 = [367].",
+  "ca8671cfa0": "I jump back / to the *ten* first. / 7 is 4 and 3. | 254 − 4 = 250. / 250 − 3 = [247]. / I circle [b].",
+  "a4a7b4bed6": "5 ones *cannot give* 8. / I jump to 90, / then 3 more. | 95 − 5 = [90]. / 90 − 3 = [87]. / Ali did 8 − 5.",
+  "bd16601692": "561 has *only 1 one*. / I take 3, / so the ones run out. | It crosses: [Yes]. / 560 − 2 = [558].",
+  "754ed69499": "I *check* each fact. / 238 has enough ones. | 561 − 3 = 558 / is [true]. / 238 − 7 = [231], so [false]."
+ }
+}

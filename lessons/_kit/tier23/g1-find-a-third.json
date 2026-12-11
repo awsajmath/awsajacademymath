@@ -1,0 +1,29 @@
+{
+ "slug": "g1-find-a-third",
+ "lines": {
+  "d2c21cc8d9": "Give the split: 7 is 2 and 5 is written. Student does 8 + 2, then 10 + 5.",
+  "67e2e2581f": "Smaller: count 10 dh and 1 dh first (11 dh). Then 10, 10 and 1.",
+  "b1506eb4ef": "Prerequisite first: show 3 o'clock. Move the long hand to 6. Say half past 3.",
+  "583587bf7d": "Prerequisite first: 7 − 4 = 3. Then say it as tens: 7 tens − 4 tens.",
+  "ca78e02d6c": "Pair it: show a bar in 3 equal parts, then 3 unequal parts. Ask, which are equal?",
+  "5b0654659c": "Smaller: share 3 onto 3 plates first (1 each), then 9.",
+  "c1d5b295d1": "Smaller: half of 4 first, then half of 8.",
+  "b626ade9a8": "Smaller: a third of 3 first (1 each). Then a third of 9.",
+  "de72755c00": "Smaller: share 6 into 3 groups first, then 9.",
+  "ca2b070022": "Choice of 2: 4 or 5 in each part? Count 5, 10, 15.",
+  "cf167b37e0": "Point: cover 2 rows. Student counts only 1 row.",
+  "56ee5c5dea": "Smaller: share 3 onto 3 plates first (1 each), then 6.",
+  "14a63c668e": "Prerequisite first: half of 12 is 6. Then ask, is a third the same as a half?",
+  "3e544cff00": "Give the first step: write 4 in all 3 parts. Student counts 4, 8, 12.",
+  "632bd430f0": "Point: student points to the ringed plate and counts.",
+  "8da4ccba4c": "Point: cover 2 rows. Student counts only the ringed row.",
+  "b3efc5ccc7": "Choice of 2: 2 or 3 in each part? Count 3, 6, 9.",
+  "96897244fb": "Smaller: a third of 6 first, then a third of 18.",
+  "bb778be39e": "Fewer: do 9 only, then 18. Ask, 3 in each makes 9?",
+  "dc6171b8a3": "Prerequisite first: count Tiny's groups (4). Ask, a third needs how many groups?",
+  "c09cc0caba": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1225dc2e0c": "Choice of 2: show only 3 and 7. Count 7, 14, 21.",
+  "372b37ce07": "Give the first step: a third of 18 is 6 red is written. Student does 18 − 6.",
+  "de685f7b1b": "Choice of 2: 6 or 9 in each part? Count 6, 12, 18."
+ }
+}

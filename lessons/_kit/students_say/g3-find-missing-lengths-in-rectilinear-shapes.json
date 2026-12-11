@@ -1,0 +1,30 @@
+{
+ "slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+ "scripts": {
+  "227886dfff": "6 × 4 is / *double* 3 × 4. / 3 × 4 = 12. | 12 + 12 = [24]. / So 6 × 4 = [24].",
+  "c8fe4b4cd6": "The short hand / shows the *hour*. / The long hand shows minutes. | 45 and 2 more / is [47] minutes. / It is [3:47].",
+  "244def64ce": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 12 − 7 = [5]. / So 532 − 127 = [405].",
+  "61014eecfd": "*Half* is 1 of / 2 equal parts. | 10 + 10 = 20. / Half of 20 is [10].",
+  "c150d46830": "*Subtract* finds the missing part. / I count on from 6. | 11 − 6 = [5].",
+  "fff74ed3ea": "The whole is 9. / One *part* is 3. | 9 − 3 = [6]. / The other part is [6].",
+  "2be1c64eed": "*Opposite sides* / of a rectangle / are equal. | The bottom is [8] cm.",
+  "8e6a5d2fb4": "The 2 *parts* / make the whole length. | Across parts make the [whole width]. / Up and down parts / make the [whole height].",
+  "4b6b7467c7": "The 2 vertical *parts* / make the whole side. | 4 + 3 = [7]. / The side is [7] cm.",
+  "4ff7be4a5e": "The bottom is the *whole*. / The top is a *part*. | 8 − 4 = [4]. / The side is [4] cm.",
+  "afc5665cdc": "A missing *part* / is the whole / take away the part. | 12 − 7 = [5]. / The part is [5] cm.",
+  "cf8bd58a0f": "The bottom, 10 cm, / is the *whole*. / The step, 6 cm, is a part. | 10 − 6 = [4]. / The top is [4] cm.",
+  "ec147e3ad1": "The 2 vertical *parts* / make the whole side. | 5 + 4 = [9]. / The left side is [9] cm.",
+  "88af638287": "a is a *part*, so I subtract. / b is a *whole*, so I add. | a: 12 − 5 = [7] cm. / b: 3 + 5 = [8] cm.",
+  "b3ce110efe": "The top is a *part* / of the 10 cm bottom. / A part: I subtract. | 10 − 2 = [8]. / I circle [b].",
+  "34521cb761": "The 2 vertical *parts* / make the whole side. | 3 + 5 = [8]. / The side is [8] cm.",
+  "069ec0d0a5": "The bottom is the *whole*. / The top is a *part*. | 9 − 5 = [4]. / The side is [4] cm.",
+  "7e157dd722": "*Opposite sides* / of a rectangle / are equal. | The bottom is [15] m.",
+  "c0c7baeacb": "The top and the step / are the *parts*. / The bottom is the whole. | 6 + 7 = [13]. / The bottom is [13] cm.",
+  "84f0f80578": "a and b are *parts*, / so I subtract. | a: 15 − 9 = [6] cm. / b: 11 − 4 = [7] cm.",
+  "b4545fb7a6": "The bottom is the *whole*. / The top is a *part*. | 6 − 4 = [2]. / The step is [2] cm.",
+  "1853610161": "The 2 vertical *parts* / make the whole side. | 4 + 3 = [7]. / The side is [7] cm.",
+  "eaafc0ca67": "The left side is the *whole*. / The drop is a *part*. | 11 − 4 = [7]. / The side is [7] cm.",
+  "d5cb44d12d": "The bottom is the *whole*. / The top is a *part*. / A part: I subtract. | 14 − 6 = [8]. / I circle [b].",
+  "da7232f988": "A *part* is not longer / than the whole. / So I subtract. | 13 − 9 = [4], not 22. / The side is [4] cm."
+ }
+}

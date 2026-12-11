@@ -15,7 +15,7 @@
    "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
    "ask": "What is 7 × 8?",
    "look_for": {
-    "right": "1: 56 · 2: 3,500 · 3: 2 and 1 quarter · 4: 235",
+    "right": "1: 56 · 2: 3,500 · 3: 2 and 1 fourth · 4: 235",
     "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake in that box.",
    "ask": "What is 7 × 8?",
    "look_for": {
-    "right": "1: 56 · 2: 3,500 · 3: 2 and 1 quarter · 4: 235",
+    "right": "1: 56 · 2: 3,500 · 3: 2 and 1 fourth · 4: 235",
     "mistake": "Writes 54 or 48 in box 1: uses the wrong fact."
    }
   },
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "A quarter of 12 is less than 12.",
+   "say": "A fourth of 12 is less than 12.",
    "ask": "What are 1/4 × 12 and 1/4 of 12?",
    "look_for": {
     "right": "3. 3.",
