@@ -282,10 +282,15 @@ const raw = {
   multdiv_twofacts(p) { return arrayFactsSolve(p, false); },
   multdiv_fourfacts(p) { return arrayFactsSolve(p, true); },
   multdiv_doublefact(p) {
-    const q = /^Use the (\d+)s to find the (\d+)s\.$/.exec(p.prompt), L = p.frame.split('\n');
+    const L = p.frame.split('\n');
     const x = /^(\d+) × (\d+) = \[\]$/.exec(L[0]), y = /^Double it: (\d+) × (\d+) = \[\]$/.exec(L[1]);
-    check(q && x && y && +q[2] === 2 * +q[1] && +x[2] === +q[1] && +y[2] === +q[2] && x[1] === y[1], 'multdiv_doublefact: the same number times h, then times double h');
+    check(x && y && +y[2] === 2 * +x[2] && x[1] === y[1], 'multdiv_doublefact: the same number times h, then times double h');
     const a = +x[1], h = +x[2];
+    // the type's own prompt, or the lesson's own words (params.lead) with this problem's numbers
+    const ok1 = p.prompt === 'Use the ' + h + 's to find the ' + 2 * h + 's.' || p.prompt === 'Use doubling.' || p.prompt === 'Double the ' + h + 's fact.' ||
+      p.prompt === 'Use doubling to find ' + a + ' × ' + 2 * h + '.' || p.prompt === 'Find ' + a + ' × ' + h + '. Double it to find ' + a + ' × ' + 2 * h + '.' ||
+      p.prompt === 'Find ' + a + ' × ' + 2 * h + '. Use a ' + h + 's fact.' || (h === 2 && p.prompt === 'Double, then double again: ' + a + ' × 4.');
+    check(ok1, 'multdiv_doublefact: the prompt fits the frame');
     return { answer: [String(a * h), String(a * 2 * h)], score: [cls(a)] };
   },
   multdiv_adjust(p) {
@@ -310,9 +315,19 @@ const raw = {
     check(!!q, 'multdiv_related: the prompt reads as expected');
     const A = num(q[1]), B = num(q[2]), C = num(q[3]);
     check(mul ? A * B === C : B * C === A, 'multdiv_related: the known fact is right');
-    const L = p.frame.split('\n').map((x) => /^([\d,]+) (×|÷) (\d+) = \[\]$/.exec(x));
-    check(L.length === 2 && L.every((x) => x && x[2] === (mul ? '×' : '÷') && +x[3] === B) && num(L[0][1]) === 10 * A && num(L[1][1]) === 100 * A, 'multdiv_related: tens, then hundreds of the same fact');
-    const ans = L.map((x) => (mul ? num(x[1]) * B : num(x[1]) / B));
+    let lines = p.frame.split('\n'), first = [];
+    // the lesson's first line in tens (params.tens): "4 × 6 tens = [] tens", "4 tens × 6 = [] tens", "21 tens ÷ 7 = [] tens"
+    const t0 = /^([\d,]+)( tens)? (×|÷) (\d+)( tens)? = \[\] tens$/.exec(lines[0]);
+    if (t0) {
+      check(!!t0[2] !== !!t0[5] && t0[3] === (mul ? '×' : '÷') && (mul ? (num(t0[1]) === A && +t0[4] === B) || (num(t0[1]) === B && +t0[4] === A) : num(t0[1]) === A && +t0[4] === B && !!t0[2]), 'multdiv_related: the tens line uses the known fact');
+      first = [fmt(mul ? A * B : A / B)]; lines = lines.slice(1);
+    }
+    // the tens and hundreds go on the first number (40 × 6, the type's way) or on the second (4 × 60, the lesson's way: × only)
+    const L = lines.map((x) => /^([\d,]+) (×|÷) ([\d,]+) = \[\]$/.exec(x));
+    const onA = L.length === 2 && L.every(Boolean) && num(L[0][1]) === 10 * A && num(L[1][1]) === 100 * A && num(L[0][3]) === B && num(L[1][3]) === B;
+    const onB = mul && L.length === 2 && L.every(Boolean) && num(L[0][1]) === A && num(L[1][1]) === A && num(L[0][3]) === 10 * B && num(L[1][3]) === 100 * B;
+    check(L.every((x) => x && x[2] === (mul ? '×' : '÷')) && (onA || onB), 'multdiv_related: tens, then hundreds of the same fact');
+    const ans = first.map(num).concat(L.map((x) => (mul ? num(x[1]) * num(x[3]) : num(x[1]) / num(x[3]))));
     const big = mul ? Math.max(A, B) : Math.max(B, C);
     return { answer: ans.map(fmt), score: [big <= 5 ? 0 : big <= 9 ? 1 : big <= 12 ? 2 : 3] };
   },
@@ -378,8 +393,8 @@ const PARAMS = {
   multdiv_column: [{}], multdiv_area: [{}], multdiv_divide: [{}], multdiv_remainder: [{}], multdiv_factors: [{}], multdiv_orderops: [{}], multdiv_machine: [{}], multdiv_three: [{}], multdiv_primefactors: [{}],
   multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }],
   multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}], multdiv_fourfacts: [{}],
-  multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],
-  multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }], multdiv_timesas: [{}],
+  multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }, { h: 2, lead: 'Double, then double again: {a} × 4.' }, { h: 3, lead: 'Find {a} × {h}. Double it to find {a} × {h2}.' }, { h: 3, lead: 'Find {a} × {h2}. Use a {h}s fact.' }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],
+  multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }, { op: '×', tens: 1, side: 'b' }, { op: '×', side: 'b' }, { op: '×', tens: 1 }, { op: '÷', tens: 1 }], multdiv_timesas: [{}],
   multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}]
 };
 // practice pages to check (also run by the shared runner)

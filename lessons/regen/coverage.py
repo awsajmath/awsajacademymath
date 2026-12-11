@@ -90,6 +90,10 @@ for _f in sorted((Path(__file__).resolve().parent / "types").glob("*_rules.json"
         FAMILY_RULES.append(dict(_r, family=_f.stem.replace("_rules", ""), match_rx=re.compile(_r["match"], re.I),
                                  exclude_rx=re.compile(_r["exclude"], re.I) if _r.get("exclude") else None,
                                  answer_rx=re.compile(_r["answer"], re.I) if _r.get("answer") else None))
+# a rule marked "strands": true (the yesno family's routes to the strands' check_* types) is read for the strand lessons
+# only (coverage.yesno_rule); the CPV lessons size their problems another way (key_number), so it is left out here
+STRAND_ONLY_RULES = [r for r in FAMILY_RULES if r.get("strands")]
+FAMILY_RULES = [r for r in FAMILY_RULES if not r.get("strands")]
 FAMILY_BY_TYPE = {}
 for _r in FAMILY_RULES:
     FAMILY_BY_TYPE.setdefault(_r["type"], []).append(_r)
@@ -242,6 +246,9 @@ def _ints(s):
 def key_number(t, text, answer):
     """the lesson problem's own number, to pick its tier (the count, the start number, the number to round ...)"""
     m = None
+    if t == "yn_equiv":  # the bigger denominator (yesno.js sizes by it)
+        m = re.search(r"(\d+)/(\d+) equivalent to (\d+)/(\d+)", text)
+        return max(int(m.group(2)), int(m.group(4))) if m else None
     if t == "est_half":  # the halfway number itself (the lesson's line is in its picture)
         n = _ints(answer)
         return n[0] if n else None
@@ -287,7 +294,7 @@ CIRCLE = re.compile(r"\bCircle\b|\bPoint to\b", re.I)
 CIRCLE_NOT = re.compile(r"Write <|Write the sign|or =", re.I)
 
 
-def wording_params(t, text, answer=None):
+def _wording_params(t, text, answer=None):
     """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first
     (with the lesson's answer, a family rule's answer test and check pick the rule, as in family_rule)"""
     P = {}
@@ -342,6 +349,92 @@ def wording_params(t, text, answer=None):
     return P
 
 
+def wording_params(t, text, answer=None):
+    """the wording's parameters (_wording_params) and the lesson's own instruction (lead_params)"""
+    P = _wording_params(t, text, answer)
+    P.update(lead_params(t, text, P))
+    return P
+
+
+# The lesson's own instruction (round 2, 11 Dec): a type whose own prompt is a general one ("Complete.", "Find the missing
+# part.", "Use the number line.") takes the lesson's instruction when it is one of these (params.lead; regen.js leadText).
+# (lesson instruction, the lead): None keeps the lesson's words as they are; a template puts the regenerated problem's
+# own numbers in ({w} the whole, {a} a part ...: the type's meta), so "Partition 67 a different way." regenerates as
+# "Partition 37 a different way.". "op" limits a lead to the lesson's own operation.
+LEADS = {
+    "pv_missing": [(r"Partition [\d,]+ a different way\.", "Partition {n} a different way."),
+                   (r"Partition [\d,]+ a new way\.", "Partition {n} a new way.")],
+    "addsub_bond": [(r"Find the other part\.", None), (r"Find the part\.", None), (r"Complete the part-whole model\.", None),
+                    (r"The whole is \d+\. One part is \d+\. Find the other part\.", "The whole is {w}. One part is {a}. Find the other part."),
+                    (r"The whole is \d+\. \d+ is a part\. Find the other part\.", "The whole is {w}. {a} is a part. Find the other part."),
+                    (r"Find the bond to \d+\.", "Find the bond to {w}."), (r"Find the missing bond to \d+\.", "Find the missing bond to {w}."),
+                    (r"Find how many more make [\d,]+\.", "Find how many more make {w}.")],
+    "addsub_numberline": [(r"Use the number line\. Complete the subtraction\.", None, "−"), (r"Use the number line\. Complete the addition\.", None, "+"),
+                          (r"Count back on the number line\. Complete\.", None, "−"), (r"Count on on the number line\. Complete\.", None, "+"),
+                          (r"Count on from \d+\. Find \d+ \+ \d+\.", "Count on from {a}. Find {a} + {b}.", "+"),
+                          (r"Use the number line\. Find \d+ − \d+\.", "Use the number line. Find {a} − {b}.", "−"),
+                          (r"Use the number line\. Find \d+ \+ \d+\.", "Use the number line. Find {a} + {b}.", "+"),
+                          (r"Use the number line\. Work out [\d,]+ \+ [\d,]+\.", "Use the number line. Work out {a} + {b}.", "+"),
+                          (r"Use the number line\. Work out [\d,]+ − [\d,]+\.", "Use the number line. Work out {a} − {b}.", "−")],
+    "numwords": [(r"Write the numeral\.", None), (r"Write in digits\.", None), (r"Write the number in standard form\.", None),
+                 (r"Write the numeral(?: for|:) [a-z ,-]+\.", "Write the numeral."), (r"Write [a-z ,-]+ in standard form\.", "Write the number in standard form."),
+                 (r"Write [a-z ,-]+ in digits\.", "Write in digits.")],
+    "multdiv_missing": [(r"Fill in the missing number\.", None), (r"Work out the missing value\.", None)],
+    "fractions_dec_partwhole": [(r"Complete the part-whole model\.", None)],
+    "multdiv_doublefact": [(r"Double, then double again: \d+ × 4\.", "Double, then double again: {a} × 4."),
+                           (r"Use doubling\.", None), (r"Use doubling to find \d+ × \d+\.", "Use doubling to find {a} × {h2}."),
+                           (r"Find \d+ × \d+\. Double it to find \d+ × \d+\.", "Find {a} × {h}. Double it to find {a} × {h2}."),
+                           (r"Find \d+ × \d+\. Use a \d+s fact\.", "Find {a} × {h2}. Use a {h}s fact."),
+                           (r"Double the \d+s fact\.", "Double the {h}s fact.")],
+}
+
+
+def lead_params(t, text, P=None):
+    """{"lead": ...} when the lesson's instruction (the text before " | ") is one of LEADS[t], else {}"""
+    bits = [b.replace("[PIC]", " ").strip() for b in text.split("|")]
+    first = re.sub(r"\s+", " ", bits[0] or (bits[1] if len(bits) > 1 else ""))  # "| Find the other part. [PIC]": the words after the bar
+    for x in LEADS.get(t, []):
+        rx, tpl, op = (x + (None,))[:3]
+        if re.fullmatch(rx, first) and (op is None or (P or {}).get("op", op) == op):
+            return {"lead": tpl or first}
+    return {}
+
+
+# The shared Yes / No and True / False family (lessons/regen/types/yesno.js, rules in types/yesno_rules.json): read by
+# family_rule() here like every family, and by coverage_strands.classify for the strand lessons (yesno_rule: only this
+# family, after the strand's own rules found nothing), so a statement such as "Is 24 a multiple of 6?" is matched in
+# whatever strand its lesson is.
+YESNO_RULES = [r for r in FAMILY_RULES if r["family"] == "yesno"] + [r for r in STRAND_ONLY_RULES if r["family"] == "yesno"]
+
+
+def yesno_rule(text, grade, answer=None):
+    """the type of the first yesno rule that matches (with its grade), else None. A strand row has no answer here
+    (coverage_strands.classify reads the words only): then the rule's answer test is left out, and its words decide."""
+    for r in YESNO_RULES:
+        if _rule_ok(dict(r, answer_rx=None) if answer is None else r, text, answer):
+            if grade in r["grades"].split():
+                return r["type"]
+    return None
+
+
+def strand_words(t, text, P):
+    """coverage_strands.params_for: the yesno rule's own params for a strand type it routes to (check_multdiv ...: Yes / No
+    as the lesson asks), and the lesson's own instruction"""
+    Q = {}
+    for r in YESNO_RULES:
+        if r["type"] == t and r["match_rx"].search(text):
+            for name, how in (r.get("params") or {}).items():
+                if not isinstance(how, list):
+                    Q[name] = how
+                    continue
+                m = re.search(how[0], text, re.I)
+                if m:
+                    Q[name] = int(m.group(how[1]).replace(",", "")) if how[2] == "int" else m.group(how[1])
+            break
+    Q.update(lead_params(t, text, dict(P, **Q)))
+    return Q
+
+
 TF_RX = re.compile(r"True or False", re.I)
 YN_RX = re.compile(r"\bIs \w+ (?:right|correct)\?|\bYes or No\b|\| Yes No\b")
 
@@ -357,6 +450,10 @@ def ask_params(t, text, P):
             P["ask"] = "yesno"
     elif t.startswith("tf_") and YN_RX.search(text) and not TF_RX.search(text):
         P["ask"] = "yesno"
+    elif t == "yn_equiv":
+        m = re.search(r"(\d+)/(\d+) equivalent to (\d+)/(\d+)", text)
+        if m and int(m.group(2)) > int(m.group(4)):
+            P["dir"] = "down"  # the bigger fraction first: "Is 8/12 equivalent to 2/3?"
     return P
 
 

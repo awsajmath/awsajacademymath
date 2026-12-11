@@ -1083,7 +1083,7 @@
       return {
         prompt: 'Use the ' + h + 's to find the ' + 2 * h + 's.', frame: a + ' × ' + h + ' = []\nDouble it: ' + a + ' × ' + 2 * h + ' = []',
         picture: '', ans: [String(p), String(2 * p)], join: ', ', leak: 'joined', steps: steps,
-        mistake: (p + 2) + ' = added 2, not doubled.', meta: { a: a, h: h, max: 2 * p }
+        mistake: (p + 2) + ' = added 2, not doubled.', meta: { a: a, h: h, h2: 2 * h, max: 2 * p }
       };
     }
   };
@@ -1155,18 +1155,25 @@
       }
       throw new Error('multdiv_related');
     },
-    build: function (v) {
-      var a = v.a, b = v.b, p = a * b, steps, frame, ans, prompt;
+    // params.tens 1: the lesson's first line in tens ("4 × 6 tens = [] tens", "21 tens ÷ 7 = [] tens"); params.side 'b':
+    // the tens and hundreds on the second factor, as the lesson writes them (4 × 60, 4 × 600)
+    build: function (v, P) {
+      var a = v.a, b = v.b, p = a * b, steps, frame, ans, prompt, tens = P && P.tens, sb = P && P.side === 'b' && v.op === '×';
       if (v.op === '×') {
         prompt = 'I know ' + a + ' × ' + b + ' = ' + fmt(p) + '. Complete.';
-        frame = fmt(a * 10) + ' × ' + b + ' = []\n' + fmt(a * 100) + ' × ' + b + ' = []'; ans = [fmt(p * 10), fmt(p * 100)];
-        steps = [
+        frame = sb ? a + ' × ' + fmt(b * 10) + ' = []\n' + a + ' × ' + fmt(b * 100) + ' = []' : fmt(a * 10) + ' × ' + b + ' = []\n' + fmt(a * 100) + ' × ' + b + ' = []'; ans = [fmt(p * 10), fmt(p * 100)];
+        if (tens) { frame = (sb ? a + ' × ' + b + ' tens' : a + ' tens × ' + b) + ' = [] tens\n' + frame; ans.unshift(fmt(p)); }
+        steps = sb ? [
+          { text: fmt(b * 10) + ' is ' + b + ' tens.', change: a + ' × ' + b + ' tens = ' + fmt(p) + ' tens', say: 'Use the fact we know, with tens.' },
+          { text: fmt(p) + ' tens is ' + fmt(p * 10) + '.', change: a + ' × ' + fmt(b * 10) + ' = ' + fmt(p * 10), say: 'The answer is 10 times as big.' },
+          { text: 'Now ' + a + ' × ' + b + ' hundreds.', change: a + ' × ' + fmt(b * 100) + ' = ' + fmt(p * 100), say: fmt(p) + ' hundreds is ' + fmt(p * 100) + '.' }] : [
           { text: fmt(a * 10) + ' is ' + a + ' tens.', change: a + ' tens × ' + b + ' = ' + fmt(p) + ' tens', say: 'Use the fact we know, with tens.' },
           { text: fmt(p) + ' tens is ' + fmt(p * 10) + '.', change: fmt(a * 10) + ' × ' + b + ' = ' + fmt(p * 10), say: 'The answer is 10 times as big.' },
           { text: 'Now ' + a + ' hundreds × ' + b + '.', change: fmt(a * 100) + ' × ' + b + ' = ' + fmt(p * 100), say: fmt(p) + ' hundreds is ' + fmt(p * 100) + '.' }];
       } else {
         prompt = 'I know ' + fmt(p) + ' ÷ ' + b + ' = ' + a + '. Complete.';
         frame = fmt(p * 10) + ' ÷ ' + b + ' = []\n' + fmt(p * 100) + ' ÷ ' + b + ' = []'; ans = [fmt(a * 10), fmt(a * 100)];
+        if (tens) { frame = fmt(p) + ' tens ÷ ' + b + ' = [] tens\n' + frame; ans.unshift(String(a)); }
         steps = [
           { text: fmt(p * 10) + ' is ' + fmt(p) + ' tens.', change: fmt(p) + ' tens ÷ ' + b + ' = ' + a + ' tens', say: 'Use the fact we know, with tens.' },
           { text: a + ' tens is ' + fmt(a * 10) + '.', change: fmt(p * 10) + ' ÷ ' + b + ' = ' + fmt(a * 10), say: 'The answer is 10 times as big.' },
