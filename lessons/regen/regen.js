@@ -1295,7 +1295,8 @@
     p.example = true; p.title = 'Example: watch first';
     return p;
   }
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture : ''); }
+  // a choice problem with no frame keeps its claim in the story (Tiny says: "..."), so the story counts there
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) : ''); }
 
   // items: [{type, params}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {

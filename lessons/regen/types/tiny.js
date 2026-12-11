@@ -48,9 +48,9 @@
     steps.push(lead(yn ? (v.truth ? 'So Tiny is right.' : 'So Tiny is not right.') : (v.truth ? 'So it is true.' : 'So it is false.'),
       it, (v.truth ? 'It matches. ' : 'It does not match. ') + 'Circle ' + it + '.'));
     return {
-      // Tiny says: / the claim as its own line (the lessons' Tiny says: "1 more than 5 is 4."); a count is in the picture
-      story: base.story || 'Tiny says:', prompt: base.askPrompt || (yn ? 'Is Tiny right?' : 'True or False?'),
-      frame: base.story ? '' : claim.charAt(0).toUpperCase() + claim.slice(1) + '.',
+      // Tiny says: "1 more than 5 is 4." then the question, in the lessons' own order; a count is in the picture
+      story: base.story || ('Tiny says: \u201c' + claim.charAt(0).toUpperCase() + claim.slice(1) + '.\u201d'),
+      prompt: base.askPrompt || (yn ? 'Is Tiny right?' : 'True or False?'), frame: '',
       picture: base.picture || '', focus: '', ans: [it], choices: { items: items.slice(), right: right, why: whys }, steps: steps,
       mistake: v.truth ? 'Choosing ' + items[1] + ' without checking: ' + rightText + '.' : said(claim, why) + ' Right: ' + rightText + '.',
       meta: Object.assign({ truth: !!v.truth }, base.meta)

@@ -14,7 +14,9 @@ function readLine(svg, H) {
   return { val, labels, step, intervals, l0, l1 };
 }
 // what Tiny says, as one sentence: "Tiny says 1 more than 5 is 4." (the choice form has Tiny says: and the claim as its own line)
-function claimText(p) { return p.choices && p.story === 'Tiny says:' ? 'Tiny says ' + p.frame.charAt(0).toLowerCase() + p.frame.slice(1) : p.story; }
+// the ask form quotes the claim: Tiny says: "1 more than 5 is 4." -> Tiny says 1 more than 5 is 4.
+function quoted(p) { return p.choices && /^Tiny says: \u201c.*\u201d$/.test(p.story); }
+function claimText(p) { if (!quoted(p)) return p.story; const c = p.story.slice(12, -1); return 'Tiny says ' + c.charAt(0).toLowerCase() + c.slice(1); }
 function shownWrong(p, re, H, what) {
   const m = re.exec(claimText(p));
   H.ok(!!m, what + ': the story shows what Tiny says');
@@ -27,7 +29,7 @@ function ask(p, H, what, truth, score) {
   const yn = p.prompt === 'Is Tiny right?', tf = p.prompt === 'True or False?' || p.prompt === 'Is Tiny right? True or False?';
   H.ok(yn || tf, what + ': the question is True or False? or Is Tiny right?');
   H.ok(JSON.stringify(p.choices.items) === JSON.stringify(yn ? ['Yes', 'No'] : ['True', 'False']), what + ': choices are ' + (yn ? 'Yes, No' : 'True, False') + ' (in that order)');
-  H.ok(p.story === 'Tiny says:' ? /^\S.*\.$/.test(p.frame) : !p.frame, what + ': Tiny says: and the claim (or the count in the picture), no answer boxes');
+  H.ok(quoted(p) ? /\.\u201d$/.test(p.story) && !p.frame : !p.frame, what + ': Tiny says: "the claim" (or the count in the picture), no answer boxes');
   H.ok(!!p.key.mistake && p.key.mistake.length > 10, what + ': the key names the mistake');
   const right = truth ? 0 : 1;
   return { answer: [['A', 'B'][right]], correct: [right], score };
