@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we divide by 10, 100 and 1,000.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to multiply by 10, 100 and 1,000.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 5 in 2,050?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What happens to the digits when we divide by 100?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Dividing by 100 moves every digit 2 places to the right.",
    "ask": "What is 2,400 ÷ 100?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Dividing by 10 moves every digit 1 place to the right.",
    "ask": "What is 380 ÷ 10?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Every digit moves 1 place to the right.",
    "ask": "What is 150 ÷ 10?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Every digit moves 2 places to the right.",
    "ask": "What is 7,000 ÷ 100?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Dividing by 100 is 2 places, not 1.",
    "ask": "What is 5,000 ÷ 100?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Undo the division: multiply 23 by 10.",
    "ask": "What number divided by 10 makes 23?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Dividing by 10 moves every digit 1 place right.",
    "ask": "What is 260 ÷ 10?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Move the digits 1, 2, then 3 places right.",
    "ask": "What is 5,000 ÷ 100?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Dividing by 100 is 2 places.",
    "ask": "What is 3,600 ÷ 100?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Each time, the number and the divisor are both 10 times bigger.",
    "ask": "Why is every answer 32?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Work it out first.",
    "ask": "Is 4,000 ÷ 100 equal to 400?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "More than one is right.",
    "ask": "Which ones equal 60?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "1,000 g is 1 kg, so divide 8,000 by 1,000.",
    "ask": "How many kg is 8,000 g?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4,700 ÷ 100?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "To change cm to m, divide by 100.",
    "ask": "How long is the rope in m?",
    "look_for": {
@@ -206,7 +215,7 @@
     "right": "450: every digit moves 1 place right; the 0 holds the empty place.",
     "mistake": "Writes 45: drops the 0 that holds the ones place."
    },
-   "n": 23
+   "n": 24
   }
  ]
 }

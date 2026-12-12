@@ -23,6 +23,8 @@
   "a4d0a01a3c": "Choice of 2: show only a) and b). Ask, are both numbers tens?",
   "4e5500f3de": "Fewer: do 20 + 70 only. Check the ones fact 2 + 7 = 9 first.",
   "b6d9b4d862": "Smaller: ? + 2 = 5 and 5 − 2 = ? first. Then 11 and 4.",
-  "535ca606d8": "Fewer: do the ones whole only (8). Then say it as tens."
+  "535ca606d8": "Fewer: do the ones whole only (8). Then say it as tens.",
+  "e3ad7a77d1": "Prerequisite first: 6 + 4 = 10. Then 16 + 4.",
+  "6e922dfb07": "Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 13 and 7."
  }
 }

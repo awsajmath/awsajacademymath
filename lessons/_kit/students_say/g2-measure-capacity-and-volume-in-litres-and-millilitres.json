@@ -25,6 +25,9 @@
   "55f25dbd9d": "I find *1 L*. / Each interval is 200 mL. / I count on. | 200, 400, 600, 800. / The volume is / [1 L 800 mL].",
   "4d0ebd390f": "Each *interval* / is 250 mL. | 250, 500, 750. / I shade to / the [3rd] mark.",
   "2568f7f3da": "I read *both* jugs. / B is more than 1 L. | A is [700] mL. / B is [1 L 200 mL]. / [B] has more.",
-  "a68063fdf3": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200. / The volume is / [1 L 200 mL]."
+  "a68063fdf3": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200. / The volume is / [1 L 200 mL].",
+  "3e92274ea8": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200, 400. / The volume is / [1 L 400 mL].",
+  "531c6cf09e": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200, 400, 600. / The volume is / [1 L 600 mL].",
+  "4504c6e731": "I find *1 L*. / Each interval is 200 mL. / I count on. | 1 L, then 200. / The volume is / [1 L 200 mL]."
  }
 }

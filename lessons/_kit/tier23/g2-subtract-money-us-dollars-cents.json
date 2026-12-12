@@ -24,6 +24,12 @@
   "6d1abea935": "Choice of 2: show only 1 riyal 90 dirhams and 2 riyals 10 dirhams. Do the exchange first.",
   "e4974dd98f": "Prerequisite first: 1 riyal − 40 dirhams = 60 dirhams. Then 6 riyals − 2 riyals 40 dirhams.",
   "c307d5a858": "Prerequisite first: 85 + ? = 100. Then say the difference in dirhams.",
-  "60c07d3fab": "Give the first step: the exchange is done, 3 riyals and 180 dirhams. Student subtracts."
+  "60c07d3fab": "Give the first step: the exchange is done, 3 riyals and 180 dirhams. Student subtracts.",
+  "0d650bdead": "Prerequisite first: 7 − 3 = 4. Then say it in riyals.",
+  "e4097e5038": "Prerequisite first: 65 + ? = 100. Then count on to 5 riyals.",
+  "18b6d06c18": "Give the first step: 8 riyals − 5 riyals = 3 riyals is written. Student takes away 75 dirhams.",
+  "f55ea62868": "Give the first step: 7 riyals 96 dirhams + 4 dirhams = 8 riyals is written. Student counts on 86.",
+  "b76fb72209": "Fewer: do the book only, 10 riyals − 4 riyals 50 dirhams. Then the juice.",
+  "04f6a069b3": "Prerequisite first: 85 + ? = 100. Then say the difference in dirhams."
  }
 }

@@ -29,11 +29,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
     "... 7 more"
    ]
   },
@@ -54,9 +54,9 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
     "... 8 more"
    ]
   },
@@ -73,7 +73,7 @@
    "example": "Measure 4.6 m with a tape (or 46 cubes for tenths). Fold it in half: 2.3 m.",
    "sources": [
     "Warm-up 1",
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -88,7 +88,7 @@
    "used_in": "lesson",
    "example": "Measure 4.6 m with a tape (or 46 cubes for tenths). Fold it in half: 2.3 m.",
    "sources": [
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -104,12 +104,12 @@
    "example": "Show 8.4  with place value counters (or play money).",
    "sources": [
     "Check 6",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 15)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★",
     "... 4 more"
    ]

@@ -30,11 +30,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 13)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
     "... 10 more"
    ]
   },
@@ -65,9 +65,9 @@
    "used_in": "lesson",
    "example": "Show 12, 15, 9 with base-10 pieces (or play money).",
    "sources": [
-    "We Do (slide 10)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "2 · ★",
     "3 · ★★"
    ]

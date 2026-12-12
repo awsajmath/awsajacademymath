@@ -26,6 +26,7 @@
   "2120ad7786": "Say it first: 7 is taller than 4. Then ask, is 7 > 4 true?",
   "203a5dcfd8": "Fewer: show 2 numbers only, 3 and 9. Ask, which is greater than 6?",
   "72b6971af3": "Partly done: 1 tower of 2 is drawn. Student draws the same, then writes =.",
-  "1182174068": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "1182174068": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "03be5310ec": "Smaller: 1 or 3 first, which comes before? Then 4 or 7."
  }
 }

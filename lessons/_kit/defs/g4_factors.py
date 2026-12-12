@@ -213,7 +213,9 @@ L["prereq"][1] = dict(q=f'Circle the factor pair of 14.{mc(["2 × 7", "3 × 5", 
                                 ell="Frame: “___ times ___ is 14.”", tier2="14 counters: make 2 equal rows.",
                                 watch="Circling 3 × 5 (adds to 8? or is 15). Response: “Work out each one. Which is 14?”",
                                 stuck="Gate: if this is not secure, make arrays with counters first."))
-L["youdo"][3]["work"] = f'<p class="frame">1 × 50 = 50</p><p class="frame">2 × {BOX} = 50</p><p class="frame">5 × {BOX} = 50</p><div class="wline"></div>'
+# the boxes carry their answers: read in order from "1, 2, 5, 10, 25, 50" they came out as 2 × 10 and 5 × 25 (wrong)
+L["youdo"][3]["work"] = ('<p class="frame">1 × 50 = 50</p><p class="frame">2 × <span class="box" data-an="25"></span> = 50</p>'
+                         '<p class="frame">5 × <span class="box" data-an="10"></span> = 50</p><div class="wline"></div>')
 L["youdo"][5] = dict(stars=2, wide=True, prompt="Circle True or False.",
                      work=tf_rows("3 is a factor of 27.", "5 is a factor of 32.", "8 is a factor of 48."),
                      a="True (3 × 9), False (32 ÷ 5 = 6 r 2), True (8 × 6)",

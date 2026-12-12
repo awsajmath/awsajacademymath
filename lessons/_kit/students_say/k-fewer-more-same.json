@@ -27,6 +27,7 @@
   "d6ab7d764a": "*Fewer* than 7 / means I stop before 7. | I draw [6] or less.",
   "a5eb65d119": "More than 3 / and *fewer* than 6. | It is [4] or [5].",
   "2a47f97754": "*Fewer* than 5 / means less than 5. | 3 and 2 are fewer. / I circle [A] and [C].",
-  "6afd868a16": "Every one has a partner. / No extra is the *same*. | They are [the same]."
+  "6afd868a16": "Every one has a partner. / No extra is the *same*. | They are [the same].",
+  "56adcda9e1": "I match 4, / then draw *extra*. | More than 4 / is [5], [6] or [7]."
  }
 }
