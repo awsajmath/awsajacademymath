@@ -2195,7 +2195,7 @@
      (one bar cut into equal parts, each part's value in it) and compare (two bars from the same start, the gap marked).
      Each part has its own shade; the part the step talks about is gold; the unknown is a ? that becomes the answer, bold
      blue, on the last step. Only when the bar's numbers add up and the unknown is the card's answer; else nothing changes. */
-  const PWB_FILL = ['#D6E6FA', '#FBE3C2', '#E3D7F3', '#D3EFE9'], PWB_TXT = ['#0D47A1', '#7A4300', '#4A148C', '#00574F'];
+  const PWB_FILL = ['#D6E6FA', '#FBE3C2', '#E3D7F3', '#D3EFE9', '#E8EAED'], PWB_TXT = ['#0D47A1', '#7A4300', '#4A148C', '#00574F', '#263238'];   // [4] = the whole
   function visualOf(q) {
     const h = String((GP[q] || {}).html || ''), m = /<h5>Visual<\/h5>\s*(<ol>[\s\S]*?<\/ol>|<p>[\s\S]*?<\/p>)/.exec(h);
     return m ? clean(m[1]) : '';
@@ -2243,6 +2243,8 @@
     if (aAll.length && !near(aAll[aAll.length - 1], A)) return null;
     if (Ls.length && !Ls.some(x => near(x, A))) return null;
     if (/\bcolumns?\b|exchange|regroup/i.test([src.prompt, ...src.steps.map(x => x.text)].join(' '))) return null;
+    if (spec.mode === 'cmp') { const nm = [], R2 = /([A-Z][a-z]+)[’']s bar|the ([a-z]+(?: [a-z]+)?) bar/g; let k; while ((k = R2.exec(V))) { const x = k[1] || k[2]; if (!nm.includes(x) && !/^(same|long|short|whole|first|second|other)\b/.test(x)) nm.push(x); }
+      if (nm.length === 2) spec.names = nm.map(x => x.replace(/ bar$/, '')); }
     return Object.assign(spec, { kind: 'pwb', vis: 'pwb', ans: A, visual: V, why: 'Why? Point to ' + (spec.mode === 'cmp' ? 'the gap between the bars.' : spec.mode === 'eq' ? 'one equal part.' : 'the whole bar.') });
   }
   // the wider reader for bar Visual lines the fixed patterns miss: sentence by sentence from the first one that names a
@@ -2304,10 +2306,10 @@
     const lab = (x) => x.unk && !st.final ? '?' : fmt(x.v);
     const box = (x, y, bw, bh, i, val, unk, fillI) => {
       const on = lit(i), seen = on || was(i) || unk;
-      const fill = on ? C.nowFill : unk && st.final ? '#fff' : seen ? PWB_FILL[fillI % 4] : '#fff';
-      const tc = unk && st.final ? C.res : on ? C.nowText : seen ? PWB_TXT[fillI % 4] : '#9AA5B4';
+      const fill = on ? C.nowFill : unk && st.final ? '#fff' : seen ? PWB_FILL[fillI % 5] : '#fff';
+      const tc = unk && st.final ? C.res : on ? C.nowText : seen ? PWB_TXT[fillI % 5] : '#9AA5B4';
       return `<rect x="${x.toFixed(1)}" y="${y}" width="${bw.toFixed(1)}" height="${bh}" fill="${fill}" stroke="${on ? C.now : C.line}" stroke-width="${on ? 5 : 3}"/>` +
-        T(x + bw / 2, y + bh / 2 + 14, unk && !st.final ? '?' : val, ` text-anchor="middle" font-size="${bw < 90 ? 28 : 40}" fill="${tc}" font-weight="${unk && st.final ? 800 : 700}"`);
+        T(x + bw / 2, y + bh / 2 + 17, unk && !st.final ? '?' : val, ` text-anchor="middle" font-size="${bw < 90 ? 32 : 50}" fill="${tc}" font-weight="${unk && st.final ? 800 : 700}"`);
     };
     let s;
     if (p.mode === 'eq') {
@@ -2318,17 +2320,19 @@
       return s + '</svg>';
     }
     if (p.mode === 'cmp') {
-      const a = p.parts[0].v, b = p.parts[1].v, mx = Math.max(a, b), sc = w / mx, H = 330; s = svgOpen(H, 'ps-pwb', 'two bars to compare');
-      s += box(x0, 40, a * sc, 100, 0, fmt(a), !!p.parts[0].unk, 0) + box(x0, 160, b * sc, 100, 1, fmt(b), !!p.parts[1].unk, 1);
+      const nm = p.names, X0 = nm ? 230 : x0, Wc = nm ? 720 : w;
+      const a = p.parts[0].v, b = p.parts[1].v, mx = Math.max(a, b), sc = Wc / mx, H = 330; s = svgOpen(H, 'ps-pwb', 'two bars to compare');
+      if (nm) s += T(X0 - 20, 108, nm[0], ` text-anchor="end" font-size="40" font-weight="800" fill="#222"`) + T(X0 - 20, 228, nm[1], ` text-anchor="end" font-size="40" font-weight="800" fill="#222"`);
+      s += box(X0, 40, a * sc, 110, 0, fmt(a), !!p.parts[0].unk, 0) + box(X0, 160, b * sc, 110, 1, fmt(b), !!p.parts[1].unk, 1);
       const lo = Math.min(a, b) * sc, gOn = lit('gap');
-      s += `<rect x="${(x0 + lo).toFixed(1)}" y="${a < b ? 40 : 160}" width="${((mx - Math.min(a, b)) * sc).toFixed(1)}" height="100" fill="${gOn ? C.nowFill : '#fff'}" stroke="${gOn ? C.now : '#8A96A8'}" stroke-width="3" stroke-dasharray="10 7"/>`;
-      s += T(x0 + lo + (mx - Math.min(a, b)) * sc / 2, (a < b ? 40 : 160) + 64, lab(p.gap), ` text-anchor="middle" font-size="40" fill="${!p.gap.unk ? PWB_TXT[2] : st.final ? C.res : C.nowText}" font-weight="800"`);
+      s += `<rect x="${(X0 + lo).toFixed(1)}" y="${a < b ? 40 : 160}" width="${((mx - Math.min(a, b)) * sc).toFixed(1)}" height="110" fill="${gOn ? C.nowFill : '#fff'}" stroke="${gOn ? C.now : '#8A96A8'}" stroke-width="3" stroke-dasharray="10 7"/>`;
+      s += T(X0 + lo + (mx - Math.min(a, b)) * sc / 2, (a < b ? 40 : 160) + 70, lab(p.gap), ` text-anchor="middle" font-size="50" fill="${!p.gap.unk ? PWB_TXT[2] : st.final ? C.res : C.nowText}" font-weight="800"`);
       return s + '</svg>';
     }
     const W = p.whole.v, H = 330, sc = w / W; s = svgOpen(H, 'ps-pwb', 'part-whole bar model');
-    s += box(x0, 30, w, 110, 'whole', fmt(W), p.whole.unk, 2);
+    s += box(x0, 30, w, 110, 'whole', fmt(W), p.whole.unk, 4);
     let x = x0; const minW = w * 0.16, ws = p.parts.map(x => Math.max(minW, x.v * sc)), tot = ws.reduce((a, b) => a + b, 0);
-    p.parts.forEach((pt, i) => { const bw = ws[i] * w / tot; s += box(x, 160, bw, 110, i, fmt(pt.v), pt.unk, i); x += bw; });
+    p.parts.forEach((pt, i) => { const bw = ws[i] * w / tot; s += box(x, 160, bw, 110, i, fmt(pt.v), pt.unk, i % 4); x += bw; });
     return s + '</svg>';
   }
   function drawBar(p, st) {
@@ -3124,7 +3128,7 @@
           if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
-    try { const mk = it.data && it.data.model ? it.data.model.kind : ''; if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
+    try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
       const pb0 = pwbOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
