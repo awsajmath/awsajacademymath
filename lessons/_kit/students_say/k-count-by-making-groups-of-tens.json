@@ -26,6 +26,8 @@
   "9148c51805": "A full ten frame / is *1 ten*. | 3 tens and 6 ones / is [36].",
   "1623afad44": "A ten / must have *10*. / 8 and 9 are not tens. | Tiny is [false]. / [21] in all.",
   "e96d4fb9fa": "I count *tens*, / then count on the ones. | 4 tens and 5 ones / is [45]. / I circle [b].",
-  "971c7cd008": "A rod is *1 ten*. | 3 tens and 5 ones / is [35]."
+  "971c7cd008": "A rod is *1 ten*. | 3 tens and 5 ones / is [35].",
+  "d69ac822ed": "Tens and ones, / or all loose: / *same number*. | 2 tens, 4 ones / is [24]. / They are [the same].",
+  "649723ae74": "10 ones make / *1 ten*. | [3] tens and [4] ones / is [34]."
  }
 }

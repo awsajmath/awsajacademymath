@@ -25,6 +25,8 @@
   "c236071f12": "I test each number / for *factors*. | The missing primes / are [17] and [23].",
   "cdcfa0bf60": "Even and ends in 5: / *not prime*. / I check 3 and 7. | The primes are [53, 59, 61], / [67, 71, 73, 79].",
   "ed43df73e0": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Kim's number is [23].",
-  "63b93f5ee9": "2 has exactly / 2 factors: 1 and 2. / 2 is the *only even prime*. | I circle [2]."
+  "63b93f5ee9": "2 has exactly / 2 factors: 1 and 2. / 2 is the *only even prime*. | I circle [2].",
+  "aa3afcc680": "I use each *clue*. / 1 more than a multiple of 6. / 3 less than a multiple of 10. | 36 + 1 = 37. / 40 − 3 = 37. / Teddy's number is [37].",
+  "5a78c10f43": "I use each *clue*. / 1 more than a multiple of 11. / 1 less than a factor of 48. | 22 + 1 = 23. / 23 + 1 = 24. / Kim's number is [23]."
  }
 }

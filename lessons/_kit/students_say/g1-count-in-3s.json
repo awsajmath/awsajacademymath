@@ -28,6 +28,8 @@
   "7ab4bc2090": "Count in *3s*: / add 3 each time. | 18, 21, [24], / [27], [30], [33].",
   "d0a7d0b98a": "Count in *3s*: / 3, 6, 9, 12. / 11 is not said. | 9: [Yes]. / 11: [No].",
   "01e8baa8fd": "Each day is *3 more*. / 4 days is 4 jumps. | 12, [15], [18], [21], [24]. / Khalid has [24] stickers.",
-  "15bdaa0cfc": "Some numbers are / in *both* counts. | [6], [12] and [18] / are in both."
+  "15bdaa0cfc": "Some numbers are / in *both* counts. | [6], [12] and [18] / are in both.",
+  "2957a451f7": "Each jump is *3*. / Count in 3s: / add 3 each time. | 0, 3, 6, / [9], [12], [15].",
+  "29cd8fcff3": "Count in *3s*: / add 3 each time. | 30, 33, 36, / [39], [42], [45]."
  }
 }

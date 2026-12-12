@@ -25,6 +25,7 @@
   "452bc768b3": "Fewer: do the across moves only: 4 right, 2 left is 2 right. Then up and down.",
   "434d043bb5": "Act it out: walk 3 steps right, then walk back. Ask, which way is back?",
   "7a9198af56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "8e6b574f0b": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex."
+  "8e6b574f0b": "Choice of 2: left or right? Then up or down? Count from 1 marked vertex.",
+  "d9ce65b49c": "Smaller: move A 1 square down first. Then 3."
  }
 }

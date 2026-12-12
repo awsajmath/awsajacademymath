@@ -25,6 +25,7 @@
   "ab3e2c33cb": "Fewer: 3 × 7 and 4 × 7 only. Ask, is a factor even?",
   "87c3a05c84": "Give the fact: 6 × 4 = 24 is written. Student finds 4 × 6, then 8 × 3.",
   "31db2bf188": "Smaller: 3 × 3 = 9 first. Ask, odd or even? Then 7 × 9.",
-  "9c87caedff": "Fewer: show 5, 10, 15, 20 only. Student circles the even ones and says the last digit."
+  "9c87caedff": "Fewer: show 5, 10, 15, 20 only. Student circles the even ones and says the last digit.",
+  "15d54f7c23": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

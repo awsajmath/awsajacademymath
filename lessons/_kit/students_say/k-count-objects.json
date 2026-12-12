@@ -24,6 +24,7 @@
   "cbe26afbc9": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters.",
   "bd4aede4eb": "I count *each group*. | A is [6], B is [7], / C is [8]. / I circle [B].",
   "78c808165d": "This frame has / only *8 spaces*. / I count to check. | There are [8] cars. / Rami is [false].",
-  "6c7cb4b5e0": "I count the *counters*, / not the spaces. | There are [9] counters."
+  "6c7cb4b5e0": "I count the *counters*, / not the spaces. | There are [9] counters.",
+  "b129ccf19c": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters."
  }
 }
