@@ -159,6 +159,75 @@ const solve = {
     } else H.ok(false, 'clock_read: reads the frame ' + f);
     return out;
   },
+  clock_match(p, H) {
+    // Easier: circle the clock that shows the card's time; Same: write the house clock's time; Harder: draw the hands (the
+    // key picture is read). Every clock is read from its own hand lines; the card from its own text
+    const form = p.choices ? 'abc' : p.meta && p.meta.check === 'teacher' ? 'draw' : 'box', out = { score: [{ abc: 0, box: 1, draw: 2 }[form]] };
+    const cardT = (svg) => { const x = /<text[^>]*data-digital="1"[^>]*>(\d{1,2}):(\d\d)<\/text>/.exec(svg); return x ? { H: +x[1], m: +x[2], two: +x[1] >= 13 || /^0/.test(x[1]) } : null; };
+    const hands = (svg) => {
+      const ln = (col) => { const m = new RegExp('<line x1="([\\d.]+)" y1="([\\d.]+)" x2="([\\d.-]+)" y2="([\\d.-]+)" stroke="' + col + '"').exec(svg); return m ? (Math.atan2(+m[3] - +m[1], -(+m[4] - +m[2])) * 180 / Math.PI + 360) % 360 : null; };
+      return { ha: ln('#1565C0'), ma: ln('#D32F2F') };
+    };
+    const near = (a, b) => Math.abs(((a - b) % 360 + 540) % 360 - 180) < 0.5;
+    const sky = (/data-sky="(day|night)"/.exec(p.picture) || [])[1] || '';
+    if (form === 'box') {
+      const c = readClock(p.picture, H);
+      H.ok(c.fives === 0, 'clock_match: no 5-minute numbers on Same');
+      H.ok(p.frame === '[]:[]', 'clock_match: Same writes the time in digital boxes');
+      const part = (/^It is (morning|afternoon|evening|night)\. Write the time on the 24-hour clock\.$/.exec(p.prompt) || [])[1];
+      if (part) {
+        const [lo, hi] = PARTS[part], cand = [c.h % 12, c.h % 12 + 12].filter((x) => x >= lo && x <= hi);
+        H.ok(cand.length === 1, 'clock_match: the time of day fixes the 24-hour time');
+        H.ok(sky === (cand[0] < 17 ? 'day' : 'night'), 'clock_match: the sun or moon tile fits the time of day');
+        out.answer = [two0(cand[0]), two0(c.m)];
+      } else {
+        H.ok(p.prompt === 'Write the time on the digital clock.' && !sky, 'clock_match: a 12-hour Same has the lesson words and no sky');
+        out.answer = [String(c.h), two0(c.m)];
+      }
+      return out;
+    }
+    const t = cardT(p.picture);
+    H.ok(!!t, 'clock_match: the digital card shows a time');
+    const h12 = t.H % 12 || 12, want = { ha: (h12 % 12) * 30 + t.m / 2, ma: t.m * 6 };
+    if (t.two) { H.ok(t.H >= 13 && t.H <= 23 && p.grade === 'G3', 'clock_match: a 24-hour card is a G3 afternoon or evening time'); H.ok(sky === (t.H < 17 ? 'day' : 'night'), 'clock_match: a 24-hour card has its sun or moon tile'); }
+    else H.ok(t.H >= 1 && t.H <= 12 && !sky, 'clock_match: a 12-hour card, no sky tile');
+    if (form === 'abc') {
+      H.ok(p.prompt === 'Circle the clock that shows ' + (t.two ? two0(t.H) : t.H) + ':' + two0(t.m) + '.', 'clock_match: Easier asks for the card\'s time');
+      const hits = [];
+      ['A', 'B', 'C'].forEach((L, i) => {
+        const g = H.part(p.picture, 'clock' + L), k = hands(g);
+        H.ok(k.ha != null && k.ma != null, 'clock_match: each clock has both hands');
+        H.ok(!/data-fives="1"/.test(g), 'clock_match: no 5-minute ring on the 3 small clocks');
+        for (let n = 1; n <= 12; n++) H.ok(H.svgTexts(g).map(Number).includes(n), 'clock_match: each face shows 1 to 12');
+        H.ok(Math.abs(k.ma / 6 - Math.round(k.ma / 6)) < 0.05, 'clock_match: the minute hand points at a minute mark');
+        if (near(k.ha, want.ha) && near(k.ma, want.ma)) hits.push(i);
+        // a wrong clock is a real mistake: the hands swapped, the hour hand on the hour, past / to, 10 taken away
+        else {
+          const mm = Math.round(k.ma / 6) % 60, sw = near(k.ha, (t.m / 5 % 12) * 30 + mm / 2) && mm === (h12 * 5) % 60;
+          const onh = near(k.ha, (h12 % 12) * 30) && mm === t.m;
+          const pt = t.m < 30 ? mm === 60 - t.m && near(k.ha, ((h12 + 11) % 12) * 30 + mm / 2) : mm === 60 - t.m && near(k.ha, (h12 % 12 + 1) % 12 * 30 + mm / 2);
+          const m10 = t.two && mm === t.m && near(k.ha, ((t.H - 10) % 12) * 30 + mm / 2);
+          H.ok(sw || onh || pt || m10, 'clock_match: every wrong clock is a real mistake');
+          H.ok(!!p.choices.why[i], 'clock_match: every wrong clock names its mistake');
+        }
+      });
+      H.ok(hits.length === 1, 'clock_match: exactly one clock shows the time');
+      H.ok(p.choices.style === 'circle' && p.choices.items.join() === 'A,B,C', 'clock_match: circle A, B or C');
+      out.right = hits[0]; out.answer = ['ABC'[hits[0]]];
+      return out;
+    }
+    // draw: a blank face to draw on; the key picture's clock is the card's time, the hour hand moved on for the minutes
+    const k0 = hands(H.part(p.picture, 'face'));
+    H.ok(k0.ha == null && k0.ma == null, 'clock_match: Harder has a blank face to draw on');
+    H.ok(/^Draw the hands\b/.test(p.prompt), 'clock_match: Harder asks to draw the hands');
+    const kp = p.meta.keyPicture, c = readClock(H.part(kp, 'face'), H), kt = cardT(kp);
+    H.ok(kt && kt.H === t.H && kt.m === t.m, 'clock_match: the key shows the same card');
+    H.ok(c.h === h12 && c.m === t.m && c.fives === 0, 'clock_match: the key clock shows the card\'s time');
+    const mw = /: minute hand on (\d+); hour hand /.exec(p.answer);
+    H.ok(!!mw && +mw[1] === (t.m / 5 || 12) && p.answer.indexOf((t.two ? two0(t.H) : t.H) + ':' + two0(t.m)) === 0, 'clock_match: the key words fit the key clock');
+    out.answer = []; out.key = p.answer;
+    return out;
+  },
   money_count(p, H) {
     const { vals, dec } = readMoney(p, H), form = formOf(p), out = { score: [FORM[form]] };
     const T = vals.reduce((a, b) => a + b, 0), srt = vals.slice().sort((a, b) => b - a);
@@ -210,6 +279,11 @@ const params = {
     { kind: 'qrdhw', s: 2, words: true, ask: 'How much money?', grades: ['G2'] }, { kind: 'qrdh', s: 2, words: true, ask: 'How much money?', grades: ['G2'] }
   ]
 };
+params.clock_match = [
+  { look: 'g1', s: 0, af: 'box', draw: 'Draw the hands. Show {t}.', grades: ['G1'] }, { look: 'plain', s: 2, af: 'box', draw: 'Draw the hands. Show {t}.', grades: ['G2'] },
+  { look: 'dframe', s: 2, af: 'box', draw: 'Draw the hands. Show the time.', grades: ['G2'] }, { look: 'dframe', s: 1, af: 'box', grades: ['G2'] },
+  { look: 'light', s: 0, af: 'box', draw: 'Draw the hands. Show {t}.', grades: ['G3'] }, { look: 'light', h24: true, s: 2, af: 'box', draw: 'Draw the hands to show {t}.', grades: ['G3'] }
+];
 const pages = [
   [[{ type: 'clock_read', params: { grade: 'G2', kind: 'past' } }, { type: 'clock_read', params: { grade: 'G2', kind: 'to' } }], { count: 8, layout: 'sections' }],
   [[{ type: 'money_count', params: { grade: 'G2', kind: 'qrdhw', s: 1 } }], { count: 6, level: 'mixed' }]
@@ -222,6 +296,12 @@ function extra(H) {
   for (const [t, P] of [['clock_read', { grade: 'G2', kind: 'past' }], ['clock_read', { grade: 'G2', kind: 'digital', s: 3 }], ['money_count', { grade: 'G2', kind: 'qrdhw', s: 1 }], ['money_count', { grade: 'G3', kind: 'dec', s: 2 }]]) {
     const list = R.tiers(t, P), e = R.generate(t, P, 'easier', 'v3'), s = R.generate(t, P, 'same', 'v3'), h = R.generate(t, P, 'harder', 'v3');
     H.ok(list[s.tier].af === 'box' && list[e.tier].af === 'abc' && list[h.tier].af === 'line' && e.tier === s.tier - 1 && h.tier === s.tier + 1 && list[e.tier].s === list[h.tier].s, t + ': Easier is choices, Same boxes, Harder a line, one step each');
+  }
+  // clock_match: Easier is circle A / B / C, Same digit boxes, Harder a drawing checked by the teacher, one step each
+  for (const P of [{ grade: 'G1', look: 'g1', s: 0, af: 'box' }, { grade: 'G3', look: 'light', h24: true, s: 2, af: 'box' }]) {
+    const list = R.tiers('clock_match', P), e = R.generate('clock_match', P, 'easier', 'v3'), s = R.generate('clock_match', P, 'same', 'v3'), h = R.generate('clock_match', P, 'harder', 'v3');
+    H.ok(list[s.tier].af === 'box' && list[e.tier].af === 'abc' && list[h.tier].af === 'draw' && e.tier === s.tier - 1 && h.tier === s.tier + 1, 'clock_match: Easier circles, Same boxes, Harder draws, one step each');
+    H.ok(h.meta.check === 'teacher' && !h.choices && !h.line && h.boxes.length === 0, 'clock_match: Harder is a drawing the teacher checks');
   }
   // the one house clock: the same drawing as lessons/_kit/clock.js (blue hour hand, red minute hand)
   const C = require('../../_kit/clock.js'), p = R.generate('clock_read', { grade: 'G2', kind: 'past' }, 'same', 'v5');

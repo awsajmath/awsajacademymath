@@ -468,7 +468,7 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(charts_params.wording(t, text, getattr(pic, "svg", ""), answer))  # the chart's look, values' scale, question
     if t.startswith("measure_") or t == "stats_mean":
         P.update(measure_params.wording(t, text))  # units, question words, kind and the size class (s; af for the ladder types)
-    if t in ("clock_read", "money_count"):
+    if t in ("clock_read", "money_count", "clock_match"):
         P.update(clockmoney_params.wording(t, text, answer, pic))  # the lesson's question, answer frame and size (s, af)
     if t.startswith("rj_"):
         P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, jug, dial or thermometer style; af, st
