@@ -25,6 +25,9 @@
   "91d7e2c360": "6 jumps of 3 / land on 18. / 2 is the *remainder*. | 20 ÷ 3 = [6] r [2].",
   "5063c2445e": "The *remainder* is / less than 4. | [1] and [3] / are possible. / 4 and 5 make another group.",
   "3caa9e821a": "Groups of 3. / The *remainder* is left over. | 9 bags of 3 is 27. / 29 ÷ 3 = [9] r [2]. / [9] bags, [2] dates left.",
-  "876fa0ac82": "6 groups of 5 is 30. / Add the *remainder*, 2. | 30 + 2 = [32]. / [32] ÷ 5 = 6 r 2."
+  "876fa0ac82": "6 groups of 5 is 30. / Add the *remainder*, 2. | 30 + 2 = [32]. / [32] ÷ 5 = 6 r 2.",
+  "2b7a6a32e0": "8 jumps of 3 / land on 24. / 1 is the *remainder*. | 25 ÷ 3 = [8] r [1].",
+  "f69a382375": "Jumps of 4 / to 20. / 2 is the *remainder*. | 4, 8, 12, 16, 20. / 22 ÷ 4 = [5] r [2].",
+  "6825b378ea": "6 jumps of 3 / land on 18. / 2 is the *remainder*. | 20 ÷ 3 = [6] r [2]."
  }
 }

@@ -26,6 +26,7 @@
   "0ccffcdcc6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "32603453a4": "Give the first step: 8 × 4 = 32 is written. Student does 8 × 0.50.",
   "ccb936391d": "Give the first step: 300 + 36 = 336 is written. Student does 350 − 336.",
-  "ca2eb23bef": "Fewer: compare 3 × 8 and 4 × 6 only. Find each perimeter."
+  "ca2eb23bef": "Fewer: compare 3 × 8 and 4 × 6 only. Find each perimeter.",
+  "c42c89821c": "Give the first step: the jumps +3, +4 are written. Student finds the next jump."
  }
 }

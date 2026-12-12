@@ -18,6 +18,8 @@
   "366188b046": "Fewer: match only the striped pair first. Then the others.",
   "bbe7b2aa75": "Choice of 2: cover one square. Ask, which has lines across and down?",
   "ded93de12f": "Partly done: color all but one dashed stripe. Child colors the last one red.",
-  "127d5d073e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "127d5d073e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4aabde56fe": "Smaller: copy 1 action, clap. Then clap, jump.",
+  "9d4de86739": "Smaller: clap, jump only once. Then do it 2 times together."
  }
 }

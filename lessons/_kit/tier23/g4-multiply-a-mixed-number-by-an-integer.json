@@ -25,6 +25,7 @@
   "4715cc4a99": "Give the fact: 9 fourths = 2 and 1 fourth. Student does 1 × 3, then adds.",
   "49ea37198b": "Choice of 2: show only b) and c). Give the fact: 8 thirds = 2 and 2 thirds.",
   "9a0ed26ffd": "Choice of 2: is the missing number 3 or 9? Try each in ? × 3 = 9.",
-  "92e81672db": "Give the fact: 6 fifths = 1 and 1 fifth. Student does 3 × 2, then adds."
+  "92e81672db": "Give the fact: 6 fifths = 1 and 1 fifth. Student does 3 × 2, then adds.",
+  "ff41ef4e85": "Prerequisite first: 16 fifths = 3 and 1 fifth (5, 10, 15 fifths). Then 1 and 4 fifths × 4."
  }
 }

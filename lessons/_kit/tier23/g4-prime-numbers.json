@@ -25,6 +25,8 @@
   "c236071f12": "Fewer: do the first row only. Test 14, 15, 16, 17.",
   "cdcfa0bf60": "Fewer: do 51 to 60 only. Cross out even numbers first.",
   "ed43df73e0": "Give the first step: 12, 23, 34 are 1 more than multiples of 11. Student adds 1 to each and checks: is it a factor of 48?",
-  "63b93f5ee9": "Choice of 2: show only 2 and 4. Ask, which has exactly 2 factors?"
+  "63b93f5ee9": "Choice of 2: show only 2 and 4. Ask, which has exactly 2 factors?",
+  "aa3afcc680": "Fewer: give the list 13, 19, 31, 37. Student checks 3 less than a multiple of 10.",
+  "5a78c10f43": "Give the first step: 12, 23, 34 are 1 more than multiples of 11. Student adds 1 to each and checks: is it a factor of 48?"
  }
 }

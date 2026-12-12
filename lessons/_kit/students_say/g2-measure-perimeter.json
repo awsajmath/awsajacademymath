@@ -24,6 +24,7 @@
   "8f82d4f9ea": "I add the *same numbers* first. | 7 + 7 = [14]. / 3 + 3 = [6]. / 14 + 6 = [20].",
   "54c39f949b": "I start at *0*. / Perimeter is length + width / + length + width. | I measure 2 sides. / I add [all 4] sides.",
   "e0f1460b13": "I label *every side*, / then add. | The square is [20] cm: [true]. / The rectangle is [16] cm, / not 8: [false].",
-  "cf2475f535": "Length + width / *must be 6*. / 6 + 6 = 12. | 1 and [5], / 2 and [4]. / 3 and 3 is a [square]."
+  "cf2475f535": "Length + width / *must be 6*. / 6 + 6 = 12. | 1 and [5], / 2 and [4]. / 3 and 3 is a [square].",
+  "94a538fae8": "*Double* 7 / is 7 + 7. / 7 and 3 make 10. | 7 + 7 = [14]."
  }
 }

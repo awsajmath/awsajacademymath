@@ -24,6 +24,7 @@
   "e7b3bbf67a": "Prerequisite first: 5 + 5 = 10, so 50 + 50 = 100. Say: 100 dh is QR 1. Then add.",
   "722c4147a4": "Fewer: check the riyals only, 2 + 1 = 3. Then check the dirhams.",
   "79e7e3a673": "Fewer: do step 1 only, add the 2 prices. Then give QR 9 and 50 dh to compare.",
-  "1f3ac3ad81": "Fewer: count the note only first (QR 5). Then count the coins."
+  "1f3ac3ad81": "Fewer: count the note only first (QR 5). Then count the coins.",
+  "0c72e019f4": "Smaller: QR 4 + QR 1 first. Then QR 4 + QR 3."
  }
 }

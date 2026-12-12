@@ -24,6 +24,7 @@
   "35a7c7661a": "Fewer: do 4 + 6 = 10 and 3 + 6 = 10 only. Ask, is it 10?",
   "7eaa4905c4": "Smaller: 10 dates, 9 are left. How many did Ali eat? Then 3 are left.",
   "968cff8375": "Fewer: do 2 + 8 only. Then 10 − 6: 6 and what make 10?",
-  "e23a21d9c2": "Choice of 2: show only 3 + 7 and 5 + 4. Ask, which makes 10?"
+  "e23a21d9c2": "Choice of 2: show only 3 + 7 and 5 + 4. Ask, which makes 10?",
+  "38deaf8e2a": "Prerequisite first: point to a full ten frame and say 10. Then 10 and 1 is 11. Then 10 and 2."
  }
 }

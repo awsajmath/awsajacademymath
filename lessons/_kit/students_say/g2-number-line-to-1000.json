@@ -27,6 +27,7 @@
   "466014c974": "Each *interval* is 10. | 410, 420 ... [480]. / It is the [8th] mark.",
   "bd56ac958b": "200 shared into 10 intervals. / Each *interval* is 20. | Each interval is [20]. / 20, 40, [60].",
   "f8b21d6c16": "I count the *intervals*. / 1,000 in 20 intervals. | Each interval is [50]. / Tiny is wrong: [No].",
-  "f0e95da022": "Each *interval* is 50. / 100 less is 2 intervals back. | 450 − 100 = [350]. / B = [350]."
+  "f0e95da022": "Each *interval* is 50. / 100 less is 2 intervals back. | 450 − 100 = [350]. / B = [350].",
+  "b82ad978b4": "210 to 220 is 10. / Each *interval* is 1. | 211, 212, 213, [214]."
  }
 }

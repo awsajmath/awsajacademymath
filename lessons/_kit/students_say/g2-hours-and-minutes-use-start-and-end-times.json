@@ -25,6 +25,8 @@
   "af3b7f809f": "One o'clock to the next / is *1 hour*. | 7:00 to 8:00 / is [1 hour]. / I circle [c].",
   "1a527df656": "I stop at / the *o'clock*. | 11:45 to 12:00 is 15. / 12:00 to 12:30 is 30. / 15 + 30 = [45] minutes.",
   "06eaae5733": "I jump the *hour* first. | 1 hour to 3:50. / 45 more to 4:35. / [1] hour and [45] minutes.",
-  "5bf31a14ce": "I stop at / the *o'clock*. | 4:50 to 5:00 is 10. / 10 more to 5:10. / [20] minutes, not 60: [No]."
+  "5bf31a14ce": "I stop at / the *o'clock*. | 4:50 to 5:00 is 10. / 10 more to 5:10. / [20] minutes, not 60: [No].",
+  "3370cb695a": "I find / each *duration* first. | A is [1] hour [35] minutes. / B is [1] hour [45] minutes. / Film [B] is longer.",
+  "ffe27c6c0e": "I stop at / the *o'clock*. | 7:35 to 8:00 is 25. / 8:00 to 8:21 is 21. / 25 + 21 = [46] minutes."
  }
 }

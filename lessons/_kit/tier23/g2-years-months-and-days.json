@@ -25,6 +25,7 @@
   "bcfb52dbb7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4ca85155a3": "Point: student finds 15 and slides a finger up to the day name.",
   "7707da36ef": "Choice of 2: show only 28 and 29. Ask, which has 1 extra day?",
-  "a2bc407485": "Give the fact: 4 weeks = 28 days is written. Student reads January and compares."
+  "a2bc407485": "Give the fact: 4 weeks = 28 days is written. Student reads January and compares.",
+  "d04891de38": "Prerequisite first: a year has 365 days. Ask, 1 more day is how many?"
  }
 }

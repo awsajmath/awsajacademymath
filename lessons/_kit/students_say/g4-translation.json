@@ -25,6 +25,7 @@
   "452bc768b3": "4 right, 2 left / is *2 right*. / 1 up, 3 down is 2 down. | The whole move is / [2] squares [right] / and [2] squares [down].",
   "434d043bb5": "Going back is / the same squares, / the *opposite way*. | B to A is [3] squares [left] / and [2] squares [up].",
   "7a9198af56": "*Every vertex* moves / right, then down. | [5] squares right / and [3] squares down.",
-  "8e6b574f0b": "I count from / the *same vertex*. | A to B is [3] squares [right] / and [4] squares [down]."
+  "8e6b574f0b": "I count from / the *same vertex*. | A to B is [3] squares [right] / and [4] squares [down].",
+  "d9ce65b49c": "I count / 3 *jumps* down. | A moves [3] squares [down]."
  }
 }

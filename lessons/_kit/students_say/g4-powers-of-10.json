@@ -27,6 +27,7 @@
   "02de62894a": "The digit's *place* / gives its value. / The 5 in 3,452 is 50. | 10 times 50 is [500]. / The 5 is in the hundreds. / I circle [a], 2,561.",
   "24d4b64541": "10 times the size / moves *1 place left*. / 18 is 10 more, not 10 times. | The answers are [80], / [150] and [1,200].",
   "e8a5bf4cd6": "30 boxes of 100 / is *30 × 100*. / Digits move 2 places left. | 30 × 100 = [3,000]. / There are [3,000] pencils.",
-  "84108ab3b3": "× 10 twice / is *× 100*. / They multiply, they do not add. | 4 × 10 × 10 = [400]. / 4 × 20 = [80]."
+  "84108ab3b3": "× 10 twice / is *× 100*. / They multiply, they do not add. | 4 × 10 × 10 = [400]. / 4 × 20 = [80].",
+  "bb9bfa8d5c": "100 times the size / is *2 places left*. / 0 holds the tens and ones. | 361 × 10 = 3,610. / 361 × 100 = [36,100]."
  }
 }

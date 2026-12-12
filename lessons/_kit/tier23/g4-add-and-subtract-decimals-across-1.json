@@ -25,6 +25,7 @@
   "176d2c409f": "Give the split: 0.5 is 0.2 and 0.3 is written. Student jumps to 1, then takes 0.3.",
   "585fd43cc2": "Choice of 2: show only a) 0.8 and b) 1.2. Ask, is the answer more or less than 1?",
   "539700e4be": "Fewer: do 0.6 + 0.5 and 0.3 + 0.6 only. Ask, does it reach 1?",
-  "fddbf272f2": "Prerequisite first: compare 0.80 and 0.78. Then ask, 1.78 − 0.78 is 1, so is 1.78 − 0.80 more or less?"
+  "fddbf272f2": "Prerequisite first: compare 0.80 and 0.78. Then ask, 1.78 − 0.78 is 1, so is 1.78 − 0.80 more or less?",
+  "1faaf3c1e6": "Give the first step: the jump 1.5 − 0.5 = 1 is drawn. Student takes away 0.1 more."
  }
 }

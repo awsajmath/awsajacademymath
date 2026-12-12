@@ -26,6 +26,7 @@
   "cb80f62303": "Fewer: place 10 only first. Count in 5s: 5, 10.",
   "016e521f6e": "Fewer: do the first arrow only. Ask, it is halfway between which 2 marks?",
   "8ccc1221ad": "Fewer: place 27 only first. Ask, is it closer to 20 or 30?",
-  "6357857ee2": "Prerequisite first: halfway between 0 and 10 is 5. Then halfway between 70 and 80."
+  "6357857ee2": "Prerequisite first: halfway between 0 and 10 is 5. Then halfway between 70 and 80.",
+  "117cb9a384": "Smaller: draw the arrow for 30 only first. Count 3 jumps of 10."
  }
 }

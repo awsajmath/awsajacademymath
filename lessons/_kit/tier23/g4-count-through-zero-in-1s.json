@@ -24,6 +24,7 @@
   "237d2180d1": "Smaller: count on from −2 to 0 first. Then from −5.",
   "6dc94c5a86": "Smaller: 1 degree colder from 1 first (0 °C). Then count on down to 5 degrees colder.",
   "6e800cbed1": "Smaller: count back 4 from 4 first (land on 0). Then 2 more.",
-  "ab6e0cd030": "Smaller: count back 3 from 3 first (0, nothing left). Then 2 more."
+  "ab6e0cd030": "Smaller: count back 3 from 3 first (0, nothing left). Then 2 more.",
+  "d055a11023": "Smaller: count back 3 from 3 first (0, nothing left). Then 2 more."
  }
 }

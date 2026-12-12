@@ -24,6 +24,7 @@
   "9be3f602a4": "Smaller: from square 6 count back 1 first: 5. Then count back 4.",
   "dec610eb20": "Fewer: do the 4 forwards only and draw a dot. Then move 1 back.",
   "27888bbf68": "Fewer: find the car's front only, then the bus's front. Ask, same way?",
-  "945bf9d5b4": "Smaller: move 1 square forwards first. Then 2."
+  "945bf9d5b4": "Smaller: move 1 square forwards first. Then 2.",
+  "56b1944923": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3."
  }
 }

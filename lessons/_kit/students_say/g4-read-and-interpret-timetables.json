@@ -25,6 +25,8 @@
   "a4f23337e1": "I *count on* / from 10:22 to 10:53. | It takes [31] minutes.",
   "c8ad731f4a": "A *dash* means / no stop. | 08:30 stops at the Museum: / [False]. / 09:10 arrives at 10:31: [True].",
   "0181c0f1c6": "A *dash* means / no stop. / Fewer stops is faster. | It skips [2] stations. / 1 h 19 min, / not 1 h 23 min.",
-  "28475cd3a9": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: 2 hours. / 14:15 to 14:31 is 16. / It takes [2 h 16 min]."
+  "28475cd3a9": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: 2 hours. / 14:15 to 14:31 is 16. / It takes [2 h 16 min].",
+  "2cc60efc7c": "I *count on* / for each trip. | 08:30 train: [1 h 19 min]. / 09:30 train: [1 h 23 min]. / [False]: [4] minutes longer.",
+  "73535e21e8": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: 2 hours. / 14:15 to 14:31 is 16. / It takes [2 h 16 min]."
  }
 }

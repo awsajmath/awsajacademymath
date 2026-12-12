@@ -25,6 +25,8 @@
   "465626d387": "Choice of 2: 2.5 or 3.2? Ask, which has 2 ones?",
   "0a6e2d7089": "Smaller: draw an arrow to 1.2 first. Then 1.6.",
   "1ab63f8f29": "Fewer: mark A only (0.4). Count 4 jumps from 0.",
-  "d26257e675": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "d26257e675": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8722d31bb7": "Give the first step: 0.5 is marked. Student counts on 2 jumps.",
+  "1a20cbcc16": "Prerequisite first: 15 ÷ 5 = 3. Then say it as 3 tenths: 0.3."
  }
 }

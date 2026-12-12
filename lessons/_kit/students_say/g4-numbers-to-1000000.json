@@ -27,6 +27,7 @@
   "96b571de79": "*More digits* / means greater. | 99,999 has 5 digits. / 100,000 has 6. / 99,999 [<] 100,000.",
   "f558d9f805": "2 more hundred thousands. / *Only that digit* changes. | 3 becomes 5. / The number is [504,521].",
   "31b63e6fb8": "The digit's *place* / gives its value. | The 8 is worth [8,000]. / The 7 is worth [70,000]. / I circle [False].",
-  "ffa083f63d": "The least 6-digit number / is *100,000*. | 100,000 is [1] / more than 99,999. / So every one is [greater]."
+  "ffa083f63d": "The least 6-digit number / is *100,000*. | 100,000 is [1] / more than 99,999. / So every one is [greater].",
+  "400e3d0d1e": "The *0s hold* / the empty places. | 300 thousand, 42 / is [300,042]."
  }
 }

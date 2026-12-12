@@ -18,6 +18,8 @@
   "89c6a9ef5b": "Choice of 2: show only pear and apple. Say apple, banana, pear, apple, banana together. Ask, which?",
   "7f394d89ad": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e486a66d49": "Choice of 2: show only a ball and a car. Say the pattern together. Ask, ball or car next?",
-  "5e6f31ad6b": "Partly done: the first 6 are checked. Child says star, star, flower for the last part and points to the wrong one."
+  "5e6f31ad6b": "Partly done: the first 6 are checked. Child says star, star, flower for the last part and points to the wrong one.",
+  "393ca6d03a": "Smaller: do head, jump, head, jump first. Then add stamp: head, jump, stamp.",
+  "c3af505788": "Smaller: do clap, jump, clap, jump first. Then clap, clap, jump, jump."
  }
 }

@@ -24,6 +24,9 @@
   "f4045ab7e9": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 14 − 6 = [8]. / 15 − 9 = [6]. / 164 − 96 = [68] g.",
   "3f9b93a0e1": "kg from *kg*. / g from *g*. | 15 − 11 = [4] kg. / 960 − 260 = [700] g. / It is [4 kg 700 g].",
   "b877eaafb6": "kg with *kg*. / g with *g*. | 3 + 1 = [4] kg. / 200 + 600 = [800] g. / I circle [4 kg 800 g].",
-  "855c6fb2c5": "1 kg is *1,000 g*. | 1,000 − 400 = [600]. / It is [true]."
+  "855c6fb2c5": "1 kg is *1,000 g*. | 1,000 − 400 = [600]. / It is [true].",
+  "bf9563e06c": "The *difference* is the gap. / I count on in 100s. | 500, 600, 700. / The difference is [300].",
+  "d4c5484dc5": "The *difference* is the gap. / I count on from 400. | 500, 600, 700. / The difference is [300] g.",
+  "d6bc1c9519": "The *difference* is the gap. / I count on from 200. | 300, 400, 500. / The difference is [300] g."
  }
 }

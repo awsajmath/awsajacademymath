@@ -21,6 +21,8 @@
   "280a8e3906": "Choice of 2: show only 12 and 13. Ask, 10 and 2 more, which?",
   "dcb140ab78": "Smaller: draw 1 first and say 11. Then 1 more: 12.",
   "2aef7af664": "Fewer: match only 10 and 1 first. Then 10 and 3.",
-  "52427eb540": "Partly done: the first frame is full. Child draws 1 more and says 11."
+  "52427eb540": "Partly done: the first frame is full. Child draws 1 more and says 11.",
+  "c5c35dfdf9": "Give the first step: say 10 for the full box. Child counts on 11, 12.",
+  "cb512e5267": "Fewer: match only 10 and 1 first. Then 10 and 3."
  }
 }

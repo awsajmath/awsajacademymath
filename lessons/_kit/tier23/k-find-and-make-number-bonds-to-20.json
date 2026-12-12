@@ -24,6 +24,8 @@
   "57de49da7b": "Choice of 2: show only b and one wrong choice. Think 1 + 9 = 10 first.",
   "d57723568f": "Fewer: check 2 of the 4, 10 + 10 and 13 + 6. Ask, which makes 20?",
   "d42d3cf2e2": "Fewer: do 20 = 19 + ? only. Say: = means is the same as.",
-  "8e3faa8d07": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "8e3faa8d07": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a61bccd23": "Say it first: 1 ten and 1 ten make 2 tens. Then 10 + ? = 20.",
+  "b0606fe4ce": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

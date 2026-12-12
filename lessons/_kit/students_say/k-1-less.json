@@ -28,6 +28,8 @@
   "b2b5b4d413": "1 take away 1 / leaves *none*. | 1 less than 1 / is [0]. / Tiny is [true].",
   "2f817c1752": "*1 less* is / the number before. | 1 less than 9 / is [8].",
   "c26d4515d8": "Each step is / *1 less*. | 10, 9, [8], 7, / [6], [5].",
-  "30540fc67d": "I say it / the *other way*. | [2] is 1 less / than 3."
+  "30540fc67d": "I say it / the *other way*. | [2] is 1 less / than 3.",
+  "10b0b792a2": "*1 less* is / 1 step back. | 1 less than 3 / is [2].",
+  "2b4fefca3f": "*1 less* is / 1 step back. | 1 less than 8 / is [7]."
  }
 }
