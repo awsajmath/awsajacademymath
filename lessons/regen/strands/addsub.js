@@ -276,9 +276,9 @@
       if (M <= 10) { lo = 0; hi = 10; } // within 10: the 0 to 10 line of the lessons
       var r = mulberry(v.ctx || 1), steps = [
         { text: 'Find ' + fmt(v.a) + ' on the number line.', change: 'start at ' + fmt(v.a), say: 'Put your finger on ' + fmt(v.a) + '.' },
-        { text: (add ? 'Hop forward ' : 'Hop back ') + v.b + ' times.', change: v.b + ' hops ' + (add ? 'forward' : 'back'), say: (add ? 'Count on ' : 'Count back ') + v.b + ': one hop for each.' }];
+        { text: (add ? 'Jump forward ' : 'Jump back ') + v.b + ' times.', change: v.b + ' jumps ' + (add ? 'forward' : 'back'), say: (add ? 'Count on ' : 'Count back ') + v.b + ': one jump for each.' }];
       var ten = add ? Math.ceil((v.a + 1) / 10) * 10 : Math.floor((v.a - 1) / 10) * 10;
-      if ((add ? ans > ten : ans < ten) && ten % 10 === 0 && ten !== v.a) steps.push({ text: 'Stop at the ten on the way.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + fmt(ten), say: 'First hop to ' + fmt(ten) + '. Then ' + Math.abs(ans - ten) + ' more.' });
+      if ((add ? ans > ten : ans < ten) && ten % 10 === 0 && ten !== v.a) steps.push({ text: 'Stop at the ten on the way.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + fmt(ten), say: 'First jump to ' + fmt(ten) + '. Then ' + Math.abs(ans - ten) + ' more.' });
       steps.push({ text: 'Read where you land.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = ' + fmt(ans), say: 'We land on ' + fmt(ans) + '.' });
       if (P.form === 'start') {
         // the lesson's form (addsub_counton, addsub_countback): "Start at 18. Count back 5. Where do you end?", no picture
@@ -295,9 +295,9 @@
       }
       return {
         prompt: 'Use the number line.', frame: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = []',
-        story: story(r, P, ['{name} hops on the number line.', '{name} counts ' + (add ? 'on' : 'back') + ' with hops.']),
+        story: story(r, P, ['{name} jumps on the number line.', '{name} counts ' + (add ? 'on' : 'back') + ' with jumps.']),
         picture: jumpLine(lo, hi, v.a, v.b, add ? 'right' : 'left'), ans: [fmt(ans)], steps: steps,
-        mistake: fmt(add ? ans - 1 : ans + 1) + ' = counted the start number as a hop.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
+        mistake: fmt(add ? ans - 1 : ans + 1) + ' = counted the start number as a jump.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
       };
     },
     demo: [
@@ -715,8 +715,8 @@
         ans: [fmt(lo), fmt(hi)], join: ' and ',
         steps: [
           { text: 'Start at ' + N + ' in the middle.', change: 'start at ' + N, say: 'Put your finger on ' + N + '.' },
-          { text: 'Hop back ' + D + '. Write ' + D + ' less.', change: D + ' less than ' + N + ' is ' + fmt(lo), say: 'The ' + place + ' digit goes down by 1.' },
-          { text: 'Hop on ' + D + '. Write ' + D + ' more.', change: D + ' more than ' + N + ' is ' + fmt(hi), say: 'The ' + place + ' digit goes up by 1.' }],
+          { text: 'Jump back ' + D + '. Write ' + D + ' less.', change: D + ' less than ' + N + ' is ' + fmt(lo), say: 'The ' + place + ' digit goes down by 1.' },
+          { text: 'Jump on ' + D + '. Write ' + D + ' more.', change: D + ' more than ' + N + ' is ' + fmt(hi), say: 'The ' + place + ' digit goes up by 1.' }],
         mistake: fmt(v.n + wrongD) + ' = changed the ' + (v.d === 1 ? 'tens' : 'ones') + ', not the ' + place + '.',
         meta: { n: v.n, d: v.d, max: hi, slots: 2, answerText: fmt(lo) + ' and ' + fmt(hi) }
       };

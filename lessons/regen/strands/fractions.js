@@ -596,7 +596,7 @@
       if (v.w) {
         steps.push({ text: 'Multiply the whole.', change: v.w + ' × ' + v.k + ' = ' + v.w * v.k, say: 'Partition the mixed number. Multiply the whole first.' });
         steps.push({ text: 'Multiply the fraction.', change: F(v.n, v.d) + ' × ' + v.k + ' = ' + F(v.n * v.k, v.d), say: 'Multiply the numerator. The denominator stays the same.' });
-      } else steps.push({ text: 'Multiply the numerator by ' + v.k + '.', change: v.n + ' × ' + v.k + ' = ' + v.n * v.k, say: v.k + ' lots of ' + F(v.n, v.d) + '. The denominator stays ' + v.d + '.' });
+      } else steps.push({ text: 'Multiply the numerator by ' + v.k + '.', change: v.n + ' × ' + v.k + ' = ' + v.n * v.k, say: v.k + ' groups of ' + F(v.n, v.d) + '. The denominator stays ' + v.d + '.' });
       if (N > v.d) steps.push({ text: 'Change to a mixed number.', change: F(N, v.d) + ' = ' + a.text, say: v.d + ' ' + denWord(v.d) + ' make 1 whole.' });
       steps.push({ text: 'Write the answer.', change: expr + ' = ' + a.text, say: 'The answer is ' + a.text + '.' });
       var pic = '';
@@ -1675,7 +1675,7 @@
         prompt: v.kind === 0 ? 'How many ' + b + 's are in ' + a + '?' : 'Find ' + x + '.', frame: x + ' = []', picture: v.pic ? groupBars(v.A / 10, v.k) : '',
         steps: [{ text: 'Think in ' + unit + '.', change: a + ' = ' + v.A + ' ' + unit + ', ' + b + ' = ' + v.k + ' ' + unit, say: 'Make both numbers ' + unit + '. Then they are whole numbers.' },
           { text: 'Divide the ' + unit + '.', change: v.A + ' ÷ ' + v.k + ' = ' + q, say: 'How many groups of ' + v.k + ' in ' + v.A + '?' },
-          { text: 'Write the answer.', change: x + ' = ' + q, say: 'There are ' + q + ' lots of ' + b + ' in ' + a + '.' }],
+          { text: 'Write the answer.', change: x + ' = ' + q, say: 'There are ' + q + ' groups of ' + b + ' in ' + a + '.' }],
         mistake: trim0(dstr(q, v.dp)) + ' = divided by ' + v.k + ', not by ' + b + '.'
       }, ansNum(String(q)), { kind: v.kind });
     }

@@ -1202,7 +1202,7 @@
     build: function (v) {
       var a = v.a, b = v.b, p = a * b;
       var steps = [
-        { text: p + ' = ' + a + ' × ' + b + ' means ' + a + ' groups of ' + b + '.', change: a + ' groups of ' + b, say: p + ' is ' + a + ' lots of ' + b + '.' },
+        { text: p + ' = ' + a + ' × ' + b + ' means ' + a + ' groups of ' + b + '.', change: a + ' groups of ' + b, say: p + ' is ' + a + ' groups of ' + b + '.' },
         { text: p + ' is ' + a + ' times as many as ' + b + '.', change: p + ' is ' + a + ' times as many as ' + b, say: 'The first factor tells how many times.' },
         { text: 'Swap the factors.', change: p + ' is ' + b + ' times as many as ' + a, say: p + ' is also ' + b + ' groups of ' + a + '.' }];
       return {
