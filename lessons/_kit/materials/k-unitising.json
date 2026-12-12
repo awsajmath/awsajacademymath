@@ -28,11 +28,11 @@
     "Warm-up 1",
     "Warm-up 4",
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 13 more"
    ]
   },
@@ -50,12 +50,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 13 more"
    ]
   },
@@ -86,10 +86,10 @@
    "used_in": "lesson",
    "example": "Put play coins in a row: 1 dh, 5 dh, 10 dh.",
    "sources": [
-    "We Do (slide 9)",
-    "You Do (slide 21)",
+    "We Do (slide 10)",
     "You Do (slide 22)",
-    "You Do (slide 24)",
+    "You Do (slide 23)",
+    "You Do (slide 25)",
     "Support line (Student sheet note)"
    ]
   },

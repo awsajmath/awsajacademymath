@@ -29,13 +29,13 @@
    "example": "Build 243 with place value counters, 3 rows of it.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "... 9 more"
    ]
   },
@@ -53,9 +53,9 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
-    "We Do (slide 12)",
-    "You Do (slide 22)",
-    "You Do (slide 23)"
+    "We Do (slide 13)",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -70,7 +70,7 @@
    "used_in": "lesson",
    "example": "Find 4,812 on a 4,000 to 5,000 number line: near 5,000.",
    "sources": [
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★"
    ]
   },
@@ -101,7 +101,7 @@
    "used_in": "lesson",
    "example": "Count out QR 1,265 three times with play notes: QR 3,795.",
    "sources": [
-    "You Do (slide 18)",
+    "You Do (slide 19)",
     "5 · ★★★"
    ]
   },

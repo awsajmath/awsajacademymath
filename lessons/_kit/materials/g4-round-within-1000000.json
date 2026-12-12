@@ -28,12 +28,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
     "... 9 more"
    ]
   },
@@ -53,10 +53,10 @@
     "Warm-up 3",
     "Warm-up 4",
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
     "... 13 more"
    ]
   },
@@ -72,8 +72,8 @@
    "used_in": "lesson",
    "example": "Make 84 with 8 bundles of 10 and 4 ones.",
    "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 25)"
+    "We Do (slide 14)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -103,9 +103,9 @@
    "used_in": "lesson",
    "example": "Make 547,639 on a place value chart.",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 19)",
-    "You Do (slide 21)"
+    "We Do (slide 12)",
+    "You Do (slide 20)",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "used_in": "lesson",
    "example": "8 boxes hold 80. The 4 extra tiles need 1 more box: 9.",
    "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 25)"
+    "We Do (slide 14)",
+    "You Do (slide 26)"
    ]
   },
   {

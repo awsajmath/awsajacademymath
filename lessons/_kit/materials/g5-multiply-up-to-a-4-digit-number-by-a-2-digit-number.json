@@ -26,12 +26,12 @@
    "example": "Build 147 with place value counters, 6 times.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
+    "I Do (slide 8)",
     "We Do (slide 10)",
-    "You Do (slide 12)",
+    "We Do (slide 11)",
     "You Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "... 4 more"
    ]
@@ -50,7 +50,7 @@
    "sources": [
     "Warm-up 2",
     "Check 6",
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 2"
    ]
   },
@@ -83,7 +83,7 @@
    "sources": [
     "Warm-up 2",
     "Check 7",
-    "You Do (slide 21)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -98,7 +98,7 @@
    "used_in": "lesson",
    "example": "Draw a 25 by 25 grid on squared paper (or count rows of 25): 625 squares.",
    "sources": [
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "5 · ★★★",
     "Support line (Student sheet note)"
    ]

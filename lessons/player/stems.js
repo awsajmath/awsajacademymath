@@ -97,7 +97,7 @@
   let layer, P;
   const cur = () => { try { return P.nav.cur(); } catch (e) { return 0; } };
   const secOn = () => (P && P.slides && P.slides[cur()]) || document.querySelector('#stage section.on');
-  const usable = sec => sec && sec.dataset.sec !== 'Title' && !sec.querySelector(CELLS) && document.body.classList.contains('fill');
+  const usable = sec => sec && !/^(Title|Where we are)$/.test(sec.dataset.sec) && !sec.querySelector(CELLS) && document.body.classList.contains('fill');
   // the title bar's bottom (slide px); a hidden slide is shown for a moment, unseen, to measure it (as player.js does)
   function barBottom(sec) {
     const bar = sec.querySelector(':scope > .bar'); if (!bar) return 20;

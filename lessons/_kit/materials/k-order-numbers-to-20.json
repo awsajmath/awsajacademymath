@@ -27,9 +27,9 @@
     "Warm-up 1",
     "Warm-up 3",
     "Check 5",
-    "I Do (slide 8)",
+    "I Do (slide 9)",
     "Exit 1",
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -45,7 +45,7 @@
    "example": "A 0 to 20 number line, ten frames and cubes on the tables.",
    "sources": [
     "Check 7",
-    "You Do (slide 20)",
+    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },
@@ -65,10 +65,10 @@
     "Warm-up 3",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
     "... 14 more"
    ]
   },
@@ -100,8 +100,8 @@
    "example": "Lay number cards 10 to 20 on the floor.",
    "sources": [
     "Warm-up 4",
-    "We Do (slide 10)",
-    "We Do (slide 12)"
+    "We Do (slide 11)",
+    "We Do (slide 13)"
    ]
   },
   {
@@ -116,7 +116,7 @@
    "used_in": "lesson",
    "example": "Match each word card to a number card: zero 0, fifteen 15, nineteen 19.",
    "sources": [
-    "We Do (slide 10)"
+    "We Do (slide 11)"
    ]
   }
  ],

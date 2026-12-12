@@ -30,11 +30,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 15 more"
    ]
   },
@@ -66,8 +66,8 @@
    "example": "Put 10 counters in a cup.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
-    "You Do (slide 12)",
+    "I Do (slide 8)",
+    "You Do (slide 13)",
     "1 · ★",
     "Exit 1"
    ]
@@ -84,7 +84,7 @@
    "used_in": "lesson",
    "example": "2 pens: 4 notes, 3 left. 3 pens: 6 notes, 1 left.",
    "sources": [
-    "You Do (slide 17)",
+    "You Do (slide 18)",
     "6 · ★★★"
    ]
   },

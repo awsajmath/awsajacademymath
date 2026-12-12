@@ -28,10 +28,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
     "... 15 more"
    ]
   },
@@ -47,7 +47,7 @@
    "used_in": "lesson",
    "example": "Put a counter on each prime from 11 to 37 on a hundred square.",
    "sources": [
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★★",
     "Support line (Student sheet note)"
    ]

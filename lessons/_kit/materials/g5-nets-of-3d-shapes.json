@@ -30,10 +30,10 @@
     "Warm-up 4",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
+    "I Do (slide 8)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 3 more"
    ]
   },
@@ -52,11 +52,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 17 more"
    ]
   },
@@ -73,11 +73,11 @@
    "example": "Hold a real triangular prism. Touch and count each face: 2 triangles and 3 rectangles.",
    "sources": [
     "Check 6",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 16)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 17)",
     "3 · ★★★",
     "Exit 2",
     "... 6 more"
@@ -95,7 +95,7 @@
    "used_in": "lesson",
    "example": "Make a cube net with 6 square tiles (or cut squared paper).",
    "sources": [
-    "You Do (slide 24)"
+    "You Do (slide 25)"
    ]
   },
   {
@@ -113,11 +113,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 14 more"
    ]
   },
