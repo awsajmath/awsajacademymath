@@ -24,9 +24,10 @@ Idempotent: a note that already has a list is left alone.
     python3 guide_steps_fill.py g1-add-and-subtract-10s ...
     python3 guide_steps_fill.py --check    # report only, write nothing
 
-render_site.py runs it on each lesson it renders, so a re-render keeps the steps. The house-word scripts
-(teacher_wording.py and the rest) change Introduce lines after a render; run this again after them (a note whose
-Introduce does not match yet is listed and left alone, and the second run puts its steps in)."""
+Run it LAST after any re-render, after the house-word passes (teacher_wording.py, student_fourth.py,
+reprint_text.py, students_say.py apply, tier23.py apply), then land_papers.py --parts-only. It is not hooked into
+render_site.py on purpose: students_say.py and tier23.py find each problem by a key made from its Introduce,
+How to do it and Teaching point, so the steps must be added after those scripts have written their blocks."""
 import os, re, sys, json, html as H
 
 B = os.path.dirname(os.path.abspath(__file__))

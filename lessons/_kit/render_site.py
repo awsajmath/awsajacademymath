@@ -16,7 +16,6 @@ sys.path.insert(0, B)
 import render_html as R
 import nopencil_cards
 import land_papers
-import guide_steps_fill
 from lessons import LESSONS, FRESH
 
 SITE = os.path.abspath(os.path.join(B, '..'))          # the repo's lessons/ folder
@@ -169,7 +168,6 @@ def render(L):
     t = t.replace('<script src="../player/vendor/pdf.min.js">',
                   f'<script>Object.assign(window.LESSON, {json.dumps(extra, ensure_ascii=False)});</script>\n<script src="../player/vendor/pdf.min.js">', 1)
     open(ip, 'w', encoding='utf-8').write(t)
-    guide_steps_fill.fix_file(slug(L))   # L5: steps the Steps engine reads for problems that had none (idempotent)
     e = {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
          'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'),
          'extra': 'lessons/' + slug(L) + '/extra.pdf' if has_extra else None, 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
