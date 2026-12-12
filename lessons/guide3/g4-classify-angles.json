@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we name angles as acute, right, obtuse or reflex.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to measure angles up to 180° with a protractor.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "Is the angle less than or greater than a right angle?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "Is the angle less than or greater than a right angle?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What is an obtuse angle?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Compare the angle with a right angle.",
    "ask": "Is the angle acute, right, obtuse or reflex?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "The angle is bigger than a right angle but less than a straight line.",
    "ask": "Is the angle acute, right, obtuse or reflex?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Look at the marked angle: it is more than a straight line.",
    "ask": "Is the marked angle acute, right, obtuse or reflex?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "The length of the lines does not change the angle.",
    "ask": "Are angles x and y acute or obtuse?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Compare each angle with 90° and 180°.",
    "ask": "What is the name of each angle?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Compare each size with 90° and 180°.",
    "ask": "Which angles are acute, obtuse and reflex?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Look inside the shape at each corner.",
    "ask": "What is the name of each angle?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Look inside the shape at each corner.",
    "ask": "What is the name of each angle?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Check each angle against 90° and 180°.",
    "ask": "Is 300° acute, obtuse or reflex?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Use a paper corner to check each angle against 90°.",
    "ask": "Is your obtuse angle between 90° and 180°?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Check each corner of your shape with a paper corner.",
    "ask": "Which shape has at least 2 obtuse angles?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which shapes have an obtuse angle?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Look inside the shape at each corner.",
    "ask": "What is the name of each angle?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Check each size against 90° and 180°.",
    "ask": "Which angle is obtuse?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Start at 90° and think about bigger or smaller.",
    "ask": "Is Rosie's angle acute or obtuse?",
    "look_for": {

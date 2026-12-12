@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we read and write Roman numerals to 1,000.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to read and write Roman numerals to 1,000.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What number is XV?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What number is XV?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What is CD?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Check if the smaller symbol is before or after.",
    "ask": "What are DC and CD?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Partition 974 first, then write each part.",
    "ask": "What is 974 in Roman numerals?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Check if the smaller symbol is before or after the larger one.",
    "ask": "What are CCL and XC?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Partition 238 into 200, 30 and 8.",
    "ask": "What is 238 in Roman numerals?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Partition 99 into 90 and 9 first.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "We never write the same symbol 4 times.",
    "ask": "What is 456 in Roman numerals?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Start at one star and go as far as you can.",
    "ask": "What is XL?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Use the key.",
    "ask": "What is your answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Look at the order.",
    "ask": "What is your answer?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Partition 444 into 400, 40 and 4 first.",
    "ask": "How do you write 400, 40 and 4 in Roman numerals?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Check the order.",
    "ask": "What is your answer?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "2 steps: read, then subtract.",
    "ask": "What is your answer?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is XL?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 683 in Roman numerals?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Change both to numbers first.",
    "ask": "Which sign goes between CCXL and CCLX?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Let's explain why 40 is written XL.",
    "ask": "Why is 40 XL, not XXXX?",
    "look_for": {

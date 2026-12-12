@@ -26,12 +26,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 11 more"
    ]
   },
@@ -47,8 +47,8 @@
    "used_in": "lesson",
    "example": "On a hundred square, put a counter on every multiple of 2 (not 2), then 3 (not 3), then 5 (not 5).",
    "sources": [
-    "I Do (slide 9)",
-    "You Do (slide 22)",
+    "I Do (slide 10)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -79,7 +79,7 @@
    "used_in": "lesson",
    "example": "Lay number cards of the primes to 30.",
    "sources": [
-    "You Do (slide 24)"
+    "You Do (slide 25)"
    ]
   },
   {

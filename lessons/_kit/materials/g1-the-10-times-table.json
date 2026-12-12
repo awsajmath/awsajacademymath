@@ -31,8 +31,8 @@
     "Warm-up 1",
     "Warm-up 2",
     "Check 7",
-    "I Do (slide 7)",
-    "You Do (slide 14)",
+    "I Do (slide 8)",
+    "You Do (slide 15)",
     "1 · ★",
     "Exit 1",
     "Support line (Student sheet note)"
@@ -52,12 +52,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 10 more"
    ]
   },
@@ -74,13 +74,13 @@
    "example": "Make 9 rods of 10 cubes (or 9 bags of 10).",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 5 more"
    ]
   },
@@ -96,9 +96,9 @@
    "used_in": "lesson",
    "example": "Make Kim's age: 7 cubes.",
    "sources": [
-    "We Do (slide 13)",
+    "We Do (slide 14)",
     "Exit 2",
-    "You Do (slide 22)"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -113,7 +113,7 @@
    "used_in": "lesson",
    "example": "Make a floor number line in 10s.",
    "sources": [
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★",
     "Support line (Student sheet note)"
    ]
@@ -130,7 +130,7 @@
    "used_in": "lesson",
    "example": "Shade the 10s on a hundred square: 10, 20, 30 ...",
    "sources": [
-    "You Do (slide 17)",
+    "You Do (slide 18)",
     "4 · ★★★",
     "Support line (Student sheet note)"
    ]
