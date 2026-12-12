@@ -562,8 +562,9 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wyt.dmstack .wy-dm .dm-nav { flex: none; flex-direction: column; justify-content: center; }
 .wyt.dmstack .wy-dm .dm-dots { display: none; }
 /* the equation keeps its own line when the row is too narrow for it and the switch */
-.wy-mrow { flex-wrap: wrap; row-gap: 6px; }
-.wy-eqn { flex: 1 0 auto; }
+.wy-mrow { flex-wrap: nowrap; }
+/* a long equation wraps inside itself, so Show me | Try it and the gear stay on the row */
+.wy-eqn { flex: 1 1 0; min-width: 0; flex-wrap: wrap; row-gap: 4px; }
 .dm-card { display: flex; gap: 14px; align-items: center; border-left: 6px solid var(--dm-blue); background: var(--accent-soft); border-radius: 12px; padding: 16px 16px;
   font: 600 calc(25px * var(--z, 1))/1.4 var(--ui); color: var(--ink); }
 .dm-card.ans { border-left-color: var(--dm-gb); background: #eef8f1; }
@@ -601,3 +602,68 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack .wy-dm .dm-allb { grid-column: 1 / -1; grid-row: 1; justify-content: center; min-height: 44px; padding: 4px 10px; font-size: 16px; }
 .wyt.dmstack .wy-dm .dm-card { padding: 10px 14px; }
 .wyt.dmstack .wy-dm .dm-t { font-size: calc(22px * var(--z, 1)); }
+.wy-hint { flex: 1 0 100%; display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 12px; background: var(--accent-soft); color: var(--ink); font: 700 calc(19px * var(--z, 1))/1.3 var(--ui); }
+.wy-hint svg { flex: none; width: 22px; height: 22px; color: var(--dm-blue); }
+.eq-o { background: #ffd8b5; border: 2.5px solid #e07a1f; border-radius: 10px; padding: 0 12px; color: #1d2733; }
+/* a tool with Show me, in Try it: the buttons Show me replaced (Load, Show steps, Play) take no room, and in a side panel
+   the switch row and the bar take one row each, so the picture keeps its room */
+.wyt.wy-hasdm .wy-bar .wy-b[hidden], .wyt.wy-hasdm .wy-bar .wy-eye[hidden] { display: none; }
+.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mrow { flex-wrap: nowrap; padding-top: 6px; min-height: 0; }
+.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-eqn { flex: 1 1 auto; font-size: calc(26px * var(--z, 1)); gap: 6px; }
+.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-mode button { padding: 6px 12px; }
+.wyt.dmstack.wy-hasdm:not(.wy-dmon) .wy-hint { font-size: calc(16px * var(--z, 1)); padding: 5px 10px; }
+.wyt.dmstack.wy-hasdm .wy-bar [data-t="nexttool"] { display: none; }
+.wyt.dmstack.wy-hasdm .wy-bar .wy-b, .wyt.dmstack.wy-hasdm .wy-bar .wy-eye { min-height: 52px; min-width: 52px; padding: 0 12px; font-size: 16px; }
+.wyt.dmstack.wy-hasdm .wy-bar .wy-bl { flex-wrap: nowrap; }
+.wyt.dmstack.wy-hasdm .wy-bar { gap: 6px; padding-left: 8px; padding-right: 8px; }
+.wyt.dmstack.wy-hasdm .wy-bar .wy-bl { gap: 6px; }
+.wyt.dmstack.wy-hasdm .wy-bar .wy-b, .wyt.dmstack.wy-hasdm .wy-bar .wy-eye { padding: 0 9px; gap: 5px; font-size: 15px; }
+
+/* ---- tool audit fault 4 (11 Dec): plain Steps words in a card beside the picture (tk.js sayPlace), like the Show me card */
+.wyt.wy-sayon > .wy-main { gap: 16px; align-items: flex-start; }
+.wyt.wy-sayon > .wy-main > .wy-say { order: 2; width: calc(330px * var(--z, 1)); max-width: 38%; flex-direction: column; align-items: flex-start; gap: 10px;
+  border: 0; border-left: 6px solid var(--accent); border-radius: 14px; padding: 16px 18px; min-height: 0; overflow-wrap: anywhere;
+  font-size: calc(25px * var(--z, 1)); line-height: 1.3; }
+.wyt.wy-sayon > .wy-main > .wy-say .wy-sn { font-size: 17px; }
+/* tool audit fault 3: a message sits in the window's title bar, never over the picture */
+.wyp > .ph { position: relative; }
+.wy-toast.wy-toast-ph { position: absolute; left: auto; right: 64px; top: 50%; bottom: auto; transform: translateY(-50%); font-size: 16px; padding: 8px 16px;
+  max-width: calc(100% - 300px); animation: none; }
+/* ten frame Show me take-away (tool audit redesign 1, 11 Dec): what went is a dashed crossed ring; labels and a number bond */
+.wyt .tf-gone { fill: none; pointer-events: none; }
+.wyt .tf-tag .tf-lab { fill: #1d2733; font-weight: 800; }
+.wyt .tf-ta { fill: var(--dm-blue, #1857b8); } .wyt .tf-to { fill: var(--dm-ob, #e07a1f); } .wyt .tf-tg { fill: var(--dm-gb, #1e8a4c); }
+.wyt .tf-bd { stroke-width: 3; } .wyt .tf-bdy { fill: var(--dm-y); stroke: var(--dm-yb); } .wyt .tf-bdo { fill: var(--dm-o); stroke: var(--dm-ob); } .wyt .tf-bdg { fill: var(--dm-g); stroke: var(--dm-gb); }
+.wyt .tf-bdt { fill: #1d2733; font-weight: 800; } .wyt .tf-bdl { stroke: #1d2733; stroke-width: 3; }
+/* Class echo line on a Show me answer step (Tim, 11 Dec: "There are 4 twelves in 48"): short, numbers bold blue */
+.dm-echo { display: block; margin-top: 8px; padding-top: 8px; border-top: 2px dashed #b9cfe9; font-weight: 700; }
+.dm-echo b { color: var(--dm-blue, #1857b8); font-weight: 900; }
+.dm-tag { display: inline-block; font-size: .62em; font-weight: 800; color: #fff; border-radius: 999px; padding: 2px 10px; margin-right: 6px; vertical-align: 2px; }
+.dm-echo-t { background: var(--dm-blue, #1857b8); }
+.dm-whyl { display: block; margin-top: 8px; padding-top: 8px; border-top: 2px dashed #b9cfe9; font-weight: 700; }
+.dm-why-t { background: #5b6b7d; }
+.dm-whyl + .dm-echo { border-top: 0; padding-top: 2px; margin-top: 6px; }
+/* bar model Show me (redesign 2): the answer's parts outlined blue, like the answer box */
+.wyt.wy-dmon g[data-p]:has(> .atxt) > rect.bm-p { stroke: var(--dm-blue, #1857b8) !important; stroke-width: 4; }
+.wyt.wy-dmon g[data-p]:has(> .atxt) > rect.bm-p.wy-shi { filter: drop-shadow(0 0 6px rgba(24, 87, 184, .55)); }
+.eq-w { padding: 0 8px; font-weight: 800; }
+/* place value chart Show me (redesign 3): the digits written under the places are the answer, so blue */
+.wyt.wy-dmon .pv-dig:not(.q) rect.pv-card { stroke: var(--dm-blue, #1857b8); stroke-width: 4; }
+.wyt.wy-dmon .pv-dig:not(.q) text { fill: var(--dm-blue, #1857b8); font-weight: 900; }
+/* a long words-and-numbers equation (2 ones 3 tenths 5 hundredths = ?) wraps instead of running off the window */
+.wy-eqn:has(.eq-pv) { flex-wrap: wrap; row-gap: 6px; flex-shrink: 1; font-size: calc(30px * var(--z, 1)); }
+.eq-pv { display: inline-flex; align-items: center; white-space: nowrap; }
+.dm-rhyme { font-style: italic; color: #1d2733; }
+.dm-whyl, .dm-echo { flex: 1 1 100%; width: 100%; color: #1d2733; }
+.dm-whyl { font-weight: 600; }
+.dm-whyl, .dm-echo { font-size: .8em; line-height: 1.3; }
+.wyt .wy-dm { min-height: 0; overflow-y: auto; }
+/* Area tiles Show me (redesign 5, Tim 11 Dec): rows lit orange / green, side chips yellow, row counts in the row's color */
+.wyt .gp-c.ro { fill: var(--dm-o); }
+.wyt .gp-c.rg { fill: var(--dm-g); }
+.wyt .gp-chip { fill: var(--dm-y); stroke: var(--dm-yb); stroke-width: 2.5; }
+.wyt .gp-chipt { fill: #1d2733; }
+.wyt .gp-n.o { fill: var(--dm-ob); }
+.wyt .gp-n.g { fill: var(--dm-gb); }
+.wyt .gp-sum { stroke: #1d2733; stroke-width: 3; }
+.wyt .gp-ans { fill: var(--dm-blue); }

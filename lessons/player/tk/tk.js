@@ -328,6 +328,7 @@
     // (its fixed margins grow the room a little more than z: 20 px of slack)
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
     if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
@@ -383,7 +384,7 @@
   }
   const nCtl = ctx => ctx.v.vals.innerText.length + '.' + ctx.v.vals.querySelectorAll('button').length;   // which controls show
   // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
-  const ctrlH = ctx => ['say', 'note', 'bar'].reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
+  const ctrlH = ctx => (ctx.root.classList.contains('wy-sayon') ? ['note', 'bar'] : ['say', 'note', 'bar']).reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
   function wantH(ctx) {
     const { v } = ctx; if (!ctx.root.isConnected) return 0;
@@ -395,7 +396,11 @@
   function ctxSize(ctx, W, H) { if (ctx.W !== W || ctx.H !== H) { ctx.W = W; ctx.H = H; } fit(ctx); }
   function toast(host, msg) {
     host.querySelectorAll('.wy-toast').forEach(t => t.remove());
-    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg; host.appendChild(t);
+    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    // in a window: the message sits in the title bar, beside the title, so it never covers the picture (tool audit fault 3)
+    const win = host.closest && host.closest('.wyp'), ph = win && win.querySelector('.ph');
+    if (ph) { ph.querySelectorAll('.wy-toast').forEach(x => x.remove()); t.classList.add('wy-toast-ph'); ph.appendChild(t); setTimeout(() => t.remove(), 2600); return; }
+    host.appendChild(t);
     // over the picture, never over the tool's bottom bar (Start again, Show answer) or its own buttons
     const bar = host.querySelector(':scope > .wy-bar'), top = host.querySelector(':scope > .wy-top');
     const say = host.querySelector(':scope > .wy-say:not([hidden])');
@@ -491,11 +496,14 @@
   function paintBar(ctx) {
     const { s, v } = ctx, all = !!s.all, ans = hasAnswer(ctx), st = ctx.stp, n = st ? st.list.length : 0;
     const can = canLoad(ctx), playing = !!(st && st.play), dmo = !!ctx.dplan;
+    // a tool with Show me plans, a problem loaded, and no plan for it: its general steps and its own readout may not fit
+    // this problem (design review, 12 Dec: "240 ÷ 60 = 4", "Squares 54" on a parallelogram), so no Show steps / Show answer
+    const nod = !!(ctx.def.demo && ctx.loaded && !ctx.dplan);
     v.bar.innerHTML = '<div class="wy-bl">' +
       (BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load', hid: dmo,
         title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' })) +
-      `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
-      (BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans || dmo, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
+      `<button type="button" class="wy-eye" data-t="eye"${ans && !nod ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
+      (BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans || dmo || nod, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
       BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: dmo || !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' })) +
       // Clear: the tool's own clear and the drawing; a tool with no clear of its own has one button, Clear = Start again
       (clearCtl(ctx) ? BB('clear', 'eraser', 'Clear', { title: 'Clear: ' + (clearCtl(ctx).label || 'clear').replace(/^Clear:?\s*/i, '').toLowerCase() + ', and the drawing', ws: 'Clear' }) +
@@ -508,8 +516,27 @@
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
     v.say.hidden = !say || ctx.mode === 'show';
     v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${fracText(say)}</span>` : '';
+    sayPlace(ctx);
     if (ctx.gearOn) paintGear(ctx);
     barRow(ctx);
+  }
+  /* the step words beside the picture, not under it (tool audit fault 4, 11 Dec): under the picture they took its height and
+     the model shrank to a thumbnail. Whenever that draws the picture bigger, the words stand in a card on the right of the
+     picture, like the Show me step card; a slim room, the A+ / tab column layout (wy-side) and Show me keep their own place. */
+  function sayPlace(ctx) {
+    const { v, root } = ctx, main = root.querySelector(':scope > .wy-main');
+    let side = !v.say.hidden && main && !root.classList.contains('wy-hasdm') && !root.classList.contains('wy-side') && !root.classList.contains('slim');
+    if (side) {
+      // beside only when that draws the picture at least as big as under it (a tall picture: beside; a wide strip: under)
+      const on = root.classList.contains('wy-sayon'), z = ctx.z || 1, M = main.clientWidth - 32;
+      const Hm = main.clientHeight + (on ? Math.max(64, v.say.scrollHeight ? 70 : 64) : 0) - HH(ctx) - 20;
+      const sayH = on ? 70 : (v.say.offsetHeight || 70), cardW = Math.min(330 * z, M * 0.38) + 16;
+      const wOf = (w, h) => (w > 0 && h > 0 ? Math.min(w, h * ctx.W / ctx.H) : 0);
+      side = ctx.W > 0 && ctx.H > 0 && wOf(M - cardW, Hm) >= wOf(M, Hm - (on ? 70 : sayH)) * (on ? 0.97 : 1.03);
+    }
+    if (side && v.say.parentNode !== main) main.appendChild(v.say);
+    else if (!side && v.say.parentNode !== root) root.insertBefore(v.say, v.note);
+    root.classList.toggle('wy-sayon', !!side);
   }
   // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only,
   // else (a narrow tab) two rows
@@ -601,7 +628,7 @@
   let AUTO = false;
   function openBest(i, auto) {
     const A = window.AwsajAplus, L = bestList(), t = L[i]; if (!A || !A.openTool || !t) return false;
-    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => delete cfg[x]);
+    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => delete cfg[x]);
     AUTO = !!auto;
     try { A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key, { auto: !!auto }); } finally { AUTO = false; }
     setTimeout(() => { const c = [...LIVE].find(x => x.def === d && x.root.isConnected); if (c && !c.loaded) { c._canLoad = null; if (canLoad(c)) loadThis(c); } }, 350);
@@ -670,7 +697,7 @@
     else { const su = setupFor(key); if (su) { cfg = norm(su); src = 'row'; } }
     if (!cfg) return null;
     const steps = t && Array.isArray(t.steps) ? t.steps : null;
-    ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => { delete cfg[x]; });
+    ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });
     cfg.k = cfg.k || key;
     return { cfg: prepare(key, cfg, rec), steps, src, rec };
   }
@@ -685,13 +712,16 @@
     stopLoop(ctx); ctx.stp = null; ctx.save();
     // a set-up that misses the problem's own numbers (7 + 3 = loads only 7): the tool fills them in from the sum (TOOLS_HANDOFF job 2)
     if (ctx.def.fromSum) { try { const ex = probInfo().ex, c2 = ex && ctx.def.fromSum(Object.assign({}, r.cfg), ex); if (c2) r.cfg = Object.assign({ k: ctx.key }, c2); } catch (e) { } }
+    // def.fromProb(cfg, P): the same for a problem with no sum ("Area of a 5 cm by 3 cm rectangle", grid.js)
+    if (ctx.def.fromProb) { try { const c3 = ctx.def.fromProb(Object.assign({}, r.cfg), probInfo()); if (c3) r.cfg = Object.assign({ k: r.cfg.k || ctx.key }, c3); } catch (e) { } }
     const def = ctx.def, s1 = fresh(ctx, def.init(r.cfg, ctx) || {});
     ctx.loaded = r.cfg; ctx.ldSteps = r.steps; ctx.sel = null;
     restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s);
     LS.set(ctx.store + ':ld', { cfg: r.cfg, steps: r.steps || null });
     if (def.onReset) def.onReset(ctx);
     closePops(); replan(ctx, keep); ctx.draw();
-    if (!ctx.dplan || ctx.mode !== 'show') ctx.toast('This problem is loaded. The answer is hidden.');
+    // no "This problem is loaded. The answer is hidden." toast (tool audit fault 3, Tim 11 Dec): it covered the picture and
+    // the first step, and a loaded tool is plain from its picture
   }
 
   /* ---------------- Show steps (Tim, 4 Dec): each tap shows the next step of how the answer is found, on the picture, with
@@ -787,7 +817,10 @@
   }
   function probInfo() {
     const rec = probRec(), el = probEl(), text = textOf(el), words = textOf(el, false, true);
-    return { text, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
+    // exA: a missing FIRST number ("? × 2 = 14", "□ + 5 = 9"); kept apart from ex so the tools that read ex stay as they are
+    const ma = String(words).replace(/[□_]+/g, ' ? ').match(/(?<![\d.,])\?\s*([+\-−–×÷x])\s*(\d[\d,]*(?:\.\d+)?)\s*=\s*(\d[\d,]*(?:\.\d+)?)(?![\d.,]\d|\s*[+\-−–×÷])/);
+    const exA = ma ? { a: null, op: OPS[ma[1]], b: parseNum(ma[2]), r: parseNum(ma[3]), miss: 'a' } : null;
+    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
   }
   function replan(ctx, keep) {
     stopAnim(ctx);
@@ -834,6 +867,7 @@
     if (ctx.mode === 'show' && !(ctx.stp && ctx.stp.demo)) ctx.mode = 'try';
     const show = !!p && ctx.mode === 'show', st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
     ctx.root.classList.toggle('wy-dmon', show);
+    ctx.root.classList.toggle('wy-hasdm', !!p);
     v.mrow.hidden = !p; v.dm.hidden = !show;
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = ''; v.dm.innerHTML = ''; return; }
@@ -842,7 +876,9 @@
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show}">${icon('play')}<span>Show me</span></button>` +
       `<button type="button" data-mode="try" aria-pressed="${!show}"><span class="wy-hand" aria-hidden="true">✋</span><span>Try it</span></button></div>` +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
-        `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '');
+        `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
+      // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
+      (!show && p.hint ? `<div class="wy-hint">${icon('hand') || ''}<span>${p.hint}</span></div>` : '');
     if (!show) { v.dm.innerHTML = ''; return; }
     if (ctx.allOn) {
       v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
@@ -876,6 +912,12 @@
     g: x => `<span class="eq-g">${esc(x)}</span>`,
     a: (x, on) => on ? `<span class="eq-a">${esc(x)}</span>` : `<span class="eq-box" aria-label="the answer"></span>`,
     op: o => `<span class="eq-op">${o === '-' ? '−' : o === '*' ? '×' : o === '/' ? '÷' : o}</span>`,
+    // the end of a Show me (Tim, 11 Dec): a Why line (why the answer is right) and a Class echo line (short, numbers bold blue)
+    why: x => `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${x}</span>`,
+    // Tim (11 Dec, later): plain Class echo wording, no rhymes; a rhyme argument is ignored
+    echo: x => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${x}</span>`,
+    b: x => `<b>${x}</b>`,
+    end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
   };
 
   /* ---------------- models (TOOLS_PLAN decision 5): a set-up with models: [cfg, cfg, ...] and align: 'stack' | 'side' |
@@ -1278,7 +1320,7 @@
   }
   // the window's natural height for a width: title bar + header + the picture at its own shape
   function naturalH(p, ctx, w) {
-    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.v.say.offsetHeight || 0), note = ctx.v.note.offsetHeight || 0;
+    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.root.classList.contains('wy-sayon') ? 0 : (ctx.v.say.offsetHeight || 0)), note = ctx.v.note.offsetHeight || 0;
     const picW = Math.max(100, w - 34);
     return Math.round(ph + top + note + 22 + HH(ctx) + picW * ctx.H / ctx.W);
   }
@@ -1288,7 +1330,9 @@
       p.style.width = keep.width; p.style.height = keep.height; p.style.left = keep.left; p.style.top = keep.top; keepOn(p); return;
     }
     const band = def.place === 'band';
-    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(860, AW * 0.5)), 420, AW);
+    // wide by default (tool audit fault 5, 11 Dec): at half the screen the picture was a thumbnail and the buttons wrapped
+    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(1120, AW * 0.7)), 420, AW);
+    if (!band && !def.small) w = Math.max(w, Math.min(AW, 1000, AW * 0.75));   // never a thumbnail window (def.small: a timer, dice)
     p.style.width = Math.round(w) + 'px'; fit(ctx);
     let h = clamp(naturalH(p, ctx, w), 260, AH);
     const pr = problemRect(), MINH = Math.min(AH, band ? 380 : 420);
@@ -1298,8 +1342,10 @@
       const right = A.r - pr.right - 10, left = pr.left - A.l - 10, below = A.b - pr.bottom - 10, above = pr.top - A.t - 10;
       const ov = (xx, yy, ww, hh) => Math.max(0, Math.min(xx + ww, pr.right) - Math.max(xx, pr.left)) * Math.max(0, Math.min(yy + hh, pr.bottom) - Math.max(yy, pr.top));
       const opts = [];
-      if (!band && right >= 420) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
-      if (!band && left >= 420) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      // beside the problem only when that leaves the tool most of its width (tool audit fault 5)
+      const side0 = Math.min(w, Math.max(600, w * 0.9));
+      if (!band && right >= side0) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      if (!band && left >= side0) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
       if (below >= MINH) { const hh = Math.min(h, below); opts.push([A.r - w, A.b - hh, w, hh]); }
       if (above >= MINH) { const hh = Math.min(h, above); opts.push([A.r - w, A.t, w, hh]); }
       opts.push([x, y, w, h], [A.l, y, w, h], [x, band ? A.t : A.b - h, w, h], [A.l, band ? A.t : A.b - h, w, h]);
@@ -1387,8 +1433,15 @@
     return null;
   }
   // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
+  function closeOther(key) { const d = DEFS[key], el = d && document.getElementById(d.winId || ('p-' + d.key)); if (el) closeWin(el, false); return !!el; }
   function openWin(key, cfgRaw) {
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
+    // merged tools (tool audit, Tim 11 Dec): a tool can hand a set-up to the tool that now does its job (Share mat and
+    // Counters for a ÷ problem -> Share and group). def.redirect(cfg, problem) -> { k, ...cfg } or null
+    if (def.redirect && !(cfgRaw && cfgRaw._noRedirect)) {
+      let to = null; try { to = def.redirect(norm(cfgRaw), probInfo()); } catch (e) { to = null; }
+      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true })); }
+    }
     let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
     const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);

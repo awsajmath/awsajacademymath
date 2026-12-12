@@ -1,0 +1,100 @@
+{
+ "strand": "statistics-data",
+ "addon_for": [
+  "statistics-data",
+  "measurement"
+ ],
+ "about": "Coverage rules for the chart types (lessons/regen/strands/charts.js): problems that READ a bar chart, a block diagram, a pictogram or tally marks. An add-on rules file: coverage_strands.load_rules puts these rules first in each strand named in addon_for. Every rule reads the words (anchored on the whole row) and, but for tally marks alone, the picture's own text (pic): a bar chart's scale, a pictogram's key, a tally chart's heading. Making a chart, Tiny, True or False and two-question problems are left out. Params: charts_params.py (the lesson's own chart).",
+ "rules": [
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:\\| )?(?!.*\\b(?:more|fewer|in all|altogether|total|class|voted|sentence|explain|why|Tiny|true|false|or|and)\\b)(?!.*how many.*how many)(?:The scale goes up in \\d+s\\. |1 circle = \\d+ [a-z]+\\. )?(?:(?:Find how many|How many) [\\w' -]+?(?:\\.|\\?)|Read the bar for [a-z]+\\.|Read the bar\\.|Count the blocks\\.)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "one: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) (?:more|fewer) [\\w' -]+? than [\\w' -]+?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?(?: [−-] =)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "more: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:Use the [a-z]+ chart\\. )?(?:Find how many|How many) [\\w' -]*?(?:in all|altogether|in total|are in the class)(?: [a-z]+)?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "total: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) [\\w', -]+?\\b(?:or|and)\\b [\\w' -]+?(?:\\.|\\?)(?: Write the number\\.)?(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "sum: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:\\| )?(?:Circle the [\\w -]*?\\b(?:most|fewest|least|tallest)\\b[\\w -]*\\.|(?:Which|On which) [\\w -]*?\\b(?:most|least)\\b[\\w -]*\\? Circle\\.)(?: \\[PIC\\])? (?:\\| )?(?:[a-d]\\) [A-Za-z]+(?: [a-d]\\) [A-Za-z]+)+|[A-Za-z]+(?: [A-Za-z]+)+)$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "most: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:\\| )?(?!.*\\b(?:more|fewer|in all|altogether|total|class|voted|sentence|explain|why|Tiny|true|false|or|and)\\b)(?!.*how many.*how many)(?:The scale goes up in \\d+s\\. |1 circle = \\d+ [a-z]+\\. )?(?:(?:Find how many|How many) [\\w' -]+?(?:\\.|\\?)|Read the bar for [a-z]+\\.|Read the bar\\.|Count the blocks\\.)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "one: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) (?:more|fewer) [\\w' -]+? than [\\w' -]+?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?(?: [−-] =)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "more: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:Use the [a-z]+ chart\\. )?(?:Find how many|How many) [\\w' -]*?(?:in all|altogether|in total|are in the class)(?: [a-z]+)?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "total: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) [\\w', -]+?\\b(?:or|and)\\b [\\w' -]+?(?:\\.|\\?)(?: Write the number\\.)?(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "sum: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:\\| )?(?:Circle the [\\w -]*?\\b(?:most|fewest|least|tallest)\\b[\\w -]*\\.|(?:Which|On which) [\\w -]*?\\b(?:most|least)\\b[\\w -]*\\? Circle\\.)(?: \\[PIC\\])? (?:\\| )?(?:[a-d]\\) [A-Za-z]+(?: [a-d]\\) [A-Za-z]+)+|[A-Za-z]+(?: [A-Za-z]+)+)$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "most: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_tally",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:\\| )?Count the tally marks\\.(?: \\[PIC\\])?(?: \\|)?$",
+   "note": "Count the tally marks. (tally marks alone; the warm-up boxes too)"
+  },
+  {
+   "type": "chart_tally",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) (?:more|fewer) [\\w' -]+? than [\\w' -]+?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?(?: [−-] =)?$",
+   "pic": "\\bTally\\b",
+   "note": "more: a tally chart"
+  },
+  {
+   "type": "chart_tally",
+   "grades": "G1 G2 G3",
+   "pattern": "^Are there more [a-z]+ or [a-z]+\\? Circle\\. \\| [a-z]+ [a-z]+$",
+   "pic": "\\bTally\\b",
+   "note": "more2: a tally chart"
+  }
+ ]
+}

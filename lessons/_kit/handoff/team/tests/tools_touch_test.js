@@ -33,7 +33,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
   'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
-  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
+  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer'];
 // a problem for each tool (Show steps, screenshots)
@@ -62,7 +62,7 @@ const PROB = {
   rekenrek: {"k": "rekenrek", "beads": 20, "show": 13, "answer": 13},
   zoomline: {"k": "zoomline", "n": 437, "round": 100, "answer": 400},
   angle: {"k": "angle", "deg": 90, "split": 28, "hide": "b", "answer": 62},
-  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7},
+  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7}, storymat: { k: "storymat", scene: "pond", item: "frog", start: 2, change: 1, action: "join" },
   patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
   shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},
   datatable: {"k": "datatable", "title": "Favorite fruit", "cols": ["Girls", "Boys"], "rows": ["Apple", "Banana", "Grape"], "data": [[5, 3], [4, "?"], [2, 6]], "answers": [7]},
@@ -117,6 +117,8 @@ async function tool(p, k) {
   await p.evaluate(k => window.AwsajAplus.openTool(k), k);
   await p.waitForFunction(k => window.AwsajTK.live().some(x => x.def === window.AwsajTK.defs[k] && x.root.isConnected), k, { timeout: 8000 });
   await p.waitForTimeout(600);
+  // a tool that opens on the page's problem in Show me (Area tiles on a × problem): these checks are of Try it, the bar
+  await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); const t = c && c.mode === 'show' && c.v.mrow.querySelector('[data-mode="try"]'); if (t) t.click(); }, k);
 }
 // in the page: the live tool
 const C = `(k => window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]))`;
@@ -295,6 +297,7 @@ async function steps(b) {
           return out;
         }
         const st = () => c.v.bar.querySelector('[data-t="steps"]');
+        out.nod = !!(c.def.demo && c.loaded && !c.dplan);
         out.stepsVis = st() && !st().hidden;
         if (!out.stepsVis) return out;
         st().click(); await sleep(80);
@@ -318,6 +321,9 @@ async function steps(b) {
         ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
         await ctx.close(); return;
       }
+      // a Show me tool with no plan for this problem hides Show answer / Show steps (tool audit round 2, 12 Dec):
+      // the old generic steps showed wrong math there
+      if (r.nod) { ok(!r.stepsVis, `${tag}: no Show steps when the Show me tool has no plan for this problem`); await ctx.close(); return; }
       ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
       if (!r.stepsVis) { await ctx.close(); return; }
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
