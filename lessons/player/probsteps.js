@@ -2399,7 +2399,7 @@
     let y = T0;
     items.forEach((it, i) => {
       const hh = it.block ? sh * 2.4 : sh, cy = y + hh / 2, last = i === items.length - 1, dl = (i * DL).toFixed(2), fsz = Math.min(30, sh * 0.62);
-      s += `<g style="opacity:0;animation:psChk .35s ease-out ${dl}s forwards">`;
+      s += `<g class="ps-ck" data-i="${i}">`;
       s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(hh - 6).toFixed(1)}" rx="${(it.block ? 10 : (hh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
       if (it.block) { const r2 = Math.min(rad, (hh - 12) / 20 * 0.9); for (let rr = 0; rr < 10; rr++) for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${(y + 6 + (rr + 0.5) * (hh - 12) / 10).toFixed(1)}" r="${r2.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1"/>`; }
       else for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
@@ -2411,10 +2411,47 @@
     // the count line grows with the rows
     const ly = y + 52, fs = items.length > 9 ? 28 : 34; let x = x0;
     items.forEach((it, i) => { const last = i === items.length - 1, t = fmt(a * it.k) + (last ? '' : ',');
-      s += `<text x="${x.toFixed(1)}" y="${ly}" font-size="${last ? fs + 4 : fs}" font-weight="${last ? 800 : 700}" fill="${last ? C.res : '#222'}" style="opacity:0;animation:psChk .35s ease-out ${(i * DL + 0.2).toFixed(2)}s forwards">${t}</text>`;
+      s += `<text x="${x.toFixed(1)}" y="${ly}" font-size="${last ? fs + 4 : fs}" font-weight="${last ? 800 : 700}" fill="${last ? C.res : '#222'}" class="ps-ck" data-i="${i}">${t}</text>`;
       x += (t.length + 0.8) * fs * 0.6; });
-    return s + '<style>@keyframes psChk{from{opacity:0}to{opacity:1}}</style></svg>';
+    return s + '</svg>';
   }
+  // the big count-up (Tim 12 Dec: "made quite big and centered, the problem then the solution, then it goes to its place so
+  // the whole class can see it"; he chose "teacher taps each fact"): on the count-up step each fact waits big in the
+  // middle as "9 × 3 = ?"; a tap (or Next, or the arrow key) shows its answer in blue; the next tap sends it to its place
+  // in the list, its row and its number in the count line come in, and the next fact comes up. "Show all" skips to the end.
+  function cuStop(st) { const cu = st.cu; if (!cu) return; clearTimeout(cu.t); if (cu.ov) cu.ov.remove(); st.box.classList.remove('ps-cuon'); st.cu = null; }
+  function cuShow(cu, i) { cu.svg.querySelectorAll(`.ps-ck[data-i="${i}"]`).forEach(e => e.classList.add('ps-ckon')); }
+  function cuStart(st) {
+    const svg = st.box.querySelector('.ps-parts svg.ps-arraychk'), gs = svg ? [...svg.querySelectorAll('g.ps-ck')] : [];
+    if (!gs.length) return;
+    st.box.classList.add('ps-cuon');
+    const ov = document.createElement('div'); ov.className = 'ps-cu';
+    ov.innerHTML = '<div class="ps-cu-dim"></div><button type="button" class="ps-cu-all">Show all</button>';
+    st.box.appendChild(ov);
+    st.cu = { svg, gs, i: 0, ph: 0, ov };
+    ov.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); if (e.target.closest('.ps-cu-all')) cuAll(st); else cuTap(st); });
+    cuCard(st);
+  }
+  function cuCard(st) {
+    const cu = st.cu, t = cu.gs[cu.i].querySelector('text').textContent, [l, r] = t.split(' = ');
+    const c = document.createElement('div'); c.className = 'ps-cu-card';
+    c.innerHTML = `<span>${esc(l)} = </span><b class="ps-cu-a">${esc(r)}</b><b class="ps-cu-q">?</b>`;
+    cu.ov.appendChild(c); cu.card = c; cu.ph = 0; cu.ov.classList.add('ps-cu-on');
+    requestAnimationFrame(() => requestAnimationFrame(() => c.classList.add('ps-in')));
+  }
+  function cuTap(st) {
+    const cu = st.cu; if (!cu) return;
+    if (cu.fin) { clearTimeout(cu.t); return cu.fin(); }     // a tap while it moves: land it now
+    if (cu.ph === 0) { cu.card.classList.add('ps-ans'); cu.ph = 1; return; }
+    const g = cu.gs[cu.i], c = cu.card, i = cu.i, box = g.querySelectorAll('rect')[1], r = box.getBoundingClientRect(), cr = c.getBoundingClientRect(), orr = cu.ov.getBoundingClientRect();
+    c.style.left = (r.left + r.width / 2 - orr.left) + 'px'; c.style.top = (r.top + r.height / 2 - orr.top) + 'px';
+    c.style.transform = `translate(-50%,-50%) scale(${Math.max(0.05, r.height / cr.height * 1.1).toFixed(3)})`;
+    c.classList.add('ps-fly'); cu.ov.classList.remove('ps-cu-on');
+    cu.fin = () => { cu.fin = null; cuShow(cu, i); c.remove(); cu.i++;
+      if (cu.i < cu.gs.length) cuCard(st); else cuStop(st); };
+    cu.t = setTimeout(cu.fin, 700);
+  }
+  function cuAll(st) { const cu = st.cu; if (!cu) return; cu.fin = null; cu.gs.forEach((g, i) => cuShow(cu, i)); cuStop(st); }
   function drawArr(p, st) {
     if (p.check && (st.now.includes('check') || st.final)) return drawArrCheck(p, st);
     if (p.onlyCheck && !st.now.includes('whole')) return drawArr(Object.assign({}, p, { split: 0, check: null, onlyCheck: false, plain: true }), Object.assign({}, st, { now: [], done: [], final: false }));
@@ -3914,6 +3951,7 @@
   let GIVEN = [], AREA_R = 0;
   function show(st, k) {
     const { data, box } = st, pl = data.plan, M = pl.M;
+    cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
@@ -3968,6 +4006,7 @@
     layoutSide(st);
     sizeInk(st);
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
+    if (!mg[k] && st.view !== 'all' && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
     const gl = stepGuide(data)[k] || {};
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
   }
@@ -4070,6 +4109,7 @@
     if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
   }
   function next() { const st = S.open; if (!st) return state(); const M = st.data.plan.M;
+    if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
     if (st.view === 'all') return state();
     if (st.k < M - 1) show(st, st.k + 1); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
@@ -4079,7 +4119,7 @@
   function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; show(st, 0); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
-    S.open = null;
+    S.open = null; cuStop(st);
     keepColors(st); saveInk();
     try { if (P.inkApi && P.inkApi.override) P.inkApi.override(null); } catch (e) { }
     st.box.remove(); if (st.pop) st.pop.remove();
@@ -4097,7 +4137,7 @@
   function state() {
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, view: st.view || 'step', source: st.data.src.from, why: st.data.src.why || '',
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
       visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {

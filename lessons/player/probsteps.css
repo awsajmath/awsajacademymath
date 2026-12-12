@@ -313,3 +313,18 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 /* a number line is long and thin: it gets more of the width so it fills its side (Tim 11 Dec, "yes" to filling the space) */
 .ps-layer.ps-new:not(.ps-all):not(.ps-narrow):has(.ps-parts .ps-hops) .ps-scroll{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
 .ps-layer.ps-new.ps-all:has(.ps-parts .ps-hops) .ps-scroll{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+/* the big count-up (Tim 12 Dec): each fact big in the middle, the teacher taps for its answer, then it goes to its place */
+.ps-cuon .ps-arraychk .ps-ck{opacity:0;transition:opacity .25s}
+.ps-cuon .ps-arraychk .ps-ck.ps-ckon{opacity:1}
+.ps-layer.ps-cuon:not(.ps-inplace){position:relative}
+.ps-cu{position:absolute;inset:0;z-index:60;cursor:pointer;border-radius:inherit;overflow:hidden}
+.ps-cu-dim{position:absolute;inset:0;background:rgba(255,255,255,.75);opacity:0;transition:opacity .3s}
+.ps-cu.ps-cu-on .ps-cu-dim{opacity:1}
+.ps-cu-card{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%) scale(.85);opacity:0;background:#fff;border:6px solid #1565C0;border-radius:28px;padding:.12em .4em;box-shadow:0 12px 40px rgba(0,0,0,.25);font:800 min(120px,13vw,17vh) Lexend,Andika,sans-serif;color:#222;white-space:nowrap;transition:transform .7s cubic-bezier(.5,0,.3,1),left .7s cubic-bezier(.5,0,.3,1),top .7s cubic-bezier(.5,0,.3,1),opacity .3s,box-shadow .5s;line-height:1.15}
+.ps-cu-card.ps-in{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.ps-cu-card .ps-cu-a{color:#1565C0;display:none}
+.ps-cu-card .ps-cu-q{color:#9AA5B4}
+.ps-cu-card.ps-ans .ps-cu-a{display:inline}
+.ps-cu-card.ps-ans .ps-cu-q{display:none}
+.ps-cu-card.ps-fly{box-shadow:none}
+.ps-cu-all{position:absolute;right:24px;bottom:20px;font:700 22px Lexend,Andika,sans-serif;color:#1565C0;background:#fff;border:3px solid #1565C0;border-radius:999px;padding:.35em 1.1em;cursor:pointer}
