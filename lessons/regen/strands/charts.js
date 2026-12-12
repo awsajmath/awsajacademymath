@@ -558,7 +558,9 @@
   function drawDbar(S, cats, ser, o) {
     var n = cats.length, fs = S.fs || 24, ph = S.ph || 250, top = S.top, step = S.step, two = ser.length === 2, b = '', v;
     var cw = o.cw || (S.cw && S.cats && n === S.cats.length ? S.cw : Math.max(96, Math.min(150, Math.floor(560 / n))));
-    var x0 = 70, y0 = 64, Wd = cw * n, kf = fs - 2;
+    var kf = fs - 2, xl = Math.round(kf * 1.15 + 2);   // the turned axis word: its tall letters stay inside the left edge (Andika)
+    // the lesson's left edge (70), wider when the scale's numbers are long ("1,000") so the turned axis word never touches them
+    var x0 = Math.max(70, Math.round((S.ylab ? xl + kf * 0.62 : 4) + 12 + K.fmt(top).length * kf * 0.56)), y0 = 64, Wd = cw * n;
     var Y = function (x) { return y0 + ph - ph * x / top; };
     if (o.title) b += T(x0 + Wd / 2, 24, o.title, fs + 2);
     if (o.keys) {
@@ -585,7 +587,7 @@
     });
     b += '<line x1="' + x0 + '" y1="' + (y0 + ph) + '" x2="' + (x0 + Wd) + '" y2="' + (y0 + ph) + '" stroke="' + INK + '" stroke-width="3"/>';
     b += '<line x1="' + x0 + '" y1="' + (y0 - 6) + '" x2="' + x0 + '" y2="' + (y0 + ph) + '" stroke="' + INK + '" stroke-width="3"/>';
-    if (S.ylab) { var xl = Math.max(18, Math.round(0.78 * kf + 2)); b += T(xl, y0 + ph / 2, S.ylab, kf, { rot: 1 }); }
+    if (S.ylab) b += T(xl, y0 + ph / 2, S.ylab, kf, { rot: 1 });
     return svg(x0 + Wd + 16, y0 + ph + fs + 18, '<g data-dbar="1">' + b + '</g>', two ? 'double bar chart' : 'bar chart');
   }
   function dTwo(S) { return !!(S.keys && S.keys.length === 2); }
