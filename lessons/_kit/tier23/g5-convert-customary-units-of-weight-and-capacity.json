@@ -1,0 +1,31 @@
+{
+ "slug": "g5-convert-customary-units-of-weight-and-capacity",
+ "lines": {
+  "3b5936646e": "Give the first step: 10 × 4 = 40 is written. Student does 6 × 4 and adds.",
+  "4c9c628f0f": "Prerequisite first: 1 fourth of 12 with 12 counters in 4 groups. Then 3 groups.",
+  "f3fb80b048": "Give the first step: ones and tens are done, 1 hundred exchanged. Student finishes.",
+  "e044ce3c96": "Give the first step: 40 ÷ 4 = 10 is written. Student does 8 ÷ 4.",
+  "fe20a24d8f": "Point: teacher points to the facts card. Student reads 1 pound = 16 ounces.",
+  "f8a4ef530d": "Point: teacher points to the gallon bar. Student counts the quarts.",
+  "8e4a3996da": "Give the first step: 6 × 10 = 60 is written. Student does 6 × 6.",
+  "a034a61bc2": "Act it out: 4 quart cups fill 1 gallon jug. Big unit, fewer; small unit, more.",
+  "910a62a6ff": "Smaller: 1 pound = 16 ounces first. Then 2 pounds.",
+  "210e896e89": "Smaller: 1 gallon = 4 quarts first. Then 2, then 3 gallons.",
+  "6528a8158a": "Smaller: 4 cups to pints first. Then 8 cups.",
+  "494dc55a60": "Partly done: 1 and 2 pounds in the table are filled. Student does 3 pounds.",
+  "de28f6247f": "Smaller: 1 and 2 quarts to pints first. Then 5 quarts.",
+  "b80dec4e2a": "Prerequisite first: 16 + 16 = 32. Then how many 16s make 32?",
+  "348ec8c8bf": "Point: teacher points to the cups row of the gallon bar. Student counts.",
+  "2ed86a0c1d": "Partly done: 2 pounds = 32 ounces is given. Student doubles it.",
+  "86794307ac": "Smaller: 2 pints to cups first. Then 6 pints.",
+  "9f1decaff4": "Smaller: 8 quarts to gallons first. Then 12 quarts.",
+  "b8e9423e6d": "Prerequisite first: 3 × 2 = 6, so 3 × 2 thousands = 6 thousands.",
+  "5dedfcb3bd": "Assessment: no change. Read the problem aloud once.",
+  "68d0e11009": "Assessment: no change. Read the problem aloud once.",
+  "97b87a02a3": "Smaller: 1 gallon to quarts first. Then 2 gallons.",
+  "57bfdf6c11": "Pattern first: count in 16s: 16, 32, 48. Count the jumps.",
+  "c1179ca5f3": "Give the first step: 3 pints = 6 cups is written. Student compares 6 and 5.",
+  "1ca7a5533a": "Give the first step: 2 gallons = 8 quarts is written. Student changes quarts to pints.",
+  "5f9634ba37": "Give the first step: 2 pounds = 32 ounces is written. Student adds 4 ounces."
+ }
+}
