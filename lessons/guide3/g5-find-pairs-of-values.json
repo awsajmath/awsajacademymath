@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find all the pairs of values for an equation with 2 unknowns.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find all the pairs of values for an equation with 2 unknowns.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to solve a 2-step equation.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

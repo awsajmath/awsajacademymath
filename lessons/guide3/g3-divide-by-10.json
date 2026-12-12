@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we divide by 10: every digit moves one place to the right.", "ask": "How many tens are in 50?", "look_for": {"right": "5 tens, so 50 ÷ 10 = 5.", "mistake": "Says 500: moves the digits left."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 83 − 47?", "look_for": {"right": "1: 36 · 2: 9 · 3: 6 sides · 4: 100 cm", "mistake": "Writes 44 for 83 − 47: takes 3 from 7 in the ones."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is half of 18?", "look_for": {"right": "1: 36 · 2: 9 · 3: 6 sides · 4: 100 cm", "mistake": "Writes 36 for half of 18: doubles instead."}},
-  {"n": 4, "say": "Look at our path: today we divide by 10.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to divide by 10.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we divide by 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to multiply by 10 and use place value to explain it.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many tens are in 100?", "look_for": {"right": "5: 10 · 6: 40 · 7: 4", "mistake": "Writes 1 for problem 5: counts hundreds, not tens."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "How many tens are in 40?", "look_for": {"right": "5: 10 · 6: 40 · 7: 4", "mistake": "Writes 14 for 4 × 10: adds instead."}},
   {"n": 7, "say": "To divide by 10, count the tens; the digits move one place right.", "ask": "How many tens are in 350?", "look_for": {"right": "35 tens, so 350 ÷ 10 = 35.", "mistake": "Writes 3,500: moves the digits left, not right."}},

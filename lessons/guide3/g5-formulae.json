@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we use a formula.",
-   "ask": "What will we learn today?",
+   "say": "Last lesson we learned to substitute a number for a letter, and today we use a formula.",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to use a formula.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to substitute a number for a letter.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

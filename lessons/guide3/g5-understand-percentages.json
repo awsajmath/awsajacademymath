@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we read, write and shade percentages as parts out of 100.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to read, write and shade percentages as parts out of 100.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to write a fraction as a division and find its decimal.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

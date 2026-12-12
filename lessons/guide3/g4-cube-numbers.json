@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find cube numbers: a number × itself × itself.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find cube numbers: a number × itself × itself.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find square numbers and use the ² sign.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

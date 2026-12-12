@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we translate a shape on a grid and describe the translation.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to translate a shape on a grid and describe the translation.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to use coordinates we know to find missing coordinates.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {
