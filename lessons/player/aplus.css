@@ -595,3 +595,18 @@ html.aplus body.space-pan #wrap,html.aplus body.space-pan #sheet{cursor:grab}
 
 /* Full screen at the foot of the pen rail (Tim, 6 Dec) */
 html.aplus #apPen .ap-rfs{margin-top:auto;flex:none}
+/* Sides (Tim 11 Dec, option A): Settings > Screen > Sides puts the pen rail and the Guide each on the left or the right.
+   aplus.js sets html.ap-penR (rail on the right) and html.ap-deckL (Guide on the left); the stage fits between them. */
+html.aplus.ap-penR #apPen.ap-rail{left:auto;right:0;border-right:0;border-left:1px solid var(--c-line)}
+html.aplus.ap-penR .ap-fly{left:auto;right:54px}
+html.aplus.ap-penR #apdeck{right:48px}
+html.aplus.ap-deckL #apdeck{right:auto;left:48px;border-left:0;border-right:1px solid var(--c-line)}
+html.aplus.ap-deckL.ap-penR #apdeck{left:0}
+html.aplus.ap-deckL #apEdge{left:auto;right:-14px}
+html.aplus.ap-penR #pspop{left:0!important;right:48px!important}
+html.aplus .ap-sides .ap-sd-row{display:flex;align-items:center;gap:14px;margin:6px 0}
+html.aplus .ap-sides .ap-sd-row>b{min-width:64px;font-size:17px}
+html.aplus .ap-sides .ap-seg button{display:inline-flex;align-items:center;gap:6px}
+html.aplus .ap-sides .ap-seg .ap-ic{width:18px;height:18px}
+html.aplus.ap-deckL #apCollapse{transform:rotate(180deg)}
+html.aplus.ap-deckL #apdeck.collapsed #apCollapse{transform:none}
