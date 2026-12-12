@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we name the parts of a circle.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to name the parts of a circle.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find the sum of the angles in a polygon.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

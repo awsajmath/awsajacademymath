@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Today we find a missing angle in a triangle because the angles add to 180°.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find a missing angle in a triangle because the angles add to 180°.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find vertically opposite angles and give the reason.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

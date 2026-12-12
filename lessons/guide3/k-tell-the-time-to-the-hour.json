@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will tell the time to the hour.", "ask": "What will we learn today?", "look_for": {"right": "I can tell the time to the hour.", "mistake": "Reads the long hand and says 12 o’clock."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cars are there?", "look_for": {"right": "1: 7 · 2: 4 · 3: 17 · 4: 10", "mistake": "Counts a car twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is the number?", "look_for": {"right": "1: 7 · 2: 4 · 3: 17 · 4: 10", "mistake": "Writes 71: puts the ones first."}},
-  {"n": 4, "say": "Today we tell the time to the hour.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to tell the time to the hour.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we tell the time to the hour.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say the 12 months in order.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 12 · 6: red hand · 7: breakfast", "mistake": "Writes 21: turns the 12 around."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which comes first: breakfast or lunch?", "look_for": {"right": "5: 12 · 6: red hand · 7: breakfast", "mistake": "Circles lunch: mixes up first and next."}},
   {"n": 7, "say": "Let's learn 3 words: hour hand, minute hand, o’clock.", "ask": "What does “hour hand” mean?", "look_for": {"right": "Hour hand means the short hand.", "mistake": "Thinks the hour hand is the long hand."}},

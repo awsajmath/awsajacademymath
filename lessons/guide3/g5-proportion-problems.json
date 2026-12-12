@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we solve proportion problems.",
-   "ask": "What will we learn today?",
+   "say": "Look at our path: last lesson we learned to solve ratio problems, and today we solve proportion problems.",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to solve proportion problems.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to solve ratio problems.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we tell the time to 5 minutes.", "ask": "How many minutes is each number?", "look_for": {"right": "5 minutes.", "mistake": "Says 1 minute for each number."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "1: 20, 25 · 2: 50 · 3: half past 3 · 4: 1 part of 2 colored", "mistake": "Box 2: writes 5: adds 3 + 2 and drops the zero."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 30 + 20?", "look_for": {"right": "1: 20, 25 · 2: 50 · 3: half past 3 · 4: 1 part of 2 colored", "mistake": "Box 3: says half past 4, reading the next number."}},
-  {"n": 4, "say": "Look at our path: today we tell the time to 5 minutes.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to tell the time to 5 minutes.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we tell the time to 5 minutes.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to tell the time.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about time.", "ask": "Which hand is the minute hand?", "look_for": {"right": "5: 45, 50, 55 · 6: long hand · 7: quarter past 4", "mistake": "6: says the short hand."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "What comes after 40 in 5s?", "look_for": {"right": "5: 45, 50, 55 · 6: long hand · 7: quarter past 4", "mistake": "7: says quarter to 4: mixes up past and to."}},
   {"n": 7, "say": "Count in 5s, and the right side is past.", "ask": "If the minute hand is on 2, how many minutes past?", "look_for": {"right": "10 minutes past.", "mistake": "Says 2 minutes past."}},

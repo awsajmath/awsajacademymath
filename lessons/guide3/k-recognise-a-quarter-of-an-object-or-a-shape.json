@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we find out if a shape is in fourths.", "ask": "What will we learn today?", "look_for": {"right": "Tell if an object or a shape is cut into fourths.", "mistake": "Thinks any 4 parts are fourths."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the circle (3rd shape) · 3: 12 · 4: 40", "mistake": "Counts empty boxes."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is smaller, 16 or 12?", "look_for": {"right": "1: 7 · 2: the circle (3rd shape) · 3: 12 · 4: 40", "mistake": "Circles 16: picks the bigger number."}},
-  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What will we learn today?", "look_for": {"right": "Tell if an object or a shape is cut into fourths.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "Tell if an object or a shape is cut in half.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many parts are there?", "look_for": {"right": "5: 4 · 6: No · 7: Yes", "mistake": "Says 3: counts the lines, not the parts."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Is the circle cut in half?", "look_for": {"right": "5: 4 · 6: No · 7: Yes", "mistake": "Says No: does not check the 2 parts match."}},
   {"n": 7, "say": "Let's learn 3 words: whole, equal parts and fourth.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Thinks any 4 parts are fourths."}},
