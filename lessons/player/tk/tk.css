@@ -560,9 +560,10 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wyt.dmstack .wy-dm .dm-nav { flex: none; flex-direction: column; justify-content: center; }
 .wyt.dmstack .wy-dm .dm-dots { display: none; }
 /* the equation keeps its own line when the row is too narrow for it and the switch */
-.wy-mrow { flex-wrap: nowrap; }
-/* a long equation wraps inside itself, so Show me | Try it and the gear stay on the row */
-.wy-eqn { flex: 1 1 0; min-width: 0; flex-wrap: wrap; row-gap: 4px; }
+.wy-mrow { flex-wrap: wrap; row-gap: 6px; }
+/* a long equation wraps inside itself, so Show me | Try it and the gear stay on the row; in a narrow room (the equation
+   would get under 55% of the row) the switch goes to a second row instead */
+.wy-eqn { flex: 1 1 0; min-width: max(50%, calc(100% - 400px)); flex-wrap: wrap; row-gap: 4px; }
 .dm-card { display: flex; gap: 14px; align-items: center; border-left: 6px solid var(--dm-blue); background: var(--accent-soft); border-radius: 12px; padding: 16px 16px;
   font: 600 calc(25px * var(--z, 1))/1.4 var(--ui); color: var(--ink); }
 .dm-card.ans { border-left-color: var(--dm-gb); background: #eef8f1; }
@@ -665,3 +666,24 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt .gp-n.g { fill: var(--dm-gb); }
 .wyt .gp-sum { stroke: #1d2733; stroke-width: 3; }
 .wyt .gp-ans { fill: var(--dm-blue); }
+
+/* Show me step buttons with words (Tim, 12 Dec: "Next Step, Play Steps"): Next step is a blue pill, Play steps an outline
+   pill under the step nav; the plain Steps bar has the same two buttons */
+.wy-dm .dm-next { width: auto; min-width: 66px; border-radius: 33px; padding: 0 22px 0 16px; display: inline-flex; align-items: center; gap: 6px; font: 700 20px var(--ui); }
+.wy-dm .dm-next span { white-space: nowrap; }
+.dm-play { align-self: stretch; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; margin-top: 10px; padding: 6px 18px; border-radius: 28px; border: 2px solid var(--dm-blue); background: var(--win); color: var(--dm-blue); font: 700 18px var(--ui); cursor: pointer; }
+.dm-play[aria-pressed="true"] { background: var(--dm-blue); color: #fff; }
+.dm-play .ic { width: 22px; height: 22px; }
+.wyt.dmstack .wy-dm .dm-nav { grid-template-columns: 58px auto; }
+.wyt.dmstack .wy-dm .dm-next { width: auto; height: 58px; padding: 0 14px 0 8px; font-size: 16px; gap: 4px; }
+/* side panel: the card on the left, Back + Next step on top and Play steps under them on the right */
+.wyt.dmstack .wy-dm:has(.dm-card) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; row-gap: 8px; align-items: center; }
+.wyt.dmstack .wy-dm:has(.dm-card) .dm-card { grid-column: 1; grid-row: 1 / span 3; align-self: stretch; }
+.wyt.dmstack .wy-dm:has(.dm-card) .dm-nav { grid-column: 2; grid-row: 1; display: flex; flex-direction: row; gap: 8px; }
+.wyt.dmstack .wy-dm:has(.dm-card) .dm-play { grid-column: 2; grid-row: 2; margin-top: 0; min-height: 50px; font-size: 16px; padding: 4px 14px; }
+.wyt.dmstack .wy-dm:has(.dm-card) .dm-opt { grid-column: 2; grid-row: 3; }
+.wyt.dmstack .wy-dm:has(.dm-card) .dm-allb { min-height: 58px; }
+.wyt.dmstack .wy-dm .dm-next .ic { display: none; } .wyt.dmstack .wy-dm .dm-next { padding: 0 16px; }
+.wy-dm .dm-next, .wy-dm .dm-next span { color: #fff; }
+/* a narrow panel: the equation has its own row, the switch and its buttons the row under it */
+.wyt.narrow .wy-eqn { flex-basis: 100%; min-width: 100%; }

@@ -239,7 +239,8 @@
     // the panel widens to half the screen only while a tool that needs more room is the tab on show (Tim, 4 Dec: base-ten
     // layout C, its buttons in a column beside the picture); the slide shrinks to match
     const needW = () => { const w = isTool(S.active) && W[kOf(S.active)]; return w && w.where === 'tab' && wideOf(w.k) ? Math.round(innerWidth * 0.5) : 0; };
-    const openW = () => Math.round(Math.min(maxW(), Math.max(340, Math.max(S.width || defW(), needW()) * zTab())));
+    // a width the teacher dragged to wins over that (Tim, 12 Dec: drag the panel narrower and the tool gets smaller to fit)
+    const openW = () => Math.round(Math.min(maxW(), Math.max(340, (S.width || Math.max(defW(), needW())) * zTab())));
     // a split beside the problem on a narrow screen would leave the problem too small to read: the deck folds to its rail
     // by itself (not remembered); a tap on a tab or ⟩ opens it again (then it stays open for that tool)
     let autoFold = false, autoKeep = null;
