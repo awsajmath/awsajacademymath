@@ -1,0 +1,30 @@
+{
+ "slug": "g1-add-to-the-next-10",
+ "scripts": {
+  "9dd0c52913": "8 and 2 *make 10*. | 8 + 2 = [10].",
+  "88e5d3215f": "A rod is *1 ten*. / There are no ones. | 4 tens is [40].",
+  "dfa5cb98ab": "Compare the *tens* first. / 8 tens is more / than 5 tens. | [85] is greater / than 58.",
+  "9ef519802c": "6 + 3 = 9, / so *6 tens + 3 tens* / = 9 tens. | 60 + 30 = [90].",
+  "98cba9ee09": "7 and 3 *make 10*. | 7 + [3] = 10.",
+  "33e9f89175": "The digit's place / gives its *value*. | 57 has [7] ones.",
+  "5e8c0a659d": "43 has 4 tens. / The *next 10* is 5 tens. | The next 10 / after 43 is [50].",
+  "7e5af455fb": "Look at the *ones*. / 43 has 3 ones. / 3 and 7 make 10. | The bond to 10 / for 3 is [7]. / 43 + 7 = [50].",
+  "092b8f62a2": "6 and 4 *make 10*, / so 16 + 4 / makes the next 10. | 6 + 4 = [10]. / 16 + 4 = [20].",
+  "a5afdd3412": "43 has 3 ones. / 3 and 7 *make 10*. | The bond to 10 / for 3 is [7]. / 43 + [7] = 50.",
+  "2d1ccb2a33": "57 has 7 ones. / 7 and 3 *make 10*. | 57 + [3] = 60.",
+  "48b89c1817": "84 has 4 ones. / 4 and 6 *make 10*. | 84 + [6] = 90.",
+  "c6dccdeb27": "37 has 3 tens. / The *next 10* is 40. / 7 and 3 make 10. | The next 10 is [40]. / 37 + [3] = 40.",
+  "91c0bd8fbb": "72 has 2 ones. / 2 and 8 *make 10*. | 72 + 8 = [80]. / Rosie is right. / I circle [Yes].",
+  "6edc6d2d97": "26 has 6 ones. / 6 and 4 *make 10*. | [4] + 26 = 30.",
+  "83d90bf5d9": "8 and 2 *make 10*, / so 28 + 2 / makes the next 10. | 8 + 2 = [10]. / 28 + 2 = [30].",
+  "c55821137d": "32 has 2 ones. / 2 and 8 *make 10*. | 32 + [8] = 40.",
+  "0bacdc32ee": "4 and 6 *make 10*. / The *same bond* / for each ten. | [34] + 6 = 40. / [44] + 6 = 50. / [54] + 6 = 60.",
+  "0c48e6d69c": "67 has 7 ones. / 7 and 3 *make 10*. | 67 + [3] = 70.",
+  "51e7a8bedb": "64 has 4 ones. / 4 and 6 *make 10*. | 64 + [6] = 70.",
+  "e28bef43b5": "Look at the *ones*. / Say the bond to 10. | 47 + [3], 75 + [5], / 18 + [2], 91 + [9].",
+  "be35a6083a": "56 has 6 ones. / 6 and 4 *make 10*. | 56 + [4] = 60, / not 56 + 5. / I circle [No].",
+  "59bf60c8ec": "53 has 3 ones. / 3 and 7 *make 10*. | The bond to 10 / for 3 is [7]. / [7] + 53 = 60.",
+  "499a5df2ee": "64 has 4 ones. / 4 and 6 *make 10*. | 64 + [6] = 70. / I circle [b].",
+  "d5a538082d": "The *next 10* / is 1 more ten. | 27 to [30], 16 to [20], / 45 to [50], 81 to [90]."
+ }
+}

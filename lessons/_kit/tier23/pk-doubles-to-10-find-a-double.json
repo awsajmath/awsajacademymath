@@ -1,0 +1,26 @@
+{
+ "slug": "pk-doubles-to-10-find-a-double",
+ "lines": {
+  "b962e53c5d": "Smaller: say 1, 2, 3, and the next. Then 4, 5, 6, and the next.",
+  "92e9536ce2": "Choice of 2: one cup full and one cup empty. Ask, which one is full?",
+  "3939780a73": "Choice of 2: a very long and a very short ribbon, ends lined up. Ask, which goes further?",
+  "6e52b6c32b": "Smaller: 3 and 1 first. Count 3, then count on: 4. Then 6 and 4.",
+  "2a8fe22bf4": "Smaller: count 2 fingers, then 3, then 4.",
+  "1735755b24": "Smaller: double 1 first. 1 and 1 is 2. Then double 2.",
+  "ea5c60e9f9": "Choice of 2: show 2 and 2 cubes, then 2 and 3 cubes. Ask, which is the same?",
+  "f1e5551acb": "Smaller: sing double 1 is 2 first, then double 5 is 10.",
+  "c0cc2c8e62": "Smaller: double 2 is 4 first. Then double 4.",
+  "45fd347abb": "Smaller: show 1 on each hand first. Double 1 is 2. Then 2 on each hand.",
+  "551af14c6b": "Pattern first: double 1 is 2, double 2 is 4. Then double 3.",
+  "7b664617be": "Smaller: cover one wing. Count 2. Then show the other wing: the same?",
+  "265ff6e2be": "Smaller: compare 1 and 1, then 1 and 2. Ask, the same or different?",
+  "eb4dbcc4b9": "Fewer: use cards 1 to 3 only. Find the same card. Double 2 is 4.",
+  "46fa07560a": "Give the first step: count one group together: 3. Child counts the other group and all.",
+  "fa6005ab7c": "Smaller: double 2 first. Then double 4.",
+  "57729a45b2": "Partly done: one side of 5 is counted. Child counts the other 5, then all.",
+  "b4047a1865": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d15259971b": "Fewer: show one ladybug at a time. Count each wing. Ask, the same?",
+  "43bd127d8d": "Fewer: show 2 cards only: 1 and 1, and 1 and 2. Ask, which is the same?",
+  "e8d0735c20": "Fewer: show 3 cards only, two of them 5. Ask, which 2 are the same?"
+ }
+}

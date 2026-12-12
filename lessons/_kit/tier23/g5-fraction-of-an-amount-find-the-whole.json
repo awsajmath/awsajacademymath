@@ -1,0 +1,30 @@
+{
+ "slug": "g5-fraction-of-an-amount-find-the-whole",
+ "lines": {
+  "9b398d9697": "Prerequisite first: 10 × 8 = 80. Then take away one 8 for 9 × 8.",
+  "63b2c56b2a": "Smaller: 205 − 68 first (exchange twice). Then the thousands.",
+  "ef490ad0c2": "Smaller: a 3 cm by 2 cm rectangle first. Count the squares: 6 = 3 × 2. Then 7 × 5.",
+  "3f61461a21": "Smaller: round 49 to the nearest ten first (50). Then 6,749.",
+  "b463440e0b": "Smaller: 1 third of 6 first (2). Then 1 third of 18.",
+  "9614c3517a": "Give the fact: 5 × 5 = 25. Student says 5 × 5 tens = 25 tens = 250.",
+  "9276db5d7c": "Point: touch the shaded part, then run a finger along the whole bar. Ask, which is the whole?",
+  "ff49254f88": "Prerequisite first: 1 fifth of a number is 50. The whole is 5 × 50. Then 2 fifths is 100.",
+  "1a8c6d4b53": "Fewer: do the first line only, 18 ÷ 3 = 6. Then say: 18 is one part, so 18 × 3.",
+  "41c39bc950": "Smaller: 1 sixth of a number is 2 first (12). Then 1 sixth is 30.",
+  "84f522a0c0": "Give the first step: one part is 50 is written. Student does 5 parts.",
+  "7cb2639d6e": "Give the first step: one part is 15 is written. Student does 15 × 8.",
+  "55451f9c99": "Prerequisite first: double 125 is 250. Double 250 is 500. So 125 × 4 = 500.",
+  "760a4f91a9": "Give the first step: 24 is 3 parts, so one part is 8, is written. Student finds 4 parts.",
+  "c634e04351": "Choice of 2: show only a) 60 and b) 20. Ask, which is one part, which is the whole?",
+  "c69523248a": "Smaller: 1 fourth of a number is 2 first (8). Then 1 fourth is 9.",
+  "c2d26c05a5": "Smaller: 1 fifth of a number is 2 first (10). Then 1 fifth is 12.",
+  "4689d98d1c": "Give the first step: one part is 8 is written. Student does 8 × 7.",
+  "d2960496ed": "Give the first step: 8 − 3 = 5 parts are left, so QR 40 is 5 parts. Student finds one part.",
+  "cbabe57e33": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "531d490f99": "Give the first step: one part is 9 is written. Student does 3 parts.",
+  "b8773940f7": "Fewer: do 1 half and 1 fifth only. For 3 fifths, give one part: 30 ÷ 3 = 10.",
+  "f56720c30d": "Give the first step: one part is 15 is written. Student finds 4 parts, then circles.",
+  "d220381030": "Fewer: do 1 third of 60 only (60 ÷ 3 = 20). Then the second one.",
+  "1b37e4af63": "Give the first step: one part is 5 is written. Student does 5 parts."
+ }
+}

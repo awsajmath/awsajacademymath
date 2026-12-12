@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-sides-on-2d-shapes",
+ "lines": {
+  "f0d8628009": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "78d09ba42e": "Say it first: count 5, 10, 15, 20 together. Then 25 and the next.",
+  "b106d66f72": "Prerequisite first: which is more, 3 tens or 5 tens? Then 35 or 53.",
+  "376d831b75": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
+  "3bf51bccc0": "Choice of 2: circle or square only. Ask, is it round?",
+  "7c0cab9e35": "Act it out: trace both lines in the air. Ask, which one bends?",
+  "8571943a15": "Smaller: count 4 sticks first, then 9.",
+  "2164f515c8": "Smaller: count the 3 sides of a triangle first. Then the 4 sides of a square.",
+  "28e9aedf6c": "Fewer: do the triangle and the square only. Then the pentagon and the hexagon.",
+  "9cb87ff54b": "Partly done: 3 sides are marked. Student marks the rest and counts to 6.",
+  "296d72a28c": "Partly done: the 2 short end sides are marked. Student marks the rest and counts.",
+  "1438a1d660": "Smaller: mark and count a hexagon (6) first. Then the 12-sided shape.",
+  "53bff8c820": "Point: point to the side with no mark. Then count all 6 sides together.",
+  "d7120267dd": "Prerequisite first: a square has 4 sides. Count this shape: 5. Ask, is it a square?",
+  "25b5c378a6": "Fewer: do the triangle (3) only first. Then the pentagon.",
+  "56d49116c3": "Choice of 2: square or triangle? Count the 4 sides first.",
+  "bcab828c46": "Prerequisite first: count a triangle: 3 sides. Then count the arrow and compare.",
+  "7582f47619": "Fewer: count and order 2 shapes only, D (3) and B (5). Then add A and C.",
+  "970f2e401d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "959d2e7f1f": "Choice of 2: hexagon or pentagon? Count the sides first.",
+  "5851746c5d": "Fewer: check 3 shapes only. Ask, 4 sides, yes or no?",
+  "ca05b524e6": "Fewer: check 3 shapes only. Ask, 6 sides, yes or no?",
+  "3238d46b1d": "Give the first step: 1 pentagon (5 sticks) is drawn. Student makes 2 more shapes with 10 sticks.",
+  "93181bfcd1": "Prerequisite first: a square has 4 sides. Count this shape: 6. Ask, is it a square?"
+ }
+}

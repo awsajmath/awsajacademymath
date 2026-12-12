@@ -1,0 +1,30 @@
+{
+ "slug": "g4-translation-with-coordinates",
+ "lines": {
+  "5e0f79280f": "Give the fact: 7 × 10 = 70 is written. Student takes away 7.",
+  "7094c49142": "Give the fact: 1 m = 100 cm is written. Student finds 3 m.",
+  "e842941c3b": "Choice of 2: acute or obtuse? Hold a paper right-angle corner next to 35° first.",
+  "d38c374975": "Give the first step: 20 × 4 = 80 is written. Student does 3 × 4, then adds.",
+  "fcc926e9a9": "Give the first step: across 4 is written. Student counts up.",
+  "b7dcf0ee76": "Act it out: slide, flip, then turn a book. Ask, which one is a translation?",
+  "68d087091e": "Smaller: count from x = 2 to x = 4 first. Then to 6.",
+  "cec2de90d4": "Act it out: slide a counter 5 right on the grid. Ask, which number changed?",
+  "57fb94faa4": "Smaller: move A 1 right first and say the point. Then 4 right.",
+  "b5d6a18e05": "Fewer: move 1 right only, (10, 6). Then 2 up.",
+  "e50d510334": "Fewer: move 1 vertex only, (1, 1) to (4, 6). Then the others.",
+  "a795d28097": "Fewer: move 1 left only, (8, 6). Then 2 down.",
+  "78e17ae723": "Fewer: change x only, 2 + 4 = 6. Then y, 7 − 3.",
+  "c31333a07b": "Prerequisite first: ask, right changes x or y? Then 3 + 4.",
+  "35ca81e54c": "Prerequisite first: the opposite of right is left, of up is down. Then 8 − 5 and 9 − 2.",
+  "86545db7c6": "Smaller: move (2, 3) 1 right first. Then 3 right.",
+  "14967e10e3": "Smaller: move (6, 7) 1 down first. Then 2 down.",
+  "f7447ab895": "Fewer: move 1 vertex only, (1, 2) to (5, 2). Then the other 2.",
+  "2abb7139d8": "Choice of 2: show only b) and a). Do x first: 4 − 2.",
+  "9c7d4b7dd5": "Fewer: change x only, 15 + 10 = 25. Then y, 20 − 5.",
+  "54d14e8181": "Fewer: count across only from x = 2 to x = 6. Then count up.",
+  "8a2db03c48": "Fewer: do 2 vertices only, (2, 1) and (6, 1). Add 3 to x, 4 to y.",
+  "e29116699c": "Prerequisite first: ask, right changes x or y? Then 3 + 5.",
+  "c7c1139784": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f80876facc": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

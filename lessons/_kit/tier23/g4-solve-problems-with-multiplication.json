@@ -1,0 +1,30 @@
+{
+ "slug": "g4-solve-problems-with-multiplication",
+ "lines": {
+  "d791b5e8bc": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "60ad170854": "Pattern first: count in 4s to 20 together. Then check 12 and 18 only.",
+  "1d2d629849": "Smaller: 70 + 99 first (one exchange). Then 470 + 299.",
+  "ca7369328f": "Smaller: 10 minutes after 5:05 first (5:15). Then count on to 40.",
+  "914ff299cb": "Smaller: 35 × 10 first (350). Then × 10 again (3,500).",
+  "8318ea4054": "Give the first step: 1 × 12 is written. Student finds 2 × ? and 3 × ?.",
+  "525e6e8a5e": "Choice of 2: × or +. Ask, is it the same miles each time?",
+  "b0ce38db7f": "Smaller: 3 × 9 as 3 × 10 take away 3 first. Then 37 × 99.",
+  "270ad577ee": "Give the split: 12 is 10 and 2 is written. Student does 1,497 × 10 first.",
+  "dbcfc7a7a7": "Smaller: 4 × 9 as 4 × 10 − 4 first. Then 37 × 99.",
+  "9bb032eba0": "Give the first step: 152 × 6 = 912 is written. Student does × 3.",
+  "1c6ea67ee4": "Give the first step: 23 × 100 = 2,300 is written. Student takes away 23.",
+  "7a3c0c4bc1": "Give the first step: 43 × 100 = 4,300 is written. Student adds 43.",
+  "79769e9424": "Give the first step: 121 × 3 = 363 is written. Student does × 4.",
+  "411af10fa4": "Fewer: find 8 × 40 only first (320). Then 12 × 85, then add.",
+  "54fda1973a": "Smaller: 4 × 9 as 4 × 10 − 4 first. Then 41 × 99.",
+  "22583c9160": "Give the first step: 21 × 1,000 = 21,000 is written. Student takes away 21.",
+  "e292734557": "Smaller: 3 × 9 = 30 − 1? Check: 27, so take away 3, not 1. Then 45 × 99.",
+  "7d1d9e1572": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "162538ffa0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "21e3a4c63e": "Choice of 2: show only a) 3,199 and b) 3,168. Do 3,200 − 32 first.",
+  "c19320bab8": "Give the split: 134 is 100, 30 and 4 is written. Student multiplies each by 5.",
+  "a07df58de8": "Give the first step: 235 × 2 = 470 is written. Student doubles twice.",
+  "5bfb71dd71": "Smaller: 2 × 5 = 10, so 2 × 6 = 10 + 2. Then 26 × 16.",
+  "4d74eb91c1": "Fewer: find the truck total only (123 × 43). Then the train, then compare."
+ }
+}

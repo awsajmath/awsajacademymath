@@ -1,0 +1,29 @@
+{
+ "slug": "g3-compare-areas",
+ "lines": {
+  "c4fa55912d": "Prerequisite first: double 8 alone (16). Then double 16.",
+  "5540983b02": "Give the fact: 4 × 2 = 8 is written. Student says 4 tens × 2 = 8 tens = 80.",
+  "c735c6e194": "Choice of 2: 7 × 7 or 7 × 8, which makes 56? Then write 56 ÷ 7.",
+  "a42996fea8": "Smaller: 25 + 87 first (exchange ones, then tens: 112). Then 325 + 487.",
+  "3ccef5282a": "Prerequisite first: compare 2 tens and 1 ten. Then 24 and 18.",
+  "52042b89fb": "Give the fact: 2 × 6 = 12 is written. Double it for 4 × 6.",
+  "9238c7a8c5": "Fewer: compare 9 and 15 first. Then place 12 between.",
+  "9d9d0e138f": "Prerequisite first: count the squares in B only, touching each once. Then count A and compare.",
+  "167e6cabd7": "Partly done: A is counted (7). Student counts B and writes the sign.",
+  "1b93b7cdf2": "Partly done: B is counted in rows (5 rows of 2). Student counts A, then compares.",
+  "0d21f88397": "Smaller: count 1 row of each shape first (3 and 4). Then count the rows.",
+  "b7a4babb56": "Prerequisite first: count A in rows of 4: 4, 8, 12. Then count B in rows of 6.",
+  "f1b24f534b": "Fewer: count and compare A and B first. Then place C.",
+  "47aabc5fff": "Act it out: make a long line of 7 tiles and a 3 by 3 square of 9 tiles. Ask, which has more tiles?",
+  "e8e72299bc": "Partly done: A is counted (6). Student counts B, then compares.",
+  "db591a00fe": "Partly done: A is counted (7). Student counts B, then compares.",
+  "cac1335674": "Fewer: count the first 3 rows only (3 + 5 + 8). Then the other 3 rows.",
+  "24af7c22df": "Fewer: find High Street only first (25 − 3 brown = 22). Then Main Road.",
+  "724e6d11be": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "926d3c8e75": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "803eaf1f85": "Smaller: count 1 row of each shape first (5 and 4). Then count the rows.",
+  "a70e6f865b": "Fewer: compare c and d only first (13 and 12). Then check a and b.",
+  "f3f8d8bba5": "Fewer: count A only, then do the first sentence. Then count B.",
+  "c5031a1010": "Smaller: draw 3 squares, then a shape 2 squares greater (5). Then count A and add 2."
+ }
+}

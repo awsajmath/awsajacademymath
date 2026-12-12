@@ -1,0 +1,31 @@
+{
+ "slug": "g1-compare-objects",
+ "lines": {
+  "bc076c9572": "Give the split: 6 is 2 and 4 is written. Student does 8 + 2, then 10 + 4.",
+  "0d8b80d527": "Choice of 2: show only the hexagon and a square. Count the sides together.",
+  "dd9c246dc2": "Smaller: 7 + ? = 10 first. Then 7 + ? = 15.",
+  "05dc4f7d8a": "Prerequisite first: count in 10s to 100 aloud. Then count the marks to the arrow.",
+  "2c17da8317": "Smaller: 1 ten and 4 ones first (14). Then 3 tens and 4 ones.",
+  "ee0395872f": "Smaller: 1 full frame and 3 first (13). Then 2 full frames and 8.",
+  "f79d4ad262": "Smaller: 20 first (10, 20 is 2 tens). Then 50.",
+  "b6826c240a": "Say it first: point and say greater than, less than, equal to with 4 and 1. Then 24 and 21.",
+  "5a2631148b": "Give the first step: Omar 23 and Aisha 19 are written. Student compares the tens.",
+  "e58a4620df": "Prerequisite first: compare 1 rod and 2 rods. Then 17 and 21.",
+  "431d1ab089": "Give the first step: A is 32 is written. Student counts B, then compares.",
+  "269ce3c94b": "Give the first step: Noor 34 and Yousef 28 are written. Student compares 3 tens and 2 tens.",
+  "79f1c3040b": "Give the first step: Mona 40 and Omar 38 are written. Student compares the tens.",
+  "e6b138f419": "Prerequisite first: compare 4 tens and 5 tens with rods. Then 45 and 54.",
+  "15f5a1b6c8": "Give the first step: Noor 42 and Rami 39 are written. Student compares 4 tens and 3 tens.",
+  "a94b4a1b10": "Fewer: draw 16 only. Then show 12 drawn, and compare the ones.",
+  "71a9b139db": "Act it out: show 1 rod next to 7 cubes. Count the cubes on the rod. Then compare.",
+  "9c5ddcb6ef": "Prerequisite first: compare 2 rods and 3 rods. Then 26 and 31.",
+  "44d2917059": "Give the first step: A is 15 is written. Student counts B, then compares.",
+  "705c8369fd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7c0225b62d": "Give the first step: A is 41 is written. Student counts B, then compares.",
+  "bd1e0f22f1": "Give the first step: Rami 24 and Salma 18 are written. Student compares the tens.",
+  "9946e9aee7": "Fewer: draw 11 only. Then show 21 drawn, and compare the rods.",
+  "cb92961ecf": "Prerequisite first: show 3 rods and 2 rods with 9 cubes. Ask, who has more tens?",
+  "c151b4b0a8": "Give the first step: Ali 36 and Sara 40 are written. Student compares the tens.",
+  "2a5eaadb15": "Fewer: do 2 tens 5 ones and 5 tens 2 ones only. Write 25 and 52 first."
+ }
+}

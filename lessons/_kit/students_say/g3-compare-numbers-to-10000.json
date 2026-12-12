@@ -1,0 +1,30 @@
+{
+ "slug": "g3-compare-numbers-to-10000",
+ "scripts": {
+  "427a9b3f7d": "I add *tens*, then ones. / 13 ones is 1 ten, 3 ones. | 40 + 30 = [70]. / 6 + 7 = [13]. / 70 + 13 = [83].",
+  "cdeb05f6ec": "0 hundreds still needs a *0*. / It keeps each digit in place. | 3 thousands, 0 hundreds, / 4 tens, 6 ones / is [3,046].",
+  "7d7d293fe0": "7 ones is 5 or more, / so I *round up*. | 47 is between 40 and 50. / 47 rounds to [50].",
+  "4eefb16607": "I add the coins / worth the *most* first. | 25 + 25 = [50] dh. / 50 + 10 = [60] dh.",
+  "c7098ae89b": "The digit's *place* / gives its value. / The 5 is in the hundreds. | 509 has [5] hundreds.",
+  "ccab7cef48": "I compare the *hundreds* first. | 5 hundreds > 3 hundreds. / [523] is greater.",
+  "6d240a5abc": "Same hundreds, / so the *tens* decide. | 4 tens > 2 tens. / 145 [>] 129.",
+  "6c89563af7": "I line up the digits. / I start with the *thousands*. / The first different place decides. | 8 ones > 1 one. / [4,758] is greater than 4,751.",
+  "3ce4077270": "The *thousands* decide first. | 3 thousands > 2 thousands. / [3,400] is greater than 2,500.",
+  "b9a3a19dad": "Same place? Move right. / The *first different place* decides. | 1 one < 8 ones. / 4,751 [<] 4,758.",
+  "3c116a620a": "I line up the *ones* first. / 902 has 0 thousands. | 902 is [less than] 1,650. / I [disagree] with Tiny.",
+  "3005862ed6": "Same thousands, / so the *hundreds* decide. | 7 hundreds > 5 hundreds. / 5,718 [>] 5,518.",
+  "a188fb13bb": "I compare each with 4,500, / starting at the *thousands*. | I circle [7,000] / and [4,526].",
+  "7920459086": "Same thousands, / so the *hundreds* decide. | 7 hundreds > 6 hundreds. / 4,720 [is greater than] 4,635.",
+  "1d39f2a22b": "Same thousands, same hundreds, / so the *tens* decide. | 9 tens > 8 tens. / [Car B] costs more.",
+  "01b34feb8f": "Same thousands, / so the *hundreds* decide. | 1 hundred < 5 hundreds. / 3,195 [<] 3,591.",
+  "6de706e93f": "I line up the *ones*. / 800 has 0 thousands. | 5 thousands > 0 thousands. / 5,100 [>] 800.",
+  "d6a8ae29b5": "Same thousands, / so the *hundreds* decide. / I try each digit. | With 6: 4,638 > 4,632. / It is [6, 7, 8 or 9].",
+  "6973b3d7ab": "Same thousands and hundreds, / so the *tens* decide. | 6 tens < 7 tens. / 3,867 [<] 3,876.",
+  "3d684e6fdc": "Same thousands and hundreds, / so the *tens* decide. | 5 tens > 0 tens. / [7,050] is greater.",
+  "0f174fdba6": "The *thousands* decide. | 1 thousand < 2 thousands. / 1,490 [<] 2,075.",
+  "e66c4f5e98": "Same thousands and hundreds, / so the *tens* decide. | 3 tens > 0 tens. / [6,235] is greater.",
+  "a3cc95da31": "Same thousands and hundreds, / so the *tens* decide. | 1 ten < 2 tens. / 4,512 [<] 4,521. / It is [False].",
+  "dc9b5eb222": "Same units: m. / Same thousands, / so the *hundreds* decide. | 5 hundreds > 0 hundreds. / 2,500 m [>] 2,060 m.",
+  "dc658f52d3": "The *greatest digit* goes / in the greatest place. | 7, then 5, then 4, then 1. / The greatest number is [7,541]."
+ }
+}

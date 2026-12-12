@@ -1,0 +1,32 @@
+{
+ "slug": "g1-write-numbers-to-100-in-words",
+ "scripts": {
+  "bc6a66f940": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13].",
+  "e898eaf185": "Take away *to 10* first. / 7 is 5 and 2. | 15 − 5 = 10. / 10 − 2 = [8].",
+  "4396d8dc69": "A rod is *1 ten*. / Count tens, then ones. | 4 tens and 7 ones / is [47].",
+  "86590d5184": "I *count in 10s*. / Each ten is 10 more. | 40, 50, 60, [70].",
+  "8c5a15d24b": "I find 9 / in the *word bank*. | 9 is [nine].",
+  "a4e128bf4a": "17 is a *teen number*. / It is one word. | 17 is [seventeen].",
+  "b4271cdf3a": "A rod is *1 ten*. / A cube is 1 one. | [3] tens / and [5] ones.",
+  "8b587cdade": "The *tens word*, / then the ones word. / A hyphen joins them. | 7 tens is [seventy]. / 6 ones is six. / 76 is seventy-six.",
+  "8e2e429e33": "The *tens word*, / then the ones word. / A hyphen joins them. | 7 tens is seventy. / 6 ones is six. / 76 is [seventy-six].",
+  "5db95ebc06": "The parts are 80 and 3. / The *tens word*, / then the ones word. | 80 is eighty. / 3 is three. / 83 is [eighty-three].",
+  "789d7d71c2": "Fifty is *5 tens*. / Eight is 8 ones. | Fifty-eight / is [58].",
+  "778757c05a": "A *hyphen* / joins the 2 words. | 54 is [fifty-four].",
+  "453d7181e3": "4 tens and 5 ones. / The *tens word* first. | The number is [45]. / 45 is [forty-five].",
+  "f80d479ffa": "The *tens word*, / then the ones word. / A hyphen joins them. | 30 is thirty. / 9 is nine. / 39 is [thirty-nine].",
+  "40006a84fe": "A row is *1 ten*. / Count tens, then ones. | 10, 20, 30, 40. / Then 8 more. / There are [48] cubes.",
+  "17fbd3c5d2": "After 29 / comes *30*. | 30 is [thirty], / not twenty-ten. / It is [false].",
+  "5285748b1f": "7 tens is seventy. / *No ones*, / no ones word. | 70 is [seventy].",
+  "0b10e850f8": "The *tens word*, / then the ones word. / A hyphen joins them. | 20 is twenty. / 1 is one. / 21 is [twenty-one].",
+  "dee3aac8ae": "The *tens word*, / then the ones word. / A hyphen joins them. | 60 is sixty. / 2 is two. / 62 is [sixty-two].",
+  "367f40d3a7": "A row is *1 ten*. / Count tens, then ones. | There are [53]. / 53 is [fifty-three].",
+  "7589974d7f": "Sixty is *6 tens*. / Four is 4 ones. | Sixty-four / is [64].",
+  "254f615bf8": "A row is *1 ten*. / Count tens, then ones. | 10, 20, 30. / Then 6 more. / There are [36] cubes.",
+  "fc23ae9d02": "The *tens word*, / then the ones word. / A hyphen joins them. | 80 is eighty. / 7 is seven. / 87 is [eighty-seven].",
+  "cb71fc5bfc": "Forty is *4 tens*. / Two is 2 ones. | Forty-two is [42]. / I circle [b)].",
+  "120cfe54bd": "Some tens words / are *special*. / I check the word bank. | The right ones are / [forty] and [twenty].",
+  "ae93fc5543": "57 is 5 tens, 7 ones. / 5 tens is *fifty*. | 57 is [fifty-seven], / not five-seven. / It is [false].",
+  "cfbe9edd1a": "Ninety is *9 tens*. / One is 1 one. | Ninety-one / is [91]."
+ }
+}

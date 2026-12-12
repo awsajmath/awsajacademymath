@@ -1,0 +1,30 @@
+{
+ "slug": "g3-roman-numerals",
+ "scripts": {
+  "57f314e2c6": "*Divide undoes multiply*. / 6 × 8 = 48. | 48 ÷ 6 = [8].",
+  "4cb642a565": "A *vertex* is where / 2 sides meet. | It has [6] vertices.",
+  "f5181ea0d1": "I count the *greatest coin* first, / then count on. | 50, 60, 65. / The total is [65] dh.",
+  "8820f4dfbe": "Same size parts. / *More parts* is greater. | 6 ninths is [greater] / than 2 ninths.",
+  "7b44bd2bf7": "I before V / means *subtract*. | 5 − 1 = 4. / IV is [4].",
+  "fd52e21200": "I before X / means *subtract*. | 10 − 1 = 9. / IX is [9].",
+  "f323e10976": "72 is 7 *tens* / and 2 ones. | 72 = 70 + [2].",
+  "b2bcce836d": "Values get less: I *add*. / Less before greater: / I *subtract*. | XL is 50 − 10. / XL is [40].",
+  "e8b19c7c14": "The values get less, / so I *add*. | 50, 60, 70, 75, 76. / LXXVI is [76].",
+  "6b47698ad4": "X before L / means *subtract*. / XL is 40. | XL is [40], VI is [6]. / XLVI is [46].",
+  "0358e6aef6": "I *split* 94 / into 90 and 4. | 90 is [XC]. 4 is [IV]. / 94 is [XCIV].",
+  "44dc17b931": "Each letter / has a *value*. | I is [1], V is [5], / X is [10], L is [50], / C is [100].",
+  "13327cf6ce": "I *split* into / tens and ones. | 59 is 50 and 9: [LIX]. / XCV is 90 and 5: [95].",
+  "9a08550467": "I change it / *to a number* first. / XLI is 41. | 41 + 2 = 43. / 43 is [XLIII].",
+  "baf6435977": "Same letters, / *different values*. / VI is 6. IV is 4. | 6 + 4 = 10. / X is 10. / Tiny is [correct].",
+  "dd0b180680": "I *split* into / tens and ones. | 7 is [VII]. / 12 is [XII]. / 23 is [XXIII].",
+  "8bee8031eb": "XX is 20. / I before V: *subtract*. / IV is 4. | 20 + 4 = 24. / Eva lives at number [24].",
+  "44c30f6fdd": "I *split* into / tens and ones. / 40 is XL. | 55 is [LV]. / 72 is [LXXII]. / 41 is [XLI].",
+  "e041d12884": "*Never 4* of the same letter. / 49 is 40 + 9. | 40 is XL. 9 is IX. / 49 is [XLIX]. / It is [false].",
+  "3e4b0e686c": "I *split* into / tens and ones. | 64 is [LXIV]. / 99 is [XCIX].",
+  "2805714dc5": "X before C / means *subtract*. / XC is 90. | XC is [90], VII is [7]. / XCVII is [97].",
+  "b6c12aa8c4": "The values get less, / so I *add*. | LXXI is [71]. / XVIII is [18].",
+  "32e941e12a": "I change it / *to a number* first. | 61 + 10 = 71: [LXXI]. / 75 − 1 = 74: [LXXIV].",
+  "4e8b20c7a8": "I *split* into / tens and ones. | 26 is [XXVI]. / XIII is [13], [thirteen].",
+  "0a56957034": "V + II is 5 + 2. / The *total* is 7. | For example, / [VI] and [I], / or [IV] and [III]."
+ }
+}

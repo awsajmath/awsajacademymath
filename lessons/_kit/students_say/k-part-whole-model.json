@@ -1,0 +1,24 @@
+{
+ "slug": "k-part-whole-model",
+ "scripts": {
+  "66ef3c0450": "The *last number* / tells how many. | There are [6] stars.",
+  "bc3d3ff760": "A *triangle* has / 3 sides and 3 corners. | The [2nd shape] / is the triangle.",
+  "dc6d463be0": "Counting on, / each number is *1 more*. | After 7 / comes [8].",
+  "647f723306": "Line up the ends. / The line that goes *further* / is longer. | The [top line] / is longer.",
+  "e85ae1c3cf": "I touch each counter *once*. | There are [6] counters.",
+  "5a74efdd4f": "Yellow is *1 part*. / I count only yellow. | [3] counters / are yellow.",
+  "c8772d2858": "2 *parts* make / the whole. | 4 + 3 = [7]. / The whole is [7].",
+  "30b57931ce": "The model shows / the *whole* / and 2 parts. | Whole means / [all of it].",
+  "b4ac60a27e": "All 5 animals / are the *whole*. | 5 is the [whole]. / 3 is a [part]. / 2 is a [part].",
+  "06de331c22": "2 *parts* make / the whole. | 2 + 4 = [6]. / The whole is [6].",
+  "2fa4b84ecf": "The whole is / not always on top. / The lines *join* at the whole. | The whole is [5]. / I circle [No].",
+  "70a99b0557": "The whole can be / at the *bottom*. | 7 + 1 = [8]. / The whole is [8].",
+  "c33aa42be8": "Bees are 1 part. / Ants are the *other part*. | 5 + 1 = [6]. / The whole is [6].",
+  "f1840333b1": "2 *parts* make / the whole. | 1 + 2 = [3]. / The whole is [3].",
+  "6ca5bf0f80": "The lines *join* / at the whole. | 2 + 6 = [8]. / The whole is [8].",
+  "291ef8d096": "The lines *join* / at the whole. | 5 + 4 = [9]. / The whole is [9].",
+  "aad38c333c": "The *whole* is / both parts together. | 3 + 5 = [8]. / The whole is [8].",
+  "18085fb4a2": "A part is never / *greater* than the whole. | 7 + 2 = [9]. / The whole is [9]. / I circle [No].",
+  "76bef71661": "The *whole* is 6. / One part is 2. | 2 and [4] make 6. / The other part is [4]."
+ }
+}

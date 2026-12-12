@@ -1,0 +1,28 @@
+{
+ "slug": "g2-turns-and-angles",
+ "scripts": {
+  "a57dcc045d": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
+  "03e37468bb": "The long hand on 12 / means *o'clock*. | The short hand is on 3. / It is [3] o'clock.",
+  "a177f0e876": "I take away *tens*, / then ones. | 70 − 30 = [40]. / 40 − 5 = [35]. / 70 − 35 = [35].",
+  "ed1948e3bb": "I add the tens. / Then I *make the next ten*. | 28 + 40 = [68]. / 68 + 2 = [70]. / 70 + 4 = [74].",
+  "f50a148b7e": "Count in 5s: / *add 5* each time. | 15, 20, 25, [30].",
+  "a6d54dd5f5": "*Half* is 1 of 2 equal parts. | 8 is 4 and 4. / Half of 8 is [4].",
+  "bdc8c36560": "*4 quarters* / make 1 whole. | [4] quarters make / 1 whole circle.",
+  "4bdc2c4b9b": "An *angle* is / how much it turns. / Clockwise is the clock way. | N to E is a [quarter] turn / [clockwise].",
+  "be2c3c6cf1": "I say the *size*, / then the *direction*. | N to E is a [quarter] turn / [clockwise]. / I circle [a].",
+  "6a1272f294": "*Counterclockwise* is / the other way. | A quarter turn from N / goes to [W]. / I circle [b].",
+  "1dde6b8e90": "A *half turn* / is 2 quarter turns. | From N, a half turn / faces [S].",
+  "369c2c222d": "12 to 3 is / a *quarter* of the clock. | It is a [quarter] turn / [clockwise]. / I circle [a].",
+  "bdf685dd2a": "A *half turn* is 2 quarters / either way. | Both turns face [S]. / Tiny is [right].",
+  "62ddadaa68": "I say the *size*, / then the *direction*. | N to E is a [quarter] turn / [clockwise]. / I circle [a].",
+  "2a5386fa79": "A *three-quarter turn* / is 3 quarter turns. | Counterclockwise from N: / W, S, [E]. / I face [E].",
+  "93df8f8e95": "I turn *1 step* at a time. | W, a quarter clockwise: [N]. / Then a half turn: [S]. / She faces [S].",
+  "2433c0bc40": "*Clockwise* is the clock way. / A quarter turn from N. | Aisha faces [E].",
+  "5f8d30881d": "A *half turn* / is 2 quarter turns. | E to W is / a [half] turn. / I circle [b].",
+  "9687d14917": "*Clockwise* is the clock way. / 1 quarter turn from E. | It faces [S].",
+  "ca97711f65": "12 to 6 is / *halfway* round the clock. | It is a [half] turn / [clockwise]. / I circle [b].",
+  "dd6f2d7db3": "A *three-quarter turn* / is 3 quarter turns. | Clockwise from N: / E, S, [W]. / The arrow points to [W].",
+  "853581c224": "12 to 3, 6, 9 / is *3 quarters*. | It is a [three-quarter] turn / [clockwise]. / I circle [c].",
+  "8353b103c6": "*4 quarter turns* / make 1 full turn. / 2 quarter turns make a half. | [True], [true], [false]."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "pk-combine-shapes-with-4-sides",
+ "scripts": {
+  "901f2202c5": "The last number / is *how many*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "c8201b03f4": "The last number / is *how many*. | 1, 2, 3, 4. / [4] ducks.",
+  "2fc4969cb7": "*Under* means / below. | The ball is under / in picture [2].",
+  "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
+  "d5b501350f": "A *square* has / 4 sides, all the same. | I circle / the [square].",
+  "bd515ccbb2": "A *rectangle* has / 2 long sides, / 2 short sides. | I circle / the [rectangle].",
+  "016bf83207": "*Join* shapes / to make a new shape. | *Fold* means / bend so the edges [meet].",
+  "bad8837e23": "*Join* 2 rectangles. / 4 sides, all the same. | The shapes / make a [square].",
+  "1eec7158b9": "*Fold* the square. / 2 long, 2 short. | It makes / a [rectangle].",
+  "bf16f7e953": "*Join* 2 squares. / 2 long, 2 short. | The shapes / make a [rectangle].",
+  "42702887c7": "*Fold* the rectangle. / 4 sides, all the same. | It makes / a [square].",
+  "978c1d55ce": "Fold 2 times. / Shapes *inside*. | [4] small squares.",
+  "257e7acd70": "Sides match. / *No gaps*. | For example, / [1] rectangle / and [2] squares.",
+  "3d4f2d18b4": "*Join* 2 rectangles. / 4 sides, all the same. | The shapes / make a [square].",
+  "5c03725c11": "*Join* 2 squares. / 2 long, 2 short. | The shapes / make a [rectangle].",
+  "a2d8e10194": "*Fold* the square. / 2 long, 2 short. | It makes / a [rectangle].",
+  "4212dbf53d": "*Fold* the square. / 2 long, 2 short. | It makes / a [rectangle].",
+  "95910b8256": "1 line down. / 1 line across. | [4] small squares."
+ }
+}

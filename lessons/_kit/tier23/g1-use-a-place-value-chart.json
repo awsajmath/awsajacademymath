@@ -1,0 +1,32 @@
+{
+ "slug": "g1-use-a-place-value-chart",
+ "lines": {
+  "c19120c83a": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "db46a774e9": "Smaller: 1 rod and 2 cubes first. Say tens, then ones.",
+  "ef9c166c9a": "Prerequisite first: 5 − 4 = 1 alone. Then 15 − 4: the ten stays.",
+  "4d91520a14": "Say it first: 10, 20 together. Then 30, and say the next ten.",
+  "603c0252ae": "Smaller: 1 rod and 6 cubes first (16). Then 2 rods: 26.",
+  "2642f24d9f": "Smaller: 2 rods and 3 cubes first. Say tens, then ones.",
+  "9a62bb07e9": "Say it first: 10, 20 ... 50 together. Then say the next 2 tens.",
+  "dce1b0db24": "Smaller: 2 tens and 4 ones first (24). Then 6 tens and 4 ones.",
+  "6a7a19a756": "Smaller: 2 rods and 3 cubes first (23). Then 5 rods and 3 cubes.",
+  "d7b564f80d": "Give the split: 25 is 2 tens and 5 ones is written. Student draws them.",
+  "41a67ba2f9": "Pair it: 4 tens and 1 one (41), then 4 tens and 0 ones (40). Ask, what goes in Ones?",
+  "9da240f3fc": "Smaller: 1 rod and 8 cubes first (18). Then 3 rods: 38.",
+  "7a3eca962d": "Point: point to the Tens digit, say 3 tens. Point to Ones, say 2 ones. Then read 32.",
+  "682b1a1ec4": "Give the split: 47 is 4 tens and 7 ones is written. Student draws them.",
+  "7a8b7c4497": "Choice of 2: 7 or 70 in the Tens column? Say 7 tens. Then read 75.",
+  "af20f69c15": "Smaller: 1 rod and 2 cubes first (12). Then 6 rods: 62.",
+  "19cdb68402": "Smaller: 1 rod and 1 cube first (11). Then 7 rods: 71.",
+  "cd6154686c": "Smaller: 1 rod and 9 cubes first (19). Then 2 rods: 29.",
+  "22443cdd74": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ad5c0b9c69": "Point: point to Tens, say 2 tens. Point to Ones, say 6 ones. Then read 26.",
+  "b9a20a4991": "Pair it: 1 ten and 9 ones (19), then 0 tens and 9 ones (9). Ask, what changed?",
+  "2ae7deafb4": "Give the split: 36 is 3 tens and 6 ones is written. Student draws them.",
+  "93e2ec26d9": "Smaller: 2 tens and 4 ones first (24). Then 9 tens and 4 ones.",
+  "2d64c51901": "Choice of 2: show only 18 and 81. Ask, which has 8 in Tens?",
+  "1f712cf2c4": "Fewer: do the first sentence only. Point to the 6 in 64 and say its place.",
+  "a7ddce8b7d": "Pair it: 6 tens and 1 one (61), then 6 tens and 0 ones (60). Ask, what goes in Ones?",
+  "9fe0469196": "Prerequisite first: write 6 in Tens and 3 in Ones. Then read it and say if Tiny is correct."
+ }
+}

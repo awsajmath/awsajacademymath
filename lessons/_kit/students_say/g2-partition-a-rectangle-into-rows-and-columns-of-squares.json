@@ -1,0 +1,29 @@
+{
+ "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+ "scripts": {
+  "38cb2c645d": "The long hand on 12 / is *o’clock*. | It is [4 o’clock].",
+  "9edb8fe12a": "A *gate* is 5. / Then I count on. | 5, 6, 7. / There are [7] tally marks.",
+  "a8cf136411": "I start with / the *greatest* coin, / then count on. | 10, 20, 25, 26. / There are [26] dirhams.",
+  "7d8f7df421": "Adding tens / changes only the *tens*. | 4 tens + 3 tens / = [7] tens. / 45 + 30 = [75].",
+  "12a43bd1f1": "Each *row* has / the same number of squares. | 3 + 3 = [6]. / There are [6] squares.",
+  "28d5b96dba": "3 *equal groups* of 4. | 4 + 4 + 4 = [12].",
+  "2511000269": "Squares in a partition / must be the *same size*. | One is thin, one is wide. / I circle [No].",
+  "006df8ba68": "*Rows* go across. / *Columns* go down. / All squares are the same size. | Columns go [down].",
+  "afa405da6d": "*Rows* go across. / Every row has 4 / same-size squares. | 2 rows of 4. / 4 + 4 = [8] squares.",
+  "96946c9430": "I join the ticks / *across* and *down*. / Same-size squares. | 3 rows of 3. / 3 + 3 + 3 = [9].",
+  "ca7d27b7aa": "Every *row* has 5 squares. / I add the rows. | [3] rows of [5]. / 5 + 5 + 5 = [15].",
+  "96f012d848": "Lines across make *rows*. / Lines down make *columns*. | 2 rows of 3. / 3 + 3 = [6] squares.",
+  "2d8c72347d": "Squares must be / the *same size*. | These parts are different sizes. / I circle [No].",
+  "b9fcf56e21": "Lines across make *rows*. / Each row has 2 squares. | 4 rows of 2. / 2 + 2 + 2 + 2 / = [8] squares.",
+  "6958356cdd": "Every *row* has 5 squares. / I add the rows. | [2] rows of [5]. / 5 + 5 = [10] squares.",
+  "9e749fb84c": "Lines across make *rows*. / Lines down make *columns*. | 2 rows of 2. / 2 + 2 = [4] squares.",
+  "3b9eb5c6ab": "Lines across make *rows*. / Lines down make *columns*. | 3 rows of 4. / 4 + 4 + 4 = [12].",
+  "972225571e": "Each *row* has 5 tiles. / I add the 3 rows. | 5 + 5 + 5 = [15]. / There are [15] tiles.",
+  "eea4d8c148": "Rows across, columns down. / *Same-size* squares. | 2 rows of 4. / 4 + 4 = [8] squares.",
+  "e8dfd02fdb": "Every *row* has 2 squares. / I add the rows. | [3] rows of [2]. / 2 + 2 + 2 = [6].",
+  "4a52e619dc": "Squares are the *same size*, / with 4 equal sides. | All the same size. / I circle [Yes].",
+  "8a9806775d": "Lines down make / *3 columns*. / Each row has 3 squares. | 4 rows of 3. / 3 + 3 + 3 + 3 / = [12] squares.",
+  "85c3b28ce9": "I add *every* row. / 4 rows of 4. | 4 + 4 + 4 + 4 / = [16], not 8. / Hamad is wrong: [No].",
+  "606a1a5137": "Every *row* has 3 squares. / I add the 4 rows. | [4] rows, [3] in each row. / 3 + 3 + 3 + 3 / = [12] squares."
+ }
+}

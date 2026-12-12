@@ -114,7 +114,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 100s.", steps=["200, 300 ...", "Add 100: 400."], tools=[NLT(0, 1000, 100, labels="all")],
         point="Count in 100s.", say="“What comes after 300?”", ell="Choral count in 100s.", tier2="Use flats: add one each time.", watch="Writing 301. Response: “Count in 100s, not 1s.”"),
     _gd(intro="In this problem we count in 50s.", steps=["50, 100 ...", "Add 50: 150."], tools=[NLT(0, 300, 50, labels="all")],
-        point="Count in 50s.", say="“50 more than 100?”", ell="Choral count in 50s.", tier2="Count 50 dh coins: 50, 100, 150.", watch="Writing 200. Response: “50 more, not 100 more.”"),
+        point="Count in 50s.", say="“50 more than 100?”", ell="Choral count in 50s.", tier2="Count QR 50 notes: 50, 100, 150.", watch="Writing 200. Response: “50 more, not 100 more.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: number line, interval and halfway.",
                        point="Each interval is the same size. Start to end is shared equally into the intervals, so 1,000 in 10 intervals makes 100 each.",
@@ -132,7 +132,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem the line is 0 to 500.", steps=["Start 0. End 500.", "10 intervals.", "Each interval is 50.", "Count in 50s: 150, 350."],
         tools=[NLT(0, 500, 50, labels=[0, 500], marks=[{"at": 150, "show": "?"}, {"at": 350, "show": "?"}])],
         point="Not every line counts in 100s.", say="“Does it count in 100s? How do you know?”", student="“The number line is counting up in 50s.”",
-        ell="Forced choice: “100s or 50s?”", tier2="Count 50 dh coins along the marks.", watch="Writing 300 and 700 (100s). Response: “The end is 500. Read both ends.”"),
+        ell="Forced choice: “100s or 50s?”", tier2="Count QR 50 notes along the marks.", watch="Writing 300 and 700 (100s). Response: “The end is 500. Read both ends.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem the line is 200 to 300.", steps=["10 intervals.", "Each interval is 10.", "Count in 10s: 240, 270."], tools=[NLT(200, 300, 10, labels=[200, 300], marks=[{"at": 240, "show": "?"}, {"at": 270, "show": "?"}])],
@@ -212,7 +212,7 @@ sup(L, {
           [NL(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}]), BUN(70)]),
         S(["Lay out hundred flats one at a time: 100, 200, 300, 400."], ["Draw jumps of 100 on a line from 0 to 1,000."], "“Count in 100s.”",
           [NL(0, 1000, 100), PV(400)]),
-        S(["Lay out 50 dh coins: 50, 100, 150."], ["Draw jumps of 50 on a line from 0."], "“Each jump is 50.”", [NL(0, 300, 50), PV(150)]),
+        S(["Lay out QR 50 notes: 50, 100, 150."], ["Draw jumps of 50 on a line from 0."], "“Each jump is 50.”", [NL(0, 300, 50), PV(150)]),
     ],
     "ido": [_miss(0, 1000, 100, [400, 700]), _half(600, 700), _miss(0, 500, 50, [150, 350])],
     "wedo": [_miss(200, 300, 10, [240, 270]), _arrow(0, 1000, 100, 600), _half(500, 900),

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-decimals-by-integers",
+ "lines": {
+  "978ef9686d": "Give the fact: 4 × 6 = 24 is written. Student doubles it.",
+  "96eaa92b32": "Smaller: 1 fifth + 1 fifth first. Then 2 fifths + 1 fifth.",
+  "28a9e0e096": "Give the first step: 3:45 to 4:00 is 15 minutes is written. Student counts on to 4:20.",
+  "4c4ee1558b": "Pattern first: count in 7s to 28. Then say 4 × 7.",
+  "46c3b1d2ca": "Smaller: 4 ÷ 2 first, then 20 ÷ 2, then 24 ÷ 2.",
+  "16ab80717c": "Prerequisite first: 1 ten is 10 ones. Then 1 one is ? tenths.",
+  "db9f7158b6": "Give the first step: 9 tens ÷ 3 = 3 tens is written. Student does the ones.",
+  "26e12d866c": "Prerequisite first: 24 ÷ 2 = 12. Then 0.24 ÷ 2.",
+  "26a341c65f": "Give the fact: 24 ÷ 2 = 12 is written. Student does 2.4 ÷ 2 only.",
+  "8397173fde": "Fewer: do 3.9 ÷ 3 first (1.3). Then add the hundredths.",
+  "2992b41b9b": "Prerequisite first: 1 one = 10 tenths. Give the first step: 5 ÷ 4 = 1 r 1.",
+  "b296fe4d58": "Smaller: 4.8 ÷ 4 first (1.2). Then 4.08 ÷ 4. Ask, what holds the tenths?",
+  "c39a4ec0ae": "Give the first step: 6 ÷ 3 = 2 is written. Student shares the tenths.",
+  "e4b169d2a9": "Prerequisite first: 1 tenth = 10 hundredths. Then 4.2 ÷ 4.",
+  "2f008655af": "Fewer: do 3.6 ÷ 6 only. Say 3.6 is 36 tenths.",
+  "9c594852e0": "Prerequisite first: 3 ÷ 3 = 1 and 9 ÷ 3 = 3. Then 3.9 ÷ 3.",
+  "e53ef1b5fe": "Give the first step: 13 ÷ 6 = 2 r 1 is written. Student shares 12 tenths.",
+  "a6731d3112": "Prerequisite first: 4.2 ÷ 2 = 2.1. Then 4.12 ÷ 2.",
+  "d9f394bc3c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ee5a19facd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fccd0f1f58": "Fewer: check 5.4 ÷ 6 = 0.9 only. Give the fact: 54 ÷ 6 = 9.",
+  "a53c973360": "Prerequisite first: 8 ÷ 4 = 2 and 4 ÷ 4 = 1. Then 8.4 ÷ 4.",
+  "3779525811": "Give the first step: 25 ÷ 8 = 3 r 1 is written. Student shares 16 tenths.",
+  "93b7fff065": "Choice of 2: show only b) 3.08 and 3.8. Do 18 ÷ 6 first.",
+  "e4496861c8": "Give the first step: QR 1.95 each is written. Student does 1.95 − 0.80."
+ }
+}

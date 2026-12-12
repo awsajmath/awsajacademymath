@@ -1,0 +1,30 @@
+{
+ "slug": "k-order-objects-and-numbers",
+ "lines": {
+  "c7cb4406cd": "Smaller: count 3 stars first, then all 6.",
+  "c10d066f83": "Smaller: 2 or 3 first. Ask, which comes after? Then 4 or 7.",
+  "bf76d1fc83": "Smaller: 2, 3, 4, then what? Then 7, 8, 9.",
+  "0a71230d13": "Give the first step: the top row is 5. Student counts on 6, 7, 8.",
+  "b388f079e9": "Smaller: 2 or 3 first. Ask, which comes after? Then 4 or 6.",
+  "77d89f48a2": "Smaller: towers of 1 and 4 first. Then 3 and 5.",
+  "55e6e1e2e4": "Smaller: count 3 apples first, then all 7.",
+  "2f126ff8be": "Act it out: 3 students hold trains of 3, 5 and 9 cubes. Line up smallest to greatest.",
+  "d0f6647b41": "Fewer: compare A and B only: 2 and 5. Then add C.",
+  "856af6f263": "Fewer: 2 trains first, 9 and 3. Then put 5 between.",
+  "614f6a0f08": "Give the first step: C has 4 is written. Student finds the most.",
+  "2a28b50b10": "Fewer: compare A and B only: 4 and 1. Then add C.",
+  "8ec8edb858": "Fewer: order 3 and 9 first. Then put 6 between.",
+  "ba74bf2916": "Prerequisite first: order 1, 4, 9 yourself. Then compare with Tiny's 9, 4, 1.",
+  "06aa35b9a5": "Fewer: compare A and C only: 3 and 6. Then add B.",
+  "0318f0877b": "Fewer: compare A and C only: 4 and 5. Then add B.",
+  "6363ae0de3": "Fewer: compare A and B only: 6 and 3. Then add C.",
+  "6d677650ee": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0e457c4e02": "Fewer: order the trains of 2 and 7 first. Then put 4 between.",
+  "842a6cb0bb": "Fewer: 3 or 8 first. Then add 5.",
+  "01fedff35a": "Fewer: order 1 and 9 first. Then put 4 between.",
+  "74480b9cf1": "Fewer: order 6 and 0, greatest first. Then put 5 between.",
+  "66043417e1": "Fewer: test only 5 and 9. Ask, is it between 2 and 8?",
+  "a90edf6be0": "Prerequisite first: count 3, 4, 5, 6 on a track. Point to the numbers between 3 and 6.",
+  "32e03782b3": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g5-multiply-fractions-by-integers",
+ "scripts": {
+  "050037524e": "6 × 8 is 5 × 8 / and *1 more* 8. | 5 × 8 = 40. / 40 + 8 = [48]. / 6 × 8 = [48].",
+  "b8c7c9cbd3": "I divide the top and bottom / by the *same number*. | 9 ÷ 3 = [3]. / 12 ÷ 3 = [4]. / 9 twelfths = [3 fourths].",
+  "bf9f6f4b35": "I line up the / *decimal points*. / 1.2 is 1.20. | 3.45 + 1.20 = [4.65].",
+  "8ddf08a3ee": "The parts are the *same size*. / The denominator stays. | 3 eighths + 4 eighths / = [7 eighths].",
+  "38085feea9": "The parts are the *same size*. / The denominator stays. | 2 + 2 + 2 = 6. / The total is [6 sevenths].",
+  "b2d28fb2fa": "5 fifths make *1 whole*. / 10 fifths make 2. | 13 − 10 = 3. / 13 fifths = [2 and 3 fifths].",
+  "4f96073a18": "4 groups of 1 sixth. / Only the *numerator* / is multiplied. | 4 × 1 = 4. / 4 × 1 sixth = [4 sixths].",
+  "57d8760aba": "4 groups of 2 fifths. / The parts *stay fifths*. / Only the numerator is multiplied. | 2 × 4 = [8]. / 8 fifths = [1 and 3 fifths].",
+  "13a0ebf420": "4 groups of 2 fifths. / 5 fifths fill *1 bar*. | 2 fifths × 4 = [8 fifths]. / 8 fifths = [1 and 3 fifths].",
+  "44b76122e5": "I multiply the *whole*, / then the fraction. / Then I add. | 2 × 3 = [6]. / 1 fifth × 3 = [3 fifths]. / 6 + 3 fifths = [6 3/5].",
+  "8e07e4de01": "Only the *numerator* / is multiplied. / Then I simplify. | 3 × 2 = 6. / 6 fourths = [1 and 2 fourths] / = [1 and 1 half].",
+  "961029d271": "Only the *numerator* / is multiplied. / Then I simplify. | 5 × 4 = 20. / 20 twelfths = [1 and 8 twelfths] / = [1 and 2 thirds].",
+  "f519a60fb2": "I multiply the *whole*, / then the fraction. / Then I add. | 1 × 3 = [3]. / 1 half × 3 = [1 1/2]. / 3 + 1 1/2 = [4 1/2].",
+  "8c990071a1": "4 weeks of 3 and 1 half. / I multiply the *whole*, / then the half. | 3 × 4 = [12]. / 1 half × 4 = [2]. / 12 + 2 = [14] tins.",
+  "d796b7ccb1": "3 groups of 2 sevenths. / Only the *numerator* / is multiplied. | 2 × 3 = 6. / 2 sevenths × 3 = [6 sevenths].",
+  "9819ab695f": "Only the *numerator* / is multiplied. / Then I simplify. | 3 × 6 = [18]. 18 fourths / = [4 and 1 half]. / I circle [a].",
+  "32a0ff7b81": "Only the *numerator* / is multiplied. / Then I simplify. | 3 × 4 = 12. 12 eighths / = [1 and 4 eighths] / = 1 and 1 half: [true].",
+  "c6aa3e5113": "Only the *numerator* / is multiplied. / 7 sevenths make 1 whole. | 3 × 4 = [12]. / 12 sevenths = [1 and 5 sevenths].",
+  "596553227e": "I multiply the *whole*, / then the fraction. / Then I add. | 1 × 3 = [3]. / 3 fourths × 3 = [2 1/4]. / 3 + 2 1/4 = [5 1/4].",
+  "89d040a166": "2 groups of 3 fifths. / 5 fifths fill *1 bar*. | 3 fifths × 2 = [6 fifths]. / 6 fifths = [1 and 1 fifth].",
+  "092c53053c": "4 groups of 2 ninths. / Only the *numerator* / is multiplied. | 4 × 2 = 8. / 4 × 2 ninths = [8 ninths].",
+  "664598c062": "I multiply the *whole*, / then the fraction. / Then I add. | 2 × 3 = [6]. / 2 fifths × 3 = [1 1/5]. / 6 + 1 1/5 = [7 1/5].",
+  "b73146117d": "Only the *numerator* / is multiplied. / Then I simplify. | 2 × 3 = 6. 6 ninths / = [2 thirds].",
+  "c6306da20f": "4 gray, then 2 red. / I *multiply* each, / then I add. | 2 1/4 × 4 = [9] cm. / 1 1/2 × 2 = [3] cm. / 9 + 3 = [12] cm."
+ }
+}

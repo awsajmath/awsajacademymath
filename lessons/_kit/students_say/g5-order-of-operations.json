@@ -1,0 +1,30 @@
+{
+ "slug": "g5-order-of-operations",
+ "scripts": {
+  "0e8bdbda35": "9 groups of 7 is / 10 groups *less 1 group*. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "1b27a91f0a": "A *factor* divides 12 / with no remainder. | 3 × 4 = 12. / 6 × 2 = 12. / I circle [3] and [6].",
+  "07ea157415": "I *exchange* 1 thousand / across the zeros. / The value stays 3,000. | 3,000 − 1,275 / = [1,725].",
+  "49fbb1cad1": "1 km is / *1,000 m*. | 2 km = 2,000 m. / 2,000 + 80 = [2,080]. / 2 km 80 m = [2,080] m.",
+  "aaa42b24dc": "An array is / *rows × columns*. | 2 rows of 4 / is [2 × 4] = [8].",
+  "693ea5e1f5": "I *multiply*, / then I add. | 5 × 4 = [20]. / 20 + 4 = [24].",
+  "8bd90baa27": "+ and − are / on the *same level*. / I go left to right. | 8 − 3 = [5]. / 5 + 2 = [7].",
+  "edf489fa7b": "*Brackets* first, / then × and ÷, / then + and −. | 6 × 5 + 1 = [31]. / 6 × (5 + 1) = [36].",
+  "16803c2cf1": "Each bag gets 1 more. / *Brackets* come first. | 5 + 1 = [6]. / 6 × 6 = [36].",
+  "fc29a18f5c": "× has *greater priority* / than +. | 5 × 2 = [10]. / 2 + 10 = [12].",
+  "40af1177ee": "Same numbers. / The *order* changes / the answer. | 8 − 2 × 3 = [2]. / (8 − 2) × 3 = [18].",
+  "77e8860bd2": "*Brackets* come first. | 2 + 1 = [3]. / 3 × 3 = [9].",
+  "ef6f30b802": "÷ has *greater priority* / than −. | 12 ÷ 4 = [3]. / 20 − 3 = [17].",
+  "0546b80368": "× has *greater priority* / than +. | 6 × 2 = 12. / 10 + 12 = [22], not 32. / Tiny is [wrong].",
+  "e5955c30c8": "+ and − are / on the *same level*. / I go left to right. | 10 − 3 = [7]. / 7 + 4 = [11].",
+  "ac49e642fe": "× has *greater priority* / than +. | 3 × 5 = [15]. / 4 + 15 = [19].",
+  "9ca7c3b588": "*Brackets* change / the order. | [(35 − 27)] ÷ 2 = 4. / [(3 + 2)] × 4 = 20.",
+  "3b024b8a96": "3 friends get 7 each. / × has *greater priority*. | 35 − 3 × 7 / = 35 − [21] / = [14].",
+  "c7a013a2a8": "× has *greater priority* / than +. | 9 × 13 = [117]. / 25 + 117 = [142].",
+  "4fe5c61838": "*Brackets* come first. | [(5 + 5)] × 5. / 10 × 5 = [50].",
+  "41861cb0dc": "*Brackets* come first. | 17 − 8 = [9]. / 45 ÷ 9 = [5].",
+  "2254ce41c4": "*Brackets* come first. | 4 + 3 = [7]. / 7 × 5 = [35].",
+  "030364c94e": "× has *greater priority* / than −. | 2 × 6 = 12. / 18 − 12 = [6], not 96. / It is [false].",
+  "0a298ec25b": "Each row / has *1 + 2*. | 4 rows of 3. / [4 × (1 + 2)] = [12]. / I circle [b].",
+  "2e121340db": "Gets is +. / Buys is −. / × has *greater priority*. | 100 + 25 − 7 × 5 / = 125 − [35] / = QR [90]."
+ }
+}

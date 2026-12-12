@@ -7,6 +7,7 @@
   "cubes",
   "number_line",
   "plates",
+  "paper_to_fold",
   "coins_notes",
   "clock",
   "containers",
@@ -20,17 +21,16 @@
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "45 cubes per student (495 for the class with the teacher set)",
+   "amount": "15 cubes per student (165 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 45,
-   "class_total": 495,
+   "per_amount": 15,
+   "class_total": 165,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 4 rows of 45 cubes (or 4 strips of 45 minutes).",
+   "example": "Share 12 cubes (pounds) into 6 cups: 2 in each.",
    "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 17)",
+    "You Do (slide 18)",
     "4 · ★★★"
    ]
   },
@@ -61,9 +61,24 @@
    "used_in": "lesson",
    "example": "Fill a 250 mL cup from a 1 L jug: 4 cups empty it.",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 17)",
+    "We Do (slide 12)",
+    "You Do (slide 18)",
     "4 · ★★★"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "4 pieces per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Use 4 paper strips with 45 minutes written on each.",
+   "sources": [
+    "We Do (slide 14)"
    ]
   },
   {
@@ -78,9 +93,9 @@
    "used_in": "lesson",
    "example": "Pay QR 3.75: change a QR 1 note for 100 dh, pay 75 dh and QR 3.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 21)",
+    "I Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
@@ -97,8 +112,8 @@
    "example": "Move the minute hand of a clock once around from 3:00.",
    "sources": [
     "Check 6",
-    "I Do (slide 8)",
-    "You Do (slide 16)",
+    "I Do (slide 9)",
+    "You Do (slide 17)",
     "3 · ★★",
     "Exit 2"
    ]
@@ -116,9 +131,9 @@
    "example": "2 L is 2 jugs: 4 + 4 = 8 cups.",
    "sources": [
     "Check 5",
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 1",
-    "You Do (slide 20)",
+    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },

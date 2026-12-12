@@ -1,0 +1,29 @@
+{
+ "slug": "k-tell-the-time-to-the-half-hour",
+ "scripts": {
+  "b24cb74094": "4 and 4 / *make 8*. | There are [8] balls.",
+  "a4d8f3b822": "Up to down / is a *half turn*. | It is a [half turn].",
+  "a7b14f5133": "9 comes *later* / when we count. | [9] is greater than 4.",
+  "7d4b4fa91e": "*Add* makes it more. / Start at 6, count on 2. | 7, 8. / 6 + 2 = [8].",
+  "dcd36e5bd7": "Long hand on 12 / is *o’clock*. | It is [4] o’clock.",
+  "ee2865bf3d": "The *minute hand* / is the long hand. | I circle [the long hand].",
+  "8bb480343e": "*Halfway* is / in the middle / of 2 numbers. | The arrow is halfway / between 5 and [6].",
+  "52351fa732": "The hour hand is / *halfway* between / 2 numbers. | Half past means / the minute hand points to [6].",
+  "cbfaecbedb": "Long hand on 6: / *half past*. / Short hand passed 1. | Halfway between [1] and [2]. / It is half past [1].",
+  "51ec5124af": "Long hand on 6: / *half past*. / Short hand between 7 and 8. | It is half past [7].",
+  "098928d248": "Long hand on 6: / *half past*. / Short hand between 3 and 4. | I circle [A]. / It is half past 3.",
+  "7d5cda707a": "Long hand on 6: / *half past*. / Short hand between 9 and 10. | It is half past [9].",
+  "8af8c5151d": "*Half past*: / long hand to 6. | Long hand to [6]. / Short hand between [2] and [3].",
+  "05f27d9a61": "The short hand / *passed 1*, / not 2. | It is half past [1]. / I circle [False].",
+  "dc8b1ae682": "Long hand on 6: / *half past*. / Short hand passed 4. | It is half past [4].",
+  "48d5c4c644": "Long hand on 6: / *half past*. / Short hand passed 10. | It is half past [10].",
+  "59b3166502": "Long hand on 6 / is *half past*. | It is [half past 6].",
+  "f57912690f": "*Half past*: / long hand to 6. | Long hand to [6]. / Short hand between [5] and [6].",
+  "1ac8dcec4e": "Long hand on 6: / *half past*. | It is half past [8].",
+  "42b4c33205": "Long hand on 6: / *half past*. / Short hand between 8 and 9. | I circle [C].",
+  "92b286a328": "Half past means / the minute hand goes / *half way round*. | It points to [6].",
+  "605a122890": "At half past, / the short hand is *halfway*. | It must be between [11] and [12]. / I circle [False].",
+  "9aba79e013": "*Half past 7* / comes after 7 o’clock. | 7 o’clock is [earlier]. / [Sam] wakes up first.",
+  "b6ad04ba1a": "*Half past*: / long hand to 6. | Long hand to [6]. / Short hand between [11] and [12]."
+ }
+}

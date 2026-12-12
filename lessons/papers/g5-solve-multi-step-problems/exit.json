@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve multi-step problems",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Solve_multi_step_problems-exit-1",
+   "n": 1,
+   "prompt": "There are 12 candies in a bag. There are 16 bags. They eat 9 candies. How many candies are left?",
+   "kind": "text",
+   "answer_line": "___ sweets",
+   "read_aloud": "Say: \"There are 12 candies in a bag. There are 16 bags. They eat 9 candies. How many candies are left?\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve multi-step problems",
+    "url": "lessons/g5-solve-multi-step-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "12 × 16 = 192; 192 − 9 = 183 candies",
+   "answer_full": "12 × 16 = 192; 192 − 9 = 183 candies",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> sweets</p>",
+   "teacher": {
+    "introduce": "In this problem we find how many candies are left.",
+    "ell": "Remind once: circle the unit word (“candies”).",
+    "tier2": "Write “Step 1” and “Step 2” on the grid. Allow 12 × 16 as 12 × 10 + 12 × 6."
+   }
+  },
+  {
+   "id": "G5_Solve_multi_step_problems-exit-2",
+   "n": 2,
+   "prompt": "A school has 561 textbooks. 45 are given out. The rest go in boxes of 24. How many FULL boxes?",
+   "kind": "number",
+   "answer_line": "___ full boxes",
+   "read_aloud": "Say: \"A school has 561 textbooks. 45 are given out. The rest go in boxes of 24. How many FULL boxes?\"",
+   "ccss": "4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve multi-step problems",
+    "url": "lessons/g5-solve-multi-step-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "561 − 45 = 516; 516 ÷ 24 = 21 r 12, so 21 full boxes",
+   "answer_full": "561 − 45 = 516; 516 ÷ 24 = 21 r 12, so 21 full boxes",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> full boxes</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we find how many full boxes.",
+    "ell": "Point to “FULL” and say it once: “all the way full”.",
+    "tier2": "Allow a list of 24s: 24, 48, … or 24 × 20 = 480."
+   }
+  }
+ ]
+}

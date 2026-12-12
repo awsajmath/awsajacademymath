@@ -1,0 +1,29 @@
+{
+ "slug": "k-days-of-the-week",
+ "scripts": {
+  "402d1dd2c4": "The *last number* / tells how many. | There are [9] apples.",
+  "9c059d85b4": "*First* is earlier. | I [wake up] / before school.",
+  "8db87454e0": "After 39, / 10 ones make / a *new ten*. | 37, 38, 39, [40].",
+  "2f38a476e0": "*Take away* makes it less. | 8 take away 3 / is [5].",
+  "d9d3e1c7aa": "*After* means / the next number. | After 4 comes [5].",
+  "7939c9aab4": "*Before* means / just behind. | Before 7 is [6].",
+  "c7bceb1880": "One touch, *one number*. | There are [7] stars.",
+  "2468cc743b": "A *week* is 7 days / in the same order. | Yesterday is [1 back]. / Tomorrow is [1 on].",
+  "fe4de64209": "The days go / *in order*. | Monday, [Tuesday], / Wednesday.",
+  "15183542b7": "*Tomorrow* is / 1 day on. | Today is Wednesday. / Tomorrow is [Thursday].",
+  "587bceca29": "*Yesterday* is / 1 day back. | Today is Monday. / Yesterday was [Sunday].",
+  "6e8f740902": "The *weekend* / has no school. | The weekend is / [Friday] and [Saturday].",
+  "a346ed3920": "The week / *starts again*. | After Saturday / comes [Sunday]. / Tiny is [false].",
+  "79c57a1e2b": "I count *each day* / once. | There are [7] days / in a week.",
+  "c2888e01b3": "The days go / *in order*. | After Sunday / comes [Monday].",
+  "be81459a02": "The days go / *in order*. | After Thursday / comes [Friday].",
+  "7524bae2c6": "*Tomorrow* is / 1 day on. | After Monday / comes [Tuesday].",
+  "166c008be3": "*Before* is / 1 day back. | Before Thursday / is [Wednesday].",
+  "c45d90fd8d": "*School days* are / Sunday to Thursday. | There are [5] school days.",
+  "1e86ccfb0c": "Tuesday comes / *before* Wednesday. | Tiny is [false].",
+  "c706f9ffe7": "The *weekend* / is Friday and Saturday. | School days: [Sunday], / [Tuesday], [Thursday].",
+  "7fe472a0c4": "*Today* is 1 day back / from tomorrow. | Tomorrow is Monday, / so today is [Sunday].",
+  "02f5456a34": "The *weekend* / has no school. | The weekend is / [Friday] and [Saturday].",
+  "f9ab2ae592": "The week / *starts again*. | After Saturday / comes [Sunday]."
+ }
+}

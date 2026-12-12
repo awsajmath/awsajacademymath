@@ -1,0 +1,30 @@
+{
+ "slug": "g5-introduction-to-long-division",
+ "scripts": {
+  "cf39403315": "*Divide undoes multiply*. / How many 8s make 72? | 8 × 9 = 72. / So 72 ÷ 8 = [9].",
+  "91b2a58669": "I share *each place* / into 4. / 8 hundreds ÷ 4 = 2. | 4 tens ÷ 4 = [1]. / 8 ones ÷ 4 = [2]. / 848 ÷ 4 = [212].",
+  "1cd5dfb9e6": "356,812 is between / 356,000 and 357,000. / *Halfway* is 356,500. | 356,812 is past halfway. / It rounds to [357,000].",
+  "4778ea993e": "*Area* is the squares inside. / 6 rows of 9. | 9 × 6 = [54]. / The area is [54] cm².",
+  "6bd609d5dd": "A *multiple* of 13 / is in the 13 times table. / I add 13 each time. | 39 + 13 = [52]. / Then [65], [78], / [91], [104].",
+  "f8aa60f6f0": "40 is 4 × 10. / I multiply by 4, / then by *10*. | 13 × 4 = [52]. / 52 × 10 = [520].",
+  "f7fe32338d": "I share each place. / I *exchange* 2 hundreds / for 20 tens. | 8 ÷ 3 = [2], 2 left. / 24 tens ÷ 3 = [8]. / 846 ÷ 3 = [282].",
+  "ceb09964ac": "58 tens ÷ 19 = 3 tens, / 1 ten left. / I *exchange* it for 10 ones. | 19 × 3 = [57]. / 19 ones ÷ 19 = [1]. / 589 ÷ 19 = [31].",
+  "0f9788f2b0": "I take away / *big multiples* of 13. | 598 − 520 = [78]. / 78 is [6] thirteens. / 40 + 6 = [46].",
+  "80751702be": "*Divide, multiply,* / *subtract, bring down*. | 58 ÷ 19 = 3, [1] left. / 19 ÷ 19 = [1]. / 589 ÷ 19 = [31].",
+  "9daaaad0bd": "*Divide, multiply,* / *subtract, bring down*. / 43 ÷ 32 = 1, 11 left. | 112 ÷ 32 = [3], 16 left. / 160 ÷ 32 = [5]. / 4,320 ÷ 32 = [135].",
+  "53f77339f3": "*Divide, multiply,* / *subtract, bring down*. | 74 − 65 = [9]. / 91 ÷ 13 = [7]. / 741 ÷ 13 = [57].",
+  "8f3c8f29aa": "*Divide, multiply,* / *subtract, bring down*. | 57 − 34 = [23]. / 238 ÷ 34 = [7]. / 578 ÷ 34 = [17].",
+  "b516c1768f": "I divide *each card*. / Then I compare. | a) and c) are [78]. / b) is [87]. / I circle [a] and [c].",
+  "959c6842fc": "29 is less than 68. / I use *292* tens. | 68 × 4 = 272, [20] left. / 68 × 3 = 204. / 2,924 ÷ 68 = [43].",
+  "3da8e15c44": "*Divide, multiply,* / *subtract, bring down*. | 27 ÷ 13 = 2, [1] left. / 13 ÷ 13 = [1]. / 273 ÷ 13 = [21].",
+  "ecc83fed83": "*Divide, multiply,* / *subtract, bring down*. | 44 ÷ 13 = 3, [5] left. / 52 ÷ 13 = [4]. / 442 ÷ 13 = [34].",
+  "58def4540c": "A *multiple* of 23 / is in the 23 times table. / I add 23 each time. | 69 + 23 = [92]. / Then [115], [138], / [161], [184].",
+  "d5b9a393f4": "*Divide, multiply,* / *subtract, bring down*. | 94 ÷ 23 = 4, [2] left. / 23 ÷ 23 = [1]. / 943 ÷ 23 = [41].",
+  "132d8f5b00": "*Divide undoes multiply*. / I check with 16 × 52. / 16 × 50 = 800. | 16 × 2 = 32. / 800 + 32 = [832]. / Tiny is [true].",
+  "5fa88548b9": "*Share equally*: I divide by 32. / 6 is too small: / I write 0. | 3,264 ÷ 32 = [102]. / Each pays QR [102].",
+  "7b5aac4741": "I divide stars and hearts. / The one that *runs out first* / gives the flags. | 589 ÷ 19 = [31]. / 899 ÷ 31 = [29]. / Amir makes [29] flags.",
+  "fdd250bc7a": "*Divide undoes multiply*. / 124 × what = 2,852? / Between 20 and 30. | 124 × 23 = 2,852. / The number is [23]. / I circle [b].",
+  "42708c4ce9": "*Divide, multiply,* / *subtract, bring down*. | 71 − 42 = [29]. / 294 ÷ 42 = [7]. / 714 ÷ 42 = [17].",
+  "7566ff4dd1": "6,480 is 360 more / than 6,120. / *1 more group* of 360. | 17 + 1 = [18]. / 6,480 ÷ [18] = 360."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "g4-multiply-and-divide-decimals-missing-values",
+ "lines": {
+  "6b73e0a7f4": "Prerequisite first: 6 × 10 = 60. Then take away 1 six for 6 × 9.",
+  "8ce5a4bc71": "Smaller: 0.3 × 10 = 3 and 4 × 10 = 40 first. Then 4.3 × 10.",
+  "aab89140f4": "Smaller: 56 + 75 first (2 exchanges). Then 456 + 375.",
+  "026fe68f5d": "Choice of 2: show only the acute angle and the right angle. Ask, which is less than a square corner?",
+  "42d4a0d845": "Pattern first: 3 × 10 = 30, 3 × 100 = 300. Ask, how many places did the 3 move?",
+  "e4eb02a7b7": "Pair it: 30 ÷ 10 = 3 on a chart. Ask, did the 3 move left or right?",
+  "a61465e72c": "Prerequisite first: 3 × 100 = 300, then 300 ÷ 100 = 3. Ask, what took us back?",
+  "3f63e41de4": "Smaller: 6 × 10 = 60 first, then 6 × 100 = 600. Ask, how many places, which way?",
+  "14092cdf4d": "Choice of 2: × 10 or × 100? Try each on 6.2.",
+  "e1ae5b4e1d": "Prerequisite first: 5 ÷ 10 = 0.5, so 0.5 × 10 = 5. Then find the start for ÷ 10 = 4.32.",
+  "dcc799d154": "Fewer: ask only, left or right? Then ask, so × or ÷?",
+  "e163a85c4c": "Fewer: do only the first line. Count the places the 4 moves.",
+  "d0c75fed07": "Smaller: ? ÷ 100 = 3 first: 3 × 100 = 300. Then ? ÷ 100 = 0.594.",
+  "2fdea4895b": "Point: touch the 8 in both rows. Ask, how many places, left or right?",
+  "2d32bd841d": "Choice of 2: × 10 or × 100? Try each on 5.6.",
+  "809c4393ac": "Choice of 2: show only a) 38 and b) 3.8. Try each × 100.",
+  "320462c22d": "Fewer: do only the first line, 3.4 × 100 = 340. Count the places.",
+  "5dd516ffb3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "34751b7cf9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "83278123de": "Choice of 2: ÷ 10 or ÷ 100? Try each on 72.",
+  "bccf92e666": "Fewer: do only the first line. Give the fact: ÷ 10 undoes × 10.",
+  "2a5be93810": "Give the first step: 37.2 × 100 = 3,720 is written. Student undoes × 1,000."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-a-triangle-missing-angles",
+ "scripts": {
+  "ebaeecb9ff": "8 groups of 6 / is *double* 4 groups of 6. | 4 × 6 = 24. / 24 + 24 = [48]. / 8 × 6 = [48].",
+  "f9d20218c1": "The *mean* shares / the total equally. | The total is [20]. / 20 ÷ 4 = [5]. / The mean is [5].",
+  "9990bce349": "*Volume* counts the cubes. / 1 layer: 5 × 2 = 10. | 10 × 3 = [30]. / The volume is [30] cubic cm.",
+  "7be4f8cda4": "Same denominator: / I take away the *numerators*. / The denominator stays. | 9 tenths − 3 tenths / = [6 tenths].",
+  "80e2152a3a": "Angles on a *straight line* / add to 180°. | d = 180° − 137° / = [43°].",
+  "8f6fb89379": "*Vertically opposite* / angles are equal. | a = [71°].",
+  "e33e9dd01a": "Angles in a triangle / *add to 180°*. / 50 + 70 = 120. | x = 180° − 120° / = [60°].",
+  "a6c7a2a19a": "Each *angle fact* / finds one angle. / That angle opens the next step. | b = [50°] because / angles on a straight line / add to 180°.",
+  "32a80a75fe": "I find b first: / *straight line*, 180°. / Then c: *triangle*, 180°. | b = 180 − 130 = [50°]. / c = 180 − 60 − 50 / = [70°].",
+  "a47f9e2fb6": "a is *vertically opposite* 50°. / Then b: *triangle*, 180°. | a = [50°]. / b = 180 − 90 − 50 / = [40°].",
+  "6c19dee7ba": "I find b first: / *straight line*, 180°. / Then c: *triangle*, 180°. | b = 180 − 140 = [40°]. / c = 180 − 90 − 40 / = [50°].",
+  "7078515aa8": "I start with the angle / I find in *one step*. / b is on a line with 125°. | I circle [a]: / angles on a straight line. / b = [55°].",
+  "da55500616": "I find b first: / *straight line*, 180°. / Then c: *triangle*, 180°. | b = 180 − 135 = [45°]. / c = 180 − 65 − 45 / = [70°].",
+  "0371fc4b1a": "a is *vertically opposite* 70°. / Then b: *triangle*, 180°. | a = [70°]. / b = 180 − 60 − 70 / = [50°].",
+  "a7ce2261bd": "The number is right. / The *reason* is wrong. / Only 60° is in the triangle. | b = 50° because / angles on a [straight line] / add to 180°. Tiny is [false].",
+  "2b01a9f770": "Angles on a *straight line* / add to 180°. | b = 180° − 120° / = [60°].",
+  "7937549898": "*Vertically opposite* / angles are equal. | a = [75°].",
+  "8fb3cfcec0": "I find b first: / *straight line*, 180°. / Then c: *triangle*, 180°. | b = 180 − 110 = [70°]. / c = 180 − 50 − 70 / = [60°].",
+  "56a2e38b7c": "I find b first: / *straight line*, 180°. / Then c: *triangle*, 180°. | b = 180 − 115 = [65°]. / c = 180 − 90 − 65 / = [25°].",
+  "9a8dd43688": "Angles on a *straight line* / add to 180°. | d = 180° − 137° / = [43°].",
+  "25b25359f5": "Angles in a triangle / *add to 180°*. / 40 + 85 = 125. | c = 180° − 125° / = [55°].",
+  "84ca1f3553": "a is *vertically opposite* 65°. / Then b: *triangle*, 180°. | a = [65°]. / b = 180 − 90 − 65 / = [25°].",
+  "2560418c46": "a faces 75° / across the *crossing*. | *Vertically opposite* / angles are equal. / I circle [b].",
+  "95b81b5239": "I find b first: / *straight line*, 180°. / Then c: *triangle*, 180°. | b = 180 − 135 = [45°]. / c = [70°], not 50°. / Tiny is [false].",
+  "eb751c9afb": "a is *vertically opposite* 40°. / Then b: *triangle*, 180°. | a = [40°]. / b = 180 − 90 − 40 / = [50°]."
+ }
+}

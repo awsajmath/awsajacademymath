@@ -1,0 +1,31 @@
+{
+ "slug": "g2-count-in-fractions-on-a-number-line",
+ "scripts": {
+  "5b6455b9d4": "*Multiply* is equal groups. / 7 groups of 5. | 5, 10, 15, 20, / 25, 30, [35]. / 5 × 7 = [35].",
+  "696cc9e9f1": "I take away 47 / in *parts*. | 92 − 40 = [52]. / 52 − 2 = [50]. / 50 − 5 = [45].",
+  "2a768e2d38": "I start with / the *greatest* coin. | 50, 75, [100]. / There are [100] dirhams.",
+  "96b593b03d": "*Half* means / 2 equal parts. | 10 is 5 and 5. / Half of 10 is [5].",
+  "ffb08f5161": "*Equal parts*. / 4 fourths make 1 whole. | [4] fourths / make 1 whole.",
+  "f4bad1cf62": "The bottom number is / all the *equal parts*. | [3] fourths / are shaded.",
+  "56707a3388": "Each step / *adds 2*. | 4, 6, [8].",
+  "2348b3cb30": "*Equal parts*. / 4 fourths make 1 whole. | [4] fourths / make 1 whole.",
+  "c33d963ff6": "Start at 0. / Count the *jumps*. | 1 fourth, 2 fourths, / 3 fourths, 4 fourths. / 4 fourths is [1 whole].",
+  "f6206658f3": "4 *equal parts*, / so it counts in fourths. | 0, [1 fourth], / [2 fourths], [3 fourths], / 4 fourths is 1.",
+  "2e5adcb68c": "5 *equal parts*, / so it counts in fifths. / I count the jumps from 0. | The arrow points / to [3 fifths].",
+  "6ca6ee9cd1": "*Halfway* is 4 eighths. / 3 eighths is less. | 3 eighths is / to the [left] / of halfway.",
+  "b1709f16d6": "Each jump / is *1 sixth*. | 2 sixths, [3 sixths], / [4 sixths], [5 sixths], / 6 sixths is 1.",
+  "1eb53eade8": "*Count back* / 1 seventh each jump. | 5 sevenths, [4 sevenths], / [3 sevenths], / [2 sevenths].",
+  "31edb8ab5e": "10 *equal parts*, / so it counts in tenths. / I count the jumps from 0. | The arrow points / to [7 tenths].",
+  "e0bdcedc3c": "4 *equal parts*. / Every jump / is the same size. | Each jump is 1 fourth. / It is [true].",
+  "f91ec7aa4e": "Each jump / is *1 fifth*. | 2 fifths, [3 fifths], / [4 fifths], / 5 fifths is 1.",
+  "3a36339bd4": "*Halfway* is 3 sixths. / 5 sixths is more. | 5 sixths is / to the [right] / of halfway.",
+  "53a7948e9c": "I count / the *equal parts*, / not the marks. | 10 parts, so tenths. / The arrow is at [9 tenths]. / [Tom] is right.",
+  "f053e8e7d7": "Each jump / is *1 fifth*. | 2 fifths, [3 fifths], / [4 fifths], / 5 fifths is 1.",
+  "7d96ed91ea": "4 *equal parts*, / so it counts in fourths. / I count the jumps from 0. | The arrow points / to [3 fourths].",
+  "e9cd2337ea": "*Count back* / 1 eighth each jump. | 6 eighths, [5 eighths], / [4 eighths], / [3 eighths].",
+  "0215a0cef3": "9 *equal parts*, / so it counts in ninths. / I count the jumps from 0. | The arrow points / to [5 ninths].",
+  "a6492396d8": "3 *equal parts* / need 2 lines inside. | I write [1 third] / and [2 thirds]. / 3 thirds is 1.",
+  "f92560057d": "Each jump / is *1 tenth*. | 5 tenths, [6 tenths], / [7 tenths].",
+  "6156de8715": "6 *equal parts*, / so it counts in sixths. / I count the jumps from 0. | The arrow points / to [4 sixths]."
+ }
+}

@@ -1203,7 +1203,7 @@
   function finish(type, P, level, tierIdx, code, core) {
     var a = answerFrom(core.ans, core.join);
     var p = {
-      type: type, grade: P.grade, gradeLabel: T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
+      type: type, grade: P.grade, gradeLabel: (core.meta && core.meta.gradeLabel) || T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
       title: T[type].label, prompt: core.prompt, story: core.story || '', frame: core.frame || '', picture: core.picture || '', focus: core.focus || '',
       answer: a.answer, answerParts: a.answerParts, answerDigits: a.answerDigits, boxes: a.boxes,
       boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,

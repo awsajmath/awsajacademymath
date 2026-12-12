@@ -1,0 +1,30 @@
+{
+ "slug": "g5-use-ratio-language",
+ "scripts": {
+  "26ab818c0e": "*Divide undoes multiply*. / 8 × 9 = 72. | 72 ÷ 8 = [9].",
+  "33c98718cf": "The 3 corners of a triangle / make a *straight line*. | The angles add up / to [180] degrees.",
+  "87dcfe7308": "6,750 is between 6,000 and 7,000. / I look at the *hundreds*: 7. | 7 rounds up. / 6,750 rounds to [7,000].",
+  "9495d7ab9f": "0.8 = 0.80. / I compare the *tenths* first. | 80 hundredths is greater / than 75 hundredths. / The greater is [0.8].",
+  "6c4647ec7a": "*Times as many* / means I multiply. / 4 × 3 = 12. | 12 is [3] times / as many as 4.",
+  "ac6bf30075": "I count *each ring once*. | There are [4] groups / of 3.",
+  "d945547b56": "A *common factor* / divides both numbers. | 10: 1, 2, 5, 10. / 15: 1, 3, 5, 15. / A common factor is [5].",
+  "943cba8efa": "A *ratio* compares by multiplying. / 4 blue, 8 orange / is 1 blue, 2 orange. | For every [1] blue, / there are [2] orange.",
+  "e8dd420ae2": "A *ratio* can be said 2 ways. / For every 4 apples, / there are 2 pears. | For every [2] pears, / there are [4] apples.",
+  "ffcb3ed3a9": "I ring *equal groups*. / Each group is the same. | For every [1] blue, / there are [2] orange.",
+  "dfb0c873b7": "6 is a *common factor*. / 12 ÷ 6 = 2. / 6 ÷ 6 = 1. | For every [2] squares, / there is [1] circle.",
+  "c85f15206c": "I look in *1 ring*. | For every [2] red, / there are [3] blue.",
+  "e7449a570e": "For every 1 horse, / there are 4 birds. / I *multiply* by 4. | 2 × 4 = [8]. / 3 × 4 = [12].",
+  "d3c7d86968": "A ratio is *multiplying*, / not 1 more. | 3 red, 6 blue. / For every [1] red, / there are [2] blue.",
+  "eb47ad8d7c": "I divide *both* by the same number. / The ratio stays the same. | For every 1 triangle, / there are [4] circles. / I circle [a].",
+  "2fa5bcaf71": "I look in *1 ring*. | For every [1] red, / there are [3] yellow.",
+  "22b9f8a3a4": "A *ratio* can be said 2 ways. / For every 5 blue, / there are 2 green. | For every [2] green, / there are [5] blue.",
+  "2bc5045378": "5 is a *common factor*. / 10 ÷ 5 = 2. / 5 ÷ 5 = 1. | For every [2] purple, / there is [1] green.",
+  "eb6ae943ab": "Each group is 1 red / and *3 green*. | 12 ÷ 3 = [4] groups. / There are [4] red cubes.",
+  "1dcc3ef1bd": "3 is a *common factor*. / 6 ÷ 3 = 2. / 3 ÷ 3 = 1. | For every [2] red, / there is [1] yellow.",
+  "6c016b75f8": "Each group is 1 red / and *3 green*. | 12 ÷ 3 = [4] groups. / There are [4] red cubes.",
+  "2b73d934bd": "I ring *equal groups*: / 1 star and 2 circles. | For every [1] star, / there are [2] circles.",
+  "95f97e5589": "For every 1 red, / there are 3 green. / I *multiply* by 3. | 2 × 3 = [6]. / 3 × 3 = [9]. / 4 × 3 = [12].",
+  "b453b28aed": "6 is a *common factor*. / I divide both by 6. | 12 ÷ 6 = [2] purple. / 6 ÷ 6 = [1] green. / Tiny is [True].",
+  "62c8535bd0": "6 is the greatest *common factor*. / 18 ÷ 6 = 3. / 12 ÷ 6 = 2. | For every [3] boys, / there are [2] girls."
+ }
+}

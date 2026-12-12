@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-length",
+ "scripts": {
+  "0a3c905bce": "6 is 5 / and *1 more*. | 1, 2, 3, 4, 5, 6. / [6] dots.",
+  "f678abc25e": "*Full*: water / at the top. | The [middle] cup / is full.",
+  "c88a5abc5e": "One number / for *each* apple. | 1, 2, 3, 4, 5, 6, 7. / [7] apples.",
+  "eae66880bb": "*In* means inside. | The cat is in the box / in the [2nd] picture.",
+  "c6cae3aeed": "*Long* goes / a long way. | The [blue] ribbon / is long.",
+  "f36891c2d8": "Length goes / from *end* to end. | I circle / [both ends].",
+  "b1acee93dc": "I *line up* / the ends. | The ends [match].",
+  "db3ae0f9b8": "Ends lined up. / Goes further / is *longer*. | The [blue] ribbon / is longer.",
+  "c9252cb99f": "I *line up* / the ends first. | The [blue] pencil / is longer.",
+  "dbeff3c9b9": "*Shorter* does not / go as far. | Pink is [shorter]. / Green is [longer].",
+  "810d1aafd4": "I line up the ends. / Further is *longer*. | The [red] pencil / is longer.",
+  "e41dbd2007": "Both ends *match*. | They are / [the same length].",
+  "8faa069856": "I compare / *two* at a time. | Longest: [pink]. / Then [green]. / Shortest: [blue].",
+  "624a5a7b66": "*Longer* goes further. | The [pink] worm / is longer.",
+  "6f1fba0a9e": "Same length: / *both ends* match. | The [red] / and the [green] ribbon.",
+  "d556dbec2d": "I *line up* the ends. | The [ribbon] / is longer / than the pencil.",
+  "1f16e72133": "*Shorter* stops first. | The [purple] pencil / is shorter.",
+  "726b75b49e": "Start at the line. / Go *further*. | My worm / is [longer]."
+ }
+}

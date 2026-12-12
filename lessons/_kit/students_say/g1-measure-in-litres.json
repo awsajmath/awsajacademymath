@@ -1,0 +1,30 @@
+{
+ "slug": "g1-measure-in-litres",
+ "scripts": {
+  "5927bc89e2": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "2726758bb7": "Add *tens* like ones. / 3 + 5 = 8. | 3 tens + 5 tens / = [8] tens. / The total is [80] g.",
+  "70b768bd20": "I count in *5s*. / Each count is 5 more. | 5, 10, 15, / [20]. / I circle [b].",
+  "2f7a75b71a": "16 is 1 ten, 6 ones. / The *ten stays*. | 6 − 5 = [1]. / So 16 − 5 = [11].",
+  "8c8c3cc48f": "The lines / go up in *10s*. | 10, 20, 30, 40. / The volume is [40] mL.",
+  "d8fe8ad0eb": "I count in *2s*. / Each jump is 2. | 2, 4, 6, / [8]. / I circle [b].",
+  "87d936cd94": "*Full* means / no more can go in. | [A] is full.",
+  "63fbdcd983": "*Capacity* is the most / it can hold. / *Volume* is the water now. | Each line is 2 L. / 2, 4, [6]. / The volume is [6] L.",
+  "b84850ce17": "Each line / is *1 liter*. | 1, 2. / The volume is [2] L.",
+  "e8724aeeb4": "2, 4, 6, 8, 10. / Each line / is worth *2 L*. | 2, 4, 6, 8. / The volume is [8] L.",
+  "a91335fa98": "*Halfway* between / 2 and 4 / is 3. | The volume is [3] L.",
+  "b7cb9ddf42": "5, 10, 15, 20. / Each line / is worth *5 L*. | 5, 10, 15. / The volume is [15] L.",
+  "fb1a313e8d": "Each bottle / is *2 L*. / I count in 2s. | 2, 4, 6, 8. / 4 bottles is [8] L.",
+  "9f13dd27ba": "*Liters* are for / big amounts. | A can is [small]. / I use milliliters. / It is [False].",
+  "cdbe1f7db3": "Half full is 3 L. / *Full* is 2 halves. | 3 + 3 = [6]. / The capacity is [6] L.",
+  "e4d4ab81c8": "Each line / is *1 liter*. | 1, 2, 3, 4. / The volume is [4] L.",
+  "38f862b2d5": "2, 4, 6 are numbered. / Each line / is worth *1 L*. | 6, then [7]. / The volume is [7] L.",
+  "52c08d6b88": "0 to 10 / is 5 lines, / so each line is *2 L*. | 10, 12, [14]. / The volume is [14] L.",
+  "5e4a4bc6cf": "Each line / is worth *2 L*. | 2, 4, 6. / 6 L is / the [3rd] line.",
+  "c175736316": "Each line / is worth *2 L*. | 2, 4. / The volume is [4] L.",
+  "ef065aee70": "*Liters* are for / big amounts. | A bath is big. / I use [liters].",
+  "e534952faf": "1 *liter* / is a big bottle. | A [big bottle] / holds about 1 liter. / I circle [b].",
+  "5a0f4d25c6": "*Halfway* between / 30 and 40 / is 35. | The volume is [35] L.",
+  "5601219573": "Each bottle / is *10 L*. / I count in 10s. | 10, 20, 30. / 3 bottles is [30] L.",
+  "5600455052": "10 L in 5 lines, / so each line / is *2 L*. | 2, 4, 6. / The volume is [6] L. / It is [False]."
+ }
+}

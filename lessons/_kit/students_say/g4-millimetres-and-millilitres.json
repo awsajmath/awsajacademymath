@@ -1,0 +1,30 @@
+{
+ "slug": "g4-millimetres-and-millilitres",
+ "scripts": {
+  "2153e9e610": "6 × 8 is / 6 *groups of 8*. / 5 groups is 40. | 40 + 8 = 48. / 6 × 8 = [48].",
+  "e55263df4f": "2 tenths is 20 hundredths. / 5 more *hundredths*. | 0.25 is / [25] hundredths.",
+  "f68cccee56": "4 tenths and 40 hundredths / are the *same amount*. | 0.4 [=] 0.40.",
+  "7792bbd833": "Too few ones, / I *exchange* 1 ten. / Too few tens, I exchange. | 15 − 8 = 7. / 12 − 4 = 8. / 635 − 248 = [387].",
+  "4feee1c585": "3 × 1,000 is / 3 *thousands*. | 3 × 1,000 = [3,000].",
+  "dc07ee02f1": "9,000 has / 9 *thousands*. | 9,000 ÷ 1,000 = [9].",
+  "59ea6a4fd9": "1 cm has / 10 *small parts*. | 1 cm = [10] mm.",
+  "8cfb65dbda": "*Milli* means a thousandth. / 1,000 mL make 1 L. | Big to small, / I [multiply] by 1,000. / Small to big, I [divide].",
+  "7aad62b16c": "Each L is / *1,000 mL*. | 3 × 1,000 = 3,000. / 3 L = [3,000] mL.",
+  "6bbf5effde": "Small unit to big unit, / I *divide* by 1,000. | 5,000 ÷ 1,000 = 5. / 5,000 mm = [5] m.",
+  "d92ebc1893": "2 L is 2,000 mL. / Then I *add* 400 mL. | 2,000 + 400 = 2,400. / 2 L 400 mL = [2,400] mL.",
+  "a75a3597f3": "m to mm, / I *multiply* by 1,000. / mm to m, I divide. | [2,000] mm, / [6,000] mm, / and [9] m.",
+  "2265b30ce1": "L to mL, I *multiply*. / mL to L, I *divide*. | 4 L = [4,000] mL. / 7,000 mL = [7] L.",
+  "c7d254c1bc": "1.5 L is / 1 L and a half. / I change to *mL* first. | 1.5 L = [1,500] mL. / 1,500 is greater than 1,400. / [1.5 L] is greater.",
+  "bab051889b": "*Milli* means a thousandth. / 1 m = 1,000 mm. | 1 m = 100 mm / is [false].",
+  "5cbbd0b289": "Each L is / *1,000 mL*. | 8 × 1,000 = 8,000. / 8 L = [8,000] mL.",
+  "a054b2caa7": "Small unit to big unit, / I *divide* by 1,000. | 3,000 ÷ 1,000 = 3. / 3,000 mm = [3] m.",
+  "408e59f6df": "I *convert* each one. / 1 L is 1,000 mL. | 5 L is 5,000 mL, / so 500 mL is [false]. / Then [true] and [true].",
+  "7df571af7e": "2 L is 2,000 mL. / I *subtract* what is poured. | 3 × 300 = [900] mL. / 2,000 − 900 = [1,100]. / [1,100] mL is left.",
+  "f064cb7375": "Each L is / *1,000 mL*. | 15 × 1,000 = 15,000. / 15 L = [15,000] mL.",
+  "db3c18c65e": "Small unit to big unit, / I *divide* by 1,000. | 47,500 ÷ 1,000 = 47.5. / 47,500 mm = [47.5] m.",
+  "eed4d989bb": "Big unit to small unit, / I *multiply* by 1,000. | 12 × 1,000 = 12,000. / 12 m = [12,000] mm.",
+  "cf4ac5260d": "1 L is a big bottle. / A cup is about / *1 fourth* of 1 L. | A cup holds about / [250 mL]. I circle [b].",
+  "a82c1dd705": "2.5 L is 2 L / and *half* a liter. / Half a liter is 500 mL. | 2,000 + 500 = 2,500. / 2.5 L = [2,500] mL.",
+  "6e7ca55752": "4,500 mm is 4 m / and *half* a meter. | 4,500 ÷ 1,000 = [4.5]. / 4,500 mm = [4.5] m, / not 45 m."
+ }
+}

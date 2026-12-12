@@ -1,0 +1,28 @@
+{
+ "slug": "k-count-in-5s",
+ "scripts": {
+  "e76f6f7865": "In *2s*, / each number is 2 more. | 2, 4, 6, [8].",
+  "12a2564a63": "A triangle has / *3 sides*. | The triangle is / [in the middle].",
+  "7728f599f8": "17 comes *after* 13. / After is greater. | [17] is greater / than 13.",
+  "b08c903910": "In *10s*, / each number is 10 more. | 10, 20, 30, [40].",
+  "afba5476c3": "1 *hand* / has 5 fingers. | There are [5] fingers.",
+  "62b0f73b95": "In *10s*, / each jump is 10 more. | 10, 20, [30].",
+  "1a3918dff5": "A full ten frame / is *10*. / 5 on top, 5 below. | 5 and 5 / is [10].",
+  "25042e4349": "Each hand is / *1 group of 5*. / Each group adds 5 more. | Count in 5s means / [5], [10], [15], [20].",
+  "a9243cdcd6": "Each hand is / *1 group of 5*. | 5, [10], [15].",
+  "7515b5708b": "Each row / is *5*. | 5, 10, [15].",
+  "fa2069b89c": "In *5s*, / each number is 5 more. | 5, 10, [15], / 20, [25].",
+  "7523518302": "Back in 5s: / *5 less* / each time. | 30, 25, [20], / 15, [10].",
+  "f8087b6227": "The 5s / *end in 5 or 0*. / 21 is not a 5s number. | After 15 comes [20]. / Tiny is [false].",
+  "f5293565bc": "Each hand is / *1 group of 5*. | 5, [10], [15], [20].",
+  "3a57aab082": "In *5s*, / each number is 5 more. | 5, 10, 15, / [20], [25].",
+  "88271b8e9d": "Each row / is *5*. | 5, 10, 15, 20, [25].",
+  "3c372f1366": "In *5s*, / each number is 5 more. | 10, 15, [20], / 25, [30].",
+  "fcd740be31": "Each ring / is *1 group of 5*. | 5, 10, [15].",
+  "9b234034df": "Back in 5s: / *5 less* / each time. | 50, 45, / [40], [35], 30.",
+  "4b1412fd3b": "The 5s / *end in 5 or 0*. / 30 ends in 0. | [30] is in the 5s. / I circle [b].",
+  "b1cfa7d0fe": "I color / *every 5th* number. | [5], [10], [15], / [20], [25], [30].",
+  "e11459cdc3": "Each hand is / *1 group of 5*. | 5, 10, 15, 20, [25].",
+  "be5ed4d7ff": "Each ring / is *1 group of 5*. | 5, 10, 15, [20]."
+ }
+}

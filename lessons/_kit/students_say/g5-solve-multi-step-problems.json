@@ -1,0 +1,29 @@
+{
+ "slug": "g5-solve-multi-step-problems",
+ "scripts": {
+  "9b22666dc4": "7 groups of 8 / is *5 groups* and 2 more groups. | 40 + 16 = [56]. / 8 × 7 = [56].",
+  "529eb68f85": "A *prime number* / has exactly 2 factors: / 1 and itself. | 21 = 3 × 7. / 27 = 3 × 9. / [23] is prime.",
+  "ec6035ddd5": "1 tenth is / *10 hundredths*. | 0.3 is 3 tenths. / 0.3 = [30] hundredths.",
+  "5c2b1657ce": "The 2 parts make / the *right angle*: 90°. | 90 − 34 = [56]°.",
+  "0fbe9fd027": "I split 55 / into *50 and 5*. | 300 + 30 / = [330].",
+  "3fc0c7d3ca": "*Each box* holds 6. / 4 groups of 6 / is multiply. | I choose [×]. / 4 × 6 = [24].",
+  "8c0a040f1d": "1 m is *100 cm*. | 4 × 100 = [400]. / 4 m = [400] cm.",
+  "69c9e972dc": "I do *one step* at a time. / I use each answer / in the next step. | 6 × 15 = [90]. / 90 − 24 = [66] cups.",
+  "4c0c181b17": "I do *one step* at a time. / Then I add / for altogether. | 300 ÷ 25 = [12]. / 600 ÷ 24 = [25]. / 12 + 25 = [37] boxes.",
+  "877102929f": "I do *one step* at a time. / Spare means subtract. | 330 + 136 = [466] seats. / 466 − 431 = [35]. / [35] spare seats.",
+  "4593650cc0": "I find the *hidden fact*. / I make the units match. | 40 ÷ 5 = [8] cm. / 4 m = [400] cm. / 400 ÷ 8 = [50] tiles.",
+  "c90e7fc62d": "I read the *unit*. / 9 bags, not 9 candies. | 16 − 9 = [7] bags. / 7 × 12 = [84] candies.",
+  "3902521d9c": "I do *one step* at a time. / Left means subtract. | 5 × 8 = [40]. / 40 − 26 = [14] pencils.",
+  "84934f682b": "I do *one step* at a time. / Empty means subtract. | 9 × 12 = [108]. / 108 − 85 = [23] seats.",
+  "626661fb89": "I count *all the people*. / Noor and 8 friends / is 9. | 3 × 123 = [369]. / 369 ÷ 9 = [41] marbles.",
+  "47478e142a": "I find each book, / then *compare*. / How many more means subtract. | 5 × 12 × 6 = [360]. / 9 × 16 × 8 = [1,152]. / 1,152 − 360 = [792] more.",
+  "a96b5530c0": "I read the *unit*. / 9 candies, not 9 bags. | 12 × 16 = [192]. / 192 − 9 = [183] candies.",
+  "221a964d35": "Only *full boxes* count. / The remainder is not a box. | 561 − 45 = [516]. / 516 ÷ 24 = 21 r 12. / [21] full boxes.",
+  "87c73d96d0": "I find each price, / then add for the *total*. | 6 × 2 = [12]. / 5 × 1 = [5]. / 12 + 5 = QR [17].",
+  "2b85d05ee2": "4 × 15 minutes / is *1 hour*. | 13 × 4 = [52] miles. / 52 × 3 = [156] miles.",
+  "bffecffcfa": "I find the *total*, / then compare. | 21 + 6 = QR [27]. / QR 27 is greater than QR 20. / I circle [No].",
+  "443594905f": "I add the savings / for *1 week* first. | 3 + 4 = QR [7]. / 7 × 13 = QR [91].",
+  "9c081764df": "I add the savings / for *1 week* first. / Then I divide. | 3 + 4 = QR [7]. / 343 ÷ 7 = [49] weeks.",
+  "5e90737538": "Every child needs a bottle, / so the remainder / needs *1 more pack*. | 6s: 45 packs, QR [180]. / 9s: 30 packs, QR [150]. / Packs of [9] are QR [30] cheaper."
+ }
+}

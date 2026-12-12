@@ -1,0 +1,30 @@
+{
+ "slug": "g1-the-10-times-table",
+ "scripts": {
+  "8a92a44a1b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "e9baadc84f": "*Double* 7 / is 7 + 7. | 7 + 7 = [14].",
+  "3cc50b8291": "I *count in 5s*. / 5 more each time. | 10, 15, / [20].",
+  "8fde4a5028": "I count / *each side* once. | 1, 2, 3, 4, 5, 6. / The shape has [6] sides.",
+  "2f2458dd58": "I *count in 10s*. / 10 more each time. | 10, 20, 30, / [40].",
+  "b44c310300": "A rod is *1 ten*. / 3 rods are 3 tens. | 10, 20, 30. / 3 tens is [30].",
+  "069268159e": "*Equal groups*: / 5 in each jar. | 5, 10. / 2 × 5 = [10].",
+  "97f0122dd4": "*Multiply* is equal groups. / I count in 10s. | 10, 20, 30. / 3 groups of 10. / 3 × 10 = [30].",
+  "e2bda81125": "*Multiply* is equal groups. / I count in 10s. / 10 in each jar. | 10, 20, 30, 40, 50, 60. / 6 × 10 = [60]. / There are [60] cookies.",
+  "2f55d63ec1": "Each part is *10*. / 4 parts make the whole. | 10, 20, 30, 40. / 4 × 10 = [40].",
+  "21276c5630": "Each jump is *10*. / I count in 10s. | [30], [40], [50], [60]. / 7 jumps of 10. / 7 × 10 = [70].",
+  "8d0359e734": "A rod is *1 ten*. / 5 rods are 5 tens. | 10, 20, 30, 40, 50. / 5 × 10 = [50].",
+  "3428b1b5f6": "Each part is *10*. / 7 parts make the whole. | 10, 20, 30, 40, 50, 60, 70. / The whole is [70].",
+  "eec9e3b583": "80 is *8 tens*. / I count in 10s / on my fingers. | 10, 20, 30, 40, / 50, 60, 70, 80. / [8] × 10 = 80.",
+  "b527365c28": "*10 times* as old / is 7 groups of 10. | 7 × 10 = [70]. / Gran is [70] years old.",
+  "1c065caa88": "*Multiply* is equal groups. / I count in 10s. / 10 in each jar. | 10, 20, 30. / 3 × 10 = [30].",
+  "1838b1dad0": "2 groups of 10 / is *2 tens*. | 10, 20. / 2 × 10 = [20].",
+  "0839bcbef1": "Each part is *10*. / 5 parts make the whole. | 10, 20, 30, 40, 50. / 5 × 10 = [50].",
+  "9df89a1c44": "Each jump is *10*. / I count in 10s. | 0, 10, [20], 30, / [40], [50], 60.",
+  "dfaf4e5d87": "9 groups of 10 / is *9 tens*. | 9 × 10 = [90]. / Not 19, not 910.",
+  "05e204ca0b": "*0 groups* of 10 / is 0. | 10 × 0 = [0]. / 10 × 0 = 10 is [false].",
+  "362299bc95": "10 times-table numbers / *end in 0*. | I circle [40], [70] / and [100].",
+  "0287ce1946": "*Multiply* is equal groups. / I count in 10s. / 10 in each jar. | 10, 20, 30, 40. / 4 × 10 = [40].",
+  "62517bf917": "*10 times* as old / is 6 groups of 10. | 6 × 10 = [60]. / Gran is [60] years old.",
+  "04a4cca7f9": "*Altogether* means add. / First I multiply, / then I add. | 3 × 10 = [30]. / 2 × 10 = [20]. / 30 + 20 = [50] pens."
+ }
+}

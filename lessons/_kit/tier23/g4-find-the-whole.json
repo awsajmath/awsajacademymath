@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-the-whole",
+ "lines": {
+  "edee670f4c": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "10c3170d8d": "Smaller: 3:15 to 3:30 first (15 minutes). Then on to 3:45.",
+  "4779c4e669": "Partly done: the ones are done (7 + 6 = 13, exchange 1 ten). Student does the tens and hundreds.",
+  "5c667a4925": "Choice of 2: show only 8 and 5. Count in 8s: 8, 16, 24. Ask, do we land on 24?",
+  "0f6b533cbe": "Pattern first: count in 5s: 5, 10, 15, 20, 25, 30. Count the 6 jumps.",
+  "5b4a052134": "Prerequisite first: double 10 is 20, so half of 20 is 10. Then say 20 ÷ 2.",
+  "97e85cebac": "Smaller: 1 fourth of 8 first (8 ÷ 4 = 2). Then 1 fourth of 20.",
+  "bc22e51e75": "Pattern first: count in 4s to 20 and count the jumps (5). Then 1 fourth of 20.",
+  "b6444c7fa1": "Smaller: 1 half is 5 first (2 parts: 5 + 5 = 10). Then 1 fourth is 5.",
+  "71e84b83ab": "Smaller: 1 half is 5 first (5 + 5 = 10). Then 1 fourth is 5.",
+  "32c96454d9": "Give the first step: 1 part = 6 ÷ 2 = 3 is written. Student does 3 × 5.",
+  "99419e2e33": "Smaller: 1 half is 8 first (8 + 8 = 16). Then 1 third is 8.",
+  "ab3c89debb": "Give the first step: 1 part = 30 ÷ 3 = 10 is written. Student does 10 × 4.",
+  "ba583b67c6": "Smaller: 2 fourths is 4 first (1 part 2, whole 8). Ask, did we divide by 2 or 4? Then Ali's.",
+  "1ea3856e31": "Smaller: 2 thirds is 30 m first (1 part 15, whole 45). Then 3,000 m.",
+  "4388915d58": "Pattern first: count in 5s for 6 parts: 5, 10, 15, 20, 25, 30.",
+  "75283d2e93": "Give the first step: 1 part = 30 ÷ 2 = 15 is written. Student does 15 × 3.",
+  "03d9ca448c": "Smaller: 1 fourth is 7 first (7 × 4 = 28). Then double it for 8 parts.",
+  "5e45efb828": "Choice of 2: show only a) 9 and b) 54. Give 45 ÷ 5 = 9 first.",
+  "456517e69d": "Fewer: do the first sentence only (1 fifth is 4: 4 × 5 = 20). Then the second.",
+  "059a255d5b": "Give the first step: 1 fourth is left, and it is 100 ml, is written. Student finds 4 fourths.",
+  "3f559d786c": "Fewer: do A only first (30 ÷ 3 = 10, 10 × 4 = 40). Then B.",
+  "1e073c2627": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6e235e0404": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8242fde018": "Give the first step: 1 fifth = 600 ÷ 2 = 300 is written. Student finds the whole, then what is left."
+ }
+}

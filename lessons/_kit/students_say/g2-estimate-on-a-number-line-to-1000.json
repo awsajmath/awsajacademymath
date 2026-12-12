@@ -1,0 +1,32 @@
+{
+ "slug": "g2-estimate-on-a-number-line-to-1000",
+ "scripts": {
+  "4283c2eef3": "I stop at *10* first. / 6 is 5 and 1. | 15 − 5 = 10. / 10 − 1 = [9]. / So 15 − 6 = [9].",
+  "c0f0fbc12f": "More coins / is not always more money. / I count the *value*. | 25 + 25 = [50]. / 10, 20, 30, 40: [40]. / The [25 dh coins] are more.",
+  "7bc88119f8": "3 rows of 4 / is *3 × 4*. | 4, 8, 12. / 3 × 4 = [12].",
+  "9eb56520dc": "I *count in 50s*. / 2 jumps of 50 make 100. | 150, 200, 250, [300].",
+  "6b40fda163": "*Half* is 2 equal parts. / 5 and 5 make 10. | Half of 10 = [5].",
+  "354a7f35c9": "*Half* is 2 equal parts. / 50 and 50 make 100. | 100 ÷ 2 = [50].",
+  "e3e007c43a": "*Half* is 2 equal parts. / 500 and 500 make 1,000. | 1,000 ÷ 2 = [500].",
+  "2de8c2b0fa": "I find *halfway* first. / Then which end / is it closer to? | 600 is more than halfway, / so it is closer / to [1,000].",
+  "71d048641e": "Each step is 100. / *Halfway* between hundreds / ends in 50. | [450] is halfway / between 400 and 500. / [850] is halfway between 800 and 900.",
+  "dafb9fd889": "I find *halfway* first. / Halfway is 25. | 30 is more than halfway, / so it is closer / to [50].",
+  "9377fb19b9": "Each step is 100. / *Halfway* between 600 and 700 / ends in 50. | The arrow points / to [650].",
+  "ff1b1542ae": "Each step is 10. / *Halfway* between tens / ends in 5. | 100, 110, [120]. / Halfway between 180 and 190 / is [185].",
+  "466d30a742": "I use the *marks* / 225, 250, 275. | 220 is just before [225]. / 251 is just after [250]. / 289 is closer to [300].",
+  "61855ffac1": "Each step is 100. / Each arrow is *halfway* / between two hundreds. | About [50], / about [350], / about [750].",
+  "de0305ab29": "*Halfway* is 500. / Less is left, / more is right. | 300 is to the [left]. / 800 is to the [right].",
+  "41f475f9c7": "*Halfway* is the same distance / from both ends. | 800 − 600 = 200. / Half of 200 is 100. / Halfway is [700].",
+  "00c054b353": "*Halfway* is half the gap / added to the start. | 400 − 200 = 200. / 200 + 100 = [300]. / Halfway is [300].",
+  "02643c778d": "*Halfway* is half the gap / added to the start. | Half of 100 is 50. / 100 + 50 = [150]. / Halfway is [150].",
+  "1961239597": "I find *halfway* first. / Halfway is 950. | 934 is less than 950, / so it is closer / to [900].",
+  "0c0ae20fa6": "I find *halfway* first. / Halfway is 350. | The arrow is before 350, / so it is closer / to [300].",
+  "7dc0c9fe66": "*Halfway* is 500. / Less is left, / more is right. | 99 is to the [left]. / 501 is to the [right].",
+  "f97f35a822": "Each step is 10. / *Halfway* between tens / ends in 5. | About [315], / about [355], / about [385].",
+  "c5c9f9080c": "4 *equal parts* of 1,000. / 1,000 ÷ 4 = 250. | Each mark is [250]. / The marks are [250], [500], [750].",
+  "856832eb64": "I use *halfway*: 550. / How close to an end? | 506 is very close to [500]. / 545 is just before [550]. / 599 is next to [600].",
+  "cbdd2fbcc5": "*Halfway* is 150. / 109 is 100 and 9 more. | 109 is less than halfway. / It goes just after [100]. / Tiny is [not right].",
+  "4c6edea93b": "The same number / on a *different line*. | Huda's number is about [400]. / On 0 to 500, / 400 is close to [500].",
+  "2d362f1752": "*Halfway* is 500. / 250 is half of 500. | 250 is [less] than halfway. / It is halfway / between [0] and [500]."
+ }
+}

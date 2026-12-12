@@ -1,0 +1,29 @@
+{
+ "slug": "k-add-or-subtract-1-or-2",
+ "scripts": {
+  "9113e2a079": "A full row is 5. / I *count on* from 5. | 5, 6, 7, 8, 9. / There are [9].",
+  "4dba605d35": "After 39 / comes *a new ten*. | 37, 38, 39, [40].",
+  "cdedc6a72a": "The *biggest* number / comes last / when we count. | 9 is after 6 and 3. / [9] is the biggest.",
+  "6d7c201ae2": "2 parts / *make the whole*. | 4 and [2] / make 6.",
+  "7ee88dcb9b": "*1 more* is / the next number. | 1 more than 6 / is [7].",
+  "0894cdae4c": "*Counting back* / goes down 1 each time. | 8, 7, 6, [5].",
+  "f96eea1796": "*Fewer* means / not as many. | The [bottom] row / has fewer.",
+  "65d7ffb972": "*Add* is / a jump forward. / *Subtract* is a jump back. | 4 + 2 = [6]. / 6 − 2 = [4].",
+  "7d749be59e": "*1 more* / means add 1. | 4 + 1 = [5]. / Kim has [5] apples.",
+  "7018a2113c": "Add 2 is / *2 jumps forward*. | 5, 6. / 4 + 2 = [6].",
+  "ac148800a0": "Subtract 2 is / *2 jumps back*. | 5, 4. / 6 − 2 = [4].",
+  "c7ca8a2a69": "*Fewer* means / subtract. | 7 − 2 = [5]. / Mo has [5] candies.",
+  "aea06375df": "Different jumps can / land on the *same number*. | 9 − 1 = [8]. / 6 + 2 = [8].",
+  "9cae6f567f": "The start / is *not a jump*. | 4, 3. / 5 − 2 = [3], not 4. / It is [false].",
+  "2a3010dda6": "*1 more* is / 1 jump forward. | 3 + 1 = [4].",
+  "b5b12ebef4": "*1 fewer* is / 1 jump back. | 7 − 1 = [6].",
+  "f13313e589": "*2 more* / means add 2. | 6, 7. / 5 + 2 = [7].",
+  "fd0952b1c6": "Each jump / back is *1 less*. | 7, 6. / 8 − 2 = [6].",
+  "cf871aba17": "*+* jumps forward. / *−* jumps back. | The answers are [3], [2], / [0] and [5].",
+  "33819053e4": "*2 jumps forward* / is add 2. | 3, 4. / 2 + 2 = [4].",
+  "f2b5d5e585": "*+* jumps forward. / *−* jumps back. | The answers are [3], [4], / [2] and [1].",
+  "05684ef8b0": "1 less got to 6, / so I *jump forward* 1. | Tiny's number / is [7]. / 7 − 1 = 6.",
+  "6d343fce6a": "*Fewer* means / subtract. | 9 − 2 = [7]. / Ben has [7] candies.",
+  "d78fd9d7fd": "1 and then 1 more / is the same as *2 fewer*. | 8 − 1 = [7]. / 7 − 1 = [6]. / Ned has [6] left."
+ }
+}

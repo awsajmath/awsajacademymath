@@ -1,0 +1,29 @@
+{
+ "slug": "k-addition-add-more",
+ "scripts": {
+  "f118c86b1b": "The last number / tells *how many*. | 5 and 3 more. / There are [8].",
+  "aa52cc0ea8": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [the 3rd shape].",
+  "c207e795d6": "The number / that comes later / is *greater*. | [7] is greater / than 4.",
+  "7760595762": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, 21, up to 27. / There are [27].",
+  "328a760119": "6 is counted. / I *count on* from 6. | 6, 7, [8].",
+  "9b973f227d": "I put the groups / *together*. | 4 and 3 / is [7].",
+  "ee1d78f898": "*1 more* is / the next number. | 1 more than 5 / is [6].",
+  "d88073d136": "*Add* makes it more. / The first group stays. | First 3, then 2 more. / Now there are [5].",
+  "da49baaa44": "The 3 birds stay. / I *count on* 2. | 4, 5. / 3 + 2 = [5].",
+  "2e9e4fb728": "I start on 4. / Each jump is *1 more*. | 5, 6. / 4 + 2 = [6].",
+  "72f67ff842": "7 is there. / I *count on* 2. | 8, 9. / 7 + 2 = [9].",
+  "37243377e8": "The beads that move / are the *more*. | 4 + 1 = [5]. / Now there are [5].",
+  "adc30fd087": "I start on 7. / Each jump is *1 more*. | 8, 9, 10. / 7 + 3 = [10].",
+  "d3ae702ce7": "I count the jumps / from 4 to 7. / The jumps show *the more*. | 4 + [3] = 7. / Mo got [3] more.",
+  "40e806c70f": "The 2 frogs stay. / I *count on* 4. | 3, 4, 5, 6. / 2 + 4 = [6].",
+  "c87a63e3c9": "The 5 stay on. / I *count on* 2. | 6, 7. / 5 + 2 = [7].",
+  "4550144c4b": "*1 more* is / the next number. | 6 + 1 = [7].",
+  "7baf070217": "I start on 3. / Each jump is *1 more*. | 4, 5, 6, 7. / 3 + 4 = [7].",
+  "f71d5243b4": "Mo has 4. / I *count on* 5. | 5, 6, 7, 8, 9. / 4 + 5 = [9].",
+  "968946cb52": "I start on 6. / Each jump is *1 more*. | 7, 8, 9. / 6 + 3 = [9].",
+  "77974d62f8": "6 is there. / I *count on* 2. | 7, 8. / 6 + 2 = [8].",
+  "f937df3cbc": "I start on 5, / *not on 0*. | 6, 7, 8. / 5 + 3 = [8].",
+  "c3daf9d4a6": "I *count on* from 3 to 8. / The new ones are the more. | 3 + [5] = 8. / Mom gave [5].",
+  "b639b0dfd1": "Add 0 / *changes nothing*. | 5 + 0 = [5]. / I circle [No]."
+ }
+}

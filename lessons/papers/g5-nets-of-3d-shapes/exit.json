@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Nets of 3D shapes",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Nets_of_3D_shapes-exit-1",
+   "n": 1,
+   "prompt": "How many squares are in the net of a cube?",
+   "kind": "number",
+   "answer_line": "___ squares",
+   "read_aloud": "Say: \"How many squares are in the net of a cube?\"",
+   "ccss": "6.G.A.4",
+   "source_lesson": {
+    "title": "Nets of 3D shapes",
+    "url": "lessons/g5-nets-of-3d-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "6",
+   "answer_full": "6",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> squares</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we recall the net of a cube.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Nets_of_3D_shapes-exit-2",
+   "n": 2,
+   "prompt": "A net has 4 rectangles and 2 squares. Which 3D shape does it make? Circle.",
+   "kind": "text",
+   "answer_line": "a) cube b) cuboid c) triangular prism",
+   "read_aloud": "Say: \"A net has 4 rectangles and 2 squares. Which 3D shape does it make? Circle.\"",
+   "ccss": "6.G.A.4",
+   "source_lesson": {
+    "title": "Nets of 3D shapes",
+    "url": "lessons/g5-nets-of-3d-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "b) cuboid",
+   "answer_full": "b) cuboid",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) cube</span><span class=\"ch\">b) cuboid</span><span class=\"ch\">c) triangular prism</span></p>",
+   "teacher": {
+    "introduce": "In this problem we match faces to a shape.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

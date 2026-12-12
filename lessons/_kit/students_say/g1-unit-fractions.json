@@ -1,0 +1,30 @@
+{
+ "slug": "g1-unit-fractions",
+ "scripts": {
+  "9d752ac872": "7 is 5 and 2. / 5 and 5 *make 10*. / 2 and 2 make 4. | 10 + 4 = [14]. / 7 + 7 = [14].",
+  "80e4cf0cc7": "A *side* / is a straight edge. / I count each side once. | The hexagon / has [6] sides.",
+  "4791884219": "The digit's *place* / gives its value. / 60 is 6 tens. | 6 tens and 2 ones / is [62].",
+  "66ad6ca9e1": "Each mark / is *10 more*. / I count in 10s. | The arrow / is on [90].",
+  "701421734a": "*Equal parts* / are the same size. | There are [4] / equal parts.",
+  "11eb1e378d": "1 half means / 2 *equal parts*. / 10 shared into 2. | 1 half of 10 / is [5].",
+  "6573157168": "*Equal parts* / are the same size. / One part is bigger. | The parts are [not equal]. / I circle [No].",
+  "3494efd182": "The bottom number / is the *equal parts*. / 1 part is a unit fraction. | 3 equal parts. / 1 part is shaded. / [1 third] is shaded.",
+  "beed683ef6": "4 *equal parts*. / 1 part is shaded. | There are [4] equal parts. / [1 fourth] is shaded.",
+  "0be4ebb8de": "Each cube / is 1 *equal part*. / 3 equal parts. | 1 part is shaded. / [1 third] is shaded.",
+  "234fea15b1": "All have *1 on top*. / More equal parts / means *smaller parts*. | [1 half], [1 third], [1 fourth]. / 1 half is [greater] / than 1 fourth.",
+  "cc84ac2070": "3 balls / are 3 *equal parts*. | 1 is circled. / [1 third] is circled.",
+  "9dc6efbdce": "A *unit fraction* / has 1 on top. | 2 fourths has [2] on top. / I circle [No].",
+  "21533148c0": "A *unit fraction* / has 1 on top. | 1 fourth has 1 on top. / I circle [Yes].",
+  "9698b0078e": "1 line / through the *middle* / makes 2 equal parts. | 1 part is shaded. / That is [1 half].",
+  "5d1fa64d63": "2 *equal parts*. / 1 part is shaded. | [1 half] is shaded.",
+  "8d0635c62d": "4 apples / are 4 *equal parts*. | There are [4] apples. / [1 fourth] is circled.",
+  "9ed7bb4b81": "I check the parts / are *equal* first. | I circle [A and C]. / B is [not equal].",
+  "be45af6fa9": "2 lines / through the *middle* / make 4 equal parts. | 1 part is shaded. / That is [1 fourth].",
+  "45d7535132": "3 *equal parts*. / 1 part is shaded. | [1 third] is shaded.",
+  "14b9e13c10": "5 *equal parts*. / 1 part is shaded. | [1 fifth] is shaded.",
+  "133abc1e62": "A *unit fraction* / has 1 on top. | The answers are / [1 half], [1 fourth] / and [1 third].",
+  "442cbea7b9": "3 *equal groups*, / 2 in each. | 1 group is / [1 third] of the balls.",
+  "8ea93e9b37": "A *unit fraction* / has 1 on top. | 2 thirds has [2] on top. / Tiny is not right. / I circle [No].",
+  "064cbccaa9": "A *unit fraction* / has 1 on top. | The answers are / [1 half] and [1 fourth]."
+ }
+}

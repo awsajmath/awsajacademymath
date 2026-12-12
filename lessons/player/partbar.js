@@ -19,7 +19,7 @@
   const icon = n => window.AwsajIcons && window.AwsajIcons.has(n) ? window.AwsajIcons.svg(n, { cls: 'lu' })
     : `<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`;
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
-  const FOLD = { 'Check': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };
+  const FOLD = { 'Check': 'Warm-up', 'Where we are': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };   // Where we are (M15) sits between the warm-up and the check
   const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A' };
   // (parts.json may also list the exit ticket, key "exit": a paper icon on the Exit part, like the warm-up)
   const PILLS = [['homework', 'Homework', 'house'], ['practice', 'Practice', 'copy'], ['assessment', 'Assessment', 'square-check']];

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-calculate-perimeter",
+ "scripts": {
+  "def2addfb9": "*Double* 9 / is 9 + 9. | 9 + 9 = [18].",
+  "b5a8f9b3ce": "10 mm is *1 cm*. | 40 mm = [4] cm.",
+  "b96e1272fb": "100 is 10 tens. / Take away *3 tens*. | 100 − 30 = [70]. / [70] cm.",
+  "ca9ac93c27": "*Half* means / 2 equal parts. | 20 + 20 = 40. / Half of 40 is [20].",
+  "1b23dd9440": "10 mm is *1 cm*. | 30 mm = [3] cm.",
+  "ac1777174a": "*Double* 7 / is 7 + 7. | 7 + 7 = [14].",
+  "88d81aeb51": "Opposite sides / face each other. | Opposite sides / of a rectangle / are [equal].",
+  "03069ef19e": "*Perimeter* is the distance / all the way around. / I add each side once. | Opposite sides / are [equal].",
+  "8bd1cb13d5": "*Opposite sides* are equal. / I add each side once. | 7 + 3 + 7 + 3 / = [20] cm. / The perimeter is [20] cm.",
+  "885a8ae8bf": "10 mm is *1 cm*. / A square has 4 equal sides. | 30 mm = [3] cm. / 3 + 3 + 3 + 3 / = [12] cm.",
+  "4892070337": "*Perimeter*: I add / every side once. | 2, 5, 9, 11, / 17, 22. / The perimeter is [22] cm.",
+  "008fde6e2a": "*Opposite sides* are equal. / I label every side. | 6 + 2 + 6 + 2 / = [16] cm.",
+  "8f5d6137a7": "*Perimeter* adds / all 4 sides. | 6 + 4 + 6 + 4 / = [20] cm. / [Eva] is right.",
+  "b0a32baa76": "8 *equal sides*. / I count in 4s. | 4, 8, 12, 16, / 20, 24, 28, 32. / The perimeter is [32] inches.",
+  "d7af2ca688": "*Opposite sides* are equal. / 6 + 6 = 12. | 18 − 12 = [6]. / Half of 6 is [3]. / a = [3] cm.",
+  "d4684bc019": "*Opposite sides* are equal. / I add each side once. | 5 + 3 + 5 + 3 / = [16] cm.",
+  "0252291cd9": "I add the *doubles*. | 4 + 4 = [8]. / 9 + 9 = [18]. / 8 + 18 = [26].",
+  "74b849eba6": "*Perimeter*: I add / every side once. | 3, 6, 10, 12, / 19, 24. / The perimeter is [24] cm.",
+  "3a32856334": "*Opposite sides* are equal. / 8 + 8 = 16. | 24 − 16 = [8]. / Half of 8 is [4]. / It is [4] cm wide.",
+  "7288332681": "*Opposite sides* are equal. / I add each side once. | 7 + 4 + 7 + 4 / = [22] cm.",
+  "70b8fe08cc": "8 *equal sides*. / I count in 5s. | 5, 10, 15, 20, / 25, 30, 35, 40. / The perimeter is [40] inches.",
+  "6a94dfbc89": "A square has / 4 *equal sides*. | 7 + 7 + 7 + 7 / = [28] m.",
+  "1783922287": "5 *equal sides*. / I count in 6s. | 6, 12, 18, 24, 30. / The perimeter is [30] cm.",
+  "83ac1d9a9f": "I find each *perimeter*. / Then I compare with 16. | b is [16] cm. / c is [16] cm. / I circle [b] and [c].",
+  "cd79bb736e": "Same units first. / 10 mm is *1 cm*. | 20 mm = [2] cm. / 5 + 2 + 5 + 2 / = [14] cm."
+ }
+}

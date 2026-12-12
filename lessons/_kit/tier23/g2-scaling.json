@@ -1,0 +1,30 @@
+{
+ "slug": "g2-scaling",
+ "lines": {
+  "3eed80e056": "Smaller: 2 groups of 5 first (5, 10), then 3 groups.",
+  "bfebfa2cfa": "Prerequisite first: double 10 is 20, double 5 is 10. Then 20 + 10.",
+  "53824a64fe": "Give the first step: 25, 50 is said. Student counts on the 10.",
+  "fcd96b8594": "Prerequisite first: exchange 1 ten in 63 to show 5 tens and 13 ones. Then 13 − 8.",
+  "ac9f10c7ec": "Smaller: 1 group of 5 first, then 2 groups.",
+  "d0d894eeff": "Smaller: 2 groups of 10 first (20), then 3 groups.",
+  "5d050163f9": "Smaller: count the 2 parts of a bar folded in half first, then this bar.",
+  "6b58bb8a0f": "Prerequisite first: twice as many as 1 is 2. Then twice as many as 3.",
+  "7faefa2ec2": "Smaller: twice as many as 2 first (2 × 2 = 4). Then twice as many as 3.",
+  "9850ab1348": "Smaller: twice as many as 10 first (20). Then 3 times as many.",
+  "2575fc26f7": "Partly done: the first group of 3 red is ringed. Student rings the rest and counts the groups.",
+  "f162f72774": "Give the first step: 1 spotted ribbon (4) is marked on the plain one. Student counts how many fit.",
+  "4f91e7d6c7": "Smaller: twice as many as 3 first (6). Then 4 times as many.",
+  "287dd1655c": "Fewer: count the boys' parts in A only. Ask, is it 3? Then B.",
+  "6ee76a6d60": "Pair it: 6 + 2 and 2 × 6 side by side. Ask, which is twice as many?",
+  "09cefa75fc": "Smaller: 2 cats and 4 dogs first (2 times). Then 6 dogs.",
+  "8cd5b40205": "Smaller: 2 times as long as 8 first (16). Then 5 times.",
+  "39937b6ed8": "Fewer: step 1 only, 3 × 10 = 30. Then ask, how many more than 10?",
+  "9062433ca2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f182e83094": "Smaller: twice as long as 2 first (4). Then twice as long as 5.",
+  "b18e86ec57": "Smaller: twice as many as 4 first (8). Then 3 times as many.",
+  "4f441c6407": "Partly done: Ron's bar of 4 is drawn. Student draws 5 parts for Esther and finds 5 × 4.",
+  "51808ee257": "Choice of 2: 7 or 12. Build 3 groups of 4 to check.",
+  "d99e34038d": "Smaller: twice as many, 6 in total first (2 and 4). Then 24 in total.",
+  "61d87833e6": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

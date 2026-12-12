@@ -1,0 +1,30 @@
+{
+ "slug": "g5-miles-and-kilometres",
+ "scripts": {
+  "145b21793d": "7 groups of 8 is / 5 groups and *2 groups*. | 8 × 5 = 40. / 8 × 2 = 16. / 40 + 16 = [56].",
+  "b3cc62022b": "1 *kilometer* is / 1,000 meters. | 2 × 1,000 = [2,000]. / 2 km = [2,000] m.",
+  "027f72de65": "I compare the *tenths* first. / 0.6 is 0.60. | 4 tenths is less / than 6 tenths. / 0.46 [<] 0.6.",
+  "4940b59ea4": "1 foot is / *12 inches*. | 3 × 12 = [36]. / 3 feet = [36] inches.",
+  "0b0f1426f7": "*Multiply* is equal groups. / 4 groups of 5. | 5 × 4 = [20].",
+  "0e1fd37330": "× 4 is / *double, then double*. | Double 8 is [16]. / Double 16 is [32]. / 8 × 4 = [32].",
+  "4402700f54": "The wavy sign / means *close, not exact*. | ≈ means / [approximately equal to].",
+  "1ad61f4aad": "5 miles is about 8 km. / *Multiply both* by the same number. / Never add. | 5 × 2 = 10. / 8 × 2 = [16]. / 10 miles is about [16] km.",
+  "e20bec4a07": "5 miles fill the same / length as 8 km. / Fewer blocks, *longer blocks*. | 1 mile is longer / than 1 km: [True].",
+  "46ec925f83": "15 is 5 × 3. / I *multiply both* by 3. | 8 × 3 = [24]. / 15 miles is about [24] km.",
+  "56f52e07ca": "40 is 8 × 5. / I *multiply both* by 5. | 5 × 5 = [25]. / 40 km is about [25] miles.",
+  "007662b0ba": "10 is 5 × 2. / I *double both*. | 8 × 2 = [16]. / 10 miles is about [16] km.",
+  "2f0e29fa26": "160 is 8 × 20. / I *multiply both* by 20. | 5 × 20 = [100]. / 160 km is about [100] miles.",
+  "dde5b9e5d8": "I *multiply both*. / Never add. | 10 is 5 × 2. / 8 × 2 = [16] km. / I circle [False].",
+  "1f4162b28b": "I change to *km* first. / 30 is 5 × 6. | 8 × 6 = [48]. / 50 is greater than 48. / Road [B] is faster.",
+  "ee9fc79334": "1 mile is *longer* / than 1 km. | 5 miles is about [8] km.",
+  "82241bf220": "640 is 8 × 80. / I *multiply both* by 80. | 5 × 80 = [400]. / 640 km is about [400] miles.",
+  "536ab6590b": "I change to *km* first, / then I add. | 15 miles is about [24] km. / 24 + 32 = [56]. / Ali cycles about [56] km.",
+  "8397300dd3": "20 is 5 × 4. / I *multiply both* by 4. | 8 × 4 = [32]. / 20 miles is about [32] km.",
+  "ac940f4e43": "40 is 8 × 5. / I *multiply both* by 5. | 5 × 5 = [25]. / 40 km is about [25] miles.",
+  "cfc41a4835": "Each step is / *5 miles and 8 km*. | 20 is 5 × 4. / 8 × 4 = [32]. / 20 miles is about [32] km.",
+  "f087212941": "5 miles is about 8 km, / so a mile is *longer*. | [b]: 1 mile is longer / than 1 km.",
+  "dff6ad2d43": "45 is 5 × 9. / I *multiply both* by 9. | 8 × 9 = [72]. / 45 miles is about [72] km.",
+  "0b907c4d6f": "2.5 is half of 5. / I *halve both*. | 8 ÷ 2 = [4]. / 2.5 miles is about [4] km.",
+  "d314b5c56d": "I change to *km* first. / 50 is 5 × 10. | 8 × 10 = [80]. / 80 is greater than 75. / [50 miles] is farther."
+ }
+}

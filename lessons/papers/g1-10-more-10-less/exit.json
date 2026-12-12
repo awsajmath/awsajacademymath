@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "10 more, 10 less",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_10_more_10_less-exit-1",
+   "n": 1,
+   "prompt": "Complete the sentences.",
+   "kind": "text",
+   "answer_line": "10 more than 13 is ___\n10 less than 81 is ___",
+   "read_aloud": "Say: \"Complete the sentences.\"",
+   "ccss": "1.NBT.C.5",
+   "source_lesson": {
+    "title": "10 more, 10 less",
+    "url": "lessons/g1-10-more-10-less/",
+    "problem": "Exit 1"
+   },
+   "answer": "23 · 71",
+   "answer_full": "23 · 71",
+   "work": "<p class=\"frame\">10 more than 13 is <span class=\"box\"></span></p><p class=\"frame\">10 less than 81 is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 10 more than 13 and 10 less than 81.",
+    "ell": "Read the sentences aloud.",
+    "tier2": "Read aloud; allow base 10."
+   }
+  },
+  {
+   "id": "G1_10_more_10_less-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False: “For 10 more or 10 less, the ones digit stays the same.”",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"Circle True or False: “For 10 more or 10 less, the ones digit stays the same.”\"",
+   "ccss": "1.NBT.C.5",
+   "source_lesson": {
+    "title": "10 more, 10 less",
+    "url": "lessons/g1-10-more-10-less/",
+    "problem": "Exit 2"
+   },
+   "answer": "True. Only the tens change, by 1.",
+   "answer_full": "True. Only the tens change, by 1.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we decide if the ones digit stays the same.",
+    "ell": "Teach “true” and “false” before they start.",
+    "tier2": "Read aloud; let them test one number with base 10."
+   }
+  }
+ ]
+}

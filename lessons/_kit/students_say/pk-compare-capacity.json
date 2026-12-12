@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-capacity",
+ "scripts": {
+  "f60b68ae18": "One number / for *each* finger. | 1, 2. / [2] fingers.",
+  "1a290c511a": "*Same* means it looks / just like it. | It is [the ball].",
+  "e8ea3e45be": "I look at the *color*. | This sock / is [blue].",
+  "81cad27585": "I match / one with one. / Left over has *more*. | The set / with [4] apples / has more.",
+  "efbe69c80c": "*Full*: no more goes in. / *Empty*: nothing inside. | This cup is [full]. / This cup is [empty].",
+  "a91b1be903": "*Bigger* takes up / more space. | The box / on the [right] / is bigger.",
+  "4603d615b2": "I *fill it up* / to find / which holds more. | [Full]: no more goes in. / [Empty]: nothing inside.",
+  "0c5191bf0d": "It *fits* / when it is smaller / than the box. | A [frog] fits. / A [camel] is too big.",
+  "6393ba4c88": "A long thing / needs a *long* box. | A [car]: small box. / A [pencil]: long box. / A [bottle]: tall box.",
+  "d4e38bddb1": "I fill one. / I *pour* it / into the other. | The [big] bottle / holds more.",
+  "0feb160479": "I count / the *cups* of sand. | The [bucket] / holds more.",
+  "ec2393b6d4": "*Full*: no more goes in. / *Empty*: nothing inside. | This one is [full]. / This one is [empty].",
+  "5d70d0b972": "*Tall* does not / always hold more. / I pour to find out. | I [fill one]. / I [pour it] / into the other.",
+  "fd303a396c": "The cup fits in / *many times*. | The [bucket] / holds more.",
+  "5fee5f912e": "It fits in a box / *bigger* than it. | Teddy: [big box]. / Ball: [small box].",
+  "d12c354f34": "I *fill or pour* / to find out. | The [big cup] / holds more.",
+  "c8d828cabc": "*Full* means / up to the top. | The [middle] cup / is full.",
+  "00de590c56": "It must be / *smaller* than the box. | I draw [a small thing]. / It fits in the box."
+ }
+}

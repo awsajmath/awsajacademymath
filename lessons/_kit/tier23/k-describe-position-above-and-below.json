@@ -1,0 +1,29 @@
+{
+ "slug": "k-describe-position-above-and-below",
+ "lines": {
+  "94f0bdb938": "Smaller: count the top 4 dots first. Then go on: 5, 6, 7, 8.",
+  "652c934359": "Prerequisite first: 5 and 5 make 10. Then 6 and 4.",
+  "ba95aa53bb": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11, then 12.",
+  "0b3c4f143f": "Smaller: 5 take away 1 first, then 10 take away 3.",
+  "25ebc8376e": "Act it out: hold one hand high, one low. Ask, which is higher? Then the balloons.",
+  "1a5f06e55f": "Act it out: put a hand under the desk, then on it. Then circle under.",
+  "ee799d49f9": "Point: raise the left hand first. Then point to the circle and say left.",
+  "98da0f0d57": "Act it out: hold a toy above a cup, then below it. Say above, below each time.",
+  "5e30b9e745": "Choice of 2: above or below? Point up for above, down for below. Then circle.",
+  "2f1a0336a0": "Act it out: hand above your head, then below your chin. Then say where the circle is.",
+  "31e909b12b": "Smaller: a tower of 2, red on top. Ask, where is blue? Then the full tower.",
+  "2bdd318869": "Say it first: point to the book, then down to the cup. Say: the cup is below the book.",
+  "b635dec7b0": "Choice of 2: show only above and below. Remove behind. Then choose.",
+  "49f04d6f8f": "Partly done: a dot is drawn below the square. Student draws the circle on the dot.",
+  "f6a8df7549": "Say it first: point to the star, then up to the triangle. Say above. Then circle.",
+  "e01bdbd56f": "Say it first: point to the cup, then down to the apple. Say below. Then circle.",
+  "360363f9c4": "Fewer: color the top cube only. Then the bottom cube.",
+  "c3c2b6fbd6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5789c825d3": "Say it first: point to green, then up to yellow. Say above. Then circle.",
+  "7a66413705": "Partly done: a dot is drawn above the circle. Student draws the star on the dot.",
+  "34e44523aa": "Choice of 2: show only above and below. Remove behind. Then choose.",
+  "02972cd8c9": "Prerequisite first: point to red at the top, then down to green. Say below. Then true or false.",
+  "f437cc6023": "Fewer: draw the circle below the star only. Then the heart above it.",
+  "53530ab9cf": "Partly done: a dot is drawn below the triangle. Student draws the square on the dot."
+ }
+}

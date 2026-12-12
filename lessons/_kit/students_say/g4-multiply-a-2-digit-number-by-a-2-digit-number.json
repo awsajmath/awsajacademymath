@@ -1,0 +1,27 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+ "scripts": {
+  "9f2817099e": "9 sevens is / 1 seven *less* / than 10 sevens. | 70 − 7 = 63. / 7 × 9 = [63].",
+  "d1ba8aac67": "I jump to / the *next hour* first. / Then I count on. | 20 + 15 = 35. / It is [35] minutes.",
+  "d409aa89e6": "6,749 is past 6,745, / the *halfway* number. | 6,749 rounds / to [6,750].",
+  "5758e7b104": "2 coins of QR 0.50 / *make* QR 1. | QR 1.50 + QR 0.10 / = [QR 1.60].",
+  "80758d9d29": "7 × 3 = 21. / × 30 is *10 times* / 7 × 3. | 7 × 30 = [210].",
+  "380246956a": "I multiply the ones, / then the tens. / I *exchange* 2 tens. | 7 × 3 = 21. / 40 × 3 = 120. / 47 × 3 = [141].",
+  "bc59b107b7": "Ones under ones. / I *add* / the partial products. | 84 + 560 = [644].",
+  "8fffff1961": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 23 × 1 = [23]. / 23 × 30 = [690]. / 23 + 690 = [713].",
+  "e45c88a036": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 32 × 1 = [32]. / 32 × 20 = [640]. / 32 + 640 = [672].",
+  "6412a316fa": "I *estimate*: 30 × 40 = 1,200. / Sam forgot / the *placeholder* 0. | 28 × 40 = [1,120]. / 28 + 1,120 = [1,148]. / Sam is [not right].",
+  "addc494e94": "I *estimate*: 40 × 20 = 800. / Ones, then tens. | 35 × 3 = [105]. / 35 × 20 = [700]. / 105 + 700 = [805].",
+  "29f4e9d8cb": "Each row is / a *partial product*. / 52 × 6, then 52 × 10. | 52 × 6 = [312]. / 52 × 10 = [520]. / 312 + 520 = [832].",
+  "76d8722888": "× 70 is *10 times* / × 7. | 8 × 7 = [56]. / So 8 × 70 = [560]. / Then [69] and [690].",
+  "3dd903a948": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 45 × 2 = [90]. / 45 × 30 = [1,350]. / 90 + 1,350 = [1,440].",
+  "9842850073": "28 buses of 52. / I *multiply*: / ones, then tens. | 52 × 8 = [416]. / 52 × 20 = [1,040]. / [1,456] students can go.",
+  "38db43fc11": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 23 × 4 = [92]. / 23 × 10 = [230]. / 92 + 230 = [322].",
+  "26b35aa68d": "I split *both* numbers. / 31 is 30 and 1. / 12 is 10 and 2. | [300] + [10] + [60] + [2] / = [372].",
+  "202c1bd138": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 24 × 2 = [48]. / 24 × 10 = [240]. / 48 + 240 = [288].",
+  "7e712dcf0b": "I *estimate*: 70 × 20 = 1,400. / I *exchange* in both rows. | 67 × 4 = [268]. / 67 × 20 = [1,340]. / 268 + 1,340 = [1,608].",
+  "4d1fc6e56b": "I check each row. / Tiny did not *exchange*. / 6 × 4 = 24. | 36 × 4 = [144], not 124. / 144 + 720 = [864].",
+  "f02a5ed258": "*Same method*: / ones, then a placeholder 0, / then the tens. | 356 × 7 = [2,492]. / 356 × 40 = [14,240]. / Total [16,732].",
+  "4afd3c07ac": "I *estimate*: / 50 × 60 = 3,000. / 423 is far too small. | Kim forgot the placeholder 0. / 141 + 2,820 = [2,961]. / 47 × 63 = [2,961]."
+ }
+}

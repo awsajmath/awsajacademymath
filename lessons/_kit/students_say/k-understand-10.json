@@ -1,0 +1,33 @@
+{
+ "slug": "k-understand-10",
+ "scripts": {
+  "2e1a6cb5c2": "*Add* makes it more. / I count on 1. | 4 + 1 = [5].",
+  "f7c0d89fb4": "9 is more than 6. / 9 is *greater*. | [9] is greater / than 6.",
+  "f4c6eeaf3b": "*Take away* makes it less. | 6 take away 2 / is [4].",
+  "91260aaeea": "A rectangle has / *4 sides* / and 4 square corners. | I circle / [the rectangle].",
+  "03bf1808e2": "I *see* 5 / without counting. | There are [5] dots.",
+  "3b900b95b9": "I count the top row: 5. / Then I *count on*. | 6, 7, 8. / There are [8].",
+  "d730decaf0": "I touch each star *once*. / The last number is how many. | There are [9] stars.",
+  "53ce062c63": "A *full* ten frame / is 10. / 10 ones make 1 ten. | The ten frame is full, / so I have made [10].",
+  "18f741a576": "No empty spaces / means *full*. / Full is 10. | It is [full]. / There are [10].",
+  "17b174ad12": "Two colors, / the frame is *full*. | 4 and 6 / make [10].",
+  "0d819b9713": "Loose counters: / I *count* each one. | I counted [10].",
+  "807d101422": "No empty spaces. / A *full* ten frame is 10. | 7 and 3 make 10. / There are [10].",
+  "0a581a9070": "1 space is empty. / It is *not full*. | I circle [no]. / 1 more makes [10].",
+  "060de75aea": "5 and 5 / fill the frame. / *Full* is 10. | 5 and 5 / make [10].",
+  "cbb2df374b": "Each counter / is *1 one*. / 10 ones make 1 ten. | Tiny is [false]. / There are [10] ones / in 1 ten.",
+  "9ba19bcda2": "6 needs 4 / to *make 10*. | I draw [4]. / 6 and 4 make 10.",
+  "6e2ed57025": "2 spaces are empty. / It is *not full*. | I circle [no]. / There are [8].",
+  "afa92559b2": "No empty spaces / means *full*. | I circle [yes]. / There are [10].",
+  "7e451febfe": "No empty spaces / means *full*. | 2 and 8 make 10. / I circle [yes].",
+  "455a2157ce": "1 space is empty. / It is *not full*. | I circle [no]. / There are [9].",
+  "42ae8d7e41": "2 rows of 5 / *make 10*. | There are [10] apples.",
+  "b90751e216": "Only a *full* frame / shows 10. | I circle [A].",
+  "609bca1cbe": "3 and 7 / fill the frame. / *Full* is 10. | 3 and 7 / make [10].",
+  "68da3e5925": "7 needs 3 / to *make 10*. | I draw [3]. / 7 and 3 make 10.",
+  "f87c22c0cf": "A full frame is 10. / Loose ones, I *count*. / C has 1 empty space. | [A] and [B] / show 10.",
+  "5deadee284": "1 needs 9 / to *make 10*. | I draw [9]. / 1 and 9 make 10.",
+  "34291bb3ec": "I *count on*. / 5, then 8, then 10. | 5, 3 and 2 / make [10]. / Tiny is [true].",
+  "72e0863281": "10 ones make / *1 ten*. | There are [10] ones / in 1 ten."
+ }
+}

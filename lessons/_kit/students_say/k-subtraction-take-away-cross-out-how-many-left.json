@@ -1,0 +1,27 @@
+{
+ "slug": "k-subtraction-take-away-cross-out-how-many-left",
+ "scripts": {
+  "ee08dc5a08": "The *last number* / tells how many. | There are [7] stars.",
+  "c80b04e32b": "A *triangle* has / 3 sides, 3 corners. | The triangle is / [on the right].",
+  "cb362c60da": "20 is *2 tens*. / 13 is 1 ten and 3. / 8 is only ones. | [20] is the greatest.",
+  "bc5ac7a44d": "A rod is *1 ten*. / I count in tens. | 10, 20, 30, 40, 50, 60, 70. / 7 tens is [70].",
+  "08d1638d48": "One number / for *each apple*. / The last number is how many. | There are [6] apples.",
+  "9eb08938c3": "The *whole* is / all of it. | 3 and 2 make [5]. / The whole is [5].",
+  "8877c90dea": "The whole is 4. / One *part* is 3. | 3 and [1] make 4. / The other part is [1].",
+  "a98b843317": "Start with the whole. / Cross out the ones that go. / Count what is *left*. | Take away means / [some go away].",
+  "73f247de1f": "The crossed-out birds / *flew away*. / I do not count them. | First 5. Then 3 away. / Now there are [2].",
+  "98bc92fdae": "Cross out 1 / for *each one eaten*. | First there were 7. / Then 5 were taken away. / Now there are [2].",
+  "25d8f4d844": "Getting off is / *taking away*. | 6 take away 2 / is [4].",
+  "e107f5954d": "*Take away* makes it less. / The answer is less than 7. | 7 take away 2 / is [5], not 9. / I circle [False].",
+  "c649408c6c": "8 counters / on the *ten frame*. / 3 are crossed out. | 8 take away 3 / is [5].",
+  "29e0aec5d8": "A full ten frame / is *10*. | 10 take away 4 / is [6].",
+  "440e310ab9": "*Take away* 1 / is 1 less. | 5 take away 1 / is [4].",
+  "5e24e4485e": "The crossed-out balls / are *gone*. | 6 take away 3 / is [3].",
+  "2240979a2d": "The − sign means / *take away*. | 5 take away 4 / is [1]. / 5 − 4 = [1].",
+  "a264c66639": "Cross out 1 / for *each one eaten*. | I cross out [4]. / 9 take away 4 / is [5].",
+  "f9cf773b3b": "I cross out 4. / I count what is *left*. | 6 take away 4 / is [2].",
+  "2bfabba7d3": "I count / the candies *left*. | 8 take away 3 / is [5]. / Kim is right: [True].",
+  "b78053559f": "*First* means all of them: / left and taken away. | 3 and 2 make [5]. / First there were [5].",
+  "db8ef254cf": "I count / what is *left*. | First there were 5. / Then 3 were taken away. / Now there are [2]."
+ }
+}

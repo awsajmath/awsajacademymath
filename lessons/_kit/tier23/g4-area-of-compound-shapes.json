@@ -1,0 +1,30 @@
+{
+ "slug": "g4-area-of-compound-shapes",
+ "lines": {
+  "7411baace7": "Give the fact: 8 × 5 = 40 is written. Student adds 2 more eights.",
+  "c9712413b5": "Choice of 2: a square and a rectangle. Ask, which has all sides equal?",
+  "08250d352a": "Smaller: 1 eighth and 2 eighths first. Same size parts, so more parts is greater.",
+  "ee30f5c7df": "Smaller: a 2 cm by 1 cm rectangle first: 2 + 1 + 2 + 1. Then 6 by 4.",
+  "88495d99c8": "Smaller: 5 × 1 first (1 row), then 5 × 2, then 5 × 3.",
+  "bf291cd5b8": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "724a8ceee9": "Pattern first: 9 × 2 = 18, so 9 × 4 is double 18.",
+  "0fa2f14ab0": "Prerequisite first: area of one rectangle, 2 by 8 = 16. Then add the second piece.",
+  "6cf834c0b6": "Give the split: the dashed line is drawn and A = 16 is written. Student finds B and adds.",
+  "d151bda0ca": "Partly done: A = 6 is written. Student finds B = 8 × 5 and adds.",
+  "738cf62f4d": "Give the first step: whole 8 × 6 = 48 is written. Student finds 3 × 4 and takes away.",
+  "4e32a40e93": "Give the split: top bar 6 × 2 = 12 is written. Student finds the stem and adds.",
+  "f701dae1c9": "Partly done: A = 4 × 9 = 36 is written. Student finds B = 6 × 3 and adds.",
+  "3972465a87": "Give the first step: the missing side is 4 cm is written. Student finds A and B.",
+  "12c824a9fc": "Choice of 2: show only a) and 10 × 9. Ask, which counts the empty corner?",
+  "7e533a55f3": "Partly done: A = 24 is written. Student finds B = 4 × 3 and adds.",
+  "fa9c13835c": "Point: student points to the empty corner. Then ask, does 8 × 8 count it?",
+  "b07fe80300": "Fewer: step 1 only, garden 12 × 8 = 96. Then give pond 12 and take away.",
+  "cea724a680": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1aec9c7eec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "01545b8170": "Give the split: 2 × 5 = 10 is written. Student finds 3 × 2 and adds.",
+  "ce3d00cf47": "Give the first step: whole 10 × 7 = 70 is written. Student takes away 4 × 3.",
+  "a3056cc250": "Prerequisite first: 9 − 5 = 4 for the missing side. Then A: 5 × 7, B: 4 × 4.",
+  "9e3c9ef833": "Fewer: check 2 choices only: 3 × 8 + 4 × 3 and 7 × 8. Ask, which gives 36?",
+  "58c016b689": "Smaller: make 10 squares first with 2 rectangles (2 × 4 + 1 × 2). Then 20."
+ }
+}

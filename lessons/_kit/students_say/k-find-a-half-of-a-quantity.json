@@ -1,0 +1,28 @@
+{
+ "slug": "k-find-a-half-of-a-quantity",
+ "scripts": {
+  "95e16f5555": "I touch each cube *once*. / The last number is how many. | There are [6] cubes.",
+  "24b3f5027e": "A *rectangle* has 4 sides: / 2 long and 2 short. | The rectangle is / [the middle shape].",
+  "ccf2e91ca5": "The *smaller* number / comes first. | 13 is [smaller] than 16.",
+  "2399a044ec": "A *double* is 2 groups / the same. | Double 5 is [10]. / 5 + 5 = [10].",
+  "b4aca41a60": "I touch each star *once*. | There are [6] stars.",
+  "25d3ceac8c": "*Equal* means / the same amount. | 2 and 2 are equal. / I circle [Yes].",
+  "00a7fd6d00": "A *double* is 2 groups / the same. | Double 3 is [6]. / 3 + 3 = [6].",
+  "9d40d68670": "*Half* is 1 of / 2 equal groups. | 6 shared on 2 plates / is 3 and 3. / Half of 6 is [3].",
+  "3873646e9d": "*Half* is 1 of / 2 equal groups. / 4 and 4 are equal. | Half of 8 / is [4].",
+  "52696e5ac2": "*Half* is 1 of / 2 equal groups. / 3 and 3 are equal. | I circle [3]. / Half of 6 is [3].",
+  "a96a6608ef": "*Half* is 1 of / 2 equal groups. / 2 and 2 are equal. | I color [2]. / Half of 4 is [2].",
+  "5355699c59": "2 rows of 5. / Each row is *half*. | Half of 10 / is [5].",
+  "383b5a22ab": "7 is *half*. / The whole is 2 groups of 7. | Double 7 is [14]. / 7 is half of [14].",
+  "59a14c274e": "*Half* is 1 of / 2 equal groups. | 2 and 2 are equal. / Half of 4 is [2].",
+  "7f334799ab": "*Half* is 1 of / 2 equal groups. / 3 and 3 are equal. | I color [3]. / Half of 6 is [3].",
+  "d25c4162ff": "5 and 5 are equal. / 1 plate is *half*. | Half of 10 / is [5].",
+  "ab33b8e8e9": "2 rows of 6. / Each row is *half*. | Half of 12 is [6]. / I circle [a].",
+  "fb9a97e72e": "2 rows of 10. / Each row is *half*. | Half of 20 / is [10].",
+  "32f8a65973": "4 is *half*. / The whole is double 4. | 4 + 4 = [8]. / 4 is half of [8].",
+  "91df8d780a": "2 rows of 8. / Each row is *half*. | Half of 16 / is [8].",
+  "0c08a67148": "5 is *half*. / The whole is double 5. | 5 + 5 = [10]. / 5 is half of [10].",
+  "137eae310a": "*Half* is 1 of / 2 equal groups. / 2 rows of 4. | Half of 8 is [4], / not 2. / Tiny is [false].",
+  "af01d9bca9": "6 is *half*. / The whole is double 6. | 6 + 6 = [12]. / 6 is half of [12]."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "k-partition-into-tens-and-ones",
+ "lines": {
+  "bb04ed4c25": "Smaller: count 3 apples first, then all 6.",
+  "7cf47abad6": "Pattern first: after 9 comes 10. Then after 19 comes 20.",
+  "f2db0bb2ce": "Act it out: stand and make a quarter turn, then a half turn. Then circle the arrow's turn.",
+  "6dba456f36": "Smaller: 2 and 1 first. Then 4 and 3.",
+  "5eabbf8b75": "Act it out: stand and make a quarter turn, then a half turn. Then circle the arrow's turn.",
+  "e0650764f0": "Smaller: 1 ten and 4 ones first: 10, 11, up to 14. Then 2 tens and 4 ones.",
+  "26a8ed7ac8": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 6 and what?",
+  "dfce7a8c66": "Smaller: count 5 cubes first, then the rod. Ask, how many ones?",
+  "2091160179": "Prerequisite first: count rods in tens: 10, 20, 30, 40. Then say 40 is a part.",
+  "c73667ef6f": "Smaller: partition 13 first: 10 and 3. Then 47.",
+  "9201070f78": "Smaller: parts 10 and 1 first: 11. Then 30 and 1.",
+  "0c9f3cfbf0": "Give the first step: 20 is written. Student counts the 6 cubes.",
+  "254e972891": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b345ceebda": "Give the first step: 30 is written in the tens part. Student finds the ones part.",
+  "d2f60ae67b": "Prerequisite first: count 3 rods: 10, 20, 30. Then check Tiny's 3 and 2.",
+  "3e13c113b9": "Prerequisite first: count 5 rods: 10, 20, 30, 40, 50. Ask, how many ones? Then write 0.",
+  "4933e09c3f": "Smaller: partition 18 first: 10 and 8. Then 28.",
+  "c975cdd763": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e00e365e82": "Give the first step: 40 is written in the tens part. Student writes the ones part.",
+  "ae3ec36e5e": "Smaller: partition 14 first: 10 and 4. Then 34.",
+  "3544b03ca0": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
+  "98b42643c6": "Smaller: whole 13, part 10 first. Then whole 23, part 20.",
+  "625457da2a": "Prerequisite first: count 3 rods: 10, 20, 30. Then choose the parts of 36.",
+  "ea2278d248": "Prerequisite first: count 2 rods: 10, 20. Then ask, who is right?",
+  "94396242ff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e3dcf53b1d": "Smaller: draw 14 first: 1 rod and 4 cubes. Then 26."
+ }
+}

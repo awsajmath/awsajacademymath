@@ -28,11 +28,11 @@
     "Warm-up 1",
     "Warm-up 2",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 11)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
     "... 5 more"
    ]
   },
@@ -48,14 +48,14 @@
    "used_in": "lesson",
    "example": "Build 8 on a place value chart with counters.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
-    "You Do (slide 11)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "You Do (slide 12)",
     "1 · ★",
     "Exit 1",
-    "You Do (slide 16)",
-    "You Do (slide 17)"
+    "You Do (slide 17)",
+    "You Do (slide 18)"
    ]
   },
   {
@@ -70,7 +70,7 @@
    "used_in": "lesson",
    "example": "Put 23 dh and 35 dh in coins together: 58 dh.",
    "sources": [
-    "You Do (slide 19)",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },

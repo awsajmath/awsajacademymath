@@ -1,0 +1,30 @@
+{
+ "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+ "scripts": {
+  "5956e0a3f7": "8 nines is 8 tens / take away *1 group of 8*. | 80 − 8 = [72]. / 8 × 9 = [72].",
+  "d0fe6851a4": "The digit's *place* / gives its value. | The 5 is in / the thousandths. / It is worth [0.005].",
+  "6a12973c24": "1 fourth means / 1 of *4 equal parts*. | 24 ÷ 4 = [6]. / 1 fourth of 24 / is [6].",
+  "bb53261959": "1 fourth means / 1 of *4 equal parts*. | 24 ÷ 4 = [6]. / 1 fourth of 24 / is [6].",
+  "03dbf393d4": "0 tens, so I *exchange* / 1 hundred for 10 tens. / Then 1 ten for 10 ones. | 503 − 276 = [227].",
+  "00bf869289": "I start at / the *greatest place*. / The first different digit decides. | 6 tens is less / than 8 tens. / 965 [<] 987.",
+  "f29f1b3196": "1 tenth is / *10 hundredths*. | 3 tenths is / [30] hundredths. / 0.3 = 0.30.",
+  "ad709ec269": "The digit's *place* / gives its value. | The 6 is in / the hundredths. / It is worth [0.06].",
+  "6877a42b0d": "A *zero at the end* / does not change the value. | 0.32 = [0.320]. / Then I compare / column by column.",
+  "c995873632": "I line up / the *points*. / The first different digit decides. | 4 hundredths is less / than 6 hundredths. / 0.441 [<] 0.463.",
+  "f0304eebd9": "A *zero at the end* / does not change the value. | 4 tenths is more / than 0 tenths. / 3.41 [>] 3.063.",
+  "ac78f24180": "*More digits* does not / mean greater. / I compare the tenths. | 2 tenths is more / than 1 tenth. / 0.2 [>] 0.13. Tiny is [wrong].",
+  "df0c5bbdae": "A *zero at the end* / does not change the value. | 0.32 = [0.320]. / 2 hundredths is more / than 0 hundredths. 0.32 [>] 0.302.",
+  "e8137a3275": "I give each number / *3 places*. / Then I compare the tenths. | [1.405 m], [1.45 m], / [1.5 m], [1.54 m].",
+  "ab6252c4e7": "A *zero at the end* / does not change the value. | 2.5 = [2.50] = [2.500] / = [2 and 5 tenths].",
+  "8795083d65": "A *zero at the end* / does not change the value. | 8 tenths is more / than 7 tenths. 4.8 [>] 4.75. / 0.6 [=] 0.600.",
+  "2cb70870c5": "A *zero at the end* / does not change the value. | 0.5 = 0.50. / 5 tenths is more than 4. / [0.5] is greater.",
+  "6a86108399": "A *zero at the end* / does not change the value. | 135.40 [=] 135.4. / 6 tenths is less than 7. / 289.68 [<] 289.7.",
+  "f30867b302": "I give each number / *3 places*. / Then I compare the tenths. | [3.02 kg], [3.022 kg], / [3.2 kg], [3.202 kg].",
+  "fc72087f6c": "0.4 = 0.400. / 0.41 = 0.410. / I count in *thousandths*. | A number between / is [0.405].",
+  "2f39325acd": "A *zero at the end* / does not change the value. | 7 tenths is more / than 5 tenths. 2.7 [>] 2.55. / 46.30 [=] 46.3.",
+  "6d1d4062ef": "I give each number / *3 places*. / Then I compare the tenths. | [0.405], [0.45], / [0.546], [0.654].",
+  "d8c83ec8fa": "0.7 = 0.700. / I compare the *tenths*. | 6 tenths is less / than 7 tenths. / [0.698] is less. I circle [b].",
+  "79f3846a17": "A *zero at the end* / does not change the value. | 0.09 > 0.1 is [false]. / 4.3 = 4.30 is [true]. / 0.25 < 0.205 is [false].",
+  "7235d74d1c": "0.8 = 0.80. / I compare the *tenths*, / not 8 and 75. | 8 tenths is more / than 7 tenths. / 0.8 [>] 0.75. Noor is [wrong]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-fractions-less-than-1",
+ "lines": {
+  "94a1cb05bf": "Give the fact: 6 × 7 = 42 is written. Student says 6 × 7 tens = 42 tens = 420.",
+  "315fa98f5f": "Smaller: 80 − 25 first (80 − 20 = 60, 60 − 5 = 55). Then 800 − 250.",
+  "673b4b41e4": "Act it out: Ali's 4 counters in a row. Make 3 rows of 4 for Sara. Count them.",
+  "5c86d8f7d4": "Choice of 2: is 7,481 closer to 7,400 or 7,500? Point on a line with 7,450 marked.",
+  "94882440bc": "Give the first step: × 4 arrows on top and bottom are drawn. Student does 2 × 4.",
+  "f1d94fba08": "Choice of 2: point to 3 or 8. Ask, which is on top?",
+  "13a630b652": "Prerequisite first: half of 8 is 4, so 1 half is 4 eighths. Then compare 3 eighths.",
+  "ed65e20065": "Say it first: student repeats, same denominator, compare the numerators. Then point to the longer of 2 fifths and 4 fifths.",
+  "67cb768f05": "Smaller: 1 fifth and 2 fifths first. Ask, which has more parts? Then 2 fifths and 4 fifths.",
+  "ef2b60ae12": "Prerequisite first: 1 half and 1 fourth. Ask, which part is bigger? Then 1 third and 1 seventh.",
+  "c1551b2886": "Give the first step: 3 fifths = 6 tenths is written. Student compares 7 tenths and 6 tenths.",
+  "f2188d1ae4": "Smaller: 3 eighths and 4 eighths first. Then 3 eighths and 7 eighths.",
+  "0ab8b3e43d": "Prerequisite first: 1 tenth and 1 fourth. Ask, which part is bigger? Then 3 tenths and 3 fourths.",
+  "9af7293b8b": "Give the first step: × 3 arrows are drawn. Student makes 2 fifths into fifteenths, then compares.",
+  "dc391ab81e": "Prerequisite first: 1 fifth and 1 ninth. Ask, which part is bigger? Then 4 fifths and 4 ninths.",
+  "9d89123896": "Smaller: 1 fourth and 2 fourths first. Then 1 fourth and 3 fourths.",
+  "4ce13169fe": "Choice of 2: show only the shaded 1 fourth and 1 third. Ask, which is longer?",
+  "98847717bb": "Fewer: do 4 tenths and 4 sevenths only. Ask first, which part is bigger, a tenth or a seventh?",
+  "4feffa8c24": "Prerequisite first: 1 eighth and 1 eleventh. Ask, which part is bigger? Then who has more.",
+  "ed1f903b44": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4e980db906": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cc270c3114": "Fewer: do 7 ninths and 4 ninths only. Cover the denominators and compare 7 and 4.",
+  "f5c49721fc": "Give the first step: 2 thirds = 4 sixths is written. Student compares 4 sixths and 5 sixths.",
+  "8439a2d2fb": "Fewer: do 2 thirds and 7 twelfths only. Give the fact: 3 × 4 = 12.",
+  "084c7ef912": "Prerequisite first: is 3 eighteenths more or less than 1 half? Half of 18 is 9. Then 7 tenths."
+ }
+}

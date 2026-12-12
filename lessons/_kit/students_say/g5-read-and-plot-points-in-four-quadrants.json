@@ -1,0 +1,30 @@
+{
+ "slug": "g5-read-and-plot-points-in-four-quadrants",
+ "scripts": {
+  "e8258131ec": "12 is *10 and 2*. | 8 × 10 = 80. / 8 × 2 = 16. / So 8 × 12 = [96].",
+  "98e10213a6": "The same distance / each hour, / so I *multiply*. | 3 × 4 = [12] km.",
+  "a4ec13f721": "The 3 angles / of a triangle / *make 180°*. | 50 + 60 = 110. / 180 − 110 = [70]°.",
+  "c4385e3634": "The first place / after the point / is *tenths*. | 7 tenths / is [0.7].",
+  "46d6178ca5": "*Left of 0* / is negative. | 3 steps left of 0 / is [−3].",
+  "2594c60520": "I go *across first*, / then up. | Across 4, up 2. / A is at [(4, 2)].",
+  "d1d6d2d374": "I count back / *past 0*. | 3 back 3 is 0. / Back 2 more. / 3 − 5 = [−2].",
+  "c075504e67": "I go *across first*: x. / Then up or down: y. / The axes make *4 quadrants*. | Negative x is / [left] of 0.",
+  "566585506b": "I go *across first*, / then up. | Right 3, up 2. / The point is [(3, 2)].",
+  "897c162ab3": "*Left of 0* / is negative. | Left 4, up 2. / B is at [(−4, 2)].",
+  "dd531baa44": "*Left and down* / are both negative. | Left 2, down 3. / The point is / [(−2, −3)].",
+  "d556fe0402": "*Down from 0* / is negative. | Right 4, down 1. / The point is [(4, −1)].",
+  "d25327d8e6": "I go *across first*, / then up or down. | P: right [2], down [4]. / Q: left [3], down [1].",
+  "da85620252": "I go *across first*, / then up or down. | Right 3, down 2. / E is at [(3, −2)]. / Tiny is [false].",
+  "222d290112": "The *signs* tell / the quadrant. | −4 is left. 5 is up. / Left and up / is the [2nd] quadrant.",
+  "14761bb1a7": "I go *across first*, / then up. | Left 1, up 3. / F is at [(−1, 3)].",
+  "0369316f72": "I go *across first*, / then down. | Right 2, down 5. / H is at [(2, −5)].",
+  "6fa310134c": "*Left and down* / are both negative. | (−3, −2) is in / the [3rd] quadrant.",
+  "b2fdafdfc2": "I go *across first*, / then up or down. / x is 0: stay at 0. | J: left [4], down [4]. / K: on the [y axis], / up [3].",
+  "78f14de706": "The 4th quadrant / is *right and down*. | I circle [(3, −2)] / and [(5, −1)].",
+  "deb95630e4": "I plot the points, / then *join them in order*. | 4 right angles. / It is a [rectangle].",
+  "255f035dc5": "I go *across first*, / then up or down. | Left 3, down 4. / T is at [(−3, −4)].",
+  "95fedb9b38": "The *signs* tell / the quadrant. | 2 is right. −6 is down. / Right and down / is the [4th] quadrant.",
+  "e694a63693": "I go *across first*, / then up or down. | M is at [(−5, −2)]. / N is at [(4, 4)].",
+  "e3e268bead": "*x comes first*. / Across, then up. | Left 2, up 4. / R is at [(−2, 4)]."
+ }
+}

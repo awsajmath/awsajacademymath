@@ -1,0 +1,30 @@
+{
+ "slug": "g2-reasoning-about-multiplication",
+ "scripts": {
+  "66e79db60f": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "6a17ce4ce7": "I start with the *greatest* coin / and count on. | 50, 60, [65]. / There are [65] dirhams.",
+  "c7201a160c": "7 and 3 make 10, / so 7 tens and 3 tens / make *10 tens*. | 70 + [30] = 100.",
+  "b899fcb3c7": "28 is 2 less than 30. / I take away 30, / then *add 2 back*. | 73 − 30 = [43]. / 43 + 2 = [45]. / 73 − 28 = [45].",
+  "2aa385560e": "× means / *groups of*. | 5 × 4 is / [5 groups of 4].",
+  "7f65651ea8": "*Multiply* is equal groups. / 2 rows of 5. | The array is [2 × 5].",
+  "d67bbb571e": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "52aad0c4ab": "I turn the array. / The factors change places. / The *total stays* the same. | 2 × 4 = 4 × 2. / Is it the same? [Yes].",
+  "17ac8320ec": "The factors change places. / The *total stays* the same. | 12 = 12. / 4 × 3 [=] 3 × 4.",
+  "b6a65f2234": "*Same factor*: / I compare the other number. / 6 is less than 7. | 12 is less than 14. / 2 × 6 [<] 7 × 2.",
+  "7987dd76e9": "*Same whole*, / more parts / means smaller parts. | 15 ÷ 3 = [5]. / 15 ÷ 5 = [3]. / 15 ÷ 3 [>] 15 ÷ 5.",
+  "59de97d1ef": "The factors change places. / The *total stays* the same. | 15 = 15. / 3 × 5 [=] 5 × 3.",
+  "6aa1f09680": "*Same factor*: 6. / 5 groups is more / than 4 groups. | 30 is greater than 24. / 5 × 6 [>] 4 × 6.",
+  "59ffff404c": "*Same whole*, / fewer parts / means bigger parts. | 18 ÷ 2 = [9]. / 18 ÷ 3 = [6]. / 18 ÷ 2 [>] 18 ÷ 3.",
+  "a30eb9279c": "*Same factor*: 8. / I need fewer / than 3 groups. | 3 × 8 > 8 × [2]. / [0], [1] or [2] / makes it true.",
+  "6650f6aaf8": "The factors change places. / The *total stays* the same. | 3 × 6 [=] 6 × 3.",
+  "62cea4e81c": "I look for *same factors*. / If none, I work out both. | 12 = 12, so [=]. / 24 = 24, so [=]. / 15 > 12, so [>].",
+  "b2296d8602": "The factors change places. / The *total stays* the same. | 32 = 32. / Tiny is [not correct]. / I circle [No].",
+  "694f0c19c2": "The factors change places. / The *total stays* the same. | 20 = 20. / 4 × 5 [=] 5 × 4.",
+  "6995eb3d38": "*Same factor*: 2. / 5 groups is more / than 4 groups. | 10 is greater than 8. / 5 × 2 [>] 4 × 2.",
+  "66ed3d1b2d": "Factors change places: equal. / *Same factor*: / I compare the other number. | 6 × 5 [=] 5 × 6. / 3 × 4 [<] 3 × 5. / 9 × 2 [>] 8 × 2.",
+  "ddaeb64c02": "*Same whole*, / more parts / means smaller parts. | 24 ÷ 2 [>] 24 ÷ 3. / 30 ÷ 10 [<] 30 ÷ 6. / 16 ÷ 2 [>] 16 ÷ 4.",
+  "daa2420512": "I find the *same factor*, / then compare / the other numbers. | 7 × 3 > [6] × 3. / 6 × 4 = 4 × [6]. / 2 × 9 < [10] × 2.",
+  "297daf7e22": "*Same whole*, / fewer parts / means bigger parts. | 20 ÷ 4 = [5]. / 20 ÷ 5 = [4]. / 20 ÷ 4 [>] 20 ÷ 5.",
+  "95f2ef9892": "*Divide* is sharing equally. / Fewer parts / means bigger parts. | 12 ÷ 4 = [3]. / 12 ÷ 3 = [4]. / A [plate] has more."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-checking-strategies",
+ "scripts": {
+  "be55f40bf4": "× 4 is *double*, / then double again. | Double 6 is [12]. / Double 12 is [24]. / 6 × 4 = [24].",
+  "ff5086d634": "6 tens is 5 or more, / so I *round up*. | 462 is between 400 and 500. / 462 rounds to [500].",
+  "72fe660a27": "Not enough ones? / I *exchange* 1 ten. / Not enough tens? Exchange 1 hundred. | 14 − 5 = [9]. / 12 − 4 = [8]. / 534 − 245 = [289].",
+  "0798246b09": "1 half and 2 fourths / cover the *same part* / of the whole. | 2 fourths is [equal to] 1 half. / I circle [a].",
+  "150ded959f": "The 2 parts / make the *whole*. | 150 + 50 = [200].",
+  "cb76f768a3": "*Subtract* undoes add. | 5 + 3 = 8, / and 8 − 3 = 5. / The inverse of add is [subtract].",
+  "40fb6c0f52": "I can add / in *any order*. | 5 + 3 = [8]. / 3 + 5 = [8]. / I circle [Yes].",
+  "cc2823965a": "One bar, / 4 *facts*. / Whole − part = the other part. | If 3,562 is the whole / and 2,747 is a part, / then [815] is the other part.",
+  "ca05550def": "One bar, 4 facts. / The parts change places. / The *whole stays* the same. | 2,747 + 815 = [3,562]. / 3,562 − 2,747 = [815]. / 3,562 − 815 = [2,747].",
+  "32a62fafd7": "5,803 is the *whole*. / Whole − part / = the other part. | 5,803 − 4,484 = [1,319]. / So the answer is [correct].",
+  "42cab69e00": "I *estimate* first. / I round to the nearest 100. | 2,400 − 1,200 = [1,200]. / So 1,049 is [too small]. / Ali has QR [1,149] left.",
+  "b190e4f1d8": "787 is the *whole*. / Whole − a part / checks the addition. | I circle [787 − 271] / and [787 − 516].",
+  "ed2f2cd9de": "To check a subtraction, / I add the 2 *parts*, / in any order. | I circle [1,162 + 1,202] / and [1,202 + 1,162].",
+  "e4d7720bb2": "The same addition / repeats the same *mistake*. / I check with the *inverse*. | 5,671 + 325 = [5,996]. / I circle [No].",
+  "9f18f8855f": "The parts change places. / The *whole stays* the same. | 2,160 + 2,403 = [4,563]. / 4,563 − 2,160 = [2,403]. / 4,563 − 2,403 = [2,160].",
+  "69f76316ac": "836 is the *whole*. / Whole − part / = the other part. | 836 − 465 = [371]. / So it is [correct].",
+  "79d04e4389": "To check a subtraction, / I add the 2 *parts*. | 1,105 + 1,306 = [2,411]. / Sara is right. I circle [Yes].",
+  "50c420611b": "I *estimate*: / 943 is about 900, / 627 is about 600. | 900 − 600 = [300]. / 1,570 is [far too big]. / The missing number is [316].",
+  "8480e49b17": "4,647 is the *whole*. / Whole − part / = the other part. | 4,647 − 1,432 = [3,215].",
+  "5c1bb2e087": "To check a subtraction, / I add the 2 *parts*. | 2,317 + 1,195 = [3,512], / not 3,412. / Mo is wrong. I circle [No].",
+  "4953b7060d": "To check a subtraction, / I add the 2 *parts*. | 415 + 152 = [567]. / So it is [correct].",
+  "300a124800": "5,006 is the *whole*. / Whole − a part / checks the addition. | 5,006 − 3,432 checks it. / I circle [a].",
+  "36460f9828": "I work it out / or use the *inverse*. | [True]. [True]. / 1,860 + 623 = [2,483], / not 2,493: [False].",
+  "ca5f4ba945": "I *exchange* across the 0. / Then I add back to check. | 5,203 − 1,189 = [4,014]. / 4,014 + 1,189 = [5,203].",
+  "8acea8de6e": "I *exchange* across / the 2 zeros. / Then I add back to check. | 6,004 − 729 = [5,275]. / 5,275 + 729 = [6,004]."
+ }
+}

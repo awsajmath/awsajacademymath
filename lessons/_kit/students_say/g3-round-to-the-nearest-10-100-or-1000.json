@@ -1,0 +1,31 @@
+{
+ "slug": "g3-round-to-the-nearest-10-100-or-1000",
+ "scripts": {
+  "f14efe8388": "*Multiply* is equal groups. / 8 groups of 6 / is 6 groups of 8. | 8, 16, 24, 32, 40, 48. / 8 × 6 = [48].",
+  "449b13e434": "The long hand counts / minutes in *5s*. / On the 3 is 15 minutes. | It is quarter past 7. / The time is [7:15].",
+  "73fb5c3df9": "A pentagon has 5 sides. / An octagon has *8 sides*. | 5 + 8 = [13]. / There are [13] sides.",
+  "392bcb9af2": "I *start with* QR 1, / then count on. / 100 dh make QR 1. | QR 1.50, QR 1.75, QR 1.80. / The total is QR [1] / and [80] dh.",
+  "4bf32d16e5": "2,478 has 2 thousands. / The *next thousand* is 3,000. | 2,478 is between / 2,000 and [3,000].",
+  "e78637e863": "I check the *ones digit*. / 8 is 5 or more. | 628 rounds to [630].",
+  "120b563788": "Thousands, hundreds, / tens, ones. / The *place* gives the value. | The hundreds digit / in 3,851 is [8].",
+  "012dc18a41": "Nearest 10: check the ones. / Nearest 100: the tens. / Nearest 1,000: the *hundreds*. | To round to 1,000, / I check the [hundreds digit].",
+  "a7a59bbcc0": "Nearest 10: / I check the *ones*. / 8 is 5 or more. | 2,478 rounds to [2,480].",
+  "34fbd2e403": "Nearest 100: / I check the *tens*. / 7 is 5 or more. | 2,478 rounds to [2,500].",
+  "cb777a9bfa": "Nearest 1,000: / I check the *hundreds*. / 4 is less than 5. | 2,478 rounds to [2,000].",
+  "fcf0c39d83": "Nearest 10: / I check the *ones*. / 5,836 is after halfway. | 5,836 rounds to [5,840].",
+  "669f690202": "Nearest 100: / I check the *tens*. / 1 is less than 5. | 9,515 rounds to [9,500].",
+  "24113f3865": "9,515 is *halfway*. / A 5 rounds up / to the next ten. | 9,515 rounds to [9,520].",
+  "6fb68f6a4c": "Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 9,515 rounds to [10,000].",
+  "a4880b97dc": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | [3,850], [3,900], / [4,000].",
+  "27c0a27236": "3,452 is between / 3,450 and 3,460. / It is *closer* to 3,450. | 3,452 rounds to [3,450].",
+  "15b4848233": "Nearest 100: / I check the *tens*. / 2 is less than 5. | 7,329 rounds to [7,300].",
+  "178d8ba516": "Nearest 1,000: / I check the *hundreds*. / 7 is 5 or more. | 6,700 rounds to [7,000].",
+  "193d992e6c": "Nearest 10: / I check the *ones*. / 6 is 5 or more. | 7,126 rounds to [7,130].",
+  "49a4e98ca5": "100: check *tens*. / 1,000: check *hundreds*. | 4,996 rounds to [5,000]. / 2,006 rounds to [2,000].",
+  "bd655c053f": "I check the digit / *to the right*. / 4, 0, 0: all less than 5. | 2,004 rounds to / [2,000], [2,000] and [2,000].",
+  "c78b3d27c6": "I check the digit / *to the right*. / 5 or more rounds up. | 8,962 rounds to [9,000]. / 1,705 rounds to [2,000]. / 7,511 rounds to [8,000].",
+  "c18380eec6": "4,500 to 5,499 / round to *5,000*. | I circle [4,500], [4,950], / [5,050] and [5,499].",
+  "2fe750df80": "Always start / from the *first number*. / 4,549 is before 4,550. | 4,549 rounds to [4,500]. / The answer is [No].",
+  "dad232657e": "2,550 to 2,649 / round to *2,600*. / They round to 3,000 too. | It could be [2,600]."
+ }
+}

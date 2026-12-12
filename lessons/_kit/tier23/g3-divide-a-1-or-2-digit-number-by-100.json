@@ -1,0 +1,26 @@
+{
+ "slug": "g3-divide-a-1-or-2-digit-number-by-100",
+ "lines": {
+  "f40c7383bb": "Give the fact: 5 × 3 = 15 is written. Student adds 3 more groups of 3.",
+  "e57801b438": "Pair it: 1 ÷ 10 = 0.1, then 6 ÷ 10. Ask, where did the digit go?",
+  "a25eac59de": "Prerequisite first: 15 − 2 and 1 ten exchanged for 10 ones. Then the ones column only.",
+  "5861cef559": "Point: show a meter stick. Count the 10s of cm to 100 together.",
+  "53e7472157": "Prerequisite first: say 40 is 4 tens. Then ask, 4 tens ÷ 10?",
+  "182e58abc3": "Give the first step: 0 in the ones is written. Student moves the 4 to the tenths.",
+  "faa617818a": "Pair it: 7 tenths is 0.7, then 7 hundredths is 0.07. Ask, what changed?",
+  "b3347a61ee": "Prerequisite first: 8 ÷ 10 = 0.8. Then ÷ 10 again to show ÷ 100.",
+  "9e6e3480e6": "Give the first step: 8 ÷ 10 = 0.8 is written. Student divides by 10 again.",
+  "dd88fb6cfc": "Fewer: move the 3 only, then the 2.",
+  "4c50c9db83": "Prerequisite first: 4 ÷ 100 = 0.04 and 8 ÷ 100. Ask, did Tiny move the 4?",
+  "692766bf76": "Pair it: 9 ÷ 10 = 0.9, then 90 ÷ 100. Ask, what is the same?",
+  "5dacfebd95": "Give the first step: 5 ÷ 10 = 0.5 is written. Student divides by 10 again.",
+  "642a93479e": "Fewer: do 0.5 = ? ÷ 100 only. Say 0.5 is 5 tenths, from 5 tens.",
+  "cbbe4dd0b0": "Fewer: check 40 ÷ 100 and 4 ÷ 100 only. Ask, which is 0.4?",
+  "a42b8cfb72": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "194ce51060": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7608f54e8a": "Give the first step: the 6 is in the tenths. Student moves the 4.",
+  "b16948e0cb": "Choice of 2: show only b) 0.86 and a) 8.6. Ask, which moved 2 places?",
+  "d6bddcd738": "Fewer: do 7 ÷ 100 and 45 ÷ 100 only.",
+  "db9b0a6914": "Give the first step: 23 + 35 = 58 dh is written. Student finds 58 ÷ 100."
+ }
+}

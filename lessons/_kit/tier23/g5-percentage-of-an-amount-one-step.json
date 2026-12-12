@@ -1,0 +1,31 @@
+{
+ "slug": "g5-percentage-of-an-amount-one-step",
+ "lines": {
+  "59e80c0cb3": "Smaller: 48 ÷ 4 first (halve to 24, halve to 12). Then 480 ÷ 4.",
+  "283b488c2b": "Pattern first: 1 L = 1,000 mL, 2 L = 2,000 mL. Then 4 L.",
+  "acd50934a1": "Smaller: x + 5 = 10 first. Then x + 15 = 40.",
+  "13f31eaaf9": "Fewer: count the 4 vertices on the top face only. Then ask, how many on the bottom?",
+  "0bb57f9fb4": "Give the split: 624 is 600 and 24 is written. Student halves each part.",
+  "01088c640d": "Smaller: 1 fourth of 8 first (2). Then 1 fourth of 20.",
+  "bbddcd9404": "Prerequisite first: 50% = 1 half. Then ask, how many lots of 10% make 100%?",
+  "39550510de": "Smaller: 1 fourth of 8 first (2). Then 1 fourth of 20.",
+  "cbd6b0dfec": "Smaller: 10% of 100 first (10). Then 10% of 120.",
+  "72b02de8bb": "Smaller: 50% of 20 first (10). Then 50% of 120.",
+  "6ace5bc388": "Give the first step: half of 120 = 60 is written. Student halves again.",
+  "83fa8489ea": "Fewer: find 10% only. Then ask, what are 2 lots of 12?",
+  "a406746a6c": "Smaller: 10% of QR 80 first (QR 8). Then QR 380.",
+  "66df8c0df0": "Smaller: 1% of 400 first (4). Then 1% of 4,000.",
+  "09815db6f2": "Choice of 2: to find 50%, divide by 2 or by 50? Try both on 100.",
+  "319a1604fc": "Choice of 2: show only a) 640 ÷ 25 and b) 640 ÷ 4. Ask, how many 25% make 100%?",
+  "bce17f918d": "Smaller: 50% of 24 first (12). Then 50% of 624.",
+  "78a379d31c": "Give the first step: 50% of 624 = 312 is written. Student halves 312.",
+  "f9404057d3": "Smaller: 10% of 340 first (34). Then 10% of 3,420.",
+  "05f9da5aa3": "Fewer: do 50% of 3,000 only. Then ask, what is half of 1,500?",
+  "2dee810728": "Partly done: 50% = 1,280 and 10% = 256 are written. Student adds, then subtracts from 2,560.",
+  "708a5251c7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0d93dc1ceb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a570aa755": "Give the fact: 10% of 250 = 25 is written. Student checks each card for 25.",
+  "b0b233eb6c": "Fewer: do the first 2 statements only. Give 1% means divide by 100.",
+  "1d32d3c68c": "Give the first step: 10% of 150 = 15 is written. Student doubles it."
+ }
+}

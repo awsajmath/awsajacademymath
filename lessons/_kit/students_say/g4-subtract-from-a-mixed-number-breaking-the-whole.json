@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+ "scripts": {
+  "6283ac517e": "7 groups of 8 / is *5 groups* and 2 groups. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "f96906054e": "A *multiple* of 6 / is in the 6 times table. | 6, 12, 18, 24, 30. / I circle [12] and [24].",
+  "67145695d3": "I count on / to the *next hour* first. | 3:40 to 4:00 is 20. / 4:00 to 4:15 is 15. / 20 + 15 = [35] minutes.",
+  "acf92a99f2": "6,482 is between / 6,000 and 7,000. / *Halfway* is 6,500. | 6,482 is before halfway. / It rounds to [6,000].",
+  "859c14e27a": "1 whole is / *5 equal fifths*. | 1 = [5] fifths.",
+  "4c1a2c261f": "Each whole is / *3 thirds*. / 4 × 3 = 12. | 4 = [12] thirds.",
+  "5a74a8c4db": "I make the *same denominator*. / 2 thirds = 4 sixths. | 4 sixths − 1 sixth / = [3 sixths].",
+  "e53de7d523": "Not enough fourths? / I *break a whole*. / 2 1/4 = 1 5/4. | 5 fourths − 3 fourths / = 2 fourths. / The answer is [1 and 2 fourths].",
+  "36b2b4aa86": "1 fourth = 3 twelfths. / Not enough: I *break a whole*. / 2 3/12 = 1 15/12. | 15 twelfths − 5 twelfths / = 10 twelfths. / So it is [1 and 10 twelfths].",
+  "a7230f990b": "1 fifth = 2 tenths. / Not enough: I *break a whole*. / 2 2/10 = 1 12/10. | 12 tenths − 7 tenths / = 5 tenths. / The answer is [1 and 5 tenths].",
+  "632635abe8": "Not enough sixths? / I *break a whole*. / 3 1/6 = 2 7/6. | 7 sixths − 5 sixths / = 2 sixths. / The answer is [2 and 2 sixths].",
+  "940e50efc8": "2 thirds = 4 sixths. / Not enough: I *break a whole*. / 2 1/6 = 1 7/6. | 7 sixths − 4 sixths / = 3 sixths. / The answer is [1 and 3 sixths].",
+  "b7ce9fbe18": "1 seventh = 2 fourteenths. / 2 is less than 6, / so A *breaks a whole*. | 6 sevenths = 12 fourteenths. / B has enough. / I circle [A].",
+  "9e6ed66751": "1 third = 2 sixths. / Not enough: I *break a whole*. / 4 2/6 = 3 8/6. | 8 sixths − 5 sixths / = 3 sixths. / The answer is [3 and 3 sixths].",
+  "504217b0d1": "Dora took 1 from 4. / Not enough: I *break a whole*. / 3 1/5 = 2 6/5. | 6 fifths − 4 fifths / = 2 fifths. / [2 and 2 fifths]. Dora is [wrong].",
+  "f313e98f1b": "Not enough thirds? / I *break a whole*. / 2 1/3 = 1 4/3. | 4 thirds − 2 thirds / = 2 thirds. / The answer is [1 and 2 thirds].",
+  "de1015f000": "Not enough tenths? / I *break a whole*. / 5 1/10 = 4 11/10. | 11 tenths − 8 tenths / = 3 tenths. / The answer is [4 and 3 tenths].",
+  "5f150fc934": "Step 1: I *break a whole*. / 4 1/6 = 3 7/6. / 1 third = 2 sixths. | 3 7/6 − 5/6 = [3 2/6]. / 3 2/6 − 2/6 = [3]. / [3] kg is left.",
+  "691aae3cd7": "Not enough fifths? / I *break a whole*. / 3 1/5 = 2 6/5. | 6 fifths − 4 fifths / = 2 fifths. / The answer is [2 and 2 fifths].",
+  "7cde6c1266": "1 fourth = 2 eighths. / Not enough: I *break a whole*. / 3 2/8 = 2 10/8. | 10 eighths − 7 eighths / = 3 eighths. / The answer is [2 and 3 eighths].",
+  "1f9f81610c": "Not enough fourths? / I *break a whole*. / 3 1/4 = 2 5/4. | 5 fourths − 3 fourths / = 2 fourths. / The answer is [2 and 2 fourths].",
+  "85e57ca85b": "Not enough fifths? / I *break a whole*. / 4 2/5 = 3 7/5. | 7 fifths − 3 fifths / = 4 fifths. / The answer is [3 and 4 fifths].",
+  "22f34bc77a": "4 fifths = 8 tenths. / Not enough: I *break a whole*. / 2 3/10 = 1 13/10. | 13 tenths − 8 tenths / = 5 tenths. / The answer is [1 and 5 tenths].",
+  "26a06a24f5": "1 third = 3 ninths. / Not enough: I *break a whole*. / 6 3/9 = 5 12/9. | 12 ninths − 5 ninths / = 7 ninths. / The answer is [5 and 7 ninths].",
+  "3188f42c67": "Not enough eighths, / so I *break a whole*. / Subtract makes it less. | 4 and 9 eighths − 3 eighths / = [4 and 6 eighths]. / Less than 5: [false]."
+ }
+}

@@ -46,7 +46,7 @@ L = dict(
         stem="First I ___. Then I ___. The answer is ___.",
     ),
     ido=[
-        dict(prompt="Find the answer. Make the denominators the same first.", svg=col(E((5, 6), "+", M(1, 2, 9), fs=34), E("−", (1, 2), "=", MB, fs=34), gap=2),
+        dict(prompt="Find the answer. Make the denominators the same first.", svg=E((5, 6), "+", M(1, 2, 9), "−", (1, 2), "=", MB, fs=30),  # picture fixes (G5): one line (the 2nd line began with a minus sign)
              work=True, a="15/18 + 22/18 − 9/18 = 28/18 = 1 10/18 = 1 5/9"),
         dict(prompt="How much more green paint than purple paint?",
              svg=story(["Green paint:", (2, 3), "L and", (3, 5), "L."], ["Purple paint:", (1, 4), "L and", (1, 6), "L."], fs=32),

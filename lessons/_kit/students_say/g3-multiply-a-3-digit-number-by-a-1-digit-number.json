@@ -1,0 +1,31 @@
+{
+ "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+ "scripts": {
+  "42cb328e7c": "0 tens: I *exchange* / from the hundreds first. | Ones: 15 − 8 = [7]. / Tens: 9 − 2 = [7]. / 305 − 128 = [177].",
+  "c50df6020a": "1 fourth is / the same as *2 eighths*. | 3 fourths = [6] eighths.",
+  "64412dbabc": "*Kilo* means 1,000. | 1 kg = [1,000] g.",
+  "289b5bc920": "A *right angle* / is a square corner. | A rectangle has / [4] right angles.",
+  "49f9cbd15c": "1 fourth is / the same as *2 eighths*. | 3 fourths = [6] eighths.",
+  "406c273841": "I multiply the *ones*, / then the *tens*. / 12 ones: I exchange 1 ten. | 9 tens + 1 = [10] tens. / 34 × 3 = [102].",
+  "2a2e6e2aeb": "*Multiply* is equal groups. / 7 groups of 6. | 7 × 6 = [42].",
+  "f044100767": "10 tens make / *1 hundred*. | 10 tens = [1] hundred.",
+  "37395a4cf5": "I multiply / each *place*. / 10 or more: I exchange. | I exchange when / a place has [10 or more].",
+  "a94ea68ebc": "*Multiply* is equal groups. / 4 groups of 243. / I multiply each place. | Ones: 12, tens: [17]. / Hundreds: 8 + 1 = [9]. / 243 × 4 = [972].",
+  "011a088fc0": "15 tens is / 1 hundred and 5 tens. / I *exchange* 1 hundred. | Hundreds: 6 + 1 = [7]. / 251 × 3 = [753].",
+  "5ecad85a9d": "0 ones: / I write *0* / to hold the place. | 15 tens is 1 hundred, 5 tens. / 150 × 3 = [450], not 45. / Tiny is wrong: [No].",
+  "503762b5d5": "No place has 10, / so *no exchange*. | 9 ones, 3 tens, / 6 hundreds. / 213 × 3 = [639].",
+  "3869794a65": "24 ones is / 2 tens and 4 ones. / I *exchange* 2 tens. | Tens: 4 + 2 = [6]. / 216 × 4 = [864].",
+  "705aa14371": "I must *add* / the exchanges. | Tens: 25 + 1 = [26]. / Hundreds: 5 + 2 = [7]. / 152 × 5 = [760]. Moe: [No].",
+  "382762a0b2": "I *estimate* first. / 247 is close to 250. | 250 × 4 = [1,000]. / 247 × 4 = [988]. / 988 is close to 1,000.",
+  "5f21821b8e": "No place has 10, / so *no exchange*. | 6 ones, 3 tens, / 9 hundreds. / 312 × 3 = [936].",
+  "4e954cfcb5": "I *exchange* twice. / 15 ones, then 31 tens. | Tens: 30 + 1 = [31]. / Hundreds: 5 + 3 = [8]. / 163 × 5 = [815].",
+  "e328b6d3dc": "Equal days: / I *multiply*. / 3 groups of 156. | Ones 18, tens [16]. / Hundreds: 3 + 1 = [4]. / 156 × 3 = [468] km.",
+  "b325ead578": "16 ones is / 1 ten and 6 ones. / I *exchange* 1 ten. | Tens: 4 + 1 = [5]. / 214 × 4 = [856].",
+  "5e7bfa6e67": "I *estimate* first. / 198 is close to 200. | 200 × 3 = [600]. / 198 × 3 = [594].",
+  "8d25084e85": "No place has 10, / so *no exchange*. | 8 ones, 8 tens, / 4 hundreds. / 122 × 4 = [488].",
+  "117e94168a": "30 ones is / 3 tens and 0 ones. / I *exchange* 3 tens. | Tens: 0 + 3 = [3]. / 106 × 5 = [530].",
+  "cc61b58169": "0 tens × 3 / is *0 tens*. / The 0 stays. | 301 × 3 = [903], not 933. / Tiny is wrong: [No].",
+  "920efb20e3": "I *estimate*: / 200 × 5 = 1,000. / 5 × 5 ends in 5. | 245 × 5 = [1,225]. / I circle [Both].",
+  "457bd1a244": "Equal grades: / I *multiply*. / 7 groups of 112. | Ones 14, tens [8]. / Hundreds [7]. / 112 × 7 = [784] students."
+ }
+}

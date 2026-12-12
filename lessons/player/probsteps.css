@@ -150,3 +150,15 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-side.ps-cardoff .ps-cardpic{display:none}
 .ps-layer.ps-side.ps-cardoff .ps-scroll .ps-notes{grid-row:2 / 4}
 .ps-notes.ps-small .ps-note.ps-now{font-size:calc(var(--psf) * .68)}
+/* rounding's "You decide: Rest or Up?" (M14, mockup D; probsteps.js decideHTML) */
+.ps-decide{display:flex;gap:.6em;margin:.45em 0 .2em;flex-wrap:wrap}
+.ps-dec{flex:1 1 6em;min-height:46px;min-width:46px;padding:.25em .8em;border-radius:.4em;font:inherit;font-weight:800;font-size:1.15em;cursor:pointer;border:.14em solid}
+.ps-dec.ps-rest{background:#E8F0FE;border-color:#1565C0;color:#0D47A1}
+.ps-dec.ps-up{background:#FDF1E2;border-color:#C25E00;color:#8A4300}
+.ps-dec.ps-on{box-shadow:0 0 0 .18em #fff,0 0 0 .32em currentColor}
+.ps-dec:focus-visible{outline:3px solid #111;outline-offset:2px}
+.ps-dfb{display:block;font-weight:700;margin-top:.2em}
+.ps-dfb.ps-dok{color:#2E7D32}
+.ps-dfb.ps-dno{color:#B3261E}
+.ps-layer.ps-side.ps-rd .ps-scroll{grid-template-columns:minmax(0,1fr) minmax(0,clamp(300px,40%,640px))}
+.ps-rd .ps-decide{width:100%}

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Factors",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Factors-exit-1",
+   "n": 1,
+   "prompt": "List all the factors of 32.",
+   "kind": "text",
+   "answer_line": "___ ___ ___ ___ ___ ___",
+   "read_aloud": "Say: \"List all the factors of 32.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Factors",
+    "url": "lessons/g5-factors/",
+    "problem": "Exit 1"
+   },
+   "answer": "1, 2, 4, 8, 16, 32",
+   "answer_full": "1, 2, 4, 8, 16, 32",
+   "work": "<p class=\"frame\"><span class=\"box\" style=\"min-width:25mm;min-height:14mm\"></span> <span class=\"box\" style=\"min-width:25mm;min-height:14mm\"></span> <span class=\"box\" style=\"min-width:25mm;min-height:14mm\"></span> <span class=\"box\" style=\"min-width:25mm;min-height:14mm\"></span> <span class=\"box\" style=\"min-width:25mm;min-height:14mm\"></span> <span class=\"box\" style=\"min-width:25mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we list the factors of 32.",
+    "ell": "Read it aloud. Point to the stem strip.",
+    "tier2": "Counters allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G5_Factors-exit-2",
+   "n": 2,
+   "prompt": "Is 0.5 a factor of 11? Circle Yes or No. Explain.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Is 0.5 a factor of 11? Circle Yes or No. Explain.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Factors",
+    "url": "lessons/g5-factors/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. Factors are whole numbers. 11 has only 1 and 11.",
+   "answer_full": "No. Factors are whole numbers. 11 has only 1 and 11.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we decide if 0.5 is a factor of 11.",
+    "ell": "Read it aloud. Teach “explain” = say why.",
+    "tier2": "Forced choice first: is 0.5 a whole number?"
+   }
+  }
+ ]
+}

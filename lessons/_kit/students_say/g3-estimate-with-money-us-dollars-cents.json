@@ -1,0 +1,30 @@
+{
+ "slug": "g3-estimate-with-money-us-dollars-cents",
+ "scripts": {
+  "6481d5093f": "*Multiply* is equal groups. / 7 groups of 8. | 7 × 8 = [56].",
+  "3fd9135120": "QR 1 is *100 dh*. / QR 2 is 200 dh. | 200 + 45 = [245]. / QR 2 and 45 dh / = [245] dh.",
+  "c76978a88f": "352 is between / 300 and 400. / 5 tens: I *round up*. | 352 rounds to [400].",
+  "21d08822e7": "Not enough? / I *exchange* 1 / from the next column. | 1,000 − 350 = [650].",
+  "7aff0131a1": "I find the ends / and *halfway*. / Halfway is 45. | 46 is past 45. / 46 rounds to [50].",
+  "36a64b4728": "QR 6 is 600 dh. / QR 7 is 700 dh. / *Halfway* is 650 dh. | Halfway is / [QR 6 and 50 dh].",
+  "b46479472b": "QR 1 is *100 dh*. / QR 3 is 300 dh. | 300 + 40 = [340]. / QR 3 and 40 dh / = [340] dh.",
+  "dc6260c8f4": "An *estimate* / is a close answer. / I find the ends and *halfway*. | Halfway between QR 6 / and QR 7 is / [QR 6 and 50 dh].",
+  "4f098de508": "I find the ends / and *halfway*. / Halfway is QR 6 and 50 dh. | 55 dh is past 50 dh. / It is about [QR 7].",
+  "02c3092da4": "I find the ends / and *halfway*. / Halfway is 235 dh. | 234 dh is before halfway. / It is about [230] dh.",
+  "ddbba18c55": "I *round* each price, / then add. | About QR [5] and QR [3]. / 5 + 3 = [8]. / About [QR 8].",
+  "7c51ffcff6": "I find the ends / and *halfway*. / Halfway is QR 8 and 50 dh. | 49 dh is before 50 dh. / It is about [QR 8].",
+  "aaa8d83ce5": "*Halfway* / rounds up. | 395 dh is halfway. / It is about [400] dh.",
+  "9ba463ee13": "I *round* each price, / then add. / Both rounded up. | 7 + 3 = [10]. / About QR 10. / QR 10 is enough: [yes].",
+  "32d3e2790a": "I *round* each amount, / then add. | 4 + 6 = [10]. / About QR 10. / I circle [b].",
+  "6af6795744": "I find the ends / and *halfway*. / Halfway is QR 5 and 50 dh. | 20 dh is before 50 dh. / It is about [QR 5].",
+  "6c640530fc": "I *round* each amount, / then add. | 3 + 5 = [8]. / The total is about [QR 8].",
+  "516c705d3d": "I *round* each price, / then add. / 2 prices rounded up. | 6 + 2 + 4 = [12]. / About [QR 12]. / QR 12 is enough: [yes].",
+  "e8752ce428": "I find the ends / and *halfway*. | 55 dh is past 50 dh. / QR 6 and 55 dh / is about [QR 7].",
+  "40e9f02ea9": "I *round* each price, / then add. | 5 + 3 = [8]. / About [QR 8].",
+  "e77945af36": "I find the ends / and *halfway*. / Halfway is QR 7 and 50 dh. | 80 dh is past 50 dh. / It is about [QR 8].",
+  "75ef0aabaf": "I find the ends / and *halfway*. / Halfway is 145 dh. | 146 dh is past halfway. / It is about [150] dh.",
+  "cb199299d1": "*Halfway* / rounds up. | QR 6 and 50 dh / rounds to [QR 7]. / It is [false].",
+  "a0256c7c90": "*Halfway* / rounds up. / Before halfway rounds down. | I circle [QR 3 and 60 dh] / and [QR 4 and 45 dh].",
+  "dc3d9b4e94": "I *round* the price, / then subtract. | The bag is about QR [9]. / 20 − 9 = [11]. / The change is about [QR 11]."
+ }
+}

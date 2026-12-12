@@ -1,0 +1,32 @@
+{
+ "slug": "k-estimate-on-a-number-line-to-50",
+ "scripts": {
+  "ed4e7952bd": "I touch each star *once*. / The last number is how many. | There are [8] stars.",
+  "b251af21e9": "A circle is *round*. / It has no corners. | The circle is / [the 3rd shape].",
+  "3419c7984f": "*In all* means both groups. / I count on from 4. | 4 and 3 make [7]. / 4 + 3 = [7].",
+  "0269d2f0de": "*1 more* is the next number. / 19 and 1 more / make 2 tens. | 1 more than 19 / is [20].",
+  "81ea2927b1": "The marks go up / by *1*. | 41, 42, 43, / [44].",
+  "c9fc8ef015": "*Halfway* is the middle. | Halfway from 0 to 10 / is [5].",
+  "9dd63ae0d6": "Less goes *left*. / More goes *right*. | 7 goes / to the [right].",
+  "8e640ce402": "An *estimate* / is a good guess. / I find *halfway* first. | Then I see which end / it is [closer to].",
+  "2385e88e92": "24 sits under 4. / 29 sits under 9. / The lines are the *same*. | 24 is a little / [left of 25]. / 29 is close to [30].",
+  "1eaea3fdf9": "*Halfway* is 35. / 32 is less than 35. | 32 goes [left of halfway], / near [30].",
+  "66a0eda733": "*Halfway* is 45. / 47 is more than 45. | 47 goes [right of halfway], / between [45 and 50].",
+  "6b9a1d2c82": "*Halfway* is 25. / 24 is just before halfway. | I circle [C].",
+  "0672418f40": "An *estimate* can be / more than 1 number. | It could be [41], [42], / [43] or [44].",
+  "4d565f63f4": "The arrow is *closer to 40*. / A little less than 40. | It is about [39].",
+  "84c8f17dba": "*Halfway* is 25. / 28 is more than 25. | 28 goes [right of 25]. / Tiny is [wrong].",
+  "5675fc1662": "*Halfway* is 45. / Less goes left. | 43 is less than 45. / 43 goes [left of 45].",
+  "cbbff1e381": "*Halfway* is 35. / More goes right. | 38 goes [right of 35].",
+  "2a1eb78d2d": "*Halfway* is 25. / Less goes left. | 23 is less than 25. / 23 goes [left of 25].",
+  "f198b545cd": "*Halfway* is 45. / More goes right. | 48 is more than 45. / 48 goes [right of 45].",
+  "f466c7a861": "*Halfway* is the middle. / The ends are 20 and 40. | Halfway is [30].",
+  "20007ab79c": "*Halfway* is 25. / Less goes left. / More goes right. | 22 goes [left of 25]. / 27 goes [right of 25].",
+  "c87b761afc": "I read *both ends*. / The ends are 20 and 40. | Halfway is [30]. / 31 is [just past 30].",
+  "e321fd4c3a": "The arrow is *closer to 40*. / A little more than 40. | It is about [41].",
+  "e9eaf9b62f": "*Halfway* is 40. / The ends are 30 and 50. | A is about [34]. / B is [40]. / C is about [47].",
+  "e000e2f55e": "*Halfway* is 45. / 46 is just past halfway. | I circle [B].",
+  "4418f05d39": "*Halfway* is 35. / I see which end is *closer*. | The first is about [31]. / The second is about [37].",
+  "c7751a701e": "*Between* means / after 30, before 35. | [31], [32], [33] / or [34]."
+ }
+}

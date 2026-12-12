@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-by-10-100-and-1000",
+ "scripts": {
+  "09dd61a87e": "*Divide* undoes multiply. | 7 × 8 = 56, / so 56 ÷ 7 = [8].",
+  "ebe877a924": "× 100: each digit is / *100 times* as much. / Digits move 2 places left. | 34 × 100 = [3,400].",
+  "be6343bbd5": "I *count on* / from 368 to 1,000. | 2 + 30 + 600 = [632]. / 1,000 − 368 = [632].",
+  "0649a5677b": "A *right angle* / is a square corner. | It has a right angle. / It is a [right] triangle.",
+  "357cea5019": "× 100: digits move / 2 places *left*. | 3.2 × 100 = [320].",
+  "72169261ad": "The digit's place / gives its *value*. / 6 is in the hundredths. | The 6 is worth [0.06], / [6 hundredths].",
+  "35c57f0a13": "÷ 100: digits move / 2 places *right*. | 4,200 ÷ 100 = [42].",
+  "be632dabf9": "÷ 10: every digit moves / 1 place *right*. / The point stays still. | 45 ÷ 10 = [4.5].",
+  "29799736c0": "÷ 10 goes *down* 1 row. / ÷ 100 goes down 2 rows. | 3 ÷ 10 = [0.3]. / 80 ÷ 100 = [0.8].",
+  "63447a7463": "÷ 10: every digit moves / 1 place *right*. | 210 ÷ 10 = [21].",
+  "575088f39d": "÷ 1,000: digits move / 3 places *right*. / A 0 holds the ones. | 210 ÷ 1,000 = [0.21].",
+  "6b477b5b0a": "÷ 100: every digit moves / 2 places *right*. | 43.4 ÷ 100 = [0.434].",
+  "69a773be1e": "The digits *stay the same*. / Each time they move / 1 more place right. | [123], [12.3], / [1.23], [0.123].",
+  "f8a63c55e3": "÷ 20 is ÷ 2, / then *÷ 10*. | 40.8 ÷ 2 = [20.4]. / 20.4 ÷ 10 = [2.04].",
+  "abe535ed03": "I find *both sides* first. | 5.7 ÷ 10 = [0.57]. / 57 ÷ 100 = [0.57]. / They are [equal].",
+  "f29aa25d0d": "÷ 10: every digit moves / 1 place *right*. | 64 ÷ 10 = [6.4].",
+  "bf75c86393": "÷ 100: digits move / 2 places *right*. | 48 ÷ 100 = [0.48]. / I circle [b].",
+  "cd3c4b07f4": "÷ 100: digits move / 2 places *right*. / A 0 holds the ones. | 35 ÷ 100 = [0.35].",
+  "176e89b6d9": "I count the *places*. / 10 is 1, 100 is 2, / 1,000 is 3. | 29 ÷ 10 = [2.9]. / 614 ÷ 1,000 = [0.614]. / 7.5 ÷ 100 = [0.075].",
+  "830eee3259": "I count the *places*, / then check. | [True], [false], [true]. / 5,400 ÷ 100 = [54].",
+  "0e1d7ba579": "÷ 100: digits move / 2 places *right*. | 506 ÷ 100 = [5.06]. / 2.4 ÷ 100 = [0.024].",
+  "777434e607": "Every digit moves / 2 places *right*. / 63.00 is still 63. | 63 ÷ 100 = [0.63]. / Jo is [not correct].",
+  "93a6ee2040": "I count how many places / the digits *moved*. | 332 ÷ [1,000] = 0.332. / [50.9] ÷ 10 = 5.09. / 20.7 ÷ 100 = [0.207].",
+  "eeb94f487d": "÷ 10 three times / is the same as *÷ 1,000*. | [58.6], [5.86], [0.586]. / 586 ÷ 1,000 = [0.586].",
+  "1f719884a4": "*Every* digit moves / 2 places right, the 0s too. | 3,006 ÷ 100 = [30.06]. / Tiny is [not correct]."
+ }
+}

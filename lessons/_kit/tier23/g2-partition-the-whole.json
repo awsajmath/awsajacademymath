@@ -1,0 +1,30 @@
+{
+ "slug": "g2-partition-the-whole",
+ "lines": {
+  "fe6dcfdefb": "Smaller: 2 groups of 5 first (5, 10). Then 4 groups of 5.",
+  "4b61aac331": "Fewer: 2 coins only, 50 dh and 25 dh (75). Then add the 5 dh coin.",
+  "593c92796f": "Prerequisite first: 6 hundreds, 2 tens, 4 ones (624). Then show 0 tens: 604.",
+  "71770584e3": "Choice of 2: show 1 half and 1 fourth on 2 strips the same size. Ask, which part is greater? Then 1 third and 1 fifth.",
+  "3411be93a3": "Give the fact: 5 and 5 make 10. Then 6 and what make 10?",
+  "674608f044": "Smaller: a bar of 3 parts with 1 shaded first (1 third). Then 2 of 5.",
+  "e28e6407de": "Smaller: a bar of 4 parts first. Then count the 8 parts.",
+  "ff04ed3ef5": "Smaller: 1 half + 1 half = 1 whole first. Then 3 sevenths + 4 sevenths.",
+  "74649ff18c": "Smaller: 2 halves shaded first (2 halves is 1 whole). Then 4 fourths.",
+  "2cb819af7f": "Smaller: 1 half + 1 half = 1 first. Then 1 third + 2 thirds.",
+  "d61bd53806": "Prerequisite first: 7 − 3 = 4 with cubes. Then say it in sevenths.",
+  "35824eb6f5": "Give the fact: 2 and 3 make 5. Student says 2 fifths + 3 fifths.",
+  "c4d218b6bc": "Prerequisite first: 5 and what make 8? Then say the other part in eighths.",
+  "319ff04eb2": "Smaller: 2 halves = 1, true or false? Then 6 sixths = 1.",
+  "9859b86aa2": "Fewer: find 1 way only, 1 fourth + 3 fourths. Then ask, is there another?",
+  "cbb1a5a1b3": "Give the fact: 4 and 2 make 6. Student says the missing sixths.",
+  "a79b9fb267": "Prerequisite first: 3 and what make 9? Then say it in ninths.",
+  "14af4ddd8e": "Give the fact: 7 and 3 make 10. Student writes 3 tenths.",
+  "9ff113a46c": "Prerequisite first: 2 and what make 7? Then say it in sevenths.",
+  "30d2a4acb1": "Give the first step: 12 + 9 = 21 is written. Student finds 28 − 21.",
+  "fde642fbbe": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6f1ece91a7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4fee9ef878": "Fewer: 2 fractions only, 5 fifths and one that is not 1. Ask, are the numbers the same?",
+  "5d99d345f1": "Smaller: 2 parts first, 3 sixths + 3 sixths. Then 1 + 2 + ? = 6.",
+  "8e4ae925a7": "Prerequisite first: 3 + 3 = 6. Ask, is 6 the same as 8? Then find 3 + ? = 8."
+ }
+}

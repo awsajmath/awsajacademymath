@@ -1,0 +1,30 @@
+{
+ "slug": "g5-area-of-a-triangle-counting-squares",
+ "lines": {
+  "88b87c53b8": "Give the fact: 10 × 8 = 80 is written. Student takes away one 8.",
+  "75c1c683ca": "Smaller: 1 row of 6 first, then 2 rows. Then 3 rows.",
+  "431bce31f5": "Choice of 2: is 3,650 closer to 3,000 or 4,000? Show 3,500 as the middle first.",
+  "765b511d12": "Partly done: 12 hundreds ÷ 4 = 3 hundreds is written. Student shares the tens, then the ones.",
+  "4ca14462c3": "Smaller: count 1 row of 4 first. Then 2 rows, then 3 rows.",
+  "e9caa4dba3": "Act it out: cut a paper square in half and put the halves back together. Say, 2 halves make 1.",
+  "2f23651645": "Smaller: half of 6 first, then half of 10. Then 16 is 10 and 6.",
+  "c78776f5c5": "Act it out: cut 2 paper squares on the diagonal. Join 2 halves to make 1. Then count.",
+  "1eda688afb": "Give the first step: the 4 halves are paired and written as 2 full. Student adds the 6 full squares.",
+  "ac753b092c": "Give the first step: the 6 halves are paired and written as 3 full. Student adds the 6 full squares.",
+  "0e979fabde": "Give the first step: the square 4 × 4 = 16 is written. Student halves it.",
+  "ff322e1283": "Fewer: count the full squares row by row first: 0, 1, 2, 3, 4, 5 = 15. Then pair the 6 halves.",
+  "6c95e1a425": "Act it out: cut out the 2 half squares and join them. Then add the 1 full square.",
+  "e32e31cde8": "Fewer: sort 4 cut squares only. Ask, more than half or less than half?",
+  "4afafed95f": "Give the first step: the 6 by 5 rectangle (30) is drawn. Student halves it.",
+  "e69880683d": "Give the first step: the 4 halves are paired and written as 2 full. Student adds the 6 full squares.",
+  "a160b15d74": "Fewer: count the full squares row by row first: 0, 1, 2, 3, 4, 5 = 15. Then pair the 6 halves.",
+  "9255621a45": "Partly done: a 4 by 4 square is drawn lightly. Student draws a diagonal and counts.",
+  "5b63a29413": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5ec0f48d61": "Give the first step: the 4 halves are paired and written as 2 full. Student adds the 2 full squares.",
+  "1d3feb4e62": "Smaller: 2 halves make 1 first. Then 4 halves make 2.",
+  "38e7872ef4": "Give the first step: the 8 halves are paired and written as 4 full. Student adds the 12 full squares.",
+  "09e2aea00e": "Fewer: count A and B only. Ask, which is 8?",
+  "c29f8479b1": "Give the first step: the 6 by 5 rectangle (30) is drawn. Student halves it to check the estimate.",
+  "e963054b70": "Give the first step: the 6 halves are paired and written as 3 full. Student adds the 6 full squares."
+ }
+}

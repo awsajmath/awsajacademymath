@@ -1,0 +1,30 @@
+{
+ "slug": "g3-describe-position-using-coordinates",
+ "scripts": {
+  "3cc3c2141d": "9 × 3 is / 9 *groups* of 3. | 9 × 3 = [27].",
+  "6dff736e66": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 62 − 28 = [34].",
+  "85db6b030f": "More equal parts / means *smaller parts*. | 1 third is [greater] / than 1 fifth.",
+  "844d19e7e1": "*Perimeter* is the distance / all the way around. | 6 + 4 + 6 + 4 / = [20] cm.",
+  "2a2b78c6da": "*Horizontal* goes across, / like the floor. | The horizontal line / is [A].",
+  "949bd6663e": "*Vertical* goes up and down, / like a wall. | The vertical line / is [B].",
+  "54dcaa49bb": "I count the *jumps* / from 0. | The arrow is at [5].",
+  "c06fc876cd": "*Coordinates* say across first, / then up. / (1, 4) is a different place. | (4, 1) is [4] across / and [1] up.",
+  "9d44c1da13": "*Across* first, / then up. | [4] across, [1] up. / The triangle is at [(4, 1)].",
+  "20c35664ba": "The *y-coordinate* / tells how far up. | The [star] and the [hexagon] / are both [4] up.",
+  "055cca0f9c": "0 is a *number*, / so I write it. | 2 across, [0] up. / It is [(2, 0)]. / Tiny is [not right].",
+  "f1b957760d": "*Across* first, / then up. | 2 across, 3 up / is [(2, 3)]. / [Sara] is right.",
+  "479b36a6d1": "*Across* first, then up. / On the x-axis / it is 0 up. | A is [(1, 6)]. / B is [(5, 4)]. / C is [(3, 0)].",
+  "f703a465ee": "*Across* first, / then up. | The cross is [(2, 6)]. / The star is [(5, 4)].",
+  "0782c683e5": "*Across* first, / then up. | A [(4, 1)], B [(2, 4)], / C [(4, 7)], D [(6, 4)].",
+  "5b07cbf3f0": "*Across* first, / then up. | 3 across, 5 up. / The circle is at [(3, 5)].",
+  "9e9229be89": "*Across* first, / then up. | A [(6, 9)], B [(2, 7)], / C [(2, 1)], D [(8, 1)].",
+  "1aaa0688f1": "On the y-axis / it is *0 across*. | 0 across, 8 up / is [(0, 8)]. / [Sara] is right.",
+  "d4b2355ca8": "*Across* first, / then up. | P is at [(5, 3)].",
+  "f0166f420a": "*Across* first, / then up. | 2 across, 4 up / is point [B].",
+  "c03ac2f7d1": "*Across* first, / then up. | A is at [(2, 4)]. / B is at [(5, 1)].",
+  "634fd36ef3": "The *first number* / tells across. | 5 is the [x-coordinate].",
+  "90e871b027": "On the y-axis, 0 across. / On the x-axis, *0 up*. | G is at [(0, 5)]. / H is at [(4, 0)].",
+  "91ecdb1fbe": "*Across* first, / then up. | The square is at [(7, 9)]. / The triangle is at [(3, 4)].",
+  "5e03f41c88": "A *vertex* is a corner. / Across first, then up. | The vertices are [(1, 6)], / [(3, 9)] and [(5, 6)]."
+ }
+}

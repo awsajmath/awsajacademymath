@@ -1,0 +1,30 @@
+{
+ "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+ "scripts": {
+  "a9bf839a14": "6 × 9 is 5 nines / and *1 more* nine. | 45 + 9 = [54]. / 6 × 9 = [54].",
+  "53f762d7f9": "I count each part / by *layers*, / then add the parts. | 8 + 4 = [12]. / There are [12] cubes.",
+  "8dcc69809c": "A triangle's angles / *sum to 180°*. | 60 + 70 = [130]. / 180° − 130° = [50°].",
+  "16fb4c3159": "The *denominator* 5 / shares 30 into 5 equal parts. | 30 ÷ 5 = [6]. / 2 × 6 = [12]. / 2 fifths of 30 is [12].",
+  "f24eba5d2b": "A *right angle* / is a square corner. | A rectangle has / [4] right angles.",
+  "a575a4525e": "*Arrows* show / parallel sides. | A has 1 pair. / B has [2] pairs. / I circle [B].",
+  "3da77d019b": "*Ticks* show / equal sides. | A rhombus has / [4] equal sides.",
+  "c6ff43cde7": "A shape has *all the properties* / of the shapes above it. | A square is a [rectangle], / a [rhombus], a [parallelogram] / and a [quadrilateral].",
+  "1883c04662": "A square has / *all the properties* / above it. | It has [5] names: / quadrilateral, parallelogram, / rectangle, rhombus, square.",
+  "1dfa00a5f0": "Right angles: *rectangle*. / Equal sides: *rhombus*. / Both meet at square. | The middle boxes are / [rectangle] and [rhombus].",
+  "f2b9e162d4": "A rectangle has / 4 right angles, / but not always 4 *equal sides*. | It is a [quadrilateral], / a [parallelogram] / and a [rectangle].",
+  "f517db1733": "A rectangle needs / *4 right angles*. / Every square has them. | All squares are rectangles: / [true].",
+  "9efa885dd1": "A square needs / 4 right angles / and *4 equal sides*. | All rectangles are squares: / [false].",
+  "135ea3b6f8": "A *parallelogram* has / 2 pairs of parallel sides. | I circle / [2 pairs of parallel sides].",
+  "bdfc9d8df3": "A rhombus has / *4 equal sides*, / but no right angles. | It is a [quadrilateral], / a [parallelogram] / and a [rhombus].",
+  "e8f8b1b53b": "A parallelogram needs / *2 pairs* of parallel sides. / Every rhombus has them. | All rhombuses are parallelograms: / [true].",
+  "fe0ecc02c2": "Turning a shape / does *not change* / its angles. | A rectangle has / [4] right angles.",
+  "5534ba384c": "A rectangle needs / *4 right angles*. / Not all parallelograms have them. | All parallelograms are rectangles: / [false].",
+  "8bb07d6058": "A rectangle needs / *4 right angles*. / A square has them. | A square is a rectangle / because it has / [4 right angles].",
+  "c7e3a8514f": "Every *quadrilateral* has 4 sides. / Sides and angles / give its best name. | For example: [square], / [rectangle], [trapezoid].",
+  "4588cc4118": "A *parallelogram* has / 2 pairs of parallel sides, / even with another name. | I circle [A], [C] and [E].",
+  "d07c122ac2": "A rhombus needs / *4 equal sides*. / Every square has them. | A square is a rhombus / because it has / [4 equal sides].",
+  "490c8a0499": "This parallelogram has / no right angles. / Its sides are *not all equal*. | It is a [quadrilateral] / and a [parallelogram].",
+  "0b9a0c0588": "4 equal sides: / rhombus or square. / *No right angles*: not a square. | My best name / is [rhombus].",
+  "58338c514f": "A rhombus needs / *4 equal sides*. / Every square has them. | All squares are rhombuses: / [true]."
+ }
+}

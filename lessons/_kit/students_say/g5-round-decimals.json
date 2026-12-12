@@ -1,0 +1,31 @@
+{
+ "slug": "g5-round-decimals",
+ "scripts": {
+  "82126d6fd0": "9 sevens is / 10 sevens *take away 1 seven*. | 7 × 10 = 70. / 70 − 7 = 63. / So 7 × 9 = [63].",
+  "4cb6775f15": "I line up the points / and compare / *place by place*. | 6 tenths is less than 7 tenths. / 289.68 [<] 289.7.",
+  "cb19ac4440": "I find *1 fourth* first. / Then I take 3. | 24 ÷ 4 = [6]. / 6 × 3 = [18].",
+  "88db493590": "47 is *40 and 7*. | 56 × 40 = 2,240. / 56 × 7 = 392. / 56 × 47 = [2,632].",
+  "6ba882ac11": "I find *1 fourth* first. / Then I take 3. | 24 ÷ 4 = [6]. / 6 × 3 = [18].",
+  "c292399808": "*Halfway* is 4,350. / 4,372 is past it. | 4,372 rounds / to [4,400].",
+  "b6d7a27602": "10 equal steps / from 2 to 3. / Each step is *0.1*. | 7 steps past 2. / The arrow is at [2.7].",
+  "eed7bcde5c": "*Decimal places* are / the digits after the point. | 2, 1, 3. / 5.213 has [3] decimal places.",
+  "064da590e4": "I find the 2 ends / and mark *halfway*. / I round to the nearer end. | 2.4 is closer to 2, / so it rounds to 2. / Halfway rounds [up].",
+  "c4aaea4dd3": "*Halfway* is 6.5. / 6.7 is past it. | 6.7 is closer to 7. / It rounds to [7].",
+  "ad265ed11b": "The ends are 5.4 and 5.5. / *Halfway* is 5.45. / 5.47 is past it. | 5.47 rounds / to [5.5].",
+  "01747171fd": "The ends are 3.82 and 3.83. / *Halfway* is 3.825. / 3.821 is before it. | 3.821 rounds / to [3.82].",
+  "ff4448c90b": "*Halfway* is 2.5. / 2.8 is past it. | 2.8 is closer to 3 / than 2. / It rounds to [3].",
+  "084002503c": "2.5 is / *exactly halfway*. / Halfway rounds up. | 2.5 rounds to [3]. / Tiny is [false].",
+  "639feb2c62": "I look at / the *next digit* / after the place. | Whole: [7]. / Tenth: [7.3]. / Hundredth: [7.35].",
+  "316e95b483": "I look at / the *next digit* / after the place. | Whole: [3,086]. / Tenth: [3,086.2]. / Hundredth: [3,086.16].",
+  "313b55ba3f": "*Halfway* is 3.5. / 3.3 is before it. | 3.3 is closer to 3. / It rounds to [3].",
+  "4ef7126e88": "The ends are 5.6 and 5.7. / *Halfway* is 5.65. / 5.63 is before it. | 5.63 rounds / to [5.6].",
+  "1fa74dcf42": "The ends are 0.8 and 0.9. / *Halfway* is 0.85. / 0.89 is past it. | 0.89 rounds / to [0.9].",
+  "55e39a70cf": "I *add* first. / Then I round / to the nearest tenth. | 2.46 + 1.38 = [3.84]. / 3.84 rounds / to [3.8] kg.",
+  "3cde002265": "I look at / the *next digit* / after the place. | Whole: 8 tenths, so [7]. / Tenth: 4 hundredths, / so [6.8].",
+  "decdf77d04": "22.745 is / *exactly halfway*. / Halfway rounds up. | 22.745 rounds / to [22.75].",
+  "931438c6a0": "7.5 up to 8.49 / rounds to *8*. / Halfway rounds up. | I circle [a) 7.5] / and [b) 8.49].",
+  "bbdeea1c9e": "The ends are 2.09 and 2.10. / *Halfway* is 2.095. / 2.094 is before it. | 2.094 rounds / to [2.09].",
+  "a8b566e7ae": "I look at / the *next digit* / after the place. | Whole: [12]. / Tenth: [12.2]. / Hundredth: [12.21].",
+  "38d5a91248": "The next tenth / after 4.9 / is *5.0*. | 4.96 is past 4.95. / It rounds to [5.0]. / Tiny is [false]."
+ }
+}

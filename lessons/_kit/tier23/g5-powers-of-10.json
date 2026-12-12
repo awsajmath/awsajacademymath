@@ -1,0 +1,31 @@
+{
+ "slug": "g5-powers-of-10",
+ "lines": {
+  "a5d3c5de33": "Give the split: 12 is 10 and 2 is written. Student does 8 × 10 and 8 × 2.",
+  "c832d7f403": "Pattern first: 1 hour = 60 minutes, 2 hours = 120 minutes. Then 3 hours.",
+  "32a0c569f5": "Smaller: 1 third of 6 first (2). Then 1 third of 18.",
+  "afb4f3a1e5": "Act it out: fold a paper square across, then corner to corner. Count the folds that match.",
+  "b74755589c": "Smaller: 3 × 10 first (30). Then 34 × 10.",
+  "55e9306946": "Smaller: 50 ÷ 10 first (5). Then 500 ÷ 10.",
+  "e3f77db2fe": "Smaller: how many tens in 100 first (10)? Then 300.",
+  "4e4fbf3281": "Pattern first: 256 × 10 = 2,560, then × 10 again. Ask, how many places in all?",
+  "cc441c7eb1": "Fewer: do 256 × 100 only. Then ask, what is 1 more place left?",
+  "f64b470ce6": "Smaller: one-tenth of 480 first (48). Then 48,310.",
+  "76410e8cc7": "Partly done: 314 × 100 = 31,400 is written. Student moves 1 more place left.",
+  "62f7726e7f": "Fewer: move 500 down 2 rows only (5). Then 8,000 and 70,000.",
+  "2204cfca7d": "Fewer: do 63 to 6,300 only. Count the places the 6 moved.",
+  "8e59ca059c": "Give the first step: 24 × 1,000 = 24,000 is written. Student divides by 100.",
+  "8ff0c03857": "Fewer: do 35 × 10 = 350 first, then × 10 again. Ask, is that 35 × 20?",
+  "bf57429ffa": "Pattern first: 47 × 10, 47 × 100, then 47 × 1,000.",
+  "e4577976f6": "Fewer: do 612 × 10 only. Then 1 more place for × 100.",
+  "4052fa4983": "Smaller: 58 × 10 first (580). Then 58 × 100.",
+  "35803ec172": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a4743c1c80": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "420a76f48f": "Smaller: one-tenth of 39,000 first (3,900). Then 1 more place right.",
+  "324230273f": "Choice of 2: show only b) 8,500 and c) 85,000. Count the places the 8 moved.",
+  "a28e6f75ef": "Fewer: check × 100 and × 20 only. Then × 10 × 10.",
+  "bbb6ddf7a3": "Fewer: do ? × 100 = 52,000 only. Ask, what undoes × 100?",
+  "d37c2b9b5a": "Point: point to the 6 in each answer on a chart. Student says how many places it moved.",
+  "fc1dd84775": "Fewer: find 1 week only (1,200 ÷ 10). Then 100 weeks."
+ }
+}

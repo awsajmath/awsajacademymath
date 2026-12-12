@@ -1,0 +1,26 @@
+{
+ "slug": "pk-conceptual-subitising",
+ "scripts": {
+  "b32e2b17f8": "One touch, / *one number*. | 1, 2, 3, 4. / [4] bees.",
+  "a36f0ccd22": "A *double* is / 2 groups the same. | 3 and 3 / make [6].",
+  "53ac68b2c2": "*1 less* is / the number before. | 1 less than 6 / is [5].",
+  "ada18df4f5": "A *rectangle* has / 4 sides, 4 corners. | I circle / [the rectangle].",
+  "cd285e9ee4": "I *see* 4 corners / and 1 in the middle. | 4 and 1 / make [5].",
+  "714fbcb076": "*In all* means / both groups. | 2 and 3 / make [5].",
+  "bf6fd14ae3": "I see the *parts*. / Then I say / the whole. | A part is / [a small group] / I can see.",
+  "296bcdae96": "I *see* 4. / I *see* 2. | [4] is a part. / [2] is a part. / The whole is [6].",
+  "5c731d7f00": "New parts, / the *same whole*. | [3] is a part. / [3] is a part. / The whole is [6].",
+  "f5f12d3e65": "4 is a part. / I *see* 4 more. | [4] is a part. / The whole is [8].",
+  "4cf7b3a564": "I *see* 2. / I *see* 6. | [2] is a part. / [6] is a part. / The whole is [8].",
+  "fa654b8526": "New parts, / the *same whole*. | [5] is a part. / [3] is a part. / The whole is [8].",
+  "a72b4ed744": "I *see* 5. / I *see* 2. | [5] is a part. / [2] is a part. / The whole is [7].",
+  "a7ef41acab": "New parts, / the *same whole*. | [4] is a part. / [3] is a part. / The whole is [7].",
+  "751786f522": "I see the *parts*, / then the whole. | 5 and 1 / make [6].",
+  "8d54a99dc1": "I see the *parts*, / then the whole. | 5 and 2 / make [7].",
+  "f439400a46": "I see the *parts*, / then the whole. | [6] and [1] make 7. / [4] and [3] / make 7 too.",
+  "5be7772de3": "I see the *parts*, / then the whole. | 2 and 6 / make [8].",
+  "4e3e46c5b9": "A loop shows / each *part*. | I loop [4]. / I loop [2].",
+  "db8b2b152e": "Each *color* / is a part. | [4] red, [3] blue. / The whole is 7.",
+  "6814682af4": "I see the *parts*, / then the whole. | 4 and 4 / make 8. / [The bottom card]."
+ }
+}

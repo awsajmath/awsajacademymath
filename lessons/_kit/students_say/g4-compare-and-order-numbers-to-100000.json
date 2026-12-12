@@ -1,0 +1,31 @@
+{
+ "slug": "g4-compare-and-order-numbers-to-100000",
+ "scripts": {
+  "cbfdda7c84": "8 sixes is 5 sixes / and *3 more* sixes. | 30 + 18 = [48]. / 8 × 6 = [48].",
+  "c6eb73bf05": "*Kilo* means 1,000. | 1 kg is / [1,000] g.",
+  "11d7a39024": "I take away / the *hundreds*, / then the tens. | 700 − 200 = [500]. / 500 − 50 = [450]. / 700 − 250 = [450].",
+  "4d431d0f8b": "Every corner / of a rectangle / is a *right angle*. | A rectangle has / [4] right angles.",
+  "d59df7974b": "I start at / the *greatest place*. / The first different digit decides. | 6 tens is more / than 2 tens. / 3,562 [>] 3,526.",
+  "b0a3b34d6a": "I compare / the *thousands* first. / 7 is the greatest. | [7,345] is / the greatest.",
+  "d428944c72": "The digit's *place* / gives its value. | The 5 is in / the [thousands] place. / It is worth [5,000].",
+  "11db693c9a": "I start at / the *greatest place*. / The first different digit decides. | 5 hundreds is more / than 4 hundreds. / 22,566 is [greater than] 22,421.",
+  "d5ddaa3e89": "I start at / the *greatest place*. / The first different digit decides. | 5 hundreds is more / than 4 hundreds. / 22,566 [>] 22,421.",
+  "a934544b22": "I line up / the *ones*. / More digits means greater. | 0 ten thousands / is less than 2. / 7,996 [<] 21,253.",
+  "4834f3c087": "*Fewest digits* / is the least. / Then I compare places. | [321], [2,213], / [2,302], [3,210].",
+  "da0a54f289": "I start at / the *greatest place*. / The first different digit decides. | 1 ten is less / than 7 tens. / 53,418 [<] 53,472.",
+  "a35c3bbd36": "I start at / the *greatest place*. / The first different digit decides. | 1 thousand is more / than 0 thousands. / 81,227 [>] 80,999.",
+  "92a786b6c6": "*Descending* means / greatest first. / Most digits is greatest. | [11,022], [5,122], / [5,109], [99].",
+  "25b9052dcf": "I line up / the *ones*. / More digits means greater. | 34,975 is [greater]. / Hamad is [wrong]. / I circle [False].",
+  "f272f19638": "Numbers get greater / to the *right*. | B is further right. / [38,890] is greater. / I circle [b].",
+  "2d7f90d6ec": "I start at / the *greatest place*. / The first different digit decides. | 1 ten is less / than 2 tens. / 45,312 [<] 45,321.",
+  "9a1297eaf4": "I start at / the *greatest place*. / The first different digit decides. | 1 hundred is less / than 2 hundreds. / 96,121 [<] 96,211.",
+  "82631e443a": "I start at / the *greatest place*. / The first different digit decides. | 6 thousands is more / than 5 thousands. / 726,189 [>] 725,189.",
+  "f799368293": "I start at / the *greatest place*. / The first different digit decides. | 5 hundreds is more / than 3 hundreds. / 418,532 [>] 418,352.",
+  "5a863a2e89": "*More digits* / means greater. / Least to greatest. | [908], [972], / [9,000], [90,000].",
+  "b737e4f6a9": "*Fewest digits* / is the least. / Then I compare places. | [6,241], [62,401], / [62,410], [64,210].",
+  "a0d2b1ba63": "I work out / each side *first*. | 4,000 + 10,000 = [14,000]. / 14,000 [>] 13,000.",
+  "9846560240": "I compare each / with *50,500*. | I circle [55,000] / and [51,000].",
+  "6c1f8d75f6": "The thousands are the same. / The *hundreds* decide. / The digit is less than 4. | It can be / [0], [1], [2] / or [3].",
+  "2383d9ba64": "I start at / the *greatest place*. / The first different digit decides. | 2 thousands is more / than 1 thousand. / It is [true]."
+ }
+}

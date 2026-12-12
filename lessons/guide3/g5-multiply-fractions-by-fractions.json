@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we multiply a fraction by a fraction.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to multiply a fraction or a mixed number by a whole number.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/3 of 6?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 6/40 in simplest form?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Multiply the numerators, multiply the denominators, then simplify.",
    "ask": "What is 1/2 × 1/3?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "The overlap shows the product.",
    "ask": "What is 1/2 × 1/3?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Multiply the tops, then the bottoms.",
    "ask": "What is 2/3 × 4/5?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Shade 1/4 one way and 1/3 the other way.",
    "ask": "What is 1/4 × 1/3?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Shade 3/4 one way and 1/2 the other way.",
    "ask": "What is 3/4 × 1/2?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "6 is the same as 6/1.",
    "ask": "What is 2/5 × 6?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Check if 6/12 can be simplified.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is the area of the rectangle?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Work it out first.",
    "ask": "What is your answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Area means multiply the sides.",
    "ask": "What is your answer?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 4/5 × 2/3?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 1/5 × 1/2?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Tops times tops, bottoms times bottoms.",
    "ask": "What is your answer?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Shade 2/3 one way and 1/2 the other way.",
    "ask": "What is 2/3 × 1/2?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Simplify by dividing by 2.",
    "ask": "What is 3/8 × 2/5?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Think about what number times 10 makes 50.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find the area of the garden, then 2/3 of it.",
    "ask": "What area do the flowers cover?",
    "look_for": {

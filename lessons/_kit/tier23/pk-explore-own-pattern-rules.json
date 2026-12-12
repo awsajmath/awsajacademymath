@@ -1,0 +1,23 @@
+{
+ "slug": "pk-explore-own-pattern-rules",
+ "lines": {
+  "99d22837d2": "Smaller: count 2 fingers first, then 4. Say the last number again.",
+  "f1ca150ce7": "Choice of 2: show only the full cup and the empty cup. Ask, which has water to the top?",
+  "a23892dad7": "Smaller: show 2 boxes of 2 first and count the boxes: 1, 2. Then all 3.",
+  "c2a296fee8": "Choice of 2: show only a sun picture and the moon picture. Ask, which is night?",
+  "dbca9e368d": "Say it first: chant fish, duck, fish, duck with the class. Then ask, what comes after fish?",
+  "044cb08544": "Smaller: show only flower, flower, leaf once and say it. Then find the matching card.",
+  "314c3ea8dc": "Smaller: copy a rule of 2, stone, shell, 2 times. Then a longer line.",
+  "bd05b3e67d": "Say it first: chant stone, shell, stone, shell. Then point to where stone comes again.",
+  "01e71167ce": "Partly done: fill all but the last gap. Say stone, then ask, what comes next?",
+  "b9a811965e": "Prerequisite first: copy a 2-part rule, purple, red, 2 times. Then add green.",
+  "a74cfdf17f": "Partly done: the 2 red cubes are placed. Child adds only the blue cube for the stone.",
+  "e16a71dc4a": "Fewer: fill only the next 2 counters, red, yellow. Then keep going around.",
+  "4f9ca2284a": "Smaller: show only the first 4 things of each line. Ask, which goes again?",
+  "a2a2282c78": "Partly done: the first shell, stone is drawn. Child draws only shell, stone again.",
+  "c55a027141": "Fewer: color only one repeat, purple, red, green. Say each color first.",
+  "69dd6335b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5675c58d26": "Choice of 2: cover all but the first 4 things of each line. Ask, which goes cup, spoon, cup, spoon?",
+  "cd3315130a": "Prerequisite first: color a 2-part rule, red, blue, 2 times. Then shell, shell, stone."
+ }
+}

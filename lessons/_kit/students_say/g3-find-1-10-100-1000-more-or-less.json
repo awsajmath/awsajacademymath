@@ -1,0 +1,29 @@
+{
+ "slug": "g3-find-1-10-100-1000-more-or-less",
+ "scripts": {
+  "cb66f51931": "× 4 is *double*, / then double again. | Double 9 is 18. / Double 18 is 36. / 9 × 4 = [36].",
+  "4be9ffb9fc": "*Divide undoes multiply*. / 4 groups of what / make 28? | 4 × [7] = 28.",
+  "81dec3ed09": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 73 − 28 = [45].",
+  "491a0464ce": "The long hand / counts in *5s*. | The long hand on 5 / is [25] minutes. / It is [3:25].",
+  "ebef0f95b6": "The digit's *place* / gives its value. | 3,615 has / [6] hundreds.",
+  "3f1df3701e": "10 more: / only the *tens* digit / changes. | 3 tens become 4 tens. / 10 more than 132 / is [142].",
+  "3ff1700338": "10 tens make / *1 hundred*. | Ten tens make / one [hundred].",
+  "3c3caf850b": "Only the *matching place* / changes. / 10 in a place: I exchange. | I exchange [10 for 1] / in the next place.",
+  "f890665fa4": "Only the *matching place* / changes. | More: [4,615], [3,715], [3,625], [3,616]. / Less: [2,615], [3,515], [3,605], [3,614].",
+  "b0e1acd58c": "10 hundreds make / *1 thousand*. / I exchange. | 100 more than 4,907 / is [5,007].",
+  "d0c471697f": "10 ones make / *1 ten*. / I exchange. | 1 more than 1,239 / is [1,240].",
+  "081402f656": "0 tens: / I *exchange* 1 hundred / for 10 tens. | 10 less than 1,302 / is [1,292].",
+  "6d95de0b39": "Only the *matching place* / changes. | 100 less: [3,467]. / 10 less: [3,557]. / 10 more: [3,577]. 100 more: [3,667].",
+  "5677ba5317": "I work *backwards*: / take 1,000 away. | 3,562 − 1,000 = [2,562]. / Tiny is [not correct].",
+  "74f102009f": "100 more: / only the *hundreds* digit / changes. | The number is [2,436]. / 100 more is [2,536].",
+  "afdea393b3": "10 less: / only the *tens* digit / changes. | The number is [3,251]. / 10 less is [3,241].",
+  "126d22e1dc": "1,000 more or less: / only the *thousands* digit / changes. | 1,000 more is [5,523]. / 1,000 less is [3,523].",
+  "6fd233a854": "10 hundreds make / *1 thousand*. / I exchange. | 100 more than 2,942 / is [3,042].",
+  "b2e9825178": "0 in the place: / I *exchange* 1 / from the next place. | 10 less than 5,813 is [5,803]. / 100 less than 9,101 is [9,001].",
+  "959b4d5f06": "10 hundreds make / *1 thousand*. / A place holds 1 digit. | 100 more than 8,950 / is [9,050]. / Rosie is [not correct].",
+  "564dd5741a": "10 hundreds make / *1 thousand*. / I exchange. | 100 more than 3,904 / is [4,004].",
+  "78b8abe28e": "I work *backwards*: / take 1,000 away. | Ron's number is [2,942].",
+  "2527bd8efb": "Only the *matching place* / changes. / 10 hundreds make 1 thousand. | [2,806], [2,896], 2,906, / [2,916], [3,006].",
+  "8234f68812": "1 more counter / changes *1 place* / by 1. | I circle [2,314], / [1,324] and [1,315]."
+ }
+}

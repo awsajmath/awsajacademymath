@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-a-triangle",
+ "scripts": {
+  "2f03ea453c": "6 groups of 7 / is 5 groups *and 1 more group*. | 35 + 7 = [42]. / 6 × 7 = [42].",
+  "e510e0cf38": "An *acute* angle / is less than 90°. | 35° is acute. / I circle [C].",
+  "57c215b376": "*Area* counts the squares inside. / Area = length × width. | 7 × 4 = [28]. / The area is [28] square cm.",
+  "b5a7ce2899": "The parts are the *same size*. / The denominator stays. | 5 ninths + 2 ninths / = [7 ninths].",
+  "aa94a75982": "I add the *tens*, / then the ones. | 92 + 40 = 132. / 132 + 7 = [139].",
+  "b0895811fd": "I *count up* / from 139 to 180. | 139 + 1 = 140. / 140 + 40 = 180. / 180 − 139 = [41].",
+  "788036f74a": "Angles on a *straight line* / add to 180°. | a = 180° − 125° / = [55°].",
+  "e307a54ede": "Angles in a triangle / *add to 180°*. / The 3 corners make a straight line. | 60° + 50° + 70° / = [180°].",
+  "cd898e15bd": "Angles in a triangle / *add to 180°*. | 70 + 50 = 120. / 120 + 60 = [180]. / The sum is [180°].",
+  "21f491bc8b": "Angles in a triangle / *add to 180°*. / 92 + 47 = 139. | x = 180° − 139° / = [41°].",
+  "470d6dde1a": "Angles in a triangle / *add to 180°*. / The square is 90°. | 90 + 32 = 122. / p = 180° − 122° / = [58°].",
+  "c2f0b51df6": "Angles in a triangle / *add to 180°*. / 65 + 45 = 110. | x = 180° − 110° / = [70°].",
+  "023708ce9a": "Angles in a triangle / *add to 180°*. / The square is 90°. | 90 + 28 = 118. / y = 180° − 118° / = [62°].",
+  "94fa0ebfef": "An *obtuse* angle / is more than 90°. / 2 obtuse angles are more than 180°. | 100° + 100° = [200°]. / Tiny is [false].",
+  "7f6fca7296": "The 3 angles must / add to *exactly 180°*. | 90 + 45 + 45 = [180]. / I circle [b].",
+  "abe02f5645": "Angles in a triangle / *add to 180°*. / 50 + 60 = 110. | a = 180° − 110° / = [70°].",
+  "fb779c114d": "Angles in a triangle / *add to 180°*. / 40 + 100 = 140. | b = 180° − 140° / = [40°].",
+  "b26b969389": "Angles in a triangle / *add to 180°*. / 35 + 75 = 110. | d = 180° − 110° / = [70°].",
+  "c34dce5ce6": "Angles in a triangle add to 180°. / The square is 90°. / The other 2 are *equal*. | 180 − 90 = 90. / 90 ÷ 2 = [45]. / a = [45°].",
+  "51cf091fd1": "Angles in a triangle / *add to 180°*. / 58 + 37 = 95. | x = 180° − 95° / = [85°].",
+  "bbea11e4f3": "Angles in a triangle / *add to 180°*. / The square is 90°. | 90 + 45 = 135. / c = 180° − 135° / = [45°].",
+  "7cfc82ecc7": "The 3 angles must / add to *exactly 180°*. / 90 + 80 + 20 = 190. | I circle [50, 60, 70], / [100, 40, 40] / and [60, 60, 60].",
+  "d53e49c125": "Tiny left out *60°*. / I add both angles: / 45 + 60 = 105. | x = 180° − 105° / = [75°]. / Tiny is [false].",
+  "e6b6be9fed": "x and y make / 180 − 60 = 120. / y is *2 times* x: 3 parts. | 120 ÷ 3 = 40. / x = [40°]. / y = [80°].",
+  "0fa65c508c": "Angles in a triangle / *add to 180°*. / The square is 90°. | 90 + 37 = 127. / p = 180° − 127° / = [53°]."
+ }
+}

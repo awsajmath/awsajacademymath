@@ -30,7 +30,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Write 7 tenths<br>as a decimal.{big("{B}")}', a="0.7", slide="Write 7 tenths as a decimal."),
-        dict(q=f'Complete.{big(sf(2, 5) + " = " + fbx(d=10))}', a="4/10", slide="2/5 = ___ tenths"),
+        dict(q=f'Complete.{big(sf(2, 5) + " = " + fbx(d=10))}', a="4/10 (4 tenths)", slide="2/5 = ___ tenths"),
         dict(q=f'Write {sf(1, 2)}<br>as a decimal.{big("{B}")}', a="0.5", slide="Write 1/2 as a decimal."),
     ],
     intro=dict(
@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Simplify first. Then write the decimal.", work=fr(sf(146, 200) + " = " + fbx(d=100) + " = {B}"),
              a="÷ 2: 73/100 = 0.73"),
         dict(prompt="8 does not go into 100. Make the denominator 1,000.", work=fr(sf(1, 8) + " = " + fbx(d="1,000") + " = {B}"),
-             a="× 125: 125/1,000 = 0.125"),
+             a="× 125: 125/1000 = 0.125"),
         dict(prompt="Tiny says: “3/100 = 0.3.” Circle Yes or No.",
              work=yes_no() + fr(sf(3, 100) + " = {B}"), a="No. 3 hundredths is 0.03."),
     ],
@@ -72,13 +72,13 @@ L = dict(
              work=tf_rows(sf(1, 4) + " = 0.25", sf(2, 5) + " = 0.25", sf(94, 200) + " > 0.37"),
              a="True. False (2/5 = 0.4). True (94/200 = 47/100 = 0.47)."),
         dict(stars=3, prompt="8 does not go into 100. Make the denominator 1,000.",
-             work=fr(sf(3, 8) + " = " + fbx(d="1,000") + " = {B}"), a="× 125: 375/1,000 = 0.375"),
+             work=fr(sf(3, 8) + " = " + fbx(d="1,000") + " = {B}"), a="× 125: 375/1000 = 0.375"),
         dict(stars=3, prompt="Find which is greater: 3/5 or 0.58. Explain.", work=fr("{B} is greater.") + lines(1),
              a="3/5. 3/5 = 60/100 = 0.6, and 0.6 > 0.58."),
     ],
     exit=[
         dict(wide=True, prompt="Write 17/20 as a decimal.", work=fr(sf(17, 20) + " = " + fbx(d=100) + " = {B}"), a="85/100 = 0.85"),
-        dict(wide=True, prompt="Write 137/500 as a decimal.", work=fr(sf(137, 500) + " = " + fbx(d="1,000") + " = {B}"), a="274/1,000 = 0.274"),
+        dict(wide=True, prompt="Write 137/500 as a decimal.", work=fr(sf(137, 500) + " = " + fbx(d="1,000") + " = {B}"), a="274/1000 = 0.274"),
     ],
 )
 
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “100 or 1,000?”, then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and a known-facts card (1/2 = 0.5, 1/4 = 0.25, 1/10 = 0.1) on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: the hundred square and the × loop to 100. Leave the 1,000 problems and the comparison (★★★) until 100 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>17/20 = 85/100 = 0.85: × to make 100.</li><li>137/500 = 274/1,000 = 0.274: uses 1,000 when 100 will not work.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>17/20 = 85/100 = 0.85: × to make 100.</li><li>137/500 = 274/1000 = 0.274: uses 1,000 when 100 will not work.</li></ul>
 <h4>Show call</h4><p>True or false: 94/200 > 0.37. “Simplify, then compare.” (47/100 = 0.47, so true.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I multiply the numerator and the denominator by ___ to make ___.” “___ out of 100 is ___.”</p><h4>Support</h4><p>Hundred squares, a place value chart with tenths, hundredths and thousandths, a multiplication chart.</p>""",
@@ -150,7 +150,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we simplify first.", point="200 is too big. ÷ 2 top and bottom: 73/100 = 0.73.",
         say="“Can we halve to get 100?”", ell="Frame: “I divide the numerator and the denominator by 2.”",
         tier2="Halve each number with a partner.", watch="Writing 1.46. Response: “146 out of 200 is less than 1 whole.”", tools=[DG(73)]),
-    _gd(intro="In this problem we use 1,000 as the denominator.", point="8 does not go into 100, but 8 × 125 = 1,000. 1/8 = 125/1,000 = 0.125.",
+    _gd(intro="In this problem we use 1,000 as the denominator.", point="8 does not go into 100, but 8 × 125 = 1,000. 1/8 = 125/1000 = 0.125.",
         say="“8 does not go into 100. What about 1,000?”", student="“8 does not go into 100, so I use 1,000.”",
         ell="Teach “thousandths”: 3 places after the point.", tier2="Give 8 × 125 = 1,000 on a card.",
         watch="Writing 0.8 or 0.18. Response: “Make 1,000 first, then read 3 places.”", tools=[PV("0.125")]),
@@ -185,8 +185,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Make each fraction out of 100. 2. Write it as a decimal. 3. Compare. 4. Circle True or False.",
         tell="“Make it out of 100 before you decide.”", ell="Teach True = right, False = not right.", tier2="Hundred squares to shade.",
         watch="Calling 94/200 > 0.37 false because 94 is big. Response: “Simplify first: 47/100.”", tools=[DG(47)]),
-    _gd(intro="In this problem we use 1,000 as the denominator.", point="★★★ 8 × 125 = 1,000, so 3 × 125 = 375: 375/1,000 = 0.375.",
-        steps="1. 8 × 125 = 1,000. 2. 3 × 125 = 375. 3. 375/1,000 = 0.375.", tell="“1/8 = 125/1,000. 3/8 is 3 times that.”",
+    _gd(intro="In this problem we use 1,000 as the denominator.", point="★★★ 8 × 125 = 1,000, so 3 × 125 = 375: 375/1000 = 0.375.",
+        steps="1. 8 × 125 = 1,000. 2. 3 × 125 = 375. 3. 375/1000 = 0.375.", tell="“1/8 = 125/1000. 3/8 is 3 times that.”",
         ell="Frame: “8 does not go into 100, so I use 1,000.”", tier2="Give 1/8 = 0.125; add 0.125 three times.",
         watch="Writing 0.38 or 0.3. Response: “Thousandths have 3 places after the point.”", tools=[PV("0.375")],
         reveals="Uses 1,000 when 100 will not work. Skip if overloaded."),
@@ -199,7 +199,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write 17/20 as a decimal.", point="× 5: 85/100 = 0.85.", reveals="× to make 100.",
         ell="Read it aloud.", tier2="Allow a multiplication chart.", watch="Writing 0.17. Note it; reteach the × loop."),
-    _gd(intro="In this problem we write 137/500 as a decimal.", point="500 × 2 = 1,000, so 137 × 2 = 274: 274/1,000 = 0.274.",
+    _gd(intro="In this problem we write 137/500 as a decimal.", point="500 × 2 = 1,000, so 137 × 2 = 274: 274/1000 = 0.274.",
         reveals="Uses 1,000 when 100 will not work.", ell="Read it aloud.", tier2="Allow a place value chart.",
         watch="Writing 0.137. Note it; reteach making 1,000."),
 ]): p["guide"] = g

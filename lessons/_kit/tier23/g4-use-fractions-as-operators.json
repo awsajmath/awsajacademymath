@@ -1,0 +1,30 @@
+{
+ "slug": "g4-use-fractions-as-operators",
+ "lines": {
+  "201e835244": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "6cccd9837f": "Choice of 2: 3,400 or 3,500? Show halfway, 3,450, on a line first.",
+  "d4580fc4e5": "Smaller: 5 fourths first (1 and 1 fourth). Then 9 fourths.",
+  "f192a9595f": "Smaller: 40 − 16 first (one exchange). Then 400 − 165.",
+  "e2f3d90083": "Smaller: 5 fourths first (1 and 1 fourth). Then 9 fourths.",
+  "3c954eb8e8": "Give the fact: 3 × 4 = 12 is written. Student says 12 ÷ 3.",
+  "24ed1e6ff9": "Prerequisite first: 4 fourths make 1 whole. Then 8 fourths.",
+  "80ffeb2ad4": "Smaller: 2 × 1 fifth first (2 fifths). Then 2 × 3 fifths.",
+  "ad9af2da16": "Fewer: do 1 third of 6 only, 6 ÷ 3. Then show 6 thirds on the bar.",
+  "4e7c5f3f6d": "Fewer: do 1 third of 6 only, 6 ÷ 3. Then count 6 thirds on the bar.",
+  "4e11f8464f": "Give the first step: 1 third of 6 = 2 is written. Student finds 2 thirds.",
+  "c288a6c3cc": "Fewer: do 1 fourth of 12 only, 12 ÷ 4. Then 12 fourths.",
+  "89a9e48571": "Give the first step: 1 fourth of 12 = 3 is written. Student finds 3 fourths.",
+  "9f2ddaa770": "Prerequisite first: is 5 a factor of 7? Then 7 fifths as a mixed number.",
+  "089e309ac3": "Give the first step: 750 ÷ 5 = 150 is written. Student finds 2 fifths.",
+  "bb52603299": "Smaller: 1 fourth of 8 first. Then 1 fourth of 20.",
+  "0e616667dd": "Give the first step: 12 ÷ 6 = 2 is written. Student multiplies by 5.",
+  "b72766cfd1": "Give the first step: 24 ÷ 4 = 6 is written. Student multiplies by 3.",
+  "855e577d8a": "Give the fact: 2 thirds × 9 = 6 is written. Student checks 1 card at a time.",
+  "bd9fc6fbb2": "Fewer: check Annie only, 42 ÷ 7 = 6, then 6 × 3. Then Teddy.",
+  "6c9aa27507": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0a8d07c9ce": "Fewer: line 1 only, 1 fifth × 10 and 10 ÷ 5. Then line 2.",
+  "02375fd7a3": "Give the first step: 3 × 5 = 15 tenths is written. Student says 15 tenths as a mixed number.",
+  "c17c13e78e": "Fewer: find day 1 only, 3 eighths of 120. Then day 2.",
+  "95962f0571": "Give the first step: 25 ÷ 5 = 5 is written. Student multiplies by 4."
+ }
+}

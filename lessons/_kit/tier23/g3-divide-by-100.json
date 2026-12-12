@@ -1,0 +1,29 @@
+{
+ "slug": "g3-divide-by-100",
+ "lines": {
+  "776c3bc317": "Prerequisite first: 7 + 8 = 15 alone. Then 47 + 38, exchanging 10 ones for 1 ten.",
+  "63bee036c1": "Smaller: 500 − 125 first, then 5,000 − 1,250. Say where you exchange.",
+  "135a4ef55a": "Choice of 2: show only 3 and 4, and 5 and 2. Multiply each pair.",
+  "ffd9dd8a73": "Smaller: count the sides of a square first, then the pentagon.",
+  "9ac3f0c9d2": "Prerequisite first: 10 tens make 100. Then 10 hundreds make 1,000.",
+  "bbc3666487": "Prerequisite first: 30 ÷ 10 = 3. Then 300 ÷ 10.",
+  "f949c6c451": "Smaller: 300 = ? hundreds first, then 800.",
+  "86dade0b3e": "Prerequisite first: 4,300 ÷ 10 = 430. Then ÷ 10 again: 43.",
+  "8a270c40e1": "Smaller: 300 ÷ 100 with 3 counters first, then 700 ÷ 100.",
+  "0fb3569baa": "Smaller: 1,100 ÷ 100 first (10 hundreds and 1 hundred), then 2,100 ÷ 100.",
+  "66c0552dd9": "Give the first step: the 4 moves to the tens. Student moves the 3 and reads 43.",
+  "5842cfd111": "Smaller: 300 dates in boxes of 100 first, then 900.",
+  "78ac04faea": "Smaller: 200 dirhams first (QR 2), then 600 dirhams.",
+  "5170c0ed1d": "Prerequisite first: 100 × 2 = 200, so 200 ÷ 100 = 2. Then 100 × ? = 1,600.",
+  "a44e0e176a": "Prerequisite first: count in 100s to 500 on fingers. Then 500 ÷ 100.",
+  "9f7012e293": "Choice of 2: show only b) 80 and 800. Move the 8 two places right.",
+  "e218691e10": "Give the first step: 1,000 = 10 hundreds is written. Student adds 3 hundreds.",
+  "6fd9934290": "Fewer: check 600 ÷ 100 = 6 only, then 3,000 ÷ 100 = 300.",
+  "6c5acaca62": "Choice of 2: show 70 and 700 on the chart. Ask, which moved 2 places right?",
+  "80835d1d6b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c007e70d6a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8fa4e23f9c": "Give the first step: the 2 moves to the tens. Student moves the 5 and reads 25.",
+  "b2f6501675": "Fewer: do 100 × ? = 1,800 only. Ask, how many hundreds in 1,800?",
+  "043e739902": "Give the first step: Sara has 43 gems is written. Student does Yousef, then adds."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-count-vertices-on-3d-shapes",
+ "scripts": {
+  "10541c88cd": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "619523b6f4": "I count each side *once*. | A hexagon has [6] sides.",
+  "e959cc663a": "A rod is *1 ten*. / A cube is *1 one*. | [5] tens / and [2] ones / is [52].",
+  "8e87be732b": "Add *tens* like ones. / 3 + 2 = 5. | 3 tens + 2 tens / = [5] tens / = [50].",
+  "7ec0511b81": "A *face* is / a flat side. / I turn the cube. | A cube has [6] faces.",
+  "53149b0338": "A cylinder has / 2 *circle faces*. | The cylinder is [B].",
+  "bf5d60ef64": "A *vertex* is / where 2 sides meet. | A triangle has [3] vertices.",
+  "b2364ac10d": "A *vertex* is / where edges meet. / I count each once. | A cube has [8] vertices.",
+  "a077454fb3": "4 on the top, / 4 on the *bottom*. | 4 + 4 = [8]. / A cube has [8] vertices.",
+  "c8ec513209": "3 at the front, / 3 at the *back*. | 3 + 3 = [6]. / A triangular prism / has [6] vertices.",
+  "d2e6d7d3ec": "*No corner points* / means 0 vertices. | A sphere has [0]. / A cylinder has [0].",
+  "0734da0e3c": "A picture *hides* / a vertex at the back. | A cube has [8] vertices, / not 7. / Ron is [not right].",
+  "fd50b0a6bc": "The *point* of a cone / is a vertex. | A cone has [1] vertex.",
+  "95359cd8e1": "I count each shape, / then *compare*. | Sphere [0], cube [8], / pyramid [5], prism [6]. / I circle [B].",
+  "c409516b9c": "4 on the top, / 4 on the *bottom*. | 4 + 4 = [8]. / Tiny is [right].",
+  "5a11886f5c": "1 at the *top*, / 3 at the bottom. | 1 + 3 = [4]. / It has [4] vertices.",
+  "9bb82115f2": "I count, / then I *order*. | D [4], C [6], / A [8], B [10]. / Order: [D, C, A, B].",
+  "382b019317": "6 on the top, / 6 on the *bottom*. | 6 + 6 = [12]. / Dora is [not right].",
+  "6b5edd6604": "4 at the bottom, / 1 at the *top*. | 4 + 1 = [5]. / It has [5] vertices.",
+  "0f485e764d": "I *turn it* / and keep counting. | A cuboid has [8]. / A cylinder has [0].",
+  "83f824b549": "*No corner points* / means 0 vertices. | The [sphere] has 0. / I circle [B].",
+  "aa0cdd8610": "I count, / then *compare*. | Cube [8], sphere [0]. / 8 is greater than 0. / A cube has [more].",
+  "133efe4009": "*Fewer than 5* / means 0 to 4. | Cone [1], pyramid [4]. / I circle [A] and [C].",
+  "d1f63485dd": "I count, / then *compare*. | Cylinder [0], cube [8]. / 0 is less than 8. / A cylinder has [fewer].",
+  "0d9464c437": "The cone's *point* / is a vertex. | Sphere [0], cone [1]. / 0 is less than 1. / A sphere has [fewer]."
+ }
+}

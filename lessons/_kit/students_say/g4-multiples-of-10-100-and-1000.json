@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiples-of-10-100-and-1000",
+ "scripts": {
+  "eca2006012": "7 × 8 is / 7 *groups of 8*. / 5 eights is 40. | 40 + 16 = 56. / 7 × 8 = [56].",
+  "ab0d27197e": "10 ones make 1 ten. / I *exchange* when a column / has 10 or more. | 6 + 8 = 14. / 5 + 7 + 1 = 13. / 456 + 378 = [834].",
+  "81e9571fd9": "6,482 is past 6,450, / the *halfway* number. | 6,482 rounds / to [6,500].",
+  "5501e7bf6a": "*Area* counts the squares / inside the shape. / 4 rows of 6. | 4 × 6 = 24. / The area is [24] square cm.",
+  "cc0c9a5fbe": "× 10 moves each digit / 1 place *left*. | 24 × 10 = [240].",
+  "ae0683d58f": "÷ 10 moves each digit / 1 place *right*. | 480 ÷ 10 = [48].",
+  "0740ac2267": "6 × 4 is / 6 *groups of 4*. | 6 × 4 = [24].",
+  "094a322cff": "I *split* the multiple of 10. / A fact, then / × or ÷ 10, 100 or 1,000. | To multiply by 20, / I multiply by [2], / then by [10].",
+  "81d33b8206": "I *split* 20 / into 2 × 10. | 342 × 2 = [684]. / 684 × 10 = [6,840]. / 342 × 20 = [6,840].",
+  "1175b3d6f4": "I *split* 300 / into 3 × 100. | 14 × 100 = [1,400]. / 1,400 × 3 = [4,200]. / 14 × 300 = [4,200].",
+  "b1d06855df": "I *split* 80 / into 8 × 10. / Both steps *divide*. | 5,600 ÷ 10 = [560]. / 560 ÷ 8 = [70]. / 5,600 ÷ 80 = [70].",
+  "141a37957c": "I *split* 20 / into 2 × 10. | 12 × 2 = [24]. / 24 × 10 = [240]. / 12 × 20 = [240].",
+  "a9eab5d336": "I *split* 600 / into 6 × 100. | 12 × 100 = [1,200]. / 1,200 × 6 = [7,200]. / 12 × 600 = [7,200].",
+  "1eb27b0264": "I *split* 200 / into 2 × 100. / Both steps *divide*. | 6,400 ÷ 100 = [64]. / 64 ÷ 2 = [32]. / 6,400 ÷ 200 = [32].",
+  "5d9add0174": "Both steps of a division / must *divide*. | 350 ÷ 7 = [50]. / [Brett] is right. / Jack multiplied by [7].",
+  "23917a1a05": "I *split* 20 / into 2 × 10. | 7 × 2 = [14]. / 14 × 10 = [140]. / 7 × 20 = [140].",
+  "4ae64fd287": "I *split* / the multiple of 10. | 50 = 5 × [10]. / 200 = [2] × [100]. / 7,000 = 7 × [1,000].",
+  "d04b8313ff": "500 is *5 × 100*. | 7 × 5 × 100 = [3,500]. / I circle [b].",
+  "fc534fa38a": "I use the *fact*, / then the place value. / 6 × 8 = 48. | 6,000 × 8 = [48,000]. / 300 × 9 = [2,700]. / 2,700 × 10 = [27,000].",
+  "bbf37b5c72": "I use the *fact*. / 3 × 3 = 9. / 3 × 9 = 27. | 300 × [30] = 9,000. / [300] × 90 = 27,000.",
+  "78463786d5": "I *split* 300 / into 3 × 100. | 13 × 100 = [1,300]. / 1,300 × 3 = [3,900].",
+  "7c11fe7353": "I *split* 70 / into 7 × 10. / Both steps *divide*. | 4,200 ÷ 10 = [420]. / 420 ÷ 7 = [60].",
+  "3bb907e80b": "I start from / the *fact*: 42 × 3 = 126. | 42 × 30 = [1,260]. / 42 × 300 = [12,600]. / 420 × 3 = [1,260].",
+  "68014060b0": "I *split* each multiple of 10. / 6 × 3 = 18. | 60 × 30 = 1,800, / so 180 is [false]. / Then [true] and [true].",
+  "e4f0cad9f1": "I work each one / in *two steps*. / Division steps divide. | 8 × 40 = [320]. / 4 × 800 = [3,200]. / The divisions give [40] and [800]."
+ }
+}

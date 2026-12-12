@@ -6,6 +6,7 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "base10_rods",
   "cubes",
   "plates",
   "coins_notes",
@@ -16,7 +17,6 @@
   "containers",
   "tiles",
   "grid_paper",
-  "base10_rods",
   "nonstandard_units",
   "weights"
  ],
@@ -33,26 +33,43 @@
    "used_in": "lesson",
    "example": "Make 14 groups of 125 with place value counters: 1,750.",
    "sources": [
-    "You Do (slide 17)"
+    "You Do (slide 20)",
+    "6 · ★★"
    ]
   },
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 50,
-   "class_total": 550,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 240 counters in 4 equal groups: 60 in Grade 5.",
+   "example": "Take 30 counters. Make 5 equal groups of 6.",
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
-    "We Do (slide 10)",
-    "We Do (slide 13)",
-    "You Do (slide 18)"
+    "We Do (slide 11)",
+    "We Do (slide 14)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "25 rods per student (275 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 25,
+   "class_total": 275,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 24 ten rods (240) into 4 equal groups: 60 in Grade 5.",
+   "sources": [
+    "Warm-up 3",
+    "You Do (slide 22)",
+    "8 · ★★★"
    ]
   },
   {
@@ -68,7 +85,8 @@
    "example": "Stack 3 layers: 60 cubes.",
    "sources": [
     "Warm-up 2",
-    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 17)",
     "3 · ★"
    ]
   },
@@ -84,7 +102,7 @@
    "used_in": "lesson",
    "example": "Pour 2 liters of water into 250 ml cups.",
    "sources": [
-    "I Do (slide 9)"
+    "I Do (slide 10)"
    ]
   },
   {
@@ -100,7 +118,8 @@
    "example": "Lay out QR 5 in notes.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
+    "I Do (slide 8)",
+    "You Do (slide 18)",
     "4 · ★★",
     "Exit 1"
    ]
@@ -117,7 +136,7 @@
    "used_in": "lesson",
    "example": "Set a clock to 8:45. Move the hands 1 hour: 9:45.",
    "sources": [
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Support line (Student sheet note)"
    ]
   },
@@ -133,7 +152,8 @@
    "used_in": "lesson",
    "example": "Count 14 days on a calendar (2 weeks).",
    "sources": [
-    "You Do (slide 17)"
+    "You Do (slide 20)",
+    "6 · ★★"
    ]
   },
   {
@@ -148,6 +168,7 @@
    "used_in": "lesson",
    "example": "Lay 3 meter sticks: 300 cm.",
    "sources": [
+    "You Do (slide 16)",
     "2 · ★",
     "Exit 2",
     "Support line (Student sheet note)"
@@ -166,7 +187,9 @@
    "example": "Cut a 300 cm string into 6 equal pieces: 50 cm.",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "You Do (slide 16)",
+    "You Do (slide 19)",
     "2 · ★",
     "5 · ★★"
    ]
@@ -184,8 +207,9 @@
    "example": "Show a 1 kg bag of rice and a 1 g paper clip.",
    "sources": [
     "Check 5",
-    "I Do (slide 9)",
-    "6 · ★★★"
+    "I Do (slide 10)",
+    "You Do (slide 21)",
+    "7 · ★★★"
    ]
   },
   {
@@ -201,7 +225,8 @@
    "example": "Make 48 tiles in rows of 8: 6 rows.",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "You Do (slide 19)",
     "5 · ★★"
    ]
   },
@@ -218,21 +243,6 @@
    "example": "Bar model strips, squared paper, a clock, a meter stick, a place value header.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "5 rods per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 250 with 25 ten rods.",
-   "sources": [
-    "Warm-up 3"
    ]
   },
   {
@@ -297,5 +307,5 @@
   }
  ],
  "support_line": "Bar model strips, squared paper, a clock, a meter stick, a place value header.",
- "problems_scanned": 37
+ "problems_scanned": 39
 }

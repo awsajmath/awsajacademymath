@@ -1,0 +1,29 @@
+{
+ "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+ "scripts": {
+  "851e488bf7": "7 and 3 make 10, / so 7 tens and 3 tens / *make 100*. | 70 + 30 = [100].",
+  "b3586d41f7": "Each step adds / *1 hundred*. | 300, [400], [500].",
+  "7ee257dcc3": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, / 5 ones is [345].",
+  "dbca5e4d3b": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
+  "7ab74f3cd6": "5 and 5 make 10, / so 50 and 50 / *make 100*. | 50 + [50] = 100.",
+  "cecbe292c6": "I count the *greatest* coin first. | 50, 75, [85]. / There are [85] dh.",
+  "22376f0dff": "The two parts / make the *whole* 100. | 45 + [55] = 100.",
+  "e5c32f618a": "QR 1 is *100 dh*. / *Convert* means / same value, new way. | 100 dh make QR [1]. / 200 dh make QR [2].",
+  "3c2b8a5c03": "100 dh make *QR 1*. / The dirhams left / stay dirhams. | 50 + 25 + 25 = [100]. / There is QR [1] / and [72] dh.",
+  "481d83be58": "QR 1 is *100 dh*. | 100 + 65 = [165]. / QR 1 and 65 dh / is [165] dh.",
+  "a038235f7a": "Each riyal is *100 dh*. / Notes first, then coins. | QR [2] and [66] dh / is [266] dh.",
+  "5634154df8": "QR 3 is *300 dh*. / There are 0 tens. | 300 + 7 = [307]. / QR 3 and 7 dh / is [307] dh.",
+  "7686eb865d": "150 is *1 hundred* / and 50. | 150 dh is QR [1] / and [50] dh. / I circle [a].",
+  "24f46fe163": "QR 5 is *500 dh*. | QR 5 and 1 dh / is [501] dh, not 51. / Tiny is [false].",
+  "71fa3a8422": "QR 3 is *300 dh*. | 300 + 52 = [352]. / QR 3 and 52 dh / is [352] dh.",
+  "00958f3e5e": "Every 100 dh / is *1 riyal*. / 718 is 7 hundreds and 18. | 718 dh is QR [7] / and [18] dh.",
+  "b43c3aa6c9": "100 dh make *QR 1*. / The dirhams left / stay dirhams. | 50, 100, 125, 150, [160]. / [160] dh is QR [1] / and [60] dh.",
+  "c443135abb": "Each riyal is *100 dh*. / Notes first, then coins. | QR [6] and [86] dh / is [686] dh.",
+  "2593389be2": "409 is 4 hundreds, / 0 tens, 9 ones. / Every 100 dh is *1 riyal*. | 409 dh is QR [4] / and [9] dh.",
+  "d5cd6e6bca": "QR 5 is *500 dh*. | 500 + 50 = [550]. / I circle [b].",
+  "a9d79e9a89": "I *convert* both / to dirhams first. | Crayons are [165] dh. / 650 − 165 = [485]. / The [game] costs [485] dh more.",
+  "6f7ea5b9f4": "QR 2 is *200 dh*. | 200 + 24 = [224]. / QR 2 and 24 dh / is [224] dh.",
+  "5b499bde18": "Every 100 dh / is *1 riyal*. / 645 is 6 hundreds and 45. | 645 dh is QR [6] / and [45] dh.",
+  "40bc002cc9": "2 coins of 50 dh / make *QR 1*. | QR 3 needs / 3 × 2 = [6] coins."
+ }
+}

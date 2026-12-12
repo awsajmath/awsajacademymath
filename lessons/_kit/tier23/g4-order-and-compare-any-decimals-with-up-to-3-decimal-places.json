@@ -1,0 +1,30 @@
+{
+ "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+ "lines": {
+  "5956e0a3f7": "Give the fact: 8 × 10 = 80 is written. Student takes away 8.",
+  "d0fe6851a4": "Smaller: the 5 in 2.5 first, then in 2.05. Then the 5 in 2.035.",
+  "6a12973c24": "Smaller: 1 fourth of 8 first. Then 1 fourth of 24.",
+  "bb53261959": "Smaller: 1 fourth of 8 first. Then 1 fourth of 24.",
+  "03dbf393d4": "Smaller: 50 − 27 first, one exchange. Then 503 − 276.",
+  "00bf869289": "Smaller: 65 and 87 first. Then 965 and 987.",
+  "f29f1b3196": "Smaller: 1 tenth = 10 hundredths first. Then 3 tenths.",
+  "ad709ec269": "Smaller: the 6 in 0.46 first. Then the 6 in 0.463.",
+  "6877a42b0d": "Act it out: write 0.32 and 0.320 on cards. Ask, same amount? Point to each place.",
+  "c995873632": "Smaller: compare 0.44 and 0.46 first. Then 0.441 and 0.463.",
+  "f0304eebd9": "Give the first step: 3.410 is written under 3.063. Student compares the tenths.",
+  "ac78f24180": "Prerequisite first: 0.2 and 0.1 only. Then 0.20 and 0.13.",
+  "df0c5bbdae": "Give the first step: 0.320 is written. Student compares with 0.302 from the left.",
+  "e8137a3275": "Fewer: order 1.5, 1.45 and 1.54 only. Then place 1.405.",
+  "ab6252c4e7": "Choice of 2: 2.50 or 2.05 only. Ask, which has 5 tenths?",
+  "8795083d65": "Fewer: do 4.8 and 4.75 only. Write 4.80 first.",
+  "2cb70870c5": "Give the first step: 0.50 is written over 0.48. Student compares the tenths.",
+  "6a86108399": "Fewer: do 289.68 and 289.7 only. Write 289.70 first.",
+  "f30867b302": "Fewer: order 3.2, 3.02 and 3.202 only. Then place 3.022.",
+  "fc72087f6c": "Give the first step: 0.400 and 0.410 are written. Student says one number between.",
+  "2f39325acd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6d1d4062ef": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d8c83ec8fa": "Choice of 2: 0.71 or 0.698 only. Write 0.700 first.",
+  "79f3846a17": "Fewer: do 4.3 = 4.30 only. Then 0.09 and 0.10.",
+  "7235d74d1c": "Give the first step: 0.80 is written over 0.75. Student compares the tenths."
+ }
+}

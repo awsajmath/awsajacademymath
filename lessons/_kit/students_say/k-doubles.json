@@ -1,0 +1,27 @@
+{
+ "slug": "k-doubles",
+ "scripts": {
+  "729029ba96": "I touch each cube *once*. / The last number is how many. | There are [6] cubes.",
+  "245ee820e7": "A *square* has 4 sides, / all the same. | The square is / [the middle shape].",
+  "c1ad0eb3cd": "The *smaller* number / comes first. | 6 is [smaller] than 9.",
+  "7f54da125b": "After 79 / we have *8 tens*. | After 79 / comes [80].",
+  "5a8ed47eaf": "I touch each dot *once*. | There are [5] dots.",
+  "9733687c71": "*Add* makes it more. / I count on from 4. | 4 + 1 = [5].",
+  "59fa3a83f6": "A full hand is *5*. / I count on from 5. | 5, 6, 7. / There are [7] fingers.",
+  "968dde344d": "A *double* is 2 groups / the same. / I add the same number again. | Double 3 is [6]. / 3 + 3 = [6].",
+  "6aec2cd652": "A *double* is 2 groups / the same. / 5 and 5 make 10. | Double 5 is [10]. / 5 + 5 = [10].",
+  "a7fc8f1749": "A *double* is 2 groups / the same. | Double 4 is [8]. / 4 + 4 = [8].",
+  "c701b9fd59": "The *same* on each hand / is a double. | Double 2 is [4]. / 2 + 2 = [4].",
+  "2541804dc5": "A double is *the same*. / 3 and 4 are not the same. | Is it a double? / [No].",
+  "ff114f84c8": "A double means *add*. / 4 and 4 more. | Double 4 is [8], / not 44. / Tiny is [false].",
+  "0d79e71907": "I draw the *same* / on each row. | Double 3 is [6]. / 3 + 3 = [6].",
+  "c292035ce0": "1 and 1 / is a *double*. | Double 1 is [2]. / 1 + 1 = [2].",
+  "4a3ac5b63e": "A double has / the *same* on each side. | 4 and 4 is the double. / I circle [4 and 4].",
+  "6020fedc83": "I *share* 4 / into 2 equal rows. | Double [2] is 4. / 2 + 2 = 4.",
+  "eefae7bd51": "0 and 0 more / is still *0*. | Double 0 is [0]. / 0 + 0 = [0].",
+  "8a3c4b3544": "A *double* is 2 groups / the same. | Double 3 is [6]. / 3 + 3 = [6].",
+  "51cc18f11c": "I *share* the full frame / into 2 equal rows. | Double [5] is 10. / 5 + 5 = 10.",
+  "f07ab55895": "A double adds *the same* again. / 1 and 1 more is 2. | Double 1 is [2], not 3. / Mo is [false].",
+  "f2db689b11": "I *share* 8 / into 2 equal rows. | Double [4] is 8. / 4 + 4 = 8."
+ }
+}

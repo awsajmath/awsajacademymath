@@ -1,0 +1,29 @@
+{
+ "slug": "g3-make-a-whole-with-tenths",
+ "lines": {
+  "ebb3681ccb": "Give the first step: 28 to 30 is 2 is written. Student jumps 30 to 60, then 60 to 62.",
+  "7708047ed4": "Point: student puts a finger on one side and marks it. Count each side once, back to the mark.",
+  "f1955821b6": "Smaller: QR 5 and QR 1 first (6). Then add the last QR 1.",
+  "5332e1fce8": "Smaller: 2 rows of 6 first (6, 12). Then 3 rows.",
+  "8aee6f5803": "Smaller: bond to 5 first (3 and 2). Then 7 and ? make 10.",
+  "baaae7df52": "Give the fact: 8 + 2 = 10. Student says 8 tens + 2 tens = 10 tens.",
+  "5080ff9e1d": "Smaller: a bar of 2 equal parts first: 2 halves make 1 whole. Then count the 10 parts.",
+  "bd84c070d7": "Prerequisite first: 7 + 3 = 10 with counters. Then say it as tenths.",
+  "d13a010970": "Fewer: do frame A only (7 + 3 = 10). Then say frame B as tenths.",
+  "232257127a": "Give the first step: 3 shaded columns, 0.3 is written. Student counts the white columns.",
+  "f978d69c8b": "Give the first step: 3 rows on the left is written. Student counts the rows on the right.",
+  "23afd23408": "Prerequisite first: count 10 tenths in the frame and say 10 tenths is 1 whole. Then check Tiny.",
+  "98e4958265": "Fewer: find 1 way only. Give the split: 9 is 4 and 5.",
+  "6e192fcf03": "Give the first step: 2 shaded columns, 0.2 is written. Student counts the white columns.",
+  "21f0b9d069": "Give the fact: 8 + 2 = 10. Student says 0.8 + 0.2 = 1.",
+  "b2235c44fb": "Fewer: do ? + 4 = 10 only. Then write it as tenths.",
+  "2ef0854515": "Prerequisite first: ? + 3 = 10 with numbers only. Then say it as tenths.",
+  "4322d40d0d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a4cd34611f": "Give the first step: 4 shaded columns, 0.4 is written. Student counts the white columns.",
+  "f98056921a": "Prerequisite first: 5 + 5 = 10 and 9 + 1 = 10. Then say each as tenths.",
+  "fa834c7c0b": "Fewer: do 3 tenths + ? tenths only. Give the fact: 3 + 7 = 10.",
+  "23801e3b02": "Choice of 2: show only 0.3 + 0.7 and 0.4 + 0.5. Ask, which makes 10 tenths?",
+  "9b12c396d6": "Give the first step: 0.2 + 0.2 = 0.4 is written. Student finds the bond to 1.",
+  "bda0cb7a90": "Prerequisite first: 9 + 1 = 10, so 9 tenths + 1 tenth = 10 tenths. Then say 1 whole."
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and interpret pie charts",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Read_and_interpret_pie_charts-exit-1",
+   "n": 1,
+   "prompt": "100 children said how many TVs they have. How many children have 1 TV?",
+   "kind": "number",
+   "answer_line": "3/5 of 100 = ___",
+   "read_aloud": "Say: \"100 children said how many TVs they have. How many children have 1 TV?\" Point to the picture.",
+   "ccss": "5.NF.B.4",
+   "source_lesson": {
+    "title": "Read and interpret pie charts",
+    "url": "lessons/g5-read-and-interpret-pie-charts/",
+    "problem": "Exit 1"
+   },
+   "answer": "60",
+   "answer_full": "60",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 476 276\" width=\"476\" height=\"276\"><path d=\"M138,138 L138.0,8.0 A130,130 0 1 1 61.6,243.2 Z\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M138,138 L61.6,243.2 A130,130 0 0 1 14.4,97.8 Z\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M138,138 L14.4,97.8 A130,130 0 0 1 138.0,8.0 Z\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"138\" y1=\"138\" x2=\"138.0\" y2=\"8.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"261.6\" y2=\"97.8\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"214.4\" y2=\"243.2\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"61.6\" y2=\"243.2\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"14.4\" y2=\"97.8\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"138\" y1=\"138\" x2=\"138.0\" y2=\"8.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"138\" y1=\"138\" x2=\"61.6\" y2=\"243.2\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"138\" y1=\"138\" x2=\"14.4\" y2=\"97.8\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"138\" cy=\"138\" r=\"5\" fill=\"#222\" data-cell=\"0\"/><rect x=\"300\" y=\"64.0\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"352.0\" y=\"98.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">1 TV</text><rect x=\"300\" y=\"118.0\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"352.0\" y=\"152.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">2 TVs</text><rect x=\"300\" y=\"172.0\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"352.0\" y=\"206.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">0 TVs</text></svg>",
+   "work": "<p class=\"frame\">3/5 of 100 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a fraction of 100.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Read_and_interpret_pie_charts-exit-2",
+   "n": 2,
+   "prompt": "School A has 80 children. School B has 56 children. 3/8 of each school chose football. Circle the school where more children chose football.",
+   "kind": "text",
+   "answer_line": "School A: ___    School B: ___\nSchool A School B",
+   "read_aloud": "Say: \"School A has 80 children. School B has 56 children. 3/8 of each school chose football. Circle the school where more children chose football.\" Point to the picture.",
+   "ccss": "5.NF.B.4",
+   "source_lesson": {
+    "title": "Read and interpret pie charts",
+    "url": "lessons/g5-read-and-interpret-pie-charts/",
+    "problem": "Exit 2"
+   },
+   "answer": "30; 21; School A",
+   "answer_full": "30; 21; School A",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 824 307\" width=\"824\" height=\"307\"><svg x=\"0.0\" y=\"0.0\" width=\"256.0\" height=\"307.0\" viewBox=\"0 0 256.0 307.0\"><text x=\"128.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">School A</text><path d=\"M128,179.0 L128.0,59.0 A120,120 0 0 1 212.9,263.9 Z\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M128,179.0 L212.9,263.9 A120,120 0 0 1 43.1,263.9 Z\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M128,179.0 L43.1,263.9 A120,120 0 0 1 43.1,94.1 Z\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M128,179.0 L43.1,94.1 A120,120 0 0 1 128.0,59.0 Z\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"128\" y1=\"179.0\" x2=\"128.0\" y2=\"59.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"212.9\" y2=\"94.1\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"248.0\" y2=\"179.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"212.9\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"128.0\" y2=\"299.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"8.0\" y2=\"179.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"94.1\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"128.0\" y2=\"59.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"128\" y1=\"179.0\" x2=\"212.9\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"94.1\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"128\" cy=\"179.0\" r=\"5\" fill=\"#222\" data-cell=\"0\"/></svg><svg x=\"296.0\" y=\"0.0\" width=\"528.0\" height=\"307.0\" viewBox=\"0 0 528.0 307.0\"><text x=\"128.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">School B</text><path d=\"M128,179.0 L128.0,59.0 A120,120 0 0 1 212.9,263.9 Z\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M128,179.0 L212.9,263.9 A120,120 0 0 1 43.1,263.9 Z\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M128,179.0 L43.1,263.9 A120,120 0 0 1 43.1,94.1 Z\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M128,179.0 L43.1,94.1 A120,120 0 0 1 128.0,59.0 Z\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><line x1=\"128\" y1=\"179.0\" x2=\"128.0\" y2=\"59.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"212.9\" y2=\"94.1\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"248.0\" y2=\"179.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"212.9\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"128.0\" y2=\"299.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"8.0\" y2=\"179.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"94.1\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"128\" y1=\"179.0\" x2=\"128.0\" y2=\"59.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"128\" y1=\"179.0\" x2=\"212.9\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"263.9\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"128\" y1=\"179.0\" x2=\"43.1\" y2=\"94.1\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"128\" cy=\"179.0\" r=\"5\" fill=\"#222\" data-cell=\"0\"/><rect x=\"280\" y=\"90.0\" width=\"34\" height=\"34\" rx=\"4\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"326.0\" y=\"119.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">football</text><rect x=\"280\" y=\"138.0\" width=\"34\" height=\"34\" rx=\"4\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"326.0\" y=\"167.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">swimming</text><rect x=\"280\" y=\"186.0\" width=\"34\" height=\"34\" rx=\"4\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"326.0\" y=\"215.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">running</text><rect x=\"280\" y=\"234.0\" width=\"34\" height=\"34\" rx=\"4\" fill=\"#ffd84d\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"326.0\" y=\"263.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">basketball</text></svg></svg>",
+   "work": "<p class=\"frame\">School A: <span class=\"box\"></span>&nbsp;&nbsp; School B: <span class=\"box\"></span></p><p class=\"frame\"><span class=\"pick\">School A</span> <span class=\"pick\">School B</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 schools.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

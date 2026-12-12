@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-pounds-notes-and-coins-us-dollars-cents",
+ "lines": {
+  "22fc832c6c": "Give the split: 5 is 3 and 2 is written. Student does 13 − 3, then 10 − 2.",
+  "a45d357e37": "Prerequisite first: count the 4 equal parts aloud. Then count the shaded parts in A and B.",
+  "3341d84a4c": "Say it first: say 40, 50, 60 with the teacher. Then student says 70.",
+  "00f6382e64": "Prerequisite first: 4 + 1 = 5. Then say it as tens: 4 tens + 1 ten.",
+  "2398e03dc6": "Say it first: say 10, 20 with the teacher. Then student says 30, 40.",
+  "d0b84b5cbc": "Point: point to the number on the note and read it. Then choose QR 5 or QR 1.",
+  "57c6b45e8d": "Say it first: say 5, 10 with the teacher. Then student says 15, 20.",
+  "0d0aa35a82": "Smaller: QR 10 and QR 5 first (QR 15). Then add QR 1.",
+  "15f1c9ce69": "Smaller: 2 notes of QR 5 first: 5, 10. Then 4 notes.",
+  "1329fb046c": "Partly done: the notes are put in order, 10, 10, 10, 5, 1. Student counts on.",
+  "a2f79fcf4d": "Smaller: 2 notes of QR 10 first: 10, 20. Then 3 notes.",
+  "1ed444f7a5": "Partly done: the notes are put in order, 50, 10, 10, 5, 1, 1. Student counts on.",
+  "719a5b41ab": "Give the first step: 50, 60 is said together. Student counts on 5, 5, 1.",
+  "186006756c": "Fewer: count set A only (QR 20). Then ask, is B QR 20 too?",
+  "581b094d1d": "Smaller: 3 notes of QR 10 first: 10, 20, 30. Then 5 notes.",
+  "a7ce7fbc88": "Say it first: say 5, 10 with the teacher. Then student says 15.",
+  "33a58092a1": "Choice of 2: show only QR 50 and QR 5. Ask, which number is greater?",
+  "67150c70ac": "Partly done: the notes are put in order, 10, 10, 5, 1, 1. Student counts on.",
+  "10da9a8da9": "Give the first step: 50, 60 is said together. Student counts on 10, 10, 5.",
+  "fdf89e29f6": "Prerequisite first: 5 + 8 = 13 is 1 ten and 3 ones. Then add the tens.",
+  "d798abee47": "Fewer: count Sara only (QR 16). Then ask, does Omar have more than 16?",
+  "347e4f6be1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "acd307d035": "Smaller: 2 notes of QR 10 and 3 of QR 5 first (QR 35). Then add QR 50.",
+  "13aa36f548": "Fewer: count set A only (QR 12). Then set B. Ask, which is greater?"
+ }
+}

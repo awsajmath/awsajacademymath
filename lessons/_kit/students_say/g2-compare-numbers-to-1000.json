@@ -1,0 +1,31 @@
+{
+ "slug": "g2-compare-numbers-to-1000",
+ "scripts": {
+  "7fc49ccd51": "I add *tens* to tens. / The ones stay. | 4 tens + 3 tens / = 7 tens. / 45 + 30 = [75].",
+  "76581152c3": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "a7ec3610b0": "50 and 50 / *make 100*. | 150 + 50 = [200].",
+  "9ecffe64bf": "*10 more*: / the tens digit / goes up by 1. | 4 tens become 5 tens. / 10 more than 46 / is [56].",
+  "567ec3214d": "I compare / the *tens* first. | 6 tens is more / than 4 tens. / [64] is greater.",
+  "d33dfe162e": "The digit's *place* / gives its value. / 0 tens holds the place. | 3 hundreds, 0 tens, 5 ones / is [305].",
+  "9b3fb23546": "I compare / the *tens* first. | 3 tens is less / than 8 tens. / 38 [<] 83.",
+  "f95e4f10f8": "I compare / the *hundreds* first. / Same? Then the *tens*. | 476 is [greater] than 467 / because 7 tens is more / than 6 tens.",
+  "10e6a86a5b": "I compare / the *hundreds* first. | 3 hundreds is more / than 2 hundreds. / [A], 324 is greater.",
+  "025fa204af": "Same hundreds, / so I compare the *tens*. | 0 tens is less / than 2 tens. / 401 [<] 426.",
+  "2fbb66671d": "Same hundreds, / so I compare the *tens*. | 3 tens is more / than 1 ten. / 531 [>] 517.",
+  "d077ed8803": "Same hundreds, / so I compare the *tens*. | 7 tens is more / than 6 tens. / 476 [>] 467.",
+  "235a25eb88": "I compare / the *hundreds* first. / Same? Then the *tens*. | [700], [396] and [400] / are greater than 350.",
+  "fe658c253f": "Same hundreds, / so I compare the *tens*. | 2 tens is less / than 4 tens. / 328 is [less than] 344.",
+  "7c91edac4c": "Same hundreds, / so I compare the *tens*. | 5 tens is less / than 6 tens. / 153 [<] 160.",
+  "8c4d88e5ea": "I compare / the *hundreds* first. | 2 hundreds is less / than 3 hundreds. / 295 [<] 372.",
+  "39047ce026": "Same hundreds, / so I compare the *tens*. | 5 tens is more / than 4 tens. / 757 [>] 747.",
+  "531d8fc6ab": "Same hundreds, / so I compare the *tens*. | 1 ten is less / than 4 tens. / 614 [<] 641.",
+  "77626abb21": "Same hundreds, / so I compare the *tens*. | 3 tens is less / than 8 tens. / 538 [<] 583.",
+  "4011d4d0ca": "I compare / the *hundreds* first. / Same? Then the *tens*. | [540] and [454] / are greater than 450.",
+  "f384ace771": "I compare / the *hundreds* first. | 2 hundreds is more / than 1 hundred. / [A], 203 is greater.",
+  "5d84c0ddf2": "I compare / the *hundreds* first. / Then tens, then ones. | [634], [715] and [66] / are less than 718.",
+  "e0f58ba537": "I put the *parts* together. / 300 + 90 + 2 is 392. | 392 [=] 392.",
+  "0235058c93": "I compare / the *hundreds* first. / Same? Then the *tens*. | 8 hundreds is most. / 4 tens is more than 3 tens. / [849] is the greatest.",
+  "e47b37926e": "I compare / the *hundreds* first. | 2 hundreds is more / than 1 hundred. / Film [A] is longer.",
+  "e53a072bde": "Same hundreds, / so I compare the *tens*. / The tens must be *less than 2*. | The digit is / [0] or [1]."
+ }
+}

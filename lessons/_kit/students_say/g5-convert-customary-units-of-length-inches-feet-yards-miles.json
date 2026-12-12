@@ -1,0 +1,32 @@
+{
+ "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+ "scripts": {
+  "e103b7d3bd": "12 is 10 and 2. / I multiply *each part*. | 8 × 10 = [80]. / 8 × 2 = [16]. / 8 × 12 = [96].",
+  "703858c5a5": "I find *1 fourth* first. / 20 ÷ 4 = 5. | 3 × 5 = [15]. / 3 fourths of 20 / is [15].",
+  "afbad69c59": "I find *1 fourth* first. / 20 ÷ 4 = 5. | 3 × 5 = [15]. / 3 fourths of 20 / is [15].",
+  "f399fd77a3": "I *exchange* 1 hundred / for 10 tens. | Tens: 10 − 7 = [3]. / 3,508 − 1,276 = [2,232].",
+  "6d7b3fffae": "A right angle is *90°*. / The 2 parts make 90°. | 90 − 60 = [30]. / The angle is [30°].",
+  "fa71b32155": "A foot ruler / has *12 inches*. | 1 foot = [12] inches.",
+  "eb903a1c48": "3 foot rulers / make *1 yard*. | 1 yard = [3] feet.",
+  "435da6ab92": "12 is 10 and 2. / I multiply *each part*. | 4 × 10 = [40]. / 4 × 2 = [8]. / 4 × 12 = [48].",
+  "f18f88d20a": "Big to small: *multiply*. / Small to big: *divide*. | 1 yard = [3 feet].",
+  "6eea4a8426": "1 foot is *12 inches*. / Each row is 12 more. | 3 × 12 = [36]. / 3 feet = [36] inches.",
+  "f80d98fcd5": "1 yard is *3 feet*. / Big to small: multiply. | 6 × 3 = [18]. / 6 yards = [18] feet.",
+  "e270b92289": "12 inches is *1 foot*. / Small to big: divide. | 48 ÷ 12 = [4]. / 48 inches = [4] feet.",
+  "6128a32a36": "1 foot is *12 inches*. / Big to small: multiply. | 5 × 12 = [60]. / 5 feet = [60] inches.",
+  "cfbbc70048": "1 yard is *3 feet*. / Big to small: multiply. | 4 × 3 = [12]. / 4 yards = [12] feet.",
+  "28eda98a1e": "1 mile is *5,280 feet*. / Big to small: multiply. | 5,280 × 2 = [10,560]. / 2 miles = [10,560] feet.",
+  "20ebc652d2": "3 feet is *1 yard*. / Small to big: divide. | 9 ÷ 3 = [3]. / 9 feet = [3] yards.",
+  "3bf382d132": "1 foot is *12 inches*. / Big to small: multiply. | 2 × 12 = [24]. / 2 feet = [24] inches.",
+  "6461848b6e": "1 yard is *3 feet*. / Big to small: multiply. | 3 × 3 = [9]. / 3 yards = [9] feet.",
+  "b55b453373": "1 yard is *3 feet*. / 1 foot is 12 inches. | 3 × 12 = [36]. / 1 yard = [36] inches.",
+  "768a4bee91": "12 inches is *1 foot*. / Small to big: divide. | 72 ÷ 12 = [6]. / 72 inches = [6] feet.",
+  "e3cc0d99e6": "3 feet is *1 yard*. / Small to big: divide. | 15 ÷ 3 = [5]. / 15 feet = [5] yards.",
+  "c46b67b4a8": "I add in the *same unit* first. / Then big to small: multiply. | 6 + 5 = [11] feet. / 11 × 12 = [132]. / They jump [132] inches.",
+  "ff4c49e80a": "1 foot is *12 inches*. / Big to small: multiply. | 8 × 12 = [96]. / 8 feet = [96] inches.",
+  "04909ef938": "3 feet is *1 yard*. / Small to big: divide. | 24 ÷ 3 = [8]. / 24 feet = [8] yards.",
+  "3ed68ba020": "I compare in the *same unit*. / 1 foot is 12 inches. | 4 feet = [48] inches. / 48 is less than 50. / 4 feet [<] 50 inches.",
+  "f53800f6cf": "I change to the *same unit* / first: feet. | 7 × 3 = [21] feet. / 21 − 5 = [16]. / [16] feet are left.",
+  "d9ecdc0053": "1 mile is *1,760 yards*. / How many 440s / are in 1,760? | 440, 880, 1,320, 1,760. / 1,760 ÷ 440 = [4]. / [4] laps make 1 mile."
+ }
+}

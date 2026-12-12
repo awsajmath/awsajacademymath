@@ -3278,6 +3278,7 @@
    "grade": "G2",
    "manipulatives": [
     "cubes",
+    "paper_to_fold",
     "clock",
     "timer",
     "base10_rods",
@@ -5088,7 +5089,6 @@
     "counters",
     "base10_rods",
     "base10_units",
-    "cubes",
     "mult_chart",
     "plates",
     "clock",
@@ -6611,6 +6611,8 @@
    "grade": "G4",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "number_line",
     "clock",
     "calendar",
@@ -6826,10 +6828,10 @@
    "manipulatives": [
     "counters",
     "base10_flats",
-    "mult_chart",
-    "pv_counters",
     "base10_rods",
     "base10_units",
+    "mult_chart",
+    "pv_counters",
     "coins_notes"
    ]
   },
@@ -7150,6 +7152,7 @@
     "cubes",
     "number_line",
     "plates",
+    "paper_to_fold",
     "coins_notes",
     "clock",
     "containers",
@@ -7895,10 +7898,10 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "cubes",
     "mult_chart",
     "coins_notes",
     "whiteboard",
+    "cubes",
     "pv_chart",
     "clock"
    ]
@@ -8885,13 +8888,13 @@
    "title": "Fraction of an amount - find the whole",
    "grade": "G5",
    "manipulatives": [
+    "pv_counters",
     "counters",
+    "base10_rods",
     "mult_chart",
     "plates",
     "coins_notes",
     "grid_paper",
-    "pv_counters",
-    "base10_rods",
     "base10_units",
     "pv_chart",
     "tiles"
@@ -8972,11 +8975,11 @@
    "manipulatives": [
     "pv_counters",
     "base10_rods",
-    "base10_units",
     "coins_notes",
     "grid_paper",
     "stickers",
     "counters",
+    "base10_units",
     "pv_chart"
    ]
   },
@@ -9012,12 +9015,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "pv_chart",
     "grid_paper",
     "stickers",
     "base10_rods",
     "base10_units",
     "number_line",
-    "pv_chart",
     "ruler",
     "string",
     "geoboard"
@@ -9029,8 +9032,8 @@
    "manipulatives": [
     "straws",
     "angle_tools",
-    "pv_counters",
     "cubes",
+    "pv_chart",
     "paper_to_fold"
    ]
   },
@@ -9212,7 +9215,6 @@
     "counters",
     "mult_chart",
     "pv_chart",
-    "tiles",
     "grid_paper",
     "cubes",
     "straws"
@@ -9339,9 +9341,12 @@
    "grade": "G5",
    "manipulatives": [
     "counters",
-    "cubes",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "mult_chart",
     "paper_to_fold",
+    "cubes",
     "grid_paper"
    ]
   },
@@ -9350,6 +9355,7 @@
    "grade": "G5",
    "manipulatives": [
     "counters",
+    "base10_rods",
     "mult_chart",
     "plates",
     "cubes",
@@ -9415,6 +9421,7 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_rods",
     "cubes",
     "plates",
     "coins_notes",
@@ -9425,7 +9432,6 @@
     "containers",
     "tiles",
     "grid_paper",
-    "base10_rods",
     "nonstandard_units",
     "weights"
    ]
@@ -9758,6 +9764,8 @@
    "title": "Solve problems with two unknowns",
    "grade": "G5",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
     "cubes",
     "mult_chart",
     "word_cards",

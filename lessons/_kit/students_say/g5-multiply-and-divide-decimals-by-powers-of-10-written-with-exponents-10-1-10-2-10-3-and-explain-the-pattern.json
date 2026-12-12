@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+ "scripts": {
+  "060e6ef269": "9 sixes is / 10 sixes *take away 1 six*. | 10 × 6 = 60. / 60 − 6 = [54]. / 9 × 6 = [54].",
+  "e9a4a648f2": "I compare the *tenths* first. / 2.5 is 2.50. | 4 tenths is less / than 5 tenths. / 2.47 [<] 2.5.",
+  "16b5722eae": "The tens and hundreds are 0, / so I *exchange* / from the thousands first. | Ones: 15 − 8 = [7]. / 4,005 − 1,238 = [2,767].",
+  "c25fe726aa": "A square has / *4 equal sides*. | 28 ÷ 4 = [7]. / One side is [7] cm.",
+  "aa592a055b": "10 × 10 = 100. / Then *× 10 again*. | 100 × 10 = [1,000].",
+  "6041c845e3": "× 100: digits move / *2 places left*. | 3.9 × 100 = [390].",
+  "9d86db0776": "÷ 10: digits move / *1 place right*. | 7.3 ÷ 10 = [0.73].",
+  "21b8a2750e": "The *exponent* tells / how many 10s I multiply. / 10² = 10 × 10 = 100. | × 10²: digits move / [2] places to the [left].",
+  "bc9d10aa62": "The *exponent* is / the number of zeros. | 6 × 10 = [60]. / 6 × 100 = [600]. / 6 × 1,000 = [6,000].",
+  "904cc179eb": "10² = 100. / Digits move *2 places left*. | 4.6 × 100 = [460].",
+  "8bd43ec7b1": "10³ = 1,000. / Digits move *3 places right*. / 0s hold the empty places. | 52 ÷ 1,000 = [0.052].",
+  "8da6b3a5a7": "The *exponent* is / the number of zeros. | 100 = [10²]. / 1,000 = [10³]. / 10 = [10¹].",
+  "ee13b3f403": "Each time the exponent / goes up by 1, / digits move *1 more place left*. | [72.5], [725], / [7,250].",
+  "b734e64007": "10² = 100. / Digits move *2 places right*. | 380 ÷ 100 = [3.8].",
+  "a1041d5726": "Each time the exponent / goes up by 1, / digits move *1 more place right*. | [45], [4.5], / [0.45].",
+  "90124f739a": "10³ means *3 tens multiplied*, / not 10 × 3. | 10 × 10 × 10 = [1,000]. / I circle [c].",
+  "f1202a64dc": "× goes *left*, / ÷ goes *right*. / The exponent is the places. | [750], [0.091], / [20.6].",
+  "c75c99ffb2": "The exponent is the places. / × goes left, ÷ goes *right*. | Line 1 [True]. / Line 2 [False], it is [14.93]. / Line 3 [True].",
+  "2e7f289deb": "10² = 100. / Digits move *2 places left*. | 6.3 × 100 = [630].",
+  "35f87d9336": "10³ = 1,000. / Digits move *3 places right*. | 45 ÷ 1,000 = [0.045]. / [3] places to the [right].",
+  "4591c95f81": "10² = 100. / Digits move *2 places left*. | The 3 goes to the [hundreds]. / 3.4 × 100 = [340].",
+  "14ed191a53": "10¹ = 10. / Digits move *1 place right*. | The 8 goes to the [tenths]. / 68 ÷ 10 = [6.8].",
+  "34c29bd13a": "I count the *places* / the digits move. / That is the exponent. | 2.5 to 2,500: [3] places. / 47 to 0.47: [2] places. / 0.08 to 0.8: [1] place.",
+  "e5efdaba2e": "I work each one out, / then order *least to greatest*. | A [650], B [65], C [6.5]. / Order: [C], [B], [A].",
+  "96b1e5b35c": "Mass of 1 means *share*. / 10³ = 1,000. / Digits move 3 places right. | 640 ÷ 1,000 = [0.64]. / 1 paper clip is [0.64] g."
+ }
+}

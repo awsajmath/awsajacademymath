@@ -1,0 +1,29 @@
+{
+ "slug": "k-add-or-subtract-1-or-2",
+ "lines": {
+  "9113e2a079": "Give the first step: the top row is 5 is written. Student counts on the bottom row.",
+  "4dba605d35": "Pair it: count 7, 8, 9, 10 first. Then 37, 38, 39, ?",
+  "cdedc6a72a": "Fewer: compare only 6 and 9 first. Then add 3.",
+  "6d7c201ae2": "Smaller: 4 and ? make 5 first. Then 4 and ? make 6.",
+  "7ee88dcb9b": "Smaller: 1 more than 2 first, then 1 more than 6.",
+  "0894cdae4c": "Smaller: count back 4, 3, 2 first. Then 8, 7, 6, ?",
+  "f96eea1796": "Smaller: a row of 2 and a row of 4 first. Match 1 to 1, then the real rows.",
+  "65d7ffb972": "Smaller: 1 jump only first. 3 + 1, then 3 − 1. Then 2 jumps.",
+  "7d749be59e": "Act it out: Mo holds 4 apples, Kim takes the same and 1 more. Count Kim's.",
+  "7018a2113c": "Smaller: 4 + 1, 1 jump first. Then 4 + 2.",
+  "ac148800a0": "Smaller: 6 − 1, 1 jump first. Then 6 − 2.",
+  "c7ca8a2a69": "Smaller: 1 fewer than 7 first, then 2 fewer than 7.",
+  "aea06375df": "Fewer: do 9 − 1 only first. Then 6 + 2. Ask, what is the same?",
+  "9cae6f567f": "Prerequisite first: 5 − 1 on the line. Ask, where does the first jump land?",
+  "2a3010dda6": "Say it first: count 1, 2, 3, 4 aloud. Then ask, 1 more than 3?",
+  "b5b12ebef4": "Say it first: count back 9, 8, 7, 6 aloud. Then ask, 1 fewer than 7?",
+  "f13313e589": "Smaller: 1 more than 5 first, then 2 more than 5.",
+  "fd0952b1c6": "Partly done: the first jump to 7 is drawn. Student draws the next jump.",
+  "cf871aba17": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "33819053e4": "Partly done: the first jump to 3 is drawn. Student draws the next jump.",
+  "f2b5d5e585": "Fewer: do the 2 add facts first. Then the 2 subtract facts.",
+  "05684ef8b0": "Choice of 2: is it 5 or 7? Check 1 less than each one.",
+  "6d343fce6a": "Smaller: 1 fewer than 9 first, then 2 fewer than 9.",
+  "d78fd9d7fd": "Act it out: 8 carrots, eat 1, then eat 1 more. Count what is left."
+ }
+}

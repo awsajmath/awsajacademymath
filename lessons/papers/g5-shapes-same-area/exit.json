@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Shapes - same area",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Shapes_same_area-exit-1",
+   "n": 1,
+   "prompt": "A rectangle is 7 cm by 3 cm. Find its area.",
+   "kind": "number",
+   "answer_line": "___ cm²",
+   "read_aloud": "Say: \"A rectangle is 7 cm by 3 cm. Find its area.\"",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Shapes - same area",
+    "url": "lessons/g5-shapes-same-area/",
+    "problem": "Exit 1"
+   },
+   "answer": "21 cm²",
+   "answer_full": "21 cm²",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm²</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the area.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Shapes_same_area-exit-2",
+   "n": 2,
+   "prompt": "Draw 2 different rectangles with an area of 12 cm².",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw 2 different rectangles with an area of 12 cm².\" Point to the picture.",
+   "ccss": "3.MD.D.8",
+   "source_lesson": {
+    "title": "Shapes - same area",
+    "url": "lessons/g5-shapes-same-area/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 of: 1 by 12, 2 by 6, 3 by 4",
+   "answer_full": "2 of: 1 by 12, 2 by 6, 3 by 4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 552 178\" width=\"552\" height=\"178\"><g transform=\"translate(0,0)\"><rect x=\"4\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"208\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"242\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"276\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"310\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"378\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"412\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"446\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"480\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"208\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"242\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"276\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"310\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"378\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"412\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"446\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"480\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"208\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"242\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"276\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"310\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"378\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"412\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"446\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"480\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"208\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"242\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"276\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"310\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"378\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"412\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"446\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"480\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"174\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"208\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"242\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"276\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"310\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"344\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"378\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"412\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"446\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"480\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/><rect x=\"514\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#8a8a8a\" stroke-width=\"1.4\"/></g></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we draw 2 rectangles.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

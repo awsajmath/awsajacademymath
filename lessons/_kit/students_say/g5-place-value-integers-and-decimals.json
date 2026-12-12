@@ -1,0 +1,28 @@
+{
+ "slug": "g5-place-value-integers-and-decimals",
+ "scripts": {
+  "659ad52976": "9 sixes is / 10 sixes *take away 1 six*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "625843bec4": "31 hundreds ÷ 4 = 7, / *3 left*. / I exchange them for tens. | 32 tens ÷ 4 = 8. / 3,120 ÷ 4 = [780].",
+  "5ecfa3effd": "I look at / the *thousands* digit: 1. / 1 rounds down. | 6,451,309 rounds / to [6,450,000].",
+  "9eb1ea062e": "Riyals to riyals. / *Dirhams to dirhams*. | 2 + 1 = 3. / 50 + 25 = 75. / The total is QR [3.75].",
+  "64a4e0dd44": "1 tenth is / *10 hundredths*. | 6 tenths / = [60] hundredths.",
+  "53e79337f8": "The digit's place / gives its *value*. | The 7 is in / the thousandths. / It is worth [0.007].",
+  "c5644f1221": "I count / in *tens*. | 10, 20, 30, 40. / 4 tens = [40].",
+  "613490451d": "The *column* gives / the digit its value. | The 5 is [5 tenths]. / 5 tenths = [0.5].",
+  "87412c2cf4": "The *decimal point* sits / between ones and tenths. | [2] tens, [3] ones, / [5] tenths, [0] hundredths, [7] thousandths. / The number is [23.507].",
+  "5f81edfacb": "The digit's place / gives its *value*. | 4 is [40], 3 is [3]. / 2 is [0.02]. / 7 is [0.007].",
+  "84aa5638b9": "1 digit / in each *column*. | 7.08 is [7] ones, / [0] tenths, / [8] hundredths.",
+  "5b0b3ffef3": "The digit's place / gives its *value*. | In 5.24, it is [5]. / In 0.512, it is [0.5]. / In 50.6, it is [50].",
+  "a5f29dd496": "*0 hundredths* adds nothing. / 10 hundredths make 1 tenth. | 2.5 = 2.50 is [true]. / 0.12 = 1 tenth, 2 hundredths: / [true].",
+  "e802952e01": "The *decimal point* / comes after the ones. | [1] ten, [4] ones, [0] tenths, / [6] hundredths, [2] thousandths. / The number is [14.062].",
+  "5cb8e20b89": "The digit's place / gives its *value*. | In 36.205, the 2 is [0.2]. / 8.47 = 8 + [0.4] + [0.07].",
+  "f564afc96c": "*0 hundredths* / adds nothing. | Both have [5] tenths. / 4.5 = 4.50. / Ron is [wrong].",
+  "1c73bf3c5b": "The digit's place / gives its *value*. | In 3.041, the 3 is [3]. / In 70.36, it is [0.3]. / In 0.003, it is [0.003].",
+  "838f116c59": "1 digit / in each *column*. | 6 tens, 1 one, 0 tenths, / 5 hundredths, 9 thousandths. / The number is [61.059].",
+  "4de40f3213": "The *decimal point* / comes after the ones. | 5 tens, 0 ones: 50. / 3 tenths, 8 hundredths. / The number is [50.38].",
+  "d38fee8ecf": "The digit's place / gives its *value*. | The 8 is in the [hundredths]. / It is worth [0.08].",
+  "97d9d82b8d": "*Thousandths* is / the 3rd place / after the point. | 1.256 has / 6 thousandths. / I circle [c].",
+  "529defcaa5": "*End zeros* / after the point / add nothing. | 4.30 = 4.3 = 4.300. / 4.03 is not 4.3. / I circle [a] and [c].",
+  "8c1ccc62d8": "10 hundredths / make *1 tenth*. | 13 hundredths = [1] tenth / and [3] hundredths. / The number is [20.73]."
+ }
+}

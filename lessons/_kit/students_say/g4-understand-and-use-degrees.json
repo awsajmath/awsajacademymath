@@ -1,0 +1,30 @@
+{
+ "slug": "g4-understand-and-use-degrees",
+ "scripts": {
+  "f591e537c4": "8 × 7 is / 8 × 5 and 8 × 2. / I *split* the 7. | 40 + 16 = [56]. / 8 × 7 = [56].",
+  "eb25664a72": "1 minute is / *60 seconds*. | 60 + 60 = [120]. / 2 minutes = [120] seconds.",
+  "7d22b8fa70": "I compare the *tenths* first. / 7 tenths is more / than 6 tenths. | [0.7] is greater / than 0.63.",
+  "385f9d4585": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | 456 + 375 = [831].",
+  "42cc3a4716": "Up to right / is the way a clock turns. / *Clockwise*. | It is a [quarter] turn / [clockwise].",
+  "5e2f27fb7b": "9 tens + 9 tens / = *18 tens*. | 90 + 90 = [180].",
+  "0c6b81e0ac": "*Obtuse* is greater / than a right angle. | I circle [C].",
+  "37584830db": "A full turn is / *360 degrees*. / 360 ÷ 4 = 90. | A quarter turn / is [90]°.",
+  "0b44518c91": "A *full turn* goes / all the way around. | A full turn / is [360]°.",
+  "b2237c89eb": "A *quarter turn* is / 1 of 4 equal parts / of a full turn. | 360 ÷ 4 = [90]. / A quarter turn is [90]°.",
+  "879518c403": "A *three-quarter turn* / is 3 quarter turns. | 90 + 90 + 90 = [270]. / It is [270]°.",
+  "5461899ea2": "A *half turn* / is 2 quarter turns. / It makes a straight line. | 90 + 90 = [180]. / A half turn is [180]°.",
+  "94f58ae38c": "90° is a / *quarter turn*. / Clockwise from north. | Tiny faces [east].",
+  "c18ae03251": "12 to 3 is a / *quarter turn*. | It turns [90]°.",
+  "2fdbf54966": "*Obtuse* is between / 90° and 180°. | 135° is obtuse. / I circle [c].",
+  "24e7af3186": "A *quarter turn* is 90°. / A *half turn* / is 2 quarter turns. | A quarter turn = [90]°. / A half turn = [180]°.",
+  "259d845315": "12 to 9 is / 3 *quarter turns*. | 90 + 90 + 90 = [270]. / It turns [270]°.",
+  "e1278670a6": "*Acute* is less than 90°. / *Obtuse* is between / 90° and 180°. | 45° [acute]. 90° [right]. / 120° [obtuse]. / 179° [obtuse].",
+  "910daebb06": "I *add* the turns. / 3 quarter turns / is a three-quarter turn. | 90 + 180 = [270]. / A [three-quarter] turn.",
+  "a49552cf42": "*Acute* is less than 90°. / *Obtuse* is between / 90° and 180°. | 89° [acute]. 91° [obtuse]. / 174° [obtuse]. / 90° [right].",
+  "c4a7f5fdd5": "180° is a *half turn*. / I face the other way. | Ali faces [west].",
+  "dc75465c2f": "12 to 6 is a / *half turn*. | It turns [180]°.",
+  "953b8c97a0": "A *full turn* is 360°. / A quarter turn is 90°. | 2 right angles = 180°: [True]. / Full turn = 300°: [False]. / 3 quarter turns = 270°: [True].",
+  "01ac6e21fd": "360° is a *full turn*. / 300° stops short. | 360 − 300 = [60]. / Tiny is [False].",
+  "1b7876b69a": "North to west, clockwise, / is 3 *quarter turns*. | 3 × 90 = [270]. / Sara turns [270]°."
+ }
+}

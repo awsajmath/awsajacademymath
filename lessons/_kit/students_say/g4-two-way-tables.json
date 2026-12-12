@@ -1,0 +1,30 @@
+{
+ "slug": "g4-two-way-tables",
+ "scripts": {
+  "182eef751c": "8 × 9 is / 8 × 10 *take away* 8. | 80 − 8 = [72]. / 8 × 9 = [72].",
+  "3a06c61ebe": "I *count on* / 25 minutes from 9:15. | 9:25, 9:35, / [9:40].",
+  "d4d6c8621f": "180 − 100 = 80. / I took away 5 *too many*. | 80 + 5 = [85]. / 180° − 95° = [85]°.",
+  "ba64289d6d": "10 tens make 1 hundred. / I *exchange*. | 5 + 7 = 12 tens. / 450 + 375 = [825].",
+  "222330b0cd": "I find the *row* / and the *column*. | Blue pencils: [9].",
+  "1c73974ee1": "I *count on* / from 66 to 100. | 4 + 30 = [34]. / 100 − 66 = [34].",
+  "748939c5cc": "*Add* makes it more. / I count on 5. | 14 + 5 = [19].",
+  "62b01b0dcb": "A *row* goes across. / A *column* goes down. / Each number needs both labels. | Total − the known parts / = the [missing part].",
+  "2fa09ffacf": "The Girls *column* / meets the Art *row*. | It shows [11]. / [11] girls go to Art.",
+  "39a2586ace": "*Total* take away / the known part / gives the missing part. | 20 − 14 = [6]. / a = [6].",
+  "28698553bd": "b is the *total* / of the Boys column. | 14 + 5 = [19]. / b = [19].",
+  "4628b7c354": "The Girls *row* / meets the Car *column*. | It shows [12]. / [12] girls.",
+  "e826fe8ca8": "a is a *part*. / b is a *total*. | a = 25 − 12 = [13]. / b = 15 + 13 = [28].",
+  "5a940a193f": "The rows and columns / count the *same* 36 children. | 36 + 36 is not right. / The grand total is [36]. / Tiny is [False].",
+  "a628fa376e": "I start with a line / that has *1 gap*. | Boys walk: 24 − 16 = [8]. / Girls bus: 31 − 16 = [15]. / Walk total: 8 + 11 = [19].",
+  "079892de24": "The Grade 4 *row* / meets the Banana *column*. | It shows [29].",
+  "5954c51db8": "The Apple *column* / meets the Total *row*. | [38] children like apples.",
+  "b640bac755": "*Total* take away / the known part. | 30 − 21 = [9]. / a = [9].",
+  "e17af83ab7": "*Total* take away / the known part. | 45 − 21 = [24]. / b = [24].",
+  "d40f2e2311": "a is a *part*. / b is a *total*. | a = 26 − 10 = [16]. / b = 11 + 16 = [27].",
+  "8dfa0334b6": "*How many more* / means subtract. | 29 − 16 = [13]. / I circle [b].",
+  "9744173a1e": "I put each clue / in its cell. / I fill *1 gap* at a time. | Girls [20], girls chess [12]. / Boys chess [7], boys puzzles [13]. / Puzzles total [21].",
+  "f08c62fe4b": "The Boys *row* / meets the Bus *column*. | It shows [18]. / [18] boys go by bus.",
+  "6b2aa5cf72": "a is a *part*. / b is a *total*. | a = 22 − 9 = [13]. / b = 7 + 13 = [20].",
+  "0a5660921e": "The grand total / counts each child *once*. | The grand total is [36]. / Mo added the totals [2] times."
+ }
+}

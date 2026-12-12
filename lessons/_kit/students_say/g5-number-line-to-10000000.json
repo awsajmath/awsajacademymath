@@ -1,0 +1,32 @@
+{
+ "slug": "g5-number-line-to-10000000",
+ "scripts": {
+  "7eca2850ee": "8 × 8 is / *double* 8 × 4. | 8 × 4 = 32. / 32 + 32 = [64]. / 8 × 8 = [64].",
+  "50408dbc10": "1 hour is *60 minutes*. | 5 × 60 = [300]. / 5 hours = [300] minutes.",
+  "d69a83a94e": "Not enough in a place? / I *exchange* 1 / from the next place. | 4,108 − 1,659 = [2,449].",
+  "bc6bc7e7b0": "*Obtuse* is more than 90° / and less than 180°. | [120°] is obtuse.",
+  "63c4b40b17": "÷ 10: every digit moves / 1 place *right*. | 10,000,000 ÷ 10 / = [1,000,000].",
+  "14c9422c3f": "1,000,000 is / *10 hundred thousands*. / Half of 10 is 5. | 1,000,000 ÷ 2 = [500,000].",
+  "5603ddf6a5": "÷ 10: every digit moves / 1 place *right*. | 1,000,000 ÷ 10 / = [100,000].",
+  "523109873a": "10,000,000 shared / into *10 equal intervals*. / Like 0 to 10. | 10,000,000 ÷ 10 = [1,000,000]. / Each interval is worth [1,000,000].",
+  "5aeb1fde58": "Difference ÷ intervals / = *each interval*. | 10,000,000 ÷ 10 = [1,000,000]. / Each interval is worth [1,000,000].",
+  "9f44a80996": "Difference ÷ intervals / = *each interval*. | 1,000,000 ÷ 10 = [100,000]. / 7 intervals: [700,000].",
+  "ae882ca715": "Difference ÷ intervals / = *each interval*. | 10,000,000 ÷ 5 = [2,000,000]. / 3 intervals: [6,000,000].",
+  "433a2d335d": "Each interval / is worth *200,000*. / I count the intervals. | 200,000, 400,000, / [600,000]. / The arrow points to [600,000].",
+  "75765a009b": "Difference ÷ intervals / = *each interval*. | 5,000,000 ÷ 4 = [1,250,000]. / [6,250,000], [7,500,000], / [8,750,000].",
+  "4eff56aa53": "The *midpoint* / is halfway. | Halfway between 1,000,000 / and 2,000,000 / is about [1,500,000].",
+  "f72c7285b5": "The *midpoint* is halfway. / Half of 1,000,000 / is 500,000. | The midpoint is [3,500,000]. / Tiny is [false].",
+  "c04a49d8a0": "Difference ÷ intervals / = *each interval*. | 10,000,000 ÷ 5 = [2,000,000]. / 4 intervals: [8,000,000]. / I circle [b].",
+  "204d367513": "Each interval / is worth *1,000,000*. | 4 intervals: [4,000,000]. / The arrow points to [4,000,000].",
+  "b44ceab812": "Difference ÷ intervals / = *each interval*. | 1,000,000 ÷ 10 = [100,000]. / 3 intervals: [300,000].",
+  "8d168954ba": "Difference ÷ intervals / = *each interval*. | 10,000,000 ÷ 5 = [2,000,000]. / 2 intervals: [4,000,000].",
+  "11f352b591": "Difference ÷ intervals / = *each interval*. | 10,000,000 ÷ 5 / = [2,000,000]. / Each interval is worth [2,000,000].",
+  "7fcec6f3b2": "Difference ÷ intervals / = *each interval*. | 1,000,000 ÷ 10 = [100,000]. / Mark 2: [2,200,000]. / Mark 6: [2,600,000].",
+  "61bba240e2": "Difference ÷ intervals / = *each interval*. | 10,000,000 ÷ 4 = [2,500,000]. / 3 intervals: [7,500,000].",
+  "d13b33f646": "4,500,000 is the *midpoint* / of 4,000,000 / and 5,000,000. | The arrow is [halfway] / between 4,000,000 / and 5,000,000.",
+  "eef5c9ef40": "Each interval / is worth *100,000*. / I find the nearest mark. | The arrow is about [6,800,000]. / I circle [c].",
+  "49c099c666": "*Difference* is how far apart. / I read A and B, / then subtract. | A = [2,000,000]. B = [5,500,000]. / 5,500,000 − 2,000,000 / = [3,500,000].",
+  "796aa34f09": "The *midpoint* is halfway. / Start to midpoint / = midpoint to end. | 6,000,000 − 4,000,000 = [2,000,000]. / 6,000,000 + 2,000,000 / = [8,000,000].",
+  "1baaf5674e": "The *midpoint* is halfway. / Half of 1,000,000 / is 500,000. | 3,000,000 + 500,000 / = [3,500,000]. / The midpoint is [3,500,000]."
+ }
+}

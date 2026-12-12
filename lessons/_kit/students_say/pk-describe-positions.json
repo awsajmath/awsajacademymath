@@ -1,0 +1,22 @@
+{
+ "slug": "pk-describe-positions",
+ "scripts": {
+  "55a66e679d": "I touch each apple / *once*. | 1, 2, 3, 4, 5, 6. / [6] apples.",
+  "c8f63f64e6": "The *heavier* side / goes down. | [The teddy] / is heavier.",
+  "c8c462e0de": "A *double* is / the same number twice. | 2 and 2. / [The left one].",
+  "b44a049ac5": "A *square* has 4 sides, / all the same. | [The square] / in the middle.",
+  "75c22c33f6": "*In front of* means / at the front. / I see all of it. | [The second picture]. / Teddy is in front.",
+  "4399bbacae": "I *point* / to each thing. | I point to [the slide], / then [the swing].",
+  "4a7d43b67c": "*Position words* tell / where a thing is. | In between is / [in the middle] / of 2 things.",
+  "a49021d592": "I name *both* things / and the word. | The children are / [in front of] / the school.",
+  "a87833da55": "*Under* means / lower down. | The plums are / [under] the bananas.",
+  "c048bb80f4": "*Behind* means / at the back. | The trees are / [behind] the playground.",
+  "d8af787b4e": "*Above* means / higher up. | The apples are / [above] the strawberries.",
+  "2a039e4c35": "*Above* means higher up, / not touching. | The bird is / [above] the bus.",
+  "827f106a6b": "*Under* means / lower down. | [The picture on the right]. / The dog is under.",
+  "7192b1127d": "*In front of* means / at the front. | I draw a ball / [in front of] the school.",
+  "8d41e35f1d": "*In between* means / in the middle. | The ball is / [in between] the slide / and the swing.",
+  "9be3d6577c": "*Under* means / lower down. | [The strawberries] / are under the bananas.",
+  "84254158a1": "*Above* means higher up, / not touching. | I draw a sun / [above] the bus."
+ }
+}

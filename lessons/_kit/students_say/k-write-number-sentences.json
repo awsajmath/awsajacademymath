@@ -1,0 +1,25 @@
+{
+ "slug": "k-write-number-sentences",
+ "scripts": {
+  "987d5d8e5a": "I touch each apple *once*. / The last number is how many. | There are [6] apples.",
+  "4302cf296c": "A triangle has / *3 sides*. | I circle / [the triangle].",
+  "e8f658f059": "In *10s*, / each number is 10 more. | 20, 30, 40, [50].",
+  "f5f792179f": "A rod is *1 ten*. / I count in 10s. | 10, 20, 30, / 40, 50, 60. / 6 tens is [60].",
+  "b71a803f22": "2 *parts* / make the whole. | 2 and [3] / make 5.",
+  "5928a73629": "*In all* means / count both colors. | 3 and 2 more / is [5] in all.",
+  "6177118322": "*Equal* means / the same amount. | 4 counters / is equal to [4].",
+  "956389a390": "+ puts the *parts* together. / *Equal* means the same amount. | 2 plus 1 / is equal to [3].",
+  "cd85398160": "*Part + part* / = whole. | 2 plus 1 / is equal to [3]. / 2 + 1 = [3].",
+  "50386cedd7": "The whole / can go *first*. / = means the same amount. | 9 is equal to / 5 plus 4. / 9 = [5] + [4].",
+  "a005c1750b": "I count each part, / then *all* of them. | The whole is [5]. / 2 + 3 = [5].",
+  "c606a07066": "The *whole* is / all the counters. / A part is not the whole. | Tiny is [wrong]. / 7 is the whole. / [7] = 1 + 6.",
+  "05f0b8f651": "4 splits into parts / *many ways*. / The whole stays 4. | [3] + [1] = 4. / [2] + [2] = 4.",
+  "dc5b7b9f33": "*Part + part* / = whole. / I count on from 4. | 4 + 1 = [5].",
+  "4b58844862": "The *whole* / goes first. / I count on from 6. | [9] = 6 + 3.",
+  "1542007b65": "*Part + part* / = whole. | 3 + 4 = [7].",
+  "4ea9078623": "I count each part, / then *all* of them. | The whole is [6]. / 2 + 4 = [6].",
+  "4fa2ad3512": "*0* means none. / Adding 0 adds nothing. | 9 + 0 = [9].",
+  "008ba89b53": "2 and 5 / are the *parts*. / The whole is 7. | 2 + 5 = [7], not 8. / It is [false].",
+  "6301243689": "9 is the *whole*. / 2 is a part. | 2 and [7] make 9. / 9 = [7] + 2."
+ }
+}

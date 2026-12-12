@@ -1,0 +1,29 @@
+{
+ "slug": "g2-recognise-and-describe-2d-shapes",
+ "scripts": {
+  "fdff8708bf": "*Multiply* is equal groups. / 6 groups of 2 / is double 6. | 2, 4, 6, 8, / 10, 12. / 6 × 2 = [12].",
+  "a571b23328": "Long hand on 3 / is *15 minutes past*. / Short hand just past 4. | It is [4:15].",
+  "52d507e2da": "*2 equal parts* / are halves. | 1 of 2 equal parts / is 1 half. / I circle [Yes].",
+  "e5f5afc153": "I take away 17 / in *small jumps*. / 17 is 10, 2 and 5. | 52 − 10 = [42]. / 42 − 2 = [40]. / 40 − 5 = [35].",
+  "82a9e59a15": "A triangle has / 3 *straight sides*. | 1, 2, 3. / It has [3] sides.",
+  "fb15abb37e": "A *vertex* is where / 2 sides meet. | 1, 2, 3, 4. / It has [4] vertices.",
+  "e56086b729": "*Closed* means / the sides join up. / No gaps. | A has a gap. / [B] is closed. / I circle [b].",
+  "571463ac31": "*The number of sides* / gives the name. | [5] sides, / so it is a [pentagon].",
+  "ec652049d6": "*The number of sides* / gives the name. / Closed and straight. | [5] straight sides. / It is a [pentagon].",
+  "2bbb9b906f": "A triangle has / 3 *straight sides*. / One side is curved. | It is [false]. / It is [not a triangle].",
+  "9a849efd33": "I count the sides / and the *vertices*. | [6] sides, / [6] vertices.",
+  "3737ae5d9e": "4 straight sides / is a *quadrilateral*. | [4] sides. / It is a [quadrilateral].",
+  "8bf698d8d7": "*The number of sides* / gives the name. / Not how it looks. | A, B and C / all have [6] sides. / It is [false].",
+  "fc80f212f0": "A pentagon has / *5 straight sides*. | [A], [C] and [E] / are pentagons.",
+  "57315cc948": "3 straight sides / is a *triangle*. | [3] sides. / It is a [triangle].",
+  "cb9b3aaea5": "I count the sides / and the *vertices*. | [5] sides, / [5] vertices.",
+  "15a883fbf0": "*The number of sides* / gives the name. | A is a [square]. / B is a [pentagon]. / C is a [hexagon].",
+  "9308bccba5": "*The number of sides* / gives the name. | It has [5] straight sides. / It is a [pentagon].",
+  "ed9f8eb717": "*The number of sides* / gives the name. / Not how it looks. | It has [6] straight sides. / It is a [hexagon].",
+  "c98d2d3125": "4 sides: / 2 long, 2 short. / 4 square corners. | It is a [rectangle].",
+  "bd988dacd8": "4 straight sides / is a *quadrilateral*. | [A], [B], [D] and [F] / are quadrilaterals.",
+  "a112137575": "*The number of sides* / gives the name. | 6 sides is a [hexagon]. / I circle [b].",
+  "57bde1ea8f": "4 straight sides, / *closed*. / Not all sides equal. | I draw [4] straight sides. / It is [closed].",
+  "847a189698": "A triangle has / 3 *straight sides*. / Closed. | The sides are [straight]. / It is a triangle: [Yes]."
+ }
+}

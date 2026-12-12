@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Fraction of an amount - find the whole",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Fraction_of_an_amount_find_the_whole-exit-1",
+   "n": 1,
+   "prompt": "1/3 of an amount is 20. Find the whole.",
+   "kind": "number",
+   "answer_line": "The whole is ___",
+   "read_aloud": "Say: \"1/3 of an amount is 20. Find the whole.\" Point to the picture.",
+   "ccss": "5.NF.B.4",
+   "source_lesson": {
+    "title": "Fraction of an amount - find the whole",
+    "url": "lessons/g5-fraction-of-an-amount-find-the-whole/",
+    "problem": "Exit 1"
+   },
+   "answer": "60",
+   "answer_full": "60",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 252 281\" width=\"252\" height=\"281\"><rect x=\"6.0\" y=\"105.6\" width=\"80.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"86.0\" y=\"105.6\" width=\"80.0\" height=\"80\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"166.0\" y=\"105.6\" width=\"80.0\" height=\"80\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M6.0,101.6 Q6.0,93.6 18.0,93.6 L116.0,93.6 Q126.0,93.6 126.0,85.6 Q126.0,93.6 136.0,93.6 L234.0,93.6 Q246.0,93.6 246.0,101.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"126.0\" y=\"75.2\" font-family=\"Andika, sans-serif\" font-size=\"48.4\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">?</text><path d=\"M8.0,189.6 Q8.0,197.6 20.0,197.6 L36.0,197.6 Q46.0,197.6 46.0,205.6 Q46.0,197.6 56.0,197.6 L72.0,197.6 Q84.0,197.6 84.0,189.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"46.0\" y=\"253.8\" font-family=\"Andika, sans-serif\" font-size=\"44.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text></svg>",
+   "work": "<p class=\"frame\">The whole is <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem 1 third of an amount is 20.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G5_Fraction_of_an_amount_find_the_whole-exit-2",
+   "n": 2,
+   "prompt": "4/5 of an amount is 20. Find one part. Then find the whole.",
+   "kind": "text",
+   "answer_line": "One part is ___\nThe whole is ___",
+   "read_aloud": "Say: \"4/5 of an amount is 20. Find one part. Then find the whole.\" Point to the picture.",
+   "ccss": "5.NF.B.4",
+   "source_lesson": {
+    "title": "Fraction of an amount - find the whole",
+    "url": "lessons/g5-fraction-of-an-amount-find-the-whole/",
+    "problem": "Exit 2"
+   },
+   "answer": "5 and 25",
+   "answer_full": "5 and 25",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 281\" width=\"332\" height=\"281\"><rect x=\"6.0\" y=\"105.6\" width=\"64.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"70.0\" y=\"105.6\" width=\"64.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"134.0\" y=\"105.6\" width=\"64.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"198.0\" y=\"105.6\" width=\"64.0\" height=\"80\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"262.0\" y=\"105.6\" width=\"64.0\" height=\"80\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M6.0,101.6 Q6.0,93.6 18.0,93.6 L156.0,93.6 Q166.0,93.6 166.0,85.6 Q166.0,93.6 176.0,93.6 L314.0,93.6 Q326.0,93.6 326.0,101.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"166.0\" y=\"75.2\" font-family=\"Andika, sans-serif\" font-size=\"48.4\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">?</text><path d=\"M8.0,189.6 Q8.0,197.6 20.0,197.6 L124.0,197.6 Q134.0,197.6 134.0,205.6 Q134.0,197.6 144.0,197.6 L248.0,197.6 Q260.0,197.6 260.0,189.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"134.0\" y=\"253.8\" font-family=\"Andika, sans-serif\" font-size=\"44.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text></svg>",
+   "work": "<p class=\"frame\">One part is <span class=\"box\"></span></p><p class=\"frame\">The whole is <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem 4 fifths of an amount is 20.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

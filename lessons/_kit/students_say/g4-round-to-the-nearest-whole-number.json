@@ -1,0 +1,30 @@
+{
+ "slug": "g4-round-to-the-nearest-whole-number",
+ "scripts": {
+  "0bf21b1acd": "6 groups of 8 / is *5 groups* and 1 more. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "b10b6c43c6": "40 is *4 tens*. / 4 tens × 3 = 12 tens. | 40 × 3 = [120].",
+  "18393dc1dc": "0.5 is the same as *0.50*. / 45 hundredths, 50 hundredths. | 0.45 is [less than] 0.5.",
+  "fcd7c92688": "6,481 is between / 6,400 and 6,500. / *Halfway* is 6,450. | 6,481 is past halfway. / It rounds to [6,500].",
+  "76dc4d6779": "36 is between 30 and 40. / *Halfway* is 35. | 36 is after halfway. / 36 rounds to [40].",
+  "6a5136f25a": "4 to 5 is / *10 tenths*. / The arrow is on mark 3. | The number is [4.3].",
+  "d74d2d758d": "9.2 is 2 tenths from 9, / 8 tenths from 10. / The *smaller gap* is closer. | 9.2 is closer to [9].",
+  "bf22f15945": "*Round* means find / the closest whole number. / Halfway is the middle. | 12.3 is between 12 and 13. / It is closer to [12].",
+  "e8bf2c5384": "12.3 is between 12 and 13. / *Halfway* is 12.5. | 12.3 is before halfway. / 12.3 rounds to [12].",
+  "ca5ad48029": "7.9 is between 7 and 8. / *Halfway* is 7.5. | 7.9 is after halfway. / 7.9 rounds to [8].",
+  "078ebbe73f": "8.5 is *exactly halfway*. / Halfway rounds up. | 8.5 rounds to [9].",
+  "0b51652954": "4.6 is between 4 and 5. / *Halfway* is 4.5. | 4.6 is after halfway. / 4.6 rounds to [5].",
+  "d0998fc009": "6.97 has *9 tenths*. / It is after halfway, 6.5. | 6.97 rounds to [7].",
+  "c4e727f3dd": "5.2 is between 5 and 6. / *Round down* keeps the 5. | 5.2 rounds to [5]. / Tiny is [false].",
+  "d66e821767": "3.28 is between 3 and 4. / *Halfway* is 3.5. | 3.28 is before halfway. / 3.28 rounds to [3]. / I circle [a].",
+  "a7921556e8": "2.4 is between 2 and 3. / *Halfway* is 2.5. | 2.4 is before halfway. / 2.4 rounds to [2].",
+  "836732a6bb": "15.8 is between 15 and 16. / *Halfway* is 15.5. | 15.8 is after halfway. / 15.8 rounds to [16].",
+  "f27ff3b545": "I check the *tenths*. / 6 tenths is after halfway. / 2 tenths is before halfway. | 3.6 rounds to [4]. / 10.2 rounds to [10].",
+  "33710c2a4a": "*Halfway* rounds up. / 7.5 rounds up to 8. / 8.5 rounds up to 9. | I circle [7.5] and [8.4].",
+  "653d95da85": "3,086.157 is between / 3,086 and 3,087. / I check the *tenths*: 1. | 1 tenth is before halfway. / It rounds to [3,086].",
+  "b67015778b": "12.75 is between 12 and 13. / I check the *tenths*: 7. | 7 tenths is after halfway. / It rounds to QR [13].",
+  "e6e0693b2f": "5.5 is *halfway*: / it rounds up to 6. / 6.5 rounds up to 7. | The least is [5.5]. / The greatest is [6.4].",
+  "6da1887ce0": "9.5 is *exactly halfway*. / Halfway rounds up. | 9.5 rounds to [10]. / Rosie is [false].",
+  "cd5c6667a3": "I check the *tenths*. / 4 tenths: before halfway. / 8 tenths: after halfway. | 6.4 rounds to [6]. / 6.85 rounds to [7].",
+  "8fe07c0084": "5.38 is between 5 and 6. / *Halfway* is 5.5. | 5.38 rounds to [5]. / It is less than [5.5]."
+ }
+}

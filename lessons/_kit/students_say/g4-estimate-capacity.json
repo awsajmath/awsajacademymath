@@ -1,0 +1,28 @@
+{
+ "slug": "g4-estimate-capacity",
+ "scripts": {
+  "367d9acc72": "9 × 6 is / 1 *group of 6* less / than 10 × 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "e5ddb46dc8": "1 gallon is / *4 quarts*. | 3 × 4 = [12]. / 3 gallons = [12] quarts.",
+  "265f995c8f": "*Kilo* means 1,000. / 1 km = 1,000 m. | 2 × 1,000 = [2,000]. / 2 km = [2,000] m.",
+  "e1c3477fcf": "*Area* is / the squares inside. / 4 rows of 6. | 4 × 6 = [24]. / The area is [24] square cm.",
+  "a3fd369358": "*1,000 mL* / fill 1 L. | 1 L = [1,000] mL.",
+  "994df0f577": "*Half* of 1,000 / is 500. | 1,000 ÷ 2 = [500].",
+  "c076394ea2": "I count in *250s*. / 250, 500, 750. | 250 × 4 = [1,000].",
+  "1e5ff66be1": "*Capacity* is / how much it holds / when it is full. | Half full is 500 mL, / so full is about [1,000] mL.",
+  "d4445d3783": "*2 halves* / make the whole. | 2 × 200 = [400]. / The capacity is about [400] mL.",
+  "83abfbd5b3": "1 cup is 250 mL. / The bottle holds *4 cups*. | 4 × 250 = [1,000]. / [1,000] mL = [1] L.",
+  "4a65a1523f": "*4 fourths* / make the whole. | 4 × 100 = [400]. / The capacity is about [400] mL.",
+  "08fd18fed1": "Same water inside. / B is *less full*, / so B holds more. | B has the greater capacity: / [true].",
+  "63abd156e0": "A spoon holds / a *tiny* amount. | A spoon holds / about [5] mL. / I circle [a].",
+  "7d77f877f1": "*2 halves* / make the whole. | 2 × 300 = [600]. / The capacity is about [600] mL.",
+  "b8b01a7d63": "*Volume* is inside now. / *Capacity* is when full. | The volume is [600] mL. / The capacity is [1,000] mL.",
+  "ead967e43f": "A bucket holds / *a lot* of water. | A bucket holds / about [10] L. / I circle [d].",
+  "52054c77bc": "*4 fourths* / make the whole. | 4 × 250 = [1,000]. / [1,000] mL = [1] L.",
+  "793b454a7b": "1 L = 1,000 mL. / I *take away* / what she pours. | 3 × 200 = [600]. / 1,000 − 600 = [400]. / [400] mL is left.",
+  "d964ec79e8": "*2 halves* / make the whole. | 2 × 500 = [1,000]. / The capacity is about [1,000] mL.",
+  "30f2672c91": "*4 fourths* / make the whole. | 4 × 150 = [600]. / The capacity is about [600] mL.",
+  "0f42d32e59": "*Capacity* is / how much it holds / when it is full. | Sentence 1 is [false]. / Sentence 2 is [true]. / Sentence 3 is [true].",
+  "2039f8dd54": "I picture each one / *full* of water. | From least to greatest: / [spoon], [cup], [bucket].",
+  "a746fe4e35": "200 mL is / the *volume* now. / The jug is half full. | 2 × 200 = [400]. / The capacity is about [400] mL."
+ }
+}

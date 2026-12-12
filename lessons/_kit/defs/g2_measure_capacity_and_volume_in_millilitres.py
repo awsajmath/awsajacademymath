@@ -221,7 +221,7 @@ _add_support(L, {
            [{"k": "convert", "pair": "l-ml", "rows": [1]}, JG(1000)]),
         _S(["Put 10 hundred flats in a row: 1,000.", "Share them into 10 groups: 1 flat each, 100."], ["Draw a bar of 1,000 in 10 parts.", "Each part: 100."], "“1,000 shared into 10 is 100.”",
            [{"k": "barmodel", "mode": "share", "total": 1000, "groups": 10, "each": "?"}]),
-        _S(["Lay 50 dh coins in a row.", "Count in 50s: 50, 100, 150, 200."], ["Draw jumps of 50 on a number line.", "The next is 200."], "“Add 50 each time.”",
+        _S(["Lay QR 50 notes in a row.", "Count in 50s: 50, 100, 150, 200."], ["Draw jumps of 50 on a number line.", "The next is 200."], "“Add 50 each time.”",
            [{"k": "numberline", "from": 0, "to": 300, "step": 50, "labels": "all", "jumps": [[100, 150, "+50"], [150, 200, "+50"]]}]),
     ],
     "ido": [RD(700), RD(750, 1000, 4), HF(650, 600, 700)],

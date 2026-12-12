@@ -1,0 +1,30 @@
+{
+ "slug": "g2-read-time-on-a-digital-clock",
+ "lines": {
+  "88a60c4a91": "Smaller: 3 × 5 first (5, 10, 15). Then count on to 6 × 5.",
+  "6ae52f974a": "Smaller: long hand on 2 first (10 minutes past). Then on 4.",
+  "6f4dff5119": "Give the fact: 50 + 10 = 60. Then 45 + ? = 60.",
+  "533efa9f8c": "Prerequisite first: 3 + 4 = 7. Then 3 tens + 4 tens.",
+  "fa066ce737": "Choice of 2: quarter past 9 or half past 9 only. Ask, where is the long hand?",
+  "a8b6a321be": "Say it first: 60 minutes make 1 hour, echo 3 times. Then answer.",
+  "fc59e49fd3": "Prerequisite first: 10 − 5 = 5. Then 60 − 5.",
+  "fafd1946e4": "Point: cover the minutes on 3:10 and point to the hour. Then point to the minutes.",
+  "0768ddb7d7": "Partly done: 3 : __ is written. Student writes the minutes, 20.",
+  "1f4d1917a4": "Pair it: 8:10, then 8:07. Ask, how many minute boxes?",
+  "382b12177e": "Give the first step: 60 − 5 = 55 is written. Student writes the hour.",
+  "6ba27713b9": "Prerequisite first: half past is 30 minutes. Then write 11:30.",
+  "3a1a133acc": "Give the first step: 60 − 15 = 45 is written. Student writes 6:45.",
+  "926d28e8dc": "Fewer: draw the long hand only (count in 5s to 40). Then the short hand.",
+  "4aeb3131f3": "Pair it: 4:00, then 4:20. Ask, which number comes first?",
+  "c88445e4bc": "Partly done: 7 : __ is written. Student writes 10.",
+  "b954506a03": "Pair it: 8:10, then 8:05. Ask, how many minute boxes?",
+  "356ee53969": "Fewer: 2 clocks only, A and C. Ask, which shows 6:35?",
+  "7995b17b6e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "15e582937d": "Partly done: 2 : __ is written. Student writes 30.",
+  "fb1c5ff2d7": "Choice of 2: a) and b) only. Ask, which number is the hour?",
+  "97915948f1": "Give the first step: 60 − 10 = 50 is written. Student writes the hour.",
+  "812329ee6f": "Fewer: draw the long hand only (count in 5s to 25). Then the short hand.",
+  "9e78c6134d": "Give the first step: 60 − 5 = 55 is written. Ask, is it 6 yet?",
+  "626f572530": "Fewer: draw the long hand only (count in 5s to 40). Then the short hand."
+ }
+}

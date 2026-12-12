@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compose-shapes",
+ "lines": {
+  "77d3d119b1": "Give the first step: count one row of 3 together. Child counts on: 4, 5, 6.",
+  "eae035a88e": "Pattern first: 1 more than 2 is 3, 1 more than 3 is 4. Then 1 more than 4.",
+  "c167946e9e": "Fewer: 2 and 4 counters. Match; ask, which has left over? Then 7 and 9.",
+  "c4b1e6de66": "Act it out: put a ball under a table, then on it. Ask, where is under?",
+  "4d0aa1c23c": "Smaller: count 2 triangles first, then 3.",
+  "793b1ee61b": "Choice of 2: show only the triangle and a square. Ask, which fits the space?",
+  "e8136c7512": "Prerequisite first: put 1 piece on a printed outline. Ask, does it fit? Any gap?",
+  "e33d7bc828": "Partly done: the red shape is placed. Child adds the green triangle and counts: 2.",
+  "d253edc6a8": "Partly done: 2 pieces are placed. Child adds the last one and counts: 3.",
+  "fb16305ebb": "Give the first step: show one triangle turned point down. Then child builds with 4.",
+  "f1b4ccbd24": "Partly done: the hexagon is placed. Child puts a triangle on each corner and counts: 4.",
+  "11de23320a": "Partly done: 1 red shape is on the hexagon. Child adds the other and says 2.",
+  "69e2b1d569": "Fewer: cover it with the 3 blue shapes only. Count: 3.",
+  "c74dd8b631": "Choice of 2: 2 or 3? Child touches each piece, then points.",
+  "18b01f18c3": "Give the first step: the red shape fits the bottom. Child finds the shape for the top.",
+  "e4c72ea5ac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5ce842e5e9": "Smaller: count the 3 top triangles first. Then count on: 4, 5, 6.",
+  "031b1327b4": "Partly done: 1 line is drawn. Child draws 2 more lines, then counts the triangles: 4."
+ }
+}

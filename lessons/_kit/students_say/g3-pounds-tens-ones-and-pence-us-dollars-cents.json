@@ -1,0 +1,28 @@
+{
+ "slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+ "scripts": {
+  "2b49e554bd": "8 × 7 means / 8 *equal groups* of 7. | 8 × 7 = [56].",
+  "a584ec5826": "The bottom number is / the *equal parts* in the whole. | 3 of 8 equal parts / is [3 eighths].",
+  "89f5262b64": "A square has / 4 *equal sides*. | 6 + 6 + 6 + 6 / = [24] cm.",
+  "55eb67c602": "4,362 is between / 4,300 and 4,400. / The tens digit 6 *rounds up*. | 4,362 rounds to [4,400].",
+  "cfe69bc56f": "*100 dh* make QR 1. | QR 1 = [100] dh.",
+  "26eb9471bb": "Each small square / is *1 dh*. | 10, 20, 30, and 4 more. / It is [34] dh.",
+  "679c2052c2": "The digit's *place* / gives its value. | The 7 is in the tens. / It is worth [70].",
+  "9161895e56": "*Notes* make the riyals. / Coins make the dirhams. | There is QR [4] / and [54] dh.",
+  "c1e55f1d55": "100 small squares / make *QR 1*. | There is QR [2] / and [34] dh. / That is [234] dh in all.",
+  "7b4c14f65f": "*Notes* make the riyals. / Coins make the dirhams. | 50 + 25 + 10 / + 1 + 1 = [87] dh. / There is QR 5 and [87] dh.",
+  "a313c74bb8": "*10 dh* is 1 ten. / 1 dh is 1 one. | A: QR 1 and [10] dh. / B: QR 1 and [1] dh.",
+  "49a5fdae44": "Each note or coin / goes in its *column*. | Riyals: [1] ten, [3] ones. / Dirhams: [0] tens, [5] ones. / QR [13] and [5] dh.",
+  "6445eace89": "The digit's *place* / gives its value. | 41 dh = [40] dh / + [1] dh.",
+  "60808eb8c3": "Each small square / is *1 dh*. | 10, 20, 30, 40, 50, / and 9 more. / It is [59] dh.",
+  "cc0cd539a9": "*Notes* make the riyals. / Coins make the dirhams. | 6 notes: QR [6]. / 3 coins of 10: [30] dh. / QR [6] and [30] dh.",
+  "f015bce571": "*Notes* make the riyals. / Coins make the dirhams. | Notes: QR [11]. / Coins: [70] dh. / QR [11] and [70] dh.",
+  "b44c8e199a": "7 dh is *7 ones*, / not 70. | QR 3 and 7 dh / = [QR 3 + 7 dh]. / I circle [b].",
+  "1ef8c5e2d5": "QR 1 + QR 1 / is *QR 2*. / 50 dh is not 5 dh. | I circle the [1st] / and the [3rd].",
+  "4a1a69beb0": "I add the *riyals*, / then the dirhams. | Huda: QR 5 and [75] dh. / Ali: QR 1 and [20] dh. / Altogether: QR [6] and [95] dh.",
+  "55d728b2a1": "*Notes* make the riyals. / Coins make the dirhams. | QR [3] and [20] dh.",
+  "cda0d6e555": "5 dh is *5 ones*. | QR [4] and [5] dh.",
+  "ed51b723fb": "*10 dh* is 1 ten. / 1 dh is 1 one. | 10 dh is [more]. / It is [False].",
+  "cd854a9e81": "QR 1 and 10 dh / is *110 dh*. | For example, / [50], [25], [25] / and [10] dh."
+ }
+}

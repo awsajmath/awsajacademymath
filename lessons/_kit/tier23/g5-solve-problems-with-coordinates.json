@@ -1,0 +1,30 @@
+{
+ "slug": "g5-solve-problems-with-coordinates",
+ "lines": {
+  "cb7278149c": "Give the first step: 7 × 10 = 70 is written. Student does 7 × 3 and adds.",
+  "b3de4eb530": "Smaller: 1 fourth of 8 first (8 ÷ 4 = 2). Then 36.",
+  "306525a29d": "Give the first step: 70 + 70 = 140 is written. Student does 180 − 140.",
+  "a741dada7b": "Choice of 2: 3.5 or 35. Ask, which has 5 tenths?",
+  "55c8d01973": "Give the first step: across −3 is written. Student counts up.",
+  "c2984690d9": "Point: student touches 2 facing sides of a rectangle and says, they match.",
+  "6647f0d1a2": "Smaller: 0 to 4 first (4 steps). Then start at −1.",
+  "4c4b18f0f8": "Act it out: walk across the room (height stays), then point up and down (across stays).",
+  "04ab64a4d8": "Give the first step: y = 3 is written. Student writes x = 1.",
+  "d84c5008e6": "Fewer: find x only (the vertical line, 3). Then y.",
+  "95619df385": "Give the first step: x = −3 (same as A) is written. Student finds y from C.",
+  "b5eaff64b6": "Give the first step: x = 2 is written. Student writes y = 1.",
+  "f0253a6199": "Fewer: find A only (x from D, y from B). Then C.",
+  "52bb999ee8": "Prerequisite first: read 2 points on a horizontal line, (1, 3) and (4, 3). Ask, which number repeats?",
+  "30b26071c2": "Smaller: 0 to 3 first (3 units). Then start at −1.",
+  "4380bfa9ff": "Give the first step: y = −2 is written. Student writes x = 3.",
+  "48a5cda513": "Fewer: find x only (the vertical line, 2). Then y.",
+  "fa06940cfb": "Give the first step: x = −4 (same as A) is written. Student finds y from C.",
+  "8430963e15": "Prerequisite first: sketch the rectangle with A, B, C labeled. Then x from A, y from C.",
+  "6414d71818": "Give the first step: the side is 5 is written. Student goes up 5 from A and from B.",
+  "30e1d8e231": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "467f2a3c42": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4563f6682f": "Choice of 2: (0, 4) or (4, 0). Ask, which has y = 4?",
+  "2350d6cc16": "Smaller: 0 to 3 first (3 units). Then start at −2.",
+  "08dfff2bee": "Give the first step: x = −5 (same as A) is written. Student finds y from C."
+ }
+}

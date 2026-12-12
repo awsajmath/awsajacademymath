@@ -1,0 +1,30 @@
+{
+ "slug": "g5-factors",
+ "lines": {
+  "248891156e": "Smaller: 400 + 6 first (0 holds the tens). Then 4,000 + 300 + 6.",
+  "9dfc78ecf7": "Smaller: 316 + 450 first. Then 5,316 + 2,450.",
+  "64ea7c9949": "Prerequisite first: 1 − 1 eighth = 7 eighths. Then 3 − 1 and 1 eighth.",
+  "d54b7d8162": "Give the fact: 1 L = 1,000 mL is written. Student does 1,000 − 350.",
+  "799628e596": "Give the fact: 3 × 4 = 12 is written. Double it for 3 × 8.",
+  "5cfebe62c2": "Smaller: a factor pair of 6 first (2 × 3). Then 12.",
+  "992972b509": "Smaller: share 10 into 5 groups first. Then 20.",
+  "27a72c2610": "Smaller: factor pairs of 4 first (1 × 4, 2 × 2). Then 6.",
+  "74539bb6d3": "Give the first step: 1 × 6 is written. Student reads the 2 × 3 array.",
+  "c1f6934f04": "Smaller: factor pairs of 8 first (1 × 8, 2 × 4). Then 18.",
+  "d36831af0f": "Partly done: 1 × 24 and 2 × 12 are written. Student tests 3, 4 and 6.",
+  "9db6a93c39": "Give the first step: 2 × 10 is written. Student finds 4 × ? = 20.",
+  "aff4693ca8": "Smaller: factors of 9 first (1, 3, 9; 3 is written once). Then 25.",
+  "9fb57ec777": "Choice of 2: 4 × 3 or 4 × 4, which makes 12?",
+  "ab4da21b8a": "Choice of 2: is 2.5 a whole number, yes or no? Then say the factors of 15.",
+  "570795acc6": "Point: count the rows (2), then one row (8). Say 2 × 8 = 16.",
+  "33aa3cefc2": "Give the first step: 1 × 12 and 2 × 6 are written. Student finds 3 × ? = 12.",
+  "66ec425e99": "Fewer: test only 5, 4 and 3 first. Ask, does each divide 30 exactly?",
+  "87cf969291": "Partly done: 1 × 40 and 2 × 20 are written. Student tests 4 and 5.",
+  "3c0beff21a": "Prerequisite first: say the factors of 10 (1, 2, 5, 10). Then ask, is 20 in that list?",
+  "aa3fac7a82": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0c4ce23324": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b479b01a60": "Prerequisite first: 1 × 5 = 5, so 1 and 5 are factors of 5. Then 11.",
+  "5f43bcde1f": "Fewer: list the factors of 48 only, with pairs given: 1 × 48, 2 × 24.",
+  "97d462fc33": "Choice of 2: 22 or 23. Ask, which has only 1 and itself?"
+ }
+}

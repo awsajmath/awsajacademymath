@@ -1,0 +1,29 @@
+{
+ "slug": "g4-percentages-as-decimals",
+ "scripts": {
+  "67db7a1e78": "6 eights is / *double* 6 fours. | 6 × 4 = 24. / 24 + 24 = [48]. / 6 × 8 = [48].",
+  "27e0570d39": "1 tenth is / *10 hundredths*. | 3 tenths is / 30 out of 100 / = [30%].",
+  "50f1baf78f": "I add / the *same places*. | 400 + 300 = [700]. / 60 + 50 = [110]. / 460 + 350 = [810].",
+  "dd28a3b1c7": "I multiply / *each part* by 3. / 34 is 30 and 4. | 30 × 3 = [90]. / 4 × 3 = [12]. / 34 × 3 = [102].",
+  "9b464c21ec": "*Tenths* is the first place / after the point. | 1 tenth / = [0.1].",
+  "202072ae98": "34 hundredths is / 3 tenths and *4 hundredths*. | 34 hundredths / = [0.34].",
+  "5b39f213ad": "The *0 holds* / the tenths place. | 1 hundredth / = [0.01].",
+  "c6f54afdb5": "*Percent* means out of 100. / 45% and 0.45 are both / 45 hundredths. | 10% = 10 hundredths / = [0.1].",
+  "de01a7a4f9": "Each part is / *1 tenth*: / 0.1 is 10%. | 0.1 = [10%]. / 0.3 = [30%]. / [0.5] = 50%.",
+  "56b8c35808": "*Percent* means / out of 100. | [45] out of 100. / [45%] = [0.45].",
+  "2c84c5af15": "*Percent* means / out of 100. / 0.67 is 67 hundredths. | 0.67 = [67] hundredths / = [67%].",
+  "5b386d7e1a": "*Percent* means out of 100. / 5% is 5 hundredths. / The *0 holds* the tenths. | 5% = [0.05]. / I circle [b].",
+  "0da42a40d3": "0.6 is 6 tenths. / 6 tenths is *60 hundredths*. | 0.6 = [60%], not 6%. / Tiny is [wrong].",
+  "f738316d28": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.34 is 34%. 0.34 [<] 87%. / 0.24 is 24%. 0.24 [<] 42%. / 60% [=] 0.6.",
+  "8488b68d52": "Each part is / *1 tenth*: / 0.1 is 10%. | 0.4 = [40%]. / [0.9] = 90%.",
+  "f88956378a": "*Percent* means / out of 100. | 23 out of 100. / [23%] = [0.23].",
+  "89e41341c2": "*Percent* means / out of 100. / The *0 holds* the tenths. | 7% = [0.07]. / 0.81 = [81%].",
+  "739bf5f839": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.2 [=] 20%. / 0.01 is 1%. 0.01 [<] 10%. / 0.56 [>] 51%.",
+  "0487361389": "The parts / make the *whole*, 1. / 32% is 0.32. | 0.32 + 0.6 = [0.92]. / 1 − 0.92 = [0.08]. / The part is [8%].",
+  "76030fd63d": "*Percent* means / out of 100. / The *0 holds* the tenths. | 30% = [0.3]. / 7% = [0.07].",
+  "c723fa82a3": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.6 is 60%. 0.6 [=] 60%. / 0.05 is 5%. 0.05 [=] 5%.",
+  "06da464dc0": "*Percent* means out of 100. / I change the decimal / to a percent. | 0.03 is 3%. 0.33 is 33%. / [0.03], [13%], / [30%], [0.33].",
+  "176e299890": "50% = 0.50. / *Greater* means / more hundredths than 50. | [0.6], [0.55] / and [0.9] are greater.",
+  "803dc5da14": "*Percent* means / out of 100. / 4% is *4 hundredths*. | 4% = [0.04]. / 0.4 is [40%]. / Sam is [wrong]."
+ }
+}

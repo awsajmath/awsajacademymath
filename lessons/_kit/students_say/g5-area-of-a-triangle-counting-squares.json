@@ -1,0 +1,30 @@
+{
+ "slug": "g5-area-of-a-triangle-counting-squares",
+ "scripts": {
+  "88b87c53b8": "9 × 8 is 10 eights / *take away* 1 eight. | 80 − 8 = [72]. / 9 × 8 = [72].",
+  "75c1c683ca": "*Area* is rows / times squares in a row. | 6 × 3 = [18]. / The area is [18] square cm.",
+  "431bce31f5": "3,650 is between / 3,000 and 4,000. / It is *closer* to 4,000. | 3,650 rounds / to [4,000].",
+  "765b511d12": "*Divide* is sharing equally. / I share each place / into 4 groups. | 12 hundreds ÷ 4 = [3] hundreds. / 4 tens ÷ 4 = [1] ten. / 1,248 ÷ 4 = [312].",
+  "4ca14462c3": "*Area* is rows / times squares in a row. | 3 × 4 = [12]. / There are [12] squares.",
+  "e9caa4dba3": "*2 half squares* / make 1 full square. | 2 halves make / [1] whole square.",
+  "2f23651645": "*Half* means / 2 equal parts. | 8 + 8 = 16. / Half of 16 is [8].",
+  "c78776f5c5": "A sloping side / cuts squares in half. / *2 halves* make 1 full square. | I count full squares, / then [halve] the number / of half squares.",
+  "1eda688afb": "*2 half squares* / make 1 full square. | 6 full, 4 halves. / 4 halves make 2. / 6 + 2 = [8] square cm.",
+  "ac753b092c": "*2 half squares* / make 1 full square. | 6 full, 6 halves. / 6 halves make 3. / 6 + 3 = [9] square cm.",
+  "0e979fabde": "A diagonal cuts / the square into / *2 equal* triangles. | 4 × 4 = [16]. / 16 ÷ 2 = [8] square cm.",
+  "ff322e1283": "*2 half squares* / make 1 full square. | 15 full, 6 halves. / 6 halves make 3. / 15 + 3 = [18] square cm.",
+  "6c95e1a425": "*2 half squares* / make 1 full square. | 1 full, 2 halves. / 2 halves make 1. / 1 + 1 = [2] square cm.",
+  "e32e31cde8": "More than half: / count it as *1*. / Less than half: leave it. | The area is about [10] square cm.",
+  "4afafed95f": "The triangle is / *half* the rectangle. | 6 × 5 = [30]. / Half of 30 is [15]. / Eva is [right].",
+  "e69880683d": "*2 half squares* / make 1 full square. | 6 full, 4 halves. / 4 halves make 2. / 6 + 2 = [8] square cm.",
+  "a160b15d74": "*2 half squares* / make 1 full square. | 15 full, 6 halves. / 6 halves make 3. / 15 + 3 = [18] square cm.",
+  "9255621a45": "The triangle is / *half* the square. | 4 × 4 = 16. / Half of 16 is [8]. / The area is [8] square cm.",
+  "5b63a29413": "*2 half squares* / make 1 full square. | 6 full, 4 halves. / 4 halves make 2. / 6 + 2 = [8] square cm.",
+  "5ec0f48d61": "*2 half squares* / make 1 full square. | 2 full, 4 halves. / 4 halves make 2. / 2 + 2 = [4] square cm.",
+  "1d3feb4e62": "*2 half squares* / make 1 full square. | 4 halves make [2]. / 3 + 2 = [5] square cm.",
+  "38e7872ef4": "*2 half squares* / make 1 full square. | 12 full, 8 halves. / 8 halves make 4. / 12 + 4 = [16] square cm.",
+  "09e2aea00e": "*2 half squares* / make 1 full square. | A is [8] and C is [8]. / B is [16]. / I circle [A] and [C].",
+  "c29f8479b1": "Some parts are / *not halves*, / so I estimate. | 6 × 5 = 30. / Half is 15. / The area is about [15] square cm.",
+  "e963054b70": "*2 half squares* / make 1 full square. | 6 full, 6 halves. / 6 halves make 3. / 6 + 3 = [9] square cm."
+ }
+}

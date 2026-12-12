@@ -1,0 +1,30 @@
+{
+ "slug": "g1-find-the-whole",
+ "scripts": {
+  "05fbcda33e": "15 − 5 = 10. / Then take away *1 more*. | 15 − 6 = [9].",
+  "cc375ba74c": "The *taller* tower / has more cubes. | The [2nd] tower is taller. / It has [8] cubes.",
+  "32820824f0": "50 is 5 tens. / 6 is 6 ones. / *Tens and ones* together. | 50 + 6 = [56].",
+  "d36ae02e04": "This line counts / in *10s*. | The arrow is on [70].",
+  "a24d3109db": "1 half means / 2 *equal parts*. | 8 is 4 and 4. / 1 half of 8 / is [4].",
+  "a53018985c": "I count the *equal parts*. | There are [3] equal parts.",
+  "12dfcd1993": "The *whole* is / all the parts together. | 6 is [the whole].",
+  "6df45354de": "*Equal parts* are the same. / I copy the part / into every part. | 4 + 4 + 4 = [12]. / The whole is [12].",
+  "99c9b18058": "The *whole* is 8. / 4 equal parts. | 8 is 2, 2, 2, 2. / 1 fourth of 8 / is [2].",
+  "06aee6e5c3": "4 is *one part*. / There are 3 equal parts. | 4 + 4 + 4 = [12]. / The whole is [12].",
+  "c2b15978fc": "5 is *one part*. / There are 4 equal parts. | 5, 10, 15, 20. / The whole is [20].",
+  "2c8e6b9b9b": "1 half is 3. / 2 *equal parts*. | 3 + 3 = [6]. / The whole is [6].",
+  "8b98376292": "1 fourth is 2. / 4 *equal parts*. | 2, 4, 6, 8. / The whole is [8].",
+  "e77cafc3db": "8 is *one part*, / not the whole. | 8 + 8 = [16]. / Tiny is [wrong]. / The whole is [16].",
+  "1b947d7a87": "1 third is 2. / 3 *equal parts*. | 2 + 2 + 2 = [6]. / The whole is [6].",
+  "1bd3ea1508": "1 half is 4. / 2 *equal parts*. | 4 + 4 = [8]. / The whole is [8].",
+  "0963df8acf": "1 half is 5. / 2 *equal parts*. | 5 + 5 = [10]. / The whole is [10].",
+  "a429960d63": "1 third is 3 cm. / 3 *equal parts*. | 3 + 3 + 3 = [9]. / The ribbon is [9] cm.",
+  "913944a241": "1 third is 5. / 3 *equal parts*. | 5, 10, 15. / The whole is [15].",
+  "bb751b33c0": "1 third is 3. / 3 *equal parts*. | 3, 6, 9. / The whole is [9].",
+  "c03fae9b52": "1 fourth is 1. / 4 *equal parts*. | 1, 2, 3, 4. / The whole is [4].",
+  "6105a12759": "1 third is 6. / 3 *equal parts*. | 6 + 6 + 6 = [18]. / The whole is [18].",
+  "35fb1b3f8d": "I find *both wholes*, / then compare. | 7 + 7 = [14]. / 4 parts of 3 is [12]. / [14] is greater.",
+  "93a468a1b1": "1 half is 10 m. / 2 *equal parts*. | 10 + 10 = [20]. / The race is [20] m.",
+  "406c6252f7": "1 fourth is 3. / 4 *equal parts*. | 3, 6, 9, 12. / The whole is [12]."
+ }
+}

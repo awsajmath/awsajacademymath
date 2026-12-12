@@ -1,0 +1,30 @@
+{
+ "slug": "g2-days-and-hours",
+ "lines": {
+  "437a64f7db": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
+  "2fbb040336": "Prerequisite first: count in 5s round the clock to 5 together. Then read the hour.",
+  "3df69d64c4": "Give the first step: 60 + 20 = 80 is written. Student adds the ones, then 80 + 11.",
+  "1b2625ef90": "Choice of 2: a pencil and a door. Ask, which is measured in meters?",
+  "98c0b2a360": "Say it first: say the 7 days together, one finger each. Then count the fingers.",
+  "92edc16337": "Choice of 2: 10 or 12? Point to the numbers on a clock as you count.",
+  "2e55531e79": "Smaller: 4 + 4 first (8). Then 2 tens + 2 tens, then 24 + 24.",
+  "1a4a1b7f6e": "Say it first: count 1 to 12 two times with a hand going round. Then say 12 + 12.",
+  "ec03659ec9": "Give the fact: 12 a.m. hours is written. Student adds 12 p.m. hours.",
+  "c30de393be": "Give the fact: 1 day = 24 hours is written. Student adds 24 + 24.",
+  "c3695e6d95": "Choice of 2: is 48 hours 1 day or 2 days? Count 24, 48 on the table.",
+  "6d3f517144": "Give the first step: 2 days = 48 hours is written. Student adds 24.",
+  "64baa7521c": "Fewer: order morning and evening first. Then put midday and afternoon between.",
+  "5543dc4d00": "Give the fact: 1 day = 24 hours. Ask, is 12 the same as 24?",
+  "5fef063861": "Choice of 2: show 11 a.m. and 11 p.m. on the day line. Ask, can we tell which?",
+  "cc6be83097": "Say it first: say 1 day is 24 hours together. Then write 24.",
+  "9c495dba05": "Pattern first: count in 24s with the table: 24, 48, 72. Count the steps.",
+  "7a491d3ab8": "Fewer: do step 1 only, 6 + 6 + 6 + 6. Then give 4 days = 96 hours.",
+  "c754dfa6db": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8838afbd7a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "58a02f7193": "Choice of 2: 12 or 24? Ask, how many times does the hour hand go round?",
+  "5e76ab9e4f": "Give the fact: 1 day = 24 hours is written. Student adds 24 + 24.",
+  "554a8b70f4": "Give the first step: 1 day = 24 hours is written. Student compares 30 and 24.",
+  "130f4aa78a": "Fewer: check 2 cards only, 1 day = 24 hours and 1 day = 60 hours.",
+  "21c8bb53c8": "Give the fact: 1 day = 24 hours. Student adds 24 + 24, then says yes or no."
+ }
+}

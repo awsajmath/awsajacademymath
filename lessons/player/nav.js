@@ -28,9 +28,9 @@
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
   // a page that is not a lesson (the paper player, lessons/paper/) names its own parts; ONE: parts with one problem per slide
-  const PARTS = L.parts || [['Warm-up', 'Warm-up', 'warm'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
+  const PARTS = L.parts || [['Warm-up', 'Warm-up', 'warm'], ['Where we are', 'Where we are', 'where'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
     ['We Do', 'We Do', 'wedo'], ['You Do', 'You Do', 'youdo'], ['Exit', 'Exit ticket', 'exit']];
-  const COLORS = { 'Warm-up': '#D9731A', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E' };
+  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E' };
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
   const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
@@ -849,6 +849,11 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   }
   $('navToc').onclick = e => { e.stopPropagation(); toggle('toc'); };
   $('navPrint').onclick = e => { e.stopPropagation(); toggle('print'); };
+  window.AwsajNav.closeAll = closeAll;
+  // Resources (M20, Tim 11 Dec): a button next to Print with this lesson's paperclip items (resbtn.js)
+  if (!window.AwsajRes) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'resbtn.js'; document.body.appendChild(sc); }
+  // the Board (M21, Tim 11 Dec): a blank whiteboard on the pen rail (board.js)
+  if (!window.AwsajBoard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'board.js'; document.body.appendChild(sc); }
   const outside = e => { if (!tocBox.contains(e.target) && !printBox.contains(e.target) && !e.target.closest('#navbar')) closeAll(); };
   document.addEventListener('pointerdown', outside, true);
   window.addEventListener('keydown', e => {

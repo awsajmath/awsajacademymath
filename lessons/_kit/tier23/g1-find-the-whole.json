@@ -1,0 +1,30 @@
+{
+ "slug": "g1-find-the-whole",
+ "lines": {
+  "05fbcda33e": "Smaller: 15 − 5 first (back to 10). Then 15 − 6.",
+  "cc375ba74c": "Choice of 2: show 2 towers only, 3 cubes and 8 cubes. Ask, which is taller?",
+  "32820824f0": "Smaller: 20 + 6 first, then 50 + 6. Say tens, then ones.",
+  "d36ae02e04": "Smaller: show only 0 to 30. Count in 10s, then find 70 on the long line.",
+  "a24d3109db": "Prerequisite first: 4 + 4 = 8. Then ask, 8 in 2 equal parts is how many in each?",
+  "a53018985c": "Smaller: a bar of 2 equal parts first, then the bar of 3.",
+  "12dfcd1993": "Choice of 2: point to one box and to the brace. Ask, which is the whole?",
+  "6df45354de": "Smaller: one part is 2, 2 parts. Copy 2 and count: 4. Then one part is 4, 3 parts.",
+  "99c9b18058": "Smaller: 1 half of 4 first (2 equal parts). Then 1 fourth of 8.",
+  "06aee6e5c3": "Prerequisite first: count in 4s: 4, 8, 12. Then copy 4 into 3 parts.",
+  "c2b15978fc": "Smaller: 2 parts of 5 first (10). Then 4 parts of 5.",
+  "2c8e6b9b9b": "Give the first step: 3 is drawn in both boxes. Student counts all.",
+  "8b98376292": "Smaller: 1 half is 2 first (2 parts: 4). Then 1 fourth is 2 (4 parts).",
+  "e77cafc3db": "Prerequisite first: point to one part and the whole. Ask, is 8 a part or the whole? Then 8 + 8.",
+  "1b947d7a87": "Prerequisite first: count in 2s: 2, 4, 6. Then write 2 in each of 3 parts.",
+  "1bd3ea1508": "Prerequisite first: double 4 is 8. Then say: 1 half is 4, the whole is 8.",
+  "0963df8acf": "Prerequisite first: 5 + 5 = 10. Then say: 1 half is 5, the whole is 10.",
+  "a429960d63": "Give the first step: 3 cm is written in every part. Student adds 3 + 3 + 3.",
+  "913944a241": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bb751b33c0": "Give the first step: 3 is written in all 3 parts. Student counts 3, 6, 9.",
+  "c03fae9b52": "Smaller: 1 half is 1 first (whole 2). Then 1 fourth is 1.",
+  "6105a12759": "Smaller: 1 third is 2 first (whole 6). Then 1 third is 6.",
+  "35fb1b3f8d": "Fewer: do 1 half is 7 only (whole 14). Then give 12 and ask, which is greater?",
+  "93a468a1b1": "Prerequisite first: 10 + 10 = 20. Then say: 1 half is 10 m, the whole is 20 m.",
+  "406c6252f7": "Smaller: 1 half is 3 first (whole 6). Then 1 fourth is 3."
+ }
+}

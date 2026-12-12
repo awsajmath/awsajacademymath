@@ -32,9 +32,9 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "... 15 more"
+    "I Do (slide 9)",
+    "... 19 more"
    ]
   },
   {
@@ -79,6 +79,7 @@
    "used_in": "lesson",
    "example": "Put 48 on a place value chart with counters.",
    "sources": [
+    "You Do (slide 18)",
     "4 · ★★"
    ]
   },
@@ -95,14 +96,14 @@
    "example": "Make 5 cups (each holds x) and 1 loose counters: the total is 31.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 9 more"
+    "We Do (slide 14)",
+    "... 12 more"
    ]
   },
   {
@@ -117,7 +118,8 @@
    "used_in": "lesson",
    "example": "Make the rectangle with string: 2 long sides (2x + 1) and 2 short sides (5).",
    "sources": [
-    "6 · ★★★"
+    "You Do (slide 19)",
+    "5 · ★★★"
    ]
   },
   {
@@ -132,7 +134,7 @@
    "used_in": "lesson",
    "example": "On a balance: 2 cups and 2 counters on one side, 10 counters on the other. Take 2 off both sides.",
    "sources": [
-    "I Do (slide 7)",
+    "I Do (slide 8)",
     "Support line (Student sheet note)"
    ]
   },
@@ -183,5 +185,5 @@
   }
  ],
  "support_line": "Cups and counters, letter cubes, a balance picture, bar model strips, a multiplication chart.",
- "problems_scanned": 37
+ "problems_scanned": 36
 }

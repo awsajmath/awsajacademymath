@@ -1,0 +1,30 @@
+{
+ "slug": "g1-recognise-a-quarter",
+ "lines": {
+  "166c415028": "Give the split: 8 is 2 and 6 is written. Student makes 10, then adds 6.",
+  "18166c7d62": "Smaller: 1 ten and 3 ones (13) first. Then 5 tens and 3 ones.",
+  "f0057a1403": "Pattern first: count 5, 10 on 2 hands. Then ask, what comes after 15?",
+  "b9a1d5cd54": "Prerequisite first: 6 − 2 = 4. Then say it as tens: 6 tens − 2 tens.",
+  "e3d7d36e52": "Choice of 2: show this shape and one with equal parts. Ask, which parts match?",
+  "218e4ead01": "Smaller: count the parts of a square cut in 2 first. Then this square.",
+  "ee9835db0e": "Prerequisite first: ask, are the 2 parts equal? Then count the shaded part.",
+  "5e9ae8bd2d": "Choice of 2: show 4 equal parts and 4 unequal parts. Ask, which shows fourths?",
+  "914b2e57de": "Partly done: 4 equal parts is written. Student counts the shaded part.",
+  "1e4a0f796e": "Choice of 2: put this beside a shape with 4 equal parts. Ask, which shows fourths?",
+  "acc2919b75": "Prerequisite first: a square cut into 4 equal squares, 1 shaded. Then the 4 triangles.",
+  "9796cf50eb": "Prerequisite first: count the 4 equal parts together. Then color 1.",
+  "4c2e5cd7ee": "Pair it: a bar in 4 equal parts, then this bar in 5. Ask, which shows fourths?",
+  "c575dae188": "Prerequisite first: show 1 fourth in one corner, then turn the square. Ask, is it still 1 of 4?",
+  "1fcde6f977": "Choice of 2: show only one fourth and one half. Ask, how many equal parts?",
+  "3dedfbf3b8": "Prerequisite first: count the 4 equal parts of the circle. Then color 1.",
+  "289d1ded7b": "Fewer: check A and B only. Count the parts, then check equal. Then C and D.",
+  "677a386795": "Partly done: 2 of the 4 squares are drawn. Student draws 2 more the same size.",
+  "a058da8463": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "958d244a2e": "Prerequisite first: ask, are the 4 parts equal? Then count the shaded part.",
+  "b7e2494065": "Choice of 2: cover one whole. Ask, one half or one fourth? Count the equal parts.",
+  "c98e37f1c1": "Pattern first: shade 1, 2, 3, then 4 of 4 parts. Ask, what is all 4 fourths?",
+  "7e965ab5be": "Give the first step: the line down the middle is drawn. Student draws the line across.",
+  "ef5134ad3f": "Choice of 2: show this shape and one with 4 equal parts. Ask, which shows 1 fourth?",
+  "4201fe6936": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

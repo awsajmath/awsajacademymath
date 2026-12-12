@@ -1,0 +1,31 @@
+{
+ "slug": "g2-flexible-partitioning-of-numbers-to-1000",
+ "lines": {
+  "3c1478ad41": "Give the split: 5 is 1 and 4 is written. Student does 9 + 1, then 10 + 4.",
+  "b467b971ed": "Smaller: count the sides of a triangle first (3). Put a dot where you start.",
+  "c23b00978f": "Fewer: count the two 10s only (20). Then count on 5, 1, 1.",
+  "01af6de696": "Prerequisite first: 7 − 4 = 3. Then say it as tens: 70 − 40 = 30, so 75 − 40 = 35.",
+  "d1725169d2": "Pattern first: count in tens to 100 on fingers, one finger per ten. Then ask, how many fingers?",
+  "d07ec3cc58": "Choice of 2: show only 3 and 30. Point to the tens place in 234 first.",
+  "2f7c1b8560": "Prerequisite first: count 10 ones in 1 ten. Then ask, which is the same as 1 ten?",
+  "6999077587": "Prerequisite first: say 1 hundred = 10 tens. Then 3 tens and 10 tens make 13 tens.",
+  "228261575a": "Prerequisite first: 1 hundred is 10 tens. Then 30 + 100 = 130.",
+  "d1e218c07d": "Prerequisite first: 1 ten is 10 ones. Then 6 + 10 = 16.",
+  "7221dc1fcb": "Choice of 2: show only 18 and 180. Count 18 tens in 10s first.",
+  "60029d473c": "Give the first step: 461 = 400 + 60 + 1 is written. Student moves 100 into the tens: 60 + 100.",
+  "b0007c94b1": "Give the first step: 352 = 300 + 50 + 2 is written. Student moves 100 into the tens.",
+  "781be45513": "Prerequisite first: 12 tens is 10 tens and 2 tens, 100 + 20 = 120. Then add 100 and 3.",
+  "50a2f6a9db": "Fewer: check 300 + 10 + 5 only. Then check 200 + 110 + 5.",
+  "9ea9721a27": "Give the first step: 274 = 200 + 70 + 4 is written. Student moves 100 into the tens: 70 + 100.",
+  "8425e316ac": "Give the first step: 538 = 500 + 30 + 8 is written. Student moves 100 into the tens: 30 + 100.",
+  "d11c90c59f": "Give the first step: 365 = 300 + 60 + 5 is written. Student moves 100 into the tens: 60 + 100.",
+  "b1eb2ab5d8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "969ec1d00d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "43a3dbcfd6": "Give the first step: 243 = 200 + 40 + 3 is written. Student moves 100 into the tens.",
+  "cce94bee28": "Prerequisite first: 15 tens is 10 tens and 5 tens, 100 + 50 = 150. Then add 100 and 7.",
+  "96d962ccf5": "Prerequisite first: 1 ten is 10 ones. Then 7 + 10 = 17.",
+  "8665b64814": "Smaller: 2 tens is 20, then 20 tens is 200. Then 25 tens.",
+  "8a0a8ef8b7": "Pair it: 18 ones is 18, then 18 tens is 180. Ask, which is 180?",
+  "aada03c450": "Fewer: make 1 new way only. Exchange 1 hundred: 200 + 150 + 2."
+ }
+}

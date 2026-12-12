@@ -1,0 +1,25 @@
+{
+ "slug": "k-recognise-coins",
+ "scripts": {
+  "b13ad6d048": "I touch each apple *once*. / The last number / is how many. | There are [7] apples.",
+  "6d101f1375": "A *square* has 4 sides, / all the same. | The square is / [the 2nd shape].",
+  "e2e889308d": "Count in 10s: / *add 1 ten* each time. | 10, 20, 30, [40]. / Not 31.",
+  "943bc75208": "I look at the *tens*. / 5 tens is more / than 2 tens. | [52] is greater / than 25.",
+  "55916f4925": "I read the *tens* first. / 25 is 2 tens, 5 ones. | [25] is / 2 tens and 5 ones.",
+  "4f2d1717d1": "50 is *5 tens*. / 5 is 5 ones. | [50] is / 5 tens.",
+  "df2dda4d29": "10 comes *after* 1, / so 10 is *greater*. | [10] is greater / than 1.",
+  "356b05dcb5": "The *number* on a coin / is its value. / Size does not matter. | 25 dh / is [25] dirhams.",
+  "3ed0c6e5ae": "I name a coin / by the *number* on it. | This is a [10] / dirham coin.",
+  "19175b988b": "Coins are *round*. / Notes are *paper*. | There are [3] coins / and [2] notes.",
+  "d5e1cb5b0f": "I find a coin / by its *value*. | The 25 dh coin / is [the 2nd coin].",
+  "8a26d5a849": "I count *only* / the 5 dh coins. | There are [3] / 5 dh coins.",
+  "dca5201a72": "*Value* is the number / on the coin. | 50 is the greatest. / I circle [the 50 dh coin].",
+  "9719d2edee": "I find a coin / by its *value*. | The 1 dh coin / is [the 3rd coin].",
+  "f66107b3e3": "I count *only* / the 10 dh coins. | There are [4] / 10 dh coins.",
+  "9ae0f4ba28": "I circle *every* / 50 dh coin. | There are [3]: / [the 1st], [3rd] / and [6th] coins.",
+  "56bae0c52c": "*Value* is the number / on the coin. | 1 is the least. / I circle [the 1 dh coin].",
+  "34a1a3fec4": "I find a coin / by its *value*. | The 50 dh coin / is [the 2nd coin].",
+  "313771b4cd": "Coins are *round*. / Notes are *paper*. | QR 1 is [a note]. / Tiny is [not right]. / I circle [No].",
+  "14df5239ed": "I count *only* / the 25 dh coins. | There are [2] / 25 dh coins."
+ }
+}

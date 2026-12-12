@@ -1,0 +1,29 @@
+{
+ "slug": "g1-shape-patterns-with-turns",
+ "scripts": {
+  "b5128d01dc": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "9b8451c52e": "The minute hand on 6 / is *half past*. | It is half past [9].",
+  "08057da0be": "*1 fourth* is / 1 of 4 equal parts. | 4 equal parts, / 1 shaded. / I circle [yes].",
+  "aeabe037b3": "5 tens take away 2 tens / is *3 tens*. | 5 − 2 = 3, / so 50 − 20 = [30].",
+  "9690f1b20c": "It points / the *opposite way*. | It is a / [half] turn.",
+  "9d9e8f9de1": "*Clockwise* goes / the way clock hands go. | I circle [A].",
+  "a4c23cca3b": "The 2 shapes / *take turns*. | Triangle, arrow, triangle, / then [arrow].",
+  "26926d626e": "It is the *same shape*. / Only the way / it faces changes. | A quarter turn clockwise / each time. / Next it points [up].",
+  "d2765ab070": "Same arrow: / up, right, down. / A *quarter turn* clockwise. | It is a [quarter] turn. / Next it points [left].",
+  "53d66bd34b": "A quarter turn counterclockwise / *lands the same* / as three-quarter clockwise. | Both are right. / I circle [c].",
+  "7fb87b991b": "Upside down / is a *half turn*. | It is a [half] turn. / Next is / [upside down].",
+  "3c8170f78e": "Up, right, down: / a *quarter turn* clockwise. | Next it points left. / I circle [A].",
+  "f6dc7d89fa": "Up, left, down, right. / It turns *against the clock*. | A [quarter] turn / [counterclockwise].",
+  "9b9b25a665": "The 2 shapes take turns. / *Each shape turns* / a quarter turn clockwise. | Next: a [triangle], / then an [arrow] / pointing [down].",
+  "81ee6aa6c3": "Up, down, up, down. / A *half turn* each time. | The last points down. / Next it points [up].",
+  "d4d4ef2337": "*Clockwise* goes / the way clock hands go. | A [quarter] turn / [clockwise].",
+  "3cfadf2360": "A square / *looks the same* / after a quarter turn. | We cannot see it turn. / I circle [True].",
+  "cc404746c9": "Compare each shape / with the next. / It makes a *turn* each time. | A [quarter] turn / counterclockwise / each time.",
+  "fcef8bd032": "Up, right, down: / a *quarter turn* clockwise. | Next it points left. / I circle [A].",
+  "80796f02e6": "Upside down / is a *half turn*. | It is a / [half turn].",
+  "31424b8da9": "Up, right, down: / a *quarter turn* clockwise. | Next it points [left], / then [up].",
+  "451845c5bb": "A three-quarter turn clockwise / *lands the same* / as a quarter counterclockwise. | I circle [b].",
+  "62b184afd8": "A *half turn* / makes it face / the opposite way. | I draw it / [up, down, up, down].",
+  "c021f551ae": "A quarter turn counterclockwise / *lands the same* / as three-quarter clockwise. | I circle [b]."
+ }
+}

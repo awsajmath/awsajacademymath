@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-and-subtract-integers",
+ "lines": {
+  "fe670668fa": "Give the fact: 60 − 25 = 35 is written. Student says it in hundreds.",
+  "f048d64d52": "Smaller: the value of the 4 in 3,460 first (400). Then 3,460,821.",
+  "465b710365": "Smaller: round 4,682 to the nearest 10 first. Then to the nearest thousand.",
+  "4dd57d6f55": "Pattern first: 1,000 ÷ 10, 10,000 ÷ 10. Then 1,000,000 ÷ 10.",
+  "7f2c9404c8": "Prerequisite first: 8 + 3 = 11 is 1 ten and 1 one. Then 623 + 358.",
+  "01b6b41897": "Choice of 2: one or ten? Count 10 ones aloud first.",
+  "6b566c4437": "Point: student points to each column from the right and names it. Then finds the 3.",
+  "55bf8aba09": "Prerequisite first: 8 + 7 = 15 is 1 ten and 5 ones. Then write 5, exchange 1.",
+  "1249a44c2b": "Smaller: 367 + 412 first. Then 40,367 + 23,412.",
+  "7237519a7d": "Smaller: 608 + 87 first (one exchange). Then 34,608 + 29,087.",
+  "b10c2de8fb": "Smaller: 316 − 245 first (one exchange). Then 52,316 − 18,245.",
+  "f21cfec9eb": "Prerequisite first: 321 + 21, ones under ones. Then 438,321 + 421.",
+  "8e24bc34d1": "Smaller: 872 + 519 first. Then 245,872 + 136,519.",
+  "085268b74b": "Smaller: 450 − 125 first (0 − 5 exchange). Then 703,450 − 268,125.",
+  "25b8f23fc9": "Smaller: 534 − 99 first (take 100, add 1). Then 834,501 − 299,999.",
+  "8e5e6819ff": "Smaller: 113 + 926 first. Then 8,113 + 3,926.",
+  "f1bb8f4686": "Smaller: 215 − 108 first. Then 640,215 − 312,108.",
+  "9f83fab2b6": "Give the first step: 40,000 + 40,000 = 80,000 is written. Student says true or false.",
+  "b0de56e6c1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cda5494f54": "Smaller: 214 − 39 first. Then 4,214 − 2,539.",
+  "0be3696fd8": "Smaller: 307 + 452 first. Then 56,307 + 21,452.",
+  "4fe501fc64": "Give the first step: 368,452 is written under 1,245,630, ones under ones. Student adds.",
+  "d8882ea2ea": "Fewer: do step 1 only, 12,450 + 9,875. Then take away 15,000.",
+  "ff8441d84f": "Smaller: 72 + 9 first (72 + 10 − 1). Then 72,000 + 9,999.",
+  "530d38fcca": "Smaller: 625 − 199 first (take 200, add 1). Then 625,300 − 199,999."
+ }
+}

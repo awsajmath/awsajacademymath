@@ -1,0 +1,32 @@
+{
+ "slug": "g2-partition-numbers-to-100",
+ "scripts": {
+  "9c59c43f84": "Adding 10 / adds *1 ten*. | 6 tens + 1 ten / = [7] tens. / 60 + 10 = [70].",
+  "a51438e6f4": "7 is 5 and 2. / I *stop at 10* first. | 15 − 5 = 10. / 10 − 2 = [8]. / 15 − 7 = [8].",
+  "83b9ce06eb": "I start with / the *greatest* coins, / then count on. | 10, 20, 25. / The total is [25] dh.",
+  "6c1f64d948": "Each step adds / *1 ten*. | 30, 40, 50, [60].",
+  "dca29be6ad": "The digit's *place* / gives its value. | 47 has [4] tens / and 7 ones.",
+  "818488e08a": "Whole − part / = the *other part*. | 20 − 5 = [15]. / The other part is [15].",
+  "2b5923a2ec": "Each ten / is worth *10*. | 10, 20, 30, 40, 50, 60. / 6 tens = [60].",
+  "51176412a4": "The 5 in 53 / is *5 tens*, / worth 50. | The whole is 53. / One part is [50]. / The other part is [3].",
+  "fb92855b0b": "3 *rods* are worth 30. / 2 cubes are worth 2. | 32 = [30] + [2].",
+  "6a142de462": "I *exchange* 1 ten / for 10 ones. / The whole stays 53. | 4 tens and [13] ones. / 53 = 40 + [13].",
+  "ad6f164342": "5 rods are *5 tens*, / worth 50. / 7 cubes are 7 ones. | 57 = 50 + [7].",
+  "63a93f3e80": "The *parts* are / tens and ones. | 65 = [60] + [5].",
+  "4da9a76bc1": "*Equal* means the same amount. / 70 + 8 and 78 / are the same. | [70] + [8] = 78. / 78 = [70] + [8].",
+  "c7bfcf01ed": "I *exchange* 1 ten / for 10 ones. / 2 tens and 14 ones. | 34 = 20 + [14].",
+  "7a6c84bd7a": "The 4 in 43 / is worth *40*. | 4 + 3 = 7, not 43. / 43 = [40] + [3]. / I circle [No].",
+  "7c46a790df": "The *parts* are / tens and ones. | 46 = [40] + [6].",
+  "9627aee87e": "7 rods are *7 tens*, / worth 70. / 2 cubes are 2 ones. | 72 = [70] + [2].",
+  "c080218ff4": "3 rods are *3 tens*, / worth 30. / 9 cubes are 9 ones. | 39 = [30] + [9].",
+  "d09af7d37c": "67 has 6 tens / and 7 ones. / The 6 is worth *60*. | 67 = [60] + 7.",
+  "14f6a951b9": "I *exchange* 1 ten / for 10 ones. / 5 tens and 17 ones. | 67 = 50 + [17].",
+  "9ded04feb1": "Whole − part / = the *other part*. | 91 − 90 = [1]. / 91 = 90 + [1].",
+  "91ba52b8be": "Part + part / = the *whole*. | 70 + 4 = [74].",
+  "e46c996d04": "The 5 in 58 / is worth *50*. | 58 = 50 + 8. / I circle [b].",
+  "84cfc052fc": "Whole − part / = the *other part*. | 62 − 50 = [12]. / 62 − 32 = [30].",
+  "2f7a87bfee": "1 less ten / means *10 more ones*. | 45 = 40 + [5]. / 45 = 30 + [15]. / 45 = 20 + [25].",
+  "63885ade40": "16 ones is / *1 ten* and 6 ones. | 1 ten and 16 ones / make [26]. / 10 + 16 = [26].",
+  "31194d81d0": "I add *each one*, / then check. | 30 + 15 = 45: [True]. / 20 + 15 = [35]: [False]. / 35 + 10 = 45: [True]."
+ }
+}

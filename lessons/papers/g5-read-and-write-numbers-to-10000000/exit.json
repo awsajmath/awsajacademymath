@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Read and write numbers to 10,000,000",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Read_and_write_numbers_to_10000000-exit-1",
+   "n": 1,
+   "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
+   "kind": "text",
+   "answer_line": "Digits: ___\nHalf a million: ___",
+   "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\"",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Read and write numbers to 10,000,000",
+    "url": "lessons/g5-read-and-write-numbers-to-10000000/",
+    "problem": "Exit 1"
+   },
+   "answer": "2,083,012; 500,000",
+   "answer_full": "2,083,012; 500,000",
+   "work": "<p class=\"frame\">Digits: <span class=\"box\" data-aw=\"11\"></span></p><p class=\"frame\">Half a million: <span class=\"box\" data-aw=\"9\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write digits.",
+    "say": "“Read it yourself. 3 digits in each part.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: each part has 3 digits. Write forty-six as 046 in a grouped chart."
+   }
+  },
+  {
+   "id": "G5_Read_and_write_numbers_to_10000000-exit-2",
+   "n": 2,
+   "prompt": "Write 4,505,604 in words.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write 4,505,604 in words.\"",
+   "ccss": "5.NBT.A.1, 4.NBT.A.2",
+   "source_lesson": {
+    "title": "Read and write numbers to 10,000,000",
+    "url": "lessons/g5-read-and-write-numbers-to-10000000/",
+    "problem": "Exit 2"
+   },
+   "answer": "four million, five hundred five thousand, six hundred four",
+   "answer_full": "four million, five hundred five thousand, six hundred four",
+   "work": "<div class=\"wline\"></div><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we write words.",
+    "say": "“Read it yourself. Read each part, then its label.”",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: 3-digit numbers in words. Build 326 with base 10: three hundred, twenty-six."
+   }
+  }
+ ]
+}

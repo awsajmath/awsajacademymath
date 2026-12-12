@@ -1,0 +1,31 @@
+{
+ "slug": "g3-compare-and-order-mixed-numbers",
+ "scripts": {
+  "560c37e1d6": "7 *groups* of 6. / 5 × 6 = 30. / Then 2 more 6s. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "c7f0cc8861": "The *hour hand* is before 5, / so the hour is 4. / The minute hand on 9 is 45. | It is [4:45].",
+  "2f7186dda7": "*QR 1 is 100 dh*. / 25 dh and 25 dh / make 50 dh. | QR [1] and [50] dh.",
+  "b1c9696995": "I *exchange* 10 ones for 1 ten / and 10 tens for 1 hundred. | 5 + 8 = [13]. / 4 + 7 + 1 = [12]. / 345 + 278 = [623].",
+  "ef211cce7e": "Same denominator: / *same size parts*. / More parts is more. | 3 eighths is [less than] / 5 eighths.",
+  "f39b675f63": "*Greater* is further along / the number line. | 7 is [greater than] 4. / 7 [>] 4.",
+  "4acfb53080": "A *mixed number* / is wholes and a fraction. | [2] wholes and [1 fourth]. / It is [2 and 1 fourth].",
+  "5a324363ee": "A *mixed number* / is wholes and a fraction. | [2] wholes and [1 fourth]. / It is [2 and 1 fourth].",
+  "72115bec2e": "The fraction is always / less than *1 whole*. / So the wholes decide first. | 2 wholes > 1 whole. / 2 and 1 third [>] / 1 and 2 thirds.",
+  "131e3db42b": "First I compare the *wholes*. / 2 is greater than 1. | 2 and 1 third [>] / 1 and 2 thirds.",
+  "dd6a4037de": "The *wholes* are the same, / so I compare the fractions. | 1 fourth is [less than] 3 fourths. / 1 and 1 fourth [<] / 1 and 3 fourths.",
+  "a7521d1442": "Sort by *wholes* first. / Same wholes? / Compare the fractions. | [1 1/6], [3 3/6], / [3 4/6], [5 2/6].",
+  "44e77a4374": "First I compare the *wholes*: / 3 > 2. / 4 fifths is less than 1 whole. | 3 and 2 fifths is [greater than] / 2 and 4 fifths.",
+  "9315d630a2": "The *wholes* are the same: 6. / So I compare the ninths. | 7 ninths is [greater than] 2 ninths. / So it is [False].",
+  "7317d40556": "The *whole* finds the place. / The fourths count on past it. | 2 and 3 fourths: / [3] steps after 2. / Order: [1 1/4], [2 1/4], [2 3/4].",
+  "752634635a": "First I compare the *wholes*: / 3 > 2. / 9 tenths is less than 1 whole. | 3 and 1 tenth is [greater]. / I [disagree] with Tiny.",
+  "2682786b1d": "I count the *full bars*, / then the halves. / First I compare the wholes. | [3 and 1 half] / is [greater than] [2 and 1 half].",
+  "097680d614": "First I compare the *wholes*. / 3 wholes? / Compare with 2 fourths. | I circle [3 and 3 fourths] / and [4 and 1 fourth].",
+  "19e0b838ac": "First I compare the *wholes*: / 3 > 1. / A fraction is less than 1 whole. | 3 and 2 fifths is [greater]. / [Amir] is right.",
+  "cb33609f55": "First I compare the *wholes*. / Same wholes? / Compare the fractions. | 2 3/5 [<] 2 4/5. / 4 1/2 [>] 2 1/2.",
+  "79357c72cc": "Sort by *wholes* first. / Same wholes? / Compare the fourths. | [1 1/4], [1 3/4], [2 1/4].",
+  "38d29baeac": "The *wholes* are the same, / so I compare the fifths. | 4 fifths is [greater than] 2 fifths. / 1 and 4 fifths [>] / 1 and 2 fifths.",
+  "ac027f6fd1": "First I compare the *wholes*. / The greater whole wins. / 8 ninths is less than 1 whole. | 7 1/4 [>] 5 1/4. / 13 1/9 [>] 6 8/9.",
+  "470d21c24d": "4 fifths has *0 wholes*, / so it is first. / Sort by wholes, then fractions. | [4/5], [2 1/5], / [2 4/5], [7 1/5].",
+  "cd330c90cf": "*Greatest* whole first. / 3 wholes twice: / 5 eighths > 1 eighth. | [3 5/8], [3 1/8], / [2 3/8], [1 7/8].",
+  "cce40a7442": "The ends have 2 and 4 wholes. / *3 wholes* is between. | 2 and 3 fifths < [3] / and [3] < 4 and 1 fifth."
+ }
+}

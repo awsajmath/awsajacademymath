@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-and-subtract-simple-fractions",
+ "scripts": {
+  "9f6646ea45": "9 groups of 8 / is 10 groups *take away 1 group*. | 80 − 8 = [72]. / 9 × 8 = [72].",
+  "45df6fac9e": "I do the *brackets* first. | 5 + 3 = [8]. / 8 × 2 = [16].",
+  "db977514fa": "I go *across* first, / then *up*. | Across [2], up [4]. / C is at [(2, 4)].",
+  "d9c418f784": "The top digit is too small. / I *exchange* 1 / from the next place. | 7,500 − 2,368 = [5,132].",
+  "9c03964a97": "Same denominator: / I subtract the *numerators*. / The denominator stays. | 7 ninths − 4 ninths / = [3 ninths].",
+  "254c59445a": "4 × 3 = 12. / I multiply *top and bottom* by 3. | 1 fourth = [3] twelfths.",
+  "7b1b3fcf6f": "Count in 4s: 4, 8, 12. / 12 is a *multiple* of 4. | 4 × 3 = 12. / I circle [Yes].",
+  "e382a00f09": "12 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 3 twelfths. | 7 twelfths − 3 twelfths / = [4 twelfths] / = [1 third].",
+  "d376308175": "10 is a multiple of 5. / I make the *same denominator*. / 1 fifth = 2 tenths. | 2 tenths + 3 tenths / = [5 tenths] / = [1 half].",
+  "85a9ad62bc": "12 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 3 twelfths. | 7 twelfths − 3 twelfths / = [4 twelfths] / = [1 third].",
+  "e0397ffd9c": "12 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 3 twelfths. | 7 twelfths + 3 twelfths / = [10 twelfths] / = [5 sixths].",
+  "5adaef8c8c": "6 is a multiple of 3. / I make the *same denominator*. / 1 third = 2 sixths. | 2 sixths + 1 sixth / = [3 sixths] / = [1 half].",
+  "1b9bd72972": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 5 eighths − 2 eighths / = [3 eighths].",
+  "8441adc18c": "24 is a multiple of 8. / I make the *same denominator*. / 3 eighths = 9 twenty-fourths. | 9 + [4] = 13. / The missing numerator is [4].",
+  "fa0ddb493a": "Tiny added the tops / and the bottoms. / I make the *same denominator*. | 9 fifteenths + 1 fifteenth / = [10 fifteenths] = [2 thirds]. / I circle [No].",
+  "5d6b8c0250": "4 is a multiple of 2. / I make the *same denominator*. / 1 half = 2 fourths. | 2 fourths + 1 fourth / = [3 fourths].",
+  "d7507178bf": "8 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 6 eighths. | 6 eighths − 1 eighth / = [5 eighths].",
+  "b1c5cbfe1d": "6 is a multiple of 3. / I make the *same denominator*. / 1 third = 2 sixths. | 5 sixths − 2 sixths / = [3 sixths] / = [1 half].",
+  "57bff17395": "I make all the / denominators *16*. / 1 half = 8 sixteenths. | 1 fourth = 4 sixteenths. / 8 − 3 − 4 = 1. / The answer is [1 sixteenth].",
+  "2df5fee0df": "12 is a multiple of 3. / I make the *same denominator*. / 1 third = 4 twelfths. | 4 twelfths + 7 twelfths / = [11 twelfths].",
+  "f9e0e95468": "8 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 6 eighths. | 6 eighths − 5 eighths / = [1 eighth].",
+  "785afac73d": "9 is a multiple of 3. / I make the *same denominator*. / 1 third = 3 ninths. | 3 ninths + 2 ninths / = [5 ninths].",
+  "c6407039bb": "10 is a multiple of 5. / I make the *same denominator*. / 1 fifth = 2 tenths. | 7 tenths − 2 tenths / = [5 tenths] / = [1 half].",
+  "83a4108a3b": "Left means *subtract*. / 3 fourths = 6 eighths. | 6 eighths − 3 eighths / = [3 eighths]. / [3 eighths] liter is left.",
+  "c03b074d3f": "Whole *take away* one part / is the other part. / 2 fifths = 4 tenths. | 9 tenths − 4 tenths / = [5 tenths] / = [1 half]."
+ }
+}

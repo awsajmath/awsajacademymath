@@ -1,0 +1,29 @@
+{
+ "slug": "g4-multiples",
+ "scripts": {
+  "487a6682fb": "372 is past 350, / the *halfway* number. / It is closer to 400. | 372 rounds / to [400].",
+  "0df7d23d90": "0 tens, so I *exchange* / 1 hundred for 10 tens. / Then 1 ten for 10 ones. | Ones [8], tens [5], / hundreds [2]. / 506 − 248 = [258].",
+  "748556bd79": "*Divide undoes multiply*. / 4 × 9 = 36. | 36 ÷ 4 = [9].",
+  "fdf25f775d": "I *count on* / from 8:10 to 8:45. / 7 jumps of 5 minutes. | 7 × 5 = 35. / It is [35] minutes.",
+  "40caa53c11": "Each jump adds / the *same*: 5. | 0, 5, 10, / [15], [20].",
+  "a7df30106c": "5 × 6 is / 6 *groups of 5*. | 5, 10, 15, 20, 25, 30. / 5 × 6 = [30].",
+  "42b168908a": "6 groups of 5 / make *exactly* 30. | 5 × 6 = 30. / So 30 is in / the 5 times table: [Yes].",
+  "0143af3b70": "A *multiple* of 3 / is in the 3 times table. | The multiples of 3 are / [3], [6], [9], [12].",
+  "6150b81dc1": "The 1st *multiple* of 3 / is 3 × 1. | [3], [6], [9]. / 6 is a multiple of 3 / because 3 × [2] = 6.",
+  "60bfaf7b2d": "A *multiple* of 7 / is in the 7 times table. | 7 × 5 = [35]. / 7 × 10 = [70]. / 7 × 12 = [84].",
+  "3431678ede": "Each row is / 1 more *group of 5*. | [5], [10], [15], [20]. / These are all / multiples of [5].",
+  "ce3ace94c6": "The *step* is 9. / I add 9 each time. | 0, 9, [18], [27], [36], 45, / [54], [63], [72], 81, [90].",
+  "fef3c65fbd": "Each *multiple* is / 1 more group of 2. | [2], [4], [6], [8], [10], / [12], [14], [16], [18], [20].",
+  "adf233ce8d": "A *multiple* of 3 / is 3 × a number. / A digit 3 does not count. | 3 × 2 = [6]. / 3 × 6 = [18]. / 3 × 7 = [21].",
+  "bd2b1c6647": "Each *multiple* is / 1 more group of 4. | [4], [8], [12], / [16], [20].",
+  "70ff4baabf": "*Multiples of 5* end / in 0 or 5. | [25], [40], / [70] and [85].",
+  "3fcd264105": "I start from a fact. / 15 × 10 = 150. / I count *back* in 15s. | [105], [120], / [135], [150].",
+  "b2e0220874": "Each *multiple* is / 1 more group of 6. | [6], [12], [18], / [24], [30].",
+  "40932782bc": "*Multiples of 6* / are even. / 57 is odd. | 6 × 9 = 54, / 6 × 10 = 60. / 57 is a multiple of 6: [No].",
+  "c64905aec9": "The *step* is 7. / I add 7 each time. | 21 + 7 = [28]. / Then [35], [56] / and [63].",
+  "57e1776b4a": "The *step* is 8. / Before 8 comes / 0 groups of 8. | [0], 8, 16, [24], [32], 40, / [48], [56], [64], [72], [80].",
+  "57b38bd520": "*Multiples of 4* / are even. / 47 is odd. | 4 × 11 = 44, / 4 × 12 = 48. / 47 is a multiple of 4: [No].",
+  "be62fae4d2": "A *multiple* of 8 / is whole groups of 8. / 6 is less than 8. | [6] is not / a multiple of 8.",
+  "db4338762d": "A number can be / in *two* times tables. / It must work for both. | Yes. / They could both / think of [30]."
+ }
+}

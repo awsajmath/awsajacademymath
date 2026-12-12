@@ -29,13 +29,13 @@
    "example": "Build 2,313 with place value counters.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 5 more"
    ]
   },
@@ -53,12 +53,12 @@
    "sources": [
     "Warm-up 1",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
     "... 11 more"
    ]
   },
@@ -76,7 +76,7 @@
    "sources": [
     "Warm-up 3",
     "Check 7",
-    "We Do (slide 12)"
+    "We Do (slide 13)"
    ]
   },
   {
@@ -106,7 +106,7 @@
    "used_in": "lesson",
    "example": "Use a place value chart to show 100,000.",
    "sources": [
-    "You Do (slide 18)",
+    "You Do (slide 19)",
     "5 · ★★",
     "Support line (Student sheet note)"
    ]
@@ -123,7 +123,7 @@
    "used_in": "lesson",
    "example": "Use play notes: QR 1,250 a box.",
    "sources": [
-    "You Do (slide 19)",
+    "You Do (slide 20)",
     "6 · ★★"
    ]
   },

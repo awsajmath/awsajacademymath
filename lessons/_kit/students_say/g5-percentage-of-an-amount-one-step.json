@@ -1,0 +1,31 @@
+{
+ "slug": "g5-percentage-of-an-amount-one-step",
+ "scripts": {
+  "59e80c0cb3": "4 = 2 × 2. / To ÷ 4, / I *halve twice*. | Half of 480 = 240. / Half of 240 = [120]. / 480 ÷ 4 = [120].",
+  "283b488c2b": "1 L is / *1,000 mL*. | 4 × 1,000 = [4,000]. / 4 L = [4,000] mL.",
+  "acd50934a1": "*Subtract undoes add.* | 40 − 15 = [25]. / x = [25].",
+  "13f31eaaf9": "A *vertex* is a corner / where edges meet. | 4 on top, 4 on the bottom. / 4 + 4 = [8] vertices.",
+  "0bb57f9fb4": "Divide by 2 / means *2 equal parts*. | 600 ÷ 2 = 300. / 24 ÷ 2 = 12. / 624 ÷ 2 = [312].",
+  "01088c640d": "1 fourth is / 1 of *4 equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 = [5].",
+  "bbddcd9404": "10% is 10 out of 100. / That is *1 out of 10*. | 10% = [1 tenth].",
+  "39550510de": "1 fourth is / 1 of *4 equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 = [5].",
+  "cbd6b0dfec": "10 lots of 10% / make 100%. / I *divide by 10*. | 120 ÷ 10 = [12]. / 10% of 120 = [12].",
+  "72b02de8bb": "2 lots of 50% / make 100%. / I *divide by 2*. | 120 ÷ 2 = [60]. / 50% of 120 = [60].",
+  "6ace5bc388": "4 lots of 25% / make 100%. / I *divide by 4*. | Half of 120 = 60. / Half of 60 = [30]. / 25% of 120 = [30].",
+  "83fa8489ea": "To find 10%, / I *divide by 10*. / 20% is 2 lots. | 120 ÷ 10 = [12]. / 12 × 2 = [24]. / 20% of 120 = [24].",
+  "a406746a6c": "To find 10%, / I *divide by 10*. | 380 ÷ 10 = [38]. / 10% of QR 380 = QR [38].",
+  "66df8c0df0": "100 lots of 1% / make 100%. / I *divide by 100*. | 4,000 ÷ 100 = [40]. / 1% of 4,000 = [40].",
+  "09815db6f2": "2 lots of 50% / make 100%. / I *divide by 2*. | Tiny is [false]. / To find 50%, / I divide by [2].",
+  "319a1604fc": "4 lots of 25% / make 100%. / I *divide by 4*. | [640 ÷ 4] = [160]. / I circle [b].",
+  "bce17f918d": "2 lots of 50% / make 100%. / I *divide by 2*. | 624 ÷ 2 = [312]. / 50% of 624 = [312].",
+  "78a379d31c": "4 lots of 25% / make 100%. / I *halve twice*. | Half of 624 = 312. / Half of 312 = [156]. / 25% of 624 = [156].",
+  "f9404057d3": "To find 10%, / I *divide by 10*. | 3,420 ÷ 10 = [342]. / 10% of 3,420 = [342].",
+  "05f9da5aa3": "50% is *half*. | 50% of 3,000 = [1,500]. / 50% of 1,500 = [750]. / 50% of 500 = [250].",
+  "2dee810728": "50%: divide by 2. / 10%: *divide by 10*. | 2,560 ÷ 2 = [1,280]. / 2,560 ÷ 10 = [256]. / [1,024] books are left.",
+  "708a5251c7": "25%: *divide by 4*. / 10%: divide by 10. | 240 ÷ 4 = [60]. / 240 ÷ 10 = [24].",
+  "0d93dc1ceb": "20% is / *2 lots* of 10%. | 10% of 380 = [38]. / 38 × 2 = [76].",
+  "5a570aa755": "To find 10%, / I *divide by 10*. | 10% of 250 = [25]. / I circle [250 ÷ 10], [25] / and [half of 50].",
+  "b0b233eb6c": "I *work out* each one. | 600 ÷ 100 = 6: [true]. / 80 ÷ 4 = 20: [false]. / 9 × 2 = 18: [true].",
+  "1d32d3c68c": "20% is / *2 lots* of 10%. | 10% of 150 = [15]. / 15 × 2 = [30]. / 20% of 150 = [30]."
+ }
+}

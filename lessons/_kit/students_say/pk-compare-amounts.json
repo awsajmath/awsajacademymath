@@ -1,0 +1,26 @@
+{
+ "slug": "pk-compare-amounts",
+ "scripts": {
+  "ebac9bc23b": "I look at / the *color*. | I circle / the [red] ball.",
+  "d1936cd007": "The last number / is *how many*. | 1, 2. / [2] dots.",
+  "90a0055cc8": "The *odd one out* / is not the same. | 3 cats. / The [fish] / is the odd one out.",
+  "f460363002": "Leaves go / *together*. | I circle / [2] leaves.",
+  "0a40d13ad0": "Touch each one / *once*. | 1, 2, 3. / [3] balls.",
+  "55656e6ba7": "The *same* / go together. | I circle / [2] red socks.",
+  "e851d50224": "Match them. / *Left over* / means more. | The set with some left over / has [more].",
+  "0bbe67ff76": "I can *see* it. / A lot, not many. | [More] red socks. / [Fewer] yellow socks.",
+  "afcac5f5e9": "Line them up. / Some are *left over*. | [More] beanbags. / [Fewer] balls.",
+  "cdf2418d8d": "2 teddies / have no car. / *Left over*. | [More] teddies. / [Fewer] cars.",
+  "d4bcfcbecf": "Big does not / mean *more*. / Line them up. | [More] strawberries. / [Fewer] oranges.",
+  "99117cb4c3": "Each one / has a partner. / The *same amount*. | They are / the [same amount].",
+  "2b7368f0e3": "Line them up. / Some are *left over*. | The [blue] set / has more.",
+  "7372710259": "Each mug / needs a spoon. / The *same*. | [1] more spoon. / Now they are / the same.",
+  "2c58d087aa": "Match them. / Some are *left over*. | The [6] apples / have more.",
+  "31c2fe418f": "Match them. / Some are *left over*. | 5 is more / than 2. / The [top] set.",
+  "52cc952bab": "Match them. / *More* and *fewer*. | [5] ducks: more. / [2] ducks: fewer.",
+  "ad608f26d7": "Match them. / Some are *left over*. | 4 is more / than 2. / The [bottom] set.",
+  "c0ca8167b1": "*Fewer* means / not as many. | The [1] fish / has fewer.",
+  "3f7ca6457d": "Match each spoon. / 2 mugs / have *no spoon*. | There are / more [mugs].",
+  "9328eba98a": "1 for each. / The *same amount*. | 3 balls. / I draw [3] balls."
+ }
+}

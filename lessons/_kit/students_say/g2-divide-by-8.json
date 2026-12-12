@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-by-8",
+ "scripts": {
+  "c47f3ed2c6": "4 groups of 10 / is *4 tens*. | 10, 20, 30, [40]. / 4 × 10 = [40].",
+  "e8a8db5992": "How many *groups of 5* / make 20? / 4 × 5 = 20. | 20 ÷ 5 = [4].",
+  "686cc037ce": "Each ring / is a *group of 2*. / I count the rings. | There are [4] groups of 2.",
+  "5a5deb231d": "Tens with tens, / *ones with ones*. / 12 ones is 1 ten, 2 ones. | 60 + 20 = [80]. / 5 + 7 = [12]. / 65 + 27 = [92].",
+  "79a640c4da": "*Multiply* is equal groups. / 3 groups of 8. | 8, 16, [24]. / 3 × 8 = [24].",
+  "71dfad4129": "How many *groups of 4* / make 12? | 4, 8, 12. / 12 ÷ 4 = [3].",
+  "f6fa3801e3": "8 and 8 / is *double 8*. | 8 + 8 = [16].",
+  "f290c452f7": "*Divide* is sharing equally. / Share into 8 groups, / or make groups of 8. | 16 ÷ 8 = [2]. / [2] × 8 = 16.",
+  "4005a7c9b4": "I make / *groups of 8*. / I count the groups. | [2] groups of 8. / 16 ÷ 8 = [2].",
+  "8d01978e34": "*Share* 1 to each tray / in turn. | [2] on each tray. / 16 ÷ 8 = [2].",
+  "1713106d51": "5 rows of 8 / make 40. / *Divide undoes multiply*. | 40 ÷ 8 = [5]. / 40 ÷ 5 = [8].",
+  "2404fb219a": "*Share* 32 / between 8 people. / 4 × 8 = 32. | [4] coins each. / 32 ÷ 8 = [4].",
+  "8f4818b5f1": "24 in 8 / *equal parts*. / 3 × 8 = 24. | Each part is [3]. / 24 ÷ 8 = [3].",
+  "158c5ca131": "Each bag / is a *group of 8* kg. / 5 × 8 = 40. | 40 ÷ 8 = [5]. / [5] bags.",
+  "691d1dfc4f": "*Count in 8s*. / Which numbers do we land on? | 8, 16, 24, 32. / I circle [32] / and [64].",
+  "a8a4b1e298": "Each ring / is a *group of 8*. | [3] groups of 8. / 24 ÷ 8 = [3].",
+  "90358f10c2": "32 is 4 *equal parts* / of 8. | 32 ÷ 8 = [4]. / 32 ÷ 4 = [8].",
+  "3207a3bdf6": "I check / with *8 times facts*. | [True], [false], [false]. / 4 × 8 = 32, not 36. / 8 ÷ 8 = [1].",
+  "95347f7823": "*Share* 32 / between 8 people. / 4 × 8 = 32. | [4] coins each. / 32 ÷ 8 = [4].",
+  "384a5ab30f": "*Divide undoes multiply*. / 5 × 8 = 40. | 40 ÷ 8 = [5]. / [5] groups of 8 / make 40.",
+  "4647f45a64": "*Share* 1 to each plate / in turn. / 1 × 8 = 8. | [1] on each plate. / 8 ÷ 8 = [1].",
+  "f80f5a075f": "*Divide undoes multiply*. / 6 × 8 = 48. | 48 ÷ 8 = [6].",
+  "a47afa6e89": "*Divide undoes multiply*. / 7 × 8 = 56. | [7] groups of 8. / 56 ÷ 8 = [7]. / I circle [b].",
+  "bc428c4048": "Each box / is a *group of 8*. / 9 × 8 = 72. | 72 ÷ 8 = [9]. / [9] boxes.",
+  "e1525ac165": "First take away / the *broken* eggs. / Then make groups of 8. | 50 − 2 = [48]. / 48 ÷ 8 = [6]. / [6] boxes."
+ }
+}

@@ -7,6 +7,17 @@ split into the angles. Test formats: 3-option multiple choice, True / False, "Ex
 its own working grid. Pictures are our own (not to scale). Year build yb60."""
 from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, tri)
 
+_tri0 = tri
+
+
+def tri(A, B, **k):
+    """picture fixes (G5): a bigger triangle, smaller labels, and each angle label fitted into its own corner
+    (the base angle "a" no longer sits in the middle beside the top angle)."""
+    k["base"] = 460
+    k["fs"] = min(k.get("fs", 32), 44)
+    k["afit"] = True
+    return _tri0(A, B, **k)
+
 ISO = {1: 1, 2: 1}            # dashes on the 2 slanted sides
 EQU = {0: 1, 1: 1, 2: 1}
 BAR = lambda parts: {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": parts}

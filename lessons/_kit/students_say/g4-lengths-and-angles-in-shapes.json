@@ -1,0 +1,30 @@
+{
+ "slug": "g4-lengths-and-angles-in-shapes",
+ "scripts": {
+  "6ce8c48e27": "7 × 6 is 5 sixes / and *2 more sixes*. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "d7960e9d7e": "I *count up* / from 125 to 500. | 125 + [75] = 200. / 200 + [300] = 500. / 500 − 125 = [375].",
+  "5127447bff": "Same *denominator*: / same size parts. / More parts is greater. | [5 sixths] is greater / than 2 sixths.",
+  "d8e04692c5": "4,682 is between / 4,600 and 4,700. / It is *past halfway*, 4,650. | 4,682 rounds to [4,700].",
+  "8cc932c312": "A *right angle* / is a square corner. | A right angle is [90]°.",
+  "e6efcf6323": "*2 right angles* / make a straight line. | 90 + 90 = [180]. / A straight line is [180]°.",
+  "f4a59ce311": "I *count on* / from 35 to 90. | 35 + 5 = 40. / 40 + 50 = 90. / 90 − 35 = [55].",
+  "94f13f219d": "I *mark what I know*. / A right angle is 90°. / A straight line is 180°. | Right angle: [90]°. / Straight line: [180]°.",
+  "c707c1d39d": "The corner is 90°. / The diagonal cuts it / into *2 equal parts*. | 90 ÷ 2 = [45]. / a = [45]°.",
+  "e1e9c35022": "The corner is *90°*. / 35° is one part. | 90 − 35 = [55]. / a = [55]°.",
+  "d62e337dd2": "*Whole − part*: / bottom 10 is top 5 and a. / Left 8 is 4 and b. | 10 − 5 = [5]. / 8 − 4 = [4].",
+  "e753e8846b": "A square has / *4 equal sides*. | 36 ÷ 4 = [9]. / 1 side is [9] cm.",
+  "4cfad263b2": "Each corner is *60°*. / 2 corners meet at a. | 60 + 60 = [120]. / a = [120]°.",
+  "645bb4afb6": "*Opposite sides* / of a rectangle are equal. | a = [9] cm. / b = [4] cm.",
+  "4575645540": "The diagonal cuts 90° / into *2 equal parts*. | 90 ÷ 2 = [45], not 40. / It is [false].",
+  "7eaa6828d4": "The corner is *90°*. / 60° is one part. | 90 − 60 = [30]. / a = [30]°.",
+  "93ea22bb08": "*Opposite sides* / of a rectangle are equal. | a = [12] cm. / b = [5] cm.",
+  "d251917920": "*Whole − part*: / bottom 10 is top 6 and a. / Left 7 is 3 and b. | 10 − 6 = [4]. / 7 − 3 = [4].",
+  "8707204abc": "*Perimeter* is the outside only. / The dashed line is inside. | [5] sides of 6 cm. / 5 × 6 = [30] cm.",
+  "ebc6aa15ab": "The corner is *90°*. / 28° is one part. | 90 − 28 = [62]. / a = [62]°.",
+  "3e2fb796cc": "*Whole − part* / for each length. | a: 9 − 4 = [5] cm. / b: 6 − 2 = [4] cm.",
+  "ca7c3bba73": "A diagonal cuts 90° / into *2 equal parts*. | 90 ÷ 2 = [45]. / I circle [a) 45°].",
+  "9f10233c86": "Each corner is *60°*. / 2 corners meet at a. | 60 + 60 = [120]. / a = [120]°.",
+  "f9c5e5b11b": "2 squares side by side. / The long side is *5 + 5*. | 5 + 5 = [10]. / 10 + 5 = 15. / 15 + 15 = [30] cm.",
+  "7a1dd42c81": "Looks can *trick* us. / The diagonal cuts / the corner in half. | The corner is [90]°. / 90 ÷ 2 = [45]. / a = [45]°, not 50°."
+ }
+}

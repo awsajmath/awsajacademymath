@@ -1,0 +1,30 @@
+{
+ "slug": "g1-find-a-quarter",
+ "lines": {
+  "c912df3d37": "Give the split: 7 is 3 and 4 is written. Student does 7 + 3, then 10 + 4.",
+  "5a821d4170": "Smaller: 2 tens and 2 ones first, then 6 tens and 2 ones.",
+  "de5dbb3554": "Smaller: 1 ten and 2 ones first, then 1 ten and 6 ones. Say 10, then count on.",
+  "7b7cf43508": "Prerequisite first: 5 − 3 = 2. Then say it as tens: 5 tens − 3 tens.",
+  "c153103058": "Smaller: half of 4 first, then half of 8.",
+  "b52d88d390": "Pair it: show 1 of 4 equal parts shaded, then 1 of 2. Ask, which is 1 fourth?",
+  "81066cbc08": "Smaller: share 4 onto 4 plates first (1 each), then 8.",
+  "124eb09276": "Pair it: show 1 of 4 equal parts shaded, then 1 of 2. Ask, which is 1 fourth?",
+  "376a3935b8": "Smaller: a fourth of 4 first (1 each). Then a fourth of 12.",
+  "6ac84709c5": "Smaller: share 8 into 4 groups first, then 20.",
+  "684e6d2b16": "Point: cover 3 rows. Student counts only 1 row.",
+  "22493f33e7": "Smaller: a fourth of 4 first (1 each), then a fourth of 8.",
+  "1b41755186": "Give the first step: half of 12 = 6 is written. Student finds half of 6.",
+  "9dc39367ec": "Prerequisite first: half of 8 is 4. Then ask, is a fourth the same as a half?",
+  "d7f0dc07ce": "Choice of 2: 4 or 5 in each part? Count 4, 8, 12, 16, then 5, 10, 15, 20.",
+  "927b576385": "Point: student points to the ringed plate and counts.",
+  "86777bd91d": "Point: cover 3 parts. Student counts only 1 part.",
+  "e2e927ef73": "Point: cover 3 rows. Student counts only the ringed row.",
+  "64829e347e": "Choice of 2: 3 or 4 in each part? Count 4, 8, 12, 16.",
+  "2f74591505": "Fewer: do the 8 row only. Give the fact: half of 4 is 2.",
+  "6e42d5374e": "Give the first step: write 2 in all 4 parts. Student counts 2, 4, 6, 8.",
+  "b64dbffea5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cad4def879": "Choice of 2: show only one fourth and one half. Count the equal parts: 4.",
+  "29f2c411f8": "Give the first step: try 5 + 5 + 5 + 5. Student counts 5, 10, 15, 20.",
+  "852d1a3d6e": "Give the first step: write 3 in all 4 parts. Student counts 3, 6, 9, 12."
+ }
+}

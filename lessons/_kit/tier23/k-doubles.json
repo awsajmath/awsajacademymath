@@ -1,0 +1,27 @@
+{
+ "slug": "k-doubles",
+ "lines": {
+  "729029ba96": "Smaller: count a tower of 3 first, then 6. Say the last number.",
+  "245ee820e7": "Choice of 2: show only the square and a triangle. Ask, which has 4 sides the same?",
+  "c1ad0eb3cd": "Smaller: 2 or 3 first. Ask, which comes first? Then 6 or 9.",
+  "7f54da125b": "Pattern first: say 18, 19, 20, then 28, 29, 30. Then 78, 79, and the next number.",
+  "5a8ed47eaf": "Smaller: count 3 dots first, then 5.",
+  "9733687c71": "Smaller: 2 + 1 first, then 4 + 1. Say: 1 more is the next number.",
+  "59fa3a83f6": "Give the first step: say \"5\" for the full hand. Student counts on 6, 7.",
+  "968dde344d": "Say it first: show 1 and 1 fingers, \"double 1 is 2\". Then 2 and 2. Then double 3.",
+  "6aec2cd652": "Prerequisite first: double 2 on the ten frame (2 on top, 2 below). Then double 5.",
+  "a7fc8f1749": "Smaller: double 2 first (2 rows of 2), then double 4.",
+  "c701b9fd59": "Smaller: 1 finger and 1 finger first. Say: double 1 is 2. Then 2 and 2.",
+  "2541804dc5": "Choice of 2: show a 3 and 3 domino next to the 3 and 4 one. Ask, which is the double?",
+  "ff114f84c8": "Prerequisite first: double 2 is 4, not 22. Then ask, true or false: double 4 is 44?",
+  "0d79e71907": "Partly done: the top row of 3 is drawn. Student draws 3 below, then counts all.",
+  "c292035ce0": "Act it out: 1 finger up on each hand. Say \"double 1\" and count both.",
+  "4a3ac5b63e": "Choice of 2: cover one domino. Ask, are the sides the same? for the other two.",
+  "6020fedc83": "Give the fact: say double 1 is 2, double 2 is 4. Student finds the one that makes 4.",
+  "eefae7bd51": "Pattern first: double 2 is 4, double 1 is 2, then double 0. Ask, what comes next?",
+  "8a3c4b3544": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "51cc18f11c": "Prerequisite first: double what is 6? Share 6 into 2 rows. Then double what is 10.",
+  "f07ab55895": "Prerequisite first: double 1 alone, 1 + 1 = 2. Then ask, is 3 a double of 1?",
+  "f2db689b11": "Give the first step: 4 is drawn on the top row. Student draws the same below and checks it is 8."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g5-percentages-missing-values",
+ "scripts": {
+  "77e6333729": "720 is *72 tens*. / 72 ÷ 6 = 12. | 72 tens ÷ 6 = [12] tens. / 720 ÷ 6 = [120].",
+  "cd4a1e9d3d": "25% is / 1 of *4 equal parts*. | 80 ÷ 4 = [20]. / 25% of 80 = [20].",
+  "8a919aa7c5": "4y means / *4 × y*. | 4 × [9] = 36. / y = [9].",
+  "3536278763": "4.67 is between / 4.6 and 4.7. / It is *closer* to 4.7. | 4.67 rounds / to [4.7].",
+  "d7484357ce": "25% is / 1 of *4 equal parts*. | 80 ÷ 4 = [20]. / 25% of 80 = [20].",
+  "0b1eb0b114": "To find 10%, / I *divide by 10*. | 350 ÷ 10 = [35]. / 10% of 350 = [35].",
+  "f50c4c1b96": "I count up / in *25%*. | 25%, 50%, 75%, 100%. / [4] lots of 25% / make 100%.",
+  "e059f43e27": "× 10: each digit / moves *1 place left*. | 7 tens × 10 = 7 hundreds. / 70 × 10 = [700].",
+  "7040a6f314": "4 lots of 25% / make 100%. / The *whole* is greater. | If 25% is 20, / 100% is 4 × 20 = [80].",
+  "b86e6d7027": "2 lots of 50% / make 100%. / The *whole* is greater. | 250 × 2 = [500]. / 100% is [500].",
+  "7e36c76798": "4 lots of 25% / make 100%. / The *whole* is greater. | 250 × 4 = [1,000]. / 100% is [1,000].",
+  "afa877d9fb": "30% is 3 lots of 10%. / I go *through 10%*. | 210 ÷ 3 = [70]. / 10% is [70]. / 70 × 10 = [700].",
+  "063e4aaa85": "10 lots of 10% / make 100%. / The *whole* is greater. | 342 × 10 = [3,420]. / 100% is [3,420].",
+  "81204c0892": "200 is a part. / The *whole* is greater. | 200 × 10 = [2,000]. / Tiny is [false].",
+  "56475cd86e": "I go *through 1%*. / 100 lots of 1% / make 100%. | 36 ÷ 12 = [3]. / 1% is [3]. / 3 × 100 = [300].",
+  "6514cc59a9": "4 lots of 25% / make 100%. / The *whole* is greater. | 35 × 4 = [140]. / I circle [c].",
+  "15d958b0ab": "4 lots of 25% / make 100%. / The *whole* is greater. | 60 × 4 = [240]. / 100% is [240].",
+  "6e692ba511": "5 lots of 20% / make *100%*. / So do 10 lots of 10%. | 60 × 5 = [300]. / 40 × 10 = [400].",
+  "dfd4c52ca3": "40% is 188. / I go *through 10%*. | 188 ÷ 4 = [47]. / 47 × 10 = [470]. / 470 − 188 = [282] girls.",
+  "c32ee5fc0f": "4 lots of 25% / make 100%. / The *whole* is greater. | 45 × 4 = [180]. / 100% is [180].",
+  "e62491455a": "I go *through 1%*. / 100 lots of 1% / make 100%. | 90 ÷ 15 = [6]. / 1% is [6]. / 6 × 100 = [600].",
+  "1a8f308896": "2 lots of 50% / make 100%. / The *whole* is greater. | 342 × 2 = [684]. / 100% is [684].",
+  "60e2c5aff8": "20% is 30. / I go *through 10%*. | 30 ÷ 2 = [15]. / 10% is [15]. / 15 × 10 = [150].",
+  "509a0f76a5": "I ask, how many / *lots* make the whole? | 4 lots of 100 make 400: / [25]%. / 10 lots of 30 make 300: [10]%.",
+  "48538cfe32": "I *work out* each card. | 50% of 80 = [40]. / 10% of 300 = [30]. / 75% of 40 = [30].",
+  "635beff288": "The *whole* is greater / than the part. / 18 is less than 30. | 30 ÷ 6 = [5]. / 10% is [5]. / 5 × 10 = [50]."
+ }
+}

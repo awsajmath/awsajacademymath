@@ -1,0 +1,31 @@
+{
+ "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+ "scripts": {
+  "6876f8e4a8": "9 × 6 means / 9 equal *groups* of 6. | 9 × 6 = [54].",
+  "4ef959be70": "I count the *notes*, / then the coins. | Notes: QR [2]. / Coins: 50, [60] dh. / QR [2] and [60] dh.",
+  "27a79c7ed3": "Numerator and denominator *the same* / means 1 whole. | [6 sixths] = 1 whole.",
+  "72eb4ce4eb": "10 ones make 1 ten. / I *exchange* in the ones / and in the tens. | Ones [3], tens [2], hundreds [9]. / 648 + 275 = [923].",
+  "8af84bb26d": "7 − 8? Not enough. / I *exchange* 1 ten / for 10 ones. | 17 − 8 = [9]. / 4 − 2 = [2]. / 57 − 28 = [29].",
+  "ab46bc05b4": "An *exchange* / keeps the value. | [10] ones make 1 ten.",
+  "e08d1c3f09": "10 of one place / is *1 of the next* place. | [10] tens make 1 hundred.",
+  "0e3edf2512": "7 − 8? I cannot flip it. / I *exchange* 1 / for 10 of equal value. | I cross out and write [1 less]. / Next door gets [10 more]. / 454 − 182 = 272.",
+  "8b86abe338": "I *exchange* 1 hundred / for 10 tens. / The value stays the same. | 4 − 2 = [2]. / 15 − 8 = [7]. / 454 − 182 = [272].",
+  "58fda64c53": "2 − 4? Not enough tens. / I *exchange* 1 hundred / for 10 tens. | 9 − 5 = [4]. / 12 − 4 = [8]. / 829 − 145 = [684].",
+  "fe7a5699cd": "2 − 8? Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 6 − 3 = [3]. / 472 − 238 = [234].",
+  "6d35277fd4": "Can I subtract? / I *ask* in every column. | Yes, yes, yes: / [no] exchange. / 346 − 125 = [221].",
+  "4b9348deab": "3 − 4? I *exchange* 1 ten. / 8 tens become 7. | 13 − 4 = [9]. / 7 − 6 = [1]. / 583 − 264 = [319].",
+  "020b88ceda": "6 − 8? I *exchange* 1 hundred. / 3 hundreds become 2. | 16 − 8 = [8]. / 364 − 82 = [282]. / It is [false].",
+  "404f6403fe": "*Left* means subtract. / 5 − 8? I exchange 1 hundred. | 15 − 8 = [7]. / 450 − 280 = [170]. / QR [170] is left.",
+  "256b5e1cb6": "6 − 8? / I *exchange* 1 ten / for 10 ones. | 16 − 8 = [8]. / 6 − 5 = [1]. / 476 − 158 = [318].",
+  "800d892c20": "2 − 7? / I *exchange* 1 hundred / for 10 tens. | 12 − 7 = [5]. / 5 − 4 = [1]. / 629 − 472 = [157].",
+  "840b7dfec9": "*One digit* in each square. / 5 − 6? I exchange 1 ten. | 15 − 6 = [9]. / 2 − 1 = [1]. / 835 − 416 = [419].",
+  "b23a0ff060": "62 has *no hundreds*. / Its 2 goes under the ones. / 2 − 6? I exchange 1 hundred. | 7 − 2 = [5]. / 12 − 6 = [6]. / 527 − 62 = [465].",
+  "f9ff884107": "*Two steps*: / take away Monday, / then take away Tuesday. | 852 − 226 = [626]. / 626 − 315 = [311]. / [311] eggs are left.",
+  "cf1fb2f96c": "1 − 5? / I *exchange* 1 ten / for 10 ones. | 11 − 5 = [6]. / 5 − 5 = [0]. / 361 − 255 = [106].",
+  "5c27d0fd3e": "An *exchange* / keeps the value. | 1 hundred = [10] tens.",
+  "0be4994835": "7 − 8? Not 8 − 7. / I *exchange* 1 ten. | 17 − 8 = [9]. / 467 − 148 = [319]. / I circle [319].",
+  "29d0790431": "I work it out, / then *compare*. / 6 − 8? I exchange 1 ten. | 16 − 8 = [8]. / 436 − 218 = [218]. / It is [true].",
+  "9b8f19e05c": "I work from the *ones*. / 2 − 8? I exchange 1 ten. | [8] − 3 = 5. / 862 − 318 = 544. / The missing digit is [8].",
+  "bc9f22f09e": "*Left* means subtract. / 5 − 8? I exchange 1 hundred. | 15 − 8 = [7]. / 450 − 280 = [170]. / QR [170] is left."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-1-step-function-machines",
+ "lines": {
+  "78011ff0ed": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "6436a5936c": "Fewer: test 9 and 13 only. Ask, does 3 divide it? Then try 21 and 29.",
+  "0a62bc38d2": "Smaller: common factors of 4 and 6 first (1, 2). Then 12 and 18.",
+  "8370bd6954": "Smaller: 84 ÷ 4 first (21). Then 672 ÷ 4.",
+  "c2318b8623": "Give the first step: 45 − 10 = 35 is written. Student adds 1 back.",
+  "e67ae72478": "Smaller: + 1 first. Ask, what takes me back? Then + 9.",
+  "29c6694472": "Smaller: 2 × ? = 14 first. Then 12 × ? = 84.",
+  "cc259ca7be": "Act it out: you are the + 4 machine. A student hands in 2, you hand back 6. Then 8.",
+  "01141e0c17": "Pattern first: count in 4s, 4, 8, 12, 16, 20. Then fill the table.",
+  "279e6e06ee": "Act it out: you are the × 6 machine. A student hands in 1, you hand back 6. Then 5.",
+  "43d5a3afca": "Smaller: rule − 3, output 7 first. Ask, what went in? Then output 46.",
+  "15d753eec9": "Prerequisite first: 7 + 9 = 16. Then 27 + 9.",
+  "a593bfa440": "Smaller: rule + 5, output 12 first (input 7). Then + 15, output 32.",
+  "a723a1cb17": "Fewer: find the change for 60 → 75 only. Then test it on 112.",
+  "a064bddb16": "Choice of 2: × 2 or × 3? Test each on 5.",
+  "bd0d1c2202": "Prerequisite first: 10 − 7 = 3. Then 50 − 7.",
+  "da89dcf9ed": "Prerequisite first: 20 ÷ 10 = 2, 30 ÷ 10 = 3. Then 50 ÷ 10.",
+  "d8877d5133": "Choice of 2: add 2 or take away 2 to undo − 2?",
+  "7fb8bf8e6f": "Choice of 2: + 8 or × 5? Test each on 5 → 25.",
+  "8a80428ea9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "deaba74a2c": "Fewer: fill the wheels for 2 and 5 bicycles only. Then the rest.",
+  "29ce3fb950": "Smaller: rule × 10, output 30 first (input 3). Then 350.",
+  "77544f508e": "Fewer: do the 2 rows with an input first (8 and 25). Then the 2 rows with an output.",
+  "912c8d13c3": "Fewer: test Dora's rule only, 6 + 9. Then give 6 × 2 = 12 and half of 6 = 3.",
+  "a5173640e9": "Choice of 2: + 9 or − 9 to undo + 9? Then 45 − 9."
+ }
+}

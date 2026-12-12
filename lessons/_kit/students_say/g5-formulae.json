@@ -1,0 +1,31 @@
+{
+ "slug": "g5-formulae",
+ "scripts": {
+  "24ba37701e": "9 is 1 less than 10. / I *take away* 1 group of 7. | 7 × 10 = 70. / 70 − 7 = [63]. / So 7 × 9 = [63].",
+  "37d4a07f3e": "6,482 is between / 6,400 and 6,500. / *Halfway* is 6,450. | 6,482 is past halfway. / It rounds to [6,500].",
+  "656a94c134": "Angles on a *straight line* / add to 180°. | 180 − 130 = [50]. / The angle is [50]°.",
+  "4ed72d72a6": "1 fourth of 12 / is 12 ÷ 4 = 3. / I need *3 fourths*. | 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "4406b81f0d": "1 fourth of 12 / is 12 ÷ 4 = 3. / I need *3 fourths*. | 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "5c4d3f2f87": "I *substitute*. / a is 10, b is 4. / 3a means 3 × a. | 3 × 10 = 30. / 30 + 4 = [34].",
+  "c705dfa820": "Each square / has *2 circles*. | 1 to 2, 2 to 4, / 3 to 6. / The rule is [× 2].",
+  "51be654c53": "*Area* = length × width. | 6 × 4 = [24]. / The area is [24] cm².",
+  "dad5bce003": "A *formula* is a rule / for any amount. / Letters represent amounts. | In l = 8s, / l represents [legs], / s represents [spiders].",
+  "98524e23d4": "Each square has 2 circles. / Circles = *2 × squares*. | c = [2s]. / When s = 3, c = [6].",
+  "671a11e652": "s *represents* spiders. / l represents legs. | l = 8 × 5 / = [40] legs.",
+  "2ce2913842": "9h means *9 × h*. / Multiply first, then add 3. | 9 × 4 = [36]. / 36 + 3 = [39]. / c = QR [39].",
+  "af46c11298": "A square has / 4 *equal sides*. / P = 4t. | 4 × 6 = [24]. / P = [24] cm.",
+  "aed43cd2a9": "A *formula* / has an = sign. | y = 2x + 5 / has an = sign. / I circle [b].",
+  "bf1198209b": "1 spider has *8 legs*. / Legs = 8 × spiders. | The formula is l = 8s. / Sam is [false].",
+  "5967ef469f": "QR 2 each day / is *2d*. / QR 5 is paid once. | c = [2d + 5].",
+  "2d3f5f29df": "s *represents* spiders. | l = 8 × 3 / = [24] legs.",
+  "5ae2e44707": "lw means *l × w*. | 7 × 3 = [21]. / A = [21] cm².",
+  "e0b944ccbf": "c = 2s. / c is *2 times* s. | s = 4, c = [8]. / s = 10, c = [20]. / s = 25, c = [50].",
+  "90c2af5956": "Each ant has *6 legs*. / Legs = 6 × ants. | l = [6a]. / 1 ant has [6] legs.",
+  "d89ae98d07": "9h means 9 × h. / *Multiply first*, then add 3. | 9 × 2 = [18]. / 18 + 3 = [21].",
+  "a6d9061b4d": "5p means 5 × p. / QR 20 is *paid once*. | 5 × 10 = [50]. / 50 + 20 = [70]. / c = QR [70].",
+  "8d72eefec6": "9h means *9 × h*, / not 9 + h. | 9 × 4 = [36]. / 36 + 3 = [39]. / Max is [false].",
+  "336a4cead3": "A square has 4 equal sides. / *Area* is side × side. | P = [4t]. / A = [t × t].",
+  "74c5a5396b": "QR 2 each km / is *2k*. / QR 3 is paid once. | c = [2k + 3].",
+  "ef88610830": "9h means *9 × h*. / Multiply first, then add 3. | 9 × 5 = [45]. / 45 + 3 = [48]."
+ }
+}

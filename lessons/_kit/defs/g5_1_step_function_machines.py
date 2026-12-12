@@ -81,7 +81,7 @@ L = dict(
              work=f'<p class="frame">The input is {SBOX}</p>', a="350 ÷ 10 = 35"),
         dict(stars=2, prompt="Complete the function machine.",
              svg=tall_machine([(8, None), (None, 14), (25, None), (None, 40)], ["+ 10"]),
-             work="", a="18 · 4 · 35 · 30"),
+             work="", a="18; 4; 35; 30"),
         dict(stars=3, prompt="Find the missing function.", svg=tall_machine([(2, 10), (5, 25), (10, 50)], [None]),
              work=f'<p class="frame">The rule is {W}</p>', a="× 5"),
         dict(stars=3, prompt="Dora says the rule is + 9. Dexter says the rule is × 2.5. Circle who is correct.",

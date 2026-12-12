@@ -1,0 +1,29 @@
+{
+ "slug": "g4-perimeter-of-polygons",
+ "scripts": {
+  "a2dfda1b15": "7 nines is 7 tens / take away *1 group of 7*. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "2fbbcc7c43": "A *line of symmetry* / folds a shape / into 2 matching halves. | A square has / [4] lines of symmetry.",
+  "0675dde550": "I add / the *same places*. / 10 tens make 1 hundred. | 200 + 300 = [500]. / 50 + 50 = [100]. / 250 + 350 = [600].",
+  "8783d5665f": "0 tens, so I *exchange* / 1 hundred for 10 tens. / Then 1 ten for 10 ones. | 500 − 125 = [375].",
+  "b323029895": "*Perimeter* is the length / around the outside. / I add every side once. | 8 + 3 + 8 + 3 / = [22] cm.",
+  "b4bd2ecd62": "*Regular* means / all sides equal / and all angles equal. | The hexagon is [regular].",
+  "6e06954def": "I split 90 / into *parts I know*. | 50 ÷ 5 = 10. / 40 ÷ 5 = 8. / 90 ÷ 5 = [18].",
+  "be6845b763": "*Perimeter* is the length / around the outside. / All sides equal: I multiply. | 1 side × / the number of sides / = the [perimeter].",
+  "9f34b437c9": "*Perimeter* is the length / around the outside. / I add every side once. | 5 + 9 + 7 / = [21] cm.",
+  "ce807ddad9": "*Regular*: all sides equal. / So I multiply / 1 side by the sides. | 8 sides of 3 cm. / 3 × 8 = [24] cm.",
+  "c5e58698d5": "*Opposite sides* / of a rectangle / are equal. | 8 + 3 + 8 + 3 / = [22] m.",
+  "02af0dfc71": "*Regular*: all sides equal. / So I multiply / 1 side by the sides. | 5 sides of 7 cm. / 5 × 7 = [35] cm.",
+  "ef12cbde62": "*Divide* undoes multiply. / 5 equal sides / make 90 cm. | 90 ÷ 5 = [18]. / 1 side is [18] cm.",
+  "61fe213c1d": "*Perimeter* is the length / around the outside. / I add every side once. | 3.5 + 3.5 = [7]. / 7 + 4 + 5 + 6 / = [22] cm.",
+  "0e67d31895": "*Perimeter* is the length / around the outside. / I add every side once. | 4 + 8 + 6 / = [18] cm.",
+  "8949d4ab96": "*Regular*: all sides equal. / So I multiply / 1 side by the sides. | 6 sides of 4 cm. / 6 × 4 = [24] cm.",
+  "f05908a173": "A *square* has / 4 equal sides. | 4 × 6 = [24]. / The perimeter is [24] cm.",
+  "362359dcc3": "*Divide* undoes multiply. / 8 equal sides / make 56 cm. | 56 ÷ 8 = [7]. / 1 side is [7] cm.",
+  "4f028403e4": "I multiply / only when *all sides* / are equal. | [A], [C], [E] and [F] / have all sides equal.",
+  "95cb9cabd8": "*Perimeter* is only / the outside. / 2 sides are inside now. | 10 + 5 + 10 + 5 / = [30] cm, not 40. / I circle [False].",
+  "45f843584b": "*Regular*: all sides equal. / So I multiply / 1 side by the sides. | 5 sides of 5 cm. / 5 × 5 = [25] cm.",
+  "ffb996b4a3": "*Perimeter* is the length / around the outside. / I add every side once. | 12 + 5 + 12 + 5 / = [34] cm. / I circle [b].",
+  "056630dcf6": "*Regular*: all sides equal. / 3 sides are 21 cm. / I find 1 side first. | 21 ÷ 3 = [7] cm. / 7 × 8 = [56] cm.",
+  "6083688613": "*Perimeter* is the length / around the outside. / I add every side once. | 6 + 10 + 8 / = [24] cm."
+ }
+}

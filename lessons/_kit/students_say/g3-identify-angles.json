@@ -1,0 +1,30 @@
+{
+ "slug": "g3-identify-angles",
+ "scripts": {
+  "6876f8e4a8": "9 × 6 is / 1 group less / than *10 × 6*. | 10 × 6 = 60. / 60 − 6 = [54]. / So 9 × 6 = [54].",
+  "c0774806cc": "*Perimeter* is the distance around. / 1 long side and 1 short side, / then double. | 7 + 2 = 9. / 2 × 9 = [18]. / The perimeter is [18] cm.",
+  "601f74ec6d": "*Divide undoes* multiply. | 24 × 3 = 72, / so 72 ÷ 3 = [24].",
+  "d42ce9ed0f": "Up to right, / clockwise, / is a *quarter turn*. | The arrow makes / a [quarter] turn.",
+  "edc2ce2e57": "A *right angle* / is a quarter turn. / It has a square mark. | [A] is a right angle.",
+  "18c65c94b2": "A rectangle has / a *right angle* / at each vertex. | A rectangle has / [4] right angles.",
+  "d32ddcd3f5": "Up to down / is a *half turn*. | The arrow makes / a [half] turn.",
+  "929149bb90": "A *right angle* / is our measuring tool. / Less is acute, greater is obtuse. | This angle is [greater] / than a right angle, / but less than a half turn.",
+  "14e57c3e77": "The lines make / a *quarter turn*. | It is a [right] angle.",
+  "e34eaa59ad": "The turn is *less* / than a right angle. | It is [acute].",
+  "3e7201d211": "The turn is *greater* / than a right angle. / Less than a half turn. | It is [obtuse].",
+  "81409bfb5a": "*Acute* is less / than a right angle. | [A] and [C] are acute.",
+  "c324e3cea2": "I compare / each angle / with a *right angle*. | Right: [a] and [d]. / Acute: [c]. / Obtuse: [b].",
+  "d7eb85a903": "*Obtuse* is greater / than a right angle. | It is [false]. / Obtuse is [greater].",
+  "9fa92d2f60": "12 to 3 / is a *quarter turn*. | At 3 o'clock / the hands make a [right] angle. / I circle [b].",
+  "b2cb0f1350": "The turn is *less* / than a right angle. | It is [acute].",
+  "8e5dff3c7a": "A right angle / is still / a *quarter turn* when turned. | It is a [right] angle.",
+  "851c38fbcf": "*Acute* is less / than a right angle. | I draw [2] angles / [less] than a right angle.",
+  "ec878f40cb": "I check / all 5 angles / with a *right angle*. | [2] right angles. / [3] obtuse angles.",
+  "f6c41b34a0": "I compare / each angle / with a *right angle*. | A is [acute]. / B is [right]. / C is [obtuse].",
+  "d3e074f146": "The turn is *greater* / than a right angle. | It is [obtuse].",
+  "a18ed59359": "A *right angle* / is a quarter turn. | I draw [2] right angles / with the [square mark].",
+  "44b613d0e4": "*Obtuse* is greater / than a right angle. | [A] and [C] are obtuse.",
+  "52c4ba91ba": "The size of an angle / is the *turn*, / not the line length. | It is [false]. / B is [acute].",
+  "f1fd770691": "*Acute* is less / than a right angle. | It is [false]. / Acute is [less] than a quarter turn."
+ }
+}

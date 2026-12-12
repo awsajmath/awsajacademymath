@@ -1,0 +1,30 @@
+{
+ "slug": "g5-fraction-of-an-amount-find-the-whole",
+ "scripts": {
+  "9b398d9697": "9 × 8 is / 1 group *less* than 10 × 8. | 10 × 8 = 80. / 80 − 8 = [72]. / So 9 × 8 = [72].",
+  "63b2c56b2a": "Not enough? / I *exchange* 1 / from the next place. | 7,205 − 3,468 / = [3,737].",
+  "ef490ad0c2": "*Area* is the squares inside. / 5 rows of 7. | 7 × 5 = [35]. / The area is [35] square cm.",
+  "3f61461a21": "6,749 is between / 6,740 and 6,750. / *Halfway* is 6,745. | 6,749 is past halfway. / It rounds to [6,750].",
+  "b463440e0b": "1 third is 1 of / *3 equal parts*. | 18 ÷ 3 = [6]. / 1 third of 18 is [6].",
+  "9614c3517a": "50 is 5 *tens*. / 5 × 5 tens = 25 tens. | 25 tens = [250]. / 50 × 5 = [250].",
+  "9276db5d7c": "30 fills 1 part. / The *whole* is all 6 parts. | Is 30 the whole? [No]. / 30 is [one part].",
+  "ff49254f88": "I know a part. / I find *one part* first. / Then I find the *whole*. | 100 ÷ 2 = [50]. / One part is [50]. / 5 × 50 = [250].",
+  "1a8c6d4b53": "Find a part: I divide. / Find the whole: I *multiply*. / They are *inverses*. | 1 third of 18 = [6]. / 1 third of [54] = 18.",
+  "41c39bc950": "30 is *one part*. / The whole has 6 parts. | 30 × 6 = [180]. / Check: 180 ÷ 6 = 30.",
+  "84f522a0c0": "100 is *2 parts*. / I find one part first. | 100 ÷ 2 = [50]. / 50 × 5 = [250]. / The whole is [250].",
+  "7cb2639d6e": "75 is *5 parts*. / I find one part first. | 75 ÷ 5 = [15]. / 15 × 8 = [120]. / The whole is [120].",
+  "55451f9c99": "125 is *1 fourth*. / The whole has 4 parts. | 125 × 4 = [500]. / [500] people live in the town.",
+  "760a4f91a9": "24 is *3 parts*. / I find one part first. | 24 ÷ 3 = [8]. / 8 × 4 = [32]. / I [disagree] with Tiny.",
+  "c634e04351": "40 is *2 parts*. / I find one part first. | 40 ÷ 2 = [20]. / 20 × 3 = [60]. / I circle [a].",
+  "c69523248a": "9 is *one part*. / The whole has 4 parts. | 9 × 4 = [36]. / The whole is [36].",
+  "c2d26c05a5": "12 is *one part*. / The whole has 5 parts. | 12 × 5 = [60]. / The whole is [60].",
+  "4689d98d1c": "32 is *4 parts*. / I find one part first. | 32 ÷ 4 = [8]. / 8 × 7 = [56]. / The whole is [56].",
+  "d2960496ed": "QR 40 is the *5 parts* left. / The book is 3 parts. | 40 ÷ 5 = [8]. / 3 × 8 = [24]. / The book is QR [24].",
+  "cbabe57e33": "20 is *one part*. / The whole has 3 parts. | 20 × 3 = [60]. / The whole is [60].",
+  "531d490f99": "18 is *2 parts*. / I find one part first. | 18 ÷ 2 = [9]. / 9 × 3 = [27]. / The whole is [27].",
+  "b8773940f7": "30 is the *part*. / I find each whole. | 1 half of [60] = 30. / 1 fifth of [150] = 30. / 3 fifths of [50] = 30.",
+  "f56720c30d": "45 is *3 parts*. / I find one part first. | 45 ÷ 3 = [15]. / 15 × 4 = [60]. / I circle [a].",
+  "d220381030": "I find one part, / then the *parts I need*. | 1 third of 60 = 20: [true]. / 2 fifths of 40 = [16]. / 20 is [false].",
+  "1b37e4af63": "20 is *4 parts*. / I find one part first. | 20 ÷ 4 = [5]. / 5 × 5 = [25]. / The whole is [25]."
+ }
+}

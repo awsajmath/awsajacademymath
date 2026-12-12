@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Reasoning tasks",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Reasoning_tasks-exit-1",
+   "n": 1,
+   "prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
+   "kind": "text",
+   "answer_line": "always sometimes never",
+   "read_aloud": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\"",
+   "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
+   "source_lesson": {
+    "title": "Reasoning tasks",
+    "url": "lessons/g5-reasoning-tasks/",
+    "problem": "Exit 1"
+   },
+   "answer": "always",
+   "answer_full": "always",
+   "work": "<p class=\"choices\"><span class=\"ch\">always</span><span class=\"ch\">sometimes</span><span class=\"ch\">never</span></p>",
+   "teacher": {
+    "introduce": "In this problem we test a statement.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Reasoning_tasks-exit-2",
+   "n": 2,
+   "prompt": "0.6 is greater than 0.58. Circle True or False.",
+   "kind": "text",
+   "answer_line": "True False",
+   "read_aloud": "Say: \"0.6 is greater than 0.58. Circle True or False.\"",
+   "ccss": "5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4",
+   "source_lesson": {
+    "title": "Reasoning tasks",
+    "url": "lessons/g5-reasoning-tasks/",
+    "problem": "Exit 2"
+   },
+   "answer": "True (0.60 > 0.58)",
+   "answer_full": "True (0.60 > 0.58)",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare decimals.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-form-equations",
+ "lines": {
+  "8cc073e9fd": "Give the split: 12 is 10 and 2 is written. Student does 10 × 6 and 2 × 6.",
+  "bd062225e5": "Choice of 2: is 4,862 nearer 4,800 or 4,900? Say: 6 rounds up.",
+  "868acf076a": "Smaller: 1 m = 100 cm first. Then 3 m = 3 groups of 100.",
+  "910cb06697": "Smaller: 1 fifth of 10 first (10 ÷ 5 = 2). Then 1 fifth of 35.",
+  "d92a94d9ef": "Smaller: 1 cube and 3 counters first (x + 3). Then 2 cubes and 3 counters.",
+  "f51011cc69": "Smaller: x + x first (2x). Then x + x + x.",
+  "166fc763b9": "Give the first step: 3 × 7 = 21 is written. Student does 21 + 2.",
+  "5200daed69": "Smaller: 1 cube and 3 counters equal 5 first: x + 3 = 5. Then 2 cubes.",
+  "19c0c84f8f": "Partly done: 2x + 3 is written. Student adds = 11.",
+  "ee28ea57bb": "Smaller: 2 parts of a make 10 first: 2a = 10. Then 3 parts make 21.",
+  "aab2ec9186": "Give the first step: n × 2 = 2n is written. Student adds 5 and = 19.",
+  "58f2fb48ac": "Smaller: 2 cubes equal 8 first: 2x = 8. Then 3 cubes equal 18.",
+  "36ef891335": "Smaller: 1 y part and 4 make 10 first: y + 4 = 10. Then 2 y parts.",
+  "7a2e554f24": "Pair it: build x + 3 and 3x side by side. Ask, are they the same?",
+  "a12d982582": "Choice of 2: show only a) and b). Ask, which has an = sign?",
+  "96013dd6ca": "Smaller: 2 cubes equal 6 first: 2c = 6. Then 4 cubes.",
+  "d755332c6a": "Smaller: 1 cube and 1 counter equal 4 first: x + 1 = 4. Then x + 5.",
+  "d56c0f3b22": "Smaller: 2 parts of p make 16 first: 2p = 16. Then 4 parts.",
+  "d9b438a6ac": "Point: touch each = sign first. Then circle the ones that have one.",
+  "eebe72f839": "Give the first step: n × 3 = 3n is written. Student subtracts 4 and adds = 11.",
+  "1968ebc023": "Fewer: write only 2x + 6 = 30. Say: the parts make the whole.",
+  "127bda2a4f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3ca22dd8ff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "01151b61af": "Smaller: 2 pens cost 2p first. Then 5 pens and a QR 3 ruler.",
+  "e7caf5fb84": "Prerequisite first: 4 + 3 = 3 + 4. Then ask, is 2n + 3 the same as 3 + 2n?"
+ }
+}

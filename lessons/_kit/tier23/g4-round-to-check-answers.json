@@ -1,0 +1,30 @@
+{
+ "slug": "g4-round-to-check-answers",
+ "lines": {
+  "0905ba1fb1": "Give the fact: 10 × 6 = 60 is written. Student takes away 6.",
+  "16a3952ba7": "Prerequisite first: count in 3s to 24 together. Then check 12 and 14 only.",
+  "2a471461b3": "Partly done: the ones (8 + 4 = 12) are done. Student adds the tens, then the hundreds.",
+  "c6f57d8c22": "Give the first step: 3:50 + 10 minutes = 4:00 is written. Student adds 5 more.",
+  "6f5beac225": "Give the first step: 3,000, 3,500 (halfway) and 4,000 are written. Student says which is closer.",
+  "c72368a268": "Give the first step: 3,800, 3,850 (halfway) and 3,900 are written. Student says which is closer.",
+  "c79ec7ddb2": "Prerequisite first: 5 + 7 = 12. Then 5 thousands + 7 thousands.",
+  "52b3d593df": "Say it first: an estimate is a close answer. Then round 4,616: 4,000 or 5,000?",
+  "cdb7caff0d": "Fewer: round 4,616 only (halfway 4,500 is written). Then 7,475.",
+  "37ffd60956": "Choice of 2: is 12,091 close to 12,000, or close to 20,000?",
+  "e41c100fea": "Give the first step: 4,616 → 4,600 is written. Student rounds 7,475, then adds.",
+  "44e5e4a11b": "Fewer: do the estimate only (3,000 + 2,000). Then give the actual answer 4,807 to compare.",
+  "dc573ccff9": "Give the first step: 30,000 + 7,000 = 37,000 is written. Ask, is 96,497 close?",
+  "2ed564d8ff": "Give the first step: 5,957 rounds to 6,000 is written. Student does 7,000 − 6,000.",
+  "d12ff7d704": "Fewer: estimate Shop A and Shop C only. Then compare.",
+  "0a0e0ccfd4": "Give the first step: 3,912 → 4,000 is written. Student rounds 2,104, then adds.",
+  "06b16b03d5": "Give the first step: 4,821 → 5,000 is written. Student rounds 3,109, then adds.",
+  "22d67fa49a": "Prerequisite first: which numbers round to 30? (25 to 34). Then add the greatest of each.",
+  "fb461db8e0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "981c52aa9d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b3b9510a69": "Give the first step: 8,207 → 8,000 is written. Student rounds 2,950, then subtracts.",
+  "41f8473fd8": "Choice of 2: show only b) 9,000 and d) 11,000. Round 6,489 first.",
+  "97ed9a48a6": "Give the first step: 7,000 + 1,000 = 8,000 is written. Ask, is 18,066 close?",
+  "9d6bf07619": "Fewer: do the estimate only (2,000 + 4,000). Then give the actual answer 5,867 to compare.",
+  "ef7b882c5f": "Give the first step: 6,000 and 6,600 are written. Ask, which is closer to 6,684?"
+ }
+}

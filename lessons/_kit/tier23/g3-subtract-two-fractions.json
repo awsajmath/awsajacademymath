@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-two-fractions",
+ "lines": {
+  "686ade8803": "Smaller: QR 10 − QR 7 first (QR 3). Then QR 20 − QR 7.",
+  "e2faed192a": "Give the fact: 10 × 3 = 30 is written. Student takes away 1 group of 3.",
+  "160786caaf": "Partly done: the ones are done (12 − 7 = 5). Student does the tens and hundreds.",
+  "2b7f683fb7": "Fewer: check 4 × 5 only. Ask, does it make 20?",
+  "c8d55da205": "Smaller: 1 seventh + 1 seventh first. Then 3 sevenths + 2 sevenths.",
+  "84b4df602e": "Act it out: hold up 4 fingers, fold down 3. Count what is left.",
+  "98f764caca": "Choice of 2: point to the top number or the bottom number. Ask, which says how many parts?",
+  "3345c07415": "Smaller: 2 eighths − 1 eighth first. Ask, what size are the parts left?",
+  "c36f1b0915": "Smaller: 3 eighths − 1 eighth first. Then 7 eighths − 1 eighth.",
+  "765a017c7e": "Prerequisite first: 7 − 3 = 4 with whole numbers. Then say it in eighths.",
+  "847f2e7b1d": "Smaller: start at 3 sixths, count back 1. Then start at 7 sixths, count back 5.",
+  "9028618d20": "Smaller: 2 fifths − 1 fifth first. Then 4 fifths − 2 fifths.",
+  "a093a7edc8": "Prerequisite first: 9 − 3 = 6 with whole numbers. Then say it in tenths.",
+  "722171e2f5": "Give the fact: 5 − 1 = 4 is written. Student says it in ninths.",
+  "474afbe10e": "Choice of 2: is it 3 tenths or 3 over 0? Ask, are the parts still tenths?",
+  "7d84109c00": "Smaller: 2 fifths − 1 fifth first. Then 4 fifths − 1 fifth.",
+  "c8f8e74079": "Fewer: check row 1 only. Ask, did the denominator stay the same?",
+  "a886862073": "Choice of 2: 5 or 5 ninths? Ask, what size are the parts?",
+  "d958f72667": "Give the first step: children are 5 twelfths is written. Student takes away 2 twelfths.",
+  "1b105f35d2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c18e8e5551": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "beec670642": "Smaller: shade 3, cross out 1 first (2 ninths). Then shade 7, cross out 4.",
+  "fbc718e7b1": "Choice of 2: show only a) 5 tenths and b) 5 over 0. Ask, what size are the parts?",
+  "258a6ed2a7": "Smaller: start at 9 eighths, count back 2. Then start at 13 eighths, count back 6.",
+  "4eaf7a3d26": "Fewer: do 10 elevenths − ? = 7 elevenths only. Use 10 − ? = 7."
+ }
+}

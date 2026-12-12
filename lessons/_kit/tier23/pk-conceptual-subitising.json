@@ -1,0 +1,26 @@
+{
+ "slug": "pk-conceptual-subitising",
+ "lines": {
+  "b32e2b17f8": "Smaller: count 2 bees first (cover the rest), then all 4.",
+  "a36f0ccd22": "Prerequisite first: double 1, 1 and 1 make 2. Double 2 makes 4. Then 3 and 3.",
+  "53ac68b2c2": "Prerequisite first: 1 less than 3 is 2. Then 1 less than 6.",
+  "ada18df4f5": "Choice of 2: show only the rectangle and a triangle. Count the corners. Which has 4?",
+  "cd285e9ee4": "Prerequisite first: show the 4 corners alone: 4. Then add the middle dot: 5.",
+  "714fbcb076": "Smaller: 1 and 2 first, in all 3. Then 2 and 3.",
+  "bf6fd14ae3": "Prerequisite first: flash 2, then 3, then 4. Say each without counting. Then 4 and 2.",
+  "296bcdae96": "Smaller: flash 2 and 2 first, the whole is 4. Then 4 and 2.",
+  "5c731d7f00": "Pair it: 4 and 2, then 3 and 3. Ask, is the whole still 6?",
+  "f5f12d3e65": "Smaller: 2 and 2 first, the whole is 4. Then 4 and 4.",
+  "4cf7b3a564": "Prerequisite first: see 6 as 3 and 3. Then add 2: the whole is 8.",
+  "fa654b8526": "Pair it: 2 and 6, then 5 and 3. Ask, is the whole still 8?",
+  "a72b4ed744": "Act it out: show 5 fingers, then 2 more. Say: 5 and 2 make 7.",
+  "a7ef41acab": "Pair it: 5 and 2, then 4 and 3. Ask, is the whole still 7?",
+  "751786f522": "Smaller: 3 and 1 first, the whole is 4. Then 5 and 1.",
+  "8d54a99dc1": "Give the first step: say I see 5. Student counts on 6, 7.",
+  "f439400a46": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5be7772de3": "Give the first step: say I see 6. Student counts on 7, 8.",
+  "4e3e46c5b9": "Partly done: the loop around 4 is drawn. Student loops the 2.",
+  "db8b2b152e": "Partly done: 4 dots are red. Student colors the rest blue and says 4 and 3.",
+  "6814682af4": "Prerequisite first: double 4, 4 and 4 make 8. Then find that card."
+ }
+}

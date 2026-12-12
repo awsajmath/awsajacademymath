@@ -1,0 +1,30 @@
+{
+ "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+ "lines": {
+  "d715b07584": "Give the fact: 5 × 7 = 35 is written. Student adds 3 more sevens.",
+  "79c4cd1100": "Choice of 2: 340 or 350? Show halfway, 345, on a line first.",
+  "a81650fad1": "Fewer: add the 2 long sides first, 8 + 8 = 16. Then the 2 short sides.",
+  "e0230e7b7d": "Give the first step: the ones, 6 + 8 = 14, are done with the 1 ten written. Student goes on.",
+  "ef59e9f83e": "Point: student points to the 3 in 0.34 and names its column. Then picks the choice.",
+  "9064d950ff": "Prerequisite first: 10 ones make 1 ten. Then ask, how many hundredths make 1 tenth?",
+  "8d88887d18": "Smaller: 4 + 5 first. Then 34 + 15.",
+  "4a4dc69c80": "Say it first: student says 34 + 15 = 49. Then reads 0.34 as 34 hundredths.",
+  "722f021e8a": "Give the fact: 3 + 4 = 7 is written. Student says it in tenths.",
+  "438c46a8be": "Give the fact: 34 + 15 = 49 is written. Student says it in hundredths.",
+  "b5f265ad4c": "Give the fact: 56 − 12 = 44 is written. Student says it in hundredths.",
+  "eb757a6039": "Give the fact: 2 + 6 = 8 is written. Student says it in hundredths.",
+  "97f1c4ddfa": "Give the fact: 8 − 3 = 5 is written. Student says it in tenths.",
+  "deb54d2738": "Prerequisite first: 0.4 = 0.40. Then add 15 + 40 hundredths.",
+  "2b98a854ab": "Prerequisite first: 10 hundredths make 1 tenth. Then 14 + 36 hundredths.",
+  "c2d090f7a5": "Give the fact: 5 + 3 = 8 is written. Student says it in tenths.",
+  "7b52f30ecf": "Give the fact: 23 + 41 = 64 is written. Student says it in hundredths.",
+  "4aca49bf9c": "Give the fact: 67 − 25 = 42 is written. Student says it in hundredths.",
+  "049fe7d342": "Fewer: do Sara's drink only, 0.75 − 0.2. Then Ali's.",
+  "b6c35c9ea8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9158cab172": "Give the fact: 9 − 4 = 5 is written. Student says it in hundredths.",
+  "14d2e6b65f": "Choice of 2: show only 0.48 and 0.75. Say 0.3 is 3 tenths first.",
+  "394cb1f14f": "Fewer: check 0.2 + 0.4 and 0.3 + 0.03 only. Ask, tenths or hundredths?",
+  "bbd7fdf7ad": "Prerequisite first: 0.1 is 1 tenth. Then 6 tenths − 1 tenth.",
+  "0090fead10": "Prerequisite first: 0.5 = 0.50. Then add 50 + 12 hundredths."
+ }
+}

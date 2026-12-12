@@ -1,0 +1,29 @@
+{
+ "slug": "g5-order-fractions-decimals-and-percentages",
+ "scripts": {
+  "a2ea86e4eb": "12 is *10 and 2*. / I multiply each part. | 10 × 5 = 50. / 2 × 5 = 10. / 12 × 5 = [60].",
+  "7b67dbd3b1": "*Percent* means / out of 100. | 0.35 is 35 hundredths. / 0.35 = [35]%.",
+  "f54665afe2": "*Multiply* undoes divide. | d = 4 × 9. / d = [36].",
+  "50f846f8e8": "I multiply *each place* by 3. / I exchange 10 for 1. | 2,508 × 3 = [7,524].",
+  "52e79b8ddc": "*Percent* means / out of 100. / 5 × 20 = 100. | 3 × 20 = 60. / 3 fifths = [60]%.",
+  "d9f1d406d4": "I write both / as *hundredths*. / 0.5 is 50 hundredths. | 45 is less than 50. / 0.45 [<] 0.5.",
+  "cb3e2e37c1": "1 half is / *50 hundredths*. | 1 half = [0.5] / = [50]%.",
+  "9be9f660a6": "*Ascending* is least first. / *Descending* is greatest first. | 3 fourths = [75] hundredths.",
+  "6c59e8ea02": "I write them all / as *hundredths* first. | 0.97 = 97. 95% = 95. / 3 fourths = 75. / Order: [3 fourths], [95%], [0.97].",
+  "d31dee92d8": "1 half is / *50 hundredths*. | 0.45 is 45: [less]. / 51% is 51: [more].",
+  "bfc1d09393": "Each jump is *1 tenth*. / I change each / to a decimal. | 0.1 = [D]. 0.55 = [A]. / 3 fourths = 0.75 = [C]. / 90% = 0.9 = [B].",
+  "c3efc825e5": "I write them all / as *hundredths* first. / 11% is 11 hundredths. | 2 fifths = 40. 0.6 = 60. / [0.6] is the greatest. / Dora is [not right].",
+  "9bcfc0411a": "I write both / as *percents*. | 3 fifths = [60]%. / 60% [>] 35%.",
+  "8872e81dfb": "I write them all / as *hundredths* first. | 30, 35, 33, 29. / The greatest is [7 twentieths]. / I circle [b].",
+  "a22e16b68b": "I write both / as *percents*. | 0.7 = [70]%. / 70% [>] 65%.",
+  "0aef105930": "1 half is / *50 hundredths*. | 1 half = [50]%. / 1 half [=] 50%.",
+  "2571ae9744": "1 half is / *50 hundredths*. / I write each as hundredths. | Less than 1 half: / [0.45], [2 fifths] and [9%].",
+  "2bcaea6e46": "I write them all / as *hundredths* first. / *Ascending* is least first. | 18, 60, 70. / [18%], [3 fifths], [0.7].",
+  "7b9fbb268b": "I write them all / as *hundredths* first. / *Descending* is greatest first. | 80, 75, 72. / [0.8], [3 fourths], [72%].",
+  "599eb770fc": "I write both / as *percents*. / 50 × 2 = 100. | 40 fiftieths = [80]%. / 80% is more than 78%. / Aisha is [not right].",
+  "e5ad251e20": "I write both / as *percents*. | 4 fifths = [80]%. / 80% [<] 85%.",
+  "c1e9350fa2": "I write them all / as *hundredths* first. | 13, 21, 70, 90. / [13 hundredths], [21%], / [7 tenths], [0.9].",
+  "0ad009c21f": "I write each / in the *same form*. | 0.4 = 40%: [true]. / 3 tenths = 0.3: [true]. / 0.09 = 9%: [false].",
+  "d16e2e10a8": "I write each / as a *percent*. / The whole cake is 100%. | 25%, 30%, 20%: [Bea] eats the most. / 25 + 30 + 20 = 75. / [25]% is left."
+ }
+}

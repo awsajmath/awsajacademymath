@@ -1,0 +1,28 @@
+{
+ "slug": "g2-turns-and-angles",
+ "lines": {
+  "a57dcc045d": "Smaller: 2 groups of 5 first (10), then 4 groups.",
+  "03e37468bb": "Point: student points to the long hand, then the short hand, and says the number each is on.",
+  "a177f0e876": "Give the first step: 70 − 30 = 40 is written. Student takes away 5.",
+  "ed1948e3bb": "Give the first step: 28 + 40 = 68 is written. Student adds 2, then 4.",
+  "f50a148b7e": "Pattern first: count in 5s from 0 to 15 together, then 15, 20, 25 and one more.",
+  "a6d54dd5f5": "Smaller: half of 4 first (2 and 2), then half of 8.",
+  "bdc8c36560": "Act it out: fold a paper circle in half, then in half again. Count the parts.",
+  "4bdc2c4b9b": "Act it out: stand facing N, turn a quarter clockwise. Say: quarter turn clockwise.",
+  "be2c3c6cf1": "Choice of 2: show only a) quarter turn clockwise and one wrong choice. Do the turn first.",
+  "6a1272f294": "Prerequisite first: turn a quarter clockwise, then a quarter counterclockwise. Ask, which way goes to W?",
+  "1dde6b8e90": "Give the first step: the first quarter turn to E is shown. Student turns 1 more quarter.",
+  "369c2c222d": "Smaller: 12 to 6 first (half), then 12 to 3 (quarter).",
+  "bdf685dd2a": "Act it out: do a half turn clockwise, then a half turn counterclockwise. Ask, same place?",
+  "62ddadaa68": "Choice of 2: show only quarter turn clockwise and quarter turn counterclockwise.",
+  "2a5386fa79": "Smaller: 1 quarter counterclockwise from N first (W). Then 3 quarters.",
+  "93df8f8e95": "Fewer: do step 1 only, W and a quarter clockwise. Then the half turn.",
+  "2433c0bc40": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5f8d30881d": "Smaller: E to S first (1 quarter), then E to W (2 quarters).",
+  "9687d14917": "Choice of 2: show only S and N. Turn a quarter clockwise from E.",
+  "ca97711f65": "Smaller: 12 to 3 first (quarter), then 12 to 6 (half).",
+  "dd6f2d7db3": "Partly done: the first quarter turn to E is drawn. Student counts 2 more quarters.",
+  "853581c224": "Smaller: 12 to 3 first (1 quarter), then 12 to 6, then 12 to 9.",
+  "8353b103c6": "Fewer: do the first sentence only. Turn 4 quarters with your body."
+ }
+}

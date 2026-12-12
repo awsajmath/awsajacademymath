@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "End-of-year investigation projects",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Endofyear_investigation_projects-exit-1",
+   "n": 1,
+   "prompt": "A box is 3 cm long, 2 cm wide and 5 cm tall. Find the volume.",
+   "kind": "number",
+   "answer_line": "___ cm³",
+   "read_aloud": "Say: \"A box is 3 cm long, 2 cm wide and 5 cm tall. Find the volume.\"",
+   "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
+   "source_lesson": {
+    "title": "End-of-year investigation projects",
+    "url": "lessons/g5-end-of-year-investigation-projects/",
+    "problem": "Exit 1"
+   },
+   "answer": "30 cm³",
+   "answer_full": "30 cm³",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm³</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a volume.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Endofyear_investigation_projects-exit-2",
+   "n": 2,
+   "prompt": "20 students chose a color. 5 chose red. What fraction chose red?",
+   "kind": "text",
+   "answer_line": "___",
+   "read_aloud": "Say: \"20 students chose a color. 5 chose red. What fraction chose red?\"",
+   "ccss": "5.NBT.B.7, 5.MD.B.2, 5.MD.C.5",
+   "source_lesson": {
+    "title": "End-of-year investigation projects",
+    "url": "lessons/g5-end-of-year-investigation-projects/",
+    "problem": "Exit 2"
+   },
+   "answer": "1/4",
+   "answer_full": "1/4",
+   "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find a fraction of a total.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

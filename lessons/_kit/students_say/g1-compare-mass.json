@@ -1,0 +1,30 @@
+{
+ "slug": "g1-compare-mass",
+ "scripts": {
+  "16f7d0f49c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "b4fe497238": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, / then on to [25]. / There are [25].",
+  "afed52a7f5": "I count in *5s*. / Each count is 5 more. | 30, 35, 40, / [45], [50].",
+  "2cae474669": "I compare / the *tens* first. | 4 tens is less / than 5 tens. / 45 [<] 54.",
+  "fc7d07f42c": "7 is *greater* / than 4. | I circle [7].",
+  "f525db5cdd": "*Add* makes it more. / I count on from 5. | 6, 7, 8. / 5 + 3 = [8].",
+  "4697d3325b": "*Heavy* things / are harder to lift. | Harder to lift / is [heavy].",
+  "ed26c08866": "The *heavier* side goes down. / *Level* means / the same mass. | The scale is level. / They have [the same mass].",
+  "6be1452ac6": "The *heavier* side / goes down. | The melon side / is down. / The [melon] is heavier.",
+  "104c5a9cde": "*Level* means / the same mass. | The book balances / [5] cubes.",
+  "7eca5f79b0": "More cubes / means *heavier*. | 4 is greater than 2. / The [can] is heavier.",
+  "980884124c": "The *lighter* side / goes up. | The pencil side / is up. / The pencil is [lighter].",
+  "2b1373405e": "*Level* means / the same mass. | The cup balances / [4] cubes.",
+  "a91546dffe": "The *heavier* side / goes down. | The cubes side is down. / The can is lighter. / It is [False].",
+  "368e3475f2": "Fewer cubes / means *lighter*. | 3 is less than 5. / The [apple] is lighter.",
+  "da98646a56": "The *heavier* side / goes down. | The melon side / is down. / The [melon] is heavier.",
+  "a8806952ce": "*Level* means / the same mass. | No side is down. / The cup has / [the same mass].",
+  "fcbc5d7d85": "More cubes / means *heavier*. | 7 is greater than 4. / The [bag] is heavier. / 7 − 4 = [3] more cubes.",
+  "8f22874186": "The *heavier* side / goes down. | The ball side / is down. / The [ball] is heavier.",
+  "ad1515ef74": "The *lighter* side / goes up. | The pencil side / is up. / The [pencil] is lighter.",
+  "839f2bb4c8": "*Level* means / the same mass. | The car balances / [6] cubes.",
+  "858532e20e": "Fewer cubes / means *lighter*. | 2 is less than 6. / The [cup] is lighter.",
+  "4e6ebdc7de": "Heavier goes *down*. / Lighter goes *up*. | [The bottle is heavier]. / [The pencil is lighter].",
+  "354db6aeb9": "Heavier goes *down*. / Lighter goes *up*. | The book side is down. / The ball is lighter. / I circle [No].",
+  "4270f63fc8": "More cubes / means *heavier*. | 5 is greater than 3. / The [melon] is heavier."
+ }
+}

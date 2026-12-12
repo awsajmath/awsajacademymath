@@ -1,0 +1,29 @@
+{
+ "slug": "g5-fractions-to-percentages",
+ "lines": {
+  "59be32b644": "Pattern first: count in 25s with 4 fingers: 25, 50, 75, 100.",
+  "27000aa010": "Smaller: 1 m = 100 cm first, then 2 m, then 3 m.",
+  "7e960591c7": "Prerequisite first: 3 × 7 = 21. Then cover the 7 with b.",
+  "82a53414b2": "Smaller: 50 + 80 first (13 tens: exchange 10 tens for 1 hundred). Then the whole sum.",
+  "987f56c8d3": "Prerequisite first: 5 × 2 = 10, so 5 × 20 = 100.",
+  "35e2347a77": "Point: shade 17 squares of a hundred square. Say, 17 out of 100.",
+  "534c11259f": "Smaller: 1 fourth = 2 eighths first. Then 3 fourths.",
+  "9adb2cbed6": "Prerequisite first: 1 tenth = 10 hundredths (1 column of 10). Then 4 tenths.",
+  "c2694b9ddf": "Smaller: 1 tenth = 10 hundredths = 10% first. Then 4 tenths.",
+  "7bf23bcfd6": "Smaller: 1 fifth = 20 hundredths = 20% first. Then 3 fifths.",
+  "8f6ad0403d": "Prerequisite first: 4 × 25 = 100. Count in 25s: 25, 50, 75, 100.",
+  "b2748924e0": "Choice of 2: show 3 columns and 3 squares on a hundred square. Ask, which is 3 tenths?",
+  "25effabc5f": "Give the first step: × 5 makes 100 is written. Student does 17 × 5.",
+  "0563cabdba": "Fewer: do 1 half = 50% only. Then 7 tenths: show 7 columns of 10.",
+  "e2e6ebaa7a": "Smaller: 1 tenth = 10% first. Then 7 tenths.",
+  "3845ff734d": "Give the first step: × 20 makes 100 is written. Student does 4 × 20.",
+  "5bbdc28ace": "Give the first step: × 2 makes 100 is written. Student does 18 × 2, then picks.",
+  "57de49ab3c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5a6cc105fd": "Smaller: shade 1 tenth first (10 squares = 10%). Then 9 tenths.",
+  "b4e2c91979": "Point: shade 43 squares on a hundred square. Say, 43 out of 100.",
+  "82a0ddbcb3": "Smaller: 1 fourth = 25% first. Then 3 fourths.",
+  "7f5a9411b2": "Fewer: test 1 fifth and 2 hundredths only. Make each one out of 100.",
+  "ef15f10fec": "Give the first step: 2 fifths = 40% is written. Student adds 37%, then takes it from 100%.",
+  "6008149f3d": "Give the first step: × 20 makes 100 is written. Student does 3 × 20."
+ }
+}

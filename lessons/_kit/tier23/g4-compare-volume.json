@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-volume",
+ "lines": {
+  "65415cc9b3": "Give the fact: 5 × 4 = 20 is written. Student adds 1 more group of 4.",
+  "5084e8a15d": "Prerequisite first: compare 3 and 7 on the number line. Then point to −3 and −7 and ask, which is further right?",
+  "80c8154b37": "Smaller: 38 + 25 first (one exchange). Then 438 + 275.",
+  "7a64f883a9": "Smaller: a 3 cm by 2 cm rectangle first (3 × 2 = 6). Then 6 cm by 4 cm.",
+  "4ba51f7b5a": "Say it first: student says 8 is less than 12. Then writes the sign.",
+  "65cae9f11c": "Smaller: a tower of 2 cubes first. Then 4.",
+  "a2bba51655": "Give the fact: 4 × 2 = 8 is written. Student adds 1 more 4.",
+  "faa480747f": "Say it first: student holds 1 cube and says 1 cubic centimeter. Then counts A only.",
+  "05e658a790": "Smaller: find the volume of A only first. Then B.",
+  "00d9e3d0a3": "Choice of 2: count A and B. Ask, which has more cubes, 6 or 8?",
+  "b37f763d4c": "Give the first step: 1 layer = 6 cubes is written. Student counts the layers and multiplies.",
+  "1a5d2585fb": "Prerequisite first: count A alone, then B alone. Ask, same number?",
+  "b7cfacc25a": "Give the first step: A = 8 cm³ is written. Student finds B by layers.",
+  "60dd19348d": "Fewer: compare A and B only. Write each volume under its shape.",
+  "03f9a6232d": "Choice of 2: hold up 1 big cube and 1 small cube. Ask, are they the same size?",
+  "6c91c57577": "Smaller: count the bottom row only first. Then the top.",
+  "f2abd4135b": "Smaller: count A only first. Then B. Ask, which is more, 5 or 6?",
+  "26f29a3f18": "Give the first step: A = 7 cm³ is written. Student counts B.",
+  "c3a5d7a9b5": "Give the first step: 1 layer = 8 cubes is written. Student counts the layers.",
+  "4cddebabb1": "Prerequisite first: count from 12 to 18 aloud. Point to a number between them.",
+  "085fbc710e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d528d2dd6e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "27660371ba": "Give the first step: 1 layer = 12 cubes is written. Student counts the 2 layers.",
+  "0a7eeebfa8": "Fewer: find A only first. Then B is given as 8 cm³; student compares.",
+  "fa7f0df167": "Give the first step: 4 × 3 = 12 is written. Student finds what times 12 makes 24."
+ }
+}

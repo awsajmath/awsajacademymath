@@ -1,0 +1,28 @@
+{
+ "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+ "lines": {
+  "101d15e2bc": "Give the fact: 4 × 7 = 28 is written. Student doubles 28.",
+  "171c01c04c": "Point: count the inch marks on a 1-foot ruler with the teacher, 1 to 12.",
+  "5ca921c11c": "Prerequisite first: a full turn is 360°. Ask, what is half of 360?",
+  "224d43e2b8": "Act it out: walk a finger round the square saying 5, 10, 15, 20.",
+  "60dc95782c": "Smaller: 23 × 3 first (69). Then 123 × 3.",
+  "6114657329": "Give the fact: 12 × 4 = 48 is written. Student multiplies by 10.",
+  "fe572a03bf": "Smaller: 369 + 460 first (829). Then add the 2,000.",
+  "3f654a50a2": "Say it first: “I multiply by the ones, then the tens.” Do only the ones row, 123 × 3.",
+  "cf77015572": "Give the first step: 123 × 3 = 369 is written. Student writes the 0 and does 123 × 20.",
+  "878074209f": "Give the first step: 326 × 2 = 652 is written. Student does 326 × 30.",
+  "2972680c3a": "Give the first step: 214 × 2 = 428 is written. Student does 214 × 30.",
+  "6d864cff93": "Smaller: is 16 × 12 = 16 × 2 + 16 × 10? Then the same question for 516 × 42.",
+  "53e292dea8": "Prerequisite first: 132 × 2 = 264, so 132 × 20 = 2,640. Then add 132.",
+  "84677cc251": "Give the first step: 112 × 3 = 336 is written. Student does 112 × 20.",
+  "0d4f48b87c": "Choice of 2: show only 4,000 and 40,000. Give the fact 200 × 20 = 4,000.",
+  "1ec4671aa3": "Give the first step: 125 × 24 = 3,000 is written. Student subtracts the QR 1,000.",
+  "8d3b3c9a9b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4265f02c5a": "Give the first step: 243 × 2 = 486 is written. Student does 243 × 10.",
+  "a7188db63d": "Give the first step: 321 × 3 = 963 is written. Student does 321 × 10.",
+  "4ba1fd1f14": "Fewer: estimate both only (200 × 20 and 100 × 60). Ask, which is less?",
+  "ce58d06a20": "Give the first step: 128 × 3 = 384 is written. Student does 128 × 70.",
+  "159925f42b": "Prerequisite first: 5 × 2 = 10, so 5 × 20 = 100. Then 345 × 20.",
+  "eb41b8dab0": "Give the first step: 214 × 1 = 214 is written. Student does 214 × 20."
+ }
+}

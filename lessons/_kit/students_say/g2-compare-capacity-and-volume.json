@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-capacity-and-volume",
+ "scripts": {
+  "e2dd6ebfdc": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 5 × 3 = [15].",
+  "2768c9ada0": "Ones under ones, / *tens under tens*. | 6 + 2 = [8] ones. / 5 + 3 = [8] tens. / 56 + 32 = [88].",
+  "490eb1c906": "*Perimeter*: I add / all 4 sides. | 5 + 3 + 5 + 3 / = [16] cm.",
+  "a15a17634b": "A foot ruler / is *12 inches* long. | 1 foot is / [12] inches.",
+  "42efdfd202": "I compare the *hundreds* first. | 3 hundreds is less / than 4 hundreds. / 350 [<] 400.",
+  "898e32bc29": "1 liter is / *1,000 milliliters*. | 1 liter = [1,000] mL.",
+  "211e915b21": "I read the number / at the *water line*. | The jug has [300] mL.",
+  "0293cd7a13": "*Capacity* is the most / it can hold. / *Volume* is what is in it. | The capacity is [1,000] mL. / The volume is [600] mL.",
+  "77bbe9dd81": "*Capacity* is the top mark. / *Volume* is the water line. | The capacity is [1,000] mL. / The volume is [600] mL.",
+  "b573016dd4": "Same units, / so I compare the *numbers*. | 400 mL [<] 700 mL.",
+  "ad3741967a": "Same units first. / 1 L is *1,000 mL*. | 3 L = [3,000] mL. / 3 L [>] 300 mL.",
+  "6945249567": "The water is *halfway* / between 200 and 300. | The jug has [250] mL.",
+  "01b4904348": "I read the *numbers*, / not the height. | A has [600] mL. / B has [400] mL. / A [>] B.",
+  "401810b36c": "Same units first. / 1 L is *1,000 mL*. | 1,000 mL is more / than 500 mL. / Tiny's idea is [false].",
+  "dd6dddecf9": "Same units first. / 1 L is *1,000 mL*. | [1 L], [750 mL], / [300 mL].",
+  "d683d37308": "I read the number / at the *water line*. | The jug has [400] mL.",
+  "bc0d61ec98": "I read the *numbers*, / not the height. | 700 mL > 300 mL. / Jug [A] has more.",
+  "6c392ce3d4": "*Half* a liter / is 500 mL. | 500 mL is less / than 600 mL. / Half a liter [<] 600 mL.",
+  "e8bbe76493": "Same units first. / 1 L is *1,000 mL*. | 5 L = [5,000] mL. / 5 L [>] 200 mL.",
+  "495714d1ec": "*Half* a liter / is 500 mL. | 500 mL > 400 mL. / [Half a liter] is more.",
+  "0a540cfc9d": "Same units, / so I compare the *numbers*. | 200 mL [<] 500 mL.",
+  "88cb4d2b2e": "*Capacity* is / the top mark. | The capacity is [500] mL.",
+  "c06d7ece27": "Same units first. / 1 L is *1,000 mL*. | 1,000 mL > 900 mL. / 1 L [>] 900 mL.",
+  "a956f6d5a8": "Same units first. / 1 L is *1,000 mL*. | 1,000 is the greatest. / [1 L] is the greatest.",
+  "c28e622511": "Same units first. / 1 L is *1,000 mL*. | 2 L = 2,000 mL: [true]. / 4 L is 4,000 mL. / 4 L < 400 mL: [false]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-solve-one-step-word-problems-using-bar-models",
+ "scripts": {
+  "2cfc939ee1": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "7db728f8ec": "The digit's *place* / gives its value. | 300 + 60 + 9 / = [369].",
+  "37942812d4": "I count the *biggest coins* first. / Then I count on. | 25, 50, 60, 65. / There are [65] dirhams.",
+  "a8520e7834": "A *vertex* / is a corner. / A pentagon has 5 sides. | A pentagon has / [5] vertices.",
+  "9209fcc769": "The missing part is / whole *take away* part. | 6 and [4] make 10. / 10 − 6 = [4].",
+  "1ab330f005": "*Altogether* means / the whole is missing. | The whole is missing, / so I [add].",
+  "df031fea96": "Only the *tens* / change. | 35, 45, 55. / I added [2] tens. / 35 + [20] = 55.",
+  "b5ec06dba9": "? on the *whole*: add. / ? on a *part*: subtract. | The ? is on a part, / so I [subtract].",
+  "e099278952": "The ? is the *whole*. / The whole is all the parts, / so I add. | 24 + 15 = [39]. / There are [39] apples.",
+  "1b700c999e": "48 is the *whole*. / A part is missing, / so I subtract. | 48 − 23 = [25]. / [25] balloons are left.",
+  "7cd4883664": "How many more / is the *gap*. / I subtract. | 52 − 36 = [16]. / Ana has [16] more stickers.",
+  "8fa6c7165e": "The ? is the *whole*, / so I add. | 27 + 18 = [45]. / [45] children are on the bus.",
+  "4c7dab0096": "47 is the *whole*. / A part is missing, / so I subtract. | 30 + [17] = 47. / 47 − 30 = [17]. / Jo got [17] cards.",
+  "0aea95897d": "How many more / is the *gap*. / I subtract. | 65 − 40 = [25]. / Lee needs [25] more dirhams.",
+  "f12f8e69dd": "The ? is the *whole*. / The whole is all the parts, / so I add. | 25 + 12 = [37]. / There were [37] birds.",
+  "25ea103898": "The ? is the *whole*, / so I add. | 34 + 25 = [59]. / There are [59] animals.",
+  "fa15eb41f4": "60 is the *whole*. / 38 is a part. / A part is missing. | [38 + ? = 60] and / [60 − 38 = ?] match. / ? = [22].",
+  "d978d8dbcb": "The ? is the *whole*: / what Pia had at first. / I add the parts. | 48 + 26 = [74]. / Pia had [74] dirhams.",
+  "e2ab293ad4": "63 is the *whole*. / A part is missing, / so I subtract. | 63 − 28 = [35]. / [35] fish are left.",
+  "5a7c85ffd9": "56 is the *whole*. / A part is missing, / so I subtract. | It is [true]. / 56 − 31 = [25].",
+  "47fa164688": "The ? is the *whole*, / so I add. | 23 + 14 = [37]. / There are [37] children.",
+  "3a13344e2f": "72 is the *whole*. / A part is missing, / so I subtract. | I circle [72 − 35 = ?]. / 72 − 35 = [37].",
+  "17096b9f9f": "How much longer / is the *gap*. / I subtract. | 45 − 28 = [17]. / The red ribbon is [17] cm longer.",
+  "eb6975846e": "Tom's bar is Kay's bar / *and 19 more*. / The whole is missing, so I add. | 44 + 19 = [63]. / Tom has [63] books.",
+  "4cd8959862": "61 is the *whole*. / A part is missing, / so I subtract. | [36] + 25 = 61. / 61 − 25 = [36]. / There were [36] apples."
+ }
+}

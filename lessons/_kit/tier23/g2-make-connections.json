@@ -1,0 +1,28 @@
+{
+ "slug": "g2-make-connections",
+ "lines": {
+  "4324aa7e70": "Prerequisite first: 9 + 1 = 10. Then 6 is 1 and 5, so 10 + 5.",
+  "9e9300b582": "Give the first step: 17 − 7 = 10 is written. Student takes 2 more.",
+  "5f58bc9f14": "Prerequisite first: 1 m = 100 cm, so 2 m = 200 cm. Then compare 200 cm and 150 cm.",
+  "6c2994a0c5": "Prerequisite first: count in 5s to 20. Then in 50s: 50, 100, 150, next?",
+  "980d4dd57f": "Smaller: 4 − 1 first, then 8 − 3.",
+  "daea4baa48": "Pattern first: count rods in 10s: 10, 20, 30 ... 100. Ask, how many rods?",
+  "6dd94f14bd": "Smaller: 15 = 10 + ? first, then 120 = 100 + ?.",
+  "0fa8d5fae3": "Pair it: 5 + 3 = 8 with cubes, then 5 tens + 3 tens with rods. Ask, what is the same?",
+  "3b982833b6": "Fewer: do the tens only first: 5 tens + 3 tens. Then hundreds.",
+  "7b49c258c1": "Fewer: do 500 + 400 only. Point to each part, then the whole.",
+  "9b78824dcc": "Smaller: 8 − 5 = 3, so 80 − 50 = 30 first. Then 83 tens − 5 tens.",
+  "39d11dd19a": "Fewer: do 70 + 20 only. Say 7 tens + 2 tens = 9 tens.",
+  "dc99184cac": "Fewer: check row 1 only. Say 5 tens + 6 tens first.",
+  "8f90c70d52": "Give the fact: 35 + 24 = 59 is written beside the columns. Student writes 350 + 240.",
+  "5e0720d85f": "Fewer: do 20 + 70 only. Say 2 tens + 7 tens = 9 tens.",
+  "6c9bb3e8c3": "Give the fact: 15 − 8 = 7 is written. Student says 15 tens − 8 tens.",
+  "62544ab9c2": "Smaller: 25 = 20 + 5 first. Then 325 = 300 + 20 + 5.",
+  "6bbb7c8d3f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bf502794da": "Smaller: whole 7, parts 4 and 3 first. Then 70, 40 and 30.",
+  "ef2ce08c30": "Prerequisite first: 8 + 5 = 13. Then say 13 tens. Choice of 130 or 13.",
+  "f24504e864": "Fewer: do 500 + ? = 900 only. Give the fact 5 + 4 = 9 first.",
+  "1617a54c95": "Prerequisite first: 6 + 5 = 11. Then say 6 tens + 5 tens = 11 tens.",
+  "38e5612a12": "Give the fact: 13 − 6 = 7 is written. Student says 13 tens − 6 tens."
+ }
+}

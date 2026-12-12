@@ -1,0 +1,29 @@
+{
+ "slug": "g1-interpret-pictograms-1-1",
+ "scripts": {
+  "4df14f8010": "15 − 5 = 10. / Then take away *1 more*. | 15 − 6 = [9].",
+  "867ccfd4ab": "The *heavier* side / goes down. | The [book] is heavier.",
+  "273b1dd682": "4 tens is 40. / *Tens and ones* together. | 40 and 3 / is [43].",
+  "fbb439766c": "3 and 7 *make 10*. / Then add the rest. | 3 + 7 = 10. / 10 + 5 = [15].",
+  "785759738f": "I touch each circle / *once*. | There are [7] circles.",
+  "659075b66b": "9 comes after 6. / 9 is *greater*. | [9] is greater than 6.",
+  "f41090a345": "I count on / from 6 to 9. / *Subtract* finds the gap. | 7, 8, 9. / 9 − 6 = [3].",
+  "980841f68b": "1 symbol is *1 child*. / The longest row / is the most. | [Cheese] is the most.",
+  "eb896d8597": "1 square is *1 child*. / I count the row. | 7 squares, / so [7] children chose cheese.",
+  "b77dec9b97": "The *extra* squares / are the difference. | 7 − 5 = [2]. / [2] more chose cheese.",
+  "1f2789a34a": "The longest row / is the *most*. | [Cheese] is the most popular.",
+  "c6f4048239": "No symbols / means *0*. | [0] children chose tuna.",
+  "b9ef284897": "Egg *or* chicken / means add both rows. | 5 + 3 = [8]. / [8] children.",
+  "fecb7779cb": "*Altogether* means / add every row. | 5 + 2 + 0 = [7]. / [7] insects.",
+  "7464763c18": "1 circle is *1 child*. / I count the row. | [6] children chose yellow.",
+  "9495f742e8": "The *extra* circles / are the difference. | 5 − 2 = [3]. / [3] more chose purple.",
+  "ff8a6e845c": "The *whole class* / is every row added. | 6 + 1 = 7. / 2 + 5 = 7. / 7 + 7 = [14] children.",
+  "657c3d5e3e": "The longest row / is the *most*. | [Rice] is the most.",
+  "3d390fa4f5": "The shortest row / is the *least*. | [Green] is the least popular.",
+  "307fc2744a": "1 circle is *1 child*. / I count the row. | [2] children chose blue.",
+  "5a0d3fadb0": "*More than 4* / means 5 or more. | Yellow is 6. / Purple is 5. / I circle [yellow] and [purple].",
+  "958b4b9a97": "Add *2 rows*. | Yellow 6, purple 5. / 6 + 5 = [11] children.",
+  "f3d9bb235c": "*How many more* / is the difference. | 6 − 3 = [3]. / [3] more had rice.",
+  "3210dd7588": "The *extra* circles / are the difference. | 6 − 1 = [5], not 4. / Tiny is [not right]."
+ }
+}
