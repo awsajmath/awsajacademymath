@@ -27,6 +27,11 @@
   "9df3c85793": "Smaller: 1 bundle and 6 straws (16) first. Then 10 bundles and 6.",
   "9c369c8b52": "Fewer: fill one row only, 98 and 100. Then the next row.",
   "a3dde98af7": "Pair it: after 9 comes 10, after 109 comes 110. Ask, is 200 one more?",
-  "57aee196bd": "Smaller: start at 0 and count on 10: 10. Then start at 100."
+  "57aee196bd": "Smaller: start at 0 and count on 10: 10. Then start at 100.",
+  "f59b130358": "Say it first: read 98 to 101 together. Student says only the next number.",
+  "8f3a2ec8d7": "Smaller: start at 5 and count on 3. Then start at 89 and count on 7.",
+  "09e14312fa": "Smaller: count back from 10: 9, 8, 7. Then from 120.",
+  "dd96435b00": "Fewer: fill one row only, 98 and 100. Then the next row.",
+  "200dadc9d8": "Smaller: start at 0 and count on 10: 10. Then start at 100."
  }
 }

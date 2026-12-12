@@ -27,6 +27,7 @@
   "7b146bfe7a": "*1 less* is / 1 step back. | 1 less than 9 / is [8].",
   "630beb5a4f": "Counting *back*, / each number is 1 less. | 7, [6], [5], / [4], 3.",
   "85cf9db0f3": "*0* means none left. | 2, 1, 0. / Before 1 is 0. / Tiny is [true].",
-  "831cb6815a": "Counting *back* / from 10 to 0. | 10, [9], 8, / [7], 6, [5], / 4, [3], 2, [1], 0."
+  "831cb6815a": "Counting *back* / from 10 to 0. | 10, [9], 8, / [7], 6, [5], / 4, [3], 2, [1], 0.",
+  "6e7c2bd687": "Counting *back*, / I say every number. | After 5 comes [4]. / Tiny is [false]."
  }
 }

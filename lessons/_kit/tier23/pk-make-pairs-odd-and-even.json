@@ -19,6 +19,7 @@
   "f4e7d15754": "Partly done: 1 pair is looped. Child finds the next 2 socks of one color and loops them.",
   "4e856e0788": "Choice of 2: cover all but the green sock and one sock in a pair. Ask, which has no partner?",
   "ee528c2e40": "Smaller: 3 cubes first: 1 pair and 1 alone, odd. Then 7.",
-  "fc2490df4d": "Smaller: join 4 apples first: 2 pairs, none left, even. Then all 8."
+  "fc2490df4d": "Smaller: join 4 apples first: 2 pairs, none left, even. Then all 8.",
+  "9de951c966": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

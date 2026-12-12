@@ -25,6 +25,11 @@
   "9e50ce49cb": "The numbers are *increasing* / by 2. / I count on. | −16, −14, −12, / [−10], [−8], [−6].",
   "7ef29e89e2": "The step is *4*. / Keep the same jump through 0. | 1 − 4 = [−3]. / I circle [b].",
   "9525999743": "I count back in *5s* / from 15. | 15, [10], 5, 0, / [−5], [−10].",
-  "f7eff0deaf": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8]."
+  "f7eff0deaf": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8].",
+  "690e6a858a": "*Left* of 0 is negative. / Keep the jump of 3. | 6, 3, 0, [−3], / [−6], [−9], [−12].",
+  "3f541631ed": "The numbers are *decreasing* by 2, / so I count back. | [−28], [−30], [−32]. / I circle [backwards].",
+  "bda8a2a6eb": "The step is *6*. / The numbers go down. | 24, 18, 12, / [6], [0], [−6].",
+  "85626c43f7": "The jump is *4* every time, / also through 0. | 1 − 4 = [−3]. / −3 − 4 = [−7]. / Tiny jumped only [2].",
+  "6c32550c26": "2 is *2 away* from 0. / 2 back lands on 0, / then 3 more. | 2, [−3], [−8]."
  }
 }

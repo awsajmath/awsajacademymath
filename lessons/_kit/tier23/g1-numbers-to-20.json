@@ -28,6 +28,10 @@
   "0ae267a655": "Smaller: 1 full frame and 1 more (11) first. Then 2 more.",
   "deca0e94ce": "Prerequisite first: 1 rod is 10, not 1. Then 2 rods: 10, 20. True or false?",
   "3882621c74": "Fewer: do 10 + 5 only first. Then add 3 more.",
-  "39dfbeb914": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "39dfbeb914": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b2eb66251e": "Smaller: 10 + 2 first (11, 12), then 10 + 8.",
+  "579ba75092": "Smaller: 1 rod and 1 cube (11) first. Then 1 rod and 5 cubes.",
+  "cc527617c8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6a77cf0af2": "Fewer: do 10 + 5 only first. Then add 3 more."
  }
 }

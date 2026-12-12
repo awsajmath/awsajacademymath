@@ -25,6 +25,7 @@
   "10e181ea91": "Pair it: plot (2, 5) and (5, 2). Ask, are they the same place?",
   "0736e426bd": "Give the first step: the 3 points are plotted. Student draws 2 sides, then finds the 4th corner.",
   "b11cee2499": "Point: trace the line from J to K. Ask, which number stays the same?",
-  "8bd64f9c24": "Fewer: find x only first (12). Then find y."
+  "8bd64f9c24": "Fewer: find x only first (12). Then find y.",
+  "89fdd62d88": "Fewer: test 42 and 58 only. Add the digits, then ask, is it in the 3s?"
  }
 }

@@ -24,6 +24,7 @@
   "70e78e4942": "403 has *0 tens*, / so I cross 400. | 403, 393, [383]. / 403 − 20 = 383 / is [true].",
   "1775447986": "*Add undoes subtract*. / I work back. | 462 + 60 = [522]. / The missing digit / is [2].",
   "f8fe705308": "I take away *two times*. / I start from / the last answer. | 325 − 40 = [285]. / 285 − 50 = [235]. / There are [235] pens.",
-  "e70f88d071": "I jump back / to the *hundred* first. / 90 is 60 and 30. | 260 − 60 = [200]. / 200 − 30 = [170]. / The [tens and hundreds] changed."
+  "e70f88d071": "I jump back / to the *hundred* first. / 90 is 60 and 30. | 260 − 60 = [200]. / 200 − 30 = [170]. / The [tens and hundreds] changed.",
+  "722d9d2cfc": "Taking tens / can go *past a hundred*. / The hundreds change. | 320, 310, 300, / 290, 280, [270]. / 330 − 60 = [270]."
  }
 }

@@ -24,6 +24,16 @@
   "9006a030ae": "Fewer: do 487 − ? = 417 only. Ask, the tens went from 8 to what?",
   "66ecf35844": "Fewer: do step 1 only, 257 + 20. Then give 277 and do step 2.",
   "ba1c17f177": "Prerequisite first: 9 − 7 = 2. Then 694 − 70. Ask, which digits did not change?",
-  "996924cb1f": "Choice of 2: show only 252 and 182. Ask, which has the same hundreds and ones?"
+  "996924cb1f": "Choice of 2: show only 252 and 182. Ask, which has the same hundreds and ones?",
+  "511d8a3964": "Prerequisite first: 7 − 3 = 4. Then 70 − 30. Then 275 − 30.",
+  "d5ec0ec6cb": "Prerequisite first: 8 − 6 = 2. Then 80 − 60. Then 687 − 60.",
+  "09b91e6a66": "Choice of 2: show 437 and 482. Ask, which has the tens changed?",
+  "f89c10c1fe": "Fewer: do 736 − 30 only. Give the fact: 3 tens take away 3 tens is 0 tens.",
+  "5f806a83bf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a6070af47e": "Fewer: do 412 + 40 only. Then 412 − 10, with 1 − 1 = 0 given.",
+  "4c68d7eeb4": "Give the first step: 463 is written. Student does 6 tens take away 4 tens.",
+  "fb8c452e77": "Fewer: do step 1 only, 257 + 20. Then give 277 and do step 2.",
+  "2646ad0bac": "Prerequisite first: 9 − 7 = 2. Then 694 − 70. Ask, which digits did not change?",
+  "c0901e8adb": "Choice of 2: show only 252 and 182. Ask, which has the same hundreds and ones?"
  }
 }

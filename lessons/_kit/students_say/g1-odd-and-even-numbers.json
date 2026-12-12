@@ -25,6 +25,8 @@
   "c1cc5e9dec": "Only the *ones digit* / tells odd or even. | The ones digit is [5]. / 45 is [odd].",
   "038c2486e8": "Even numbers / go up in *2s*. | 14, 16, [18], [20].",
   "b6326d3b72": "*Odd + odd* / is even. | 3 + 5 = [8]. / 8 is [even].",
-  "2518a7e438": "A number ending in 5 / is *odd*. | It is [odd]."
+  "2518a7e438": "A number ending in 5 / is *odd*. | It is [odd].",
+  "1ef4fbfc3d": "I start with / the *greatest* coin. / Then I count on. | 10, 20, 25, [26]. / It is [26] dirhams.",
+  "3c68a94d6c": "4 + 4 is a *double*: / 2 equal groups of 4. | 4 + 4 = [8]."
  }
 }

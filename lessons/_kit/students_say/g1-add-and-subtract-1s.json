@@ -29,6 +29,11 @@
   "42adc0c908": "Each jump / *adds 1*. / The tens stay 3. | 36, 37. / 35 + 2 = [37].",
   "0ec4f26382": "I *count back* / 1 for each jump. | Start at 19, / count back 13. / I end at [6].",
   "84fe3fd2b1": "I *count back* / 1 for each jump. | Start at 18, / count back 5. / I end at [13].",
-  "b19adf9eda": "I *count on* / 1 for each jump. | Start at 5, / count on 7. / I end at [12]."
+  "b19adf9eda": "I *count on* / 1 for each jump. | Start at 5, / count on 7. / I end at [12].",
+  "735dc4d280": "A rod is *1 ten*. / A cube is *1 one*. | 3 tens and 4 ones / is [34].",
+  "f2c1537b13": "I *count back* / 1 for each jump. | Start at 19, / count back 13. / I end at [6].",
+  "2ba2171394": "1 more is the *next* number. / 1 less is the number before. | 71 + 1 = [72]. / 86 − 1 = [85].",
+  "a5b1355c3c": "I *count on* / 1 for each jump. | Start at 5, / count on 7. / I end at [12].",
+  "6b3583339c": "I *count back* / 1 for each jump. | Start at 18, / count back 5. / I end at [13]."
  }
 }

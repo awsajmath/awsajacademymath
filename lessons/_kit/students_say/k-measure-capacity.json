@@ -24,6 +24,7 @@
   "330bd636e8": "*Full* means / to the top. | Rows [A] and [C] are full.",
   "deb028ac99": "Only *full* cups count. | The cups are not full. / I circle [No].",
   "6935ab6860": "1 jug is 5 cups. / I count in *5s*. | 5, 10, 15. / [15] cups fill the bucket.",
-  "6f6c118ef2": "More cups means / *greater* capacity. | 9 cups is more / than 4 cups. / I circle [A]."
+  "6f6c118ef2": "More cups means / *greater* capacity. | 9 cups is more / than 4 cups. / I circle [A].",
+  "831ed82964": "4 cups fill 1 jug. / *4 more* fill the next. | 4 and 4 more / is [8] cups."
  }
 }

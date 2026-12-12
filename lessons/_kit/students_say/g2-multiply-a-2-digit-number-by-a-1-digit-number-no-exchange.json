@@ -22,6 +22,7 @@
   "b4e57041a2": "Each row is / a *partial product*. / Ones under ones, tens under tens. | 1 × 4 = [4]. / 20 × 4 = [80]. / 21 × 4 = [84].",
   "7655b10249": "I *partition*, / multiply each part, / then add. | 80 + 6 = [86]. / 40 + 8 = [48].",
   "1c00d6f8db": "I *work out* each one / before I circle. | 11 × 5 = 55: [true]. / 41 × 2 = 82: [true]. / 23 × 3 = [69]: [false].",
-  "50a0441fea": "20 × 3 = 60. / The ones must *make 9*. | 3 × [3] = 9. / The digit is [3]. / 23 × 3 = 69."
+  "50a0441fea": "20 × 3 = 60. / The ones must *make 9*. | 3 × [3] = 9. / The digit is [3]. / 23 × 3 = 69.",
+  "85e9b2b05f": "I find the difference / by *counting on*: / 48 to 50, to 70, to 72. | 2 + 20 + 2 = [24]. / 72 − 48 = [24]."
  }
 }

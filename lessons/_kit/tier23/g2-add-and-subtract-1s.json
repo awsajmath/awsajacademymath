@@ -25,6 +25,9 @@
   "70523c76f7": "Smaller: start at 486, count back 2 first (484). Then count back 5.",
   "390615e826": "Fewer: show only a) and b). Give the fact: 3 + 3 = 6. Ask, which is true?",
   "0b52f3d302": "Prerequisite first: say even numbers end in 0, 2, 4, 6 or 8. Then 5 − 5 = 0.",
-  "c55ac3e5e2": "Choice of 2: show only a) 46 and b) 460. Give the fact: 1 − 1 = 0."
+  "c55ac3e5e2": "Choice of 2: show only a) 46 and b) 460. Give the fact: 1 − 1 = 0.",
+  "ff4676c941": "Smaller: start at 12, count on 2 first (14). Then count on 5.",
+  "407accd249": "Smaller: start at 475, count on 2 first (477). Then count on 4.",
+  "adaca2ecd3": "Smaller: start at 486, count back 2 first (484). Then count back 5."
  }
 }

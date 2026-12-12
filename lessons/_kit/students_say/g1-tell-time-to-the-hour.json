@@ -25,6 +25,15 @@
   "ac19fbd2d6": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, 25. / It is [25] minutes / to [3].",
   "c1f32c7d84": "Each number is *5 minutes*. / 10 minutes to / is the long hand on 10. | The long hand on [10]. / The short hand / just before [6].",
   "6ba1230c68": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, 25. / It is [25] minutes to 4, / not 35.",
-  "2c05a742b2": "*Quarter to*: / the long hand is on 9. / The short hand is just before 5. | The long hand on [9]. / The short hand / just before [5]."
+  "2c05a742b2": "*Quarter to*: / the long hand is on 9. / The short hand is just before 5. | The long hand on [9]. / The short hand / just before [5].",
+  "a364bfad22": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20. / It is [20] minutes / to [7].",
+  "91e2a31a9c": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10. / It is [10] minutes / to [5].",
+  "e5b9ae1522": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, 25. / It is [25] minutes / to [9].",
+  "7a5f2d0ac7": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5. / It is [5] minutes / to [11].",
+  "f90553a2da": "Each number is *5 minutes*. / The hour hand / is nearly at *6*. | It is [false]. / It is [20] minutes / to [6].",
+  "b6ea614ec9": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10. / It is [10] minutes / to [4].",
+  "602377e82c": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20. / It is [20] minutes / to [10].",
+  "09ad7b9346": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, 25. / It is [25] minutes / to [3].",
+  "a29e36d0cd": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10. / It is [10] minutes / to [8]."
  }
 }

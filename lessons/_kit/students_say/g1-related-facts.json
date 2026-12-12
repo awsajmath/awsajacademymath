@@ -23,6 +23,8 @@
   "a4d0a01a3c": "*Both numbers* / become tens. | 4 + 5 = 9, / so 40 + 50 = [90]. / I circle [a].",
   "4e5500f3de": "I check the / *ones fact* first. | 20 + 70 = 90 is [true]. / 60 − 20 = 40, so [false]. / 80 − 30 = 50 is [true].",
   "b6d9b4d862": "*Subtract undoes add*. / Same 3 numbers: / 11, 4 and 7. | [7] + 4 = 11. / 11 − 4 = [7].",
-  "535ca606d8": "The ones fact / gives the *tens fact*. | 6 + 2 = [8], / so 60 + 20 = [80]."
+  "535ca606d8": "The ones fact / gives the *tens fact*. | 6 + 2 = [8], / so 60 + 20 = [80].",
+  "e3ad7a77d1": "6 and 4 make 10. / The ones make / a *new ten*. | 16 + 4 = [20].",
+  "6e922dfb07": "*Subtract undoes add*. / Same 3 numbers: / 13, 7 and 6. | [6] + 7 = 13. / 13 − 7 = [6]."
  }
 }

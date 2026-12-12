@@ -25,6 +25,7 @@
   "c5bd3ed848": "I start at / the *greater* number. | I start at [5]. / 2 + 5 = [7].",
   "5bb6fb9ef5": "The start number / is *not a jump*. | 7, 8, 9. / 6 + 3 = [9]. / Ali is [not correct].",
   "b375769cd8": "I *count the jumps* / from 5 to 8. | 6, 7, 8. / 5 + [3] = 8.",
-  "d773bd4634": "I start at / the *greater* number. | I start at [6]. / 2 + 6 = [8]."
+  "d773bd4634": "I start at / the *greater* number. | I start at [6]. / 2 + 6 = [8].",
+  "54b7f51559": "Start at 7 / for *fewer jumps*. | 2 + 7 = [9]. / [Kim] makes fewer jumps."
  }
 }

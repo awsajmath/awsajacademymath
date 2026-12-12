@@ -25,6 +25,12 @@
   "7b8525387c": "*Many sets* / can make the same value. | [10 + 10] = 20. / [10 + 5 + 5] = 20.",
   "6102d476d8": "I add the *values*, / not the coins. | 25 + 5 + 1 = [31]. / It is [False].",
   "64652abec6": "I add the *values*. / Then I count up to 20. | 10 + 5 = [15]. / 15 + [5] = 20. / Sara needs [QR 5].",
-  "4e32243c50": "*Many sets* / can make the same value. | Way 1: [QR 10]. / Way 2: [QR 5 + QR 5]."
+  "4e32243c50": "*Many sets* / can make the same value. | Way 1: [QR 10]. / Way 2: [QR 5 + QR 5].",
+  "9344a4d004": "I choose the greatest / that fits. / I add the *values*. | 25, then [35]. / I circle [25 dh] and [10 dh].",
+  "4dca58de76": "I choose the greatest / that fits. / I add the *values*. | [25 + 5] = 30. / Or 10, 20, [30].",
+  "8682763d74": "I add the *values*. | QR 10 + QR 10 / = QR 20. / I circle [2 QR 10 notes].",
+  "2d72b82203": "I add the *values*. | 25 + 25 = 50. / I circle [25 dh] and [25 dh].",
+  "2ef4a0c17e": "I add the *values*. / Then I count up to 20. | 10 + 5 = [15]. / 15 + [5] = 20. / Sara needs [QR 5].",
+  "f60c3fda61": "I choose the greatest / that fits. / I add the *values*. | [25 + 10] = 35. / Or [25 + 5 + 5]."
  }
 }

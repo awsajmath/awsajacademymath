@@ -25,6 +25,7 @@
   "ab3e2c33cb": "Both factors odd: odd. / One *even* factor: even. | 3 × 7 is [odd]. / 4 × 7 is [even]. / 2 × 9 is [even].",
   "87c3a05c84": "*Turned-around* facts / are the same array. | [8 × 3], [6 × 4] / and [4 × 6]. / I found [3] twenty-fours.",
   "31db2bf188": "*Odd* × odd = odd. | 7 is [odd]. 9 is [odd]. / 7 × 9 = [63]. / The product is [odd].",
-  "9c87caedff": "An even number of fives / makes *tens*. | 10, 20, 30, 40. / It ends in [0]."
+  "9c87caedff": "An even number of fives / makes *tens*. | 10, 20, 30, 40. / It ends in [0].",
+  "15d54f7c23": "Each step down / *adds 4*. | 12, [16], [20]."
  }
 }

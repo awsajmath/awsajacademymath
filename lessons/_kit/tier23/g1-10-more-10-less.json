@@ -24,6 +24,9 @@
   "e772cc5e14": "Fewer: find only the box after 16. Ask, what are the ones?",
   "ed2267390a": "Choice of 2: show 40 and 46. Ask, which has 6 ones?",
   "0737a2ae3c": "Give the first step: 56 and 66 are written. Student looks at the ones, then says true or false.",
-  "f145ebc9a5": "Fewer: do row 1 only. Give the middle number 48; student finds 10 more."
+  "f145ebc9a5": "Fewer: do row 1 only. Give the middle number 48; student finds 10 more.",
+  "9f6a761e61": "Give the first step: 56 and 66 are written. Student looks at the ones, then says true or false.",
+  "5fe164b9d4": "Prerequisite first: say 56 is 5 tens and 6 ones. Then 1 more ten, 1 less ten.",
+  "f6d499ead6": "Fewer: find Kim only (10 more than 27). Then Jo."
  }
 }

@@ -28,6 +28,10 @@
   "0ae267a655": "A full ten frame / is *1 ten*. | 10 and 2 more / is [12].",
   "deca0e94ce": "Each rod is *1 ten*. / I count in tens. | 10, [20]. / Tiny is [false].",
   "3882621c74": "I add in *2 steps*. | 10 + 5 = [15]. / 15 + 3 = [18]. / Fatima has [18] dirhams.",
-  "39dfbeb914": "A *teen* number / is 1 ten and some ones. | Fifteen is [15]. / Eighteen is [18]."
+  "39dfbeb914": "A *teen* number / is 1 ten and some ones. | Fifteen is [15]. / Eighteen is [18].",
+  "b2eb66251e": "The full frame / is *1 ten*. / I count on the ones. | 10 + 8 = [18].",
+  "579ba75092": "A rod is *1 ten*. / 5 ones more. | 10 + 5 = [15].",
+  "cc527617c8": "The full frame / is *1 ten*. | 10 + 1 = [11].",
+  "6a77cf0af2": "I add in *2 steps*. | 10 + 5 = [15]. / 15 + 3 = [18]. / Fatima has [18] riyals."
  }
 }
