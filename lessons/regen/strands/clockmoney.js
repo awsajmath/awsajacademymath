@@ -216,7 +216,14 @@
   function coinLabel(v, dec) { return dec ? (v / 100).toFixed(2) : v + ' dh'; }
   // a row (or two) of plain gray notes and coins: lessons.coins_svg's drawing, values in dirhams (100 and up = a QR note)
   function moneyPic(vals, dec) {
-    var rows = vals.length > 4 ? [vals.slice(0, Math.ceil(vals.length / 2)), vals.slice(Math.ceil(vals.length / 2))] : [vals];
+    // one row, as the lessons draw it, while it stays big enough on a card; a long row breaks into 2 rows
+    var wOf = function (v) { return (v >= 100 ? NOTE_W : 2 * COIN_R[v]) + GAP; }, total = vals.reduce(function (a, v) { return a + wOf(v); }, 0);
+    var nr = vals.length > 2 ? Math.min(3, Math.ceil(total / 330)) : 1, rows = [], cur = [], cw = 0;
+    vals.forEach(function (v, i) {
+      if (cur.length && rows.length < nr - 1 && cw + wOf(v) / 2 > total / nr && vals.length - i >= 1) { rows.push(cur); cur = []; cw = 0; }
+      cur.push(v); cw += wOf(v);
+    });
+    rows.push(cur);
     var parts = [], W = 0;
     rows.forEach(function (row, ri2) {
       var x = 6, y0 = ri2 * (ROW_H + 10);
