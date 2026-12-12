@@ -31,6 +31,7 @@ def slug(L):
 
 def render(L):
     out = os.path.join(SITE, slug(L)); img = os.path.join(out, 'img')
+    import best_fixes; best_fixes.apply_lesson(L, slug(L))     # M18 item 6: ★ swaps and drops (best_fixes.json)
     shutil.rmtree(out, ignore_errors=True); os.makedirs(img)
     used = []
 
