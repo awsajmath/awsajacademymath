@@ -3684,6 +3684,17 @@
    "enrichment": true
   },
   {
+   "id": "G3_Draw_scaled_picture_and_bar_graphs",
+   "grade": "G3",
+   "title": "Draw scaled picture and bar graphs",
+   "path": "lessons/g3-draw-scaled-picture-and-bar-graphs/",
+   "sheet": "lessons/g3-draw-scaled-picture-and-bar-graphs/sheet.pdf",
+   "extra": "lessons/g3-draw-scaled-picture-and-bar-graphs/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom CCSS lesson · L8 build 3",
+   "ccss": "3.MD.B.3"
+  },
+  {
    "id": "G3_Efficient_multiplication",
    "grade": "G3",
    "title": "Efficient multiplication",
@@ -4178,6 +4189,17 @@
    "wrm": "WRM Year 4 · Spring Block 3 · Step 4",
    "ccss": "3.NF.A.2",
    "enrichment": true
+  },
+  {
+   "id": "G3_One_step_multiplication_and_division_word_problems",
+   "grade": "G3",
+   "title": "One-step multiplication and division word problems",
+   "path": "lessons/g3-one-step-multiplication-and-division-word-problems/",
+   "sheet": "lessons/g3-one-step-multiplication-and-division-word-problems/sheet.pdf",
+   "extra": "lessons/g3-one-step-multiplication-and-division-word-problems/extra.pdf",
+   "slides": 22,
+   "wrm": "Custom CCSS lesson · L8 build 3",
+   "ccss": "3.OA.A.3"
   },
   {
    "id": "G3_Order_decimals",
@@ -6754,6 +6776,17 @@
    "ccss": "5.MD.A.1"
   },
   {
+   "id": "G5_Convert_customary_units_of_weight_and_capacity",
+   "grade": "G5",
+   "title": "Convert customary units of weight and capacity",
+   "path": "lessons/g5-convert-customary-units-of-weight-and-capacity/",
+   "sheet": "lessons/g5-convert-customary-units-of-weight-and-capacity/sheet.pdf",
+   "extra": "lessons/g5-convert-customary-units-of-weight-and-capacity/extra.pdf",
+   "slides": 24,
+   "wrm": "Custom CCSS lesson · L8 build 3",
+   "ccss": "5.MD.A.1"
+  },
+  {
    "id": "G5_Convert_metric_measures",
    "grade": "G5",
    "title": "Convert metric measures",
@@ -8410,6 +8443,18 @@
    "slides": 22,
    "wrm": "WRM Year 1 · Spring Block 2 · Step 4",
    "ccss": "K.OA.A.1, 1.OA.C.6"
+  },
+  {
+   "id": "K_Equal_parts",
+   "grade": "K",
+   "title": "Equal parts",
+   "path": "lessons/k-equal-parts/",
+   "sheet": "lessons/k-equal-parts/sheet.pdf",
+   "extra": "lessons/k-equal-parts/extra.pdf",
+   "slides": 21,
+   "wrm": "Custom lesson · L8 build 3 · pre-teaches 1.G.A.3",
+   "ccss": "K.G.B.6",
+   "enrichment": true
   },
   {
    "id": "K_Estimate_on_a_number_line_to_20",

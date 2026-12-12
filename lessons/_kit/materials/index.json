@@ -4879,6 +4879,17 @@
     "clock"
    ]
   },
+  "g3-draw-scaled-picture-and-bar-graphs": {
+   "title": "Draw scaled picture and bar graphs",
+   "grade": "G3",
+   "manipulatives": [
+    "cubes",
+    "number_line",
+    "coins_notes",
+    "grid_paper",
+    "counters"
+   ]
+  },
   "g3-efficient-multiplication": {
    "title": "Efficient multiplication",
    "grade": "G3",
@@ -5467,6 +5478,17 @@
     "base10_rods",
     "base10_units",
     "coins_notes"
+   ]
+  },
+  "g3-one-step-multiplication-and-division-word-problems": {
+   "title": "One-step multiplication and division word problems",
+   "grade": "G3",
+   "manipulatives": [
+    "counters",
+    "mult_chart",
+    "plates",
+    "grid_paper",
+    "stickers"
    ]
   },
   "g3-order-decimals": {
@@ -8547,6 +8569,18 @@
     "paper_to_fold"
    ]
   },
+  "g5-convert-customary-units-of-weight-and-capacity": {
+   "title": "Convert customary units of weight and capacity",
+   "grade": "G5",
+   "manipulatives": [
+    "cubes",
+    "plates",
+    "containers",
+    "bags_boxes",
+    "pv_counters",
+    "counters"
+   ]
+  },
   "g5-convert-metric-measures": {
    "title": "Convert metric measures",
    "grade": "G5",
@@ -10503,6 +10537,17 @@
     "dice",
     "dot_cards",
     "straws"
+   ]
+  },
+  "k-equal-parts": {
+   "title": "Equal parts",
+   "grade": "K",
+   "manipulatives": [
+    "counters",
+    "plates",
+    "paper_to_fold",
+    "cubes",
+    "ten_frames"
    ]
   },
   "k-estimate-on-a-number-line-to-20": {
