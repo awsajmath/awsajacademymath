@@ -5,6 +5,8 @@ data-sec="Where we are" is left alone, and every number is worked out from where
     python3 -I lessons/_kit/where_we_are.py              # every lessons/<slug>/index.html
     python3 -I lessons/_kit/where_we_are.py k-find-a-part g3-round-to-the-nearest-10
     python3 -I lessons/_kit/where_we_are.py --dry        # report only, write nothing
+    python3 -I lessons/_kit/where_we_are.py --refresh [slugs]   # rebuild slides already there in place (same slide
+                                                         # number; new Last/Next cards, note, Guide entry); no shifting
 
 For each lesson, in one pass (the slide's number N = its 1-based place):
  1. index.html: the <section data-sec="Where we are"> (where_we_are_html.slide) after the last Warm-up section;
@@ -116,6 +118,34 @@ def one(slug, dry=False):
     return 'added', dict(N=N, last=info['last'], next=info['next'], where=info['where'], cards=info['n_cards'], g3=g3, mat=mat, other=other)
 
 
+def refresh(slug, dry=False):
+    """rewrite a 'Where we are' slide that is already there: its section, its notes/guideSlides entries, its guide3 entry"""
+    ip = os.path.join(SITE, slug, 'index.html')
+    t0 = open(ip, encoding='utf-8').read()
+    secs = [(m.group(1), m.start()) for m in SEC_RE.finditer(t0)]
+    pos = next((i for i, (s, _) in enumerate(secs) if s == 'Where we are'), None)
+    if pos is None: return 'none', {}
+    a = secs[pos][1]; b = t0.index('</section>', a) + len('</section>')
+    if '<section' in t0[a + 8:b]: raise ValueError(f'{slug}: nested section in Where we are')
+    info = WW.slide(slug)
+    t = t0[:a] + info['html'] + t0[b:]
+    m = LESSON_RE.search(t); L = json.loads(m.group(1))
+    for k, v in (('notes', info['note']), ('guideSlides', info['guide_html'])):
+        if isinstance(L.get(k), list) and len(L[k]) == len(secs): L[k][pos] = v
+    t = t[:m.start(1)] + json.dumps(L, ensure_ascii=False) + t[m.end(1):]
+    writes = [(ip, t)]
+    gp = os.path.join(SITE, 'guide3', slug + '.json')
+    if os.path.exists(gp):
+        raw = open(gp, encoding='utf-8').read(); d = json.loads(raw)
+        for i, e in enumerate(d['slides']):
+            if isinstance(e, dict) and e.get('n') == pos + 1: d['slides'][i] = dict(n=pos + 1, **info['g3'])
+        writes.append((gp, g3_dump(raw, d)))
+    ch = [p for p, s in writes if open(p, encoding='utf-8').read() != s]
+    if not dry:
+        for p, s in writes: open(p, 'w', encoding='utf-8').write(s)
+    return ('refreshed' if ch else 'same'), dict(N=pos + 1, last=info['last'], next=info['next'], where=info['where'], cards=info['n_cards'])
+
+
 def lessons():
     out = []
     for name in sorted(os.listdir(SITE)):
@@ -127,6 +157,13 @@ def lessons():
 
 def main(argv):
     dry = '--dry' in argv; argv = [a for a in argv if a != '--dry']
+    if '--refresh' in argv:
+        argv = [a for a in argv if a != '--refresh']
+        from collections import Counter
+        res = {s: refresh(s, dry) for s in (argv or lessons())}
+        print(f'{"(dry run) " if dry else ""}' + str(dict(Counter(st for st, _ in res.values()))))
+        print('  cards:', dict(Counter((v['where'] or 'no sequence', v['cards']) for st, v in res.values() if v)))
+        return 0
     todo = argv or lessons()
     added, stats = {}, {'skip': 0, 'tag': 0}
     for s in todo:

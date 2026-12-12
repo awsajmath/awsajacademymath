@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we multiply by 8 using equal groups of 8.", "ask": "What is 3 × 8?", "look_for": {"right": "24", "mistake": "Says 11: adds 3 + 8, not 3 groups of 8."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 47 + 35?", "look_for": {"right": "1: 20 · 2: 60, 70 · 3: 12 · 4: 82", "mistake": "Writing 712: not exchanging."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is double 6?", "look_for": {"right": "1: 20 · 2: 60, 70 · 3: 12 · 4: 82", "mistake": "Writes 8 for 3: adds 2 to 6, not 6 + 6."}},
-  {"n": 4, "say": "Look at our path: today we multiply by 8.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to multiply by 8.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we multiply by 8.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 4s and use the 4 times-table.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 3 × 4?", "look_for": {"right": "5: 8 · 6: 12 · 7: 10", "mistake": "Writes 7 for 6: adds 3 + 4, not 3 groups of 4."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 5 × 2?", "look_for": {"right": "5: 8 · 6: 12 · 7: 10", "mistake": "Writes 7 for 7: adds 5 + 2, not 5 groups of 2."}},
   {"n": 7, "say": "8 is double 4, so × 8 is double × 4.", "ask": "If 3 × 4 = 12, what is 3 × 8?", "look_for": {"right": "24", "mistake": "Says 12: uses 3 × 4 and forgets to double it."}},

@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we measure mass in kilograms.", "ask": "What unit do we use for heavy things?", "look_for": {"right": "Kilograms. We write kg.", "mistake": "Says grams for a child."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What comes after 40 in 10s?", "look_for": {"right": "1: 8 · 2: 30 g · 3: 50 · 4: 22", "mistake": "Box 4: writes 62: adds the tens instead of taking them away."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 14 − 6?", "look_for": {"right": "1: 8 · 2: 30 g · 3: 50 · 4: 22", "mistake": "Box 2: reads the scale one mark off."}},
-  {"n": 4, "say": "Look at our path: today we measure mass in kilograms.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to measure mass in kilograms.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we measure mass in kilograms.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure mass in grams.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about scales.", "ask": "Where does the pointer point?", "look_for": {"right": "5: 60 g · 6: 15 · 7: 18", "mistake": "7: writes 17 after 16: counts in 1s, not 2s."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 10 + 5?", "look_for": {"right": "5: 60 g · 6: 15 · 7: 18", "mistake": "5: reads the mark next to the pointer."}},
   {"n": 7, "say": "A kilogram is much heavier than a gram.", "ask": "Which is heavier, 1 kg or 1 g?", "look_for": {"right": "1 kg is heavier.", "mistake": "Says they are the same: the 2 weights look the same size."}},

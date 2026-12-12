@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we add and subtract masses in g and kg.", "ask": "What do we do to find the total mass?", "look_for": {"right": "Add the masses.", "mistake": "Takes away to find the total."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is half of 12?", "look_for": {"right": "1: 15 · 2: 5 · 3: 6 · 4: 70", "mistake": "Box 4: writes 7, adding the tens digits only."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 5 · 3: 6 · 4: 70", "mistake": "Box 2: writes 8, taking away 2."}},
-  {"n": 4, "say": "Look at our path: today we add and subtract masses.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to add and subtract masses.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we add and subtract masses.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure mass in kilograms.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about mass.", "ask": "How many grams does the scale show?", "look_for": {"right": "5: 70 g · 6: 24 g · 7: 36", "mistake": "6: picks 12 g because 1 comes first."}},
   {"n": 6, "say": "Let's check each answer together.", "ask": "What is 24 + 12?", "look_for": {"right": "5: 70 g · 6: 24 g · 7: 36", "mistake": "5: writes 80 g, reading the number after the pointer."}},
   {"n": 7, "say": "Add for the total, subtract for how much heavier.", "ask": "How much heavier is 40 g than 20 g?", "look_for": {"right": "20 g. 40 − 20 = 20.", "mistake": "Adds and writes 60 g."}},
