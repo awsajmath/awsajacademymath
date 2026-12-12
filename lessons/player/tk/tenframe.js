@@ -65,22 +65,45 @@
       const role = ex.role || (!ans.length || (has(ex.r) && !(all3 && ask)) ? 'r' : has(ex.b) && !has(ex.a) ? 'b' : null);
       return role ? sum(ex.a, ex.op, ex.b, role) : null;
     }
+    // 1 more and 1 less (round 2, Fable spec 12 Dec): "Write 1 less and 1 more than 15." (both), "1 less than 17 is",
+    // "7 counters. 1 more." The start number must be on the loaded picture.
+    const one = (n, w) => { const lo = n - 1, hi = n + 1;
+      if (!Number.isInteger(n) || n < 1 || n > 20 || (w !== 'less' && hi > 20) || !fits(n)) return null;
+      const want = w === 'both' ? [lo, hi] : [w === 'more' ? hi : lo];
+      return ans.length && !want.every(has) ? null : { kind: 'one', n, w, r: w === 'less' ? lo : hi }; };
+    if ((m = text.match(/\b1 (more|less) and 1 (?:more|less) than (\d+)(?!\d)/i))) return one(+m[2], 'both');
     if ((m = text.match(/(?<!\d)(\d+) (more|less) than (\d+)(?!\d)/i))) { const k = +m[1], n = +m[3], more = /more/i.test(m[2]);
+      if (k === 1) return one(n, more ? 'more' : 'less');
       return k <= 10 ? sum(n, more ? '+' : '-', k, 'r', r => `So ${k} ${more ? 'more' : 'less'} than ${n} is ${r}.`) : null; }
-    if ((m = text.match(/\bdouble (\d+)(?!\d)/i))) { const a = +m[1]; return a <= 10 && has(2 * a) ? sum(a, '+', a, 'r', r => `So double ${a} is ${r}.`) : null; }
+    if ((m = text.match(/(?<![\d.])(\d+) [a-z]+\.\s*1 (more|less)\.(?!\s*than)/i))) return one(+m[1], m[2].toLowerCase());
+    // double (round 2): "Double 6 =", "Show double 2." Not "Circle 2 cards that make a double" (no number)
+    if ((m = text.match(/\bdouble (\d+)(?!\d)/i))) { const a = +m[1];
+      return a >= 1 && a <= 10 && fits(a) && (!ans.length || has(2 * a)) ? { kind: 'double', a, r: 2 * a } : null; }
     if ((m = text.match(/(?<!\d)(\d+) [a-z ]+\.\s*(?:then )?(\d+) (?:were|was) taken away/i))) return sum(+m[1], '-', +m[2], 'r');
     if ((m = text.match(/start at (\d+)\.\s*add (\d+)(?!\d)/i))) return sum(+m[1], '+', +m[2], 'r');
-    // count the counters (loaded in order, from the first box)
-    const n = N(S0);
-    if (P.ex || !n || n > 100 || !/count|how many|write the number/i.test(text) || /more|less|after|before|left|take|part|double|add|subtract|[+−=]|differen|compare|equal|bond|make/i.test(text)) return null;
-    if (!S0.f.slice(0, n).every(Boolean)) return null;
-    if (!(has(n) || (!ans.length && new RegExp(`(^|\\D)${n}\\s*$`).test(text.trim())))) return null;
+    const n = N(S0), inOrder = n > 0 && S0.f.slice(0, n).every(Boolean);
+    // how many more make 5 or 10 (round 2): the built a + ▢ = 10 plan (a five frame for 5). The counters: the words'
+    // "3 counters", else the loaded picture (in order); both must agree.
+    if ((m = text.match(/how many more (?:do (?:we|you) need )?(?:to )?makes? (5|10)\b/i))) {
+      const r = +m[1], mt = text.match(/(?<![\d.])(\d+) [a-z]+\.\s*(?:find |circle |write )?how many more/i), a = mt ? +mt[1] : inOrder ? n : NaN;
+      if (!Number.isInteger(a) || a < 1 || a >= r || (mt && n && a !== n) || (ans.length && !has(r - a))) return null;
+      return sum(a, '+', r - a, 'b');
+    }
+    // count the counters (loaded in order, from the first box), up to 20; "seven =" (a number word) too
+    if (P.ex || !inOrder || n > 20) return null;
+    const wd = text.trim().toLowerCase().match(/^([a-z]+)\s*=?$/), wn = wd ? WORDS.indexOf(wd[1]) : -1;
+    if (wd && wn >= 0) return wn === n && (!ans.length || has(n)) ? { kind: 'count', n } : null;
+    if (!/count|how many|write the number/i.test(text) || /more|less|after|before|left|take|part|double|add|subtract|[+−=]|differen|compare|equal|bond|make|gap|empty|missing|how many [a-z ]*(?:red|yellow|blue|green)|(?:red|yellow|blue|green) (?:ones|counters)\?/i.test(text)) return null;
+    if (S0.five && n > 5) return null;
+    if (ans.length && !has(n)) return null;
     return { kind: 'count', n };
   }
+  const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
   // the picture: boxes for `need` counters (a five frame when the problem loaded one and it fits), every box empty
-  function blank(S, S0, need) {
-    const five = !!S0.five && need <= 5, z = five ? 5 : 10;
-    S.five = five; S.nf = clamp(Math.ceil(Math.max(1, need) / z), 1, 10); S.f = new Array(S.nf * z).fill(0); S.col = {}; S.two = true; S.sel = null;
+  // (five: a five frame whatever was loaded: "how many more make 5"). Numbers on counters (num) and blue rings (ring) cleared.
+  function blank(S, S0, need, five) {
+    five = (five || !!S0.five) && need <= 5; const z = five ? 5 : 10;
+    S.five = five; S.nf = clamp(Math.ceil(Math.max(1, need) / z), 1, 10); S.f = new Array(S.nf * z).fill(0); S.col = {}; S.two = true; S.sel = null; S.num = {}; S.ring = {};
   }
   const put = (S, i, k, c, fv) => { for (let x = 0; x < k; x++) { S.f[i + x] = fv || 1; S.col[i + x] = DC[c]; } };
   const tint = (S, i, k, c) => { for (let x = 0; x < k; x++) if (S.f[i + x]) S.col[i + x] = DC[c]; };
@@ -93,18 +116,24 @@
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start); if (!Array.isArray(S0.f)) return null;
     const Q = problemOf(P, S0); if (!Q) return null;
-    const steps = Q.kind === 'sum' ? (Q.op === '+' ? addSteps(Q, S0) : subSteps(Q, S0)) : Q.kind === 'part' ? partSteps(Q, S0) : countSteps(Q, S0);
+    const steps = Q.kind === 'sum' ? (Q.op === '+' ? addSteps(Q, S0) : subSteps(Q, S0)) : Q.kind === 'part' ? partSteps(Q, S0)
+      : Q.kind === 'double' ? doubleSteps(Q, S0) : Q.kind === 'one' ? oneSteps(Q, S0) : countSteps(Q, S0);
     if (!steps || steps.length < 2 || steps.length > 6) return null;
     // the end (Tim, 11 Dec): why the answer is right, and a Class echo with a rhyme to remember
     const B = TK.EQ.b, endOf = () => {
       if (Q.kind === 'part') return [`The parts make the whole: ${Q.p} + ${Q.o} = ${Q.w}.`, `${Q.p} and ${B(Q.o)} make ${Q.w}.`, ''];
-      if (Q.kind === 'count') return ['The last number we say tells how many.', `There are ${B(Q.n)}.`, ''];
+      if (Q.end) return Q.end;       // count, double, 1 more / 1 less: their steps set the Why and the Class echo
       const { a, b, r } = Q, ans = x => Q.role === 'b' ? (x === b ? B(x) : x) : (x === r ? B(x) : x);
       if (Q.op === '+') return [`Check: ${r} − ${b} = ${a}.`, `${ans(a)} and ${ans(b)} make ${ans(r)}.`, a < 10 && r > 10 ? '' : ''];
       return [`Check: ${r} + ${b} = ${a}.`, `${ans(a)} take away ${ans(b)} is ${ans(r)}.`, a > 10 && r < 10 ? '' : ''];
     }, en = endOf(), last = steps[steps.length - 1];
     steps[steps.length - 1] = Object.assign({}, last, { say: last.say + TK.EQ.end(en[0], en[1], en[2]) });
     const E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
+    const W = x => `<span class="eq-w">${x}</span>`;
+    if (Q.kind === 'count') return { eq: done => `${W('How many?')}${E.a(Q.n, done)}`, steps };
+    if (Q.kind === 'double') return { eq: done => `${W('Double')}${E.g(Q.a)}${eqOp}${E.a(Q.r, done)}`, steps };
+    if (Q.kind === 'one') return { eq: Q.w === 'both' ? done => `${W('1 less')}${E.a(Q.n - 1, done)}${E.g(Q.n)}${E.a(Q.n + 1, done)}${W('1 more')}`
+      : done => `${W(`1 ${Q.w} than`)}${E.g(Q.n)}${W('is')}${E.a(Q.r, done)}`, steps };
     const eq = Q.kind !== 'sum' ? null : Q.role === 'b' ? done => `${E.g(Q.a)}${E.op(Q.op)}${E.a(Q.b, done)}${eqOp}${E.g(Q.r)}` : done => `${E.g(Q.a)}${E.op(Q.op)}${E.g(Q.b)}${eqOp}${E.a(Q.r, done)}`;
     return { eq, steps };
   }
@@ -122,8 +151,9 @@
         return st;
       }
       if (b > 10) return null;
-      st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, one ? (r <= 5 ? 5 : 10) : 20); put(S, 0, a, 'o'); } });
-      st.push({ say: r === 10 ? `Fill the frame. That makes ${SP('y', 10)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'a', 2); } });
+      // a + ▢ = 5: a five frame (round 2, Fable spec 12 Dec: "how many more make 5")
+      st.push({ say: `Put in ${SP('o', a)} counter${a === 1 ? '' : 's'}.`, run: S => { blank(S, S0, one ? (r <= 5 ? 5 : 10) : 20, r === 5); put(S, 0, a, 'o'); } });
+      st.push({ say: r === 10 || r === 5 ? `Fill the frame. That makes ${SP('y', r)}.` : `Put in more counters to make ${SP('y', r)}.`, run: S => { put(S, a, b, 'a', 2); } });
       st.push({ say: `Count the blue ones: ${upto(1, b, true)}.<br>${so}`, run: () => {} });
       return st;
     }
@@ -195,27 +225,66 @@
         : `All ${w} are green. ${SP('g', p)} and ${SP('a', 0)} make ${w}.<br>So the other part is ${SP('a', 0)}.`, run: S => { tint(S, p, o, 'a'); } },
     ];
   }
+  // number the counters from..to (box i gets the number i + 1): "each counter gets its number as it is counted"
+  const nums = (S, from, to) => { S.num = S.num || {}; for (let x = from; x <= to; x++) S.num[x - 1] = x; };
+  /* Count (round 2, Fable spec 12 Dec): the counters as loaded (in order from the first box). Up to 5: count 1, 2, 3.
+     6 to 10: the top row is 5, count on. 11 to 20: a full frame is 10, count on. */
   function countSteps(Q, S0) {
-    const n = Q.n, so = `So there ${n === 1 ? 'is' : 'are'} ${SP('a', n)}.`, z = per(S0);
-    const keep = S => { S.f = S0.f.slice(); S.col = {}; S.five = S0.five; S.nf = S0.nf; S.sel = null; };
-    if (n <= 5) return [
-      { say: `Count the counters: ${upto(1, n, false)}.`, run: S => { keep(S); tint(S, 0, n, 'o'); } },
-      { say: `The last number is ${SP('a', n)}.<br>${so}`, run: () => {} }];
-    if (z === 5) return null;
+    const n = Q.n, B = TK.EQ.b;
+    const keep = S => { S.f = S0.f.slice(); S.col = {}; S.five = S0.five; S.nf = S0.nf; S.sel = null; S.num = {}; S.ring = {}; };
+    if (n <= 5) {
+      Q.end = ['The last number we say tells how many.', `There ${n === 1 ? 'is' : 'are'} ${B(n)}.`];
+      return [
+        { say: 'Touch each counter once.', run: S => { keep(S); tint(S, 0, n, 'o'); } },
+        { say: `Count: ${upto(1, n, false)}.`, run: S => { nums(S, 1, n); } },
+        { say: `There ${n === 1 ? 'is' : 'are'} ${SP('a', n)}.`, run: () => {} }];
+    }
     if (n <= 10) {
       const e = n - 5;
+      Q.end = [`5 and ${e} make ${n}.`, `5 and ${e} make ${B(n)}.`];
       return [
         { say: `The top row is full. That is ${SP('o', 5)}.`, run: S => { keep(S); tint(S, 0, 5, 'o'); } },
-        { say: `The bottom row has ${SP('g', e)}.`, run: S => { tint(S, 5, e, 'g'); } },
-        { say: `${SP('o', 5)} and ${SP('g', e)} make ${SP('a', n)}.<br>${so}`, run: () => {} }];
+        { say: `Count on: ${upto(6, n, false)}.`, run: S => { tint(S, 5, e, 'g'); nums(S, 6, n); } },
+        { say: `There are ${SP('a', n)}.`, run: () => {} }];
     }
-    const t = Math.floor(n / 10), e = n % 10;
-    const st = [t === 1 ? { say: `The first frame is full. That is ${SP('o', 10)}.`, run: S => { keep(S); tint(S, 0, 10, 'o'); } }
-      : { say: `${SP('o', t)} frames are full. Count the tens: ${upto(1, t, false).split(', ').map(x => x * 10).join(', ')}.`, run: S => { keep(S); tint(S, 0, 10 * t, 'o'); } }];
-    if (e) {
-      st.push({ say: `The next frame has ${SP('g', e)}.`, run: S => { tint(S, 10 * t, e, 'g'); } });
-      st.push({ say: `${t === 1 ? '10' : `${t} tens`} and ${SP('g', e)}${t === 1 ? '' : ' ones'} make ${SP('a', n)}.<br>${so}`, run: () => {} });
-    } else st.push({ say: `${t} tens make ${SP('a', n)}.<br>${so}`, run: () => {} });
+    const e = n - 10;
+    Q.end = [`A full frame is 10. 10 and ${e} make ${n}.`, `10 and ${e} make ${B(n)}.`];
+    return [
+      { say: `A full frame is ${SP('o', 10)}.`, run: S => { keep(S); tint(S, 0, 10, 'o'); } },
+      { say: `Count on: ${upto(11, n, false)}.`, run: S => { tint(S, 10, e, 'g'); nums(S, 11, n); } },
+      { say: `10 and ${SP('g', e)} make ${SP('a', n)}.`, run: () => {} }];
+  }
+  /* Double (round 2): one frame each side, two colors; through 10 when it crosses 10 */
+  function doubleSteps(Q, S0) {
+    const { a, r } = Q, B = TK.EQ.b, so = `Double ${a} is ${SP('a', r)}.`;
+    Q.end = ['Double is the number 2 times.', `Double ${a} is ${B(r)}.`];
+    const st = [
+      { say: `Put in ${SP('o', a)}.`, run: S => { blank(S, S0, 20); put(S, 0, a, 'o'); } },
+      { say: `Double means ${SP('o', a)} and ${SP('g', a)} more.`, run: S => { put(S, 10, a, 'g', 2); } }];
+    if (r > 10 && a < 10) {
+      const k = 10 - a, e = a - k;
+      st.push({ say: `Make a ten. Move ${SP('g', k)}.`, run: S => { take(S, 10 + e, k); put(S, a, k, 'g', 2); } });
+      st.push({ say: `10 and ${SP('g', e)} make ${SP('a', r)}. ${so}`, run: () => {} });
+    } else st.push({ say: `${SP('o', a)} and ${SP('g', a)} make ${SP('a', r)}. ${so}`, run: () => {} });
+    return st;
+  }
+  /* 1 more, 1 less (round 2): the new counter has a blue ring; the one taken away is crossed out (as in take-away).
+     Both ("Write 1 less and 1 more than 15"): 1 less first, then back to 15 and 1 more. */
+  function oneSteps(Q, S0) {
+    const { n, w } = Q, B = TK.EQ.b, lo = n - 1, hi = n + 1;
+    const start = S => { blank(S, S0, w === 'less' ? n : hi); put(S, 0, n); S.gone = {}; S.tag = null; S.bond = null; };
+    const more = S => { S.f[n] = 2; S.ring = { [n]: DC.a }; };
+    const st = [{ say: `Here is ${SP('y', n)}.`, run: start }];
+    if (w !== 'more') {
+      st.push({ say: '1 less: take 1 away.', run: S => { gone(S, n - 1, 1, 'g'); } });
+      st.push({ say: `1 less than ${n} is ${SP('a', lo)}.`, run: () => {} });
+    }
+    if (w === 'both') st.push({ say: `Back to ${n}. 1 more: put in 1 counter.`, run: S => { S.gone = {}; S.f[n - 1] = 1; more(S); } });
+    else if (w === 'more') st.push({ say: '1 more: put in 1 counter.', run: more });
+    if (w !== 'less') st.push({ say: `1 more than ${n} is ${SP('a', hi)}.`, run: () => {} });
+    Q.end = w === 'both' ? ['1 less is the number before. 1 more is the number after.', `${B(lo)}, ${n}, ${B(hi)}.`]
+      : w === 'more' ? [`1 more is the next number: ${n}, ${hi}.`, `1 more than ${n} is ${B(hi)}.`]
+      : [`1 less is the number before: ${lo}, ${n}.`, `1 less than ${n} is ${B(lo)}.`];
     return st;
   }
 
@@ -276,7 +345,10 @@
     // then the empty boxes (how many more make 10)
     steps(ctx) {
       const s = ctx.s, n = N(s); if (!n) return [];
-      const z = per(s), pl = (k, w) => `${k} ${w}${k === 1 ? '' : 's'}`, rows = [];
+      // a loaded problem with no Show me plan: no counting steps of our own (round 2, Fable spec 12 Dec: never a demo that
+      // is not the problem's; the frame then shows the guide's line)
+      if (ctx.loaded && !ctx.dplan) return [];
+      const z = per(s), pl = (k, w) => `${k} ${w}${k === 1 ? '' : /x$/.test(w) ? 'es' : 's'}`, rows = [];
       for (let r = 0; r * 5 < s.f.length; r++) { const ids = []; for (let i = r * 5; i < r * 5 + 5 && i < s.f.length; i++) if (s.f[i]) ids.push(i); if (ids.length) rows.push({ ids, name: `Row ${r + 1}` }); }
       let parts = rows;
       if (rows.length > 8) { parts = []; for (let fi = 0; fi < s.nf; fi++) { const ids = []; for (let i = fi * z; i < fi * z + z; i++) if (s.f[i]) ids.push(i); if (ids.length) parts.push({ ids, name: `Frame ${fi + 1}` }); } }
@@ -338,6 +410,11 @@
         g += `<g class="tf-ctr${sel.has(i) ? ' sel' : ''}" data-ctr="${i}"><rect class="hit" x="${bx + 4}" y="${by + 4}" width="${B - 8}" height="${B - 8}" rx="12"/>` +
           `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine" cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
+      // Show me: a blue ring round a counter just put in (1 more), and the number each counter gets as it is counted
+      if (s.ring) Object.keys(s.ring).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
+        g += `<circle class="tf-ring" cx="${bx + B / 2}" cy="${by + B / 2}" r="${B * 0.45}" fill="none" stroke="${s.ring[k]}" stroke-width="7"/>`; });
+      if (s.num) Object.keys(s.num).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
+        g += `<text class="tf-num" x="${bx + B / 2}" y="${by + B / 2 + 2}" text-anchor="middle" dominant-baseline="middle" font-size="${s.num[k] > 9 ? 34 : 40}" font-weight="800" fill="#fff" stroke="rgba(0,0,0,.35)" stroke-width="3" paint-order="stroke" style="pointer-events:none">${s.num[k]}</text>`; });
       if (s.gone) Object.keys(s.gone).forEach(k => { const i = +k; if (s.f[i] || i >= s.f.length) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.36, q = r * 0.62, c = s.gone[k];
         g += `<g class="tf-gone" data-gone="${i}" style="stroke:${c}"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke-width="4" stroke-dasharray="7 6"/>` +
           `<path d="M${cx - q} ${cy - q}L${cx + q} ${cy + q}M${cx + q} ${cy - q}L${cx - q} ${cy + q}" stroke-width="6" stroke-linecap="round"/></g>`; });

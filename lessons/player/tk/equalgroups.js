@@ -12,6 +12,7 @@
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, clamp, num, icon, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size, svgPt, T } = TK.util;
+  const fmt = n => TK.util.fmt ? TK.util.fmt(n) : String(n);
   if (!document.getElementById('tk-css-equalgroups')) {
     const st = document.createElement('style'); st.id = 'tk-css-equalgroups';
     st.textContent = `.wyt[data-tool="equalgroups"] .wy-pic { min-width: 100%; }
@@ -26,6 +27,9 @@
 .wyt .eg-it.sel .eg-c { stroke: var(--accent); stroke-width: 5; }
 .wyt .eg-n { fill: var(--muted); font-weight: 700; pointer-events: none; }
 .wyt .eg-n.eg-na { fill: #1857b8; font-weight: 900; }
+.wyt .eg-n.eg-nr { fill: var(--ink); font-weight: 800; }
+.wyt .eg-plate.eg-out { stroke: #1857b8; stroke-width: 10; }
+.wyt .eg-big { fill: var(--ink); font-weight: 800; pointer-events: none; }
 /* every label at least 16 px at normal size, growing with A+ (tool audit: small text) */
 .wyt[data-tool="equalgroups"] .wy-tb, html.aplus .wyt[data-tool="equalgroups"].narrow .wy-f, .wyt[data-tool="equalgroups"] .wy-f { font-size: calc(16px * var(--z, 1)); }`;
     document.head.appendChild(st);
@@ -38,6 +42,53 @@
   const counts = s => Array.from({ length: s.G }, (_, k) => inG(s, k).length);
   const eachOf = s => { const c = counts(s); return c.length && c.every(x => x === c[0]) ? c[0] : null; };
   const done = s => s.mode === 'group' ? pileOf(s).length < Math.max(1, s.E) : pileOf(s).length < Math.max(1, s.G);
+  // the tool draws counters up to 20 plates, 40 on a plate, 40 left over; past that the set-up is "big": the plates carry
+  // their number (no counters), and Load never cuts the problem's numbers (round 2 spec: 43 × 3 was loaded as 3 groups of 40)
+  const MAXG = 20, MAXE = 40, MAXR = 40;
+  // the Show me plans for groups of (multiply, count in 2s / 5s / 10s, missing factor) work up to 12 plates and 12 on a plate
+  const LIM = 12;
+  const young = () => /^(PK|K|G?1)$/.test(String((TK.util.grade && TK.util.grade()) || '').replace(/^GRADE\s*/, ''));
+  const near = (a, b) => Math.abs(a - b) < 1e-9;
+  const intOf = x => parseInt(String(x).replace(/,/g, ''), 10);
+  const FW = { half: 2, halves: 2, third: 3, thirds: 3, quarter: 4, quarters: 4, fourth: 4, fourths: 4 };
+  const NW = { a: 1, one: 1, two: 2, three: 3, four: 4, five: 5 };
+  // "half of 14", "a quarter of 20", "three quarters of 8", "1/4 of 20", "3/4 of 8": { n, d, N, nm } (nm: the problem's words)
+  function fracOf(text) {
+    const t = String(text || '');
+    let m = t.match(/(?<![\d.])(\d+)\s*\/\s*(\d+)\s+of\s+(?:the\s+)?(\d[\d,]*)(?![\d\/]|[.,]\d)/i);
+    if (m) return { n: +m[1], d: +m[2], N: intOf(m[3]), nm: `${m[1]}/${m[2]}` };
+    m = t.match(/\b(?:(a|one|two|three|four|five)\s+)?(half|halves|thirds?|quarters?|fourths?)\s+of\s+(?:the\s+)?(\d[\d,]*)(?![\d\/]|[.,]\d)/i);
+    if (!m) return null;
+    const w = m[2].toLowerCase(), n = m[1] ? NW[m[1].toLowerCase()] : 1;
+    return { n, d: FW[w], N: intOf(m[3]), nm: (m[1] ? m[1].toLowerCase() + ' ' : w === 'half' ? '' : 'a ') + w };
+  }
+  const cap = x => x.charAt(0).toUpperCase() + x.slice(1);
+  const SKW = { 1: 'ones', 2: 'twos', 3: 'threes', 4: 'fours', 5: 'fives', 6: 'sixes', 7: 'sevens', 8: 'eights', 9: 'nines', 10: 'tens', 11: 'elevens', 12: 'twelves' };
+  // the problem asks for a ×: "3 × 4 =" (either order) or "4 groups of 3" / "3 rows of 4"; returns [first, second] as written
+  function mulOf(P, G, E) {
+    const ex = P.ex;
+    if (ex && ex.op === '*' && ex.miss == null && Number.isInteger(ex.a) && Number.isInteger(ex.b)) {
+      if (ex.r != null && !near(ex.r, G * E)) return null;
+      if (ex.a === G && ex.b === E) return { a: ex.a, b: ex.b, x: true };
+      if (ex.a === E && ex.b === G) return { a: ex.a, b: ex.b, x: true };
+      return null;
+    }
+    if (ex) return null;
+    const m = String(P.text || '').match(/(?<![\d.,])(\d+)\s+(?:equal\s+)?(?:groups?|rows?|lots?|sets?)\s+of\s+(\d+)(?![\d.,]\d)/i);
+    return m && +m[1] === G && +m[2] === E ? { a: G, b: E, x: false } : null;
+  }
+  // "Count in 5s", "Count the fingers in 5s": the step size, when it is the plates' size
+  function skipOf(P, E) {
+    const t = String(P.text || ''); if (!/\bcount/i.test(t)) return false;
+    return [...t.matchAll(/\bin\s+(\d+)s\b/gi)].some(m => +m[1] === E);
+  }
+  // "4 × ? = 24" or "? × 4 = 24": the known factor, the product, and where the box is
+  function mfOf(P) {
+    const ex = P.ex, xa = P.exA;
+    if (ex && ex.op === '*' && ex.miss === 'b' && Number.isInteger(ex.a) && Number.isInteger(ex.r)) return { k: ex.a, r: ex.r, pos: 'b' };
+    if (xa && xa.op === '*' && Number.isInteger(xa.b) && Number.isInteger(xa.r)) return { k: xa.b, r: xa.r, pos: 'a' };
+    return null;
+  }
   let LBL = 22;               // the pile label's size (drawing units): it grows in a small room and with A+
   let HT = 0;                 // the drawing's height that matches its room's shape (W wide), 0 until the room is known
   // the plates (and their counters) as big as the room's shape allows (Tim, 4 Dec: the picture fills the tool area): the
@@ -47,25 +98,28 @@
     // Share and group (tool audit redesign 4, Tim 11 Dec): the counters to share stand in a column at the right ("Left over"
     // once sharing stops), the plates fill the rest; a finished picture with nothing left over has no column
     const side = s.mode !== 'show' || np > 0;
+    // Show me's groups-of plans and a big set-up have no counters to share: no "Left over" strip
+    const noPile = !side && (s.dmNoPile || s.big);
     const pr = side ? clamp(Math.ceil(Math.sqrt(np / 1.6)), 4, 8) : PER_ROW, prow = Math.max(1, Math.ceil(np / pr));
-    const pileH = side ? 30 + LBL + prow * ISP : np ? 42 + LBL + Math.ceil(np / PER_ROW) * ISP : 24 + LBL;
+    const pileH = side ? 30 + LBL + prow * ISP : noPile ? 0 : np ? 42 + LBL + Math.ceil(np / PER_ROW) * ISP : 24 + LBL;
     const pile = side ? { x: W - (pr * ISP + 40) - 10, y: 8, w: pr * ISP + 40, h: pileH } : { x: PILE.x, y: PILE.y, w: PILE.w, h: pileH };
     const AW = side ? pile.x - 24 : W;
     const mx = Math.max(s.E, ...counts(s), 1), cols = Math.ceil(Math.sqrt(mx)), rows = Math.ceil(mx / cols), n = Math.max(cols, rows);
-    const y0 = side ? 14 : PILE.y + pileH + 30, G = Math.max(1, s.G);
+    const y0 = side || noPile ? 14 : PILE.y + pileH + 30, G = Math.max(1, s.G);
+    const GAP = s.dmNoPile ? 64 : 34;     // Show me's running numbers (2, 4, 6) sit under the plates: more room between rows
     const one = per => {
       const slot = AW / Math.max(per, 3), nR = Math.ceil(G / per);
       const isp0 = Math.min(ISP, (slot * 0.8) / (cols + 0.6)), R0 = clamp(n * isp0 * 0.62 + 26, 70, slot / 2 - 12);
-      const hFit = HT ? ((HT - y0 - 6) / nR - 34) / 2 : 0, R = Math.max(R0, Math.min(slot / 2 - 12, hFit, 260));
+      const hFit = HT ? ((HT - y0 - 6) / nR - GAP) / 2 : 0, R = Math.max(R0, Math.min(slot / 2 - 12, hFit, 260));
       const isp = Math.max(isp0, Math.min(slot * 0.9 / (cols + 0.2), (R - 14) / ((n - 1) * 0.707 + 0.55)));
       return { per, slot, nR, R, isp };
     };
     const base = s.G <= 6 ? G : Math.min(6, Math.ceil(G / Math.ceil(G / 6)));
     let best = one(base);
     if (HT) for (let nR = 1; nR <= Math.min(4, G); nR++) { const c = one(Math.ceil(G / nR)); if (c.per <= 10 && c.R > best.R * 1.03) best = c; }
-    const { per, slot, nR, R, isp } = best, rowH = 2 * R + 34;
+    const { per, slot, nR, R, isp } = best, rowH = 2 * R + GAP;
     const plate = k => { const row = Math.floor(k / per), n = Math.min(per, s.G - row * per), col = k % per; return [AW / 2 + (col - (n - 1) / 2) * slot, y0 + R + row * rowH]; };
-    return { pileH, per, R, isp, plate, H: Math.max(y0 + nR * rowH + 6, pile.y + pile.h + 8), cols, side, pile, pr };
+    return { pileH, per, R, isp, plate, H: Math.max(y0 + nR * rowH + 6, pile.y + pile.h + 8), cols, side, pile, pr, noPile };
   }
   function posOf(s, L) {      // every counter's place in drawing units
     const out = {}, p = pileOf(s), Q = L.pile, k0 = L.side ? L.pr : PER_ROW;
@@ -94,9 +148,17 @@
       let i = tq ? 1 : 0;
       const gA = gq ? pick(i++, G) : null, eA = eq ? pick(i++, E) : null;
       if (!fin(G)) G = num(gA, 3); if (!fin(E)) E = num(eA, 4);
-      G = clamp(Math.round(G) || 3, 1, 20); E = clamp(Math.round(E) || 0, 0, 40);
+      G = Math.max(1, Math.round(G) || 3); E = Math.max(0, Math.round(E) || 0);
       if (!fin(rem)) rem = fin(tn) ? Math.max(0, tn - G * E) : 0;
-      rem = clamp(Math.round(rem), 0, 40);
+      rem = Math.max(0, Math.round(rem));
+      // too many to draw as counters: keep the problem's own numbers (never cut 43 to 40), the plates carry the number
+      if (G > MAXG || E > MAXE || rem > MAXR) {
+        const TB = G * E + rem, b = { big: true, item: st.item ? String(st.item) : '', mode: 'show', G, E, bigR: rem, bigT: TB, items: [], nx: 0,
+          hasR: rem > 0 || st.remainder != null, rev: {}, unk: { g: gq, e: eq, t: tq, r: true } };
+        b.ans = { g: gA != null ? gA : String(G), e: eA != null ? eA : String(E), t: tq ? pick(0, TB) : String(st.total != null ? st.total : TB), r: String(rem) };
+        if (!gq) b.rev.g = true; if (!eq) b.rev.e = true; if (!tq) b.rev.t = true;
+        return b;
+      }
       const T0 = G * E + rem, s = { item: st.item ? String(st.item) : '', mode: gq ? 'group' : eq ? 'share' : 'show', hasR: rem > 0 || st.remainder != null, rev: {}, unk: { g: gq, e: eq, t: tq, r: true } };
       s.ans = { g: gA != null ? gA : String(G), e: eA != null ? eA : String(E), t: tq ? pick(0, T0) : String(st.total != null ? st.total : T0), r: String(rem) };
       if (s.mode === 'group') build(s, 0, E, false, T0); else if (s.mode === 'share') build(s, G, E, false, T0); else build(s, G, E, true, rem);
@@ -108,6 +170,8 @@
     fix(ctx) { const s = ctx.s; s.items = s.items || []; s.nx = s.nx || s.items.reduce((a, it) => Math.max(a, it.id + 1), 0); },
     read(ctx) {
       const s = ctx.s, d = done(s), e = eachOf(s), w = s.item ? ` (${s.item})` : '';
+      if (s.big) return [{ k: 'g', label: 'Groups', val: fmt(s.G) }, { k: 'e', label: 'In each' + w, val: fmt(s.E) }, { k: 't', label: 'Total', val: fmt(s.bigT), big: true }]
+        .concat(s.hasR ? [{ k: 'r', label: 'Left over', val: fmt(s.bigR) }] : []);
       const v = (k, m) => !d && (s.unk || {})[k] ? s.ans[k] : m;   // a "?" of the problem shows its answer until the picture is finished
       const out = [{ k: 'g', label: 'Groups', val: v('g', String(s.G)) }, { k: 'e', label: 'In each' + w, val: v('e', e == null ? 'not equal' : String(e)) },
         { k: 't', label: 'Total', val: String(s.items.length), big: true }];
@@ -116,6 +180,7 @@
     },
     controls(ctx) {
       const s = ctx.s, p = pileOf(s), e = eachOf(s);
+      if (s.big) return [];      // the numbers are the problem's: no − / + that would change them
       return [
         { t: 'step', k: 'g', label: 'Groups', val: s.G, html: ctx.shown('g') ? String(s.G) : '?', min: 1, max: 20, inc: () => this.step(ctx, 'g', 1), dec: () => this.step(ctx, 'g', -1) },
         { t: 'step', k: 'e', label: 'In each', val: e == null ? 0 : e, html: e == null ? '…' : ctx.shown('e') ? String(e) : '?', min: 0, max: 40, inc: () => this.step(ctx, 'e', 1), dec: () => this.step(ctx, 'e', -1) },
@@ -126,7 +191,7 @@
     },
     // what the model shows (tools_touch_test): the plates and the counters (how many), the readings on show
     // (the counters are there to count: their number is written only once the total is shown)
-    shows(ctx) { const s = ctx.s, out = [String(s.G)], e = eachOf(s); if (s.mode === 'group') out.push(String(s.E)); if (e != null && done(s)) out.push(String(e)); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
+    shows(ctx) { const s = ctx.s; if (s.big) return def.read(ctx).filter(it => ctx.shown(it.k)).map(it => it.val); const out = [String(s.G)], e = eachOf(s); if (s.mode === 'group') out.push(String(s.E)); if (e != null && done(s)) out.push(String(e)); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
     // a total that is the problem's answer (not one it gives) becomes a "?"
     hideAnswer(cfg, A) { if (cfg.total != null && !isQ(cfg.total) && A.hit(num(cfg.total, NaN)) && cfg.groups != null && cfg.each != null && !isQ(cfg.groups) && !isQ(cfg.each)) cfg.total = '?'; return cfg; },
     // a ÷ problem whose set-up misses its numbers (26 ÷ 4 loaded as 6 groups of 4): share a between b plates (TOOLS_HANDOFF job 2)
@@ -136,40 +201,143 @@
       if (t === ex.a && ((eq && num(c.groups, NaN) === ex.b) || (gq && num(c.each, NaN) === ex.b))) return null;
       return gq && num(c.each, NaN) === ex.b ? { total: ex.a, each: ex.b, groups: '?', item: c.item } : { total: ex.a, groups: ex.b, each: '?', item: c.item };
     },
+    /* round 2 (spec 12 Dec, section 4): the problem's own words decide what Load sets up.
+       "Half of 14", "1/4 of 20", "3/4 of 8": share the amount between the fraction's plates (the answer is not on the plates yet).
+       "4 × ? = 24" / "? × 4 = 24": share 24 between 4 plates. "Share the dates" with groups and each given: share them.
+       A × problem or a count in 2s / 5s / 10s whose total is the answer: the total becomes a "?". */
+    fromProb(c, P) {
+      if (!P) return null;
+      const t = String(P.text || ''), G = num(c.groups, NaN), E = num(c.each, NaN), T0 = num(c.total, NaN), it = c.item;
+      const rel = (a, b) => G === a || T0 === b || (fin(G) && fin(E) && G * E === b);
+      const f = fracOf(t);
+      if (f) {
+        if (f.d >= 2 && f.d <= MAXG && f.n >= 1 && f.n < f.d && f.N >= 1 && f.N % f.d === 0 && f.N / f.d <= MAXE && rel(f.d, f.N)) {
+          if (isQ(c.each) && G === f.d && T0 === f.N) return null;
+          return { groups: f.d, each: '?', total: f.N, answer: f.N / f.d, item: it };
+        }
+        return null;
+      }
+      const mf = mfOf(P);
+      if (mf) {
+        if (mf.k >= 1 && mf.k <= MAXG && mf.r >= 1 && mf.r % mf.k === 0 && mf.r / mf.k <= MAXE && (rel(mf.k, mf.r) || (G === mf.r / mf.k && E === mf.k))) {
+          if (isQ(c.each) && G === mf.k && T0 === mf.r) return null;
+          return { groups: mf.k, each: '?', total: mf.r, answer: mf.r / mf.k, item: it };
+        }
+        return null;
+      }
+      const show = fin(G) && fin(E) && !isQ(c.groups) && !isQ(c.each) && !(num(c.remainder, 0) > 0) && (!fin(T0) || T0 === G * E);
+      if (!show || G < 1 || E < 1 || G > MAXG || E > MAXE) return null;
+      // "What if there are 3 plates? Share the dates.": a share, when the plates' number is in the words
+      if (/\bshar(e|es|ed|ing)\b/i.test(t) && !(P.ex && P.ex.op) && !/groups?\s+of\s+\d/i.test(t) && (t.match(/\d+/g) || []).some(x => +x === G)) {
+        const ans = P.ans || []; if (ans.length && !ans.some(x => near(x, E))) return null;
+        return { groups: G, each: '?', total: G * E, answer: E, item: it };
+      }
+      if (fin(T0) && T0 === G * E && (mulOf(P, G, E) || skipOf(P, E))) return Object.assign({}, c, { total: '?', answer: G * E });
+      return null;
+    },
     /* Show me (tool audit redesign 4, Tim 11 Dec): share one at a time ("put 1 on each plate"), or make groups of the size,
        until you cannot; what stays is left over; the last step lands on the answer (6 r 2), blue under the plates. */
     demo(ctx, P) {
       if (!ctx.start) return null;
-      const S0 = JSON.parse(ctx.start); if (S0.mode !== 'share' && S0.mode !== 'group') return null;
+      const S0 = JSON.parse(ctx.start); if (S0.big) return null;     // too many to draw: no plan (never cut numbers)
+      P = P || {};
+      if (S0.mode === 'show') return def.demoGroups(S0, P);
+      if (S0.mode !== 'share' && S0.mode !== 'group') return null;
       const N0 = S0.items.length, w = S0.item ? ' ' + S0.item : '';
       const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
       const share = S0.mode === 'share', D = share ? S0.G : S0.E; if (!(D >= 1) || !N0) return null;
       const Q = Math.floor(N0 / D), R = N0 - Q * D, A = R ? `${Q} r ${R}` : String(Q);
       if (!Q || Q > 40 || (!share && Q > 20)) return null;
-      const ans = (P && P.ans) || []; if (ans.length && !ans.some(x => Math.abs(x - Q) < 1e-9)) return null;
-      const reset = X => { X.items.forEach(it => { it.g = -1; }); if (!share) X.G = 0; X.rev = {}; X.dmA = false; X.dmHide = true; };
+      const ans = P.ans || [];
+      const reset = X => { X.items.forEach(it => { it.g = -1; }); if (!share) X.G = 0; X.rev = {}; X.dmA = false; X.dmHide = true; X.dmOut = 0; };
       const one = X => share ? def.shareRound(X) : def.makeGroup(X, null);
       const all = X => { let n = 0; while (!done(X) && n++ < 999) one(X); };
+      // fraction of an amount (round 2): the share with fraction words; the problem's fraction must be these plates
+      const f = share ? fracOf(P.text) : null;
+      if (f) return def.demoFrac(S0, P, f, { reset, all, one });
+      // missing factor (round 2): "4 × ? = 24" is 24 shared between 4 plates; the last line is the × fact
+      const mf = mfOf(P);
+      if (mf && !(share && !R && mf.k === D && mf.r === N0 && D <= LIM && Q <= LIM)) return null;
+      if (ans.length && !ans.some(x => Math.abs(x - Q) < 1e-9)) return null;
       const steps = [{ say: share ? `${SP('y', N0)} to share. ${SP('y', D)} plates.` : `${SP('y', N0)}${w}. Make groups of ${SP('y', D)}.`, run: reset }];
       steps.push({ say: share ? `Share. Put ${SP('o', 1)} on each plate.<br>Keep going until you cannot share.` : `Make a group of ${SP('o', D)}.<br>Keep going until you cannot.`, run: X => { reset(X); one(X); } });
       if (Q > 1) steps.push({ say: share ? `Keep sharing: ${SP('o', 1)} more on each plate.` : `Keep making groups of ${SP('o', D)}.`, run: X => { reset(X); all(X); } });
       if (R) steps.push({ say: share ? `${SP('g', R)} left. ${R} is less than ${D}.<br>We cannot share again.` : `${SP('g', R)} left. ${R} is less than ${D}.<br>Not enough for a group.`, run: X => { reset(X); all(X); } });
       const tail = R ? `<br>${SP('a', R)} left over.` : '', B = TK.EQ.b;
+      const fin2 = X => { reset(X); all(X); X.dmHide = !share; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); };
+      if (mf) {
+        const fact = mf.pos === 'b' ? `${D} × ${SP('a', Q)} = ${N0}` : `${SP('a', Q)} × ${D} = ${N0}`, factB = mf.pos === 'b' ? `${D} × ${B(Q)} = ${N0}` : `${B(Q)} × ${D} = ${N0}`;
+        steps.push({ say: `${SP('a', Q)} on each plate.<br>${fact}.${E.end(`${D} groups of ${Q} make ${N0}.`, `${factB}.`)}`, run: fin2 });
+        return { eq: d2 => mf.pos === 'b' ? `${E.g(D)}${E.op('*')}${E.a(Q, d2)}${eqOp}${E.g(N0)}` : `${E.a(Q, d2)}${E.op('*')}${E.g(D)}${eqOp}${E.g(N0)}`, steps };
+      }
       // Pre-K to grade 1 have not met ÷ yet: the sum is in words ("8 shared by 2")
-      const young = /^(PK|K|G?1)$/.test(String(TK.util.grade() || '').replace(/^GRADE\s*/, '')), dv = young ? (share ? ' shared by ' : ' in groups of ') : ' ÷ ';
+      const yg = young(), dv = yg ? (share ? ' shared by ' : ' in groups of ') : ' ÷ ';
       const youngWhy = `Check: ${Q > 0 && (share ? D : Q) <= 6 ? Array(share ? D : Q).fill(share ? Q : D).join(' + ') : `${share ? D : Q} groups of ${share ? Q : D}`} = ${D * Q}${R ? `, and ${R} more make ${N0}` : ''}.`;
-      const end = TK.EQ.end(young ? youngWhy : share ? `Check: ${D} × ${Q} = ${D * Q}${R ? `, and ${D * Q} + ${R} = ${N0}` : ''}.` : `Check: ${Q} × ${D} = ${Q * D}${R ? `, and ${Q * D} + ${R} = ${N0}` : ''}.`,
+      const end = TK.EQ.end(yg ? youngWhy : share ? `Check: ${D} × ${Q} = ${D * Q}${R ? `, and ${D * Q} + ${R} = ${N0}` : ''}.` : `Check: ${Q} × ${D} = ${Q * D}${R ? `, and ${Q * D} + ${R} = ${N0}` : ''}.`,
         share ? `${N0} shared by ${D} is ${B(Q)} each${R ? `, ${B(R)} left` : ''}.` : `${B(Q)} groups of ${D} in ${N0}${R ? `, ${B(R)} left` : ''}.`,
         share ? '' : '');
-      steps.push({ say: share ? `${SP('a', Q)} on each plate.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}` : `${SP('a', Q)} groups of ${D}.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}`,
-        run: X => { reset(X); all(X); X.dmHide = !share; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
+      steps.push({ say: share ? `${SP('a', Q)} on each plate.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}` : `${SP('a', Q)} groups of ${D}.${tail}<br>${N0}${dv}${D} = ${SP('a', A)}.${end}`, run: fin2 });
       if (steps.length < 2 || steps.length > 6) return null;
-      const yg = /^(PK|K|G?1)$/.test(String(TK.util.grade() || '').replace(/^GRADE\s*/, ''));
       return { eq: done2 => `${E.g(N0)}${yg ? `<span class="eq-w">${share ? 'shared by' : 'in groups of'}</span>` : E.op('/')}${E.g(D)}${eqOp}${E.a(A, done2)}`, steps };
+    },
+    /* Fraction of an amount (round 2 spec): "Half means 2 equal groups." / "Share 14. Put 1 on each plate. Keep going." /
+       "7 on each plate. Half of 14 is 7."; a non-unit fraction (3/4 of 8) has one more step: its 3 plates outlined blue. */
+    demoFrac(S0, P, f, h) {
+      const N = S0.items.length, d = S0.G, SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, B = E.b;
+      if (f.d !== d || f.N !== N || N % d || f.n < 1 || f.n >= d) return null;
+      const q = N / d, A = f.n * q, ans = P.ans || [];
+      if (q > MAXE || (ans.length && !ans.some(x => near(x, A)))) return null;
+      const nm = f.nm, Nm = cap(nm), unit = f.n === 1, frac = `${f.n}/${d}`;
+      const rep = (k, x, s) => k <= 6 ? `${Array(k).fill(x).join(' + ')} = ${s}` : `${k} × ${x} = ${s}`;
+      const steps = [
+        { say: unit ? `${Nm} means ${SP('o', d)} equal groups.` : `For ${nm}, make ${SP('o', d)} equal groups.`, run: h.reset },
+        { say: `Share ${SP('y', fmt(N))}. Put ${SP('o', 1)} on each plate.<br>Keep going.`, run: X => { h.reset(X); h.all(X); } },
+      ];
+      if (unit) steps.push({ say: `${SP('a', q)} on each plate.<br>${Nm} of ${fmt(N)} is ${SP('a', q)}.${E.end(`${rep(d, q, fmt(N))}.`, `${Nm} of ${fmt(N)} is ${B(q)}.`)}`,
+        run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
+      else {
+        steps.push({ say: `${SP('o', q)} on each plate.<br>1/${d} of ${fmt(N)} is ${SP('o', q)}.`, run: X => { h.reset(X); h.all(X); X.dmHide = false; } });
+        steps.push({ say: `${SP('y', f.n)} plates: ${rep(f.n, q, SP('a', A))}.<br>${Nm} of ${fmt(N)} is ${SP('a', A)}.${E.end(`1/${d} of ${fmt(N)} is ${q}, so ${nm} is ${f.n} × ${q} = ${A}.`, `${Nm} of ${fmt(N)} is ${B(A)}.`)}`,
+          run: X => { h.reset(X); h.all(X); X.dmHide = false; X.dmOut = f.n; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); } });
+      }
+      return { eq: dn => `${E.g(frac)}<span class="eq-w">of</span>${E.g(fmt(N))}<span class="eq-op">=</span>${E.a(A, dn)}`, steps };
+    },
+    /* Groups of (round 2 spec): multiply ("Make 3 groups." / "Put 2 on each plate." / "Count in 2s: 2, 4, 6." /
+       "3 groups of 2 is 6. 3 × 2 = 6.") and count in 2s, 5s, 10s ("5 in each group." / "Count in 5s: 5, 10, 15." /
+       "3 fives are 15."). Only when the words ask for it, up to 12 plates and 12 on a plate, nothing left over. */
+    demoGroups(S0, P) {
+      const G = S0.G, Ec = eachOf(S0); if (Ec == null || pileOf(S0).length || !S0.items.length) return null;
+      if (G < 1 || G > LIM || Ec < 1 || Ec > LIM) return null;
+      const A = G * Ec, ans = P.ans || []; if (ans.length && !ans.some(x => near(x, A))) return null;
+      const sk = G >= 2 && skipOf(P, Ec), mu = sk ? null : mulOf(P, G, Ec); if (!sk && !mu) return null;
+      const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, B = E.b, yg = young();
+      const words = !(mu && mu.x) && yg;          // Pre-K to grade 1: "3 groups of 2 = ▢" (unless the problem writes ×)
+      const a = mu ? mu.a : G, b = mu ? mu.b : Ec;
+      const why = G <= 6 ? `${Array(G).fill(Ec).join(' + ')} = ${A}.` : `${G} groups of ${Ec} is ${Ec} added ${G} times: ${A}.`;
+      const tot = []; for (let k = 1; k <= G; k++) tot.push(k * Ec);
+      const count = `Count in ${Ec}s: ${tot.slice(0, -1).concat([SP('a', A)]).join(', ')}.`;
+      const start = X => { X.dmNoPile = true; X.dmHide = true; X.dmRun = false; X.dmA = false; X.rev = {}; };
+      const counting = X => { X.dmRun = true; X.dmA = true; };
+      const fin2 = X => { X.dmRun = true; X.dmA = true; Object.assign(X.rev, { g: true, e: true, t: true, r: true }); };
+      let steps;
+      if (sk) {
+        const nmw = SKW[Ec];
+        steps = [{ say: `${SP('y', Ec)} in each group.`, run: start }, { say: count, run: counting },
+          { say: `${G} ${nmw} are ${SP('a', A)}.${E.end(why, `${G} ${nmw} are ${B(A)}.`)}`, run: fin2 }];
+      } else {
+        const xs = (!yg || mu.x) ? `<br>${a} × ${b} = ${SP('a', A)}.` : '';
+        steps = [{ say: `Make ${SP('y', G)} group${G === 1 ? '' : 's'}.`, run: X => { start(X); X.items = []; X.nx = 0; } },
+          { say: `Put ${SP('y', Ec)} on each plate.`, run: X => { build(X, G, Ec, true, 0); } },
+          { say: count, run: counting },
+          { say: `${G} group${G === 1 ? '' : 's'} of ${Ec} is ${SP('a', A)}.${xs}${E.end(why, `${G} group${G === 1 ? '' : 's'} of ${Ec} is ${B(A)}.`)}`, run: fin2 }];
+      }
+      const eqW = `${E.g(G)}<span class="eq-w">group${G === 1 ? '' : 's'} of</span>${E.g(Ec)}`;
+      return { eq: dn => `${words ? eqW : `${E.g(a)}${E.op('*')}${E.g(b)}`}<span class="eq-op">=</span>${E.a(A, dn)}`, steps };
     },
     // Show steps: one group (or one sharing round) at a time, lit, with the running total; grouped when there are many;
     // the last step gives the answer
     steps(ctx) {
+      if (ctx.s.big) return [];
       const s = ctx.s, out = [], w = s.item ? ' ' + s.item : '', isIn = ks => ctx2 => ctx2.s.items.filter(it => ks.includes(it.g)).map(it => `[data-i="${it.id}"]`).concat(ks.map(k => `[data-g="${k}"]`));
       const left = s.hasR ? +s.ans.r || 0 : 0;
       if (s.mode === 'show') {
@@ -206,11 +374,12 @@
     note(ctx) {
       if (ctx.mode === 'show' && ctx.dplan) return '';      // Show me: the step card says it
       const s = ctx.s, e = eachOf(s), q = k => ctx.shown(k) ? null : '?', w = s.item ? ' ' + s.item : '', left = pileOf(s).length;
+      if (s.big) return esc(`${q('g') || fmt(s.G)} group${s.G === 1 ? '' : 's'} of ${q('e') || fmt(s.E)}${w} = ${q('t') || fmt(s.bigT)}` + (s.hasR ? ` (${q('r') || fmt(s.bigR)} left over)` : ''));
       const sent = `${q('g') || s.G} group${s.G === 1 ? '' : 's'} of ${q('e') || (e == null ? '…' : e)}${w} = ${q('t') || s.items.length}` + (s.hasR && done(s) ? ` (${q('r') || left} left over)` : '');
       return s.mode === 'group' && !done(s) ? `Make groups of <b>${s.E}</b>: draw a ring round ${s.E} counters. &nbsp; ${esc(sent)}` : s.mode === 'share' && !done(s) ? `Share the counters onto the ${s.G} plates. &nbsp; ${esc(sent)}` : esc(sent);
     },
     answer(ctx, on) {
-      const s = ctx.s;
+      const s = ctx.s; if (s.big) return;
       if (on) { s.pre = JSON.stringify({ items: s.items, G: s.G, nx: s.nx }); this.finish(s); }
       else if (s.pre) { const o = JSON.parse(s.pre); s.items = o.items; s.G = o.G; s.nx = o.nx; delete s.pre; }
     },
@@ -220,7 +389,7 @@
       const p = pileOf(s), take = ids ? p.filter(it => ids.includes(it.id)) : p.slice(0, s.E); if (!take.length || s.G >= 20) return false;
       take.forEach(it => { it.g = s.G; }); s.G++; return true;
     },
-    summary: ctx => { const s = ctx.s; return { groups: s.G, each: eachOf(s), total: s.items.length, toShare: pileOf(s).length, mode: s.mode, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    summary: ctx => { const s = ctx.s; if (s.big) return { groups: s.G, each: s.E, total: s.bigT, toShare: 0, mode: s.mode, big: true, coloured: Object.keys(s.col || {}).length, ink: (s.ink || []).length }; return { groups: s.G, each: eachOf(s), total: s.items.length, toShare: pileOf(s).length, mode: s.mode, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     step(ctx, a, d) {
       const s = ctx.s;
       if (a === 'g') {
@@ -246,12 +415,17 @@
       LBL = kPx > 0 ? Math.round(clamp(want * 1.08 / kPx, 22, 60)) : 22;
       const L = lay(s), P = posOf(s, L), nfs = kPx > 0 ? clamp(want / kPx, 20, 64) : 20;
       const Q = L.pile;
-      let g = `<rect class="eg-pile${sel.pile ? ' hi' : ''}" data-pile="1" x="${Q.x}" y="${Q.y}" width="${Q.w}" height="${Q.h}" rx="22"/>`;
-      g += T(Q.x + (L.side ? Q.w / 2 : 24), Q.y + 6 + LBL * 0.55, done(s) && s.mode !== 'show' || s.mode === 'show' ? (L.side ? 'Left over' : np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : L.side ? 'To share' : `To share: ${np}`, LBL, 't-muted', L.side ? 'middle' : 'start', 700);
+      if (s.big) return def.drawBig(ctx, lay(Object.assign({}, s, { E: 1 })), nfs);   // plates sized for the room, not for 43 counters
+      let g = L.noPile ? '' : `<rect class="eg-pile${sel.pile ? ' hi' : ''}" data-pile="1" x="${Q.x}" y="${Q.y}" width="${Q.w}" height="${Q.h}" rx="22"/>`;
+      if (!L.noPile) g += T(Q.x + (L.side ? Q.w / 2 : 24), Q.y + 6 + LBL * 0.55, done(s) && s.mode !== 'show' || s.mode === 'show' ? (L.side ? 'Left over' : np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : L.side ? 'To share' : `To share: ${np}`, LBL, 't-muted', L.side ? 'middle' : 'start', 700);
+      let run = 0;
       for (let k = 0; k < s.G; k++) {
-        const [cx, cy] = L.plate(k), c = s.col['g' + k];
-        g += `<g data-g="${k}"><circle class="eg-plate${sel.g === k ? ' sel' : ''}" cx="${cx}" cy="${cy}" r="${L.R}"${c ? ` style="fill:${esc(c)};fill-opacity:.35"` : ''}/><circle class="eg-rim" cx="${cx}" cy="${cy}" r="${L.R - 14}"/></g>`;
-        if (!s.dmHide) g += T(cx, cy + L.R + 8 + nfs * 0.5, String(inG(s, k).length), s.dmA ? nfs * 1.4 : nfs, s.dmA ? 'eg-n eg-na' : 'eg-n');   // the count grows with a small room (tool audit D15)
+        const [cx, cy] = L.plate(k), c = s.col['g' + k], out = s.dmOut && k < s.dmOut;
+        g += `<g data-g="${k}"><circle class="eg-plate${sel.g === k ? ' sel' : ''}${out ? ' eg-out' : ''}" cx="${cx}" cy="${cy}" r="${L.R}"${c ? ` style="fill:${esc(c)};fill-opacity:.35"` : ''}/><circle class="eg-rim" cx="${cx}" cy="${cy}" r="${L.R - 14}"/></g>`;
+        run += inG(s, k).length;
+        // Show me "Count in 2s: 2, 4, 6": each plate's running number under it, the last one (the answer) blue
+        if (s.dmRun) { const last = k === s.G - 1 && s.dmA; g += T(cx, cy + L.R + 8 + nfs * 0.6, fmt(run), last ? nfs * 1.4 : nfs * 1.2, last ? 'eg-n eg-na' : 'eg-n eg-nr'); }
+        else if (!s.dmHide) g += T(cx, cy + L.R + 8 + nfs * 0.5, String(inG(s, k).length), s.dmA ? nfs * 1.4 : nfs, s.dmA ? 'eg-n eg-na' : 'eg-n');   // the count grows with a small room (tool audit D15)
       }
       s.items.forEach(it => {
         const [x, y] = P[it.id], c = s.col['i' + it.id] || RED, r = it.g < 0 ? IR : L.isp * 0.4;
@@ -261,6 +435,24 @@
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${L.H}" xmlns="${NS}" role="img" aria-label="Share and group: ${s.G} plates">${g}</svg>`;
       size(ctx, W, L.H);
     },
+    // a big set-up (43 × 3, 102 groups of 18): the plates with their number on, or one line when there are too many plates
+    drawBig(ctx, L, nfs) {
+      const { s, v } = ctx; let g = '', H = L.H;
+      const e = ctx.shown('e') ? fmt(s.E) : '?';
+      if (s.G <= MAXG && ctx.shown('g')) {
+        for (let k = 0; k < s.G; k++) {
+          const [cx, cy] = L.plate(k);
+          g += `<g data-g="${k}"><circle class="eg-plate" cx="${cx}" cy="${cy}" r="${L.R}"/><circle class="eg-rim" cx="${cx}" cy="${cy}" r="${L.R - 14}"/></g>`;
+          g += T(cx, cy, e, clamp(L.R * (e.length > 2 ? 0.55 : 0.75), 22, 150), 'eg-big');
+        }
+        if (s.hasR) { g += T(W / 2, H + nfs, `${ctx.shown('r') ? fmt(s.bigR) : '?'} left over`, nfs * 1.2, 'eg-big'); H += nfs * 2; }
+      } else {
+        const line = s.unk && s.unk.g && !ctx.shown('g') ? `${fmt(s.bigT)} in groups of ${e}` : `${fmt(s.G)} groups of ${e}`;
+        H = 160; g += T(W / 2, 90, line, 64, 'eg-big');
+      }
+      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Share and group: ${s.G} plates">${g}</svg>`;
+      size(ctx, W, H);
+    },
     parts: '[data-i], [data-g]',
     partLabel: (ctx, el) => el.dataset.g != null ? `Group ${+el.dataset.g + 1}` : 'Counter',
     part: (ctx, el) => { const i = el.closest && el.closest('.wyt [data-i]'); if (i) return 'i' + i.dataset.i; const g = el.closest && el.closest('.wyt [data-g]'); return g ? 'g' + g.dataset.g : null; },
@@ -268,7 +460,7 @@
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
     // a tap acts at once (no pop-up): the counters to share = share 1 to each (or make a group); a counter on a plate goes back
     tap(ctx, el) {
-      TK.closePops(); const s = ctx.s;
+      TK.closePops(); const s = ctx.s; if (s.big) return;
       const i = el.closest && el.closest('[data-i]'), pile = el.closest && el.closest('[data-pile]');
       if (i) { const it = s.items.find(x => x.id === +i.dataset.i); if (it && it.g >= 0) return ctx.act(() => { it.g = -1; }); }
       if (i || pile) {
