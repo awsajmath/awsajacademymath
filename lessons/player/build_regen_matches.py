@@ -81,7 +81,7 @@ def collect():
             continue
         seen.add(k)
         out.append((r["grade"], r["lesson"], r["part"], r["n"], t, Q, r["text"]))
-    for f in sorted((REGEN / "strands").glob("*_rules.json")):
+    for f in cs.rules_files():
         strand, nyet, rules = cs.load_rules(f)
         srows, sk = cs.strand_rows(strand)
         skipped += sk
@@ -104,7 +104,7 @@ def collect():
     for (r, t, P), Q in zip(witems, cpv.tiers_for([(t, P) for r, t, P in witems])):
         seen.add((r["lesson"], "warm", r["n"]))
         out.append((r["grade"], r["lesson"], "warm", r["n"], t, Q, r["text"]))
-    for f in sorted((REGEN / "strands").glob("*_rules.json")):
+    for f in cs.rules_files():
         strand, nyet, rules = cs.load_rules(f)
         for r in wrows:
             k = (r["lesson"], "warm", r["n"])

@@ -1182,9 +1182,9 @@
   }
   function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
   function leaks(p) {
-    // a picture that is a scale to read (a ruler, a jug, a dial: strands/rulerjug.js): its numbers (data-scale="1") are what
-    // the child reads, so they are left out; everything else on the page is checked as usual
-    if (p.leak === 'scale') return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, ''), leak: '' }));
+    // the numbers of a measuring scale (a chart's axis, a pictogram key's "= 2") are marked data-scale="1": they are part
+    // of the tool the student reads, not the answer, so they are left out of the check
+    if (/data-scale="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, '') }));
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
     // a writing line (p.line): no right way to write the answer may be on the page

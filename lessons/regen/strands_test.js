@@ -110,6 +110,7 @@ function checkProblem(mod, p, what) {
   // no answer on the student page
   const text = R.studentText(p);
   if (p.choices) { /* the choices are on the page by design (regen.js leaks); the solver proves exactly one is right */ }
+  else if (mod.leak && mod.leak[p.type] && p.line) ok(!mod.leak[p.type](p, text, H), what + ': answer not on the student page');
   else if (p.line) ok(!p.line.accept.some((a) => text.replace(/\s+/g, ' ').toLowerCase().indexOf(a.toLowerCase()) >= 0), what + ': answer not on the student page');
   else if (mod.leak && mod.leak[p.type]) ok(!mod.leak[p.type](p, text, H), what + ': answer not on the student page');
   else if (p.boxes.some((b) => b.symbol)) ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
