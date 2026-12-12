@@ -2372,7 +2372,7 @@
     const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1)));
     if (src._check !== 2) { src._check = 2;
     src.steps.push({ text: `Back to the whole: ${a} × ${b} = ${fmt(N)}.`, say: `Now the whole array: ${a} × ${b} is ${fmt(N)}.`, ask: `How many rows in the whole array?` });
-    src.steps.push({ text: `Check: count up in ${a}s. ${list.join(', ')}.`, say: `Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
+    src.steps.push({ text: `Check: count up in ${a}s to ${fmt(N)}.`, say: `Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
     if (v === 'words') return Object.assign(chk, { why: `Why? ${b} jumps of ${a} make ${fmt(N)}.` });
     const parts = m.kind === 'parts' ? m.parts.concat([chk]) : [m, chk];
     return Object.assign({}, m.kind === 'parts' ? m : {}, { kind: 'parts', parts, check: undefined, why: m.why, _one: m.kind !== 'parts' });
@@ -2385,15 +2385,15 @@
     m.check = { a, b };
     if (!src._check) { src._check = 1;
       src.steps.push({ text: `Back to the whole: ${a} × ${b} = ${fmt(m.n)}.`, say: `Put the two parts back together. The whole array is ${a} × ${b}: ${fmt(m.n)}.`, ask: `How many rows in the whole array?` });
-      src.steps.push({ text: `Check: count up in ${a}s. ${list.join(', ')}.`, say: `Now the whole ${a} × ${b}. Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
+      src.steps.push({ text: `Check: count up in ${a}s to ${fmt(m.n)}.`, say: `Now the whole ${a} × ${b}. Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
     m.why = `Why? ${b} jumps of ${a} make ${fmt(m.n)}, the same as our two parts.`;
   }
   function drawArrCheck(p, st) {
-    const a = p.check.a, b = p.check.b, sh = Math.min(46, 330 / b), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
+    const a = p.check.a, b = p.check.b, sh = Math.min(46, 290 / b), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
     const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + b * sh + 110);
-    let s = svgOpen(H, 'ps-arr ps-arrchk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
+    let s = svgOpen(H, 'ps-array ps-arraychk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
     for (let k = 0; k < b; k++) {
-      const y = T0 + k * sh, cy = y + sh / 2, last = k === b - 1, dl = (k * 0.55).toFixed(2);
+      const y = T0 + k * sh, cy = y + sh / 2, last = k === b - 1, dl = (k * 0.35).toFixed(2);
       s += `<g style="opacity:0;animation:psChk .35s ease-out ${dl}s forwards">`;
       s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(sh - 6).toFixed(1)}" rx="${((sh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
       for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
@@ -2402,7 +2402,7 @@
       s += '</g>';
     }
     const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1))), ly = T0 + b * sh + 52;
-    s += `<g style="opacity:0;animation:psChk .35s ease-out ${(b * 0.55).toFixed(2)}s forwards">` + `<text x="${x0}" y="${ly}" font-size="34" font-weight="700" fill="#222">${list.slice(0, -1).join(', ')}, <tspan font-size="38" font-weight="800" fill="${C.res}">${list[b - 1]}</tspan></text>` + '</g>';
+    s += `<g style="opacity:0;animation:psChk .35s ease-out ${(b * 0.35).toFixed(2)}s forwards">` + `<text x="${x0}" y="${ly}" font-size="34" font-weight="700" fill="#222">${list.slice(0, -1).join(', ')}, <tspan font-size="38" font-weight="800" fill="${C.res}">${list[b - 1]}</tspan></text>` + '</g>';
     return s + '<style>@keyframes psChk{from{opacity:0}to{opacity:1}}</style></svg>';
   }
   function drawArr(p, st) {
@@ -2412,7 +2412,7 @@
     const R = p.r, Cn = p.c, d = Math.min(56, 520 / Cn, 280 / R), rad = d * 0.4, w = Cn * d, h = R * d, x0 = 200 + (520 - w) / 2, y0 = 62;
     const H = Math.round(y0 + h + (p.split ? 40 : 90)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
     const RED = ['#E53935', '#8E1B19'], GOLD = ['#F6C445', '#8A6400'], unit = p.grp ? 'groups' : 'rows';
-    let s = svgOpen(H, 'ps-arr', 'array') + `<rect x="${(x0 - 220).toFixed(1)}" y="0" width="${(w + 220 + (p.split ? 290 : 150)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
+    let s = svgOpen(H, 'ps-array', 'array') + `<rect x="${(x0 - 220).toFixed(1)}" y="0" width="${(w + 220 + (p.split ? 290 : 150)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
     const sizeOn = lit('size'), q = k => p.unk === k && !st.final;
     s += T(x0 + w / 2, y0 - 22, q('c') ? '?' : Cn, ` text-anchor="middle" font-size="38" font-weight="800" fill="${p.unk === 'c' && st.final ? C.res : sizeOn ? C.nowText : '#222'}"`);
     for (let r = 0; r < R; r++) {
