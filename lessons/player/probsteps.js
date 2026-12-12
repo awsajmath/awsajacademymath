@@ -3934,6 +3934,9 @@
     if (fa && bm) { const P = data.src.prompt, bf = P.slice(0, bm.index), af = P.slice(bm.index + 1);
       if (/^\s*\u2044/.test(af) && !/\u2044\s*$/.test(bf)) return fa[1];
       if (/\u2044\s*$/.test(bf) && !/^\s*\u2044/.test(af)) return fa[2]; }
+    // one answer per box ("□ × □ = □" keyed "4, 3, 12"): box i gets its own part, never the whole list
+    const nb = (String(data.src.prompt || '').match(/□/g) || []).length, parts = String(a).split(/\s*[,;]\s+/);
+    if (nb > 1 && parts.length === nb) return parts[i];
     if (i === 0 && !(/\u2044/.test(a) && (data.it.boxes || []).length > 1)) return a;   // a mixed number over its boxes (□ □⁄□): 3, 3, 4
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
   }
