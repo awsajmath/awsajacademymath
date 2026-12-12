@@ -25,6 +25,15 @@
   "5ed29c9721": "I count on / in *jumps*. | 2:15 to 2:30 is 15. / 15 more is [2:45].",
   "6bdb397840": "I change to / the *same unit*. / 1 minute is 60 seconds. | 3 minutes is [180] seconds. / 180 is greater than 150. / I circle [a].",
   "ae635de0a9": "1 hour is *60 minutes*, / not 100. | 60 + 10 = [70]. / It is [false].",
-  "0145e356ba": "The *first hour* is 12 dh. / Each extra half hour / is 5 dh. | It is [3] hours. / 4 × 5 = [20]. / 12 + 20 = [32] dh."
+  "0145e356ba": "The *first hour* is 12 dh. / Each extra half hour / is 5 dh. | It is [3] hours. / 4 × 5 = [20]. / 12 + 20 = [32] dh.",
+  "5fa1c3abf2": "The long hand goes / *all the way round* / in 1 hour. | 1 hour is / [60] minutes.",
+  "a372d88e60": "I count on / in *jumps*. / The jumps make the duration. | 4 + 30 + 5 = [39]. / Eva walks [39] minutes.",
+  "75160b8d32": "I count on / in *jumps*. | 12:25 + 5 is 12:30. / 12:30 + 20 is [12:50]. / It ends at [12:50] p.m.",
+  "79a9b6de7a": "I count on / in *jumps*. | 10:20 to 10:30 is 10. / 10 + 25 = [35]. / It lasts [35] minutes.",
+  "7b8ac06984": "TV is the *gap* / after the homework / until 5:15. | 3:45 + 50 = [4:35]. / 25 + 15 = [40]. / Sam watches TV [40] minutes.",
+  "c267c2716a": "I count on / in *jumps*. | 2:15 to 2:30 is 15. / 15 more is [2:45].",
+  "5c42ce46b1": "I count on / in *jumps*. | 9:45 to 10:00 is 15. / 15 more is [10:15]. / It ends at [10:15] a.m.",
+  "1de6a6e41d": "I count on / in *jumps*. | 1:30 to 2:30 is 60. / 60 + 15 = [75]. / It is [75] minutes.",
+  "bceb3cdcdc": "The *first hour* is 12 riyals. / Each extra half hour / is 5 riyals. | It is [3] hours. / 4 × 5 = [20]. / 12 + 20 = [32] riyals."
  }
 }

@@ -30,11 +30,11 @@
    "example": "Hold a cube, a ball and a can.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
-    "We Do (slide 12)",
+    "I Do (slide 8)",
+    "We Do (slide 13)",
     "2 · ★★",
     "Exit 1",
-    "You Do (slide 17)"
+    "You Do (slide 18)"
    ]
   },
   {
@@ -50,8 +50,8 @@
    "example": "Lay a straw on each side. Count.",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
-    "You Do (slide 19)"
+    "I Do (slide 9)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -82,13 +82,13 @@
    "example": "Put out 3 card squares and a cube.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "1 · ★",
     "2 · ★★",
     "Exit 2",
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 3 more"
    ]
   },
@@ -119,14 +119,14 @@
    "used_in": "lesson",
    "example": "The cube is solid: 3D. Its faces are squares.",
    "sources": [
-    "I Do (slide 7)",
-    "We Do (slide 9)",
+    "I Do (slide 8)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "3 · ★★★",
     "Exit 1",
     "Exit 2",
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 3 more"
    ]
   },

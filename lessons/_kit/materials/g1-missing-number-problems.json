@@ -27,7 +27,7 @@
    "sources": [
     "Warm-up 1",
     "Check 6",
-    "I Do (slide 7)",
+    "I Do (slide 8)",
     "1 · ★",
     "2 · ★★",
     "Support line (Student sheet note)"
@@ -48,9 +48,9 @@
     "Warm-up 2",
     "Warm-up 3",
     "Warm-up 4",
-    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "3 · ★★★",
     "Exit 2",
     "... 3 more"
@@ -70,12 +70,12 @@
    "sources": [
     "Warm-up 2",
     "Warm-up 4",
-    "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "3 · ★★★",
     "Exit 2",
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 2 more"
    ]
   },
@@ -93,11 +93,11 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "3 · ★★★",
     "... 5 more"
    ]
@@ -147,7 +147,7 @@
    "used_in": "lesson",
    "example": "Build 28 dh and 43 dh with 10 dh and 1 dh coins: 71 dh.",
    "sources": [
-    "You Do (slide 19)"
+    "You Do (slide 20)"
    ]
   }
  ],

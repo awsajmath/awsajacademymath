@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find the whole when we know a fraction of it.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find a fraction of an amount.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "If 1/4 is 5, what is the whole?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "1 part is 5, and there are 4 parts.",
    "ask": "What is the whole?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "2 parts are 6, so 1 part is 3.",
    "ask": "What is the whole?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Write 8 in each part of the bar.",
    "ask": "What is the whole?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Let's find 1 part first, then the whole.",
    "ask": "What is the whole?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "20 is 2 parts, not 1 part.",
    "ask": "Is Ali right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "3,000 m is 2 parts, so 1 part is 1,500 m.",
    "ask": "How long is the race?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "1 part is 5 and there are 6 parts, so multiply 5 × 6.",
    "ask": "If 1/6 of a number is 5, what is the whole?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Find 1 part first.",
    "ask": "What is the whole?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Multiply 1 part by the denominator.",
    "ask": "What is the whole?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Find 1 part first with 45 ÷ 5, then multiply by 6.",
    "ask": "What is the whole if 5/6 of it is 45?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Find 1 part first in each one.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "The 100 ml left is 1 fourth of the bottle.",
    "ask": "How much juice was in the full bottle?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find 1 part and the whole for A, then for B.",
    "ask": "Which whole is greater, A or B?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find 1 part first in each one.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the whole if 1/5 is 9?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find the whole, then take away the books.",
    "ask": "How much is left?",
    "look_for": {

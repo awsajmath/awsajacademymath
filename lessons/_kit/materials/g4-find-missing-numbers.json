@@ -27,11 +27,11 @@
    "example": "Build 1,000 with base 10 (1 thousand cube).",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "2 · ★★",
     "... 3 more"
@@ -50,12 +50,12 @@
    "example": "Ali: 4 cubes. Sara: 3 towers of 4 cubes.",
    "sources": [
     "Warm-up 2",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "... 5 more"
    ]
@@ -72,14 +72,14 @@
    "used_in": "lesson",
    "example": "Cut a paper strip as long as the gap from 54 to 68 on a number line.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 16)",
+    "I Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 17)",
     "3 · ★★★",
     "Exit 2",
-    "You Do (slide 21)",
     "You Do (slide 22)",
     "You Do (slide 23)",
+    "You Do (slide 24)",
     "... 1 more"
    ]
   },
@@ -95,13 +95,13 @@
    "used_in": "lesson",
    "example": "Make a long paper strip for 5,587. Cut it into 2,431 and 3,156.",
    "sources": [
-    "I Do (slide 7)",
-    "I Do (slide 9)",
-    "We Do (slide 12)",
+    "I Do (slide 8)",
+    "I Do (slide 10)",
+    "We Do (slide 13)",
     "Exit 2",
-    "You Do (slide 21)",
     "You Do (slide 22)",
-    "You Do (slide 23)"
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {

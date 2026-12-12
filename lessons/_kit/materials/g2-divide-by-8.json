@@ -28,8 +28,8 @@
     "Warm-up 2",
     "Warm-up 3",
     "Check 6",
-    "We Do (slide 11)",
-    "You Do (slide 19)",
+    "We Do (slide 12)",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },
@@ -46,11 +46,11 @@
    "example": "Count out 56 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 9)",
-    "We Do (slide 12)",
+    "I Do (slide 10)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "2 · ★★",
     "... 3 more"
@@ -83,11 +83,11 @@
    "used_in": "lesson",
    "example": "Deal 16 cups 1 at a time onto the plates.",
    "sources": [
-    "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 1",
-    "You Do (slide 19)",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },
@@ -103,7 +103,7 @@
    "used_in": "lesson",
    "example": "Deal 32 coins 1 at a time onto the plates.",
    "sources": [
-    "We Do (slide 10)",
+    "We Do (slide 11)",
     "Exit 1"
    ]
   },

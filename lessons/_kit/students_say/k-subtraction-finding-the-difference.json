@@ -23,6 +23,7 @@
   "64ea55a3ab": "I match 12 to 12. / I count the crayons / with *no partner*. | The difference / between 15 and 12 / is [3].",
   "7a461dcfd9": "Tiny has *more*, / so Kay has fewer. | 12 − 4 = [8]. / Kay has [8] marbles.",
   "52d060e5b1": "I match 3 to 3. / The extras are / the *difference*. | 8 − 3 = [5]. / I circle [True].",
-  "d84bb4c720": "The *difference* is / the extra cubes, / not 6 + 10. | 10 − 6 = [4], not 16. / I circle [False]."
+  "d84bb4c720": "The *difference* is / the extra cubes, / not 6 + 10. | 10 − 6 = [4], not 16. / I circle [False].",
+  "fff21e0e96": "Both have 1 ten. / I compare the *ones*. | 12 is [less] / than 17."
  }
 }

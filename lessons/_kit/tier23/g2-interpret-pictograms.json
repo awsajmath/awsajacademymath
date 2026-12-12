@@ -20,6 +20,7 @@
   "460f5ec770": "Give the first step: 7 + 3 = 10 is written. Student adds 10 + 10 + 12.",
   "1a6f005311": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e985e079df": "Fewer: check red and yellow only. Write each value at the end of the row first.",
-  "8bcb99f2c4": "Fewer: read Class 3 only with its key, 5, 10, 15, 20. Then Class 4 in 10s."
+  "8bcb99f2c4": "Fewer: read Class 3 only with its key, 5, 10, 15, 20. Then Class 4 in 10s.",
+  "aa9212e61f": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens, so 45 + 30."
  }
 }

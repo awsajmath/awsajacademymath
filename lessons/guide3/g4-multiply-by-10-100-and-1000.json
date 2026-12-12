@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we multiply by 10, 100 and 1,000.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to solve a problem with 2 steps.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 4 in 3,470?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 4 in 3,470?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What happens to the digits of 37 when we multiply by 10?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Times 100 is 2 places to the left.",
    "ask": "What is 34 × 100?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Times 10 is 1 place to the left.",
    "ask": "What is 37 × 10?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Every digit moves 1 place to the left.",
    "ask": "What is 145 × 10?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Times 1,000 is 3 places to the left.",
    "ask": "What is 6 × 1,000?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Put 38 in the chart and move the digits for × 1,000.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Find the 2 in each number and count the places it moves.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "× 10 moves each digit 1 place to the left.",
    "ask": "Where do the 2 and the 5 move?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Count the zeros in 10, 100 and 1,000.",
    "ask": "What are 7 × 10, 7 × 100 and 7 × 1,000?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Times 100 is 2 places.",
    "ask": "What is 62 × 100?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Move the digits 1, then 2, then 3 places to the left.",
    "ask": "How many places do the digits move for × 1,000?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Work it out first.",
    "ask": "Is 58 × 100 equal to 5,800?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "More than one is right.",
    "ask": "Which ones equal 6,500?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Each meter is 100 cm, so find 13 × 100.",
    "ask": "What is 13 × 100?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 45 × 100?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Times as tall means multiply.",
    "ask": "How tall is the tree?",
    "look_for": {

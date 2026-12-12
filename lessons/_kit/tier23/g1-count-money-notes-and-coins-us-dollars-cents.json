@@ -24,6 +24,8 @@
   "41d66dbc89": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c16191e96d": "Prerequisite first: 6 + 7 = 13 is 1 ten and 3 ones. Then add the tens.",
   "ba73189afb": "Smaller: QR 10 and 2 coins of 50 dh first (QR 11). Then add QR 5.",
-  "a5396bebd3": "Smaller: QR 10, 50 dh, 50 dh first (QR 11). Then the full set."
+  "a5396bebd3": "Smaller: QR 10, 50 dh, 50 dh first (QR 11). Then the full set.",
+  "245a7e7c2f": "Fewer: count the notes only (QR 6). Then add the 2 coins as QR 1.",
+  "282268f19e": "Give the fact: 50 dh and 50 dh make QR 1. Student counts QR 5, then 6."
  }
 }
