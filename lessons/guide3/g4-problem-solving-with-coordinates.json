@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we use coordinates we know to find missing coordinates.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to use coordinates we know to find missing coordinates.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to read and plot coordinates on a grid.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

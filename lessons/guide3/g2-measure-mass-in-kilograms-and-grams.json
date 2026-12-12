@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we read a mass in kilograms and grams.", "ask": "How many grams are in 1 kg?", "look_for": {"right": "1,000 g", "mistake": "Thinking each interval is 1 g."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 81 − 47?", "look_for": {"right": "1: 20 · 2: 6:15 · 3: 34 · 4: 900", "mistake": "Writing 46: taking 1 from 7."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What comes next: 600, 700, 800?", "look_for": {"right": "1: 20 · 2: 6:15 · 3: 34 · 4: 900", "mistake": "Writes 801 for box 4: counts on in 1s, not 100s."}},
-  {"n": 4, "say": "Look at our path: today we read a mass in kilograms and grams.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to read a mass in kilograms and grams.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we read a mass in kilograms and grams.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find what each interval is worth and read a scale.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many grams are in 1 kilogram?", "look_for": {"right": "5: 1,000 · 6: 100 · 7: 300", "mistake": "Writes 100 for 5: forgets kilo means 1,000."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 1,000 ÷ 10?", "look_for": {"right": "5: 1,000 · 6: 100 · 7: 300", "mistake": "Writes 10 for 6: divides 100 by 10, not 1,000."}},
   {"n": 7, "say": "Share 1,000 g by the intervals, then count on from the kg.", "ask": "If 1 kg has 10 intervals, what is each worth?", "look_for": {"right": "100 g", "mistake": "Thinking each interval is 1 g."}},

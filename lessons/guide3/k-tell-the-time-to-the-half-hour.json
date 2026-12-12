@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will tell the time to half past.", "ask": "What will we learn today?", "look_for": {"right": "I can tell the time to half past the hour.", "mistake": "Says half past 2 for half past 1."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 8 · 2: half turn · 3: 9 · 4: 8", "mistake": "Counts a ball twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 9 or 4?", "look_for": {"right": "1: 8 · 2: half turn · 3: 9 · 4: 8", "mistake": "Circles 4: picks the last number."}},
-  {"n": 4, "say": "Today we tell the time to half past the hour.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to tell the time to half past the hour.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we tell the time to half past the hour.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to tell the time to the hour.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "What time is it on clock A?", "look_for": {"right": "5: 4 · 6: long · 7: 6", "mistake": "Writes 12 for A: reads the minute hand."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which is the minute hand?", "look_for": {"right": "5: 4 · 6: long · 7: 6", "mistake": "Says short for B: mixes up the hands."}},
   {"n": 7, "say": "Let's learn 3 words: half past, halfway, hour hand.", "ask": "What does “half past” mean?", "look_for": {"right": "Half past means the minute hand points to 6.", "mistake": "Says half past 2 for half past 1."}},

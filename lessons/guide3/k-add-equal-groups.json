@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we add equal groups.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to add equal groups.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to count in 5s.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

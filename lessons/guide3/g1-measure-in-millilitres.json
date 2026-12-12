@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we measure volume in milliliters.", "ask": "What do we write for milliliters?", "look_for": {"right": "mL. Milliliters are small amounts.", "mistake": "Writes L for milliliters."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 5 tens and 2 ones?", "look_for": {"right": "1: 15 · 2: 52 · 3: 20 · 4: 70", "mistake": "Box 2: writes 25, swapping the digits."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 40 + 30?", "look_for": {"right": "1: 15 · 2: 52 · 3: 20 · 4: 70", "mistake": "Box 1: writes 14, counting 7 again."}},
-  {"n": 4, "say": "Look at our path: today we measure volume in milliliters.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to measure volume in milliliters.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we measure volume in milliliters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to compare how much is in a container.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about volume.", "ask": "Which glass is full?", "look_for": {"right": "5: A · 6: 40 · 7: 45", "mistake": "7: writes 405: puts 40 and 5 side by side."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 40 + 5?", "look_for": {"right": "5: A · 6: 40 · 7: 45", "mistake": "5: picks B: mixes up full and empty."}},
   {"n": 7, "say": "Find what each line is worth, then read the water level.", "ask": "If each line is 10 mL, what are 4 lines?", "look_for": {"right": "40 mL.", "mistake": "Says 4 mL, counting each line as 1."}},
