@@ -297,6 +297,7 @@ async function steps(b) {
           return out;
         }
         const st = () => c.v.bar.querySelector('[data-t="steps"]');
+        out.nod = !!(c.def.demo && c.loaded && !c.dplan);
         out.stepsVis = st() && !st().hidden;
         if (!out.stepsVis) return out;
         st().click(); await sleep(80);
@@ -320,6 +321,9 @@ async function steps(b) {
         ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
         await ctx.close(); return;
       }
+      // a Show me tool with no plan for this problem hides Show answer / Show steps (tool audit round 2, 12 Dec):
+      // the old generic steps showed wrong math there
+      if (r.nod) { ok(!r.stepsVis, `${tag}: no Show steps when the Show me tool has no plan for this problem`); await ctx.close(); return; }
       ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
       if (!r.stepsVis) { await ctx.close(); return; }
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);

@@ -560,8 +560,9 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wyt.dmstack .wy-dm .dm-nav { flex: none; flex-direction: column; justify-content: center; }
 .wyt.dmstack .wy-dm .dm-dots { display: none; }
 /* the equation keeps its own line when the row is too narrow for it and the switch */
-.wy-mrow { flex-wrap: wrap; row-gap: 6px; }
-.wy-eqn { flex: 1 0 auto; }
+.wy-mrow { flex-wrap: nowrap; }
+/* a long equation wraps inside itself, so Show me | Try it and the gear stay on the row */
+.wy-eqn { flex: 1 1 0; min-width: 0; flex-wrap: wrap; row-gap: 4px; }
 .dm-card { display: flex; gap: 14px; align-items: center; border-left: 6px solid var(--dm-blue); background: var(--accent-soft); border-radius: 12px; padding: 16px 16px;
   font: 600 calc(25px * var(--z, 1))/1.4 var(--ui); color: var(--ink); }
 .dm-card.ans { border-left-color: var(--dm-gb); background: #eef8f1; }
