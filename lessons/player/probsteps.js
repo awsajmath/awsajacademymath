@@ -1864,6 +1864,10 @@
       } else if (v === 'groups') {
         const G = p.g;
         for (let g = 0; g < G; g++) add(pi, 'group', [(g + 1) * p.each, g === 0 ? 'group' : null], { g });
+      } else if (v === 'arr') {          // the lesson's array (arrOf): rows and columns, then the split parts or the rows counted
+        add(pi, 'size', [p.unk === 'r' ? null : p.r, p.unk === 'c' ? null : p.c, 'rows', 'row', 'columns', 'array', 'groups'], { i: 'size' });
+        if (p.split) { add(pi, 'a', [p.split * p.c], { i: 'a' }); add(pi, 'b', [(p.r - p.split) * p.c], { i: 'b' }); }
+        else for (let r = 1; r < p.r; r++) add(pi, 'row', [(r + 1) * p.c], { i: 'r' + r, optional: true });
       } else if (v === 'shift') {
         add(pi, 'digits', [p.a, 'digit']); add(pi, 'move', ['move', 'place', 'left', 'zero', '0']);
       } else if (v === 'eq') {
@@ -2301,6 +2305,61 @@
     }
     return null;
   }
+  // arrays (Tim's L6 target look, 02 and 09): the lesson's own array from its Visual line ("3 rows of 4 dots", "a 7 by 8
+  // array", "4 groups of 5", "split after 5 rows", "split in half"); the ? must be the final answer
+  function arrOf(it, src) {
+    const V = visualOf(it.q); if (!V) return null;
+    const t = V.replace(/\s+/g, ' ').replace(/×/g, 'by');
+    if (/\bbars?\b|number line|shade|fraction|cross out|\d\s*[⁄\/]\s*\d|layer|half of|turn/i.test(t)) return null;
+    let m, R, Cc, grp = false;
+    if ((m = /(\d+) by (\d+) array|array,? (\d+) by (\d+)/i.exec(t))) { R = +(m[1] || m[3]); Cc = +(m[2] || m[4]); }
+    else if ((m = /(\d+) rows of (\d+)\b/i.exec(t))) { R = +m[1]; Cc = +m[2]; }
+    else if ((m = /(\d+) (?:equal )?groups of (\d+)\b/i.exec(t))) { R = +m[1]; Cc = +m[2]; grp = true; }
+    else return null;
+    if (!(R >= 2 && Cc >= 2 && R <= 12 && Cc <= 12)) return null;
+    if (grp && /circles?|rings?|plates?|bags?|boxes/i.test(t)) return null;   // groups in circles keep the groups picture
+    if ((/\barrays\b/i.test(t)) || (t.match(/\d+ (?:by|rows of|groups of) \d+/ig) || []).length > 1) return null;   // two arrays: not this picture
+    let split = 0;
+    if ((m = /split (?:it )?after (\d+) rows/i.exec(t))) split = +m[1];
+    else if (/split (?:it )?in half/i.test(t) && R % 2 === 0) split = R / 2;
+    else if (/split|line after|ring each|ring groups/i.test(t) && !/ring each (?:row|group)/i.test(t)) return null;
+    if (split && (split <= 0 || split >= R)) return null;
+    const an = nums(ansCore(src.answer)); if (an.length !== 1) return null;
+    const A = an[0], aAll = nums(src.answer || ''), Ls = src.steps.length ? nums(src.steps[src.steps.length - 1].text || '') : [];
+    if (aAll.length && !near(aAll[aAll.length - 1], A)) return null;
+    if (Ls.length && !Ls.some(x => near(x, A))) return null;
+    const N = R * Cc, unk = near(A, N) ? 'n' : near(A, R) ? 'r' : near(A, Cc) ? 'c' : '';
+    if (!unk) return null;
+    return { kind: 'arr', vis: 'arr', r: R, c: Cc, n: N, split, grp, unk, ans: A, visual: V,
+      why: 'Why? ' + (split ? 'Point to the line that splits the array.' : unk === 'n' ? `Point to one ${grp ? 'group' : 'row'} of ${Cc}.` : unk === 'r' ? `Count the ${grp ? 'groups' : 'rows'}.` : `Count one ${grp ? 'group' : 'row'}.`) };
+  }
+  function drawArr(p, st) {
+    const R = p.r, Cn = p.c, d = Math.min(56, 520 / Cn, 280 / R), rad = d * 0.4, w = Cn * d, h = R * d, x0 = 200 + (520 - w) / 2, y0 = 62;
+    const H = Math.round(y0 + h + (p.split ? 16 : 76)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
+    const RED = ['#E53935', '#8E1B19'], GOLD = ['#F6C445', '#8A6400'], unit = p.grp ? 'groups' : 'rows';
+    let s = svgOpen(H, 'ps-arr', 'array') + `<rect x="${(x0 - 180).toFixed(1)}" y="0" width="${(w + 180 + (p.split ? 250 : 110)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
+    const sizeOn = lit('size'), q = k => p.unk === k && !st.final;
+    s += T(x0 + w / 2, y0 - 22, q('c') ? '?' : Cn, ` text-anchor="middle" font-size="38" font-weight="800" fill="${p.unk === 'c' && st.final ? C.res : sizeOn ? C.nowText : '#222'}"`);
+    for (let r = 0; r < R; r++) {
+      const top = !p.split || r < p.split, cl = top ? RED : GOLD, y = y0 + r * d + d / 2;
+      const rowOn = p.split ? lit(top ? 'a' : 'b') : (r === 0 ? sizeOn : lit('r' + r));
+      if (p.grp || (!p.split && (rowOn || was(r === 0 ? 'size' : 'r' + r)))) s += `<rect x="${(x0 + 4).toFixed(1)}" y="${(y - d / 2 + 4).toFixed(1)}" width="${(w - 8).toFixed(1)}" height="${(d - 8).toFixed(1)}" rx="${(d / 2 - 4).toFixed(1)}" fill="none" stroke="${rowOn ? C.now : '#8A96A8'}" stroke-width="${rowOn ? 5 : 2.5}"/>`;
+      for (let c = 0; c < Cn; c++) s += `<circle cx="${(x0 + c * d + d / 2).toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="${cl[0]}" stroke="${cl[1]}" stroke-width="2"/>`;
+      if (!p.split && (rowOn || was(r === 0 ? 'size' : 'r' + r)) && R > 1) {
+        const last = r === R - 1; s += T(x0 + w + 30, y + 12, fmt((r + 1) * Cn), ` font-size="${Math.min(34, d * 0.7).toFixed(0)}" font-weight="800" fill="${last && st.final && p.unk === 'n' ? C.res : rowOn ? C.nowText : '#37474F'}"`);
+      }
+    }
+    // rows label on the left
+    s += T(x0 - 26, y0 + (p.split ? p.split * d / 2 : h / 2) + 12, (q('r') ? '?' : (p.split || R)) + ' ' + (p.split ? 'rows' : unit), ` text-anchor="end" font-size="34" font-weight="800" fill="${p.unk === 'r' && st.final ? C.res : p.split ? RED[1] : sizeOn ? C.nowText : '#222'}"`);
+    if (p.split) {
+      const ys = y0 + p.split * d, B = R - p.split, aOn = lit('a') || was('a'), bOn = lit('b') || was('b');
+      s += `<line x1="${x0 - 14}" y1="${ys}" x2="${x0 + w + 14}" y2="${ys}" stroke="#222" stroke-width="6"/>`;
+      s += T(x0 - 26, ys + B * d / 2 + 12, B + ' rows', ` text-anchor="end" font-size="34" font-weight="800" fill="${GOLD[1]}"`);
+      s += T(x0 + w + 30, y0 + p.split * d / 2 + 12, aOn ? `${p.split} × ${Cn} = ${fmt(p.split * Cn)}` : `${p.split} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('a') ? C.nowText : RED[1]}"`);
+      s += T(x0 + w + 30, ys + B * d / 2 + 12, bOn ? `${B} × ${Cn} = ${fmt(B * Cn)}` : `${B} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('b') ? C.nowText : GOLD[1]}"`);
+    } else if (st.final) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
+    return s + '</svg>';
+  }
   function drawPwb(p, st) {
     const x0 = 70, w = 860, lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
     const lab = (x) => x.unk && !st.final ? '?' : fmt(x.v);
@@ -2486,6 +2545,7 @@
     if (v === 'column') return drawColumn(p, st);
     if (v === 'pwb') return drawPwb(p, st);
     if (v === 'groups') return drawGroups(p, st);
+    if (v === 'arr') return drawArr(p, st);
     if (v === 'shift') return drawShift(p, st);
     if (v === 'pv') return drawPV(p, st);
     if (v === 'bar') return drawBar(p, st);
@@ -3129,7 +3189,7 @@
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
-      const pb0 = pwbOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.mode; } } } catch (e) { }
+      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
@@ -3242,7 +3302,7 @@
     const src = d.src, ok = new Set();
     const add = t => nums(String(t || '').replace(/(\d)\s*[⁄\/]\s*(\d)/g, '$1 $2')).forEach(x => ok.add(Math.round(x * 1000) / 1000));
     [text, ans, src.prompt, src.answer, src.goal, src.why, it.text].forEach(add);
-    if (m.kind === 'pwb') add(m.visual);   // the lesson's own bar drawing (its Visual line)
+    if (m.kind === 'pwb' || m.kind === 'arr') add(m.visual);   // the lesson's own bar drawing (its Visual line)
     src.steps.forEach(x => { add(x.text); add(x.change); add(x.say); });
     const fixed = kinds.includes('clock') ? 12 : kinds.some(k => /^(count|groups|b10|tally|grid|plane|shape|split|coins|rcgrid|bar|amount)$/.test(k || '')) ? 10 : 1;   // counting labels and faces
     // also fine: a skip count of a card number up to the card's largest (5, 10, 15 under groups of 5), a digit of a card
