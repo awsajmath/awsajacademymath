@@ -7,6 +7,11 @@
 Light: reads lessons.py only and writes group.html next to the lesson's index.html. It never re-renders slides or
 sheets. The same view works for a teacher or an instructional assistant: the group's level, the small step, the model,
 the key questions, the exit ticket and a short script. Large on screen (Promethean board), one page when printed.
+
+RETIRED (Tim, 12 Dec): the Short lesson in the player (lessons/player/short.js) replaces the Group view. Old links keep
+working: every lessons/<slug>/group.html is now a tiny page that opens the lesson's Short lesson (index.html#short, the
+address's ?pw= kept). Run this script to write them; the old page builder (page()) is kept below for reference only.
+    cd lessons/_kit && python3 render_group.py            # every lesson folder with an index.html
 """
 import html, os, re, sys
 
@@ -14,8 +19,11 @@ KIT = os.path.dirname(os.path.abspath(__file__))
 LESSONS_DIR = os.path.dirname(KIT)
 os.chdir(KIT)
 sys.path.insert(0, KIT)
-import lessons
-from render_site import slug
+try:
+    import lessons                       # only the retired page builder needs these
+    from render_site import slug
+except Exception:                        # pragma: no cover
+    lessons = slug = None
 
 GID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
@@ -160,17 +168,29 @@ def page(L):
         watch=f'<p><b>Watch for:</b> {html.escape(watch_t)}</p>' if watch_t else '')
 
 
+REDIRECT = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{title} · Short lesson</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=index.html#short">
+<script>location.replace('index.html' + location.search + '#short');</script>
+<style>body{{font:20px Lexend,'Segoe UI',sans-serif;padding:40px;color:#1a1614}}a{{color:#1F4E8C;font-weight:700}}</style>
+</head><body><p>The Group view is now the <b>Short lesson</b>. Opening it: <a href="index.html#short">{title}, Short lesson</a></p></body></html>
+"""
+
+
 def main():
-    only = sys.argv[1] if len(sys.argv) > 1 else ''
+    import glob, json
     n = 0
-    for L in lessons.LESSONS:
-        if only and not L['id'].startswith(only): continue
-        d = os.path.join(LESSONS_DIR, slug(L))
-        if not os.path.exists(os.path.join(d, 'index.html')): continue
+    for ix in sorted(glob.glob(os.path.join(LESSONS_DIR, '*', 'index.html'))):
+        d = os.path.dirname(ix)
+        t = open(ix, encoding='utf-8').read()
+        if 'window.LESSON = ' not in t: continue
+        m = re.search(r'window\.LESSON = \{"id": "[^"]*", "grade": "[^"]*", "gradeName": "[^"]*", "title": ("(?:[^"\\]|\\.)*")', t)
+        title = json.loads(m.group(1)) if m else os.path.basename(d)
         with open(os.path.join(d, 'group.html'), 'w', encoding='utf-8') as f:
-            f.write(page(L))
+            f.write(REDIRECT.format(title=html.escape(title)))
         n += 1
-    print(f'{n} group views written')
+    print(f'{n} group.html pages now open the Short lesson')
 
 
 if __name__ == '__main__':
