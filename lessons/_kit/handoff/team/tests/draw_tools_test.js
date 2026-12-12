@@ -70,7 +70,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 1. the pen rail (Tim, 6 Dec, layout C) */
   {
     const T = 'pen rail';
-    const p = await open(b, LES + '#slide=10');
+    const p = await open(b, LES + '#slide=11');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:penW'); localStorage.removeItem('awsajPlayer:penT'); });
     await p.click('#apPen [data-rk=pen]'); await wait(400);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen' && document.querySelector('#apPen .ap-fly').hidden), `${T}: the rail's Pen turns the pen on (its flyout stays shut)`);
@@ -176,7 +176,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 2. Magic color on a slide: the bar, a box, a word, a number, a picture part */
   {
     const T = 'Magic color (slide)';
-    const p = await open(b, LES + '#slide=10');
+    const p = await open(b, LES + '#slide=11');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
     await p.evaluate(sbPress, 'mgcolor'); await wait(400); await fly(p);
     const bar = await p.evaluate(() => { const pop = document.querySelector('#apPen .ap-fly'), h = pop.querySelector('.hint'), s = pop.querySelector('[data-sl=mt]');
@@ -368,7 +368,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   }
 
   /* ---------------- 6. the bottom bar: no Tools; Tools in More opens the tools menu; Magic color on every page type */
-  const PAGES = [['lesson', LES + '#slide=10'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
+  const PAGES = [['lesson', LES + '#slide=11'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
     ['warm-up paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/warmup-core.json'], ['PDF view', LES]];
   for (const [name, url] of PAGES) {
     const T = 'bottom bar (' + name + ')';
