@@ -24,6 +24,8 @@
   "e5d5371413": "Prerequisite first: 5 + 7 = 12. Then 5 tens + 7 tens = 12 tens, 1 hundred and 2 tens.",
   "77e62e9451": "Prerequisite first: 1 + ? = 10. Then 10 + ? = 100. Then 610 + ? = 700.",
   "73a846fe1b": "Fewer: do step 1 only, 175 + 40. Then give 215 and do step 2.",
-  "b1a03baaf2": "Prerequisite first: 6 + 7 = 13. Then 6 tens + 7 tens = 13 tens, 1 hundred and 3 tens."
+  "b1a03baaf2": "Prerequisite first: 6 + 7 = 13. Then 6 tens + 7 tens = 13 tens, 1 hundred and 3 tens.",
+  "eaa3649dab": "Smaller: count on 3 tens from 70 first: 80, 90, 100. Then 6 tens from 270.",
+  "d9138e8a7f": "Give the first step: the jump 465 + 40 = 505 is drawn. Student jumps to 525 and adds the jumps."
  }
 }

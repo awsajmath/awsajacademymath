@@ -24,6 +24,7 @@
   "4805a55c1c": "I *add the numerators*. / The denominator stays the same. | 1 + 2 = [3]. / The total is [3 fourths]. / I circle [b].",
   "3669b7264e": "Tenths *stay tenths*. / I add the numerators. | 2 + 5 = [7]. / I land on [7 tenths].",
   "3892c3d303": "Sevenths *stay sevenths*. / I add all the numerators. | 2 + 3 + 1 = [6]. / The total is [6 sevenths].",
-  "4562a07aeb": "I *add the numerators*. / The denominator stays the same. | 2 + 1 = [3]. / The total is [3 fifths], / not 3 tenths. It is [false]."
+  "4562a07aeb": "I *add the numerators*. / The denominator stays the same. | 2 + 1 = [3]. / The total is [3 fifths], / not 3 tenths. It is [false].",
+  "9ad21624c2": "I start with the *greatest* coin / and count on. | 50, 60, 70, 75, / [76]. / The total is [76] dirhams."
  }
 }

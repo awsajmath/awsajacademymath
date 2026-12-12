@@ -23,6 +23,7 @@
   "85b04920ec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ff9aac40e2": "Point: student finds the s first, then reads the number above it.",
   "d08ab15f1e": "Fewer: compare 2 times only, 9 and 12. Ask, which is less? Then add the third.",
-  "7ae3a2c4e3": "Fewer: show 2 cards only, clap and sleep. Ask, which is very short?"
+  "7ae3a2c4e3": "Fewer: show 2 cards only, clap and sleep. Ask, which is very short?",
+  "7097b98adc": "Fewer: show 2 cards only, clap and sleep. Ask, which is very short?"
  }
 }

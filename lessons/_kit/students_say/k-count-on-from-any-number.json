@@ -27,6 +27,10 @@
   "b4d24033ba": "*three* is / the same as 3. | 3, [4], [5], [6].",
   "937521ba7a": "*Count on* 3 / from 4. | 4, then 5, 6, 7. / I end at [7].",
   "a7bac66e5e": "*Count on* 3 / from 7. | 7, then 8, 9, 10. / I end at [10].",
-  "5371399930": "Numbers go *in order*. | After 8 comes [9]."
+  "5371399930": "Numbers go *in order*. | After 8 comes [9].",
+  "8325e208ab": "I *start* at 5 / and count on. | 5, [6], [7], [8], / [9], [10].",
+  "ba7c6d4955": "*Count on* 4: / each hop is 1 more. | 3, then 4, 5, 6, 7. / I end at [7].",
+  "50a2de5fd7": "I *start* at 6. / I count on 3. | 7, 8, 9. / I end at [9].",
+  "ea3ac0a1f4": "*Count on* 5: / each hop is 1 more. | 2, then 3, 4, 5, 6, 7. / I end at [7]."
  }
 }

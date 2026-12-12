@@ -27,6 +27,7 @@
   "96b571de79": "Smaller: compare 99 and 100 first. Ask, which has more digits?",
   "f558d9f805": "Smaller: add 2 counters to the hundreds of 521 first: 721. Then to the hundred thousands.",
   "31b63e6fb8": "Smaller: in 78, which digit has the greater value? Then 578,620.",
-  "ffa083f63d": "Prerequisite first: 99 + 1 = 100, 999 + 1 = 1,000. Then 99,999 + 1."
+  "ffa083f63d": "Prerequisite first: 99 + 1 = 100, 999 + 1 = 1,000. Then 99,999 + 1.",
+  "400e3d0d1e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

@@ -27,6 +27,7 @@
   "66862fbaef": "Each *interval* is 10,000. / I find the *nearest* mark. | The arrow is about [280,000]. / I circle [c].",
   "bb0d37deac": "The difference is 1,000. / *Half* of 1,000 is 500. | 1,000 + 500 = [1,500]. / Noor is wrong: [False].",
   "d0ccddc17f": "5 *intervals* of 20,000. / I count up in 20,000s. | 5 × 20,000 = [100,000]. / The end point is [100,000].",
-  "a9178861a5": "The difference is 10,000. / 10 *intervals*: 1,000 each. | 3 intervals from 50,000: / the arrow points to [53,000]."
+  "a9178861a5": "The difference is 10,000. / 10 *intervals*: 1,000 each. | 3 intervals from 50,000: / the arrow points to [53,000].",
+  "8b94c69f8a": "The difference is [10,000]. / There are 5 *intervals*. | 10,000 ÷ 5 = [2,000]. / The arrow points to [64,000]."
  }
 }

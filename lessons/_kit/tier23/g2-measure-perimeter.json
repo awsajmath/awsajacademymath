@@ -24,6 +24,7 @@
   "8f82d4f9ea": "Give the first step: 7 + 7 = 14 is written. Student does 3 + 3, then 14 + 6.",
   "54c39f949b": "Partly done: the teacher measures the length. Student measures the width, then adds all 4 sides.",
   "e0f1460b13": "Fewer: do the square only. Then the rectangle with all 4 sides labeled.",
-  "cf2475f535": "Give the fact: length + width = 6 is written. Student draws 1 by 5 and checks it is 12."
+  "cf2475f535": "Give the fact: length + width = 6 is written. Student draws 1 by 5 and checks it is 12.",
+  "94a538fae8": "Prerequisite first: double 5 = 10. Then double 7 is 2 more on each 5."
  }
 }
