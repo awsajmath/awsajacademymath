@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we name the parts of a circle.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to name the parts of a circle.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 74 ÷ 2?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How far did Eva run?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "The diameter is 2 radii.",
    "ask": "If the radius is 3 cm, what is the diameter?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Name each part of the circle.",
    "ask": "Which line goes through the center?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "The diameter is 2 times the radius.",
    "ask": "What is 2 × 5?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "The radius is half the diameter.",
    "ask": "What is 8 ÷ 2?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "A radius goes from the center to the edge.",
    "ask": "Which circles show a radius?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Double the radius, or halve the diameter.",
    "ask": "What is half of 8.4?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Check Max's diameter with 2 × the radius.",
    "ask": "Is Max right?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Now try this one on your own.",
    "ask": "” Is Dana right?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is the diameter always longer than the radius?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is half of 7?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "A diameter goes through the center.",
    "ask": "Which circle shows a diameter?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "The diameter is 2 times the radius.",
    "ask": "What is 2 × 15?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Check each sentence.",
    "ask": "Is every line across a circle a diameter?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Look at both parts of the big radius.",
    "ask": "What is the big radius?",
    "look_for": {

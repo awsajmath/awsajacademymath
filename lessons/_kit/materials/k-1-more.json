@@ -24,13 +24,13 @@
    "example": "Put 9 counters on a ten frame.",
    "sources": [
     "Check 6",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
+    "We Do (slide 15)",
     "Exit 1",
-    "You Do (slide 20)",
+    "You Do (slide 21)",
     "... 9 more"
    ]
   },
@@ -47,12 +47,12 @@
    "example": "Build a tower of 7 cubes.",
    "sources": [
     "Warm-up 1",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
-    "You Do (slide 15)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 16)",
     "1 · ★",
-    "You Do (slide 18)",
     "You Do (slide 19)",
+    "You Do (slide 20)",
     "Support line (Student sheet note)"
    ]
   },
@@ -69,13 +69,13 @@
    "example": "Put 6 counters on a ten frame: 5 on top, 1 below.",
    "sources": [
     "Check 6",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
+    "We Do (slide 12)",
     "We Do (slide 14)",
+    "We Do (slide 15)",
     "Exit 1",
-    "You Do (slide 20)",
-    "You Do (slide 22)",
+    "You Do (slide 21)",
     "You Do (slide 23)",
+    "You Do (slide 24)",
     "... 4 more"
    ]
   },
@@ -91,11 +91,11 @@
    "used_in": "lesson",
    "example": "Put a counter on 8 on a floor number track.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 21)",
-    "You Do (slide 24)",
-    "You Do (slide 29)",
+    "I Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 22)",
+    "You Do (slide 25)",
+    "You Do (slide 30)",
     "Support line (Student sheet note)"
    ]
   },
@@ -113,7 +113,7 @@
    "sources": [
     "Warm-up 4",
     "Check 5",
-    "You Do (slide 28)"
+    "You Do (slide 29)"
    ]
   }
  ],

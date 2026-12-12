@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Today we read and write numbers to 1,000,000 in standard form, word form and expanded form.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read and show numbers to 1,000,000.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the value of the 2 in 214,254?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is the value of the 2 in 214,254?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we read 481,384?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Read the part before the comma, then say thousand.",
    "ask": "How do we write 481,384 in words?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "The 5 is in the hundred thousands, and 0 holds the ten thousands.",
    "ask": "What is 506,101 in words, and what is missing?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Read 352, say thousand, then read 619.",
    "ask": "How do we write 352,619 in words?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Write the value of each digit, not the digit.",
    "ask": "What is 134,923 in expanded form?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Each part fills one place.",
    "ask": "What is the number in standard form?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Seventeen is 1 ten and 7 ones.",
    "ask": "What is seventeen thousand in standard form?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Write the thousands part, then the rest.",
    "ask": "What is the number in standard form?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Start at one star and go as far as you can.",
    "ask": "How do we write 426,281 in words?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Start at one star and go as far as you can.",
    "ask": "How do we write 426,281 in words?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Start at one star and go as far as you can.",
    "ask": "How do we write 426,281 in words?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Mark your own work with a colored pen.",
    "ask": "How do we write 426,281 in words?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 207,045 in expanded form?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Put one digit in each place.",
    "ask": "What is the number in standard form?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Write the value of each digit.",
    "ask": "What is 362,519 in expanded form?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Read each choice in words, then circle.",
    "ask": "Which number is seven hundred thousand, eleven?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check the value of each digit in each card.",
    "ask": "Which cards show 45,060?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "The 0 holds the ten thousands place.",
    "ask": "How do we write 608,030 in words?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Put each part in its own place.",
    "ask": "Is 900,000 + 4,000 + 6 equal to 904,600?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Look at the digits before the comma in 213,640.",
    "ask": "How does the comma help you read 213,640?",
    "look_for": {

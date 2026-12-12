@@ -24,13 +24,13 @@
    "example": "Build a tower for the giraffe (10 cubes) and the cat (3 cubes).",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 4 more"
    ]
   },
@@ -46,7 +46,7 @@
    "used_in": "lesson",
    "example": "Stand a real bottle next to a cube tower.",
    "sources": [
-    "We Do (slide 12)"
+    "We Do (slide 13)"
    ]
   },
   {

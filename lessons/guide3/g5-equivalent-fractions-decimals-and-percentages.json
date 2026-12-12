@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we write the same amount as a fraction, a decimal and a percent.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to write the same amount as a fraction, a decimal and a percent.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What does 31% mean?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many hundredths are in 0.1?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Hundredths are the bridge between fractions, decimals and percents.",
    "ask": "What is 0.56 as a percent?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "56 out of 100 squares are shaded.",
    "ask": "What is 56/100 as a decimal?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Multiply 5 by 20 to make 100.",
    "ask": "What is 4/5 as a percent?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Percent means out of 100.",
    "ask": "What is 9% as a decimal?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Change 7 tenths into hundredths.",
    "ask": "What is 0.7 as a percent?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Change 0.4 into a percent.",
    "ask": "Is Amir right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Change each amount to hundredths.",
    "ask": "Which are equal to 75%?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Now try this one on your own.",
    "ask": "Who scored the most?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Who scored the most?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Which is greater, 35% or 0.6?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "Which is equal to 3%?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Make the denominator 100.",
    "ask": "What is 3/4 as a percent?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find a number that divides both 44 and 100.",
    "ask": "What is 44/100 in simplest form?",
    "look_for": {

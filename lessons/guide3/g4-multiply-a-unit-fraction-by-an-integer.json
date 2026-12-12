@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we multiply a unit fraction by a whole number.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to rename tenths as hundredths and add them.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 7/4 as a mixed number?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is 7/4 as a mixed number?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What happens to the denominator?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "3 lots of 1 eighth is 3 eighths.",
    "ask": "What are the addition and the multiplication?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "7 halves make 3 wholes and 1 half.",
    "ask": "What is 7 × 1/2?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Count the shaded parts: each one is 1/10.",
    "ask": "What is 4 × 1/10?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Multiply the numerator by 6, and the denominator stays the same.",
    "ask": "What is 6 × 1/7?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "15 eighths is more than 1 whole.",
    "ask": "What is 15 × 1/8, written 2 ways?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Let's check Tiny's denominator.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "2 groups of 1 fifth make 2 fifths.",
    "ask": "What is 2 × 1/5?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Count the shaded sevenths: each one is 1/7.",
    "ask": "How many sevenths are shaded?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Count the jumps of 1/4, then see how far past 1 you land.",
    "ask": "How many fourths is that, and how many wholes?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "3 × 2 fifths is 6 fifths, and 5 fifths make 1 whole.",
    "ask": "What is the product as a mixed number?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 5 × 1/3 as a mixed number?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Count how many ninths are added.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Check each choice to see if the denominator is still 3.",
    "ask": "What is 7 × 1/3?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Change the improper fraction into wholes and halves.",
    "ask": "What is 9 × 1/2?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find the pieces left first, then multiply.",
    "ask": "How long are the pieces left?",
    "look_for": {

@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we read a line graph and find differences.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to read a line graph and find differences.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we find a difference on a line graph?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Read March and January, then subtract.",
    "ask": "How many more cars were sold in March?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "There is no point here, so we estimate.",
    "ask": "What is the heart rate at 2 and a half minutes?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Each small line is worth 5.",
    "ask": "How much did the heart rate go up?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find the Doha line first.",
    "ask": "How much warmer is Doha than London in April?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Go up from week 4 to the line, then across.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -110,20 +119,11 @@
    }
   },
   {
-   "n": 13,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the height at week 5?",
-   "look_for": {
-    "right": "80",
-    "mistake": "Reads 75 for 80: counts small lines wrong."
-   }
-  },
-  {
    "n": 14,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "15",
+    "right": "80",
     "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "80",
+    "right": "15",
     "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
@@ -141,12 +141,21 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
-    "right": "1: 80 · 2: 100 − 85 = 15 · 3: About 75 cm. There is no reading at 4 and a half weeks, only between 70 and 80.",
+    "right": "80",
     "mistake": "Reads 75 for 80: counts small lines wrong."
    }
   },
   {
    "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the height at week 5?",
+   "look_for": {
+    "right": "1: 80 · 2: 100 − 85 = 15 · 3: About 75 cm. There is no reading at 4 and a half weeks, only between 70 and 80.",
+    "mistake": "Reads 75 for 80: counts small lines wrong."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "How much does the heart rate fall?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Go up from week 4 to the line, then across to the scale.",
    "ask": "What height is the line at week 4?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the height at week 5?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Fewest means the lowest point on the line.",
    "ask": "Which month has the lowest point?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Look only at the Doha line.",
    "ask": "How many months is Doha above 25 °C?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find June first: half of April.",
    "ask": "What is the total for March, April and June?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check each sentence on the graph.",
    "ask": "Which sentences are true?",
    "look_for": {

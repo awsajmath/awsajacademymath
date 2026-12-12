@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we draw a bar model to decide whether to multiply or divide.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to divide by a decimal.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0.3 × 6?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 8.4 ÷ 4?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Draw the bar, then choose × or ÷.",
    "ask": "If the whole is unknown, do we multiply or divide?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "There are 7 equal parts of 0.18 kg.",
    "ask": "What is 0.18 × 7?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Share QR 29.40 into 7 equal parts.",
    "ask": "What is QR 29.40 ÷ 7?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "The box is 4 parts and the bar is 1 part.",
    "ask": "How much more is the box than the bar?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Share 12.6 g into 3 equal parts.",
    "ask": "What is 12.6 ÷ 3?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "There are 8 tables of 0.7 m.",
    "ask": "What is 0.7 × 8?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Find the cost, then subtract from QR 20.",
    "ask": "How much change does Sam get?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Now try this one on your own.",
    "ask": "What is the mass of 6 cakes?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Now try this one on your own.",
    "ask": "Which calculation finds the cost of 1 can?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Now try this one on your own.",
    "ask": "How much profit is made on each key ring?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which calculation finds the cost of 1 can?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How long is one rod?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Share QR 16.65 into 5 equal parts.",
    "ask": "How much did Huan save each week?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Eva jumped twice as far as Jack.",
    "ask": "How far did Jack jump?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find the price of 1 can at each shop.",
    "ask": "Which shop is cheaper for one can?",
    "look_for": {

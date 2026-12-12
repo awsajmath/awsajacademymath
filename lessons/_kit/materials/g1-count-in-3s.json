@@ -31,11 +31,11 @@
     "Warm-up 1",
     "Check 6",
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
     "We Do (slide 14)",
+    "We Do (slide 15)",
     "... 14 more"
    ]
   },
@@ -52,11 +52,11 @@
    "example": "Build towers of 3, 6, 9, 12, 15 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
-    "You Do (slide 16)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 17)",
     "2 · ★",
-    "You Do (slide 22)",
+    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -72,9 +72,9 @@
    "used_in": "lesson",
    "example": "Put a counter on 0 on a number track.",
    "sources": [
-    "I Do (slide 8)",
-    "You Do (slide 21)",
-    "You Do (slide 22)"
+    "I Do (slide 9)",
+    "You Do (slide 22)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -89,14 +89,14 @@
    "used_in": "lesson",
    "example": "Put a counter on 36 on a 100 square.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 13)",
+    "I Do (slide 10)",
     "We Do (slide 14)",
+    "We Do (slide 15)",
     "Exit 1",
     "Exit 2",
-    "You Do (slide 24)",
     "You Do (slide 25)",
-    "You Do (slide 27)",
+    "You Do (slide 26)",
+    "You Do (slide 28)",
     "... 3 more"
    ]
   },
@@ -113,13 +113,13 @@
    "example": "Make 20 plates of 3 (60).",
    "sources": [
     "Check 7",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "You Do (slide 17)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
     "1 · ★",
     "3 · ★",
-    "You Do (slide 20)",
+    "You Do (slide 21)",
     "... 3 more"
    ]
   },
@@ -135,7 +135,7 @@
    "used_in": "lesson",
    "example": "Put 12 counters for Khalid's stickers.",
    "sources": [
-    "You Do (slide 26)"
+    "You Do (slide 27)"
    ]
   },
   {

@@ -29,12 +29,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
     "... 13 more"
    ]
   },
@@ -52,12 +52,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
     "... 13 more"
    ]
   },
@@ -75,9 +75,9 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)"
+    "I Do (slide 9)",
+    "We Do (slide 11)"
    ]
   },
   {
@@ -107,8 +107,8 @@
    "used_in": "lesson",
    "example": "Use play coins: 52 dirhams. Add 2 ten coins.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 24)"
+    "We Do (slide 13)",
+    "You Do (slide 25)"
    ]
   },
   {

@@ -28,7 +28,7 @@
     "Warm-up 2",
     "Warm-up 4",
     "Check 5",
-    "We Do (slide 13)",
+    "We Do (slide 14)",
     "Exit 1",
     "Exit 2"
    ]
@@ -47,12 +47,12 @@
    "sources": [
     "Warm-up 3",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
     "... 10 more"
    ]
   },
@@ -83,14 +83,14 @@
    "used_in": "lesson",
    "example": "Copy the shape on grid paper. Fold the paper on the dashed line.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 7 more"
    ]
   },
@@ -106,14 +106,14 @@
    "used_in": "lesson",
    "example": "Or: a small mirror on the line shows where the image is.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 7 more"
    ]
   },

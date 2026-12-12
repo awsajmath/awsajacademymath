@@ -26,11 +26,11 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 13)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
     "1 · ★",
     "... 3 more"
    ]
@@ -48,8 +48,8 @@
    "example": "Move each counter to a five frame: 1 to 5.",
    "sources": [
     "Check 5",
-    "We Do (slide 10)",
-    "You Do (slide 19)"
+    "We Do (slide 11)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -65,11 +65,11 @@
    "example": "Make 2 hoops: 0 and not 0.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
     "... 2 more"
@@ -87,7 +87,7 @@
    "used_in": "lesson",
    "example": "Lay number cards 3, 0, 5.",
    "sources": [
-    "You Do (slide 18)"
+    "You Do (slide 19)"
    ]
   },
   {

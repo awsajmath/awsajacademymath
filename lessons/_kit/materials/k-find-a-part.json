@@ -29,10 +29,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 14)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
     "... 7 more"
    ]
   },
@@ -48,7 +48,7 @@
    "used_in": "lesson",
    "example": "Put 7 cubes on the whole circle of a part-whole mat.",
    "sources": [
-    "We Do (slide 10)"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -63,14 +63,14 @@
    "used_in": "lesson",
    "example": "Put 5 coins on the whole circle of a part-whole mat.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 12)",
+    "We Do (slide 12)",
     "You Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 9 more"
    ]
   },
@@ -101,7 +101,7 @@
    "used_in": "lesson",
    "example": "Put 5 coins on the whole circle of a part-whole mat.",
    "sources": [
-    "I Do (slide 7)"
+    "I Do (slide 8)"
    ]
   },
   {

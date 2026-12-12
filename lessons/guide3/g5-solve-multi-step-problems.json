@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Today we plan the steps to solve a word problem, and check that we answered the question.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to tell if a number is prime.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "How many centimeters are in 4 m?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which operation finds the eggs in 4 boxes?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Read it twice, then do one step at a time.",
    "ask": "What does left or spare tell us to do?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Find the boxes of each fruit first.",
    "ask": "How many 25 kg boxes make 300 kg?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Find all the seats first, then subtract the people.",
    "ask": "How many seats are on 6 coaches?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Find the length of one tile first.",
    "ask": "What is 40 ÷ 5?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find the bags left first.",
    "ask": "How many bags are left?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Now try this one on your own.",
    "ask": "How many are left?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Now try this one on your own.",
    "ask": "How many seats are empty?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Find the cost of each fruit first.",
    "ask": "What do 6 apples cost?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Now try this one on your own.",
    "ask": "How many does each person get?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "15 minutes is a quarter of an hour.",
    "ask": "How far does the car go in 1 hour?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Now try this one on your own.",
    "ask": "How many more stickers does B hold?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many people share the marbles?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Do they eat 9 candies or 9 bags?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find the total cost, then compare with QR 20.",
    "ask": "What do 7 pens cost?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find what they save in 1 week first.",
    "ask": "How much do they save each week?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find what they save in 1 week first.",
    "ask": "How many 7s are in 343?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Every child needs a bottle, so round the packs up.",
    "ask": "How many packs of 9 do we need?",
    "look_for": {

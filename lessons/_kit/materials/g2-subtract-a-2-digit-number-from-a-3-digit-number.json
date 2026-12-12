@@ -28,12 +28,12 @@
    "example": "Build 300 with 3 hundred counters.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 13)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
-    "You Do (slide 16)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
     "1 · ★",
     "... 5 more"
    ]
@@ -51,7 +51,7 @@
    "example": "Put 14 counters on 2 ten frames.",
    "sources": [
     "Warm-up 1",
-    "You Do (slide 22)"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -69,7 +69,7 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "We Do (slide 9)"
+    "We Do (slide 10)"
    ]
   },
   {
@@ -86,7 +86,7 @@
    "sources": [
     "Warm-up 3",
     "Warm-up 4",
-    "We Do (slide 9)"
+    "We Do (slide 10)"
    ]
   },
   {
@@ -116,7 +116,7 @@
    "used_in": "lesson",
    "example": "Cut a 212 cm string (or use a 212 bar).",
    "sources": [
-    "You Do (slide 15)",
+    "You Do (slide 16)",
     "3 · ★★"
    ]
   },

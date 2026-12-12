@@ -26,12 +26,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
     "... 11 more"
    ]
   },
@@ -51,10 +51,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
     "... 11 more"
    ]
   },
@@ -85,10 +85,10 @@
    "used_in": "lesson",
    "example": "Put the cards in a place value chart, ones under ones.",
    "sources": [
-    "We Do (slide 12)",
+    "We Do (slide 13)",
     "Exit 2",
-    "You Do (slide 19)",
-    "You Do (slide 20)"
+    "You Do (slide 20)",
+    "You Do (slide 21)"
    ]
   },
   {

@@ -26,13 +26,13 @@
    "example": "Take 33 counters.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
+    "I Do (slide 8)",
     "We Do (slide 11)",
-    "You Do (slide 15)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
     "3 · ★★★",
     "Exit 2",
-    "You Do (slide 19)",
+    "You Do (slide 20)",
     "... 1 more"
    ]
   },
@@ -50,12 +50,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "We Do (slide 9)",
-    "You Do (slide 13)",
+    "We Do (slide 10)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "2 · ★★",
-    "You Do (slide 22)",
+    "You Do (slide 23)",
     "... 1 more"
    ]
   },
@@ -86,7 +86,7 @@
    "used_in": "lesson",
    "example": "Put a counter on 3 on a hundred square.",
    "sources": [
-    "We Do (slide 10)",
+    "We Do (slide 11)",
     "Support line (Student sheet note)"
    ]
   },
@@ -102,7 +102,7 @@
    "used_in": "lesson",
    "example": "Count the notes in 3s: 3, 6, 9, 12, 15.",
    "sources": [
-    "We Do (slide 12)"
+    "We Do (slide 13)"
    ]
   },
   {

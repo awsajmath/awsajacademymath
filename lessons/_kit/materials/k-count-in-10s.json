@@ -26,12 +26,12 @@
    "sources": [
     "Warm-up 1",
     "Check 5",
-    "You Do (slide 11)",
     "You Do (slide 12)",
+    "You Do (slide 13)",
     "1 · ★",
     "2 · ★",
-    "You Do (slide 16)",
-    "You Do (slide 22)",
+    "You Do (slide 17)",
+    "You Do (slide 23)",
     "... 1 more"
    ]
   },
@@ -49,10 +49,10 @@
    "sources": [
     "Warm-up 3",
     "Check 7",
-    "We Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 13)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
     "3 · ★★",
     "Exit 1",
     "... 4 more"
@@ -71,13 +71,13 @@
    "example": "Put a bag of 10 cubes (or a ten rod) on each box you say.",
    "sources": [
     "Warm-up 3",
-    "We Do (slide 8)",
     "We Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 13)",
+    "We Do (slide 11)",
+    "You Do (slide 14)",
     "3 · ★★",
     "Exit 1",
-    "You Do (slide 17)",
+    "You Do (slide 18)",
     "... 2 more"
    ]
   },
@@ -96,8 +96,8 @@
     "Warm-up 3",
     "Warm-up 4",
     "Check 7",
-    "You Do (slide 18)",
-    "You Do (slide 19)"
+    "You Do (slide 19)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -114,12 +114,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "You Do (slide 11)",
     "You Do (slide 12)",
+    "You Do (slide 13)",
     "1 · ★",
     "2 · ★",
-    "You Do (slide 16)",
-    "You Do (slide 22)",
+    "You Do (slide 17)",
+    "You Do (slide 23)",
     "... 1 more"
    ]
   },
@@ -135,7 +135,7 @@
    "used_in": "lesson",
    "example": "Use a real bead string of 50 in color blocks of 10.",
    "sources": [
-    "I Do (slide 7)"
+    "I Do (slide 8)"
    ]
   }
  ],

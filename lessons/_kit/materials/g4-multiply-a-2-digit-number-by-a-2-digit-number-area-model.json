@@ -28,7 +28,7 @@
    "example": "Make 6 rows of 7 counters.",
    "sources": [
     "Warm-up 1",
-    "We Do (slide 12)",
+    "We Do (slide 13)",
     "Exit 2"
    ]
   },
@@ -46,12 +46,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
     "... 8 more"
    ]
   },
@@ -70,11 +70,11 @@
     "Warm-up 2",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 9 more"
    ]
   },
@@ -93,11 +93,11 @@
     "Warm-up 2",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 9 more"
    ]
   },
@@ -128,7 +128,7 @@
    "used_in": "lesson",
    "example": "Count out 15 tickets of QR 24 with play notes: QR 360.",
    "sources": [
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -143,14 +143,14 @@
    "used_in": "lesson",
    "example": "On squared paper, mark a rectangle 12 squares across and 5 down.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "... 11 more"
    ]
   },

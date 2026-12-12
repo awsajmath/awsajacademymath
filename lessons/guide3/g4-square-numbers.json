@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find square numbers and use the ² sign.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to find square numbers and use the ² sign.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 6 × 6?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is 6 × 6?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "Why is 16 a square number?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "The small 2 means times itself.",
    "ask": "What is 3²?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Check if any array has the same rows and columns.",
    "ask": "Is 12 a square number?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "5² is 5 times itself.",
    "ask": "What is 5²?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Check if each number is a number times itself.",
    "ask": "Which numbers are square numbers?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "The small 2 means 4 × 4.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,20 +110,11 @@
    }
   },
   {
-   "n": 12,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5 × 5?",
-   "look_for": {
-    "right": "25; 25",
-    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
-   }
-  },
-  {
    "n": 13,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "4; 49",
+    "right": "25; 25",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -123,7 +123,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "25; 25",
+    "right": "4; 49",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "b) 64",
+    "right": "25; 25",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "True, False (100), True",
+    "right": "b) 64",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "No. 25 and 36: 30 is between them.",
+    "right": "True, False (100), True",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "81; 31 tiles",
+    "right": "No. 25 and 36: 30 is between them.",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -168,12 +168,21 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 25 and 36: 30 is between them. · 7: 81; 31 tiles",
+    "right": "81; 31 tiles",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 5 × 5?",
+   "look_for": {
+    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 25 and 36: 30 is between them. · 7: 81; 31 tiles",
+    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "Is 25 a square number?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "A square number uses the same number twice.",
    "ask": "Why is 16 a square number?",
    "look_for": {

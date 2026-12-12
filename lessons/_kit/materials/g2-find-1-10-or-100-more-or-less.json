@@ -43,7 +43,7 @@
    "example": "Add one 10 counter: 255.",
    "sources": [
     "Warm-up 1",
-    "We Do (slide 10)"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -59,13 +59,13 @@
    "example": "Build 718: 7 flats, 1 rod, 8 cubes.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
+    "We Do (slide 15)",
     "... 12 more"
    ]
   },
@@ -85,10 +85,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
     "... 14 more"
    ]
   },
@@ -107,11 +107,11 @@
     "Warm-up 4",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 12 more"
    ]
   },
@@ -128,13 +128,13 @@
    "example": "Add 1 cube.",
    "sources": [
     "Check 5",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
+    "I Do (slide 10)",
+    "We Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "Exit 2",
-    "You Do (slide 19)",
+    "You Do (slide 20)",
     "... 2 more"
    ]
   },

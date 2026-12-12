@@ -31,11 +31,11 @@
     "Warm-up 2",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 17 more"
    ]
   },
@@ -54,11 +54,11 @@
     "Warm-up 2",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 16 more"
    ]
   },
@@ -75,12 +75,12 @@
    "example": "Count Tiny's parts: 3 cubes and 2 cubes is only 5.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "1 · ★",
     "... 6 more"
    ]
@@ -127,7 +127,7 @@
    "used_in": "lesson",
    "example": "Pick 2 digit cards, e.g. 5 and 9.",
    "sources": [
-    "You Do (slide 24)"
+    "You Do (slide 25)"
    ]
   },
   {

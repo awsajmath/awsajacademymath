@@ -29,9 +29,9 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 9)",
-    "You Do (slide 20)",
-    "You Do (slide 24)",
+    "I Do (slide 10)",
+    "You Do (slide 21)",
+    "You Do (slide 25)",
     "... 2 more"
    ]
   },
@@ -47,10 +47,10 @@
    "used_in": "lesson",
    "example": "Snap the 10 cubes into 1 rod.",
    "sources": [
-    "I Do (slide 7)",
-    "We Do (slide 13)",
-    "You Do (slide 27)",
-    "You Do (slide 30)",
+    "I Do (slide 8)",
+    "We Do (slide 14)",
+    "You Do (slide 28)",
+    "You Do (slide 31)",
     "Support line (Student sheet note)"
    ]
   },
@@ -66,8 +66,8 @@
    "used_in": "lesson",
    "example": "Snap the 10 cubes into 1 rod.",
    "sources": [
-    "I Do (slide 7)",
-    "You Do (slide 30)",
+    "I Do (slide 8)",
+    "You Do (slide 31)",
     "Support line (Student sheet note)"
    ]
   },
@@ -84,13 +84,13 @@
    "example": "Put 10 cubes on a ten frame: each cube is 1 one.",
    "sources": [
     "Warm-up 2",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
+    "We Do (slide 12)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
+    "We Do (slide 15)",
+    "You Do (slide 16)",
     "... 11 more"
    ]
   },
@@ -107,13 +107,13 @@
    "example": "Put 8 counters on a ten frame.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 15 more"
    ]
   },
@@ -130,7 +130,7 @@
    "example": "Roll or set 3 dice: 5, 3, 2.",
    "sources": [
     "Check 5",
-    "You Do (slide 29)",
+    "You Do (slide 30)",
     "Support line (Student sheet note)"
    ]
   }

@@ -28,12 +28,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 7 more"
    ]
   },
@@ -50,7 +50,7 @@
    "example": "Build 2 cube towers: 6 and 8.",
    "sources": [
     "Warm-up 4",
-    "We Do (slide 12)"
+    "We Do (slide 13)"
    ]
   },
   {
@@ -66,11 +66,11 @@
    "example": "Put 9 counters on a ten frame.",
    "sources": [
     "Check 6",
-    "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 21)"
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -85,8 +85,8 @@
    "used_in": "lesson",
    "example": "Make each domino with counters on a ten frame.",
    "sources": [
-    "We Do (slide 10)",
-    "You Do (slide 20)"
+    "We Do (slide 11)",
+    "You Do (slide 21)"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "used_in": "lesson",
    "example": "Put 7 buttons on each ten frame.",
    "sources": [
-    "We Do (slide 13)"
+    "We Do (slide 14)"
    ]
   },
   {

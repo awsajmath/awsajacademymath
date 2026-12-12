@@ -28,11 +28,11 @@
    "example": "Hold a cube.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
-    "You Do (slide 20)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
     "You Do (slide 21)",
-    "You Do (slide 23)"
+    "You Do (slide 22)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -47,7 +47,7 @@
    "used_in": "lesson",
    "example": "Put solids with fewer than 5 in a hoop.",
    "sources": [
-    "You Do (slide 22)"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -63,13 +63,13 @@
    "example": "Hold a cone and a tin.",
    "sources": [
     "Check 6",
-    "I Do (slide 8)",
-    "We Do (slide 11)",
+    "I Do (slide 9)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 10 more"
    ]
   },
@@ -85,12 +85,12 @@
    "used_in": "lesson",
    "example": "Put stickers on the vertices of each real solid.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 15)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
     "2 · ★★",
-    "You Do (slide 21)",
     "You Do (slide 22)",
-    "You Do (slide 25)"
+    "You Do (slide 23)",
+    "You Do (slide 26)"
    ]
   },
   {

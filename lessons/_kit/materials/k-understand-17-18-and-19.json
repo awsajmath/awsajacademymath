@@ -30,11 +30,11 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "... 14 more"
    ]
   },
@@ -52,12 +52,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
     "... 14 more"
    ]
   },
@@ -73,7 +73,7 @@
    "used_in": "lesson",
    "example": "Use a 20-bead rekenrek: slide 10 red beads.",
    "sources": [
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Support line (Student sheet note)"
    ]
   },
@@ -89,7 +89,7 @@
    "used_in": "lesson",
    "example": "Put 10 counters and 9 counters on a part-whole mat.",
    "sources": [
-    "You Do (slide 26)"
+    "You Do (slide 27)"
    ]
   },
   {
@@ -104,8 +104,8 @@
    "used_in": "lesson",
    "example": "Lay number cards 11 to 19 in order.",
    "sources": [
-    "We Do (slide 13)",
-    "You Do (slide 25)",
+    "We Do (slide 14)",
+    "You Do (slide 26)",
     "Support line (Student sheet note)"
    ]
   },

@@ -31,7 +31,7 @@
     "Warm-up 1",
     "Warm-up 4",
     "Check 7",
-    "We Do (slide 10)",
+    "We Do (slide 11)",
     "1 · ★"
    ]
   },
@@ -48,13 +48,13 @@
    "example": "Build 40 with 4 rods.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "2 · ★★",
     "3 · ★★★",
     "Exit 1",
-    "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 2 more"
    ]
   },
@@ -71,13 +71,13 @@
    "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "2 · ★★",
     "Exit 1",
-    "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 1 more"
    ]
   },
@@ -94,13 +94,13 @@
    "example": "Make a stick of 8 cubes.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "3 · ★★★",
     "Exit 1",
-    "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 1 more"
    ]
   },
@@ -131,7 +131,7 @@
    "used_in": "lesson",
    "example": "Put a counter on 32 on a number track.",
    "sources": [
-    "We Do (slide 10)",
+    "We Do (slide 11)",
     "1 · ★"
    ]
   },

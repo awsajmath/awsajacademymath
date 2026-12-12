@@ -31,10 +31,10 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
-    "You Do (slide 17)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
     "... 5 more"
    ]
   },
@@ -51,13 +51,13 @@
    "example": "Build 56 and 65 with rods and cubes.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
-    "You Do (slide 17)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
     "1 · ★",
     "4 · ★★★",
-    "You Do (slide 20)",
+    "You Do (slide 21)",
     "... 2 more"
    ]
   },
@@ -73,8 +73,8 @@
    "used_in": "lesson",
    "example": "Stack cubes for each amount (1 cube for each riyal). Stand them side by side.",
    "sources": [
-    "I Do (slide 8)",
-    "You Do (slide 15)",
+    "I Do (slide 9)",
+    "You Do (slide 16)",
     "2 · ★"
    ]
   },
@@ -105,14 +105,14 @@
    "used_in": "lesson",
    "example": "Put the coins for A and B in 2 trays.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 8 more"
    ]
   },
@@ -146,11 +146,11 @@
     "Warm-up 2",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 16 more"
    ]
   },

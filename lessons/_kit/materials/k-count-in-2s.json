@@ -29,9 +29,9 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
-    "I Do (slide 7)",
-    "We Do (slide 11)",
-    "You Do (slide 15)",
+    "I Do (slide 8)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
     "3 · ★★",
     "Exit 1",
     "Exit 2",
@@ -51,13 +51,13 @@
    "example": "Build a tower of 20 cubes in 2s.",
    "sources": [
     "Check 6",
-    "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 12 more"
    ]
   },
@@ -75,9 +75,9 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
-    "I Do (slide 7)",
-    "We Do (slide 11)",
-    "You Do (slide 15)",
+    "I Do (slide 8)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
     "3 · ★★",
     "Exit 1",
     "Exit 2",
@@ -111,7 +111,7 @@
    "used_in": "lesson",
    "example": "Lay a 0 to 20 number track. Hop a counter 2 boxes at a time from 0.",
    "sources": [
-    "You Do (slide 21)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -142,8 +142,8 @@
    "example": "Line up number cards 10 to 15.",
    "sources": [
     "Check 5",
-    "We Do (slide 10)",
-    "You Do (slide 23)"
+    "We Do (slide 11)",
+    "You Do (slide 24)"
    ]
   },
   {

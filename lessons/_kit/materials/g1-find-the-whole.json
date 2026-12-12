@@ -30,11 +30,11 @@
     "Warm-up 1",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 14 more"
    ]
   },
@@ -52,12 +52,12 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 12 more"
    ]
   },
@@ -74,7 +74,7 @@
    "example": "Cut 3 paper strips, each 3 cm.",
    "sources": [
     "Check 6",
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★★"
    ]
   },

@@ -521,7 +521,7 @@
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
-    if (sec.dataset.sec === 'Title') return;
+    if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
       // grid slides: each problem grows in its own box; one exit problem gets the full width
@@ -2113,7 +2113,7 @@
   // Shows, for the current slide: "This problem" (L.guideSlides[i]) then the notes for that part of the lesson
   // (L.guide[section]). "Whole guide" lists every part, with a link to the Guide D PDF.
   const G = L.guide || {}, GS = L.guideSlides || [];
-  const ORDER = ['Title', 'Warm-up', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
+  const ORDER = ['Title', 'Warm-up', 'Where we are', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
   const PART = { Title: 'Lesson snapshot', Sheet: 'Student sheet' };
   let guideWhole = false;
   // sheet view: which problem the guide is showing (follows scrolling, or a click on a problem)
