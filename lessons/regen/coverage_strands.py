@@ -29,6 +29,7 @@ import measure_params  # noqa: E402  (the Measurement types' and the mean's own 
 import clockmoney_params  # noqa: E402  (clock_read and money_count: the lesson's own question, frame and size)
 import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, jug, dial or thermometer style)
 import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
+import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -278,6 +279,8 @@ def _classify(text, grade, nyet, rules, pic=""):
 def _chart_ok(t, text, pic):
     """a chart type's match stands only when its params read from the picture (a dual bar chart, a chart of one bar
     and a question the generator does not ask are left out)"""
+    if t.startswith("bal_"):
+        return balance_params.ok(t, text, getattr(pic, "svg", ""))  # one tipped (or level) balance of the lesson's own kind
     return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
 
 
@@ -472,6 +475,10 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(clockmoney_params.wording(t, text, answer, pic))  # the lesson's question, answer frame and size (s, af)
     if t.startswith("rj_"):
         P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, jug, dial or thermometer style; af, st
+    if t.startswith("bal_"):
+        P.update(balance_params.wording(t, text, answer, pic, grade))  # the lesson's balance style, question and tier
+        P["key"] = None  # the tier is set here (no numbers to size it by)
+        return P
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))

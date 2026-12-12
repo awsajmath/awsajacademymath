@@ -1280,9 +1280,12 @@
       var it = ch.items.map(String), right = it[ch.right], why = ch.why || [];
       if (it.some(function (x, i) { return i !== ch.right && !why[i]; })) throw new Error('circle choices: every wrong item names its mistake');
       p.choices = { style: 'circle', items: it, letters: [], right: ch.right, why: why };
+      // circle a word in a printed sentence (L4 balances): ch.pre / ch.post are the words around the items
+      // ("The melon is" heavier / lighter "than the apple."); the renderers draw them on the same line
+      if (ch.pre != null || ch.post != null) { p.choices.pre = String(ch.pre || ''); p.choices.post = String(ch.post || ''); }
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
-      p.readAloud = [p.readAloud, it.join(', ') + '.'].join(' ');
+      p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
       return;
     }
     var L = LETTERS[ch.right];

@@ -50,6 +50,16 @@
     var tight = Math.min(top, w / ems(0.6, 0.5));
     if (tight > fs * 1.15) { pad = 0.6; gap = 0.5; fs = tight; }
     fs = Math.max(13, fs);
+    var ch = p.choices;
+    if (ch.pre != null || ch.post != null) {
+      // circle a word in a printed sentence: the words around the items sit on the same line ("The melon is heavier / lighter than the apple.")
+      var len = (ch.pre || '').length + (ch.post || '').length + it.join(' / ').length + 4;
+      var sfs = Math.max(13, Math.min(cm * 37.8 * 0.62, w / (len * 0.55)));
+      return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + sfs.toFixed(1) + 'px;--cg:.35em;flex-wrap:wrap;font-weight:400">' +
+        (ch.pre ? '<span>' + esc(ch.pre) + '</span>' : '') + it.map(function (x, i) {
+          return (i ? '<span>/</span>' : '') + '<span class="rg-ci' + (key && i === ch.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
+            ' style="padding:.15em .3em;font-weight:700">' + esc(x) + LOOP + '</span>'; }).join('') + (ch.post ? '<span>' + esc(ch.post) + '</span>' : '') + '</div>';
+    }
     return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + fs.toFixed(1) + 'px;--cg:' + gap + 'em">' +
       it.map(function (x, i) {
         return '<span class="rg-ci' + (key && i === p.choices.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
