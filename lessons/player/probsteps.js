@@ -1868,6 +1868,7 @@
         add(pi, 'size', [p.unk === 'r' ? null : p.r, p.unk === 'c' ? null : p.c, 'rows', 'row', 'columns', 'array', 'groups'], { i: 'size' });
         if (p.split) { add(pi, 'a', [p.split * p.c], { i: 'a' }); add(pi, 'b', [(p.r - p.split) * p.c], { i: 'b' }); }
         else for (let r = 1; r < p.r; r++) add(pi, 'row', [(r + 1) * p.c], { i: 'r' + r, optional: true });
+        if (p.check) { add(pi, 'whole', ['back to the whole'], { i: 'whole' }); add(pi, 'check', ['count up in', 'count in', 'count by'], { i: 'check', lastOk: true }); }
       } else if (v === 'shift') {
         add(pi, 'digits', [p.a, 'digit']); add(pi, 'move', ['move', 'place', 'left', 'zero', '0']);
       } else if (v === 'eq') {
@@ -2333,11 +2334,43 @@
     return { kind: 'arr', vis: 'arr', r: R, c: Cc, n: N, split, grp, unk, ans: A, visual: V,
       why: 'Why? ' + (split ? 'Point to the line that splits the array.' : unk === 'n' ? `Point to one ${grp ? 'group' : 'row'} of ${Cc}.` : unk === 'r' ? `Count the ${grp ? 'groups' : 'rows'}.` : `Count one ${grp ? 'group' : 'row'}.`) };
   }
+  // Tim 12 Dec: a fact found from a stand-in fact (split arrays: 5 × 6 + 4 × 6) ends back on the whole, counting up in
+  // the card's first number: 9 × 1 = 9 up to 9 × 6 = 54 (the L6 "Check it" look: strips of counters, the facts, the count)
+  function arrCheck(m, src) {
+    if (!m.split || m.unk !== 'n') return;
+    const pm = /(\d+)\s*[×x]\s*(\d+)/.exec(String(src.prompt || '') + ' ' + String(src.goal || '')); if (!pm) return;
+    const a = +pm[1], b = +pm[2]; if (a * b !== m.n || b > 12 || a > 12 || a < 2 || b < 2) return;
+    const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1)));
+    m.check = { a, b };
+    if (!src._check) { src._check = 1;
+      src.steps.push({ text: `Back to the whole: ${a} × ${b} = ${fmt(m.n)}.`, say: `Put the two parts back together. The whole array is ${a} × ${b}: ${fmt(m.n)}.`, ask: `How many rows in the whole array?` });
+      src.steps.push({ text: `Check: count up in ${a}s. ${list.join(', ')}.`, say: `Now the whole ${a} × ${b}. Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
+    m.why = `Why? ${b} jumps of ${a} make ${fmt(m.n)}, the same as our two parts.`;
+  }
+  function drawArrCheck(p, st) {
+    const a = p.check.a, b = p.check.b, sh = Math.min(46, 330 / b), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
+    const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + b * sh + 110);
+    let s = svgOpen(H, 'ps-arr ps-arrchk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
+    for (let k = 0; k < b; k++) {
+      const y = T0 + k * sh, cy = y + sh / 2, last = k === b - 1, dl = (k * 0.55).toFixed(2);
+      s += `<g style="opacity:0;animation:psChk .35s ease-out ${dl}s forwards">`;
+      s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(sh - 6).toFixed(1)}" rx="${((sh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
+      for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
+      s += `<rect x="${fx}" y="${(y + 3).toFixed(1)}" width="250" height="${(sh - 6).toFixed(1)}" rx="6" fill="#fff" stroke="${last ? C.res : '#9AA5B4'}" stroke-width="${last ? 4 : 2}"/>`;
+      s += T(fx + 125, cy + Math.min(11, sh * 0.25), `${a} × ${k + 1} = ${fmt(a * (k + 1))}`, ` text-anchor="middle" font-size="${Math.min(30, sh * 0.62).toFixed(0)}" font-weight="${last ? 800 : 600}" fill="${last ? C.res : '#222'}"`);
+      s += '</g>';
+    }
+    const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1))), ly = T0 + b * sh + 52;
+    s += `<g style="opacity:0;animation:psChk .35s ease-out ${(b * 0.55).toFixed(2)}s forwards">` + `<text x="${x0}" y="${ly}" font-size="34" font-weight="700" fill="#222">${list.slice(0, -1).join(', ')}, <tspan font-size="38" font-weight="800" fill="${C.res}">${list[b - 1]}</tspan></text>` + '</g>';
+    return s + '<style>@keyframes psChk{from{opacity:0}to{opacity:1}}</style></svg>';
+  }
   function drawArr(p, st) {
+    if (p.check && (st.now.includes('check') || st.final)) return drawArrCheck(p, st);
+    if (p.check && st.now.includes('whole')) return drawArr(Object.assign({}, p, { split: 0, check: null, wholeView: true }), Object.assign({}, st, { now: [], done: [], final: false }));
     const R = p.r, Cn = p.c, d = Math.min(56, 520 / Cn, 280 / R), rad = d * 0.4, w = Cn * d, h = R * d, x0 = 200 + (520 - w) / 2, y0 = 62;
-    const H = Math.round(y0 + h + (p.split ? 16 : 76)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
+    const H = Math.round(y0 + h + (p.split ? 40 : 90)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
     const RED = ['#E53935', '#8E1B19'], GOLD = ['#F6C445', '#8A6400'], unit = p.grp ? 'groups' : 'rows';
-    let s = svgOpen(H, 'ps-arr', 'array') + `<rect x="${(x0 - 180).toFixed(1)}" y="0" width="${(w + 180 + (p.split ? 250 : 110)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
+    let s = svgOpen(H, 'ps-arr', 'array') + `<rect x="${(x0 - 220).toFixed(1)}" y="0" width="${(w + 220 + (p.split ? 290 : 150)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
     const sizeOn = lit('size'), q = k => p.unk === k && !st.final;
     s += T(x0 + w / 2, y0 - 22, q('c') ? '?' : Cn, ` text-anchor="middle" font-size="38" font-weight="800" fill="${p.unk === 'c' && st.final ? C.res : sizeOn ? C.nowText : '#222'}"`);
     for (let r = 0; r < R; r++) {
@@ -2357,7 +2390,7 @@
       s += T(x0 - 26, ys + B * d / 2 + 12, B + ' rows', ` text-anchor="end" font-size="34" font-weight="800" fill="${GOLD[1]}"`);
       s += T(x0 + w + 30, y0 + p.split * d / 2 + 12, aOn ? `${p.split} × ${Cn} = ${fmt(p.split * Cn)}` : `${p.split} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('a') ? C.nowText : RED[1]}"`);
       s += T(x0 + w + 30, ys + B * d / 2 + 12, bOn ? `${B} × ${Cn} = ${fmt(B * Cn)}` : `${B} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('b') ? C.nowText : GOLD[1]}"`);
-    } else if (st.final) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
+    } else if (st.final || p.wholeView) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
     return s + '</svg>';
   }
   function drawPwb(p, st) {
@@ -3189,7 +3222,7 @@
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
-      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
+      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0 && pb0.kind === 'arr') arrCheck(pb0, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
