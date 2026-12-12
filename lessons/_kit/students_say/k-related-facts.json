@@ -19,6 +19,7 @@
   "feba95f569": "*Subtract undoes add*. / Take away one part. / The other part is left. | 10 + 7 = 17. / So 17 − 7 = [10].",
   "78f53d9b2a": "6 and 2 make 8. / Subtract starts / with the *whole*. | 2 + 6 = 8 is [true]. / 8 − 6 = 2 is [true]. / 6 − 8 = 2 is [false].",
   "c602001fba": "Whole 17, parts 10 and 7. / Subtract starts / with the *whole*. | I circle [10 + 7 = 17], / [17 − 7 = 10] / and [7 + 10 = 17].",
-  "c5028d1e89": "Parts change places / in *add* facts, / not in subtract facts. | 13 − 4 = [9]. / The whole comes first. / I circle [No]."
+  "c5028d1e89": "Parts change places / in *add* facts, / not in subtract facts. | 13 − 4 = [9]. / The whole comes first. / I circle [No].",
+  "9229127c65": "The *whole* is / the parts together. | 4 and 8 / make [12]. / 4 + 8 = [12]."
  }
 }

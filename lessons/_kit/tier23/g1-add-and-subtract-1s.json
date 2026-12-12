@@ -29,6 +29,11 @@
   "42adc0c908": "Smaller: 35 + 1 first (1 jump). Then 35 + 2.",
   "0ec4f26382": "Smaller: start at 19, count back 3 first. Then count back 13.",
   "84fe3fd2b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "b19adf9eda": "Smaller: start at 5, count on 2 first. Then count on 7."
+  "b19adf9eda": "Smaller: start at 5, count on 2 first. Then count on 7.",
+  "735dc4d280": "Smaller: 1 ten and 4 ones first. Then 3 tens and 4 ones.",
+  "f2c1537b13": "Smaller: start at 19, count back 3 first. Then count back 13.",
+  "2ba2171394": "Smaller: 1 more than 1 and 1 less than 6 first. Then 71 + 1 and 86 − 1.",
+  "a5b1355c3c": "Smaller: start at 5, count on 2 first. Then count on 7.",
+  "6b3583339c": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

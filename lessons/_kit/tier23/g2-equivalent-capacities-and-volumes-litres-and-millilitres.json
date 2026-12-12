@@ -25,6 +25,7 @@
   "8382f32cf8": "Prerequisite first: 5 + 5 = 10. Then 500 + 500 = 1,000.",
   "64a8a8d5d0": "Prerequisite first: 45 + 55 = 100. Then 450 + 550 = 1,000.",
   "ac6fc8272a": "Fewer: check a) and b) only. Then c) and d).",
-  "944f27e475": "Give the first step: half of 1,000 is 500 is written. Student halves 500."
+  "944f27e475": "Give the first step: half of 1,000 is 500 is written. Student halves 500.",
+  "a882e08f2a": "Prerequisite first: 75 + 25 = 100. Then 750 + 250 = 1,000."
  }
 }

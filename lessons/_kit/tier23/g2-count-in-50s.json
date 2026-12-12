@@ -27,6 +27,8 @@
   "9f322de8c2": "Smaller: 4 coins first (200). Then 10 coins, then 11.",
   "ad279baeaa": "Fewer: 50 less than 200 only. Then 50 more than 950.",
   "c7bc218454": "Prerequisite first: 50 more than 950. Then ask, is Tiny right, 100?",
-  "f38db372a3": "Give the first step: each step is 50 is written. Student counts from 500 to the arrow."
+  "f38db372a3": "Give the first step: each step is 50 is written. Student counts from 500 to the arrow.",
+  "dc5b2e858d": "Fewer: do 50 more than 150 only, on a line marked in 50s.",
+  "033af88f2b": "Prerequisite first: 5 + 5 = 10. Then 5 tens + 5 tens = 10 tens."
  }
 }

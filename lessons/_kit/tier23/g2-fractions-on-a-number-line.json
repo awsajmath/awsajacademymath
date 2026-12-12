@@ -25,6 +25,7 @@
   "8feb8d7ec9": "Smaller: count 5 gaps, then 5 more: 10. Then say 1 tenth.",
   "19a2cf246a": "Smaller: 2 parts first (1 line at the middle). Then 4 parts.",
   "030a8563e9": "Choice of 2: show only A and B. Start at 0 and jump 1 gap.",
-  "50679c3a6c": "Prerequisite first: jump the gaps and count 5. Then ask, is it 1 sixth or 1 fifth?"
+  "50679c3a6c": "Prerequisite first: jump the gaps and count 5. Then ask, is it 1 sixth or 1 fifth?",
+  "a14cdb4560": "Choice of 2: show only A and B. Start at 0 and jump 1 gap."
  }
 }
