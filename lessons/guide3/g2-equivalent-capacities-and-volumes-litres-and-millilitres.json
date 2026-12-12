@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we make 1 liter with milliliters.", "ask": "How many mL make 1 L?", "look_for": {"right": "1,000 mL", "mistake": "Saying 100 mL make 1 L."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What mass does the scale show?", "look_for": {"right": "1: 13 · 2: 1 kg 400 g · 3: 45 · 4: 1:35", "mistake": "Writing 1 kg 4 g for 1 kg 400 g."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 93 − 48?", "look_for": {"right": "1: 13 · 2: 1 kg 400 g · 3: 45 · 4: 1:35", "mistake": "Writing 55: working out 8 − 3."}},
-  {"n": 4, "say": "Look at our path: today we make 1 liter with milliliters.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to make 1 liter with milliliters.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we make 1 liter with milliliters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read the volume in a jug in liters and milliliters.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 100 − 30?", "look_for": {"right": "5: 70 · 6: 1,000 · 7: 250", "mistake": "Writing 7, not 70."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "5: 70 · 6: 1,000 · 7: 250", "mistake": "Writing 400 for 1,000 ÷ 4."}},
   {"n": 7, "say": "1 L is the same as 1,000 mL.", "ask": "What do we add to 750 mL to make 1 L?", "look_for": {"right": "250 mL", "mistake": "Saying 100 mL = 1 L."}},

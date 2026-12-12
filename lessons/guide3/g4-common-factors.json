@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find the common factors of two numbers.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find the common factors of two numbers.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find common multiples of two numbers.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

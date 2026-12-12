@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find missing angles in isosceles and equilateral triangles.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find missing angles in isosceles and equilateral triangles.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find a missing angle in a triangle because the angles add to 180°.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

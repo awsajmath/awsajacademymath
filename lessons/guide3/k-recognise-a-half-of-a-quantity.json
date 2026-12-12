@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will find halves.", "ask": "What will we learn today?", "look_for": {"right": "Tell when a group is split into halves: 2 equal groups.", "mistake": "Says yes to any 2 groups."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cubes are there?", "look_for": {"right": "1: 5 · 2: the triangle (on the right) · 3: 21 · 4: 8", "mistake": "Counts a cube twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater: 12 or 21?", "look_for": {"right": "1: 5 · 2: the triangle (on the right) · 3: 21 · 4: 8", "mistake": "Circles 12 for 3: mixes up the tens and ones."}},
-  {"n": 4, "say": "Today we tell when a group is split into halves.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to tell when a group is split into halves.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we tell when a group is split into halves.", "ask": "What did we learn last lesson?", "look_for": {"right": "Tell if an object or a shape is cut into fourths.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many apples are there?", "look_for": {"right": "5: 5 · 6: No · 7: 2", "mistake": "Counts an apple twice."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many groups are circled?", "look_for": {"right": "5: 5 · 6: No · 7: 2", "mistake": "Writes 4 for C: counts the stars, not the groups."}},
   {"n": 7, "say": "Let's find halves: 2 equal groups.", "ask": "What does “half” mean?", "look_for": {"right": "Half means 1 of 2 equal groups.", "mistake": "Calls any 2 groups halves, equal or not."}},

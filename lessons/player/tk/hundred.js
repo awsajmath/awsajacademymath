@@ -87,6 +87,38 @@
       });
       return out;
     },
+    // Show me (M18, the Part A demo look): a + b or a − b on the chart, the problem's own numbers. Start on a (yellow), jump
+    // the tens a row at a time (orange arrows), count on or back the ones (green), land on the answer (blue) and say why
+    demo(ctx, P) {
+      const ex = P && P.ex; if (!ex || (ex.op !== '+' && ex.op !== '-') || !ctx.start) return null;
+      const S0 = JSON.parse(ctx.start), lo = S0.start, hi = S0.start + S0.rows * 10 - 1;
+      let { a, b, r } = ex; const miss = ex.miss === 'b' || b == null;
+      if (miss) { if (!Number.isInteger(r) || !Number.isInteger(a)) return null; b = ex.op === '+' ? r - a : a - r; }
+      else r = ex.op === '+' ? a + b : a - b;
+      if (![a, b, r].every(Number.isInteger) || b <= 0 || b > 99 || a < lo || r < lo || a > hi || r > hi) return null;
+      const up = ex.op === '-', t = Math.floor(b / 10), o = b % 10, sg = up ? '−' : '+', E = TK.EQ, SP = (c, x) => `<span class="dm-${c}">${x}</span>`;
+      const C = { y: '#fde68a', o: '#ffd8b5', g: '#cdeedb', a: '#9fc0f2' }, mid = a + (up ? -10 : 10) * t;
+      const rowOf = v => Math.floor((v - lo) / 10);
+      const fit = S => { S.r0 = Math.max(0, Math.min(S.r0, rowOf(Math.min(a, r)))); S.r1 = Math.min(S.rows - 1, Math.max(S.r1, rowOf(Math.max(a, r)))); };
+      const steps = [{ say: `Start at ${SP('y', a)}.`, run: S => { fit(S); S.jumps = []; S.sh = {}; S.sh[a] = C.y; } }];
+      if (t) steps.push({ say: `${up ? 'Jump up' : 'Jump down'} ${t} row${t === 1 ? '' : 's'}: ${up ? 'take away' : 'add'} ${SP('o', t * 10)}.` +
+        (t <= 4 ? ` ${Array.from({ length: t }, (_, i) => a + (up ? -10 : 10) * (i + 1)).join(', ')}.` : ` ${a} ${sg} ${t * 10} = ${mid}.`),
+        run: S => { for (let i = 0; i < t; i++) { const f = a + (up ? -10 : 10) * i, g = f + (up ? -10 : 10); S.jumps.push([f, g]); S.col['j' + (S.jumps.length - 1)] = '#e07a1f'; S.sh[g] = C.o; } S.sh[mid] = C.o; } });
+      if (o) steps.push({ say: `Count ${up ? 'back' : 'on'} ${SP('g', o)}: ${Array.from({ length: o }, (_, i) => mid + (up ? -1 : 1) * (i + 1)).join(', ')}.`,
+        run: S => { for (let i = 1; i <= o; i++) S.sh[mid + (up ? -i : i)] = C.g; } });
+      const so = miss ? `So ${a} ${sg} ${SP('a', b)} = ${r}.` : `So ${a} ${sg} ${b} = ${SP('a', r)}.`;
+      steps.push({ say: (miss ? `${SP('o', t * 10)} and ${SP('g', o)} make ${SP('a', b)}.` : `We land on ${SP('a', r)}.`) + `<br>${so}`,
+        run: S => { S.sh[r] = C.a; S.rev['q' + r] = true; } });
+      const eq = miss ? done => `${E.g(a)}${E.op(ex.op)}${E.a(b, done)}<span class="eq-op">=</span>${E.g(r)}` : done => `${E.g(a)}${E.op(ex.op)}${E.g(b)}<span class="eq-op">=</span>${E.a(r, done)}`;
+      return steps.length >= 2 && steps.length <= 6 ? { eq, steps } : null;
+    },
+    // the chart reaches the sum's numbers (a 1 to 100 square for 95 + 12 becomes the 120 chart; a window shows their rows)
+    fromSum(c, ex) {
+      if (ex.op !== '+' && ex.op !== '-') return null;
+      const r = ex.miss === 'b' ? ex.r : ex.op === '+' ? ex.a + ex.b : ex.a - ex.b, big = Math.max(ex.a || 0, r || 0);
+      if (!Number.isInteger(big) || big <= 100 || big > 120 || int(c.end, 100) >= 120) return null;
+      return Object.assign({}, c, { end: 120 });
+    },
     summary: ctx => { const s = ctx.s; return { start: s.start, rows: s.rows, window: [s.r0, s.r1], shaded: Object.keys(s.sh).map(Number).sort((a, b) => a - b), mult: s.mult, hidden: s.hid.filter(v => !ctx.shown('q' + v)), jumps: s.jumps.map(j => j.slice(0, 2)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx, G = geo(s);

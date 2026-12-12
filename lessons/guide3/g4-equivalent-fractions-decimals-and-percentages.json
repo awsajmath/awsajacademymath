@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we write the same amount as a fraction, a decimal and a percentage.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to write the same amount as a fraction, a decimal and a percentage.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to write a percent as a decimal and a decimal as a percent.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

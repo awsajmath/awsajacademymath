@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we divide to find one part, then take more parts.", "ask": "What is 3/4 of 12?", "look_for": {"right": "9", "mistake": "Says 3: finds one fourth and stops."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 45 + 32?", "look_for": {"right": "1: 20 · 2: 7:30 · 3: 77 · 4: 90 dirhams", "mistake": "Writes 14 for 45 + 32: adds all the digits."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How much money is there?", "look_for": {"right": "1: 20 · 2: 7:30 · 3: 77 · 4: 90 dirhams", "mistake": "Writing 4: counting the coins."}},
-  {"n": 4, "say": "Look at our path: today we find a non-unit fraction of a set.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to find a non-unit fraction of a set.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we find a non-unit fraction of a set.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a unit fraction of a set.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 12 ÷ 4?", "look_for": {"right": "5: 3 · 6: 5 · 7: 4", "mistake": "Writing 8: subtracting."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which number is the denominator of 3/4?", "look_for": {"right": "5: 3 · 6: 5 · 7: 4", "mistake": "Circles 3 for 7: picks the top number, the numerator."}},
   {"n": 7, "say": "Divide by the denominator, then multiply by the numerator.", "ask": "What do we divide by first?", "look_for": {"right": "The denominator.", "mistake": "Dividing by the numerator."}},
