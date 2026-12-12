@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will measure length in centimeters.", "ask": "What will we learn today?", "look_for": {"right": "I can measure length in centimeters with a ruler.", "mistake": "Starts at the ruler's edge or at 1."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 7 · 4: 18", "mistake": "Counts a star twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "How many in all?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 7 · 4: 18", "mistake": "Box 3: writes 1, takes away instead of adding."}},
-  {"n": 4, "say": "Today we measure length in centimeters with a ruler.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to measure length in centimeters with a ruler.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we measure length in centimeters with a ruler.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure how long something is with cubes.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which pencil is longer?", "look_for": {"right": "5: the top pencil · 6: 6 · 7: 8", "mistake": "A: circles the thicker pencil, not the longer one."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What number is missing?", "look_for": {"right": "5: the top pencil · 6: 6 · 7: 8", "mistake": "C: writes 9, skips 8."}},
   {"n": 7, "say": "Let's learn 3 words: centimeter, ruler and length.", "ask": "What does “centimeter” mean?", "look_for": {"right": "A centimeter is a small unit of length.", "mistake": "Thinks a centimeter can be any size."}},

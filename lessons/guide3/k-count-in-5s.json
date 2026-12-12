@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will count in 5s: 5, 10, 15, 20.", "ask": "What will we learn today?", "look_for": {"right": "I can count in 5s.", "mistake": "Counts 1 by 1."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What number is missing?", "look_for": {"right": "1: 8 · 2: the triangle (in the middle) · 3: 17 · 4: 40", "mistake": "Writes 7 for 1: counts on by 1, not by 2."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater: 17 or 13?", "look_for": {"right": "1: 8 · 2: the triangle (in the middle) · 3: 17 · 4: 40", "mistake": "Circles 13 for 3: picks the smaller number."}},
-  {"n": 4, "say": "Look at our path: today we count in 5s.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to count in 5s.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we count in 5s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 2s.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many fingers on 1 hand?", "look_for": {"right": "5: 5 · 6: 30 · 7: 10", "mistake": "Writes 4 for A: misses the thumb."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many dots in the ten frame?", "look_for": {"right": "5: 5 · 6: 30 · 7: 10", "mistake": "Says 9 for C: loses count going 1 by 1."}},
   {"n": 7, "say": "Let's count in 5s.", "ask": "What does “count in 5s” mean?", "look_for": {"right": "Count in 5s means say 5, 10, 15, 20.", "mistake": "Counts 1 by 1, not one 5 at a time."}},

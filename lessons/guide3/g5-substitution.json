@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we substitute a number for a letter.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to substitute a number for a letter.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to use a letter for a number we do not know.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {
