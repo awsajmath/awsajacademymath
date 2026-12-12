@@ -531,7 +531,7 @@ body.fill .filllist .fillin .ylist li{flex:1 1 auto;height:auto;min-height:0;fon
 body.fill .filllist .fillin .ylist .st{font-size:44px;width:140px}
 body.fill .filllist .fillin .ylist .badge{width:62px;height:62px;font-size:30px}
 body.fill .filllist .fillin .ylist.ans li{font-size:48px;margin-top:0}body.fill .filllist .fillin .ylist.ans .a{font-size:52px;width:460px}
-body.fill .fillin .chips{width:680px;gap:26px}body.fill .fillin .chip{font-size:40px}
+body.fill .fillin .chips{width:680px;gap:26px}body.fill .fillin .learn.lsplit{margin-top:0}body.fill .fillin .learn.lsplit .chips{width:auto;max-width:100%}body.fill .fillin.fillearn{display:grid;grid-template-columns:auto auto;column-gap:40px;row-gap:10px;align-items:center;justify-content:center;align-content:center}body.fill .fillin.fillearn>.learn{grid-column:1;grid-row:1;text-align:left}body.fill .fillin.fillearn>.lvis{grid-column:2;grid-row:1;margin:0!important}body.fill .fillin.fillearn>:not(.learn):not(.lvis){grid-column:1 / span 2}body.fill .fillin .chip{font-size:40px}
 body.fill .fillin .chip .arw{font-size:36px}body.fill .fillin .chip .arw span{font-size:42px}body.fill .fillin .chip .arw i{font-size:30px}
 body.fill .fillcell .aval{font-size:60px}
 /* You Do rows with a drawing: the words before the drawing stay one line box (player.js yqWrap) */

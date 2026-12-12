@@ -93,33 +93,15 @@
   },
   {
    "n": 11,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What fraction is 10 out of 40?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: swimming 90°, running 80°, basketball 70° · 3: 360 ÷ 60 = 6° each. Chicken 20 × 6 = 120°. Fish 96 ÷ 6 = 16 people.",
-    "mistake": "Writes 10/30 for 1: puts 10 over the other children, not the total 40."
+    "right": "apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 12,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How many people chose fish?",
-   "look_for": {
-    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: swimming 90°, running 80°, basketball 70° · 3: 360 ÷ 60 = 6° each. Chicken 20 × 6 = 120°. Fish 96 ÷ 6 = 16 people.",
-    "mistake": "Writes 96 people for 3: uses the angle as the number of people."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 360 ÷ 24?",
-   "look_for": {
-    "right": "15°. red 120°, blue 150°, green 90°.",
-    "mistake": "Writes 10° each: does 360 ÷ 36, not 360 ÷ 24."
-   }
-  },
-  {
-   "n": 14,
    "say": "Say each fact together.",
    "ask": "How many degrees is a fourth of a pie chart?",
    "look_for": {
@@ -128,7 +110,43 @@
    }
   },
   {
+   "n": 13,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "swimming 90°, running 80°, basketball 70°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "How many chose fish?",
+   "look_for": {
+    "right": "360 ÷ 60 = 6° each",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
    "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many people chose fish?",
+   "look_for": {
+    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: 360 · 3: swimming 90°, running 80°, basketball 70° · 4: 360 ÷ 60 = 6° each",
+    "mistake": "Writes 96 people for 3: uses the angle as the number of people."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 360 ÷ 24?",
+   "look_for": {
+    "right": "15°. red 120°, blue 150°, green 90°.",
+    "mistake": "Writes 10° each: does 360 ÷ 36, not 360 ÷ 24."
+   }
+  },
+  {
+   "n": 17,
    "say": "Count the parts for each fraction.",
    "ask": "How many eighths is 1/4?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Find the degrees for 1 person first.",
    "ask": "What is the fish angle?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "The angles must add to 360°.",
    "ask": "Do 120 + 90 + 80 + 70 make 360?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Add Omar's angles.",
    "ask": "What do they add to?",
    "look_for": {

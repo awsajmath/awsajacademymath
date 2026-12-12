@@ -90,7 +90,8 @@ def _order(boxes):
         return a[4] <= b[1] or a[0] >= b[3] or a[2] >= b[5]
     while rest:
         for a in rest:
-            if all(a is b or not covers(b, a) for b in rest):
+            if all(a is b or not covers(a, b) for b in rest):    # picture fixes (G5): was covers(b, a), which drew
+                # the front / upper box first, so the lower box's top face painted over the upper box's front
                 out.append(a); rest.remove(a); break
         else:
             out += rest; break

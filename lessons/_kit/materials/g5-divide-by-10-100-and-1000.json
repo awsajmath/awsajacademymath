@@ -30,7 +30,7 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
-    "... 10 more"
+    "... 13 more"
    ]
   },
   {
@@ -50,10 +50,10 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
+    "You Do (slide 14)",
     "1 · ★",
-    "2 · ★",
-    "3 · ★",
-    "... 3 more"
+    "Exit 2",
+    "... 4 more"
    ]
   },
   {
@@ -114,5 +114,5 @@
   }
  ],
  "support_line": "Place value chart (thousands to thousandths), counters, Gattegno chart.",
- "problems_scanned": 36
+ "problems_scanned": 34
 }

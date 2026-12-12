@@ -129,15 +129,33 @@
   },
   {
    "n": 15,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "Where does the first arrow point?",
+   "say": "Now try this one on your own.",
+   "ask": "Where does the arrow point?",
    "look_for": {
-    "right": "1: 4,000,000 · 2: 100,000; 300,000 · 3: 2,000,000; 4,000,000",
-    "mistake": "Counting the marks, not the intervals."
+    "right": "4,000,000",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "100,000",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "2,000,000",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is each interval worth?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is each interval worth?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Find the midpoint of the line first.",
    "ask": "What number is at the arrow?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "The difference is 1,000,000 in 10 intervals.",
    "ask": "What are the 2 marks?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "There are 4 intervals.",
    "ask": "Where does the arrow point?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find 4,000,000 and 5,000,000 on the line first.",
    "ask": "Where do you draw the arrow?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "Each interval is worth 100,000.",
    "ask": "Which estimate is best?",
    "look_for": {
@@ -200,7 +218,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 25,
    "say": "Read A and B, then subtract.",
    "ask": "What is B − A?",
    "look_for": {
@@ -209,7 +227,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "The end is the same distance past 6,000,000.",
    "ask": "What is the end?",
    "look_for": {
@@ -218,7 +236,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 27,
    "say": "Find the difference, then halve it.",
    "ask": "What is the midpoint?",
    "look_for": {
@@ -227,7 +245,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 28,
    "say": "10,000,000 ÷ 5 = 2,000,000.",
    "ask": "Is the arrow at 7,500,000?",
    "look_for": {
@@ -236,7 +254,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 29,
    "say": "Let's find halfway between 3,000,000 and 4,000,000.",
    "ask": "Is Tiny right?",
    "look_for": {

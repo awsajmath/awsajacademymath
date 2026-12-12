@@ -111,15 +111,60 @@
   },
   {
    "n": 13,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What goes inside the ( ) for 1?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 3 × (4 + 5) · 2: 6 × (9 − 2) · 3: B: 2 × (20 + 30) · 4: Subtract 6 from 15, then multiply by 2. · 5: 4 · 6: (12 + 8) ÷ 4 = 5",
-    "mistake": "Writing 12 + 8 ÷ 4 for 6: no ( )."
+    "right": "3 ×",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "6 ×",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "B: 2 ×",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "Subtract 6 from 15, then multiply by 2.",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "(12 + 8) ÷ 4 = 5",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many of 2,345 + 678 are in 4 × (2,345 + 678)?",
    "look_for": {
@@ -128,7 +173,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How many of 3,456 + 128 are there?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Do not work it out; look at the number outside the ( ).",
    "ask": "Which has more of 48 + 25?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Look at the sign before the 3.",
    "ask": "Which sign makes it 3 times as large?",
    "look_for": {

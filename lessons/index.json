@@ -7,7 +7,7 @@
    "path": "lessons/g1-10-more-10-less/",
    "sheet": "lessons/g1-10-more-10-less/sheet.pdf",
    "extra": "lessons/g1-10-more-10-less/extra.pdf",
-   "slides": 23,
+   "slides": 25,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 13",
    "ccss": "1.NBT.C.5"
   },
@@ -498,7 +498,7 @@
    "path": "lessons/g1-divide-by-5/",
    "sheet": "lessons/g1-divide-by-5/sheet.pdf",
    "extra": "lessons/g1-divide-by-5/extra.pdf",
-   "slides": 16,
+   "slides": 22,
    "wrm": "WRM Year 2 · Spring Block 2 · Step 16",
    "ccss": "3.OA.A.2, 3.OA.C.7",
    "enrichment": true
@@ -945,7 +945,7 @@
    "path": "lessons/g1-missing-number-problems/",
    "sheet": "lessons/g1-missing-number-problems/sheet.pdf",
    "extra": "lessons/g1-missing-number-problems/extra.pdf",
-   "slides": 19,
+   "slides": 21,
    "wrm": "WRM Year 2 · Autumn Block 2 · Step 21",
    "ccss": "1.OA.D.8"
   },
@@ -991,7 +991,7 @@
    "path": "lessons/g1-numbers-to-20/",
    "sheet": "lessons/g1-numbers-to-20/sheet.pdf",
    "extra": "lessons/g1-numbers-to-20/extra.pdf",
-   "slides": 20,
+   "slides": 31,
    "wrm": "WRM Year 2 · Autumn Block 1 · Step 1",
    "ccss": "1.NBT.B.2"
   },
@@ -1504,7 +1504,7 @@
    "path": "lessons/g2-add-and-subtract-10s/",
    "sheet": "lessons/g2-add-and-subtract-10s/sheet.pdf",
    "extra": "lessons/g2-add-and-subtract-10s/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 3",
    "ccss": "2.NBT.B.5, 2.NBT.B.8"
   },
@@ -1550,7 +1550,7 @@
    "path": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
    "sheet": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/sheet.pdf",
    "extra": "lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/extra.pdf",
-   "slides": 20,
+   "slides": 24,
    "wrm": "Custom CCSS lesson · #13",
    "ccss": "2.MD.B.6, 2.NBT.B.5"
   },
@@ -1595,7 +1595,7 @@
    "path": "lessons/g2-add-two-numbers-across-a-10/",
    "sheet": "lessons/g2-add-two-numbers-across-a-10/sheet.pdf",
    "extra": "lessons/g2-add-two-numbers-across-a-10/extra.pdf",
-   "slides": 21,
+   "slides": 23,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 13",
    "ccss": "2.NBT.B.7"
   },
@@ -1628,7 +1628,7 @@
    "path": "lessons/g2-add-up-to-four-two-digit-numbers/",
    "sheet": "lessons/g2-add-up-to-four-two-digit-numbers/sheet.pdf",
    "extra": "lessons/g2-add-up-to-four-two-digit-numbers/extra.pdf",
-   "slides": 18,
+   "slides": 23,
    "wrm": "Custom CCSS lesson · #9",
    "ccss": "2.NBT.B.6"
   },
@@ -1788,7 +1788,7 @@
    "path": "lessons/g2-count-in-50s/",
    "sheet": "lessons/g2-count-in-50s/sheet.pdf",
    "extra": "lessons/g2-count-in-50s/extra.pdf",
-   "slides": 23,
+   "slides": 29,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 14",
    "ccss": "2.NBT.A.2"
   },
@@ -2009,7 +2009,7 @@
    "path": "lessons/g2-estimate-answers/",
    "sheet": "lessons/g2-estimate-answers/sheet.pdf",
    "extra": "lessons/g2-estimate-answers/extra.pdf",
-   "slides": 23,
+   "slides": 20,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 20",
    "ccss": "2.NBT.B.7, 3.NBT.A.1"
   },
@@ -2225,7 +2225,7 @@
    "path": "lessons/g2-make-decisions/",
    "sheet": "lessons/g2-make-decisions/sheet.pdf",
    "extra": "lessons/g2-make-decisions/extra.pdf",
-   "slides": 22,
+   "slides": 25,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 22",
    "ccss": "2.NBT.B.5, 2.NBT.B.7"
   },
@@ -2266,11 +2266,11 @@
   {
    "id": "G2_Measure_capacity_and_volume_in_millilitres",
    "grade": "G2",
-   "title": "Measure capacity and volume in millilitres",
+   "title": "Measure capacity and volume in milliliters",
    "path": "lessons/g2-measure-capacity-and-volume-in-millilitres/",
    "sheet": "lessons/g2-measure-capacity-and-volume-in-millilitres/sheet.pdf",
    "extra": "lessons/g2-measure-capacity-and-volume-in-millilitres/extra.pdf",
-   "slides": 21,
+   "slides": 25,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 7",
    "ccss": "2.MD.B.6, 3.MD.A.2",
    "enrichment": true
@@ -2326,7 +2326,7 @@
    "path": "lessons/g2-measure-mass-in-grams/",
    "sheet": "lessons/g2-measure-mass-in-grams/sheet.pdf",
    "extra": "lessons/g2-measure-mass-in-grams/extra.pdf",
-   "slides": 19,
+   "slides": 24,
    "wrm": "WRM Year 3 · Spring Block 4 · Step 2",
    "ccss": "3.MD.A.2",
    "enrichment": true
@@ -2384,7 +2384,7 @@
    "path": "lessons/g2-multiples-of-10/",
    "sheet": "lessons/g2-multiples-of-10/sheet.pdf",
    "extra": "lessons/g2-multiples-of-10/extra.pdf",
-   "slides": 21,
+   "slides": 26,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 1",
    "ccss": "2.NBT.A.2, 3.NBT.A.3"
   },
@@ -2405,7 +2405,7 @@
    "path": "lessons/g2-multiples-of-5-and-10/",
    "sheet": "lessons/g2-multiples-of-5-and-10/sheet.pdf",
    "extra": "lessons/g2-multiples-of-5-and-10/extra.pdf",
-   "slides": 21,
+   "slides": 26,
    "wrm": "WRM Year 3 · Autumn Block 3 · Step 4",
    "ccss": "2.NBT.A.2, 2.OA.C.4"
   },
@@ -2496,7 +2496,7 @@
    "path": "lessons/g2-number-line-to-1000/",
    "sheet": "lessons/g2-number-line-to-1000/sheet.pdf",
    "extra": "lessons/g2-number-line-to-1000/extra.pdf",
-   "slides": 22,
+   "slides": 28,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 10",
    "ccss": "2.MD.B.6, 2.NBT.A.1"
   },
@@ -2527,7 +2527,7 @@
    "path": "lessons/g2-order-numbers-to-1000/",
    "sheet": "lessons/g2-order-numbers-to-1000/sheet.pdf",
    "extra": "lessons/g2-order-numbers-to-1000/extra.pdf",
-   "slides": 21,
+   "slides": 25,
    "wrm": "WRM Year 3 · Autumn Block 1 · Step 13",
    "ccss": ""
   },
@@ -2627,7 +2627,7 @@
    "path": "lessons/g2-reasoning-with-fractions-of-an-amount/",
    "sheet": "lessons/g2-reasoning-with-fractions-of-an-amount/sheet.pdf",
    "extra": "lessons/g2-reasoning-with-fractions-of-an-amount/extra.pdf",
-   "slides": 23,
+   "slides": 25,
    "wrm": "WRM Year 3 · Summer Block 1 · Step 6",
    "ccss": "3.NF.A.1, 3.OA.A.3",
    "enrichment": true
@@ -2672,7 +2672,7 @@
    "path": "lessons/g2-related-calculations/",
    "sheet": "lessons/g2-related-calculations/sheet.pdf",
    "extra": "lessons/g2-related-calculations/extra.pdf",
-   "slides": 17,
+   "slides": 22,
    "wrm": "WRM Year 3 · Spring Block 1 · Step 2",
    "ccss": "3.NBT.A.3, 3.OA.B.5",
    "enrichment": true
@@ -2808,7 +2808,7 @@
    "path": "lessons/g2-solve-problems-with-time/",
    "sheet": "lessons/g2-solve-problems-with-time/sheet.pdf",
    "extra": "lessons/g2-solve-problems-with-time/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "WRM Year 3 · Summer Block 3 · Step 12",
    "ccss": "2.MD.C.7, 3.MD.A.1",
    "enrichment": true
@@ -2908,7 +2908,8 @@
    "title": "Subtract two numbers (across a 10)",
    "path": "lessons/g2-subtract-two-numbers-across-a-10/",
    "sheet": "lessons/g2-subtract-two-numbers-across-a-10/sheet.pdf",
-   "slides": 17,
+   "extra": "lessons/g2-subtract-two-numbers-across-a-10/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Year 3 · Autumn Block 2 · Step 15",
    "ccss": "2.NBT.B.7"
   },
@@ -3415,7 +3416,7 @@
    "path": "lessons/g3-complete-a-symmetric-figure/",
    "sheet": "lessons/g3-complete-a-symmetric-figure/sheet.pdf",
    "extra": "lessons/g3-complete-a-symmetric-figure/extra.pdf",
-   "slides": 22,
+   "slides": 24,
    "wrm": "WRM Year 4 · Summer Block 4 · Step 8",
    "ccss": "3.G.A.1, 4.G.A.3",
    "enrichment": true
@@ -3427,7 +3428,7 @@
    "path": "lessons/g3-convert-between-analogue-and-digital-times/",
    "sheet": "lessons/g3-convert-between-analogue-and-digital-times/sheet.pdf",
    "extra": "lessons/g3-convert-between-analogue-and-digital-times/extra.pdf",
-   "slides": 17,
+   "slides": 24,
    "wrm": "WRM Year 4 · Summer Block 3 · Step 3",
    "ccss": "3.MD.A.1"
   },
@@ -3539,7 +3540,7 @@
    "path": "lessons/g3-describe-translation-on-a-grid/",
    "sheet": "lessons/g3-describe-translation-on-a-grid/sheet.pdf",
    "extra": "lessons/g3-describe-translation-on-a-grid/extra.pdf",
-   "slides": 22,
+   "slides": 25,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 5",
    "ccss": "",
    "enrichment": true
@@ -4656,7 +4657,7 @@
    "path": "lessons/g3-triangles/",
    "sheet": "lessons/g3-triangles/sheet.pdf",
    "extra": "lessons/g3-triangles/extra.pdf",
-   "slides": 20,
+   "slides": 23,
    "wrm": "WRM Year 4 · Summer Block 4 · Step 4",
    "ccss": "3.G.A.1"
   },

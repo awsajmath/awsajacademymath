@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Common factors",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Common_factors-exit-1",
+   "n": 1,
+   "prompt": "List all the factors of 24.",
+   "kind": "text",
+   "answer_line": "24:",
+   "read_aloud": "Say: \"List all the factors of 24.\"",
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "source_lesson": {
+    "title": "Common factors",
+    "url": "lessons/g5-common-factors/",
+    "problem": "Exit 1"
+   },
+   "answer": "1, 2, 3, 4, 6, 8, 12, 24",
+   "answer_full": "1, 2, 3, 4, 6, 8, 12, 24",
+   "work": "<p class=\"frame\" style=\"line-height:11mm\">24: <span class=\"wl\" style=\"display:inline-block;width:10em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we list all the factors of 24.",
+    "ell": "Read it aloud. Point to the stem strip.",
+    "tier2": "Times table square allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Common_factors-exit-2",
+   "n": 2,
+   "prompt": "What are the common factors of 24 and 30?",
+   "kind": "text",
+   "answer_line": "30:\nCommon:",
+   "read_aloud": "Say: \"What are the common factors of 24 and 30?\"",
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "source_lesson": {
+    "title": "Common factors",
+    "url": "lessons/g5-common-factors/",
+    "problem": "Exit 2"
+   },
+   "answer": "30: 1, 2, 3, 5, 6, 10, 15, 30. Common: 1, 2, 3, 6.",
+   "answer_full": "30: 1, 2, 3, 5, 6, 10, 15, 30. Common: 1, 2, 3, 6.",
+   "work": "<p class=\"frame\" style=\"line-height:11mm\">30: <span class=\"wl\" style=\"display:inline-block;width:10em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p><p class=\"frame\" style=\"line-height:11mm\">Common: <span class=\"wl\" style=\"display:inline-block;width:10em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the common factors of 24 and 30.",
+    "ell": "Read it aloud. Point to the word “common”.",
+    "tier2": "Allow the 24 list from question 1."
+   }
+  }
+ ]
+}

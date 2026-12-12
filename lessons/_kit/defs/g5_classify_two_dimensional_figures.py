@@ -10,6 +10,12 @@ Every picture is our own: shapes with equal-side ticks (red), parallel arrows (b
 from lessons import BOX, SBOX, choices, lines, _gd  # noqa: F401
 from defs._cc_b1 import dotgrid
 from defs._cc_b6 import quad, quads_row, tree, cubes, triangle_angles, frame, vis, finish, sheet_guide, warm_guide
+from defs._yb56 import big_pic
+
+# picture fixes (G5): the shapes print large on the sheet, so their ticks, arrows and right-angle marks can be read
+_quad0, _quads_row0 = quad, quads_row
+quad = lambda *a, **k: big_pic(_quad0(*a, **k), 4)
+quads_row = lambda *a, **k: big_pic(_quads_row0(*a, **k), 4)
 
 NAMES = ["quadrilateral", "parallelogram", "rectangle", "rhombus", "square"]
 TF = choices(["True", "False"])

@@ -42,7 +42,7 @@ def plain(s):
     s = strip_svgs(s)
     # a stacked fraction with an answer box as numerator or denominator ("[ ]/100") goes to "box/100" text too, so the
     # slide stacks it again with the box in place (picture fixes G3, audit rows 240 and 248: "[ ] 100" read as 2 numbers)
-    _fx = r'\s*(<span class="box[^"]*"[^>]*></span>|\d+)\s*'
+    _fx = r'\s*(<span class="box[^"]*"[^>]*></span>|\d{1,3}(?:,\d{3})+|\d+)\s*'   # "1,000" too (picture fixes G5: "[ ] 1,000")
     s = re.sub(rf'<span class="sfrac(?: fbox)?"><span class="fn">{_fx}</span><span class="fd">{_fx}</span></span>',
                lambda m: f'{m.group(1)}/{m.group(2)}' if 'box' in m.group(0) else m.group(0), s)
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', _box_mark, s)
@@ -56,6 +56,8 @@ def plain(s):
     s = re.sub(r"<[^>]+>", " ", s)
     s = H.unescape(s)
     s = "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in s.split("\n"))
+    # no space between an answer box and the comma or mark after it ("35, [box], 45", not "35, [box] , 45"; M13, Tim 10 Dec)
+    s = re.sub(r"(\u27e7|_{3,}) +(?=[,.;:?!])", r"\1", s)
     return re.sub(r"\n+", "\n", s).strip()
 
 # ---------- joined answer boxes on the slides (Tim, 4 Dec; DESIGN_RULES section 1, Option 2): the same boxes as the
@@ -125,11 +127,18 @@ def fitwrap(body):
     return body
 
 
+# an answer with a letter for the unknown: "x + 5 = 9", "2x + 3 = 11", "4c = 12" (not units: "5 m", "2 h"; not "3 x 4")
+ALGEBRA = re.compile(r"(?:^|[=+\-−×÷(]\s*)\d*[a-fi-kn-qt-z](?![A-Za-z.])\s*[+\-−×÷=]|\d[a-fi-kn-qt-z](?![A-Za-z])")
+
+
 def map_blanks(t, a):
     """the number for each "___" in the text t, read from the answer a by the words around each blank (Tim, 4 Dec:
     "78 is between ___ and ___. 78 rounds to ___" with "78 is between 70 and 80. ... 78 rounds to 80." gives 70, 80, 80).
     None if a blank cannot be matched to a number."""
     parts = re.split(r"_{3,}", t or ""); a = H.unescape(a or ""); pos = 0; out = []
+    # an equation with a letter for the unknown ("2x + 3 = 11" for "___ = 11"): the blank holds the expression, not a
+    # number, so no blank gets a number ("3" was read from "+ 3 = 11"; check_answer_boxes, merge with main 11 Dec)
+    if ALGEBRA.search(a): return None
     words = lambda s: re.sub(r"[^\w]+", " ", s.lower()).split()
     num = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
     for i in range(len(parts) - 1):
@@ -153,7 +162,8 @@ def _blank_fallback(parts, a):
     the sentence itself, in order, when there is exactly one per blank ("35,000 · 30,000")."""
     n = len(parts) - 1
     if n == 1 and num_of(a): return [num_of(a)]
-    num = r"(?<![\w.,])(\d{1,3}(?:,\d{3})+|\d+)(?![\w,]\d)"
+    # a decimal is one number ("0.56", not "0" for the box after "56/100 ="; merge with main, 11 Dec)
+    num = r"(?<![\w.,])(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)(?![\w,.]\d)"
     have = set(re.findall(num, " ".join(parts)))
     ns = [x for x in re.findall(num, a) if x not in have]
     return ns if len(ns) == n else None
@@ -259,6 +269,10 @@ def key_words_text(L):
     """key_words as plain text for the player's guide panel (it shows text): "more than (>)", never "(&gt;)"."""
     return [dict(k, w=H.unescape(k["w"]), m=H.unescape(k["m"])) for k in key_words(L)]
 def mark_choices(s):
+    # a stacked fraction inside a choice ("a) 3/4") goes back to "n/d" text first, so the lazy match below does not stop
+    # at the fraction's own </span> (picture fixes G5, audit row 175: "a) 3 4 b) 75 100" read as whole numbers)
+    s = re.sub(r'<span class="mixw">(\d+)</span>\s*(?=<span class="sfrac)', r"\1 ", s or "")
+    s = re.sub(r'<span class="sfrac"><span class="fn">\s*(\d+)\s*</span><span class="fd">\s*([\d,]+)\s*</span></span>', r"\1/\2", s)
     s = re.sub(r'<span class="ch">(.*?)</span>', lambda m: _CH0 + re.sub(r"<[^>]+>", "", m.group(1)) + _CH1, s or "", flags=re.S)
     return re.sub(r'<span class="pick">(.*?)</span>', lambda m: _PK0 + re.sub(r"<[^>]+>", "", m.group(1)) + _PK1, s, flags=re.S)
 def lines_html(t):
@@ -616,7 +630,7 @@ def slide(sec, inner, notes="", answer=""):
     def _fb(m):
         n, d = m.group(1), m.group(2)
         return frac_html(SBOX if n.startswith('_') else n, SBOX if d.startswith('_') else d)
-    inner = re.sub(r"(?<![\w/])(_{3,}|\d+|\u27e6!?[\d,.:]+\u27e7)\s*/\s*(_{3,}|\d+|\u27e6!?[\d,.:]+\u27e7)(?![\w/])",
+    inner = re.sub(r"(?<![\w/])(_{3,}|\d+|\u27e6!?[\d,.:]+\u27e7)\s*/\s*(_{3,}|\d{1,3}(?:,\d{3})+(?![\d,])|\d+|\u27e6!?[\d,.:]+\u27e7)(?![\w/])",
                    lambda m: _fb(m) if '_' in m.group(0) or '\u27e6' in m.group(0) else m.group(0), inner)
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
@@ -720,8 +734,9 @@ def build(L, youdo=None, extra=None, exits=None):
                     + '</div>' for k in key_words(L))
     chips = ('<style>.chip .arw{margin:6px 0 0 4px;font-size:30px;color:#1E6F66}.chip .arw span{font-family:"Noto Naskh Arabic","Geeza Pro",'
              '"Segoe UI","DejaVu Sans",sans-serif;font-size:34px}.chip .arw i{font-size:24px;color:#555}</style>' + chips)
+    # the key words and the picture are two blocks, so the player's picture rule sizes the picture on its own (job 1d-2, M8)
     S.append(slide("Learn", bar("Let's learn", T, "Learn") +
-                   f'<div class="learn"><div class="chips">{chips}</div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}</div>'
+                   f'<div class="learn lsplit"><div class="chips">{chips}</div></div>{visual({k: I[k] for k in ("img", "svg") if I.get(k)}, "lvis")}'
                    f'<div class="rule">Rule: {I["rule"]}</div><div class="say">Say it: “{esc(I["stem"])}”</div>',
                    notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
                               do="Point to the picture as you say the rule.")))

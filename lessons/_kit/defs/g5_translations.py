@@ -47,9 +47,9 @@ L = dict(
     ccss="5.G.A.1",
     wrm="WRM Year 6 · Summer Block 2 · Step 4",
     prereq=[
-        dict(q=f'Write the coordinates of P.{vis(G(qgrid(-4, 4, -4, 4, cell=30, pts=[(2, -3, "P")]), 6))}{XY}', a="(2, −3)",
+        dict(q=f'Write the coordinates of P.{vis(G(qgrid(-4, 4, -4, 4, cell=40, fs=24, pts=[(2, -3, "P")]), 6))}{XY}', a="(2, −3)",
              slide="Point P is 2 right and 3 down. What are its coordinates?"),
-        dict(q=f'Count 2 left from 1.{vis(uniq(nline(-3, 3, mark=1)))}{big("{B}")}', a="−1",
+        dict(q=f'Count 2 left from 1.{vis(G(nline(-3, 3, mark=1), 3))}{big("{B}")}', a="−1",
              slide="What number is 2 left of 1?"),
         dict(q="A translation is a ... Circle one." + choices(["slide", "flip", "turn"]), a="slide",
              slide="Is a translation a slide, a flip or a turn?"),

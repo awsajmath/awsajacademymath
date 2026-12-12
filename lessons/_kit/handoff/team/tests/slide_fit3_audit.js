@@ -7,7 +7,7 @@
 // - buttons: every Steps / Regenerate button sits inside its own problem box (the box, the list row, or the slide under
 //   its title bar).
 // Measured in the player (A+ layout, guide open, "I can" on: ?stems=auto), in slide px (1600 x 900).
-//   node slide_fit3_audit.js PORT [out.jsonl] [--sizes=1366x768,1920x1080] [--only=regex] [--every=N] [--part=i/n] [--jobs=4]
+//   node slide_fit3_audit.js PORT [out.jsonl] [--sizes=1366x768,1920x1080] [--only=regex] [--every=N] [--part=i/n] [--jobs=4] [--sec=Learn]
 // Writes one JSON line per hit; prints counts per check. Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -16,6 +16,7 @@ const args = process.argv.slice(2);
 const PORT = +(args.find(a => /^\d+$/.test(a)) || 8977);
 const OUT = args.find(a => /\.jsonl$/.test(a)) || '';
 const opt = (k, d) => { const a = args.find(x => x.startsWith('--' + k + '=')); return a ? a.split('=')[1] : d; };
+const SEC = opt('sec', '');
 const SIZES = opt('sizes', '1366x768,1920x1080').split(',').map(s => s.split('x').map(Number));
 const ONLY = new RegExp(opt('only', '.'));
 const EVERY = +opt('every', 1), JOBS = +opt('jobs', 4);
@@ -65,7 +66,7 @@ const MEASURE = (RULE) => {
     .filter(b => { const c = b.closest('.rgb, .psb, .pm'); const h = c && (c.parentElement.closest('.wcell, .ccell, .ecell, .acell, .ylist > li, section')); return h === host || (!h && host === sec); })
     .map(b => ({ kind: 'button', name: (b.textContent || b.title || '').trim().slice(0, 12), r: R(b.getBoundingClientRect()), el: b }));
   const blocks = (area, skip) => { const inn = area && (area.querySelector(':scope > .fillin') || area); if (!inn) return [];
-    return [...inn.children].filter(e => vis(e) && !e.matches(SKIP)).map(e => ({ kind: e.matches('.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn') ? 'picture' : 'words', name: e.className.split(' ')[0] + ':' + txt(e), r: ink(e, skip), el: e })).filter(x => x.r); };
+    return [...inn.children].filter(e => vis(e) && !e.matches(SKIP)).map(e => ({ kind: e.matches('.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn:has(> .lvis)') ? 'picture' : 'words', name: e.className.split(' ')[0] + ':' + txt(e), r: ink(e, skip), el: e })).filter(x => x.r); };
   const pairCheck = (items, where) => {
     for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
       const a = items[i], b = items[j];
@@ -164,7 +165,9 @@ if (require.main === module) (async () => {
         await p.waitForFunction(() => (!document.querySelector('script[src*="probsteps"]') || (window.AwsajSteps && window.AwsajSteps.ready)), null, { timeout: 20000 }).catch(() => {});
         await wait(600);
         const n = await p.evaluate(() => window.AwsajPlayer.slides.length);
+        const secs = await p.evaluate(() => window.AwsajPlayer.slides.map(s => s.dataset.sec));
         for (let i = 0; i < n; i++) {
+          if (SEC && secs[i] !== SEC) continue;      // --sec=Learn: measure only that section's slides
           await p.evaluate(i => window.AwsajPlayer.show(i), i);
           await wait(220);
           let m = await p.evaluate(MEASURE, 0.85);
