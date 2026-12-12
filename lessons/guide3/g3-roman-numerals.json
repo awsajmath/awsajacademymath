@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we read and write Roman numerals to 100.", "ask": "What is X worth?", "look_for": {"right": "X is 10.", "mistake": "Reads X as a times sign."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 48 ÷ 6?", "look_for": {"right": "1: 8 · 2: 6 vertices · 3: 65 dh · 4: 6/9", "mistake": "Circles 2/9: thinks the smaller number is greater."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 50 dh + 10 dh + 5 dh?", "look_for": {"right": "1: 8 · 2: 6 vertices · 3: 65 dh · 4: 6/9", "mistake": "Writes 5 vertices: misses a corner."}},
-  {"n": 4, "say": "Look at our path: today we read and write Roman numerals to 100.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to read and write Roman numerals to 100.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we read and write Roman numerals to 100.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to order numbers to 10,000 from smallest to greatest and from greatest to smallest.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Is IV 4 or 6?", "look_for": {"right": "5: 4 · 6: 9 · 7: 2", "mistake": "Says IX is 11: adds the I."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "Why is IX 9?", "look_for": {"right": "5: 4 · 6: 9 · 7: 2", "mistake": "Says IV is 6: adds the I instead of subtracting."}},
   {"n": 7, "say": "Read left to right and add, but a smaller value before a bigger one subtracts.", "ask": "What is XL?", "look_for": {"right": "XL is 50 − 10 = 40.", "mistake": "Says XL is 60: adds the X."}},

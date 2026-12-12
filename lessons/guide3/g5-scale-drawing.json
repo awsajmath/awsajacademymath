@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we read and draw scale drawings on squared paper.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to read and draw scale drawings on squared paper.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find the fractions in a ratio, and a ratio from a fraction.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

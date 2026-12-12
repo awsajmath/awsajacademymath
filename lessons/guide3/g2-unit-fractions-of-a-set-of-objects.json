@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find a unit fraction of a set.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find a unit fraction of a set.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to say when all the equal parts make 1 whole.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

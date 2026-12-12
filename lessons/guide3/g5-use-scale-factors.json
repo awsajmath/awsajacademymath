@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we enlarge a shape by a scale factor and find a scale factor.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to enlarge a shape by a scale factor and find a scale factor.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to read and draw scale drawings on squared paper.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

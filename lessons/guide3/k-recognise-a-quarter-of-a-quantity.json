@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will find fourths.", "ask": "What will we learn today?", "look_for": {"right": "Tell when a group is split into fourths: 4 equal groups.", "mistake": "Says fourth for 2 groups."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cubes are there?", "look_for": {"right": "1: 6 · 2: the circle (in the middle) · 3: 14 · 4: 8", "mistake": "Counts a cube twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is smaller, 19 or 14?", "look_for": {"right": "1: 6 · 2: the circle (in the middle) · 3: 14 · 4: 8", "mistake": "Circles 19: picks the bigger number."}},
-  {"n": 4, "say": "Today we tell when a group is split into fourths.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to tell when a group is split into fourths.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we tell when a group is split into fourths.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a fourth: 1 of 4 equal parts.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Are the 2 groups halves?", "look_for": {"right": "5: Yes · 6: 4 · 7: 4", "mistake": "Circles No: does not see the 2 groups are equal."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many groups are circled?", "look_for": {"right": "5: Yes · 6: 4 · 7: 4", "mistake": "Says 1 for C: counts the stars in one group."}},
   {"n": 7, "say": "Let's find fourths: 4 equal groups.", "ask": "What does “fourth” mean?", "look_for": {"right": "Fourth means 1 of 4 equal groups.", "mistake": "Calls 2 equal groups fourths."}},

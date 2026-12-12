@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we use a fact we know to find related facts.", "ask": "If 3 × 4 = 12, what is 12 ÷ 4?", "look_for": {"right": "3", "mistake": "Says 8: takes 4 away from 12, not uses 3 × 4 = 12."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 10 ÷ 2?", "look_for": {"right": "1: 16 · 2: 5 · 3: 85 dh · 4: 59", "mistake": "Writing 8 for 10 ÷ 2: subtracting."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is the total of 50 dh, 25 dh and 10 dh?", "look_for": {"right": "1: 16 · 2: 5 · 3: 85 dh · 4: 59", "mistake": "Writing 3: counting the coins."}},
-  {"n": 4, "say": "Today we use a fact we know to find related multiplication and division facts.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to use a fact we know to find related multiplication and division facts.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we use a fact we know to find related multiplication and division facts.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to share into equal groups and make groups of a size to divide.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 3 × 4?", "look_for": {"right": "5: 10 · 6: 12 · 7: 4", "mistake": "Writing 7 for 3 × 4: adding."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 12 ÷ 3?", "look_for": {"right": "5: 10 · 6: 12 · 7: 4", "mistake": "Writing 9 for 12 ÷ 3: subtracting."}},
   {"n": 7, "say": "One array gives 4 facts.", "ask": "If 3 × 4 = 12, what is 12 ÷ 3?", "look_for": {"right": "4", "mistake": "Says 3: mixes up 12 ÷ 3 and 12 ÷ 4."}},

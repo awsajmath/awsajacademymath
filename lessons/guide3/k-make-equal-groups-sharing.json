@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we share things into equal groups.", "ask": "What will we learn today?", "look_for": {"right": "I can share things into equal groups.", "mistake": "Grabs a handful for each group, not 1 at a time."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cubes are there?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 18 · 4: 70", "mistake": "Counts a cube twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater, 15 or 18?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 18 · 4: 70", "mistake": "Circles 15: picks the smaller number."}},
-  {"n": 4, "say": "Today we share things into equal groups.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to share things into equal groups.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we share things into equal groups.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to put things into equal groups and count the groups.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many candies are there?", "look_for": {"right": "5: 8 · 6: Yes · 7: 8", "mistake": "Counts a candy twice."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What is double 4?", "look_for": {"right": "5: 8 · 6: Yes · 7: 8", "mistake": "Writes 5: adds 1, not 4."}},
   {"n": 7, "say": "Let's share things into equal groups.", "ask": "What does “share” mean?", "look_for": {"right": "Share means give 1 to each group at a time.", "mistake": "Makes groups that are not equal."}},
