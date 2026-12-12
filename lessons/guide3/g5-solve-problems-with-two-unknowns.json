@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Today we find 2 unknowns from a sum and a difference, or a sum and a multiple.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find 2 unknowns from a sum and a difference, or a sum and a multiple.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find all the pairs of values for an equation with 2 unknowns.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

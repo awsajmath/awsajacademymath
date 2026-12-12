@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we measure mass in grams and read a scale.", "ask": "What unit do we use for light things?", "look_for": {"right": "Grams. We write g.", "mistake": "Says kilograms for a paper clip."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "Which side went down?", "look_for": {"right": "1: 13 · 2: melon · 3: < · 4: 58", "mistake": "Box 3: writes > because 5 is more than 4."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 36 + 22?", "look_for": {"right": "1: 13 · 2: melon · 3: < · 4: 58", "mistake": "Box 4: writes 13, adding all the digits: 3 + 6 + 2 + 2."}},
-  {"n": 4, "say": "Look at our path: today we measure mass in grams.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to measure mass in grams.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we measure mass in grams.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a balance to find which is heavier or lighter.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about mass.", "ask": "Which side went up?", "look_for": {"right": "5: apple · 6: 70 · 7: 16", "mistake": "5: says the side that went up is heavier."}},
   {"n": 6, "say": "Let's check each answer together.", "ask": "What is 50 + 20?", "look_for": {"right": "5: apple · 6: 70 · 7: 16", "mistake": "7: writes 15 after 14."}},
   {"n": 7, "say": "Add the weights that balance, or read the pointer.", "ask": "What do 10 g and 2 g make?", "look_for": {"right": "12 g.", "mistake": "Counts the weights, not their value."}},

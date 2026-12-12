@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find the area of a right-angled triangle.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find the area of a right-angled triangle.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find the area of a triangle.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {
