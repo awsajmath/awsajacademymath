@@ -140,7 +140,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 'use strict';
 // Strand plug-ins live in lessons/regen/strands/<name>.js. A file that is not there yet is skipped.
 // Add ?strands=a,b to load other names. Every type they register shows in the Type menu.
-const STRAND_FILES = ['addsub', 'multdiv', 'fractions', 'measure', 'clockmoney', 'rulerjug', 'charts'];
+const STRAND_FILES = ['addsub', 'multdiv', 'fractions', 'measure', 'clockmoney', 'rulerjug', 'charts', 'compare'];
 const CPV = new Set(Object.keys(Regen.TYPES));
 const owner = {};
 const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };
@@ -247,7 +247,7 @@ function problemHTML(p, opts) {
   return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
-    (p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
+    (p.choices && p.choices.style === 'picture' ? '' /* circle the picture (compare.js): the key picture loops it */ : p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }

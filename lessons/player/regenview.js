@@ -255,7 +255,9 @@
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
         (side ? '<div class="rg-side">' + fr + '<div class="rg-pic">' + p.picture + '</div></div>' : (big ? '' : fr) +
         (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>')) +
-        (p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
+        // circle the picture (choices.style 'picture', strands/compare.js): the things drawn are the choices; no answer
+        // row; the key's picture (meta.keyPicture) loops the right one in red
+        (p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
