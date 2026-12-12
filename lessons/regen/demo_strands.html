@@ -247,12 +247,17 @@ function problemHTML(p, opts) {
   return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
-    (p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
+    // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
+    (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="keynote">Teacher check: the drawing matches this clock.</div>' : '') :
+      p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
 }
 // lettered choices (the Easier rung of the answer-style ladder): a letter circle and the choice, one per line; the key rings the right one
 function choicesHTML(p, key, cm) {
+  // circle in place (choices.style 'circle': clock_match's A, B, C under its clocks): the items in one row, the key rings the right one
+  if (p.choices.style === 'circle') return '<div class="ans" style="display:flex;justify-content:center;gap:1.4em;font-size:' + (cm * 24).toFixed(1) + 'px">' + p.choices.items.map((it, i) =>
+    '<span style="display:inline-flex;align-items:center;justify-content:center;min-width:1.7em;height:1.7em;border-radius:50%;border:2px solid ' + (key && i === p.choices.right ? '#c62828;color:#c62828;box-shadow:0 0 0 2px #c62828' : '#1f2d3d') + ';font-weight:700">' + esc(it) + '</span>').join('') + '</div>';
   return '<div class="ans" style="display:block;font-size:' + (cm * 20).toFixed(1) + 'px">' + p.choices.items.map((it, i) =>
     '<div style="display:flex;align-items:center;gap:.5em;margin:.25em 0' + (key && i === p.choices.right ? ';color:#c62828;font-weight:700' : '') + '"><span style="display:inline-flex;align-items:center;justify-content:center;width:1.5em;height:1.5em;border-radius:50%;background:#1565c0;color:#fff;font-weight:700;flex:none' + (key && i === p.choices.right ? ';box-shadow:0 0 0 3px #c62828' : '') + '">' + 'ABCD'[i] + '</span><span>' + esc(it) + '</span></div>').join('') + '</div>';
 }
