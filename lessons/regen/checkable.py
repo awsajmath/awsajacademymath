@@ -107,7 +107,7 @@ def strand_tables(which):
         out.append(("Counting and place value", [(r, bool(cpv.classify(r["text"], r["grade"], r["answer"]))) for r in rows]))
     if which != "cpv":
         import coverage_strands as cs
-        for f in sorted((HERE / "strands").glob("*_rules.json")):
+        for f in cs.rules_files():
             strand, nyet, rules = cs.load_rules(f)
             if which not in ("all", f.stem.replace("_rules", "")):
                 continue

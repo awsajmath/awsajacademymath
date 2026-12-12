@@ -26,6 +26,7 @@ import coverage as cpv  # noqa: E402  (read only: KIT path; its reader is copied
 sys.path.insert(0, str(HERE / "strands"))
 import multdiv_params  # noqa: E402  (the Multiplication and Division types' own wording and size-class params)
 import measure_params  # noqa: E402  (the Measurement types' and the mean's own wording and size-class params)
+import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -71,13 +72,27 @@ def strand_rows(strand_id):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
                 svg = _text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
-                pic = pic_numbers(svg)
+                pic = PicNums(pic_numbers(svg))
+                pic.svg = svg
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
-                                pic=pic, pictext=pic_text(svg)))
+                                pic=pic, pictext=PicText(pic_text(svg), svg)))
     return out, skipped
+
+
+class PicNums(list):
+    """pic_numbers, and the picture itself (.svg) for the chart types, which read their params from it"""
+    svg = ""
+
+
+class PicText(str):
+    """pic_text, and the picture itself (.svg): a chart rule's match stands only when the picture reads as a chart"""
+    def __new__(cls, text, svg=""):
+        o = str.__new__(cls, text)
+        o.svg = svg
+        return o
 
 
 class PicRule:
@@ -94,12 +109,27 @@ class PicRule:
         return bool(pic) and self.rx.search(text) is not None and self.pic.search(pic) is not None
 
 
+def _rules(d):
+    return [(r["type"], PicRule(r["pattern"], r["pic"]) if r.get("pic") else re.compile(r["pattern"], re.I),
+             set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
+
+
 def load_rules(f):
+    """a strand's rules; an add-on rules file's ("addon_for": the chart types) go first in each strand it names"""
     d = json.loads(f.read_text())
     nyet = re.compile(d["not_yet"], re.I) if d.get("not_yet") else None
-    rules = [(r["type"], PicRule(r["pattern"], r["pic"]) if r.get("pic") else re.compile(r["pattern"], re.I),
-              set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
+    rules = _rules(d)
+    for g in sorted(f.parent.glob("*_rules.json")):
+        if g != f:
+            e = json.loads(g.read_text())
+            if d["strand"] in e.get("addon_for", ()):
+                rules = _rules(e) + rules
     return d["strand"], nyet, rules
+
+
+def rules_files(folder=None):
+    """the strands' own rules files (an add-on rules file is read through load_rules of the strands it names)"""
+    return [f for f in sorted((folder or HERE / "strands").glob("*_rules.json")) if not json.loads(f.read_text()).get("addon_for")]
 
 
 # "Circle True or False for each one." (also "Circle True or False." with 2 to 4 lines): the checkall_* types (3 lines
@@ -226,15 +256,21 @@ def _classify(text, grade, nyet, rules, pic=""):
         return fe
     if pic:
         for t, rx, grades in rules:
-            if isinstance(rx, PicRule) and grade in grades and rx.match(text, pic):
+            if isinstance(rx, PicRule) and grade in grades and rx.match(text, pic) and _chart_ok(t, text, pic):
                 return t
     story = "multdiv_story" if any(t == "multdiv_story" for t, rx, g in rules) and story_kind(text, grade) else None
     if nyet and nyet.search(text):
         return story
     for t, rx, grades in rules:
-        if t != "multdiv_story" and rx.search(text) and grade in grades:
+        if t != "multdiv_story" and rx.search(text) and grade in grades and _chart_ok(t, text, pic):
             return t
     return story
+
+
+def _chart_ok(t, text, pic):
+    """a chart type's match stands only when its params read from the picture (a dual bar chart, a chart of one bar
+    and a question the generator does not ask are left out)"""
+    return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
 
 
 # ---------------------------------------------------------------- level rules (like coverage.py params_for / tiers_for)
@@ -420,6 +456,8 @@ def params_for(t, text, grade, answer="", pic=()):
     P.update(wording_params(t, text))
     if t.startswith("multdiv_"):
         P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
+    if t.startswith("chart_"):
+        P.update(charts_params.wording(t, text, getattr(pic, "svg", ""), answer))  # the chart's look, values' scale, question
     if t.startswith("measure_") or t == "stats_mean":
         P.update(measure_params.wording(t, text))  # units, question words, kind and the size class (s; af for the ladder types)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
@@ -523,7 +561,7 @@ def main():
     ap.add_argument("--samples", type=int, default=4)
     a = ap.parse_args()
     out = {}
-    for f in sorted((HERE / "strands").glob("*_rules.json")):
+    for f in rules_files():
         res = run(f, a.samples)
         out[res["strand"]] = res
         print(f"{res['strand']}: {res['covered']} of {res['problems']} lesson problems ({res['percent']}%) match a generator; "

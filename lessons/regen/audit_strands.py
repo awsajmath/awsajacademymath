@@ -54,7 +54,7 @@ process.stdin.on('end', () => {
 
 def audit(before=False):
     items = []
-    for f in sorted((HERE / "strands").glob("*_rules.json")):
+    for f in cs.rules_files():
         strand, nyet, rules = cs.load_rules(f)
         rs, _ = cs.strand_rows(strand)
         for r in rs:
