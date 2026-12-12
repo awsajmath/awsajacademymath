@@ -267,8 +267,8 @@
 
   /* ------------------------------------------------------------------ the chip (bottom bar in A+, top bar in classic) */
   const CSS = `
-.sh-chip{display:none;align-items:center;gap:8px;min-height:44px;padding:4px 12px;border-radius:10px;border:2px solid #b38600;background:#FFD23F;color:#1a1614;font:700 15px/1.1 Lexend,'Segoe UI',sans-serif;cursor:pointer;text-align:left;white-space:nowrap}
-html.short-on .sh-chip{display:inline-flex}.sh-chip small{display:block;font-weight:400;font-size:12.5px}.sh-chip .lu{width:20px;height:20px;flex:none}
+.sh-chip{display:none;align-items:center;gap:8px;min-height:44px;padding:3px 10px;border-radius:10px;border:2px solid #b38600;background:#FFD23F;color:#1a1614;font:700 14px/1.15 Lexend,'Segoe UI',sans-serif;cursor:pointer;text-align:center;white-space:nowrap}
+html.short-on .sh-chip{display:inline-flex}.sh-chip small{display:block;font-weight:400;font-size:12.5px}html.aplus #apNav .sh-chip{max-width:88px;padding:3px 6px}.sh-chip span{overflow:hidden;max-width:100%}.sh-chip small{overflow:hidden;text-overflow:ellipsis;font-size:11.5px}.sh-chip .lu{width:20px;height:20px;flex:none}
 html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
 #navbar .sh-chip{margin-right:10px}
 #shBox{position:fixed;inset:0;z-index:9800;display:none;align-items:flex-start;justify-content:center;background:rgba(20,18,16,.55);padding:16px;overflow:auto;font:16px/1.35 Lexend,'Segoe UI',sans-serif;color:#1a1614}
@@ -337,7 +337,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   }
   function chipHtml() {
     const s = segOf(P.nav.cur());
-    return `${LU('clock')}<span>${s ? esc(s.name) + ' · ' + s.min + ' min' : 'Short lesson'}<small>Short lesson · ${esc(pos())}</small></span>`;
+    return s ? `<span>${s.min} min<small>${esc(s.name)}</small></span>` : '<span>Short<small>lesson</small></span>';
   }
   function chip() {
     furniture();

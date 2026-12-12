@@ -53,8 +53,10 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     chip: (document.querySelector('#shChip') || {}).innerText || '', vis: !!(document.querySelector('#shChip') && document.querySelector('#shChip').offsetWidth), segs: AwsajShort.segs().map(s => s.min) }));
   ok(st.secs.join(',') === 'Title,Learn,I Do,I Do,We Do,We Do,We Do,You Do,Exit', 'teaching slides in order: ' + st.secs.join(','));
   ok(st.cur === st.keep[0] && st.count === '1 / 9', `starts on slide 1 of 9 (${st.count})`);
-  ok(st.vis && /Learn \+ I Do · 6 min/.test(st.chip), 'the chip shows the part and its minutes: ' + st.chip.replace(/\s+/g, ' '));
+  ok(st.vis && /6 min/.test(st.chip) && /Learn \+ I Do/.test(st.chip), 'the chip shows the part and its minutes: ' + st.chip.replace(/\s+/g, ' '));
   ok(st.segs.join(',') === '6,7,4,3', 'part times 6, 7, 4, 3');
+  const fit = await p.evaluate(() => [...document.querySelectorAll('#apbar .ap-cl')].map(c => [c.id, Math.round(c.getBoundingClientRect().right)]).filter(x => x[1] > innerWidth + 1));
+  ok(!fit.length, 'the tool bar still fits with the chip: ' + JSON.stringify(fit));
   const seen = [st.cur];
   for (let k = 0; k < 10; k++) { await p.evaluate(() => document.getElementById('next').click()); await p.waitForTimeout(60); seen.push(await p.evaluate(() => AwsajPlayer.nav.cur())); }
   const uniq = [...new Set(seen)];
