@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we find any percent of an amount from percents we know.",
-   "ask": "What will we learn today?",
+   "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We will learn to find any percent of an amount from percents we know.",
-    "mistake": "Talks about the warm-up, not today’s lesson."
+    "right": "We learned to find 50%, 25%, 10%, 20% and 1% of an amount.",
+    "mistake": "Names today’s lesson, not last lesson."
    }
   },
   {

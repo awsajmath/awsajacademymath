@@ -1,0 +1,1230 @@
+{
+ "_about": "Last/Next lessons for the 'Where we are' slide of lessons that are in neither home/sequence.json Standard pacing nor home/sequence-intervention.json. Rule A (Tim's card, 12 Dec): the L8 CCSS strand pathway (large/L8 pathways) where the lesson is on one, else the lesson's own White Rose block order. Built from /mnt/project-files/large/L8/.",
+ "lessons": {
+  "g1-add-equal-groups": [
+   "g1-make-equal-groups",
+   "g1-doubling-and-halving",
+   "ccss"
+  ],
+  "g1-calculate-with-money": [
+   "g1-use-arrays",
+   "g1-make-a-pound",
+   "wrm"
+  ],
+  "g1-choose-notes-and-coins": [
+   "g1-count-money-pounds-and-pence",
+   "g1-make-the-same-amount-us-dollars-cents",
+   "wrm"
+  ],
+  "g1-compare-amounts-of-money": [
+   "g1-make-the-same-amount-us-dollars-cents",
+   "g1-calculate-with-money",
+   "wrm"
+  ],
+  "g1-count-in-fractions-up-to-a-whole": [
+   "g1-find-three-quarters",
+   null,
+   "wrm"
+  ],
+  "g1-count-money-notes-and-coins-us-dollars-cents": [
+   "g1-count-money-pence-us-dollars-cents",
+   "g1-count-money-pounds-and-pence",
+   "wrm"
+  ],
+  "g1-count-money-pounds-and-pence": [
+   "g1-count-money-pounds-notes-and-coins-us-dollars-cents",
+   "g1-choose-notes-and-coins",
+   "wrm"
+  ],
+  "g1-count-money-pounds-notes-and-coins-us-dollars-cents": [
+   "g1-count-money-pence-us-dollars-cents",
+   "g1-count-money-pounds-and-pence",
+   "wrm"
+  ],
+  "g1-divide-by-10": [
+   "g1-the-10-times-table",
+   "g1-divide-by-5",
+   "wrm"
+  ],
+  "g1-divide-by-2": [
+   "g1-the-2-times-table",
+   "g2-doubling-and-halving",
+   "wrm"
+  ],
+  "g1-divide-by-5": [
+   "g1-divide-by-10",
+   null,
+   "wrm"
+  ],
+  "g1-draw-pictograms-2-5-and-10": [
+   "g1-interpret-pictograms-1-1",
+   "g1-interpret-pictograms-2-5-and-10",
+   "wrm"
+  ],
+  "g1-find-a-third": [
+   "g1-recognise-a-third",
+   "g1-find-the-whole",
+   "wrm"
+  ],
+  "g1-find-change-us-dollars-cents": [
+   "g1-make-a-pound",
+   "g1-two-step-problems-us-dollars-cents",
+   "wrm"
+  ],
+  "g1-find-three-quarters": [
+   "g1-recognise-three-quarters",
+   "g1-count-in-fractions-up-to-a-whole",
+   "wrm"
+  ],
+  "g1-four-operations-with-lengths-and-heights": [
+   "g1-order-lengths-and-heights",
+   null,
+   "wrm"
+  ],
+  "g1-four-operations-with-mass": [
+   "g1-measure-in-kilograms",
+   "g1-compare-volume-and-capacity",
+   "wrm"
+  ],
+  "g1-four-operations-with-volume-and-capacity": [
+   "g1-measure-in-litres",
+   "g1-temperature",
+   "wrm"
+  ],
+  "g1-interpret-pictograms-2-5-and-10": [
+   "g1-draw-pictograms-2-5-and-10",
+   null,
+   "wrm"
+  ],
+  "g1-introduce-the-multiplication-symbol": [
+   "g2-multiplication-equal-groups",
+   "g2-use-arrays",
+   "ccss"
+  ],
+  "g1-lines-of-symmetry-on-shapes": [
+   "g1-draw-2d-shapes",
+   "g1-use-lines-of-symmetry-to-complete-shapes",
+   "wrm"
+  ],
+  "g1-make-a-pound": [
+   "g1-calculate-with-money",
+   "g1-find-change-us-dollars-cents",
+   "wrm"
+  ],
+  "g1-make-equal-groups": [
+   "g1-count-in-2s-5s-and-10s",
+   "g1-add-equal-groups",
+   "ccss"
+  ],
+  "g1-make-equal-groups-grouping": [
+   null,
+   "g1-make-equal-groups-sharing",
+   "ccss"
+  ],
+  "g1-make-equal-groups-sharing": [
+   "g1-make-equal-groups-grouping",
+   "g2-sharing-and-grouping",
+   "ccss"
+  ],
+  "g1-make-the-same-amount-us-dollars-cents": [
+   "g1-choose-notes-and-coins",
+   "g1-use-arrays",
+   "wrm"
+  ],
+  "g1-measure-in-grams": [
+   "g1-compare-mass",
+   "g1-compare-volume-and-capacity",
+   "ccss"
+  ],
+  "g1-measure-in-kilograms": [
+   "g1-measure-in-grams",
+   "g1-four-operations-with-mass",
+   "wrm"
+  ],
+  "g1-measure-in-litres": [
+   "g1-measure-in-millilitres",
+   "g1-four-operations-with-volume-and-capacity",
+   "wrm"
+  ],
+  "g1-measure-in-metres": [
+   "g1-measure-in-centimetres",
+   "g1-compare-lengths-and-heights",
+   "wrm"
+  ],
+  "g1-measure-in-millilitres": [
+   "g1-compare-volume-and-capacity",
+   "g1-o-clock-and-half-past",
+   "ccss"
+  ],
+  "g1-multiplication-sentences": [
+   "g1-introduce-the-multiplication-symbol",
+   "g1-make-equal-groups-grouping",
+   "wrm"
+  ],
+  "g1-non-unit-fractions": [
+   "g1-unit-fractions",
+   "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+   "wrm"
+  ],
+  "g1-odd-and-even-numbers": [
+   "g2-doubling-and-halving",
+   "g1-the-10-times-table",
+   "wrm"
+  ],
+  "g1-quarter-past-and-quarter-to": [
+   "g1-o-clock-and-half-past",
+   "g1-minutes-in-an-hour",
+   "ccss"
+  ],
+  "g1-recognise-a-third": [
+   "g1-find-a-quarter",
+   "g1-unit-fractions",
+   "ccss"
+  ],
+  "g1-recognise-equal-groups": [
+   null,
+   "g1-make-equal-groups",
+   "wrm"
+  ],
+  "g1-recognise-the-equivalence-of-a-half-and-two-quarters": [
+   "g1-non-unit-fractions",
+   "g1-recognise-three-quarters",
+   "wrm"
+  ],
+  "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10": [
+   "g1-subtract-from-a-10",
+   "g1-10-more-10-less",
+   "ccss"
+  ],
+  "g1-subtract-from-a-10": [
+   "g1-add-across-a-10",
+   "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+   "ccss"
+  ],
+  "g1-subtract-two-2-digit-numbers-across-a-10": [
+   "g2-subtract-two-numbers-no-exchange",
+   "g2-subtract-two-numbers-across-a-10",
+   "ccss"
+  ],
+  "g1-subtract-two-2-digit-numbers-not-across-a-10": [
+   "g1-add-two-2-digit-numbers-across-a-10",
+   "g1-subtract-two-2-digit-numbers-across-a-10",
+   "wrm"
+  ],
+  "g1-tell-the-time-to-5-minutes": [
+   "g1-tell-time-to-the-hour",
+   "g1-minutes-in-an-hour",
+   "wrm"
+  ],
+  "g1-tell-time-past-the-hour": [
+   "g1-quarter-past-and-quarter-to",
+   "g1-tell-time-to-the-hour",
+   "wrm"
+  ],
+  "g1-tell-time-to-the-hour": [
+   "g1-tell-time-past-the-hour",
+   "g1-tell-the-time-to-5-minutes",
+   "wrm"
+  ],
+  "g1-the-10-times-table": [
+   "g1-odd-and-even-numbers",
+   "g1-divide-by-10",
+   "wrm"
+  ],
+  "g1-the-2-times-table": [
+   "g1-make-equal-groups-sharing",
+   "g1-divide-by-2",
+   "wrm"
+  ],
+  "g1-the-5-times-table": [
+   "g1-two-step-problems-us-dollars-cents",
+   "g1-the-5-and-10-times-tables",
+   "wrm"
+  ],
+  "g1-two-step-problems-us-dollars-cents": [
+   "g1-find-change-us-dollars-cents",
+   "g1-the-5-times-table",
+   "wrm"
+  ],
+  "g1-use-arrays": [
+   "g1-make-the-same-amount-us-dollars-cents",
+   "g1-calculate-with-money",
+   "wrm"
+  ],
+  "g1-use-lines-of-symmetry-to-complete-shapes": [
+   "g1-lines-of-symmetry-on-shapes",
+   "g1-sort-2d-shapes",
+   "wrm"
+  ],
+  "g2-add-and-subtract-capacity-and-volume": [
+   "g2-compare-capacity-and-volume",
+   null,
+   "wrm"
+  ],
+  "g2-add-fractions": [
+   null,
+   "g2-subtract-fractions",
+   "wrm"
+  ],
+  "g2-calculate-perimeter": [
+   "g2-measure-perimeter",
+   null,
+   "wrm"
+  ],
+  "g2-compare-and-order-unit-fractions": [
+   "g2-understand-the-denominators-of-unit-fractions",
+   "g3-understand-the-numerators-of-non-unit-fractions",
+   "ccss"
+  ],
+  "g2-compare-angles": [
+   "g2-right-angles",
+   "g2-measure-and-draw-accurately",
+   "wrm"
+  ],
+  "g2-compare-capacity-and-volume": [
+   "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
+   "g2-add-and-subtract-capacity-and-volume",
+   "wrm"
+  ],
+  "g2-compare-mass": [
+   "g2-equivalent-masses-kilograms-and-grams",
+   "g2-add-and-subtract-mass",
+   "wrm"
+  ],
+  "g2-count-in-fractions-on-a-number-line": [
+   "g3-fractions-on-a-number-line",
+   "g2-equivalent-fractions-on-a-number-line",
+   "wrm"
+  ],
+  "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning": [
+   "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+   "wrm"
+  ],
+  "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange": [
+   "g2-link-multiplication-and-division",
+   "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+   "wrm"
+  ],
+  "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders": [
+   "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+   "g3-divide-a-3-digit-number-by-a-1-digit-number",
+   "ccss"
+  ],
+  "g2-divide-by-3": [
+   "g2-multiply-by-3",
+   "g2-the-3-times-table",
+   "wrm"
+  ],
+  "g2-divide-by-4": [
+   "g2-multiply-by-4",
+   "g2-the-4-times-table",
+   "wrm"
+  ],
+  "g2-divide-by-8": [
+   "g2-multiply-by-8",
+   "g2-the-8-times-table",
+   "wrm"
+  ],
+  "g2-equivalent-capacities-and-volumes-litres-and-millilitres": [
+   "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+   "g2-compare-capacity-and-volume",
+   "wrm"
+  ],
+  "g2-equivalent-fractions-as-bar-models": [
+   "g3-understand-improper-fractions",
+   "g3-equivalent-fractions-on-a-number-line",
+   "ccss"
+  ],
+  "g2-equivalent-fractions-on-a-number-line": [
+   "g2-count-in-fractions-on-a-number-line",
+   "g2-equivalent-fractions-as-bar-models",
+   "wrm"
+  ],
+  "g2-equivalent-lengths-centimetres-and-millimetres": [
+   "g2-equivalent-lengths-metres-and-centimetres",
+   "g2-compare-lengths",
+   "wrm"
+  ],
+  "g2-equivalent-lengths-metres-and-centimetres": [
+   "g2-measure-in-metres-and-centimetres",
+   "g2-compare-lengths",
+   "ccss"
+  ],
+  "g2-equivalent-masses-kilograms-and-grams": [
+   "g2-measure-mass-in-kilograms-and-grams",
+   "g2-compare-mass",
+   "wrm"
+  ],
+  "g2-fractions-and-scales": [
+   "g3-compare-and-order-non-unit-fractions",
+   "g3-fractions-on-a-number-line",
+   "wrm"
+  ],
+  "g2-horizontal-and-vertical": [
+   "g2-measure-and-draw-accurately",
+   "g2-parallel-and-perpendicular",
+   "wrm"
+  ],
+  "g2-hours-and-minutes-use-durations": [
+   "g2-hours-and-minutes-use-start-and-end-times",
+   "g2-minutes-and-seconds",
+   "wrm"
+  ],
+  "g2-hours-and-minutes-use-start-and-end-times": [
+   "g3-convert-between-analogue-and-digital-times",
+   "g3-convert-to-the-24-hour-clock",
+   "ccss"
+  ],
+  "g2-how-many-ways": [
+   "g2-scaling",
+   null,
+   "wrm"
+  ],
+  "g2-link-multiplication-and-division": [
+   "g2-sharing-and-grouping",
+   "g3-multiply-and-divide-by-6",
+   "ccss"
+  ],
+  "g2-measure-capacity-and-volume-in-litres-and-millilitres": [
+   "g2-measure-mass-in-kilograms-and-grams",
+   "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+   "ccss"
+  ],
+  "g2-measure-capacity-and-volume-in-millilitres": [
+   "g2-add-and-subtract-mass",
+   "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+   "wrm"
+  ],
+  "g2-measure-mass-in-grams": [
+   "g2-use-scales",
+   "g2-measure-mass-in-kilograms-and-grams",
+   "wrm"
+  ],
+  "g2-measure-mass-in-kilograms-and-grams": [
+   "g2-use-scales",
+   "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+   "ccss"
+  ],
+  "g2-measure-perimeter": [
+   "g2-what-is-perimeter",
+   "g2-calculate-perimeter",
+   "wrm"
+  ],
+  "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange": [
+   "g2-reasoning-about-multiplication",
+   "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+   "wrm"
+  ],
+  "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange": [
+   "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "g2-link-multiplication-and-division",
+   "wrm"
+  ],
+  "g2-multiply-by-8": [
+   "g2-the-4-times-table",
+   "g2-divide-by-8",
+   "wrm"
+  ],
+  "g2-non-unit-fractions-of-a-set-of-objects": [
+   "g2-unit-fractions-of-a-set-of-objects",
+   "g2-reasoning-with-fractions-of-an-amount",
+   "wrm"
+  ],
+  "g2-partition-the-whole": [
+   "g2-subtract-fractions",
+   "g2-unit-fractions-of-a-set-of-objects",
+   "wrm"
+  ],
+  "g2-reasoning-with-fractions-of-an-amount": [
+   "g2-non-unit-fractions-of-a-set-of-objects",
+   null,
+   "wrm"
+  ],
+  "g2-related-calculations": [
+   "g2-multiples-of-10",
+   "g2-reasoning-about-multiplication",
+   "wrm"
+  ],
+  "g2-roman-numerals-to-12": [
+   null,
+   "g2-tell-the-time-to-5-minutes",
+   "wrm"
+  ],
+  "g2-scaling": [
+   "g2-the-4-times-table",
+   null,
+   "ccss"
+  ],
+  "g2-subtract-fractions": [
+   "g2-add-fractions",
+   "g2-partition-the-whole",
+   "wrm"
+  ],
+  "g2-tell-the-time-to-the-minute": [
+   "g3-hours-minutes-and-seconds",
+   "g3-convert-between-analogue-and-digital-times",
+   "ccss"
+  ],
+  "g2-understand-the-denominators-of-unit-fractions": [
+   null,
+   "g2-compare-and-order-unit-fractions",
+   "ccss"
+  ],
+  "g2-unit-fractions-of-a-set-of-objects": [
+   "g2-understand-the-whole",
+   null,
+   "ccss"
+  ],
+  "g2-use-scales": [
+   "g3-perimeter-of-rectilinear-shapes",
+   "g2-measure-mass-in-kilograms-and-grams",
+   "ccss"
+  ],
+  "g2-what-is-perimeter": [
+   "g3-distributive-and-additive-area",
+   "g3-perimeter-on-a-grid",
+   "ccss"
+  ],
+  "g3-add-and-subtract-1s-10s-100s-and-1000s": [
+   null,
+   "g4-mental-strategies",
+   "ccss"
+  ],
+  "g3-add-fractions-and-mixed-numbers": [
+   "g3-add-two-or-more-fractions",
+   "g3-subtract-two-fractions",
+   "wrm"
+  ],
+  "g3-add-up-to-two-4-digit-numbers-no-exchange": [
+   "g4-mental-strategies",
+   "g4-add-whole-numbers-with-more-than-four-digits",
+   "ccss"
+  ],
+  "g3-checking-strategies": [
+   "g3-estimate-answers",
+   null,
+   "wrm"
+  ],
+  "g3-compare-and-order-angles": [
+   "g3-identify-angles",
+   "g3-triangles",
+   "wrm"
+  ],
+  "g3-compare-and-order-mixed-numbers": [
+   "g3-number-lines-with-mixed-numbers",
+   "g3-understand-improper-fractions",
+   "wrm"
+  ],
+  "g3-compare-numbers-to-10000": [
+   "g3-estimate-on-a-number-line-to-10000",
+   "g3-order-numbers-to-10000",
+   "wrm"
+  ],
+  "g3-complete-a-symmetric-figure": [
+   "g3-lines-of-symmetry",
+   null,
+   "wrm"
+  ],
+  "g3-convert-improper-fractions-to-mixed-numbers": [
+   "g3-convert-mixed-numbers-to-improper-fractions",
+   "g3-equivalent-fractions-on-a-number-line",
+   "wrm"
+  ],
+  "g3-convert-mixed-numbers-to-improper-fractions": [
+   "g3-understand-improper-fractions",
+   "g3-convert-improper-fractions-to-mixed-numbers",
+   "wrm"
+  ],
+  "g3-count-beyond-1": [
+   "g3-fractions-on-a-number-line",
+   "g3-understand-improper-fractions",
+   "ccss"
+  ],
+  "g3-describe-position-using-coordinates": [
+   null,
+   "g3-plot-coordinates",
+   "wrm"
+  ],
+  "g3-describe-translation-on-a-grid": [
+   "g3-translate-on-a-grid",
+   null,
+   "wrm"
+  ],
+  "g3-divide-a-2-digit-number-by-a-1-digit-number-2": [
+   "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "g3-divide-a-3-digit-number-by-a-1-digit-number",
+   "wrm"
+  ],
+  "g3-divide-a-3-digit-number-by-a-1-digit-number": [
+   "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+   "g4-short-division",
+   "ccss"
+  ],
+  "g3-divide-by-10": [
+   "g3-multiply-by-10",
+   "g3-related-facts-multiplication-and-division",
+   "ccss"
+  ],
+  "g3-divide-by-100": [
+   "g3-divide-by-10",
+   "g3-related-facts-multiplication-and-division",
+   "wrm"
+  ],
+  "g3-draw-2-d-shapes-on-a-grid": [
+   "g3-plot-coordinates",
+   "g3-translate-on-a-grid",
+   "wrm"
+  ],
+  "g3-draw-line-graphs": [
+   "g3-interpret-line-graphs",
+   null,
+   "wrm"
+  ],
+  "g3-efficient-subtraction": [
+   "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+   "g3-estimate-answers",
+   "wrm"
+  ],
+  "g3-equivalent-lengths-kilometres-and-metres": [
+   "g3-measure-in-kilometres-and-metres",
+   "g3-perimeter-on-a-grid",
+   "wrm"
+  ],
+  "g3-estimate-answers": [
+   "g3-efficient-subtraction",
+   "g3-checking-strategies",
+   "wrm"
+  ],
+  "g3-estimate-on-a-number-line-to-10000": [
+   "g3-number-line-to-10000",
+   "g3-compare-numbers-to-10000",
+   "wrm"
+  ],
+  "g3-find-1-10-100-1000-more-or-less": [
+   "g3-flexible-partitioning-of-numbers-to-10000",
+   "g3-number-line-to-10000",
+   "wrm"
+  ],
+  "g3-flexible-partitioning-of-numbers-to-10000": [
+   "g3-partition-numbers-to-10000",
+   "g3-find-1-10-100-1000-more-or-less",
+   "wrm"
+  ],
+  "g3-informal-written-methods-for-multiplication": [
+   "g3-related-facts-multiplication-and-division",
+   "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+   "wrm"
+  ],
+  "g3-interpret-line-graphs": [
+   "g3-comparison-sum-and-difference",
+   null,
+   "ccss"
+  ],
+  "g3-lines-of-symmetry": [
+   "g4-regular-and-irregular-polygons",
+   "g4-lines-of-symmetry",
+   "ccss"
+  ],
+  "g3-measure-in-kilometres-and-metres": [
+   null,
+   "g3-equivalent-lengths-kilometres-and-metres",
+   "wrm"
+  ],
+  "g3-multiply-a-2-digit-number-by-a-1-digit-number": [
+   "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+   "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+   "ccss"
+  ],
+  "g3-multiply-a-3-digit-number-by-a-1-digit-number": [
+   "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+   "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+   "ccss"
+  ],
+  "g3-multiply-by-100": [
+   "g3-multiply-by-10",
+   "g3-divide-by-10",
+   "wrm"
+  ],
+  "g3-number-line-to-10000": [
+   "g3-find-1-10-100-1000-more-or-less",
+   "g3-estimate-on-a-number-line-to-10000",
+   "wrm"
+  ],
+  "g3-number-lines-with-mixed-numbers": [
+   "g3-partition-a-mixed-number",
+   "g3-compare-and-order-mixed-numbers",
+   "wrm"
+  ],
+  "g3-order-numbers-to-10000": [
+   "g3-compare-numbers-to-10000",
+   "g3-roman-numerals",
+   "wrm"
+  ],
+  "g3-partition-a-mixed-number": [
+   "g3-count-beyond-1",
+   "g3-number-lines-with-mixed-numbers",
+   "wrm"
+  ],
+  "g3-partition-numbers-to-10000": [
+   "g3-represent-numbers-to-10000",
+   "g3-flexible-partitioning-of-numbers-to-10000",
+   "wrm"
+  ],
+  "g3-plot-coordinates": [
+   "g3-describe-position-using-coordinates",
+   "g3-draw-2-d-shapes-on-a-grid",
+   "wrm"
+  ],
+  "g3-represent-numbers-to-10000": [
+   "g3-thousands",
+   "g3-partition-numbers-to-10000",
+   "wrm"
+  ],
+  "g3-roman-numerals": [
+   "g3-order-numbers-to-10000",
+   "g3-round-to-the-nearest-10",
+   "wrm"
+  ],
+  "g3-round-to-the-nearest-1000": [
+   "g3-round-to-the-nearest-100",
+   "g3-round-to-the-nearest-10-100-or-1000",
+   "wrm"
+  ],
+  "g3-subtract-from-mixed-numbers": [
+   "g3-subtract-from-whole-amounts",
+   null,
+   "wrm"
+  ],
+  "g3-subtract-from-whole-amounts": [
+   "g3-subtract-two-fractions",
+   "g3-subtract-from-mixed-numbers",
+   "wrm"
+  ],
+  "g3-subtract-two-4-digit-numbers-no-exchange": [
+   "g4-add-whole-numbers-with-more-than-four-digits",
+   "g4-subtract-whole-numbers-with-more-than-four-digits",
+   "ccss"
+  ],
+  "g3-subtract-two-fractions": [
+   "g3-add-two-or-more-fractions",
+   "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+   "ccss"
+  ],
+  "g3-thousands": [
+   null,
+   "g4-numbers-to-10000",
+   "ccss"
+  ],
+  "g3-translate-on-a-grid": [
+   "g3-draw-2-d-shapes-on-a-grid",
+   "g3-describe-translation-on-a-grid",
+   "wrm"
+  ],
+  "g4-common-factors": [
+   "g4-common-multiples",
+   "g4-multiplicative-comparison-times-as-many",
+   "ccss"
+  ],
+  "g4-common-multiples": [
+   "g4-factors",
+   "g4-common-factors",
+   "ccss"
+  ],
+  "g4-compare-and-order-negative-numbers": [
+   "g4-count-through-zero-in-multiples",
+   "g4-find-the-difference",
+   "wrm"
+  ],
+  "g4-compare-volume": [
+   "g4-cubic-centimetres",
+   "g4-estimate-volume",
+   "wrm"
+  ],
+  "g4-count-through-zero-in-1s": [
+   "g4-understand-negative-numbers",
+   "g4-count-through-zero-in-multiples",
+   "wrm"
+  ],
+  "g4-count-through-zero-in-multiples": [
+   "g4-count-through-zero-in-1s",
+   "g4-compare-and-order-negative-numbers",
+   "wrm"
+  ],
+  "g4-cube-numbers": [
+   "g4-square-numbers",
+   "g4-multiply-by-10-100-and-1000",
+   "wrm"
+  ],
+  "g4-draw-line-graphs": [
+   null,
+   "g4-read-and-interpret-line-graphs",
+   "wrm"
+  ],
+  "g4-equivalent-fractions-decimals-and-percentages": [
+   "g4-percentages-as-decimals",
+   null,
+   "wrm"
+  ],
+  "g4-estimate-volume": [
+   "g4-compare-volume",
+   "g4-estimate-capacity",
+   "wrm"
+  ],
+  "g4-find-the-difference": [
+   "g4-compare-and-order-negative-numbers",
+   null,
+   "wrm"
+  ],
+  "g4-multiply-a-3-digit-number-by-a-2-digit-number": [
+   "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+   "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+   "ccss"
+  ],
+  "g4-multiply-a-4-digit-number-by-a-2-digit-number": [
+   "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+   "g4-solve-problems-with-multiplication",
+   "wrm"
+  ],
+  "g4-percentages-as-decimals": [
+   "g4-percentages-as-fractions",
+   "g4-equivalent-fractions-decimals-and-percentages",
+   "wrm"
+  ],
+  "g4-percentages-as-fractions": [
+   "g4-understand-percentages",
+   "g4-percentages-as-decimals",
+   "wrm"
+  ],
+  "g4-problem-solving-with-coordinates": [
+   "g4-read-and-plot-coordinates",
+   "g4-translation",
+   "wrm"
+  ],
+  "g4-read-and-interpret-line-graphs": [
+   "g4-read-and-interpret-timetables",
+   null,
+   "ccss"
+  ],
+  "g4-read-and-plot-coordinates": [
+   "g5-classify-two-dimensional-figures-in-a-hierarchy",
+   "g5-the-first-quadrant",
+   "ccss"
+  ],
+  "g4-reflection-in-horizontal-and-vertical-lines": [
+   "g4-lines-of-symmetry",
+   null,
+   "wrm"
+  ],
+  "g4-roman-numerals-to-1000": [
+   null,
+   "g4-numbers-to-10000",
+   "wrm"
+  ],
+  "g4-square-numbers": [
+   "g4-prime-numbers",
+   "g4-cube-numbers",
+   "wrm"
+  ],
+  "g4-translation": [
+   "g4-problem-solving-with-coordinates",
+   "g4-translation-with-coordinates",
+   "wrm"
+  ],
+  "g4-translation-with-coordinates": [
+   "g4-translation",
+   "g4-lines-of-symmetry",
+   "wrm"
+  ],
+  "g4-understand-negative-numbers": [
+   null,
+   "g4-count-through-zero-in-1s",
+   "wrm"
+  ],
+  "g4-understand-percentages": [
+   "g4-round-to-1-decimal-place",
+   "g4-percentages-as-fractions",
+   "wrm"
+  ],
+  "g5-angles-in-a-triangle": [
+   "g5-vertically-opposite-angles",
+   "g5-angles-in-a-triangle-special-cases",
+   "wrm"
+  ],
+  "g5-angles-in-a-triangle-missing-angles": [
+   "g5-angles-in-a-triangle-special-cases",
+   "g5-angles-in-quadrilaterals",
+   "wrm"
+  ],
+  "g5-angles-in-a-triangle-special-cases": [
+   "g5-angles-in-a-triangle",
+   "g5-angles-in-a-triangle-missing-angles",
+   "wrm"
+  ],
+  "g5-angles-in-polygons": [
+   "g5-angles-in-quadrilaterals",
+   "g5-circles",
+   "wrm"
+  ],
+  "g5-angles-in-quadrilaterals": [
+   "g5-angles-in-a-triangle-missing-angles",
+   "g5-angles-in-polygons",
+   "wrm"
+  ],
+  "g5-area-of-a-parallelogram": [
+   "g5-area-of-any-triangle",
+   "g5-volume-counting-cubes",
+   "wrm"
+  ],
+  "g5-area-of-a-right-angled-triangle": [
+   "g5-area-of-a-triangle-counting-squares",
+   "g5-area-of-any-triangle",
+   "wrm"
+  ],
+  "g5-area-of-any-triangle": [
+   "g5-area-of-a-right-angled-triangle",
+   "g5-area-of-a-parallelogram",
+   "wrm"
+  ],
+  "g5-circles": [
+   "g5-angles-in-polygons",
+   "g5-draw-shapes-accurately",
+   "wrm"
+  ],
+  "g5-common-factors": [
+   "g5-add-and-subtract-integers",
+   "g5-common-multiples",
+   "wrm"
+  ],
+  "g5-common-multiples": [
+   "g5-common-factors",
+   "g5-rules-of-divisibility",
+   "wrm"
+  ],
+  "g5-draw-pie-charts": [
+   "g5-pie-charts-with-percentages",
+   "g5-the-mean",
+   "wrm"
+  ],
+  "g5-equivalent-fractions-decimals-and-percentages": [
+   "g5-fractions-to-percentages",
+   "g5-percentage-of-an-amount-one-step",
+   "ccss"
+  ],
+  "g5-find-pairs-of-values": [
+   "g5-solve-2-step-equations",
+   "g5-solve-problems-with-two-unknowns",
+   "wrm"
+  ],
+  "g5-form-equations": [
+   "g5-substitution",
+   "g5-solve-1-step-equations",
+   "ccss"
+  ],
+  "g5-form-expressions": [
+   "g5-2-step-function-machines",
+   "g5-substitution",
+   "ccss"
+  ],
+  "g5-formulae": [
+   "g5-substitution",
+   "g5-form-equations",
+   "wrm"
+  ],
+  "g5-fractions-to-percentages": [
+   "g5-understand-percentages",
+   "g5-equivalent-fractions-decimals-and-percentages",
+   "ccss"
+  ],
+  "g5-introduction-to-the-ratio-symbol": [
+   "g5-use-ratio-language",
+   "g5-ratio-and-fractions",
+   "ccss"
+  ],
+  "g5-negative-numbers": [
+   "g5-round-any-integer",
+   null,
+   "wrm"
+  ],
+  "g5-nets-of-3d-shapes": [
+   "g5-draw-shapes-accurately",
+   null,
+   "wrm"
+  ],
+  "g5-order-fractions-decimals-and-percentages": [
+   "g5-equivalent-fractions-decimals-and-percentages",
+   "g5-percentage-of-an-amount-one-step",
+   "wrm"
+  ],
+  "g5-percentage-of-an-amount-multi-step": [
+   "g5-percentage-of-an-amount-one-step",
+   null,
+   "ccss"
+  ],
+  "g5-percentage-of-an-amount-one-step": [
+   "g5-equivalent-fractions-decimals-and-percentages",
+   "g5-percentage-of-an-amount-multi-step",
+   "ccss"
+  ],
+  "g5-percentages-missing-values": [
+   "g5-percentage-of-an-amount-multi-step",
+   null,
+   "wrm"
+  ],
+  "g5-pie-charts-with-percentages": [
+   "g5-read-and-interpret-pie-charts",
+   "g5-draw-pie-charts",
+   "wrm"
+  ],
+  "g5-proportion-problems": [
+   "g5-ratio-problems",
+   null,
+   "ccss"
+  ],
+  "g5-ratio-and-fractions": [
+   "g5-introduction-to-the-ratio-symbol",
+   "g5-ratio-problems",
+   "ccss"
+  ],
+  "g5-ratio-problems": [
+   "g5-ratio-and-fractions",
+   "g5-proportion-problems",
+   "ccss"
+  ],
+  "g5-read-and-interpret-pie-charts": [
+   "g5-dual-bar-charts",
+   "g5-pie-charts-with-percentages",
+   "wrm"
+  ],
+  "g5-read-and-plot-points-in-four-quadrants": [
+   "g5-the-first-quadrant",
+   "g5-solve-problems-with-coordinates",
+   "wrm"
+  ],
+  "g5-recipes": [
+   "g5-proportion-problems",
+   null,
+   "wrm"
+  ],
+  "g5-reflections": [
+   "g5-translations",
+   null,
+   "wrm"
+  ],
+  "g5-scale-drawing": [
+   "g5-ratio-and-fractions",
+   "g5-use-scale-factors",
+   "wrm"
+  ],
+  "g5-similar-shapes": [
+   "g5-the-first-quadrant",
+   null,
+   "ccss"
+  ],
+  "g5-solve-1-step-equations": [
+   "g5-form-equations",
+   "g5-generate-two-sequences-using-two-different-rules",
+   "ccss"
+  ],
+  "g5-solve-2-step-equations": [
+   "g5-solve-1-step-equations",
+   "g5-find-pairs-of-values",
+   "wrm"
+  ],
+  "g5-solve-problems-with-coordinates": [
+   "g5-read-and-plot-points-in-four-quadrants",
+   "g5-translations",
+   "wrm"
+  ],
+  "g5-solve-problems-with-two-unknowns": [
+   "g5-find-pairs-of-values",
+   null,
+   "wrm"
+  ],
+  "g5-square-and-cube-numbers": [
+   "g5-primes-to-100",
+   "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+   "wrm"
+  ],
+  "g5-substitution": [
+   "g5-form-expressions",
+   "g5-form-equations",
+   "ccss"
+  ],
+  "g5-translations": [
+   "g5-solve-problems-with-coordinates",
+   "g5-reflections",
+   "wrm"
+  ],
+  "g5-understand-percentages": [
+   "g5-fractions-as-division",
+   "g5-fractions-to-percentages",
+   "ccss"
+  ],
+  "g5-use-ratio-language": [
+   "g5-add-or-multiply",
+   "g5-introduction-to-the-ratio-symbol",
+   "ccss"
+  ],
+  "g5-use-scale-factors": [
+   "g5-scale-drawing",
+   "g5-similar-shapes",
+   "wrm"
+  ],
+  "g5-vertically-opposite-angles": [
+   "g5-calculate-angles",
+   "g5-angles-in-a-triangle",
+   "wrm"
+  ],
+  "k-add-equal-groups": [
+   "k-count-in-5s",
+   "k-make-arrays",
+   "ccss"
+  ],
+  "k-add-ones-using-number-bonds": [
+   "k-add-by-counting-on-within-20",
+   "k-subtract-ones-using-number-bonds",
+   "ccss"
+  ],
+  "k-compare-any-two-numbers": [
+   "k-compare-numbers-with-the-same-number-of-tens",
+   null,
+   "wrm"
+  ],
+  "k-compare-numbers-with-the-same-number-of-tens": [
+   "k-the-number-line-to-100",
+   "k-compare-any-two-numbers",
+   "wrm"
+  ],
+  "k-count-in-2s": [
+   "k-tens-to-100",
+   "k-count-in-5s",
+   "ccss"
+  ],
+  "k-count-in-5s": [
+   "k-count-in-2s",
+   null,
+   "ccss"
+  ],
+  "k-count-in-coins": [
+   "k-recognise-coins",
+   null,
+   "ccss"
+  ],
+  "k-find-a-half-of-a-quantity": [
+   "k-recognise-a-half-of-a-quantity",
+   null,
+   "ccss"
+  ],
+  "k-find-a-half-of-an-object-or-a-shape": [
+   "k-recognise-a-half-of-an-object-or-a-shape",
+   "k-recognise-a-half-of-a-quantity",
+   "wrm"
+  ],
+  "k-find-a-quarter-of-a-quantity": [
+   "k-recognise-a-quarter-of-a-quantity",
+   null,
+   "wrm"
+  ],
+  "k-find-a-quarter-of-an-object-or-a-shape": [
+   "k-recognise-a-quarter-of-an-object-or-a-shape",
+   "k-recognise-a-quarter-of-a-quantity",
+   "wrm"
+  ],
+  "k-find-and-make-number-bonds-to-20": [
+   "k-add-ones-using-number-bonds",
+   "k-doubles",
+   "wrm"
+  ],
+  "k-hours-minutes-and-seconds": [
+   "k-months-of-the-year",
+   "k-tell-the-time-to-the-hour",
+   "wrm"
+  ],
+  "k-make-arrays": [
+   "k-add-equal-groups",
+   "k-make-equal-groups-grouping",
+   "ccss"
+  ],
+  "k-make-equal-groups-grouping": [
+   "k-make-arrays",
+   "k-make-equal-groups-sharing",
+   "ccss"
+  ],
+  "k-make-equal-groups-sharing": [
+   "k-make-equal-groups-grouping",
+   "k-make-doubles",
+   "ccss"
+  ],
+  "k-measure-length-in-centimetres": [
+   "k-measure-length-using-objects",
+   null,
+   "wrm"
+  ],
+  "k-near-doubles": [
+   "k-doubles",
+   "k-subtract-ones-using-number-bonds",
+   "wrm"
+  ],
+  "k-recognise-a-half-of-a-quantity": [
+   "k-recognise-a-quarter-of-an-object-or-a-shape",
+   "k-find-a-half-of-a-quantity",
+   "ccss"
+  ],
+  "k-recognise-a-half-of-an-object-or-a-shape": [
+   null,
+   "k-recognise-a-quarter-of-an-object-or-a-shape",
+   "ccss"
+  ],
+  "k-recognise-a-quarter-of-a-quantity": [
+   "k-find-a-quarter-of-an-object-or-a-shape",
+   "k-find-a-quarter-of-a-quantity",
+   "wrm"
+  ],
+  "k-recognise-a-quarter-of-an-object-or-a-shape": [
+   "k-recognise-a-half-of-an-object-or-a-shape",
+   "k-recognise-a-half-of-a-quantity",
+   "ccss"
+  ],
+  "k-recognise-coins": [
+   "k-tell-the-time-to-the-hour",
+   "k-count-in-coins",
+   "ccss"
+  ],
+  "k-recognise-equal-groups": [
+   "k-count-in-5s",
+   "k-add-equal-groups",
+   "wrm"
+  ],
+  "k-recognise-notes-us-dollars-cents": [
+   "k-recognise-coins",
+   "k-count-in-coins",
+   "wrm"
+  ],
+  "k-related-facts": [
+   "k-subtraction-finding-the-difference",
+   "k-missing-number-problems",
+   "wrm"
+  ],
+  "k-subtract-ones-using-number-bonds": [
+   "k-add-ones-using-number-bonds",
+   "k-subtraction-counting-back",
+   "ccss"
+  ],
+  "k-tell-the-time-to-the-half-hour": [
+   "k-tell-the-time-to-the-hour",
+   null,
+   "wrm"
+  ],
+  "k-tell-the-time-to-the-hour": [
+   "k-months-of-the-year",
+   "k-recognise-coins",
+   "ccss"
+  ],
+  "k-unitising": [
+   null,
+   "k-recognise-coins",
+   "wrm"
+  ]
+ }
+}

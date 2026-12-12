@@ -121,7 +121,7 @@ def _exists(s): return bool(s) and os.path.exists(os.path.join(SITE, s, 'index.h
 
 
 def neighbours(slug):
-    """(last, next, where): the lessons before and after this one (slugs or None); where = 'standard', 'intervention' or ''."""
+    """(last, next, where): the lessons before and after this one (slugs or None); where = 'standard', 'intervention', 'ccss', 'wrm' or ''."""
     S = _seq()
     std = S['std']
     k = next((i for i, (s, g) in enumerate(std) if s == slug), None)
@@ -136,7 +136,20 @@ def neighbours(slug):
             prev = next((s for s in reversed(rung[:k]) if s != slug and _exists(s)), None)
             nxt = next((s for s in rung[k + 1:] if s != slug and _exists(s)), None)
             return prev, nxt, 'intervention'
+    x = _extra().get(slug)                                   # in neither sequence: CCSS strand path, else WRM block
+    if x:
+        return (x[0] if _exists(x[0]) else None), (x[1] if _exists(x[1]) else None), x[2]
     return None, None, ''
+
+
+_EXTRA = {}
+
+
+def _extra():
+    if not _EXTRA:
+        try: _EXTRA.update(json.load(open(os.path.join(REPO, 'lessons', '_kit', 'where_we_are_extra.json'), encoding='utf-8'))['lessons'])
+        except (OSError, ValueError, KeyError): _EXTRA[''] = None
+    return _EXTRA
 
 
 # ------------------------------------------------------------------ the words

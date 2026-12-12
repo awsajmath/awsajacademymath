@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we take away ones from ones, then tens from tens.", "ask": "What is 57 − 25?", "look_for": {"right": "32. 7 − 5 = 2 and 5 − 2 = 3.", "mistake": "Writes 82, adding."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 70 · 3: 25 dirhams · 4: 40", "mistake": "Box 2: circles 79, adding 10."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 10 + 10 + 5?", "look_for": {"right": "1: 15 · 2: 70 · 3: 25 dirhams · 4: 40", "mistake": "Box 4: writes 4, forgetting the tens."}},
-  {"n": 4, "say": "Look at our path: today we subtract a 2-digit number.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to subtract a 2-digit number.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we subtract a 2-digit number.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add two 2-digit numbers and exchange 10 ones for 1 ten.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about taking away.", "ask": "What is 8 − 7?", "look_for": {"right": "5: 1 · 6: 41 · 7: 38", "mistake": "6: writes 1: takes 7 from the 8 ones and forgets the 4 tens."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "What is 58 − 20?", "look_for": {"right": "5: 1 · 6: 41 · 7: 38", "mistake": "7: writes 56, taking 2 not 20."}},
   {"n": 7, "say": "Make only the first number, then take away.", "ask": "What is 76 − 43?", "look_for": {"right": "33.", "mistake": "Makes both numbers and counts them all."}},
