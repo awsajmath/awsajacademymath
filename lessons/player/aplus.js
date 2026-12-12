@@ -1246,7 +1246,7 @@
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
           (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
           `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
-          row('group', 'print', 'Group view<small>one group, one page: opens a new tab</small>') +
+          row('short', 'clock', 'Short lesson<small>a review part and a teaching part, 20 minutes each</small>') +
           (pdfUrl ? row('pdf', 'pdf', 'Open the PDF<small>the student sheet PDF, in a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
           row('pd', 'slides', (() => { try { return window.top !== window && !!window.top.AwsajPD; } catch (x) { return false; } })() ? 'Show the PD slides<small>this lesson keeps its place</small>' : 'PD mode<small>the PD slides and this lesson; each keeps its place</small>') +
           row('home', 'path', esc(back)) + `</div>` +
@@ -1257,6 +1257,7 @@
       $('#apLesson').classList.toggle('on', !!show);
     }
     A.lessonMenu = lessonMenu;
+    A.renderPos = () => renderPos();          // short.js: the position line says "Short · slide 4 / 9"
     $('#apLesson').onclick = e => { e.stopPropagation(); lessonMenu(!lmenu.classList.contains('on')); };
     // Print and Full screen in the header itself (Tim, 29 Nov: "it should be on all lesson viewer menus"), not only in the Lesson menu
     $('#apHdrPrint').onclick = () => { const N2 = window.AwsajNav || {}; if (N2.openPrint) N2.openPrint(); else window.print(); };
@@ -1278,7 +1279,7 @@
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
       if (c === 'pd') { let T = null; try { T = window.top !== window && window.top.AwsajPD; } catch (x) { } if (T) T.show('deck'); else location.href = new URL('../../pd-mode.html?show=site&u=' + encodeURIComponent(location.pathname + location.search + location.hash), location.href).href; }
-      if (c === 'group') window.open(new URL('group.html', location.href).href, '_blank', 'noopener');
+      if (c === 'short') { if (window.AwsajShort) window.AwsajShort.open(); }   // the old Group view (group.html) is retired: it opens this too
       if (c === 'pdf') { if (pdfUrl) window.open(pdfUrl, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
       if (c === 'home') goBack();
@@ -1362,7 +1363,7 @@
     function renderPos() {
       const cp = P.currentProblem(), lab = curLabel();
       let sub = '';
-      if (view === 'slides') sub = `Slide ${N.cur() + 1} of ${P.slides.length}`;
+      if (view === 'slides') sub = window.AwsajShort && window.AwsajShort.on() ? 'Short · slide ' + window.AwsajShort.pos() : `Slide ${N.cur() + 1} of ${P.slides.length}`;
       else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;

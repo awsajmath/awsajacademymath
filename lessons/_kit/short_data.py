@@ -12,6 +12,9 @@
 2. lessons/player/ladders.json: {slug: [rung slugs, lowest grade first]} from the L8 prerequisite maps
    (/mnt/project-files/large/L8/maps/<strand>.json, "ladder" of each lesson; or --maps DIR). The "Get ready" review
    (options B and C) takes 1 or 2 problems from the rung 2 grades below the lesson.
+3. lessons/_kit/assistant/index.json: {"slugs": [...]} the lessons with a key skill / why file,
+   lessons/_kit/assistant/<slug>.json {"slug": ..., "lines": {"<problem key, e.g. youdo-3>": "Key skill: ... Why: ..."}}
+   (written later; the folded assistant pages show the line under the Class echo lines, nothing when there is none).
 """
 import glob
 import json
@@ -25,6 +28,7 @@ REPO = os.path.abspath(os.path.join(SITE, '..'))
 MAPS = '/mnt/project-files/large/L8/maps'
 OUT_PREV = os.path.join(SITE, 'player', 'shortprev.json')
 OUT_LAD = os.path.join(SITE, 'player', 'ladders.json')
+ASSIST = os.path.join(KIT, 'assistant')
 
 
 def exists(s): return bool(s) and os.path.exists(os.path.join(SITE, s, 'index.html'))
@@ -91,7 +95,11 @@ def main():
     else:
         LAD = None
         print('ladders: maps folder not found, ladders.json kept as it is:', maps)
+    slugs = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ASSIST, '*.json')) if os.path.basename(f) != 'index.json')
+    print('assistant key skill files:', len(slugs))
     if '--check' in sys.argv: return
+    os.makedirs(ASSIST, exist_ok=True)
+    open(os.path.join(ASSIST, 'index.json'), 'w', encoding='utf-8').write(json.dumps({'slugs': slugs}, indent=1) + '\n')
     open(OUT_PREV, 'w', encoding='utf-8').write(dump(P))
     if LAD is not None: open(OUT_LAD, 'w', encoding='utf-8').write(dump(LAD))
 

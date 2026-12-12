@@ -219,13 +219,23 @@
     // answer slides: moving onto a problem shows its answer
     const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) a.classList.remove('stephide');
   }
+  /* the Short lesson (short.js, Tim 12 Dec): a slide left out of the short path is stepped over by Next, Back and the
+     arrows (a jump from Contents still opens it); the count reads "4 / 9" */
+  let skipSlide = null;
+  const nextSlide = d => { let j = cur + d; while (skipSlide && j >= 0 && j < slides.length && skipSlide(j)) j += d; return j; };
+  const stepSlide = d => { const j = nextSlide(d); if (j >= 0 && j < slides.length) show(j); };
+  function countText() {
+    if (!skipSlide) return (cur + 1) + ' / ' + slides.length;
+    const keep = slides.map((s, k) => k).filter(k => !skipSlide(k)), k = keep.indexOf(cur);
+    return (k >= 0 ? k + 1 : '·') + ' / ' + keep.length;
+  }
   function stepProblem(d) {
     if (mode === 'sheet') return stepSheetProblem(d);
     if (pop >= 0) return stepPop(d);
     const ps = probs();
     if (ps.length && pick + d >= 0 && pick + d < ps.length) return setPick(pick === -1 ? (d > 0 ? 0 : ps.length - 1) : pick + d);
     if (ps.length && pick === -1) return setPick(d > 0 ? 0 : ps.length - 1);
-    const j = cur + d; if (j < 0 || j >= slides.length) return;
+    const j = nextSlide(d); if (j < 0 || j >= slides.length) return;
     show(j); const n = probs().length; if (n) setPick(d > 0 ? 0 : n - 1);
   }
   function show(i) {
@@ -235,7 +245,7 @@
     steps().forEach(x => x.classList.toggle('stephide', !back));
     slides.forEach((s, k) => s.classList.toggle('on', k === cur));
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
-    $('count').textContent = (cur + 1) + ' / ' + slides.length;
+    $('count').textContent = countText();
     const a = slides[cur].querySelector('.answer');
     if (a) a.hidden = true;
     try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
@@ -1204,8 +1214,8 @@
     put([], []);
     if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
-  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : show(cur - 1);
-  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || show(cur + 1));
+  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : stepSlide(-1);
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || stepSlide(1));
   // click a question on an answer slide to show just its answer
   slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
     const box = a.closest('.acell, .ccell, li') || a;
@@ -2808,6 +2818,7 @@
     inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
+  window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
@@ -2821,6 +2832,8 @@
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
   // the full-screen link (fullscreen-link.js, Tim 5 Dec): the exact page, slide and view in a new tab
   if (PLAYER_DIR && !window.AwsajFullLink) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'fullscreen-link.js'; document.body.appendChild(sc); }
+  // the Short lesson (short.js, Tim 12 Dec): a review part and a 9-slide teaching part, the Lesson menu's "Short lesson"
+  if (PLAYER_DIR && !window.AwsajShort) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'short.js'; document.body.appendChild(sc); }
   // the station timer (stationtimer.js, Tim 5 Dec): the same rotation timer as the Stations page, a chip in the top bar
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
