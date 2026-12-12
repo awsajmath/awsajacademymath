@@ -110,10 +110,11 @@
     document.documentElement.classList.add('bd-open');
     const api = P.inkApi;
     prevOv = api && api.current ? api.current() : null;
-    if (api && api.override) api.override({ scope: 'board', get: () => (pg() ? pg().ink : []), set: l => { if (pg()) pg().ink = l; }, redraw, save });
-    // a pen in the hand: the Magic pen off, the pointer becomes the pen
-    const MG = window.AwsajMagic; try { if (MG && MG.mode && MG.mode()) MG.off(); } catch (e) { }
-    if (P.tool && !['pen', 'hl', 'eraser'].includes(P.tool())) P.setTool('pen');
+    if (api && api.override) api.override({ scope: 'board', cv, get: () => (pg() ? pg().ink : []), set: l => { if (pg()) pg().ink = l; }, redraw, save });
+    // a pen in the hand: the pointer becomes the pen (the Magic pen stays on: it fills shapes drawn on the board)
+    const MG = window.AwsajMagic, mgOn = (() => { try { return !!(MG && MG.mode && MG.mode() === 'color'); } catch (e) { return false; } })();
+    try { if (!mgOn && MG && MG.mode && MG.mode()) MG.off(); } catch (e) { }
+    if (!mgOn && P.tool && !['pen', 'hl', 'eraser'].includes(P.tool())) P.setTool('pen');
     fit(); rail();
   }
   function close() {

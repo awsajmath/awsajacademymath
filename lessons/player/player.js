@@ -952,16 +952,18 @@
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
   // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
   function inkFillAt(clientX, clientY, col, a) {
-    if (inkOv || rgInk()) return false;
+    if (rgInk() || (inkOv && !inkOv.cv)) return false;
     let cv, get, set, draw, save;
-    if (mode === 'sheet') {
+    // another view's own ink that gives its canvas (board.js: the Board): fills there, inside its closed shapes
+    if (inkOv) { const o = inkOv; cv = o.cv; get = () => o.get() || []; set = l => o.set(l); draw = () => o.redraw(); save = () => o.save(); }
+    else if (mode === 'sheet') {
       const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
       if (i < 0) return false;
       cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
     } else {
       const k = inkKey(); cv = ink; get = () => strokes[k] || []; set = l => { strokes[k] = l; }; draw = redraw; save = () => store('ink', strokes);
     }
-    const r = cv.getBoundingClientRect(); if (!r.width) return false;
+    const r = cv.getBoundingClientRect(); if (!r.width || clientX < r.left || clientX > r.right || clientY < r.top || clientY > r.bottom) return false;
     const x = (clientX - r.left) * cv._lw / r.width, y = (clientY - r.top) * cv._lh / r.height;
     const list = get().slice();
     const put = l => { set(l); draw(); save(); };
