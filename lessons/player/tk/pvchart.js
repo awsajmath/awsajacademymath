@@ -75,6 +75,29 @@
     return null;
   }
 
+  /* Show me, "what number is this?" (tool audit redesign 3, Tim 11 Dec): the problem's counters on the chart; one place a step,
+     biggest first: "3 tenths. Write 3 in the tenths place." (its digit box shows, blue); the last step reads the number. */
+  function readPlan(ctx, P) {
+    const S0 = JSON.parse(ctx.start); if (!S0 || S0.mode !== 'counters' || !Array.isArray(S0.cols)) return null;
+    const cols = S0.cols.slice(), c = p => (S0.n && S0.n[p]) || 0;
+    if (cols.length > 5 || cols.some(p => c(p) > 9) || !cols.some(p => c(p))) return null;
+    const val = milli({ cols, n: S0.n }) / 1000, ans = (P && P.ans) || [];
+    if (ans.length ? !ans.some(x => Math.abs(x - val) < 1e-9) : !/\b(write|what|which) (the |this )?number\b|as a (decimal|number)/i.test(String(P.text || ''))) return null;
+    const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
+    const nm = (p, n) => n === 1 ? INFO(p)[5] : INFO(p)[2].toLowerCase(), place = p => INFO(p)[5];
+    // the places to say: from the biggest with counters down to the smallest column (a 0 between them is said too)
+    const top = cols.find(p => c(p)), use = cols.filter(p => p <= top && (p >= 0 || c(p) || cols.some(q => q < p && c(q))) || p === 0);
+    const txt = valueTxt({ cols, n: S0.n }), dimLead = cols.filter(p => p > top);
+    const steps = use.map(p => ({ say: `${SP('y', c(p))} ${nm(p, c(p))}.<br>Write ${c(p)} in the ${place(p)}s place.`,
+      hi: [`.pv-col[data-col="${p}"]`, `[data-dg="${p}"] rect`], run: S => { S.rev['d' + p] = true; dimLead.forEach(q => { S.rev['d' + q] = true; }); } }));
+    const lst = use.filter(p => c(p)).map(p => `${c(p)} ${nm(p, c(p))}`), B = TK.EQ.b;
+    const end = TK.EQ.end('Each digit tells how many are in its place.', `${lst.length <= 2 ? lst.join(' and ') : lst.join(', ')} is ${B(txt)}.`, '');
+    steps.push({ say: `${use.map(p => `${c(p)} ${nm(p, c(p))}`).join(', ')}.<br>The number is ${SP('a', txt)}.${end}`, run: S => { cols.forEach(p => { S.rev['d' + p] = true; }); S.rev.n = true; S.dmA = 'n'; } });
+    if (steps.length < 2 || steps.length > 6) return null;
+    const gl = cols.filter(p => c(p)).map(p => `<span class="eq-pv">${E.g(c(p))}<span class="eq-w">${nm(p, c(p))}</span></span>`);
+    const giv = gl.length > 2 ? gl.join('') : gl.join('<span class="eq-w">and</span>');
+    return { eq: done => `${giv}${eqOp}${E.a(txt, done)}`, steps };
+  }
   const def = {
     key: 'pvchart', aliases: ['pv100', 'pv10', 'pv1'], title: 'Place value chart', icon: '▥', place: 'band', kit: 'Counting', headH: 0, winId: 'p-pvchart', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW, 1400, ctx.s.cols.length * 170 + 120),
@@ -122,6 +145,50 @@
       ];
     },
     // Show steps: each column, biggest first, lit (its column and digit), with its value and the running total
+    // Show me (M18, the Part A demo look): a + b or a − b in counters, the problem's own numbers (whole numbers). Make a,
+    // put in b (or break a bigger counter when a column has too few), exchange 10 for 1, take b away, read the answer (blue)
+    demo(ctx, P) {
+      const ex = P && P.ex; if (!ctx.start) return null;
+      if (!ex) return readPlan(ctx, P);
+      if (ex.op !== '+' && ex.op !== '-') return null;
+      let { a, b, r } = ex; if (ex.miss === 'b' || b == null) return null;
+      r = ex.op === '+' ? a + b : a - b;
+      if (![a, b, r].every(v => Number.isInteger(v) && v >= 0 && v < 1e7) || !b) return null;
+      const S0 = JSON.parse(ctx.start), hi = Math.max(String(Math.max(a, r, b)).length - 1, 0), cols = range(Math.max(hi, ...S0.cols), Math.min(0, ...S0.cols));
+      const dig = (v, q) => Math.floor(v / Math.pow(10, q)) % 10, SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
+      const nm = (q, k) => k === 1 ? INFO(q)[5] : INFO(q)[2].toLowerCase(), list = (v, k) => cols.filter(q => q >= 0 && dig(v, q)).map(q => `${dig(v, q)} ${nm(q, dig(v, q))}`);
+      const ways = v => { const L = list(v); return L.length ? L.join(', ') : '0'; };
+      const setN = (S, v) => { S.cols = cols.slice(); S.n = {}; cols.forEach(q => { S.n[q] = q >= 0 ? dig(v, q) : 0; }); S.rev = {}; };
+      const steps = [{ say: `Make ${SP('y', fmt(a))}: ${ways(a)}.`, run: S => setN(S, a) }];
+      const n = {}; cols.forEach(q => { n[q] = q >= 0 ? dig(a, q) : 0; });
+      const ex1 = [];          // the exchanges, ones first
+      if (ex.op === '+') {
+        steps.push({ say: `Put in ${SP('y', fmt(b))}: ${ways(b)}.`, run: S => { cols.forEach(q => { if (q >= 0) S.n[q] += dig(b, q); }); } });
+        cols.forEach(q => { if (q >= 0) n[q] += dig(b, q); });
+        for (let q = 0; q < hi; q++) if (n[q] >= 10) { n[q] -= 10; n[q + 1] += 1; ex1.push(q); }
+        const ch = ex1.map(q => `10 ${nm(q, 10)} make 1 ${nm(q + 1, 1)}`);
+        if (ex1.length) steps.push({ say: `${ch.length > 2 ? ch.slice(0, 2).join('. ') + ' …' : ch.join('. ')}. Exchange.`,
+          run: S => { ex1.forEach(q => { S.n[q] -= 10; S.n[q + 1] += 1; }); } });
+      } else {
+        // break first, then take away (column by column, ones first)
+        const br = []; let why = '';
+        for (let q = 0; q <= hi; q++) { const want = dig(b, q); if (n[q] >= want) continue;
+          if (!why) why = `Only ${n[q]} ${nm(q, n[q])}: not enough to take away ${want}.`;
+          let k = q + 1; while (k <= hi && !n[k]) k++; if (k > hi) return null;
+          for (let j = k; j > q; j--) { n[j] -= 1; n[j - 1] += 10; br.push(j); } }
+        const ch = br.map(j => `break 1 ${nm(j, 1)} into 10 ${nm(j - 1, 10)}`);
+        if (br.length) steps.push({ say: `${why} ${(ch.length > 2 ? ch.slice(0, 2).join(', ') + ' …' : ch.join(', ')).replace(/^b/, 'B')}.`,
+          run: S => { br.forEach(j => { S.n[j] -= 1; S.n[j - 1] += 10; }); } });
+        steps.push({ say: `Take away ${SP('o', fmt(b))}: ${ways(b)}.`, run: S => { cols.forEach(q => { if (q >= 0) S.n[q] -= dig(b, q); }); } });
+      }
+      const pl = ex.op === '+', B = TK.EQ.b, moved = pl ? ex1.length > 0 : steps.length > 2;
+      const end = TK.EQ.end(pl ? `Check: ${fmt(r)} − ${fmt(b)} = ${fmt(a)}.` : `Check: ${fmt(r)} + ${fmt(b)} = ${fmt(a)}.`,
+        pl ? `${fmt(a)} plus ${fmt(b)} is ${B(fmt(r))}.` : `${fmt(a)} take away ${fmt(b)} is ${B(fmt(r))}.`,
+        pl ? (moved ? '' : '') : (steps.length > 2 ? '' : ''));
+      steps.push({ say: `Read the chart: ${ways(r)}.<br>So ${fmt(a)} ${ex.op === '+' ? '+' : '−'} ${fmt(b)} = ${SP('a', fmt(r))}.${end}`, run: S => { S.n = {}; cols.forEach(q => { S.n[q] = q >= 0 ? dig(r, q) : 0; }); S.rev.n = true; cols.forEach(q => { S.rev['d' + q] = true; }); } });
+      if (steps.length < 2 || steps.length > 6) return null;
+      return { eq: done => `${E.g(fmt(a))}${E.op(ex.op)}${E.g(fmt(b))}${eqOp}${E.a(fmt(r), done)}`, steps };
+    },
     steps(ctx) {
       const s = ctx.s, ps = s.cols.filter(p => cnt(s, p) || p >= 0), dec = Math.max(0, -Math.min(...s.cols));
       const f = m => { const I = Math.floor(m / 1000), F = Math.round(m % 1000); return fmt(I) + (dec && F ? '.' + String(F).padStart(3, '0').slice(0, dec).replace(/0+$/, '') : ''); };

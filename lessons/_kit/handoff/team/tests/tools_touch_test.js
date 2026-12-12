@@ -33,7 +33,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
   'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
-  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
+  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
   'functionmachine', 'calendar', 'lineplot', 'timer'];
 // a problem for each tool (Show steps, screenshots)
@@ -62,7 +62,7 @@ const PROB = {
   rekenrek: {"k": "rekenrek", "beads": 20, "show": 13, "answer": 13},
   zoomline: {"k": "zoomline", "n": 437, "round": 100, "answer": 400},
   angle: {"k": "angle", "deg": 90, "split": 28, "hide": "b", "answer": 62},
-  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7},
+  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7}, storymat: { k: "storymat", scene: "pond", item: "frog", start: 2, change: 1, action: "join" },
   patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
   shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},
   datatable: {"k": "datatable", "title": "Favorite fruit", "cols": ["Girls", "Boys"], "rows": ["Apple", "Banana", "Grape"], "data": [[5, 3], [4, "?"], [2, 6]], "answers": [7]},
@@ -117,6 +117,8 @@ async function tool(p, k) {
   await p.evaluate(k => window.AwsajAplus.openTool(k), k);
   await p.waitForFunction(k => window.AwsajTK.live().some(x => x.def === window.AwsajTK.defs[k] && x.root.isConnected), k, { timeout: 8000 });
   await p.waitForTimeout(600);
+  // a tool that opens on the page's problem in Show me (Area tiles on a × problem): these checks are of Try it, the bar
+  await p.evaluate(k => { const c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]); const t = c && c.mode === 'show' && c.v.mrow.querySelector('[data-mode="try"]'); if (t) t.click(); }, k);
 }
 // in the page: the live tool
 const C = `(k => window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs[k]))`;
@@ -282,6 +284,18 @@ async function steps(b) {
         const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
         window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null;
         c.v.bar.querySelector('[data-t="load"]').click(); await sleep(120);
+        // a tool with a Show me demo for this problem (M18, Tim 11 Dec): the Show me | Try it switch, a step card a tap,
+        // the last step the answer
+        if (c.dplan) {
+          const sw = c.v.mrow.querySelector('[data-mode="show"]'); out.demo = { sw: !!sw };
+          if (sw) { sw.click(); await sleep(80); }
+          const card = () => c.v.dm.querySelector('.dm-t'); out.demo.words = card() ? card().textContent.trim() : '';
+          out.demo.n = c.stp ? c.stp.list.length : 0;
+          for (let i = 1; i < out.demo.n; i++) { const nx = c.v.dm.querySelector('[data-dm="next"]'); if (nx) nx.click(); await sleep(40); }
+          out.demo.all = !!c.s.all; out.demo.allBtn = !!c.v.dm.querySelector('[data-dm="all"]');
+          c.v.mrow.querySelector('[data-mode="try"]').click(); await sleep(40); out.demo.tryOk = c.mode === 'try' && !c.v.bar.hidden;
+          return out;
+        }
         const st = () => c.v.bar.querySelector('[data-t="steps"]');
         out.stepsVis = st() && !st().hidden;
         if (!out.stepsVis) return out;
@@ -298,6 +312,14 @@ async function steps(b) {
         out.stopped = !c.stp; return out;
       }, [k, C, probs[k]]);
       const tag = `${k}${rm ? ' (reduced motion)' : ''}`;
+      if (r.demo) {
+        const d = r.demo;
+        ok(d.sw && !!d.words, `${tag}: Show me shows a step card with words ("${d.words}")`);
+        ok(d.n >= 2 && d.n <= 6 && d.all && d.allBtn, `${tag}: Show me runs ${d.n} steps (2 to 6), the last is the answer, then All steps`);
+        ok(d.tryOk, `${tag}: Try it brings back the tool's bar`);
+        ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+        await ctx.close(); return;
+      }
       ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
       if (!r.stepsVis) { await ctx.close(); return; }
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
