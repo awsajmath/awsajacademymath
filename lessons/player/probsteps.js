@@ -1848,6 +1848,13 @@
     if (model.script) { const M = model.script.length, evs = model.script.map((s, i) => ({ part: 0, what: 's', i, step: i, keys: [] }));
       evs.push({ part: 0, what: 'answer', final: true, step: M - 1, keys: [] });
       return { model, parts: [model], evs, ms: model.script.map(mentions), M }; }
+    // a last part that only goes back to the whole and counts up (factCheck): the other parts keep their own steps
+    const oc = model.kind === 'parts' ? model.parts.findIndex(x => x && x.onlyCheck) : -1;
+    if (oc > 0 && steps.length >= 3) {
+      const orig = model.parts.slice(0, oc), sub = plan(model._one ? orig[0] : Object.assign({}, model, { parts: orig }), steps.slice(0, -2)), M = steps.length;
+      const evs = sub.evs.filter(e => !e.final).concat([{ part: oc, what: 'whole', keys: [], i: 'whole', step: M - 2 }, { part: oc, what: 'check', keys: [], i: 'check', step: M - 1 }, { part: oc, what: 'answer', keys: [], final: true, step: M - 1 }]);
+      return { model, parts: model.parts, evs, ms: steps.map(mentions), M };
+    }
     const M = steps.length, ms = steps.map(mentions), evs = [];
     const add = (part, what, keys, extra) => evs.push(Object.assign({ part, what, keys: keys.filter(x => x != null && x !== '') }, extra || {}));
     const parts = model.kind === 'parts' ? model.parts : [model];
@@ -1864,6 +1871,8 @@
       } else if (v === 'groups') {
         const G = p.g;
         for (let g = 0; g < G; g++) add(pi, 'group', [(g + 1) * p.each, g === 0 ? 'group' : null], { g });
+      } else if (v === 'arr' && p.onlyCheck) {
+        add(pi, 'whole', ['back to the whole'], { i: 'whole' }); add(pi, 'check', ['count up in', 'count in', 'count by'], { i: 'check', lastOk: true });
       } else if (v === 'arr') {          // the lesson's array (arrOf): rows and columns, then the split parts or the rows counted
         add(pi, 'size', [p.unk === 'r' ? null : p.r, p.unk === 'c' ? null : p.c, 'rows', 'row', 'columns', 'array', 'groups'], { i: 'size' });
         if (p.split) { add(pi, 'a', [p.split * p.c], { i: 'a' }); add(pi, 'b', [(p.r - p.split) * p.c], { i: 'b' }); }
@@ -2336,6 +2345,38 @@
   }
   // Tim 12 Dec: a fact found from a stand-in fact (split arrays: 5 × 6 + 4 × 6) ends back on the whole, counting up in
   // the card's first number: 9 × 1 = 9 up to 9 × 6 = 54 (the L6 "Check it" look: strips of counters, the facts, the count)
+  // Tim 12 Dec: every × fact found from a stand-in fact (double 4 × 7, 10 × 6 − 6, 5 × 8 + 8) ends back on the whole and
+  // counts up in the card's first number. A split array gets it in its own picture (arrCheck); other pictures get a last
+  // part, the whole array then the strips of counters
+  function factCheck(it, src) {
+    const d = it.data; if (!d || !d.model) return null;
+    const m = d.model; if (m.script || (m.kind === 'parts' && m.check)) return null;
+    if (m.kind === 'arr' && m.split) { arrCheck(m, src); return m.check ? m : null; }
+    const P = String(src.prompt || ''), fs = [...P.matchAll(/(\d+) × (\d+) = (?:□|\?|_+)/g)]; if (!fs.length) return null;
+    const f = fs[fs.length - 1], a = +f[1], b = +f[2], N = a * b;
+    if (a < 2 || b < 2 || a > 12 || b > 12) return null;
+    const an = nums(src.answer || ''); if (!an.length || !near(an[an.length - 1], N)) return null;
+    if (fs.length > 1 || /= (?:□|\?|_+)[\s\S]*= (?:□|\?|_+)/.test(P)) {   // other blanks: only stand-in facts that make N
+      const ps = fs.slice(0, -1).map(x => +x[1] * +x[2]); if (ps.length !== (P.match(/= (?:□|\?|_+)/g) || []).length - 1) return null;
+      const ok = ps.length && (near(ps.reduce((x, y) => x + y, 0), N) || (ps.length === 2 && near(Math.abs(ps[0] - ps[1]), N)) || (ps.length === 1 && near(ps[0] * 2, N)));
+      if (!ok) return null;
+    }
+    const st = src.steps.map(x => x.text || '').join(' '), all = st + ' ' + P;
+    const other = [...all.matchAll(/(\d+)\s*×\s*(\d+)/g)].some(x => !((+x[1] === a && +x[2] === b) || (+x[1] === b && +x[2] === a)));
+    if (!other && !/\bdouble|\bhalve|take away|subtract|\b1 more|one more|\b1 less|one less|\bsplit/i.test(all)) return null;
+    if (!src._check && (/count (?:up )?in \d+s?[^.]*?(\d+, ){3}/i.test(st) || /\bcheck:/i.test(st))) return null;   // it counts up already
+    const v = m.kind === 'parts' ? null : (m.vis || m.kind);
+    if (v && !/^(groups|hops|arr|pwb|eq|chips|words)$/.test(v)) return null;
+    if (v === 'words' && /<svg|<img/i.test(m.html || '')) return null;
+    const chk = { kind: 'arr', vis: 'arr', r: a, c: b, n: N, split: 0, unk: 'n', ans: N, check: { a, b }, onlyCheck: true };
+    const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1)));
+    if (src._check !== 2) { src._check = 2;
+    src.steps.push({ text: `Back to the whole: ${a} × ${b} = ${fmt(N)}.`, say: `Now the whole array: ${a} × ${b} is ${fmt(N)}.`, ask: `How many rows in the whole array?` });
+    src.steps.push({ text: `Check: count up in ${a}s. ${list.join(', ')}.`, say: `Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
+    if (v === 'words') return Object.assign(chk, { why: `Why? ${b} jumps of ${a} make ${fmt(N)}.` });
+    const parts = m.kind === 'parts' ? m.parts.concat([chk]) : [m, chk];
+    return Object.assign({}, m.kind === 'parts' ? m : {}, { kind: 'parts', parts, check: undefined, why: m.why, _one: m.kind !== 'parts' });
+  }
   function arrCheck(m, src) {
     if (!m.split || m.unk !== 'n') return;
     const pm = /(\d+)\s*[×x]\s*(\d+)/.exec(String(src.prompt || '') + ' ' + String(src.goal || '')); if (!pm) return;
@@ -2366,6 +2407,7 @@
   }
   function drawArr(p, st) {
     if (p.check && (st.now.includes('check') || st.final)) return drawArrCheck(p, st);
+    if (p.onlyCheck && !st.now.includes('whole')) return drawArr(Object.assign({}, p, { split: 0, check: null, onlyCheck: false, plain: true }), Object.assign({}, st, { now: [], done: [], final: false }));
     if (p.check && st.now.includes('whole')) return drawArr(Object.assign({}, p, { split: 0, check: null, wholeView: true }), Object.assign({}, st, { now: [], done: [], final: false }));
     const R = p.r, Cn = p.c, d = Math.min(56, 520 / Cn, 280 / R), rad = d * 0.4, w = Cn * d, h = R * d, x0 = 200 + (520 - w) / 2, y0 = 62;
     const H = Math.round(y0 + h + (p.split ? 40 : 90)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
@@ -2390,7 +2432,7 @@
       s += T(x0 - 26, ys + B * d / 2 + 12, B + ' rows', ` text-anchor="end" font-size="34" font-weight="800" fill="${GOLD[1]}"`);
       s += T(x0 + w + 30, y0 + p.split * d / 2 + 12, aOn ? `${p.split} × ${Cn} = ${fmt(p.split * Cn)}` : `${p.split} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('a') ? C.nowText : RED[1]}"`);
       s += T(x0 + w + 30, ys + B * d / 2 + 12, bOn ? `${B} × ${Cn} = ${fmt(B * Cn)}` : `${B} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('b') ? C.nowText : GOLD[1]}"`);
-    } else if (st.final || p.wholeView) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
+    } else if ((st.final || p.wholeView) && !p.plain) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
     return s + '</svg>';
   }
   function drawPwb(p, st) {
@@ -3222,9 +3264,10 @@
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
-      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0 && pb0.kind === 'arr') arrCheck(pb0, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
+      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+    try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
@@ -4244,7 +4287,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
-    picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}),
+    picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
