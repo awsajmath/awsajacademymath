@@ -2350,7 +2350,7 @@
   function drawArrCheck(p, st) {
     const a = p.check.a, b = p.check.b, sh = Math.min(46, 330 / b), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
     const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + b * sh + 110);
-    let s = svgOpen(H, 'ps-arr ps-arrchk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
+    let s = svgOpen(H, 'ps-array ps-arraychk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
     for (let k = 0; k < b; k++) {
       const y = T0 + k * sh, cy = y + sh / 2, last = k === b - 1, dl = (k * 0.55).toFixed(2);
       s += `<g style="opacity:0;animation:psChk .35s ease-out ${dl}s forwards">`;
@@ -2370,7 +2370,7 @@
     const R = p.r, Cn = p.c, d = Math.min(56, 520 / Cn, 280 / R), rad = d * 0.4, w = Cn * d, h = R * d, x0 = 200 + (520 - w) / 2, y0 = 62;
     const H = Math.round(y0 + h + (p.split ? 40 : 90)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
     const RED = ['#E53935', '#8E1B19'], GOLD = ['#F6C445', '#8A6400'], unit = p.grp ? 'groups' : 'rows';
-    let s = svgOpen(H, 'ps-arr', 'array') + `<rect x="${(x0 - 220).toFixed(1)}" y="0" width="${(w + 220 + (p.split ? 290 : 150)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
+    let s = svgOpen(H, 'ps-array', 'array') + `<rect x="${(x0 - 220).toFixed(1)}" y="0" width="${(w + 220 + (p.split ? 290 : 150)).toFixed(1)}" height="${H}" fill="none"/>`;   // keeps the labels inside the fitted box
     const sizeOn = lit('size'), q = k => p.unk === k && !st.final;
     s += T(x0 + w / 2, y0 - 22, q('c') ? '?' : Cn, ` text-anchor="middle" font-size="38" font-weight="800" fill="${p.unk === 'c' && st.final ? C.res : sizeOn ? C.nowText : '#222'}"`);
     for (let r = 0; r < R; r++) {
