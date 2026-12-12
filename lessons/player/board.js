@@ -161,6 +161,8 @@
 #bdBox .bd-area{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:8px;box-sizing:border-box}
 #bdBox .bd-cv{display:block;background:#fff;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.18);touch-action:none}
 html.aplus #apPen [data-pa=board].on{color:var(--c-acc,#1a56c4)}
+/* the Class echo banner (stems.js) hides while the board is open and comes back when it closes (Tim, 12 Dec) */
+html.bd-open #stemBanner{display:none!important}
 @media print{#bdBox{display:none!important}}`;
   document.head.appendChild(css);
 
