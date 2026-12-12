@@ -283,10 +283,10 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
 #shBox .shsw button small{display:block;font-weight:400;font-size:13px;color:#6b6157}
 #shBox .shsw button.on{border-color:#1a1614;background:#FFD23F}#shBox .shsw button.on.all{background:#e8eef8}
 #shBox .shopts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-#shBox .sho{position:relative;display:block;text-align:left;border:3px solid #ddd3c4;border-radius:14px;background:#fff;padding:10px 12px 12px;cursor:pointer;font:15px/1.3 Lexend,sans-serif;color:#1a1614;min-height:120px}
+#shBox .sho{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;text-align:left;border:3px solid #ddd3c4;border-radius:14px;background:#fff;padding:10px 12px 12px;cursor:pointer;font:15px/1.3 Lexend,sans-serif;color:#1a1614;min-height:120px}
 #shBox .sho.on{border-color:#2e7d32;box-shadow:0 0 0 3px rgba(46,125,50,.18)}
 #shBox .sho .l{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#1F4E8C;color:#fff;align-items:center;justify-content:center;font-weight:800;margin-right:6px}
-#shBox .sho b{font-size:17px}#shBox .sho .tg{position:absolute;right:10px;top:10px;background:#2e7d32;color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:2px 8px}
+#shBox .sho b{font-size:17px}#shBox .sho .oh{display:flex;align-items:center;padding-right:64px}#shBox .sho .tg{position:absolute;right:10px;top:10px;background:#2e7d32;color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:2px 8px}
 #shBox .sho p{margin:6px 0 0;color:#4a4038;font-size:14px}#shBox .sho .mn{margin-top:6px;font-size:13.5px;font-weight:700;color:#7a4a12}
 #shBox .sho .nt{margin-top:6px;font-size:13px;background:#f3ecff;border-radius:8px;padding:4px 7px;color:#4b2a85}
 #shBox .shres{display:flex;flex-wrap:wrap;gap:8px}
@@ -352,7 +352,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   function optCard(k) {
     const O = OPTS[k], on = S.opt === k;
     const mins = O.res.filter(r => r[2]).map(r => r[1].replace(/ \(.*\)$/, '').replace(/^Get ready: .*/, 'Get ready') + ' ' + r[2]).join(' · ');
-    return `<button type="button" class="sho${on ? ' on' : ''}" data-opt="${k}" aria-pressed="${on}"><span class="l">${k}</span><b>${esc(O.name)}</b>${O.tag ? `<span class="tg">${O.tag}</span>` : ''}` +
+    return `<button type="button" class="sho${on ? ' on' : ''}" data-opt="${k}" aria-pressed="${on}"><span class="oh"><span class="l">${k}</span><b>${esc(O.name)}</b></span>${O.tag ? `<span class="tg">${O.tag}</span>` : ''}` +
       `<p>${esc(O.line)}</p><div class="mn">${k === 'D' ? 'Teach 20, then Practice: ' : 'Review: '}${esc(mins)}${k === 'D' ? '' : ' · then Teach 20'}</div>${O.note ? `<div class="nt">${esc(O.note)}</div>` : ''}</button>`;
   }
   function partHtml(part, opt) {
