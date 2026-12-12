@@ -1,0 +1,146 @@
+{
+ "slug": "g4-divide-with-an-area-model",
+ "title": "Divide with an area model",
+ "grade": "G4",
+ "class_size": 10,
+ "manipulatives": [
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "mult_chart",
+  "counters"
+ ],
+ "materials": [
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "7 flats per student (77 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 7,
+   "class_total": 77,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 738 with base 10 flats (hundreds), rods (tens) and unit cubes (ones).",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 96 with base 10 flats (hundreds), rods (tens) and unit cubes (ones).",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 248 with base 10 flats (hundreds), rods (tens) and unit cubes (ones).",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A multiplication chart, base-ten blocks, and a printed blank area model (2 and 3 parts).",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "50 counters per student (550 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 50,
+   "class_total": 550,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Count out 96 counters.",
+   "sources": [
+    "Check 7"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g4-divide-with-an-area-model/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g4-divide-with-an-area-model/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "areamodel",
+   "name": "Area model (grid method)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "base10",
+   "name": "Base-ten blocks mat (regroup)"
+  }
+ ],
+ "support_line": "A multiplication chart, base-ten blocks, and a printed blank area model (2 and 3 parts).",
+ "problems_scanned": 28
+}
