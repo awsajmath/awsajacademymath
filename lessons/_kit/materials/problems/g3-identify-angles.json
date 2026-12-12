@@ -1,0 +1,37 @@
+{
+ "slug": "g3-identify-angles",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "54 counters",
+  "Warm-up 2": "4 straws",
+  "Warm-up 3": "72 counters, 3 cups",
+  "Check 6": "1 right-angle checker",
+  "I Do (slide 7)": "1 paper circle (to fold)",
+  "I Do (slide 8)": "1 paper circle (to fold)",
+  "I Do (slide 9)": "1 paper circle (to fold)",
+  "We Do (slide 10)": "1 right-angle checker",
+  "We Do (slide 11)": "1 right-angle checker",
+  "We Do (slide 12)": "2 straws, 1 right-angle checker",
+  "We Do (slide 13)": "1 clock, 1 right-angle checker",
+  "You Do (slide 14)": "1 paper circle (to fold)",
+  "You Do (slide 15)": "1 paper circle (to fold)",
+  "You Do (slide 16)": "4 straws, 1 right-angle checker",
+  "You Do (slide 17)": "1 right-angle checker",
+  "1 · ★": "1 paper circle (to fold)",
+  "2 · ★": "1 paper circle (to fold)",
+  "3 · ★★": "4 straws, 1 right-angle checker",
+  "4 · ★★★": "1 right-angle checker",
+  "Exit 1": "1 right-angle checker",
+  "You Do (slide 20)": "1 paper circle (to fold)",
+  "You Do (slide 21)": "1 right-angle checker",
+  "You Do (slide 22)": "1 right-angle checker",
+  "You Do (slide 23)": "4 straws (2 short, 2 long), 1 right-angle checker",
+  "You Do (slide 24)": "4 straws"
+ },
+ "none": [
+  "Check 5",
+  "Check 7",
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

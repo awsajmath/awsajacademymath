@@ -1,0 +1,37 @@
+{
+ "slug": "g2-record-the-measurement-data-in-a-table",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "3 coins",
+  "Warm-up 3": "35 counters",
+  "Warm-up 4": "6 base 10 rods, 5 base 10 unit cubes",
+  "Check 6": "1 crayon, 1 ruler",
+  "Check 7": "1 marker, 1 ruler",
+  "I Do (slide 7)": "1 ruler",
+  "I Do (slide 8)": "4 paper strips, 1 ruler",
+  "I Do (slide 9)": "4 number cards",
+  "We Do (slide 10)": "1 ruler",
+  "We Do (slide 11)": "4 paper strips, 1 ruler",
+  "We Do (slide 12)": "4 number cards",
+  "We Do (slide 13)": "5 sticky notes",
+  "You Do (slide 14)": "1 ruler",
+  "You Do (slide 15)": "4 paper strips, 1 ruler",
+  "You Do (slide 16)": "1 ruler",
+  "You Do (slide 17)": "5 sticky notes",
+  "1 · ★": "1 ruler",
+  "2 · ★": "4 paper strips, 1 ruler",
+  "3 · ★★": "1 ruler",
+  "4 · ★★★": "5 sticky notes",
+  "Exit 1": "1 ruler",
+  "You Do (slide 21)": "5 sticky notes",
+  "You Do (slide 22)": "2 paper strips, 1 ruler",
+  "You Do (slide 23)": "2 paper strips, 1 ruler",
+  "You Do (slide 24)": "4 paper strips, 1 ruler"
+ },
+ "none": [
+  "Check 5",
+  "Warm-up 2",
+  "You Do (slide 20)"
+ ],
+ "guessed": []
+}

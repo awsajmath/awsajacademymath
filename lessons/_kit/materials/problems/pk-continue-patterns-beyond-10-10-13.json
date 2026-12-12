@@ -1,0 +1,30 @@
+{
+ "slug": "pk-continue-patterns-beyond-10-10-13",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "1 cube, 1 ball, 1 tin",
+  "Warm-up 2": "1 glass",
+  "Warm-up 3": "2 circle tiles, 2 triangle tiles",
+  "Warm-up 4": "6 counters, 1 paper ladybug",
+  "Check 5": "10 linking cubes",
+  "Check 6": "12 counters, 2 ten frames",
+  "I Do (slide 7)": "1 floor number track for the class",
+  "We Do (slide 9)": "12 linking cubes",
+  "We Do (slide 10)": "13 linking cubes",
+  "We Do (slide 11)": "36 counters, 6 ten frames",
+  "We Do (slide 12)": "1 floor number track for the class, 1 counter, 1 dice per group",
+  "We Do (slide 13)": "1 set of number cards (9 to 13)",
+  "You Do (slide 14)": "12 linking cubes",
+  "You Do (slide 15)": "13 linking cubes",
+  "1 · ★": "12 linking cubes",
+  "2 · ★": "13 linking cubes",
+  "Exit 1": "1 floor number track for the class",
+  "You Do (slide 18)": "11 linking cubes",
+  "You Do (slide 19)": "1 set of number cards (9 to 13)",
+  "You Do (slide 20)": "13 counters, 2 ten frames"
+ },
+ "none": [
+  "I Do (slide 8)"
+ ],
+ "guessed": []
+}

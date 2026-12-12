@@ -1,0 +1,37 @@
+{
+ "slug": "g2-how-many-ways",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 base 10 rods, 9 base 10 unit cubes",
+  "Warm-up 2": "5 straws",
+  "Warm-up 3": "4 coins",
+  "Warm-up 4": "1 clock",
+  "Check 5": "6 linking cubes, 3 plates",
+  "Check 6": "6 counters",
+  "Check 7": "16 linking cubes",
+  "I Do (slide 7)": "6 counters, 3 hat cards, 2 scarf cards",
+  "I Do (slide 8)": "12 counters, 4 hat cards, 3 scarf cards",
+  "I Do (slide 9)": "24 counters",
+  "We Do (slide 10)": "8 counters, 4 fruit cards, 2 drink cards",
+  "We Do (slide 11)": "6 counters, 3 shirt cards, 2 shorts cards",
+  "We Do (slide 12)": "12 counters, 4 shirt cards, 3 shorts cards",
+  "We Do (slide 13)": "10 counters",
+  "You Do (slide 14)": "4 counters, 2 hat cards, 2 scarf cards",
+  "You Do (slide 15)": "6 counters, 3 fruit cards, 2 drink cards",
+  "You Do (slide 16)": "8 counters, 4 shirt cards, 2 shorts cards",
+  "You Do (slide 17)": "20 counters, 4 shirt cards, 5 shorts cards",
+  "1 · ★": "4 counters, 2 hat cards, 2 scarf cards",
+  "2 · ★": "6 counters, 3 fruit cards, 2 drink cards",
+  "3 · ★★": "8 counters, 4 shirt cards, 2 shorts cards",
+  "4 · ★★★": "20 counters, 4 shirt cards, 5 shorts cards",
+  "Exit 1": "6 counters, 3 hat cards, 2 scarf cards",
+  "Exit 2": "15 counters, 5 fruit cards, 3 drink cards",
+  "You Do (slide 20)": "6 counters, 2 hat cards, 3 scarf cards",
+  "You Do (slide 21)": "15 counters, 5 sandwich cards, 3 juice cards",
+  "You Do (slide 22)": "12 counters"
+ },
+ "none": [
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

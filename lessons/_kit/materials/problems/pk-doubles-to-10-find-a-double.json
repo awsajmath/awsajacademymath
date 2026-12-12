@@ -1,0 +1,32 @@
+{
+ "slug": "pk-doubles-to-10-find-a-double",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "1 floor number track for the class",
+  "Warm-up 2": "2 cups",
+  "Warm-up 3": "2 ribbons",
+  "Warm-up 4": "10 counters, 1 ten frame",
+  "Check 6": "4 counters",
+  "I Do (slide 8)": "8 counters",
+  "We Do (slide 10)": "6 linking cubes",
+  "We Do (slide 11)": "4 counters",
+  "We Do (slide 12)": "7 counters",
+  "We Do (slide 13)": "8 counters, 1 number card",
+  "You Do (slide 14)": "6 toy apples",
+  "You Do (slide 15)": "8 counters",
+  "You Do (slide 16)": "10 counters",
+  "1 · ★": "6 toy apples",
+  "2 · ★": "8 counters",
+  "3 · ★": "10 counters",
+  "Exit 1": "7 counters",
+  "You Do (slide 19)": "13 counters, 2 paper ladybugs",
+  "You Do (slide 20)": "23 counters",
+  "You Do (slide 21)": "4 number cards (2, 3, 5, 5)"
+ },
+ "none": [
+  "Check 5",
+  "I Do (slide 7)",
+  "We Do (slide 9)"
+ ],
+ "guessed": []
+}

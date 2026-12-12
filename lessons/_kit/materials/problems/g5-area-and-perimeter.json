@@ -1,0 +1,34 @@
+{
+ "slug": "g5-area-and-perimeter",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "84 counters",
+  "Warm-up 2": "3 rulers (12-inch)",
+  "Warm-up 3": "1 hundred square",
+  "Warm-up 4": "79 place value counters",
+  "Check 5": "20 square tiles",
+  "Check 6": "20 square tiles, 1 piece of string",
+  "Check 7": "1 book",
+  "I Do (slide 7)": "24 square tiles, 1 piece of string",
+  "I Do (slide 8)": "30 square tiles, 1 piece of string",
+  "I Do (slide 9)": "32 square tiles, 1 piece of string",
+  "We Do (slide 10)": "35 square tiles, 1 piece of string",
+  "We Do (slide 11)": "36 square tiles, 1 piece of string",
+  "We Do (slide 12)": "24 square tiles, 2 pieces of string",
+  "We Do (slide 13)": "49 square tiles",
+  "1 · ★": "24 square tiles, 1 piece of string",
+  "2 · ★★": "42 square tiles, 1 piece of string",
+  "3 · ★★★": "1 piece of string (20 cm), 25 square tiles",
+  "Exit 1": "28 square tiles, 1 piece of string",
+  "You Do (slide 17)": "49 square tiles",
+  "You Do (slide 18)": "25 square tiles, 1 piece of string",
+  "You Do (slide 20)": "36 square tiles, 1 piece of string",
+  "You Do (slide 21)": "24 square tiles, 1 piece of string (20 cm)",
+  "You Do (slide 22)": "72 square tiles, 1 piece of string",
+  "You Do (slide 23)": "39 square tiles, 1 piece of string"
+ },
+ "none": [
+  "You Do (slide 19)"
+ ],
+ "guessed": []
+}

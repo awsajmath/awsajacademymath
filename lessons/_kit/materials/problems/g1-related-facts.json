@@ -1,0 +1,31 @@
+{
+ "slug": "g1-related-facts",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 2": "12 base 10 rods, 12 base 10 unit cubes",
+  "Warm-up 3": "20 counters, 2 ten frames",
+  "Check 5": "8 linking cubes",
+  "Check 6": "4 base 10 rods, 10 base 10 unit cubes",
+  "Check 7": "8 counters",
+  "I Do (slide 7)": "8 base 10 rods, 8 base 10 unit cubes",
+  "I Do (slide 8)": "7 base 10 rods, 7 base 10 unit cubes",
+  "We Do (slide 9)": "8 base 10 rods, 8 base 10 unit cubes",
+  "We Do (slide 10)": "9 base 10 rods, 9 base 10 unit cubes",
+  "We Do (slide 11)": "13 counters (7 red, 6 yellow), 2 ten frames",
+  "We Do (slide 12)": "4 base 10 rods",
+  "1 · ★": "6 base 10 rods, 6 base 10 unit cubes",
+  "2 · ★★": "15 counters (8 red, 7 yellow), 2 ten frames",
+  "3 · ★★★": "8 base 10 rods",
+  "Exit 1": "9 base 10 rods, 9 base 10 unit cubes",
+  "You Do (slide 16)": "5 base 10 rods, 5 base 10 unit cubes",
+  "You Do (slide 17)": "9 base 10 rods, 9 base 10 unit cubes",
+  "You Do (slide 18)": "6 base 10 rods",
+  "You Do (slide 19)": "11 counters (4 red, 7 yellow), 2 ten frames",
+  "You Do (slide 20)": "4 base 10 rods",
+  "You Do (slide 21)": "13 counters (7 red, 6 yellow), 2 ten frames",
+  "You Do (slide 22)": "8 base 10 rods, 8 base 10 unit cubes"
+ },
+ "none": [],
+ "guessed": []
+}

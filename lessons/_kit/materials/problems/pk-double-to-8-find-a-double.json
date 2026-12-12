@@ -1,0 +1,30 @@
+{
+ "slug": "pk-double-to-8-find-a-double",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "8 counters, 1 ten frame",
+  "Warm-up 3": "2 jugs per group",
+  "Warm-up 4": "3 2D shapes (square, circle, triangle)",
+  "Check 5": "6 counters",
+  "Check 6": "6 counters",
+  "I Do (slide 8)": "4 toy bananas",
+  "We Do (slide 9)": "4 counters",
+  "We Do (slide 10)": "8 counters, 1 ten frame",
+  "We Do (slide 11)": "5 linking cubes, 2 pots",
+  "We Do (slide 12)": "6 counters",
+  "You Do (slide 13)": "6 counters",
+  "You Do (slide 14)": "4 toy strawberries, 2 boxes",
+  "1 · ★": "6 counters",
+  "2 · ★": "4 toy strawberries, 2 boxes",
+  "Exit 1": "12 counters",
+  "You Do (slide 17)": "5 counters",
+  "You Do (slide 18)": "4 counters",
+  "You Do (slide 19)": "8 counters",
+  "You Do (slide 20)": "6 linking cubes"
+ },
+ "none": [
+  "I Do (slide 7)",
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

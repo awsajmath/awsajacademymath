@@ -1,0 +1,38 @@
+{
+ "slug": "g1-measure-in-litres",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "8 base 10 rods",
+  "Warm-up 4": "16 counters, 2 ten frames",
+  "Check 5": "1 beaker (mL scale) per group",
+  "Check 6": "8 linking cubes",
+  "Check 7": "1 cup",
+  "I Do (slide 7)": "1 bucket with a liter scale per group, 2 bottles (1 L)",
+  "I Do (slide 8)": "1 bucket with a liter scale per group, 8 bottles (1 L)",
+  "I Do (slide 9)": "1 bucket with a liter scale per group, 3 bottles (1 L)",
+  "We Do (slide 10)": "1 bucket with a liter scale per group, 15 bottles (1 L)",
+  "We Do (slide 11)": "4 bottles (2 L) per group",
+  "We Do (slide 12)": "1 can of juice, 1 bottle (1 L)",
+  "We Do (slide 13)": "1 bucket (6 L) per group, 1 jug (3 L) per group",
+  "You Do (slide 14)": "1 bucket with a liter scale per group, 4 bottles (1 L)",
+  "You Do (slide 15)": "1 bucket with a liter scale per group, 7 bottles (1 L)",
+  "You Do (slide 16)": "1 bucket with a liter scale per group, 14 bottles (1 L)",
+  "You Do (slide 17)": "1 bucket (10 L, 5 lines) per group",
+  "1 · ★": "1 bucket with a liter scale per group, 4 bottles (1 L)",
+  "2 · ★": "1 bucket with a liter scale per group, 7 bottles (1 L)",
+  "3 · ★★": "1 bucket with a liter scale per group, 14 bottles (1 L)",
+  "4 · ★★★": "1 bucket (10 L, 5 lines) per group",
+  "Exit 1": "1 bucket with a liter scale per group, 4 bottles (1 L)",
+  "Exit 2": "1 bottle (1 L)",
+  "You Do (slide 20)": "1 bucket (6 L) per group, 1 jug (3 L) per group",
+  "You Do (slide 21)": "1 big bottle, 1 bottle (1 L)",
+  "You Do (slide 22)": "1 bucket with a liter scale per group, 35 bottles (1 L)",
+  "You Do (slide 23)": "3 bottles (10 L) per group"
+ },
+ "none": [
+  "Warm-up 3",
+  "You Do (slide 24)"
+ ],
+ "guessed": []
+}

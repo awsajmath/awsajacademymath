@@ -1,0 +1,39 @@
+{
+ "slug": "k-count-on-from-any-number",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 counters, 1 ten frame",
+  "Warm-up 2": "1 circle block, 1 square block, 1 triangle block",
+  "Warm-up 3": "13 linking cubes",
+  "Warm-up 4": "5 counters, 1 set of word cards",
+  "Check 5": "3 counters, 1 ten frame",
+  "Check 6": "10 linking cubes",
+  "Check 7": "7 counters, 1 set of number cards",
+  "I Do (slide 7)": "7 counters, 1 ten frame",
+  "I Do (slide 8)": "1 counter, 1 number track",
+  "I Do (slide 9)": "1 counter, 1 number track",
+  "We Do (slide 10)": "7 counters, 1 ten frame",
+  "We Do (slide 11)": "33 linking cubes",
+  "We Do (slide 12)": "1 set of number cards",
+  "We Do (slide 13)": "1 counter, 1 number track",
+  "We Do (slide 14)": "25 linking cubes",
+  "You Do (slide 15)": "1 counter, 1 number track",
+  "1 · ★": "1 counter, 1 number track",
+  "Exit 1": "1 counter, 1 number track",
+  "You Do (slide 18)": "1 counter, 1 number track",
+  "You Do (slide 19)": "1 counter, 1 number track",
+  "You Do (slide 20)": "5 counters, 1 ten frame",
+  "You Do (slide 21)": "10 linking cubes",
+  "You Do (slide 22)": "1 counter, 1 number track",
+  "You Do (slide 23)": "6 counters, 1 set of word cards",
+  "You Do (slide 24)": "1 counter, 1 number track",
+  "You Do (slide 25)": "25 linking cubes",
+  "You Do (slide 26)": "1 counter, 1 number track",
+  "You Do (slide 27)": "1 set of number cards",
+  "You Do (slide 29)": "35 linking cubes"
+ },
+ "none": [
+  "You Do (slide 28)"
+ ],
+ "guessed": []
+}

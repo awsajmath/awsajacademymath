@@ -1,0 +1,36 @@
+{
+ "slug": "k-recognise-notes-us-dollars-cents",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 linking cubes",
+  "Warm-up 2": "1 plate, 1 square block, 1 triangle block",
+  "Warm-up 3": "1 floor number line for the class",
+  "Warm-up 4": "42 straws (3 bundles of 10 and 12)",
+  "Check 5": "15 linking cubes",
+  "Check 7": "1 floor number line for the class",
+  "I Do (slide 7)": "1 note (QR 10), 10 linking cubes",
+  "I Do (slide 8)": "1 set of play notes",
+  "I Do (slide 9)": "2 notes (QR 5, QR 50), 5 linking cubes, 1 number line",
+  "We Do (slide 10)": "4 notes (QR 1, 5, 10, 50)",
+  "We Do (slide 11)": "3 notes (2 QR 5, 1 QR 10), 20 linking cubes",
+  "We Do (slide 12)": "3 notes (2 QR 5, 1 QR 10), 20 linking cubes",
+  "We Do (slide 13)": "1 set of play notes",
+  "You Do (slide 14)": "1 set of play notes",
+  "You Do (slide 15)": "2 notes (QR 10, QR 50), 10 linking cubes, 1 number line",
+  "1 · ★": "1 set of play notes",
+  "2 · ★★": "2 notes (QR 10, QR 50), 10 linking cubes, 1 number line",
+  "Exit 1": "4 notes (1 QR 10, 3 QR 1), 13 linking cubes",
+  "You Do (slide 18)": "1 set of play notes",
+  "You Do (slide 19)": "1 note (QR 5), 5 linking cubes",
+  "You Do (slide 20)": "1 set of play notes",
+  "You Do (slide 21)": "11 linking cubes",
+  "You Do (slide 22)": "3 notes (QR 50, 5, 1)",
+  "You Do (slide 23)": "4 notes (QR 1, 5, 10, 50)",
+  "You Do (slide 24)": "3 notes (2 QR 5, 1 QR 10), 20 linking cubes",
+  "You Do (slide 25)": "3 notes (QR 1, 10, 50)"
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
+}

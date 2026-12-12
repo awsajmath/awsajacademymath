@@ -1,0 +1,35 @@
+{
+ "slug": "g2-subtract-two-numbers-no-exchange",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "9 counters, 1 ten frame",
+  "Warm-up 2": "7 base 10 rods, 7 base 10 unit cubes",
+  "Warm-up 3": "4 coins",
+  "Warm-up 4": "3 base 10 flats, 6 base 10 unit cubes, 1 place value chart",
+  "Check 5": "7 base 10 flats, 6 base 10 rods, 9 base 10 unit cubes",
+  "Check 6": "8 counters, 1 ten frame",
+  "Check 7": "7 base 10 rods, 9 base 10 unit cubes, 1 place value chart",
+  "I Do (slide 7)": "4 base 10 flats, 3 base 10 rods, 8 base 10 unit cubes",
+  "I Do (slide 8)": "13 place value counters",
+  "We Do (slide 9)": "5 base 10 flats, 8 base 10 rods, 6 base 10 unit cubes, 1 place value chart",
+  "We Do (slide 10)": "4 base 10 flats, 7 base 10 rods, 6 base 10 unit cubes",
+  "We Do (slide 11)": "7 base 10 flats, 5 base 10 rods, 8 base 10 unit cubes",
+  "We Do (slide 12)": "4 base 10 flats, 10 base 10 rods, 7 base 10 unit cubes",
+  "You Do (slide 13)": "7 base 10 flats, 6 base 10 rods, 4 base 10 unit cubes, 1 place value chart",
+  "You Do (slide 14)": "8 base 10 flats, 4 base 10 rods, 9 base 10 unit cubes",
+  "You Do (slide 15)": "8 base 10 flats, 6 base 10 rods, 7 base 10 unit cubes",
+  "1 · ★": "7 base 10 flats, 6 base 10 rods, 4 base 10 unit cubes, 1 place value chart",
+  "2 · ★★": "8 base 10 flats, 4 base 10 rods, 9 base 10 unit cubes",
+  "3 · ★★★": "8 base 10 flats, 6 base 10 rods, 7 base 10 unit cubes",
+  "Exit 1": "6 base 10 flats, 7 base 10 rods, 8 base 10 unit cubes, 1 place value chart",
+  "You Do (slide 18)": "6 base 10 flats, 9 base 10 rods, 8 base 10 unit cubes",
+  "You Do (slide 19)": "9 base 10 flats, 7 base 10 rods, 5 base 10 unit cubes, 1 place value chart",
+  "You Do (slide 21)": "1 rope, 1 meter stick per group",
+  "You Do (slide 22)": "4 base 10 flats, 8 base 10 rods, 6 base 10 unit cubes",
+  "You Do (slide 23)": "5 base 10 flats, 7 base 10 rods, 9 base 10 unit cubes"
+ },
+ "none": [
+  "You Do (slide 20)"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "g5-read-and-interpret-pie-charts",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "72 counters",
+  "Warm-up 2": "2 base 10 flats, 25 base 10 rods, 50 base 10 unit cubes",
+  "Warm-up 3": "2 rulers, 1 paper angle, 1 protractor",
+  "Warm-up 4": "4 paper strips (6 cm), 1 ruler",
+  "Check 5": "56 counters",
+  "Check 6": "1 paper circle",
+  "Check 7": "2 paper circles",
+  "I Do (slide 7)": "1 paper circle",
+  "I Do (slide 8)": "30 counters",
+  "I Do (slide 9)": "56 counters",
+  "We Do (slide 10)": "1 paper circle, 30 counters",
+  "We Do (slide 11)": "1 paper circle",
+  "We Do (slide 12)": "96 counters",
+  "1 · ★": "1 printed pie chart (to cut and fold)",
+  "3 · ★": "1 paper circle",
+  "5 · ★★★": "80 counters",
+  "Exit 1": "100 counters",
+  "You Do (slide 16)": "40 counters",
+  "You Do (slide 17)": "1 paper circle",
+  "You Do (slide 18)": "75 counters",
+  "You Do (slide 19)": "80 counters"
+ },
+ "none": [
+  "2 · ★",
+  "4 · ★★"
+ ],
+ "guessed": []
+}

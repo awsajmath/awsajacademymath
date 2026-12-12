@@ -1,0 +1,36 @@
+{
+ "slug": "g3-understand-angles-as-turns",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "28 counters",
+  "Warm-up 2": "20 square tiles",
+  "Warm-up 3": "12 base 10 rods",
+  "Warm-up 4": "1 floor number line (400 to 500) for the class",
+  "Check 6": "1 paper square (to fold)",
+  "Check 7": "1 paper circle (to fold)",
+  "I Do (slide 7)": "1 arrow card, 1 paper fastener",
+  "I Do (slide 8)": "1 arrow card, 1 paper fastener",
+  "I Do (slide 9)": "4 direction signs (N, E, S, W) for the class",
+  "We Do (slide 10)": "1 arrow card, 1 paper fastener",
+  "We Do (slide 11)": "1 arrow card, 1 paper fastener",
+  "We Do (slide 12)": "1 clock",
+  "We Do (slide 13)": "1 arrow card",
+  "You Do (slide 14)": "1 arrow card, 1 paper fastener",
+  "You Do (slide 15)": "4 direction signs (N, E, S, W) for the class",
+  "You Do (slide 16)": "4 direction signs (N, E, S, W) for the class",
+  "1 · ★": "1 arrow card, 1 paper fastener",
+  "2 · ★★": "4 direction signs (N, E, S, W) for the class",
+  "3 · ★★★": "4 direction signs (N, E, S, W) for the class",
+  "Exit 1": "1 arrow card, 1 paper fastener",
+  "Exit 2": "4 direction signs (N, E, S, W) for the class",
+  "You Do (slide 19)": "1 arrow card, 1 paper fastener",
+  "You Do (slide 20)": "1 arrow card, 1 paper fastener",
+  "You Do (slide 21)": "1 arrow card",
+  "You Do (slide 22)": "1 clock",
+  "You Do (slide 23)": "1 arrow card"
+ },
+ "none": [
+  "Check 5"
+ ],
+ "guessed": []
+}

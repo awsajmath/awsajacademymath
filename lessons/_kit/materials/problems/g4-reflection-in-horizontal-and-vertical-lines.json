@@ -1,0 +1,37 @@
+{
+ "slug": "g4-reflection-in-horizontal-and-vertical-lines",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "80 counters",
+  "Warm-up 2": "1 counter, 1 coordinate grid",
+  "Warm-up 3": "1 right-angle checker",
+  "Warm-up 4": "1 counter, 1 number line",
+  "Check 5": "1 counter, 1 coordinate grid",
+  "Check 7": "1 paper rectangle",
+  "I Do (slide 7)": "1 sheet of grid paper, 1 pin",
+  "I Do (slide 8)": "1 sheet of grid paper, 1 pin",
+  "I Do (slide 9)": "1 sheet of grid paper, 1 pin",
+  "We Do (slide 10)": "1 sheet of tracing paper",
+  "We Do (slide 11)": "1 sheet of grid paper, 1 pin",
+  "We Do (slide 12)": "1 sheet of grid paper, 1 pin",
+  "We Do (slide 13)": "1 counter, 1 coordinate grid",
+  "You Do (slide 14)": "1 sheet of grid paper, 1 pin",
+  "You Do (slide 15)": "1 sheet of grid paper, 1 pin",
+  "You Do (slide 16)": "1 sheet of grid paper, 1 pin",
+  "You Do (slide 17)": "1 sheet of grid paper",
+  "1 · ★": "1 sheet of grid paper, 1 pin",
+  "2 · ★": "1 sheet of grid paper, 1 pin",
+  "3 · ★★": "1 sheet of grid paper, 1 pin",
+  "4 · ★★★": "1 sheet of grid paper",
+  "Exit 1": "1 counter, 1 ruler",
+  "Exit 2": "1 counter",
+  "You Do (slide 20)": "1 sheet of grid paper, 1 pin",
+  "You Do (slide 21)": "1 sheet of grid paper, 1 pin",
+  "You Do (slide 22)": "1 sheet of grid paper, 1 pin",
+  "You Do (slide 23)": "1 sheet of tracing paper"
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
+}

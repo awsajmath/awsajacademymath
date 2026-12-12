@@ -1,0 +1,36 @@
+{
+ "slug": "g4-estimate-capacity",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "54 counters",
+  "Warm-up 2": "3 gallon cards, 12 quart cards",
+  "Warm-up 4": "24 square tiles, 1 card (6 cm by 4 cm)",
+  "Check 5": "1 bottle (1 L), 1 measuring jug (1,000 mL) per group",
+  "Check 6": "1 measuring jug (1,000 mL) per group, 2 cups",
+  "Check 7": "4 cups (250 mL), 1 measuring jug (1,000 mL) per group",
+  "I Do (slide 7)": "1 clear glass, 1 measuring jug (1,000 mL) per group",
+  "I Do (slide 8)": "1 cup (250 mL), 1 bottle (1 L)",
+  "We Do (slide 9)": "1 clear jug, 1 measuring jug (1,000 mL) per group",
+  "We Do (slide 10)": "1 measuring jug (1,000 mL) per group, 1 small glass, 1 bucket",
+  "We Do (slide 11)": "1 spoon, 1 measuring jug (1,000 mL) per group",
+  "You Do (slide 12)": "1 clear bottle, 1 measuring jug (1,000 mL) per group",
+  "You Do (slide 13)": "1 measuring jug (1,000 mL) per group",
+  "You Do (slide 14)": "1 bucket, 1 bottle (1 L)",
+  "You Do (slide 15)": "1 clear tank, 1 measuring jug (1,000 mL) per group",
+  "You Do (slide 16)": "1 bottle (1 L), 3 glasses, 1 measuring jug (1,000 mL) per group",
+  "1 · ★": "1 clear bottle, 1 measuring jug (1,000 mL) per group",
+  "2 · ★": "1 measuring jug (1,000 mL) per group",
+  "3 · ★": "1 bucket, 1 bottle (1 L)",
+  "4 · ★★": "1 clear tank, 1 measuring jug (1,000 mL) per group",
+  "5 · ★★★": "1 bottle (1 L), 3 glasses, 1 measuring jug (1,000 mL) per group",
+  "Exit 1": "1 clear glass, 1 measuring jug (1,000 mL) per group",
+  "Exit 2": "1 clear bottle, 1 measuring jug (1,000 mL) per group",
+  "You Do (slide 19)": "1 measuring jug (1,000 mL) per group, 1 bottle (1 L)",
+  "You Do (slide 20)": "1 spoon, 1 cup, 1 bucket",
+  "You Do (slide 21)": "1 clear jug, 1 measuring jug (1,000 mL) per group"
+ },
+ "none": [
+  "Warm-up 3"
+ ],
+ "guessed": []
+}

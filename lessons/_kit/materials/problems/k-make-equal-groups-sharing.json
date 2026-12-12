@@ -1,0 +1,35 @@
+{
+ "slug": "k-make-equal-groups-sharing",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "7 linking cubes",
+  "Warm-up 2": "3 2D shapes (square, circle, triangle)",
+  "Warm-up 3": "33 linking cubes",
+  "Warm-up 4": "70 straws (6 bundles of 10 and 10)",
+  "Check 5": "8 counters",
+  "Check 6": "6 counters, 2 plates",
+  "I Do (slide 7)": "8 toy candies, 2 plates",
+  "We Do (slide 8)": "6 counters, 3 paper mats",
+  "We Do (slide 9)": "8 toy apples, 3 plates",
+  "We Do (slide 10)": "10 toy apples, 5 paper children",
+  "We Do (slide 11)": "12 toy cookies, 2 plates",
+  "You Do (slide 12)": "4 toy cookies, 2 plates",
+  "You Do (slide 13)": "6 paper stars, 2 plates",
+  "You Do (slide 14)": "6 balls, 3 plates",
+  "1 · ★": "4 toy cookies, 2 plates",
+  "2 · ★": "6 paper stars, 2 plates",
+  "3 · ★★": "6 balls, 3 plates",
+  "Exit 1": "12 counters, 3 plates",
+  "You Do (slide 17)": "12 toy cookies, 2 plates",
+  "You Do (slide 18)": "10 counters, 2 plates",
+  "You Do (slide 19)": "9 paper stars, 3 paper mats",
+  "You Do (slide 20)": "8 counters, 4 plates",
+  "You Do (slide 21)": "20 balls, 5 paper boxes",
+  "You Do (slide 22)": "10 counters, 2 plates",
+  "You Do (slide 23)": "15 counters, 5 plates"
+ },
+ "none": [
+  "Check 7"
+ ],
+ "guessed": []
+}

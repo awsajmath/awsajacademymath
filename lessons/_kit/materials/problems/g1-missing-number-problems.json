@@ -1,0 +1,30 @@
+{
+ "slug": "g1-missing-number-problems",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "12 counters, 2 ten frames",
+  "Warm-up 2": "8 base 10 rods, 8 base 10 unit cubes",
+  "Warm-up 3": "7 base 10 rods",
+  "Warm-up 4": "1 base 10 rod, 6 base 10 unit cubes",
+  "Check 5": "7 linking cubes",
+  "Check 6": "14 counters, 2 ten frames",
+  "Check 7": "32 linking cubes",
+  "I Do (slide 7)": "32 counters (10 red, 6 yellow, 16 blue)",
+  "I Do (slide 8)": "17 linking cubes",
+  "We Do (slide 9)": "18 linking cubes",
+  "We Do (slide 10)": "2 base 10 rods, 6 base 10 unit cubes",
+  "We Do (slide 11)": "6 base 10 rods, 24 base 10 unit cubes",
+  "We Do (slide 12)": "8 base 10 rods, 16 base 10 unit cubes",
+  "1 · ★": "28 counters",
+  "2 · ★★": "17 counters, 2 ten frames",
+  "3 · ★★★": "7 base 10 rods, 28 base 10 unit cubes",
+  "Exit 1": "29 linking cubes",
+  "Exit 2": "10 base 10 rods, 23 base 10 unit cubes",
+  "You Do (slide 16)": "6 base 10 rods, 24 base 10 unit cubes",
+  "You Do (slide 17)": "8 base 10 rods, 16 base 10 unit cubes",
+  "You Do (slide 18)": "10 base 10 rods, 26 base 10 unit cubes",
+  "You Do (slide 19)": "25 coins (13 of 10 dh, 12 of 1 dh)"
+ },
+ "none": [],
+ "guessed": []
+}

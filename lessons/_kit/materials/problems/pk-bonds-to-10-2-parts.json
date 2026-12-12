@@ -1,0 +1,32 @@
+{
+ "slug": "pk-bonds-to-10-2-parts",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 counters",
+  "Warm-up 3": "1 square block, 1 triangle block, 1 circle block",
+  "Warm-up 4": "9 counters, 1 ten frame",
+  "Check 5": "13 counters, 3 plates",
+  "Check 6": "10 counters, 1 ten frame",
+  "I Do (slide 7)": "10 linking cubes, 2 plates",
+  "I Do (slide 8)": "10 linking cubes, 2 plates",
+  "We Do (slide 9)": "10 linking cubes, 2 plates",
+  "We Do (slide 10)": "10 linking cubes, 2 plates",
+  "We Do (slide 11)": "10 counters, 1 ten frame",
+  "We Do (slide 12)": "10 pom-poms, 1 egg box (10 holes)",
+  "We Do (slide 13)": "10 toy cars, 2 mats",
+  "You Do (slide 14)": "10 counters, 1 ten frame",
+  "You Do (slide 15)": "10 counters, 1 ten frame",
+  "1 · ★": "10 counters, 1 ten frame",
+  "2 · ★": "10 counters, 1 ten frame",
+  "Exit 1": "10 counters, 1 ten frame",
+  "Exit 2": "8 counters, 1 ten frame",
+  "You Do (slide 18)": "10 counters, 1 ten frame",
+  "You Do (slide 19)": "8 pom-poms, 1 egg box (10 holes)",
+  "You Do (slide 20)": "10 counters, 1 ten frame",
+  "You Do (slide 21)": "10 counters, 1 ten frame"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
+}

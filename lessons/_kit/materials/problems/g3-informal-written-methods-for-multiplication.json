@@ -1,0 +1,37 @@
+{
+ "slug": "g3-informal-written-methods-for-multiplication",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "9 base 10 rods, 13 base 10 unit cubes",
+  "Warm-up 2": "2 paper strips (eighths)",
+  "Warm-up 3": "1 clock",
+  "Warm-up 4": "3 coins",
+  "Check 5": "2 base 10 rods, 4 base 10 unit cubes",
+  "Check 6": "6 base 10 rods",
+  "Check 7": "7 base 10 rods, 2 base 10 unit cubes",
+  "I Do (slide 7)": "6 base 10 rods, 12 base 10 unit cubes",
+  "I Do (slide 8)": "1 floor number line for the class",
+  "We Do (slide 9)": "8 base 10 rods, 12 base 10 unit cubes",
+  "We Do (slide 10)": "1 floor number line for the class",
+  "We Do (slide 11)": "3 base 10 rods",
+  "We Do (slide 12)": "12 base 10 rods, 42 base 10 unit cubes",
+  "You Do (slide 13)": "9 base 10 rods, 6 base 10 unit cubes",
+  "You Do (slide 14)": "1 floor number line for the class",
+  "1 · ★": "9 base 10 rods, 6 base 10 unit cubes",
+  "2 · ★★": "1 floor number line for the class",
+  "Exit 1": "6 base 10 rods, 24 base 10 unit cubes",
+  "Exit 2": "12 base 10 rods, 18 base 10 unit cubes",
+  "You Do (slide 18)": "3 base 10 rods",
+  "You Do (slide 19)": "12 base 10 rods, 42 base 10 unit cubes",
+  "You Do (slide 20)": "4 base 10 rods, 12 base 10 unit cubes",
+  "You Do (slide 21)": "8 base 10 rods, 4 base 10 unit cubes",
+  "You Do (slide 22)": "21 base 10 rods, 7 base 10 unit cubes",
+  "You Do (slide 23)": "9 base 10 rods, 18 base 10 unit cubes",
+  "You Do (slide 24)": "12 base 10 rods, 20 base 10 unit cubes"
+ },
+ "none": [
+  "3 · ★★★",
+  "You Do (slide 15)"
+ ],
+ "guessed": []
+}

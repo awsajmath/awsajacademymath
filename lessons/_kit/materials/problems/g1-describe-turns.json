@@ -1,0 +1,33 @@
+{
+ "slug": "g1-describe-turns",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "3 base 10 rods, 4 base 10 unit cubes",
+  "Warm-up 3": "1 paper strip",
+  "Check 5": "1 paper circle, 1 paper square",
+  "Check 6": "1 pencil, 1 lollipop stick",
+  "Check 7": "1 geared clock",
+  "I Do (slide 7)": "1 clock face, 1 paper arrow",
+  "I Do (slide 8)": "1 clock face, 1 paper lollipop",
+  "We Do (slide 9)": "1 clock face, 1 paper arrow",
+  "We Do (slide 10)": "1 clock face, 1 paper car",
+  "We Do (slide 11)": "1 clock face, 1 paper pencil",
+  "We Do (slide 12)": "2 paper arrows",
+  "1 · ★": "1 clock face, 1 paper arrow",
+  "2 · ★": "1 clock",
+  "3 · ★": "1 clock face, 1 paper arrow",
+  "4 · ★★": "1 clock face, 1 paper lollipop",
+  "5 · ★★★": "1 clock face, 1 paper car",
+  "Exit 1": "1 clock face, 1 paper arrow",
+  "Exit 2": "1 clock face, 1 paper arrow",
+  "You Do (slide 16)": "2 paper arrows",
+  "You Do (slide 17)": "1 clock face, 1 paper pencil",
+  "You Do (slide 18)": "1 clock face, 1 paper arrow",
+  "You Do (slide 19)": "1 clock face, 1 stick"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

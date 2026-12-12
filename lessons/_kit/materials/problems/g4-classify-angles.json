@@ -1,0 +1,36 @@
+{
+ "slug": "g4-classify-angles",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "100 counters, 4 cups",
+  "Warm-up 2": "1 floor number line for the class",
+  "Warm-up 3": "10 paper strips",
+  "Warm-up 4": "7 base 10 flats, 14 base 10 rods, 16 base 10 unit cubes",
+  "Check 6": "2 paper squares",
+  "Check 7": "1 paper square",
+  "I Do (slide 7)": "1 paper square",
+  "I Do (slide 8)": "1 paper square, 1 ruler",
+  "I Do (slide 9)": "2 rulers",
+  "We Do (slide 10)": "1 sheet of tracing paper",
+  "We Do (slide 11)": "1 paper square",
+  "We Do (slide 12)": "4 cards, 1 floor number line for the class",
+  "You Do (slide 13)": "1 paper square",
+  "You Do (slide 14)": "1 paper square, 1 ruler",
+  "You Do (slide 15)": "1 floor number line for the class",
+  "You Do (slide 16)": "2 straws, 1 paper square",
+  "You Do (slide 17)": "3 straws, 1 paper square, 1 hexagon pattern block",
+  "1 · ★": "1 paper square",
+  "2 · ★": "1 paper square, 1 ruler",
+  "3 · ★": "1 floor number line for the class",
+  "4 · ★★": "2 straws, 1 paper square",
+  "5 · ★★★": "3 straws, 1 paper square, 1 hexagon pattern block",
+  "Exit 1": "8 2D shapes, 1 paper square",
+  "You Do (slide 20)": "1 paper square",
+  "You Do (slide 21)": "4 cards, 1 floor number line for the class",
+  "You Do (slide 22)": "2 straws"
+ },
+ "none": [
+  "Check 5"
+ ],
+ "guessed": []
+}

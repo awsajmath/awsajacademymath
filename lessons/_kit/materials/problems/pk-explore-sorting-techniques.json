@@ -1,0 +1,30 @@
+{
+ "slug": "pk-explore-sorting-techniques",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "3 toy apples (red, green, yellow), 1 green crayon",
+  "Warm-up 3": "1 set of picture cards",
+  "Warm-up 4": "3 stones, 1 leaf, 1 acorn, 1 tray",
+  "Check 5": "4 buttons, 1 pot",
+  "Check 6": "2 buttons",
+  "I Do (slide 7)": "7 buttons, 2 hoops",
+  "I Do (slide 8)": "7 buttons, 2 hoops",
+  "We Do (slide 9)": "7 buttons, 2 hoops",
+  "We Do (slide 10)": "1 button, 2 hoops",
+  "We Do (slide 11)": "7 buttons, 2 hoops",
+  "We Do (slide 12)": "6 toy animals (bird, cow, bee, dog, duck, cat), 1 hoop",
+  "We Do (slide 13)": "4 hoops",
+  "You Do (slide 14)": "2 buttons (1 big, 1 small)",
+  "You Do (slide 15)": "6 buttons",
+  "1 · ★": "2 buttons (1 big, 1 small)",
+  "2 · ★": "6 buttons",
+  "Exit 1": "6 buttons, 2 hoops",
+  "You Do (slide 18)": "5 buttons, 1 pot",
+  "You Do (slide 19)": "4 buttons",
+  "You Do (slide 20)": "6 buttons, 2 hoops"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
+}

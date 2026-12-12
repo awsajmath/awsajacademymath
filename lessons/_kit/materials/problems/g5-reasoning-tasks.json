@@ -1,0 +1,33 @@
+{
+ "slug": "g5-reasoning-tasks",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "63 counters",
+  "Warm-up 2": "1 paper rhombus, 1 paper trapezoid, 1 paper kite, 1 ruler",
+  "Warm-up 3": "32 place value counters, 1 place value chart",
+  "Warm-up 4": "1 set of fraction strips",
+  "Check 6": "15 counters",
+  "Check 7": "30 linking cubes",
+  "I Do (slide 7)": "16 counters",
+  "I Do (slide 8)": "12 linking cubes",
+  "We Do (slide 10)": "12 linking cubes",
+  "We Do (slide 11)": "1 geoboard",
+  "We Do (slide 12)": "14 place value counters, 1 place value chart",
+  "We Do (slide 13)": "3 number cards",
+  "1 · ★": "58 counters",
+  "2 · ★": "1 set of fraction strips",
+  "3 · ★": "32 linking cubes",
+  "4 · ★★": "40 counters",
+  "7 · ★★★": "100 counters",
+  "Exit 1": "9 counters"
+ },
+ "none": [
+  "5 · ★★",
+  "6 · ★★",
+  "Check 5",
+  "Exit 2",
+  "I Do (slide 9)",
+  "You Do (slide 17)"
+ ],
+ "guessed": []
+}

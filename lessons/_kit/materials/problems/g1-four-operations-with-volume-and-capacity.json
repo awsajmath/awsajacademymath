@@ -1,0 +1,38 @@
+{
+ "slug": "g1-four-operations-with-volume-and-capacity",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "1 paper thermometer, 1 ribbon",
+  "Warm-up 3": "6 base 10 rods",
+  "Check 5": "1 measuring jug per group",
+  "Check 6": "8 base 10 rods, 5 base 10 unit cubes",
+  "Check 7": "3 base 10 rods, 10 base 10 unit cubes, 2 plates",
+  "I Do (slide 7)": "2 measuring jugs per group, 6 base 10 rods, 5 base 10 unit cubes",
+  "I Do (slide 8)": "2 measuring jugs per group",
+  "I Do (slide 9)": "3 bottles, 6 linking cubes",
+  "We Do (slide 10)": "2 measuring jugs per group, 9 base 10 rods",
+  "We Do (slide 11)": "4 bottles, 20 linking cubes",
+  "We Do (slide 12)": "1 measuring jug per group",
+  "We Do (slide 13)": "2 cups, 1 measuring jug per group",
+  "You Do (slide 14)": "2 measuring jugs per group, 8 base 10 rods",
+  "You Do (slide 15)": "7 base 10 rods, 7 base 10 unit cubes",
+  "You Do (slide 16)": "1 measuring jug per group",
+  "1 · ★": "2 measuring jugs per group, 8 base 10 rods",
+  "2 · ★★": "7 base 10 rods, 7 base 10 unit cubes",
+  "3 · ★★★": "1 measuring jug per group",
+  "Exit 1": "2 measuring jugs per group",
+  "Exit 2": "4 bottles, 8 linking cubes",
+  "You Do (slide 19)": "1 measuring jug per group",
+  "You Do (slide 20)": "2 measuring jugs per group",
+  "You Do (slide 21)": "10 bottles, 20 linking cubes",
+  "You Do (slide 22)": "1 measuring jug per group, 1 spoon (5 mL)",
+  "You Do (slide 23)": "85 linking cubes",
+  "You Do (slide 24)": "12 linking cubes",
+  "You Do (slide 25)": "2 cups, 1 measuring jug per group"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

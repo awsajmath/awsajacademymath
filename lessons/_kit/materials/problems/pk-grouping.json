@@ -1,0 +1,28 @@
+{
+ "slug": "pk-grouping",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "4 counters",
+  "Warm-up 2": "3 shape cards (circle, triangle, square)",
+  "Warm-up 3": "2 ribbons (1 long, 1 short)",
+  "Warm-up 4": "1 balance scale per group, 1 feather, 1 brick",
+  "Check 5": "6 counters, 1 ten frame",
+  "Check 6": "12 linking cubes",
+  "I Do (slide 7)": "6 counters, 2 paper plates",
+  "I Do (slide 8)": "9 counters, 3 plates",
+  "We Do (slide 9)": "8 counters, 4 plates",
+  "We Do (slide 10)": "12 linking cubes",
+  "We Do (slide 11)": "7 seeds, 2 cups",
+  "You Do (slide 13)": "6 counters, 3 paper plates",
+  "You Do (slide 14)": "7 seeds, 2 cups",
+  "1 · ★": "6 counters, 3 paper plates",
+  "2 · ★★": "7 seeds, 2 cups",
+  "Exit 1": "9 counters, 4 plates",
+  "You Do (slide 17)": "6 counters",
+  "You Do (slide 18)": "12 counters"
+ },
+ "none": [
+  "We Do (slide 12)"
+ ],
+ "guessed": []
+}

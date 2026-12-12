@@ -1,0 +1,28 @@
+{
+ "slug": "pk-compare-mass",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "2 counters",
+  "Warm-up 2": "2 toy ducks, 1 toy car, 1 toy star",
+  "Warm-up 3": "1 big ball, 1 small ball",
+  "Warm-up 4": "6 counters",
+  "Check 5": "1 small teddy, 1 big teddy",
+  "Check 6": "1 heavy bag, 1 feather",
+  "I Do (slide 7)": "1 bucket, 1 teddy",
+  "I Do (slide 8)": "1 balance scale per group, 1 bucket, 1 teddy",
+  "We Do (slide 9)": "1 letter, 1 heavier object",
+  "We Do (slide 10)": "1 balance scale per group, 1 key, 1 bottle of water",
+  "We Do (slide 11)": "1 balance scale per group, 1 balloon, 1 bag",
+  "We Do (slide 12)": "1 balance scale per group, 2 boxes (1 big light, 1 small heavy), wrapping paper",
+  "You Do (slide 13)": "1 balance scale per group, 1 melon, 1 strawberry",
+  "You Do (slide 14)": "1 balance scale per group, 1 book, 1 feather",
+  "You Do (slide 15)": "1 balance scale per group, 1 balloon, 1 key",
+  "1 · ★": "1 balance scale per group, 1 melon, 1 strawberry",
+  "2 · ★": "1 balance scale per group, 1 book, 1 feather",
+  "3 · ★★": "1 balance scale per group, 1 balloon, 1 key",
+  "Exit 1": "1 book, 1 pencil",
+  "You Do (slide 18)": "1 balance scale per group, 1 feather, 1 brick"
+ },
+ "none": [],
+ "guessed": []
+}

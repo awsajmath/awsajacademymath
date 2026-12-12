@@ -1,0 +1,35 @@
+{
+ "slug": "g5-multi-step-problems",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "132 counters",
+  "Warm-up 2": "1 paper strip",
+  "Warm-up 3": "50 place value counters",
+  "Warm-up 4": "11 fraction circle fourths",
+  "Check 5": "1 set of fraction strips",
+  "Check 6": "3 fraction circle wholes, 5 fraction circle fourths",
+  "Check 7": "1 set of fraction strips",
+  "I Do (slide 7)": "1 set of fraction strips",
+  "I Do (slide 8)": "2 cups, 1 set of fraction strips",
+  "We Do (slide 9)": "1 set of fraction strips",
+  "We Do (slide 10)": "1 set of fraction strips",
+  "We Do (slide 11)": "9 fraction circle wholes, 4 fraction circle fourths",
+  "We Do (slide 12)": "27 fraction circle sixths",
+  "1 · ★": "1 set of fraction strips",
+  "2 · ★": "3 fraction circle wholes, 2 fraction circle fourths",
+  "3 · ★": "1 set of fraction strips",
+  "4 · ★★": "1 set of fraction circles",
+  "5 · ★★": "1 set of fraction strips",
+  "6 · ★★": "1 set of fraction strips",
+  "7 · ★★": "1 set of fraction strips",
+  "9 · ★★★": "1 paper strip",
+  "Exit 1": "1 set of fraction strips",
+  "Exit 2": "1 set of fraction strips",
+  "You Do (slide 16)": "1 jug (eighths marked) per group",
+  "You Do (slide 17)": "1 paper strip"
+ },
+ "none": [
+  "8 · ★★"
+ ],
+ "guessed": []
+}

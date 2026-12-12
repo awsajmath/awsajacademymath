@@ -1,0 +1,31 @@
+{
+ "slug": "pk-composition-of-1-2-and-3",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "1 big teddy, 1 small teddy",
+  "Warm-up 3": "3 counters",
+  "Warm-up 4": "4 counters",
+  "Check 5": "3 linking cubes",
+  "Check 6": "1 dot plate",
+  "I Do (slide 7)": "2 toy sheep, 2 paper fields",
+  "I Do (slide 8)": "3 toy sheep, 2 paper fields",
+  "We Do (slide 9)": "3 toy sheep, 2 paper fields",
+  "We Do (slide 10)": "3 toy sheep, 2 paper fields",
+  "We Do (slide 11)": "3 beanbags, 2 hoops",
+  "We Do (slide 12)": "3 two-color counters",
+  "We Do (slide 13)": "3 apples",
+  "You Do (slide 14)": "3 counters, 2 plates",
+  "You Do (slide 15)": "2 counters, 2 plates",
+  "1 · ★": "3 counters, 2 plates",
+  "2 · ★": "2 counters, 2 plates",
+  "Exit 1": "3 linking cubes, 2 hoops",
+  "You Do (slide 18)": "3 counters, 2 plates",
+  "You Do (slide 19)": "3 counters, 2 paper fields",
+  "You Do (slide 20)": "3 two-color counters",
+  "You Do (slide 21)": "3 counters, 2 paper plates"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

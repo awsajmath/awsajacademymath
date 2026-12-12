@@ -1,0 +1,37 @@
+{
+ "slug": "g2-draw-polygons",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "7 base 10 rods",
+  "Warm-up 2": "1 clock",
+  "Warm-up 3": "6 base 10 rods, 13 base 10 unit cubes",
+  "Check 5": "3 straws",
+  "Check 7": "4 straws, modeling clay",
+  "I Do (slide 7)": "1 geoboard",
+  "I Do (slide 8)": "1 geoboard",
+  "I Do (slide 9)": "3 counters, 3 straws",
+  "We Do (slide 10)": "1 geoboard",
+  "We Do (slide 11)": "4 paper strips",
+  "We Do (slide 12)": "5 straws",
+  "We Do (slide 13)": "4 straws",
+  "You Do (slide 14)": "1 geoboard",
+  "You Do (slide 15)": "4 straws",
+  "You Do (slide 16)": "4 paper strips",
+  "You Do (slide 17)": "1 geoboard",
+  "1 · ★": "1 geoboard",
+  "2 · ★": "4 straws",
+  "3 · ★★": "4 paper strips",
+  "4 · ★★★": "1 geoboard",
+  "Exit 1": "1 geoboard",
+  "You Do (slide 20)": "3 counters",
+  "You Do (slide 21)": "1 geoboard",
+  "You Do (slide 24)": "6 straws"
+ },
+ "none": [
+  "Check 6",
+  "Warm-up 4",
+  "You Do (slide 22)",
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

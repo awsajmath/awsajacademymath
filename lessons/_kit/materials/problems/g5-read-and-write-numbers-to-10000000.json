@@ -1,0 +1,35 @@
+{
+ "slug": "g5-read-and-write-numbers-to-10000000",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "9 base 10 rods, 16 base 10 unit cubes",
+  "Warm-up 2": "12 counters",
+  "Warm-up 3": "2 bags (1 kg each)",
+  "Check 5": "3 base 10 flats, 2 base 10 rods, 6 base 10 unit cubes",
+  "Check 6": "7 number cards, 2 comma cards",
+  "Check 7": "20 place value counters, 1 place value chart",
+  "I Do (slide 7)": "16 place value counters, 1 place value chart, 2 rulers",
+  "I Do (slide 8)": "20 place value counters, 1 place value chart, 2 rulers",
+  "We Do (slide 9)": "21 place value counters, 1 place value chart, 2 rulers",
+  "We Do (slide 10)": "29 place value counters, 1 place value chart, 2 rulers",
+  "We Do (slide 11)": "29 place value counters, 1 place value chart, 2 rulers",
+  "We Do (slide 12)": "1 floor number line for the class",
+  "We Do (slide 13)": "13 place value counters, 1 place value chart, 2 rulers",
+  "1 · ★": "24 place value counters, 1 place value chart, 2 rulers",
+  "2 · ★": "27 place value counters, 1 place value chart, 2 rulers",
+  "3 · ★": "27 place value counters, 1 place value chart, 2 rulers",
+  "Exit 1": "16 place value counters, 1 place value chart, 2 rulers",
+  "Exit 2": "24 place value counters, 1 place value chart, 2 rulers",
+  "You Do (slide 17)": "12 place value counters, 1 place value chart, 2 rulers",
+  "You Do (slide 18)": "22 place value counters, 1 place value chart",
+  "You Do (slide 19)": "13 place value counters, 1 place value chart, 2 rulers",
+  "You Do (slide 20)": "1 floor number line for the class, 1 set of number cards",
+  "You Do (slide 21)": "25 place value counters, 1 place value chart, 2 rulers",
+  "You Do (slide 22)": "11 place value counters, 1 place value chart, 2 rulers",
+  "You Do (slide 23)": "11 place value counters, 1 place value chart"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

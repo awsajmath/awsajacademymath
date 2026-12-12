@@ -1,0 +1,38 @@
+{
+ "slug": "g4-draw-line-graphs",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "11 base 10 rods, 10 base 10 unit cubes",
+  "Warm-up 2": "3 base 10 thousand cubes",
+  "Warm-up 3": "1 angle maker",
+  "Warm-up 4": "73 base 10 rods, 4 base 10 unit cubes",
+  "Check 5": "25 linking cubes",
+  "Check 6": "1 floor grid for the class, 1 counter",
+  "Check 7": "1 ruler",
+  "I Do (slide 7)": "1 sheet of grid paper, 8 counters, 1 ruler",
+  "I Do (slide 8)": "1 counting stick",
+  "We Do (slide 9)": "1 sheet of grid paper, 7 counters, 1 ruler",
+  "We Do (slide 10)": "1 counting stick",
+  "We Do (slide 11)": "1 ruler",
+  "You Do (slide 13)": "1 sheet of grid paper, 8 counters, 1 ruler",
+  "You Do (slide 14)": "2 rulers",
+  "You Do (slide 15)": "1 counting stick",
+  "You Do (slide 16)": "1 sheet of grid paper, 8 counters, 1 ruler",
+  "You Do (slide 17)": "1 counting stick",
+  "You Do (slide 18)": "1 sheet of grid paper, 6 counters, 1 ruler",
+  "1 · ★": "1 sheet of grid paper, 8 counters, 1 ruler",
+  "2 · ★": "2 rulers",
+  "3 · ★": "1 counting stick",
+  "4 · ★★": "1 sheet of grid paper, 8 counters, 1 ruler",
+  "5 · ★★": "1 counting stick",
+  "6 · ★★★": "1 sheet of grid paper, 6 counters, 1 ruler",
+  "Exit 1": "1 ruler",
+  "Exit 2": "1 sheet of grid paper, 4 counters, 1 ruler",
+  "You Do (slide 21)": "1 counting stick",
+  "You Do (slide 22)": "50 linking cubes"
+ },
+ "none": [
+  "We Do (slide 12)"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "pk-doubles-to-10-make-a-double",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "3 2D shapes (triangle, circle, square)",
+  "Warm-up 3": "1 balance scale per group, 1 feather, 1 brick",
+  "Warm-up 4": "7 counters, 1 ten frame",
+  "Check 5": "3 counters",
+  "Check 6": "9 counters",
+  "I Do (slide 7)": "8 counters, 1 dice per group",
+  "I Do (slide 8)": "2 counters, 1 dice per group",
+  "We Do (slide 9)": "8 counters",
+  "We Do (slide 10)": "6 counters",
+  "We Do (slide 11)": "4 counters",
+  "We Do (slide 12)": "10 counters, 1 ten frame",
+  "We Do (slide 13)": "8 linking cubes",
+  "You Do (slide 14)": "4 counters",
+  "You Do (slide 15)": "6 counters",
+  "1 · ★": "4 counters",
+  "2 · ★": "6 counters",
+  "Exit 1": "6 counters",
+  "You Do (slide 18)": "8 counters",
+  "You Do (slide 19)": "6 counters",
+  "You Do (slide 20)": "8 counters",
+  "You Do (slide 21)": "6 counters, 2 plates"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

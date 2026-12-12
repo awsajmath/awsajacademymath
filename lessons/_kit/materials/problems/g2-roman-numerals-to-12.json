@@ -1,0 +1,38 @@
+{
+ "slug": "g2-roman-numerals-to-12",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "12 linking cubes, 3 cups",
+  "Warm-up 2": "1 note and 2 coins",
+  "Warm-up 3": "1 piece of string (16 cm), 1 ruler",
+  "Warm-up 4": "9 base 10 rods, 13 base 10 unit cubes",
+  "Check 5": "1 clock",
+  "Check 6": "1 clock",
+  "I Do (slide 7)": "10 straws",
+  "I Do (slide 8)": "3 straws",
+  "I Do (slide 9)": "1 Roman numeral clock, 1 number card",
+  "We Do (slide 10)": "7 straws",
+  "We Do (slide 11)": "3 straws, 1 Roman numeral clock",
+  "We Do (slide 12)": "4 straws",
+  "We Do (slide 13)": "1 Roman numeral clock",
+  "You Do (slide 14)": "6 straws, 1 Roman numeral clock",
+  "You Do (slide 15)": "5 straws, 1 Roman numeral clock",
+  "You Do (slide 16)": "7 straws",
+  "You Do (slide 17)": "4 straws, 1 Roman numeral clock",
+  "1 · ★": "6 straws, 1 Roman numeral clock",
+  "2 · ★": "5 straws, 1 Roman numeral clock",
+  "3 · ★★": "7 straws",
+  "4 · ★★★": "4 straws, 1 Roman numeral clock",
+  "Exit 1": "4 straws",
+  "You Do (slide 20)": "1 Roman numeral clock",
+  "You Do (slide 21)": "1 Roman numeral clock, 1 number card",
+  "You Do (slide 22)": "1 set of Roman numeral cards (I to VII), 6 straws",
+  "You Do (slide 23)": "1 Roman numeral clock",
+  "You Do (slide 24)": "1 Roman numeral clock",
+  "You Do (slide 25)": "4 straws"
+ },
+ "none": [
+  "Check 7"
+ ],
+ "guessed": []
+}

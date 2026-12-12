@@ -1,0 +1,28 @@
+{
+ "slug": "pk-find-a-balance",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 counters",
+  "Warm-up 2": "3 counters, 2 plates",
+  "Warm-up 3": "3 shape cards (rectangle, triangle, square), 1 straw",
+  "Warm-up 4": "3 toy apples, 2 toy bananas",
+  "Check 5": "1 balance scale per group, 1 teddy, 1 feather",
+  "Check 6": "5 linking cubes",
+  "I Do (slide 7)": "1 balance scale per group, 1 apple, 3 linking cubes",
+  "I Do (slide 8)": "1 balance scale per group, 1 apple, 3 linking cubes",
+  "We Do (slide 9)": "1 balance scale per group, 1 strawberry, 1 linking cube",
+  "We Do (slide 10)": "1 balance scale per group, 1 ball, 5 linking cubes",
+  "We Do (slide 11)": "1 balance scale per group, 1 feather, 1 shell, 10 linking cubes",
+  "You Do (slide 12)": "1 balance scale per group, 1 pear, 2 linking cubes",
+  "You Do (slide 13)": "1 balance scale per group, 1 apple, 3 linking cubes",
+  "You Do (slide 14)": "1 balance scale per group, 1 teddy, 4 linking cubes",
+  "You Do (slide 15)": "8 linking cubes",
+  "1 · ★": "1 balance scale per group, 1 pear, 2 linking cubes",
+  "2 · ★": "1 balance scale per group, 1 apple, 3 linking cubes",
+  "3 · ★★": "1 balance scale per group, 1 teddy, 4 linking cubes",
+  "4 · ★★★": "8 linking cubes",
+  "Exit 1": "1 balance scale per group, 1 plum, 3 linking cubes"
+ },
+ "none": [],
+ "guessed": []
+}

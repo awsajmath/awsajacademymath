@@ -1,0 +1,37 @@
+{
+ "slug": "k-ordinal-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 linking cubes",
+  "Warm-up 2": "3 2D shapes (square, circle, triangle)",
+  "Warm-up 3": "1 book, 1 apple",
+  "Check 5": "6 linking cubes",
+  "Check 6": "1 counter, 1 number track",
+  "Check 7": "3 toy cars, 1 flag",
+  "I Do (slide 7)": "5 linking cubes, 1 flag",
+  "I Do (slide 8)": "4 toy cars, 1 flag",
+  "We Do (slide 9)": "1 set of number cards (1st to 3rd), 1 set of word cards",
+  "We Do (slide 10)": "4 2D shapes (including 1 star), 1 flag",
+  "We Do (slide 11)": "5 linking cubes, 1 flag",
+  "We Do (slide 12)": "4 linking cubes, 1 flag",
+  "You Do (slide 13)": "2 apples, 1 flag",
+  "You Do (slide 14)": "4 linking cubes, 1 flag",
+  "You Do (slide 15)": "2 2D shapes (including 1 star), 1 flag",
+  "You Do (slide 16)": "4 linking cubes, 1 flag",
+  "1 · ★": "2 apples, 1 flag",
+  "2 · ★": "4 linking cubes, 1 flag",
+  "3 · ★": "2 2D shapes (including 1 star), 1 flag",
+  "4 · ★★": "4 linking cubes, 1 flag",
+  "Exit 1": "3 small toys (including 1 toy apple), 1 flag",
+  "You Do (slide 19)": "5 balls, 1 flag",
+  "You Do (slide 20)": "4 linking cubes, 1 flag",
+  "You Do (slide 21)": "3 boxes, 3 2D shapes (circle, square, triangle), 1 flag",
+  "You Do (slide 22)": "4 linking cubes",
+  "You Do (slide 23)": "5 paper stars, 1 flag",
+  "You Do (slide 24)": "4 linking cubes, 1 flag"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

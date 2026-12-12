@@ -1,0 +1,37 @@
+{
+ "slug": "g2-minutes-and-seconds",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 base 10 rods",
+  "Warm-up 2": "1 clock",
+  "Warm-up 3": "7 base 10 rods, 7 base 10 unit cubes",
+  "Warm-up 4": "1 clock",
+  "Check 5": "60 linking cubes",
+  "Check 6": "12 base 10 rods",
+  "Check 7": "1 timer for the class",
+  "I Do (slide 7)": "1 stopwatch",
+  "I Do (slide 8)": "137 linking cubes",
+  "I Do (slide 9)": "75 linking cubes",
+  "We Do (slide 10)": "90 linking cubes",
+  "We Do (slide 11)": "164 linking cubes",
+  "We Do (slide 12)": "327 linking cubes",
+  "We Do (slide 13)": "1 timer",
+  "You Do (slide 14)": "1 timer for the class",
+  "You Do (slide 15)": "282 linking cubes",
+  "1 · ★": "1 timer for the class",
+  "2 · ★★": "282 linking cubes",
+  "Exit 1": "137 linking cubes",
+  "Exit 2": "327 linking cubes",
+  "You Do (slide 19)": "1 timer",
+  "You Do (slide 20)": "1 stopwatch",
+  "You Do (slide 21)": "120 linking cubes",
+  "You Do (slide 22)": "100 linking cubes",
+  "You Do (slide 23)": "183 linking cubes",
+  "You Do (slide 24)": "1 timer"
+ },
+ "none": [
+  "3 · ★★★",
+  "You Do (slide 16)"
+ ],
+ "guessed": []
+}

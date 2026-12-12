@@ -1,0 +1,37 @@
+{
+ "slug": "g2-odd-and-even-numbers",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters",
+  "Warm-up 2": "10 base 10 rods",
+  "Warm-up 3": "1 rectangle card, 4 counters",
+  "Warm-up 4": "8 base 10 rods, 15 base 10 unit cubes",
+  "Check 5": "1 counter, 1 number line",
+  "Check 7": "6 linking cubes",
+  "I Do (slide 7)": "9 linking cubes",
+  "I Do (slide 8)": "12 linking cubes",
+  "We Do (slide 9)": "11 linking cubes",
+  "We Do (slide 10)": "1 number line",
+  "We Do (slide 11)": "14 linking cubes",
+  "We Do (slide 12)": "16 linking cubes",
+  "You Do (slide 13)": "7 linking cubes",
+  "You Do (slide 14)": "8 linking cubes",
+  "You Do (slide 15)": "20 linking cubes",
+  "You Do (slide 16)": "13 linking cubes",
+  "1 · ★": "7 linking cubes",
+  "2 · ★": "8 linking cubes",
+  "3 · ★★": "20 linking cubes",
+  "4 · ★★★": "13 linking cubes",
+  "Exit 1": "15 linking cubes",
+  "You Do (slide 19)": "16 linking cubes",
+  "You Do (slide 20)": "19 linking cubes",
+  "You Do (slide 21)": "1 set of number cards, 9 linking cubes",
+  "You Do (slide 23)": "5 number cards (11 to 15)",
+  "You Do (slide 24)": "18 linking cubes"
+ },
+ "none": [
+  "Check 6",
+  "You Do (slide 22)"
+ ],
+ "guessed": []
+}

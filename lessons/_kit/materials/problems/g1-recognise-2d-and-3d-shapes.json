@@ -1,0 +1,31 @@
+{
+ "slug": "g1-recognise-2d-and-3d-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "6 base 10 rods",
+  "Warm-up 3": "5 base 10 rods, 3 base 10 unit cubes",
+  "Warm-up 4": "4 base 10 rods, 6 base 10 unit cubes",
+  "Check 5": "1 card square, 1 card triangle, 1 card circle",
+  "Check 6": "1 cube, 1 ball, 1 can",
+  "Check 7": "1 card pentagon, 1 card hexagon, 6 straws",
+  "I Do (slide 7)": "1 card square, 1 cube",
+  "I Do (slide 8)": "4 card shapes, 6 straws",
+  "We Do (slide 9)": "set of card 2D shapes, set of 3D shapes per group",
+  "We Do (slide 10)": "1 cylinder, 1 sphere, 1 cone",
+  "We Do (slide 11)": "1 card triangle, 3 3D shapes",
+  "We Do (slide 12)": "1 cube",
+  "1 · ★": "4 card shapes (circle, square, pentagon, hexagon)",
+  "2 · ★★": "3 card squares, 1 cube",
+  "3 · ★★★": "set of card 2D shapes, 1 3D shape",
+  "Exit 1": "1 cube",
+  "Exit 2": "set of card 2D shapes, set of 3D shapes per group",
+  "You Do (slide 16)": "1 card circle, 1 card rectangle, 1 can",
+  "You Do (slide 17)": "1 cube, 1 pyramid, 1 cuboid",
+  "You Do (slide 18)": "set of card 2D shapes, set of 3D shapes per group",
+  "You Do (slide 19)": "4 card shapes, 4 straws",
+  "You Do (slide 20)": "set of card 2D shapes"
+ },
+ "none": [],
+ "guessed": []
+}

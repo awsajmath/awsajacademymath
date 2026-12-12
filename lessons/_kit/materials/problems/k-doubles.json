@@ -1,0 +1,35 @@
+{
+ "slug": "k-doubles",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 linking cubes",
+  "Warm-up 2": "1 circle block, 1 square block, 1 triangle block",
+  "Warm-up 3": "15 linking cubes",
+  "Warm-up 4": "80 straws (7 bundles of 10 and 10)",
+  "Check 5": "5 counters",
+  "Check 6": "5 counters",
+  "I Do (slide 7)": "10 counters, 1 ten frame",
+  "I Do (slide 8)": "8 linking cubes",
+  "We Do (slide 10)": "7 counters",
+  "We Do (slide 11)": "8 counters",
+  "We Do (slide 12)": "6 counters",
+  "You Do (slide 13)": "2 counters",
+  "You Do (slide 14)": "1 set of dominoes, 20 counters",
+  "You Do (slide 15)": "4 counters",
+  "You Do (slide 16)": "2 cups",
+  "1 · ★": "2 counters",
+  "2 · ★★": "1 set of dominoes, 20 counters",
+  "3 · ★★": "4 counters",
+  "4 · ★★": "2 cups",
+  "Exit 1": "6 counters",
+  "You Do (slide 19)": "6 counters",
+  "You Do (slide 20)": "10 counters, 1 ten frame",
+  "You Do (slide 21)": "2 counters",
+  "You Do (slide 22)": "8 counters"
+ },
+ "none": [
+  "Check 7",
+  "We Do (slide 9)"
+ ],
+ "guessed": []
+}

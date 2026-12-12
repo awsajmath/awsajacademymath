@@ -1,0 +1,27 @@
+{
+ "slug": "pk-my-day-and-night",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "4 counters",
+  "Warm-up 2": "1 square tile",
+  "Warm-up 3": "1 toy cat, 1 box",
+  "Warm-up 4": "1 bottle",
+  "We Do (slide 9)": "1 set of picture cards",
+  "We Do (slide 10)": "1 backpack",
+  "We Do (slide 11)": "3 linking cubes",
+  "You Do (slide 12)": "1 pair of pajamas, 1 school bag",
+  "You Do (slide 13)": "4 picture cards",
+  "1 · ★": "1 pair of pajamas, 1 school bag",
+  "2 · ★★": "4 picture cards",
+  "Exit 1": "1 set of picture cards",
+  "You Do (slide 16)": "1 cereal bowl, 1 pillow"
+ },
+ "none": [
+  "Check 5",
+  "Check 6",
+  "I Do (slide 7)",
+  "I Do (slide 8)",
+  "You Do (slide 17)"
+ ],
+ "guessed": []
+}

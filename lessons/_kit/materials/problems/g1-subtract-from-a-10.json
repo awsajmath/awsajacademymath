@@ -1,0 +1,31 @@
+{
+ "slug": "g1-subtract-from-a-10",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "8 counters, 2 ten frames",
+  "Warm-up 2": "7 day-of-the-week cards",
+  "Warm-up 3": "3 coins (10, 10, 5)",
+  "Warm-up 4": "5 base 10 rods, 10 base 10 unit cubes",
+  "Check 5": "10 counters (2 colors), 1 ten frame",
+  "Check 6": "10 counters, 1 ten frame",
+  "Check 7": "5 base 10 rods",
+  "I Do (slide 7)": "20 counters, 2 ten frames",
+  "We Do (slide 8)": "8 base 10 rods, 10 base 10 unit cubes",
+  "We Do (slide 9)": "3 base 10 rods, 10 base 10 unit cubes",
+  "We Do (slide 10)": "6 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 11)": "20 counters, 2 ten frames",
+  "You Do (slide 12)": "4 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 13)": "7 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 14)": "5 base 10 rods, 10 base 10 unit cubes",
+  "1 · ★": "20 counters, 2 ten frames",
+  "2 · ★": "4 base 10 rods, 10 base 10 unit cubes",
+  "3 · ★★": "7 base 10 rods, 10 base 10 unit cubes",
+  "4 · ★★★": "5 base 10 rods, 10 base 10 unit cubes",
+  "Exit 1": "5 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 17)": "6 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 18)": "5 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 19)": "3 base 10 rods, 10 base 10 unit cubes"
+ },
+ "none": [],
+ "guessed": []
+}

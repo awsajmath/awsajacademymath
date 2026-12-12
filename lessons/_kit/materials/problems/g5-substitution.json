@@ -1,0 +1,33 @@
+{
+ "slug": "g5-substitution",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "48 linking cubes",
+  "Warm-up 2": "15 counters",
+  "Warm-up 3": "35 square tiles",
+  "Check 5": "15 counters, 3 linking cubes",
+  "Check 6": "4 linking cubes, 4 stickers",
+  "Check 7": "16 counters",
+  "I Do (slide 7)": "11 counters, 2 linking cubes",
+  "I Do (slide 8)": "2 number cards",
+  "I Do (slide 9)": "39 counters, 7 linking cubes",
+  "We Do (slide 10)": "13 counters, 3 linking cubes",
+  "We Do (slide 11)": "50 counters, 5 linking cubes",
+  "We Do (slide 12)": "10 counters",
+  "We Do (slide 13)": "20 counters",
+  "1 · ★": "1 number card",
+  "2 · ★": "24 counters, 4 linking cubes",
+  "3 · ★": "14 counters, 3 linking cubes",
+  "4 · ★★": "35 counters, 3 linking cubes",
+  "5 · ★★": "4 number cards",
+  "6 · ★★★": "41 counters, 4 linking cubes",
+  "Exit 1": "13 counters, 3 linking cubes",
+  "Exit 2": "24 counters, 2 linking cubes",
+  "You Do (slide 17)": "17 counters, 3 linking cubes",
+  "You Do (slide 18)": "13 counters, 3 linking cubes"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

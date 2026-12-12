@@ -1,0 +1,37 @@
+{
+ "slug": "g2-complements-to-100",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "1 paper strip",
+  "Warm-up 3": "3 base 10 flats, 4 base 10 rods, 2 base 10 unit cubes",
+  "Warm-up 4": "6 base 10 rods, 13 base 10 unit cubes",
+  "Check 5": "10 counters, 1 ten frame",
+  "Check 6": "10 base 10 rods",
+  "Check 7": "9 base 10 rods",
+  "I Do (slide 7)": "1 hundred square",
+  "I Do (slide 8)": "1 hundred square",
+  "I Do (slide 9)": "11 base 10 rods, 10 base 10 unit cubes",
+  "We Do (slide 10)": "1 hundred square",
+  "We Do (slide 11)": "10 base 10 rods, 10 base 10 unit cubes",
+  "We Do (slide 12)": "1 hundred square",
+  "We Do (slide 13)": "11 coins",
+  "You Do (slide 14)": "1 hundred square",
+  "You Do (slide 15)": "1 hundred square",
+  "You Do (slide 16)": "10 base 10 rods, 10 base 10 unit cubes",
+  "1 · ★": "1 hundred square",
+  "2 · ★★": "1 hundred square",
+  "3 · ★★★": "10 base 10 rods, 10 base 10 unit cubes",
+  "Exit 1": "1 hundred square",
+  "Exit 2": "11 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 19)": "1 hundred square",
+  "You Do (slide 20)": "2 hundred squares",
+  "You Do (slide 21)": "1 hundred square",
+  "You Do (slide 22)": "11 base 10 rods, 10 base 10 unit cubes",
+  "You Do (slide 24)": "11 coins"
+ },
+ "none": [
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

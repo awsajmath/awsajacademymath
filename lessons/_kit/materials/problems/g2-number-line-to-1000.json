@@ -1,0 +1,41 @@
+{
+ "slug": "g2-number-line-to-1000",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "20 counters",
+  "Warm-up 2": "14 counters, 2 ten frames",
+  "Warm-up 3": "12 counters",
+  "Warm-up 4": "8 base 10 rods, 9 base 10 unit cubes",
+  "Check 5": "1 counter, 1 number line",
+  "Check 6": "4 base 10 flats",
+  "Check 7": "3 coins",
+  "I Do (slide 7)": "1 counter, 1 number line",
+  "I Do (slide 8)": "1 paper strip",
+  "I Do (slide 9)": "1 counter, 1 number line",
+  "We Do (slide 10)": "1 counter, 1 number line",
+  "We Do (slide 11)": "1 counter, 1 number line",
+  "We Do (slide 13)": "1 paper strip",
+  "You Do (slide 15)": "1 counter, 1 number line",
+  "You Do (slide 16)": "1 counter, 1 number line",
+  "You Do (slide 17)": "1 counter, 1 number line",
+  "1 · ★": "1 counter, 1 number line",
+  "2 · ★★": "1 counter, 1 number line",
+  "3 · ★": "1 counter, 1 number line",
+  "Exit 1": "1 piece of string",
+  "Exit 2": "1 paper strip",
+  "You Do (slide 21)": "1 paper strip",
+  "You Do (slide 22)": "1 paper strip",
+  "You Do (slide 23)": "1 piece of string",
+  "You Do (slide 25)": "1 piece of string",
+  "You Do (slide 26)": "1 counter, 1 number line",
+  "You Do (slide 27)": "1 counter, 1 number line"
+ },
+ "none": [
+  "We Do (slide 12)",
+  "We Do (slide 14)",
+  "You Do (slide 20)",
+  "You Do (slide 24)",
+  "You Do (slide 28)"
+ ],
+ "guessed": []
+}

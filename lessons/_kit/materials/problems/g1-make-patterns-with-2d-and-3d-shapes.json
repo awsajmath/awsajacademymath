@@ -1,0 +1,32 @@
+{
+ "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 2": "18 linking cubes",
+  "Warm-up 3": "2 base 10 rods, 6 base 10 unit cubes",
+  "Warm-up 4": "7 base 10 rods, 2 base 10 unit cubes",
+  "Check 5": "1 card triangle, 1 pyramid",
+  "Check 6": "1 cylinder, 1 cone, 1 pyramid",
+  "I Do (slide 7)": "3 card squares, 3 card circles",
+  "I Do (slide 8)": "2 cones, 2 cuboids, 2 pyramids per group",
+  "We Do (slide 9)": "2 cubes, 1 sphere, 1 cylinder per group",
+  "We Do (slide 10)": "2 card rectangles, 2 card squares, 2 card triangles",
+  "We Do (slide 11)": "2 cubes, 2 spheres, 1 cone, 1 pyramid",
+  "We Do (slide 12)": "2 big paper circles, 4 small paper circles",
+  "1 · ★": "2 card circles, 2 card rectangles",
+  "2 · ★★": "2 cylinders, 2 spheres, 1 cone",
+  "3 · ★★★": "5 card hexagons, 5 card circles",
+  "Exit 1": "2 card circles, 2 card triangles, 2 card squares",
+  "Exit 2": "4 cones, 3 cuboids, 3 pyramids",
+  "You Do (slide 16)": "2 cubes, 2 spheres",
+  "You Do (slide 17)": "4 card triangles, 2 card squares",
+  "You Do (slide 18)": "1 card triangle",
+  "You Do (slide 19)": "6 linking cubes (2 red, 2 blue, 2 yellow)",
+  "You Do (slide 20)": "1 set of 3D shapes per group"
+ },
+ "none": [
+  "Check 7"
+ ],
+ "guessed": []
+}

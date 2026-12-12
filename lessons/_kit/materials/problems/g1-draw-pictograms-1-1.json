@@ -1,0 +1,37 @@
+{
+ "slug": "g1-draw-pictograms-1-1",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "14 counters, 2 ten frames",
+  "Warm-up 2": "1 balance scale per group, 2 small objects",
+  "Warm-up 3": "12 linking cubes, 2 plates",
+  "Warm-up 4": "5 base 10 rods",
+  "Check 5": "9 sticks (1 bundle of 5 and 4)",
+  "Check 7": "7 counters",
+  "I Do (slide 7)": "15 counters",
+  "I Do (slide 8)": "13 counters",
+  "We Do (slide 9)": "15 counters",
+  "We Do (slide 10)": "11 linking cubes",
+  "We Do (slide 11)": "18 counters",
+  "You Do (slide 12)": "4 counters",
+  "You Do (slide 13)": "8 counters",
+  "You Do (slide 14)": "8 counters",
+  "You Do (slide 15)": "17 counters",
+  "You Do (slide 16)": "1 pictogram card",
+  "You Do (slide 17)": "7 linking cubes",
+  "1 · ★": "4 counters",
+  "2 · ★": "8 counters",
+  "3 · ★": "8 counters",
+  "4 · ★★": "17 counters",
+  "5 · ★★": "1 pictogram card",
+  "6 · ★★★": "7 linking cubes",
+  "Exit 1": "8 counters",
+  "Exit 2": "8 counters",
+  "You Do (slide 20)": "13 counters",
+  "You Do (slide 21)": "12 linking cubes"
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
+}

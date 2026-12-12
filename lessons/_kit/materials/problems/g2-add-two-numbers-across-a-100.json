@@ -1,0 +1,40 @@
+{
+ "slug": "g2-add-two-numbers-across-a-100",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "13 base 10 rods",
+  "Warm-up 2": "30 linking cubes",
+  "Warm-up 3": "3 straws",
+  "Warm-up 4": "3 coins",
+  "Check 5": "13 base 10 rods",
+  "Check 6": "13 base 10 rods, 1 base 10 flat, 1 place value chart",
+  "Check 7": "2 base 10 flats, 8 base 10 rods, 14 base 10 unit cubes",
+  "I Do (slide 7)": "4 base 10 flats, 11 base 10 rods, 5 base 10 unit cubes",
+  "I Do (slide 8)": "23 place value counters",
+  "We Do (slide 9)": "21 place value counters",
+  "We Do (slide 11)": "34 place value counters",
+  "We Do (slide 12)": "25 place value counters",
+  "We Do (slide 13)": "4 base 10 flats, 11 base 10 rods, 8 base 10 unit cubes",
+  "You Do (slide 14)": "25 place value counters",
+  "You Do (slide 15)": "29 place value counters, 1 place value chart",
+  "You Do (slide 16)": "27 place value counters",
+  "You Do (slide 17)": "27 place value counters",
+  "1 · ★": "25 place value counters",
+  "2 · ★": "29 place value counters, 1 place value chart",
+  "3 · ★★": "27 place value counters",
+  "4 · ★★★": "27 place value counters",
+  "Exit 1": "24 place value counters",
+  "You Do (slide 20)": "24 place value counters",
+  "You Do (slide 21)": "29 place value counters",
+  "You Do (slide 23)": "30 place value counters",
+  "You Do (slide 24)": "27 place value counters",
+  "You Do (slide 25)": "4 base 10 flats, 11 base 10 rods, 8 base 10 unit cubes",
+  "You Do (slide 26)": "25 place value counters",
+  "You Do (slide 27)": "34 place value counters"
+ },
+ "none": [
+  "We Do (slide 10)",
+  "You Do (slide 22)"
+ ],
+ "guessed": []
+}

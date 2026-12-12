@@ -1,0 +1,27 @@
+{
+ "slug": "pk-describe-position",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "3 counters",
+  "Warm-up 2": "3 2D shapes (square, circle, triangle)",
+  "Warm-up 3": "2 cups",
+  "Warm-up 4": "3 toy cars, 2 balls",
+  "Check 5": "1 ball, 1 toy car, 1 teddy",
+  "Check 6": "1 teddy",
+  "I Do (slide 7)": "1 teddy",
+  "I Do (slide 8)": "2 cups, 1 teddy",
+  "We Do (slide 9)": "1 teddy, 1 box",
+  "We Do (slide 10)": "1 teddy",
+  "We Do (slide 11)": "1 linking cube, 1 cup",
+  "We Do (slide 12)": "1 teddy, 1 box",
+  "You Do (slide 13)": "1 toy cat",
+  "You Do (slide 14)": "1 ball",
+  "1 · ★": "1 toy cat",
+  "2 · ★★": "1 ball",
+  "Exit 1": "1 teddy, 1 box",
+  "You Do (slide 17)": "1 toy duck",
+  "You Do (slide 18)": "1 teddy, 1 box"
+ },
+ "none": [],
+ "guessed": []
+}

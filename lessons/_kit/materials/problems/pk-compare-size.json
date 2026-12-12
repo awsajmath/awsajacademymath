@@ -1,0 +1,29 @@
+{
+ "slug": "pk-compare-size",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "4 picture cards",
+  "Warm-up 3": "5 counters",
+  "Warm-up 4": "3 apples, 1 toy car, 1 tray, 1 hoop",
+  "Check 5": "2 balls",
+  "Check 6": "1 small ball, 1 big ball",
+  "I Do (slide 7)": "1 small teddy, 1 big teddy",
+  "I Do (slide 8)": "2 plates, 2 teddies",
+  "We Do (slide 9)": "2 cups, 2 teddies",
+  "We Do (slide 10)": "2 spoons, 2 teddies",
+  "We Do (slide 11)": "9 linking cubes",
+  "We Do (slide 12)": "2 ribbons",
+  "You Do (slide 13)": "1 small ball, 1 big ball",
+  "You Do (slide 14)": "2 toy animals",
+  "You Do (slide 15)": "2 teddies, 2 cups",
+  "1 · ★": "1 small ball, 1 big ball",
+  "2 · ★": "2 toy animals",
+  "3 · ★★": "2 teddies, 2 cups",
+  "Exit 1": "2 apples",
+  "You Do (slide 18)": "11 linking cubes, 3 books"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

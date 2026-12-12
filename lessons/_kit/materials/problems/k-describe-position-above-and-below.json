@@ -1,0 +1,36 @@
+{
+ "slug": "k-describe-position-above-and-below",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "8 counters",
+  "Warm-up 2": "10 counters, 1 ten frame",
+  "Warm-up 3": "12 counters, 1 ten frame",
+  "Check 5": "2 balloons",
+  "Check 6": "1 toy cat",
+  "Check 7": "1 circle tile, 1 square tile",
+  "I Do (slide 7)": "1 square tile, 1 star tile",
+  "I Do (slide 8)": "1 heart tile, 1 circle tile",
+  "We Do (slide 9)": "3 linking cubes",
+  "We Do (slide 10)": "1 book, 1 cup",
+  "We Do (slide 11)": "1 small toy, 1 box",
+  "We Do (slide 12)": "1 square tile, 1 circle tile",
+  "You Do (slide 13)": "1 star tile, 1 triangle tile",
+  "You Do (slide 14)": "1 cup, 1 apple",
+  "You Do (slide 15)": "4 linking cubes",
+  "1 · ★": "1 star tile, 1 triangle tile",
+  "2 · ★": "1 cup, 1 apple",
+  "3 · ★★": "4 linking cubes",
+  "Exit 1": "1 star tile, 1 heart tile",
+  "You Do (slide 18)": "1 square tile, 1 circle tile",
+  "You Do (slide 19)": "2 linking cubes",
+  "You Do (slide 20)": "1 circle tile, 1 star tile",
+  "You Do (slide 21)": "1 heart tile, 1 square tile",
+  "You Do (slide 22)": "3 linking cubes",
+  "You Do (slide 23)": "1 star tile, 1 circle tile, 1 heart tile, 1 3 by 3 grid",
+  "You Do (slide 24)": "1 triangle tile, 1 square tile"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "pk-visualise-from-different-positions",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "4 counters",
+  "Warm-up 2": "5 balls, 2 hoops",
+  "Warm-up 3": "9 linking cubes",
+  "Warm-up 4": "6 counters, 2 plates",
+  "Check 5": "1 box, 1 ball",
+  "Check 6": "1 toy giraffe, 1 toy tree",
+  "I Do (slide 7)": "1 toy giraffe, 1 log, 1 tray",
+  "I Do (slide 8)": "1 toy bird, 1 toy tree",
+  "We Do (slide 9)": "1 toy cow, 1 log, 1 tray",
+  "We Do (slide 10)": "1 toy cat, 1 box",
+  "We Do (slide 11)": "1 cup, 1 box",
+  "You Do (slide 12)": "1 toy teddy, 1 log, 1 tray",
+  "You Do (slide 13)": "1 box, 1 ball",
+  "1 · ★": "1 toy teddy, 1 log, 1 tray",
+  "2 · ★★": "1 box, 1 ball",
+  "Exit 1": "1 toy camel, 1 log, 1 tray",
+  "You Do (slide 16)": "1 ball, 1 box",
+  "You Do (slide 17)": "1 toy duck, 1 log, 1 tray"
+ },
+ "none": [],
+ "guessed": []
+}

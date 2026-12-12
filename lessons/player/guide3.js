@@ -55,6 +55,28 @@
       if (!j || !Array.isArray(j.slides)) return;
       j.slides.forEach(e => { if (e && +e.n > 0) HAND[+e.n] = e; }); sched();
     }).catch(() => { }).then(() => { handDone = true; });
+  // Materials line per problem (Tim, 11 Dec: "Materials: 10 counters, 1 ten frame"): lessons/_kit/materials/problems/<slug>.json
+  // (materials_problems.py, from the M9 lists), keyed like M9's sources: "Warm-up 2", "I Do (slide 7)"
+  let MATS = {};
+  if (SLUG && window.fetch) fetch('../_kit/materials/problems/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : null).then(j => { if (j && j.problems) { MATS = j.problems; sched(); } }).catch(() => { });
+  // a slide's key: its problem's heading when it has several ("Warm-up 2"), else "I Do (slide 7)"
+  function matKey(i, k) {
+    const sl = (P.slides || [])[i]; if (!sl) return '';
+    const heads = [...String(((window.LESSON || {}).guideSlides || [])[i] || '').matchAll(/class="gqh">([^<]*)</g)].map(m => m[1].trim());
+    return heads.length ? heads[Math.max(0, k)] || '' : (sl.dataset.sec || 'lesson') + ' (slide ' + (i + 1) + ')';
+  }
+  function matOf(h, label) {
+    if (label && MATS[label]) return MATS[label];
+    if (slideMode()) return N().cur ? MATS[matKey(N().cur(), -1)] || '' : '';
+    // the PDF view (coordinator for Tim, 11 Dec): the focused problem's slide from the lesson's problem map (nav.js toc),
+    // and its place among that slide's problems
+    const q = N().sheetQ && N().sheetQ(); if (!q) return '';
+    const items = [].concat(...(((window.AwsajNav || {}).toc) || []).map(pt => pt.items || []));
+    const it = items.find(x => x.sheet === q) || items.find(x => x.key && x.key === q.q); if (!it || it.slide == null) return '';
+    if (MATS[it.label]) return MATS[it.label];
+    return MATS[matKey(it.slide, items.filter(x => x.slide === it.slide).indexOf(it))] || '';
+  }
 
   /* ---------- the picked problem's note, read from the guide (nav.js teacher script, or plain .gblk blocks) ---------- */
   function hostOf(gb) {
@@ -540,6 +562,9 @@
     let html = bar ? bar.replace('<!--opt-->', '') : '';
     if (bar && L.stepLab) html += `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>`;
     let first = true; const tag = n => { const t = `<span class="g3k">${n}</span>` + (first ? lab : ''); first = false; return t; };
+    // the problem's materials first, so they are out before the teacher starts it
+    const mat = matOf(h, label);
+    if (mat) html += `<p class="g3mat"><b>Materials:</b> ${esc(mat)}</p>`;
     if (L.say) html += `<div class="g3l g3-say">${tag('Say')}<p>“${frHtml(sayDec(L.say))}”</p></div>`;
     if (L.ask) html += `<div class="g3l g3-ask">${tag('Ask')}<p>“${frHtml(L.ask)}”</p></div>`;
     if (L.ok || L.no) html += `<div class="g3l g3-look">${tag('Look for')}` +

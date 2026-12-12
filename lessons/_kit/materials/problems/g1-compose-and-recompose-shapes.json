@@ -1,0 +1,40 @@
+{
+ "slug": "g1-compose-and-recompose-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 3": "4 base 10 rods, 7 base 10 unit cubes",
+  "Warm-up 4": "8 base 10 rods",
+  "Check 5": "1 card triangle, 1 card rectangle, 1 card square",
+  "Check 6": "1 hexagon pattern block, 6 counters",
+  "Check 7": "1 ball, 1 cube, 1 cone",
+  "I Do (slide 7)": "1 paper circle",
+  "I Do (slide 8)": "4 linking cubes",
+  "I Do (slide 9)": "4 square tiles",
+  "We Do (slide 10)": "2 trapezoid pattern blocks",
+  "We Do (slide 11)": "6 triangle pattern blocks, 2 rhombus pattern blocks",
+  "We Do (slide 12)": "4 triangle pattern blocks, 1 rhombus pattern block",
+  "We Do (slide 13)": "5 linking cubes",
+  "We Do (slide 14)": "1 paper rectangle",
+  "You Do (slide 15)": "2 square pattern blocks",
+  "You Do (slide 16)": "1 paper square",
+  "You Do (slide 17)": "1 paper circle",
+  "You Do (slide 18)": "4 triangle 2D shapes",
+  "1 · ★": "2 square pattern blocks",
+  "2 · ★": "1 paper square",
+  "3 · ★★": "1 paper circle",
+  "4 · ★★★": "4 triangle 2D shapes",
+  "Exit 1": "1 paper square",
+  "You Do (slide 21)": "1 paper rectangle",
+  "You Do (slide 22)": "5 linking cubes",
+  "You Do (slide 23)": "1 paper circle",
+  "You Do (slide 24)": "1 paper circle",
+  "You Do (slide 25)": "1 trapezoid pattern block, 3 triangle pattern blocks",
+  "You Do (slide 26)": "1 paper square",
+  "You Do (slide 27)": "4 linking cubes"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
+}

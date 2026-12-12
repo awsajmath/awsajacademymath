@@ -1,0 +1,38 @@
+{
+ "slug": "g3-divide-by-100",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "8 base 10 rods, 15 base 10 unit cubes",
+  "Warm-up 2": "5 base 10 thousand cubes, 10 base 10 flats, 10 base 10 rods",
+  "Warm-up 3": "12 counters",
+  "Warm-up 4": "5 straws",
+  "Check 5": "10 base 10 flats, 1 base 10 thousand cube",
+  "Check 6": "3 base 10 flats, 30 base 10 rods",
+  "Check 7": "8 base 10 flats",
+  "I Do (slide 7)": "7 place value counters",
+  "I Do (slide 8)": "23 place value counters",
+  "I Do (slide 9)": "47 place value counters",
+  "We Do (slide 10)": "9 place value counters",
+  "We Do (slide 11)": "600 dh in play coins, 6 notes",
+  "We Do (slide 12)": "17 place value counters",
+  "You Do (slide 13)": "5 place value counters",
+  "You Do (slide 14)": "88 place value counters",
+  "You Do (slide 15)": "14 place value counters",
+  "You Do (slide 16)": "33 place value counters",
+  "You Do (slide 17)": "77 place value counters",
+  "1 · ★": "5 place value counters",
+  "2 · ★": "88 place value counters",
+  "3 · ★": "14 place value counters",
+  "4 · ★★": "33 place value counters",
+  "5 · ★★★": "77 place value counters",
+  "Exit 1": "25 place value counters",
+  "Exit 2": "6 base 10 flats",
+  "You Do (slide 20)": "17 place value counters",
+  "You Do (slide 21)": "27 place value counters",
+  "You Do (slide 22)": "52 place value counters"
+ },
+ "none": [
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

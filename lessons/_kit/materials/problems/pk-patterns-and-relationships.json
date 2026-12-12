@@ -1,0 +1,28 @@
+{
+ "slug": "pk-patterns-and-relationships",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 counters",
+  "Warm-up 2": "1 feather, 1 brick, 1 balance scale per group",
+  "Warm-up 3": "1 toy house, 2 toy trees",
+  "Warm-up 4": "9 counters, 1 ten frame",
+  "Check 5": "1 yellow rod, 1 light green rod, 1 book",
+  "Check 6": "2 purple rods, 1 red rod",
+  "I Do (slide 7)": "1 purple rod, 4 white rods",
+  "I Do (slide 8)": "2 red rods, 1 purple rod",
+  "We Do (slide 9)": "1 dark green rod, 6 white rods",
+  "We Do (slide 10)": "1 yellow rod, 1 light green rod",
+  "We Do (slide 11)": "1 dark green rod, 3 red rods",
+  "We Do (slide 12)": "1 white rod, 1 red rod, 1 light green rod, 1 purple rod",
+  "You Do (slide 13)": "1 light green rod, 3 white rods",
+  "You Do (slide 14)": "1 purple rod, 7 white rods",
+  "You Do (slide 15)": "2 red rods, 1 purple rod",
+  "1 · ★": "1 light green rod, 3 white rods",
+  "2 · ★": "1 purple rod, 7 white rods",
+  "3 · ★★": "2 red rods, 1 purple rod",
+  "Exit 1": "1 brown rod, 4 red rods",
+  "You Do (slide 18)": "1 dark green rod, 3 red rods"
+ },
+ "none": [],
+ "guessed": []
+}

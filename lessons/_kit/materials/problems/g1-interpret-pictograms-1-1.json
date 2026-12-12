@@ -1,0 +1,37 @@
+{
+ "slug": "g1-interpret-pictograms-1-1",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "1 balance scale per group, 1 book, 1 pencil",
+  "Warm-up 3": "4 base 10 rods, 3 base 10 unit cubes",
+  "Warm-up 4": "15 linking cubes",
+  "Check 5": "7 counters",
+  "Check 6": "15 linking cubes",
+  "Check 7": "9 counters",
+  "I Do (slide 7)": "7 linking cubes",
+  "I Do (slide 8)": "12 linking cubes",
+  "We Do (slide 9)": "15 linking cubes",
+  "We Do (slide 11)": "8 linking cubes",
+  "We Do (slide 12)": "7 linking cubes",
+  "You Do (slide 13)": "6 linking cubes",
+  "You Do (slide 14)": "7 linking cubes",
+  "You Do (slide 15)": "14 linking cubes",
+  "1 · ★": "6 linking cubes",
+  "2 · ★★": "7 linking cubes",
+  "3 · ★★★": "14 linking cubes",
+  "Exit 1": "11 linking cubes",
+  "You Do (slide 18)": "14 linking cubes",
+  "You Do (slide 19)": "18 linking cubes",
+  "You Do (slide 20)": "11 linking cubes",
+  "You Do (slide 21)": "9 linking cubes",
+  "You Do (slide 22)": "7 linking cubes",
+  "You Do (slide 23)": "8 linking cubes",
+  "You Do (slide 24)": "7 linking cubes",
+  "You Do (slide 25)": "2 linking cubes"
+ },
+ "none": [
+  "We Do (slide 10)"
+ ],
+ "guessed": []
+}

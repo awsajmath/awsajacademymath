@@ -1,0 +1,36 @@
+{
+ "slug": "g1-measure-in-grams",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "13 counters, 2 ten frames",
+  "Warm-up 2": "1 balance scale per group, 2 small objects",
+  "Warm-up 3": "9 base 10 rods, 9 base 10 unit cubes",
+  "Warm-up 4": "5 base 10 rods, 8 base 10 unit cubes",
+  "Check 5": "1 balance scale per group, 1 book, 1 apple",
+  "Check 6": "7 base 10 rods",
+  "Check 7": "16 linking cubes",
+  "I Do (slide 7)": "1 balance scale per group, 1 set of weights per group",
+  "I Do (slide 8)": "1 kitchen scale per group, 1 small toy",
+  "I Do (slide 9)": "1 kitchen scale per group, 1 small toy",
+  "We Do (slide 10)": "1 balance scale per group, 1 set of weights per group, 1 apple",
+  "We Do (slide 11)": "1 kitchen scale per group, 1 small toy",
+  "We Do (slide 12)": "1 balance scale per group, 2 fruits",
+  "We Do (slide 13)": "1 kitchen scale per group, 1 small toy",
+  "You Do (slide 14)": "1 balance scale per group, 1 set of weights per group, 1 ball",
+  "You Do (slide 15)": "1 kitchen scale per group, 1 small toy",
+  "1 · ★": "1 balance scale per group, 1 set of weights per group, 1 ball",
+  "2 · ★★": "1 kitchen scale per group, 1 small toy",
+  "Exit 1": "1 kitchen scale per group, 1 small toy",
+  "You Do (slide 19)": "1 kitchen scale per group, 1 small toy",
+  "You Do (slide 20)": "1 paper clip, 1 bag (100 g)",
+  "You Do (slide 21)": "1 balance scale per group, 1 set of weights per group, 1 cup",
+  "You Do (slide 22)": "1 kitchen scale per group, 1 small toy",
+  "You Do (slide 23)": "1 balance scale per group, 1 small toy, 10 linking cubes, 20 centimeter cubes",
+  "You Do (slide 24)": "1 balance scale per group, 1 set of weights per group, 1 book"
+ },
+ "none": [
+  "3 · ★★★",
+  "You Do (slide 16)"
+ ],
+ "guessed": []
+}

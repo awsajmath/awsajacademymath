@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-in-coins",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "8 counters",
+  "Warm-up 2": "1 square, 1 triangle, 1 circle",
+  "Warm-up 3": "3 paper coins (5, 10 and 1)",
+  "Warm-up 4": "11 linking cubes",
+  "Check 5": "40 straws (4 bundles of 10)",
+  "Check 7": "2 paper coins (10 dh and 5 dh)",
+  "I Do (slide 7)": "6 paper coins (5 dh), 1 number track",
+  "We Do (slide 8)": "4 paper coins (10 dh), 40 straws (4 bundles of 10)",
+  "We Do (slide 9)": "4 paper coins (3 of 1 dh, 1 of 5 dh), 8 linking cubes",
+  "We Do (slide 10)": "2 paper coins (10 dh)",
+  "You Do (slide 11)": "5 paper coins (1 dh)",
+  "You Do (slide 12)": "3 paper coins (10 dh), 30 straws (3 bundles of 10)",
+  "You Do (slide 13)": "4 paper coins (5 dh)",
+  "1 · ★": "5 paper coins (1 dh)",
+  "2 · ★": "3 paper coins (10 dh), 30 straws (3 bundles of 10)",
+  "3 · ★★": "4 paper coins (5 dh)",
+  "Exit 1": "5 paper coins (10 dh), 50 straws (5 bundles of 10)",
+  "You Do (slide 16)": "2 paper coins (10 dh)",
+  "You Do (slide 17)": "5 paper coins (2 of 10 dh, 3 of 5 dh), 35 linking cubes",
+  "You Do (slide 18)": "6 paper coins (5 dh)",
+  "You Do (slide 19)": "6 paper coins (2 of 5 dh, 4 of 1 dh), 14 linking cubes"
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
+}

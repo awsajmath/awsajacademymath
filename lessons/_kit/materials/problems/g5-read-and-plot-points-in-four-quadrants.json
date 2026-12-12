@@ -1,0 +1,39 @@
+{
+ "slug": "g5-read-and-plot-points-in-four-quadrants",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "96 linking cubes",
+  "Warm-up 2": "12 linking cubes",
+  "Warm-up 3": "1 paper triangle",
+  "Check 5": "1 floor number line for the class",
+  "Check 6": "1 floor grid (tape) for the class",
+  "Check 7": "1 floor number line for the class",
+  "I Do (slide 7)": "1 floor grid (tape) for the class",
+  "I Do (slide 8)": "1 floor grid (tape) for the class",
+  "I Do (slide 9)": "1 floor grid (tape) for the class",
+  "We Do (slide 10)": "1 floor grid (tape) for the class",
+  "We Do (slide 11)": "1 counter, 1 printed coordinate grid",
+  "We Do (slide 12)": "1 floor grid (tape) for the class",
+  "We Do (slide 13)": "1 floor grid (tape) for the class",
+  "You Do (slide 14)": "1 floor grid (tape) for the class",
+  "You Do (slide 15)": "1 floor grid (tape) for the class",
+  "You Do (slide 16)": "1 floor grid (tape) for the class",
+  "You Do (slide 17)": "1 counter, 1 printed coordinate grid",
+  "You Do (slide 18)": "1 floor grid (tape) for the class",
+  "You Do (slide 19)": "4 counters, 1 printed coordinate grid",
+  "1 · ★": "1 floor grid (tape) for the class",
+  "2 · ★": "1 floor grid (tape) for the class",
+  "3 · ★": "1 floor grid (tape) for the class",
+  "4 · ★★": "1 counter, 1 printed coordinate grid",
+  "5 · ★★": "1 floor grid (tape) for the class",
+  "6 · ★★★": "4 counters, 1 printed coordinate grid",
+  "Exit 1": "1 floor grid (tape) for the class",
+  "Exit 2": "1 floor grid (tape) for the class",
+  "You Do (slide 22)": "1 floor grid (tape) for the class",
+  "You Do (slide 23)": "1 floor grid (tape) for the class"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

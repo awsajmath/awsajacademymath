@@ -1,0 +1,38 @@
+{
+ "slug": "k-full-and-empty",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "1 balance scale per group, 1 piece of fruit, 20 linking cubes",
+  "Warm-up 3": "18 counters, 2 ten frames",
+  "Warm-up 4": "1 bucket, 1 spoon",
+  "Check 5": "1 cup, 1 glass, 1 bucket",
+  "Check 6": "2 clear cups",
+  "Check 7": "2 cups",
+  "I Do (slide 7)": "1 bottle, 1 bath",
+  "I Do (slide 8)": "1 clear cup, 1 jug per group",
+  "I Do (slide 9)": "1 clear cup, 1 jug per group",
+  "We Do (slide 10)": "1 cup, 1 jug per group",
+  "We Do (slide 11)": "1 clear cup, 1 jug per group",
+  "We Do (slide 12)": "1 short glass, 1 tall glass",
+  "We Do (slide 13)": "1 clear cup",
+  "You Do (slide 14)": "1 spoon, 1 bucket",
+  "You Do (slide 15)": "1 clear cup, 1 jug per group",
+  "You Do (slide 16)": "1 clear cup, 1 jug per group",
+  "You Do (slide 17)": "1 clear cup, 1 jug per group",
+  "1 · ★": "1 spoon, 1 bucket",
+  "2 · ★": "1 clear cup, 1 jug per group",
+  "3 · ★": "1 clear cup, 1 jug per group",
+  "4 · ★★": "1 clear cup, 1 jug per group",
+  "Exit 1": "1 cup, 1 bucket",
+  "You Do (slide 20)": "1 clear cup",
+  "You Do (slide 21)": "3 cups, 1 jug per group",
+  "You Do (slide 22)": "1 big jug, 1 glass, 1 cup",
+  "You Do (slide 23)": "1 clear cup",
+  "You Do (slide 24)": "4 cups, 1 jug per group",
+  "You Do (slide 25)": "3 clear cups, 1 jug per group"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

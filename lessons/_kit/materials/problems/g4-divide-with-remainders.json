@@ -1,0 +1,37 @@
+{
+ "slug": "g4-divide-with-remainders",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "56 counters",
+  "Warm-up 2": "63 counters",
+  "Warm-up 3": "7 base 10 flats, 8 base 10 rods, 5 base 10 unit cubes",
+  "Warm-up 4": "5 coins",
+  "Check 5": "13 counters",
+  "Check 6": "20 place value counters, 1 place value chart",
+  "Check 7": "85 counters",
+  "I Do (slide 7)": "17 straws",
+  "I Do (slide 8)": "62 place value counters, 1 place value chart",
+  "I Do (slide 9)": "85 place value counters, 1 place value chart, 8 counters",
+  "We Do (slide 10)": "63 place value counters, 1 place value chart",
+  "We Do (slide 11)": "79 place value counters, 1 place value chart",
+  "We Do (slide 12)": "20 counters",
+  "We Do (slide 13)": "254 counters",
+  "You Do (slide 14)": "27 counters",
+  "You Do (slide 15)": "33 place value counters, 1 place value chart",
+  "You Do (slide 16)": "148 place value counters, 1 place value chart",
+  "You Do (slide 17)": "63 place value counters, 1 place value chart",
+  "1 · ★": "27 counters",
+  "2 · ★": "33 place value counters, 1 place value chart",
+  "3 · ★★": "148 place value counters, 1 place value chart",
+  "4 · ★★★": "63 place value counters, 1 place value chart",
+  "Exit 1": "19 place value counters, 1 place value chart",
+  "Exit 2": "17 counters",
+  "You Do (slide 20)": "58 place value counters, 1 place value chart",
+  "You Do (slide 21)": "5 counters",
+  "You Do (slide 22)": "1 number line"
+ },
+ "none": [
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

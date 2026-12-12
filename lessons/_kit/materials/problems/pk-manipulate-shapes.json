@@ -1,0 +1,28 @@
+{
+ "slug": "pk-manipulate-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 counters",
+  "Warm-up 2": "6 counters, 1 plate",
+  "Warm-up 3": "12 counters, 1 ten frame",
+  "Warm-up 4": "6 counters",
+  "Check 5": "1 triangle tile",
+  "Check 6": "1 triangle tile",
+  "I Do (slide 7)": "1 square tile, 1 triangle tile",
+  "I Do (slide 8)": "1 boat puzzle piece",
+  "We Do (slide 9)": "2 tangram triangles",
+  "We Do (slide 10)": "1 set of 2D shapes",
+  "We Do (slide 11)": "1 triangle tile, 1 shape sorter box",
+  "We Do (slide 12)": "4 tangram pieces",
+  "You Do (slide 13)": "1 set of 2D shapes",
+  "You Do (slide 14)": "1 square tile",
+  "You Do (slide 15)": "1 set of 2D shapes",
+  "1 · ★": "1 set of 2D shapes",
+  "2 · ★": "1 square tile",
+  "3 · ★★": "1 set of 2D shapes",
+  "Exit 1": "1 set of 2D shapes",
+  "You Do (slide 18)": "1 tangram piece"
+ },
+ "none": [],
+ "guessed": []
+}

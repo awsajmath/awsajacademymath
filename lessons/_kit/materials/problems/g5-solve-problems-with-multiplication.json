@@ -1,0 +1,37 @@
+{
+ "slug": "g5-solve-problems-with-multiplication",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "42 linking cubes",
+  "Warm-up 2": "place value counters, 1 place value chart",
+  "Warm-up 3": "1 place value chart",
+  "Check 5": "3 base 10 flats, 7 base 10 rods, 4 base 10 unit cubes",
+  "Check 7": "28 counters",
+  "I Do (slide 7)": "36 base 10 flats, 48 base 10 rods, 24 base 10 unit cubes",
+  "I Do (slide 8)": "27 place value counters, 1 place value chart",
+  "I Do (slide 9)": "16 place value counters, 1 place value chart",
+  "We Do (slide 10)": "96 linking cubes",
+  "We Do (slide 11)": "21 place value counters, 1 place value chart",
+  "We Do (slide 12)": "144 linking cubes",
+  "You Do (slide 13)": "105 base 10 flats, 21 base 10 rods, 84 base 10 unit cubes",
+  "You Do (slide 14)": "14 place value counters, 1 place value chart",
+  "You Do (slide 15)": "144 linking cubes",
+  "You Do (slide 16)": "6 notes",
+  "1 · ★": "105 base 10 flats, 21 base 10 rods, 84 base 10 unit cubes",
+  "2 · ★": "14 place value counters, 1 place value chart",
+  "3 · ★★": "144 linking cubes",
+  "4 · ★★★": "6 notes",
+  "Exit 1": "26 place value counters, 1 place value chart",
+  "You Do (slide 19)": "144 linking cubes",
+  "You Do (slide 20)": "18 place value counters, 1 place value chart",
+  "You Do (slide 21)": "28 place value counters, 1 place value chart",
+  "You Do (slide 22)": "24 base 10 rods, 24 base 10 unit cubes",
+  "You Do (slide 23)": "100 counters, 8 hundred squares",
+  "You Do (slide 24)": "32 base 10 big cubes, 3 base 10 flats, 5 base 10 rods, 2 base 10 unit cubes"
+ },
+ "none": [
+  "Check 6",
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

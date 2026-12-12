@@ -1,0 +1,33 @@
+{
+ "slug": "g5-area-of-a-triangle-counting-squares",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "80 counters",
+  "Warm-up 2": "18 square tiles",
+  "Warm-up 3": "14 place value counters",
+  "Warm-up 4": "25 place value counters",
+  "Check 5": "12 square tiles",
+  "Check 6": "1 paper square",
+  "Check 7": "16 linking cubes",
+  "I Do (slide 7)": "6 paper squares, 4 paper half squares",
+  "I Do (slide 8)": "6 paper squares, 6 paper half squares",
+  "I Do (slide 9)": "1 paper square (4 by 4)",
+  "We Do (slide 10)": "15 paper squares, 6 paper half squares",
+  "We Do (slide 11)": "1 paper square, 2 paper half squares",
+  "We Do (slide 12)": "10 paper squares",
+  "We Do (slide 13)": "1 paper rectangle (6 by 5)",
+  "1 · ★": "6 paper squares, 4 paper half squares",
+  "2 · ★★": "15 paper squares, 6 paper half squares",
+  "3 · ★★★": "16 square tiles, 1 ruler",
+  "Exit 1": "6 paper squares, 4 paper half squares",
+  "You Do (slide 17)": "2 paper squares, 4 paper half squares",
+  "You Do (slide 18)": "3 paper squares, 4 paper half squares",
+  "You Do (slide 19)": "12 paper squares, 8 paper half squares",
+  "You Do (slide 20)": "32 paper squares (some cut in half)",
+  "You Do (slide 21)": "1 paper rectangle (6 by 5)",
+  "You Do (slide 22)": "6 paper squares, 6 paper half squares",
+  "You Do (slide 23)": "1 paper rectangle (6 by 5)"
+ },
+ "none": [],
+ "guessed": []
+}

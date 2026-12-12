@@ -1,0 +1,36 @@
+{
+ "slug": "g4-read-and-interpret-tables",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "56 counters",
+  "Warm-up 2": "1 geoboard, 1 piece of string, 1 ruler",
+  "Warm-up 3": "2 paper strips, 1 paper fastener, 1 paper square",
+  "Warm-up 4": "30 place value counters",
+  "Check 5": "2 paper strips",
+  "Check 6": "3 base 10 rods, 12 base 10 unit cubes",
+  "Check 7": "7 base 10 rods, 12 base 10 unit cubes",
+  "I Do (slide 7)": "2 paper strips",
+  "I Do (slide 8)": "103 counters",
+  "I Do (slide 9)": "14 linking cubes",
+  "We Do (slide 10)": "4 cards",
+  "You Do (slide 14)": "2 paper strips",
+  "You Do (slide 15)": "2 paper strips, 25 counters",
+  "You Do (slide 16)": "2 notes (QR 10)",
+  "1 · ★": "2 paper strips",
+  "2 · ★★": "2 paper strips, 25 counters",
+  "3 · ★★★": "2 notes (QR 10)",
+  "Exit 1": "20 linking cubes",
+  "You Do (slide 19)": "linking cubes",
+  "You Do (slide 20)": "44 linking cubes",
+  "You Do (slide 21)": "linking cubes",
+  "You Do (slide 22)": "1 paper strip",
+  "You Do (slide 23)": "7 counters"
+ },
+ "none": [
+  "We Do (slide 11)",
+  "We Do (slide 12)",
+  "We Do (slide 13)",
+  "You Do (slide 24)"
+ ],
+ "guessed": []
+}

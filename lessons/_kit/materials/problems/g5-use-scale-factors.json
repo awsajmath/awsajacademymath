@@ -1,0 +1,33 @@
+{
+ "slug": "g5-use-scale-factors",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "42 counters",
+  "Warm-up 2": "1 set of fraction strips",
+  "Warm-up 3": "24 square tiles",
+  "Warm-up 4": "54 place value counters",
+  "Check 5": "15 linking cubes",
+  "Check 6": "24 counters",
+  "I Do (slide 7)": "20 square tiles",
+  "I Do (slide 8)": "5 paper strips",
+  "I Do (slide 9)": "8 paper strips, 1 ruler",
+  "We Do (slide 10)": "12 square tiles",
+  "We Do (slide 11)": "4 paper strips",
+  "We Do (slide 12)": "19 linking cubes",
+  "We Do (slide 13)": "2 paper strips, 1 ruler",
+  "1 · ★": "15 square tiles",
+  "2 · ★": "6 paper strips, 1 ruler",
+  "3 · ★★": "5 paper strips",
+  "4 · ★★★": "2 paper strips, 1 ruler",
+  "Exit 1": "8 paper strips, 1 ruler",
+  "Exit 2": "1 paper strip, 1 ruler",
+  "You Do (slide 17)": "2 paper strips",
+  "You Do (slide 18)": "12 linking cubes",
+  "You Do (slide 19)": "20 square tiles",
+  "You Do (slide 20)": "72 square tiles, 1 piece of string"
+ },
+ "none": [
+  "Check 7"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,27 @@
+{
+ "slug": "pk-give-instructions-to-build",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 counters, 1 ten frame",
+  "Warm-up 2": "2 pencils (1 long, 1 short)",
+  "Warm-up 3": "6 linking cubes",
+  "Warm-up 4": "6 counters, 2 plates",
+  "Check 5": "1 toy cat",
+  "Check 6": "3 linking cubes",
+  "I Do (slide 7)": "2 toy farm sets, 1 screen",
+  "I Do (slide 8)": "2 toy cows, 2 toy trees",
+  "We Do (slide 9)": "4 blocks, 1 toy sheep",
+  "We Do (slide 10)": "1 toy hen, 1 block",
+  "We Do (slide 11)": "2 toy farm sets",
+  "We Do (slide 12)": "3 linking cubes (blue, red, yellow)",
+  "You Do (slide 13)": "1 toy cow, 1 toy tree",
+  "You Do (slide 14)": "1 toy dog, 1 box",
+  "1 · ★": "1 toy cow, 1 toy tree",
+  "2 · ★★": "1 toy dog, 1 box",
+  "Exit 1": "5 blocks, 1 toy sheep, 1 toy hen",
+  "You Do (slide 17)": "1 toy hen, 1 block",
+  "You Do (slide 18)": "2 toy farm sets"
+ },
+ "none": [],
+ "guessed": []
+}

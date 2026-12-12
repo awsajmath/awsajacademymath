@@ -1,0 +1,33 @@
+{
+ "slug": "pk-find-6-7-and-8",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "4 counters",
+  "Warm-up 2": "5 counters",
+  "Warm-up 3": "1 sun card, 1 moon card",
+  "Warm-up 4": "1 teddy",
+  "Check 5": "5 toy ducks",
+  "Check 6": "3 number cards (2, 4, 5)",
+  "I Do (slide 7)": "8 counters, 1 ten frame",
+  "I Do (slide 8)": "16 counters",
+  "We Do (slide 9)": "7 counters, 1 ten frame, 1 number card",
+  "We Do (slide 11)": "8 pencils, 1 pot",
+  "We Do (slide 12)": "8 counters, 3 hoops, 3 number cards (6, 7, 8), 1 set of picture cards",
+  "We Do (slide 13)": "10 buttons, 1 tray, 1 ten frame",
+  "You Do (slide 14)": "7 counters, 1 ten frame",
+  "You Do (slide 15)": "8 counters, 1 ten frame",
+  "You Do (slide 16)": "6 counters, 1 ten frame",
+  "1 · ★": "7 counters, 1 ten frame",
+  "2 · ★": "8 counters, 1 ten frame",
+  "3 · ★": "6 counters, 1 ten frame",
+  "Exit 1": "6 counters, 8 linking cubes, 1 number card",
+  "You Do (slide 19)": "6 counters, 1 ten frame",
+  "You Do (slide 20)": "15 counters, 2 ten frames",
+  "You Do (slide 21)": "7 counters",
+  "You Do (slide 22)": "8 counters, 3 number cards (6, 7, 8), 3 picture cards"
+ },
+ "none": [
+  "We Do (slide 10)"
+ ],
+ "guessed": []
+}

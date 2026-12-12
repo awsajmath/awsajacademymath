@@ -1,0 +1,37 @@
+{
+ "slug": "k-measure-length-in-centimetres",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "7 counters, 1 ten frame",
+  "Warm-up 2": "3 2D shapes (circle, square, triangle)",
+  "Warm-up 3": "7 counters, 1 ten frame",
+  "Warm-up 4": "1 floor number line for the class",
+  "Check 6": "6 linking cubes",
+  "Check 7": "1 ruler",
+  "I Do (slide 7)": "1 ruler, 8 linking cubes",
+  "I Do (slide 8)": "1 ruler, 1 paper strip",
+  "We Do (slide 9)": "1 ruler, 1 crayon, 6 linking cubes",
+  "We Do (slide 10)": "2 paper strips, 1 ruler",
+  "We Do (slide 11)": "1 ruler, 1 ribbon",
+  "We Do (slide 12)": "3 paper strips, 1 ruler",
+  "You Do (slide 13)": "1 ruler, 1 marker, 4 linking cubes",
+  "You Do (slide 14)": "1 ruler, 1 eraser, 3 linking cubes",
+  "You Do (slide 15)": "1 ruler, 1 ribbon, 9 linking cubes",
+  "You Do (slide 16)": "1 ruler, 7 linking cubes",
+  "1 · ★": "1 ruler, 1 marker, 4 linking cubes",
+  "2 · ★": "1 ruler, 1 eraser, 3 linking cubes",
+  "3 · ★": "1 ruler, 1 ribbon, 9 linking cubes",
+  "4 · ★★": "1 ruler, 7 linking cubes",
+  "Exit 1": "1 ruler, 1 straw, 11 linking cubes",
+  "You Do (slide 19)": "3 paper strips, 1 ruler",
+  "You Do (slide 20)": "2 paper strips, 1 ruler",
+  "You Do (slide 21)": "1 ruler, 1 glue stick",
+  "You Do (slide 22)": "1 ruler, 1 paper strip",
+  "You Do (slide 23)": "21 linking cubes",
+  "You Do (slide 24)": "2 paper strips, 1 ruler"
+ },
+ "none": [
+  "Check 5"
+ ],
+ "guessed": []
+}

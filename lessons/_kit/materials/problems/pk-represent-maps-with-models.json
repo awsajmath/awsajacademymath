@@ -1,0 +1,27 @@
+{
+ "slug": "pk-represent-maps-with-models",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "6 counters",
+  "Warm-up 2": "2 cups",
+  "Warm-up 3": "5 counters, 1 five frame",
+  "Warm-up 4": "5 picture cards",
+  "Check 5": "1 toy cat, 1 box",
+  "Check 6": "1 tray, 1 paper pond, 1 toy house, 1 toy tree",
+  "I Do (slide 7)": "1 tray, 1 paper pond, 1 set of toy farm animals, 1 toy tree",
+  "I Do (slide 8)": "1 tray, 1 toy tree, 1 toy cow",
+  "We Do (slide 9)": "1 tray, 1 paper pond, 2 toy ducks",
+  "We Do (slide 10)": "1 tray, 1 paper pond, 1 toy sheep",
+  "We Do (slide 11)": "1 tray, 1 paper pond, 1 set of toy farm animals, 1 toy tree",
+  "We Do (slide 12)": "1 block, 1 toy tree, 1 paper pond",
+  "You Do (slide 13)": "1 tray, 1 toy house, 1 toy tree, 1 paper pond",
+  "You Do (slide 14)": "2 toy trees, 2 toy sheep, 2 toy houses, 2 paper ponds",
+  "1 · ★": "1 tray, 1 toy house, 1 toy tree, 1 paper pond",
+  "2 · ★★": "2 toy trees, 2 toy sheep, 2 toy houses, 2 paper ponds",
+  "Exit 1": "1 tray, 1 toy tree, 1 toy house, 2 toy ducks",
+  "You Do (slide 17)": "1 paper pond, 2 toy ducks",
+  "You Do (slide 18)": "1 tray, 1 toy house, 1 toy tree"
+ },
+ "none": [],
+ "guessed": []
+}

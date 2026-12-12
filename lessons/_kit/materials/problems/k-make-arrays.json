@@ -1,0 +1,32 @@
+{
+ "slug": "k-make-arrays",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "7 counters, 1 ten frame",
+  "Warm-up 2": "1 square tile",
+  "Warm-up 3": "34 counters, 4 ten frames",
+  "Warm-up 4": "7 base 10 rods",
+  "Check 5": "8 linking cubes",
+  "Check 7": "6 counters, 2 straws",
+  "I Do (slide 7)": "15 counters, 3 straws",
+  "I Do (slide 8)": "15 counters, 5 straws",
+  "We Do (slide 9)": "12 counters, 4 straws",
+  "We Do (slide 10)": "9 counters",
+  "We Do (slide 11)": "10 counters, 5 paper trees",
+  "You Do (slide 12)": "12 counters, 3 straws",
+  "You Do (slide 13)": "10 counters, 2 straws",
+  "You Do (slide 14)": "17 counters",
+  "1 · ★": "12 counters, 3 straws",
+  "2 · ★": "10 counters, 2 straws",
+  "3 · ★★": "17 counters",
+  "Exit 1": "8 counters, 2 straws",
+  "You Do (slide 17)": "10 counters, 5 paper trees",
+  "You Do (slide 18)": "4 base 10 rods, 4 straws",
+  "You Do (slide 19)": "12 counters, 6 straws",
+  "You Do (slide 20)": "6 counters"
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
+}

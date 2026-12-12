@@ -1,0 +1,38 @@
+{
+ "slug": "k-addition-add-more",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "8 counters, 1 ten frame",
+  "Warm-up 2": "3 2D shapes (square, rectangle, triangle)",
+  "Warm-up 3": "11 linking cubes",
+  "Warm-up 4": "2 base 10 rods, 7 base 10 unit cubes",
+  "Check 5": "8 linking cubes",
+  "Check 6": "7 counters, 1 ten frame",
+  "I Do (slide 7)": "5 counters",
+  "I Do (slide 8)": "1 floor number line (tape) for the class",
+  "We Do (slide 9)": "9 counters, 1 ten frame",
+  "We Do (slide 10)": "1 bead string",
+  "We Do (slide 11)": "1 floor number line (tape) for the class",
+  "We Do (slide 12)": "7 linking cubes",
+  "You Do (slide 13)": "6 counters",
+  "You Do (slide 14)": "7 counters",
+  "You Do (slide 15)": "7 counters, 1 ten frame",
+  "You Do (slide 16)": "1 floor number line (tape) for the class",
+  "You Do (slide 17)": "9 coins",
+  "You Do (slide 18)": "1 floor number line (tape) for the class",
+  "1 · ★": "6 counters",
+  "2 · ★": "7 counters",
+  "3 · ★": "7 counters, 1 ten frame",
+  "4 · ★★": "1 floor number line (tape) for the class",
+  "5 · ★★": "9 coins",
+  "6 · ★★": "1 floor number line (tape) for the class",
+  "Exit 1": "8 counters, 1 ten frame",
+  "Exit 2": "1 floor number line (tape) for the class",
+  "You Do (slide 21)": "8 counters, 1 ten frame",
+  "You Do (slide 22)": "5 counters, 1 ten frame"
+ },
+ "none": [
+  "Check 7"
+ ],
+ "guessed": []
+}

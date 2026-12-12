@@ -1,0 +1,27 @@
+{
+ "slug": "pk-identify-units-of-repeating-patterns",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 counters",
+  "Warm-up 2": "1 long pencil, 1 short pencil",
+  "Warm-up 3": "6 counters, 2 plates",
+  "Warm-up 4": "1 set of 2D shapes, 1 sheet of stickers",
+  "Check 5": "6 counters",
+  "Check 6": "1 big shell, 1 small shell",
+  "I Do (slide 7)": "9 buttons",
+  "I Do (slide 8)": "2 big balls, 2 small balls",
+  "We Do (slide 9)": "9 picture cards",
+  "We Do (slide 10)": "9 linking cubes",
+  "We Do (slide 11)": "9 linking cubes",
+  "We Do (slide 12)": "3 linking cubes, 1 drum, 1 bell",
+  "You Do (slide 13)": "2 stones, 2 shells",
+  "You Do (slide 14)": "6 linking cubes",
+  "1 · ★": "2 stones, 2 shells",
+  "2 · ★★": "6 linking cubes",
+  "Exit 1": "9 linking cubes",
+  "You Do (slide 17)": "6 linking cubes",
+  "You Do (slide 18)": "1 big ball, 1 small ball"
+ },
+ "none": [],
+ "guessed": []
+}

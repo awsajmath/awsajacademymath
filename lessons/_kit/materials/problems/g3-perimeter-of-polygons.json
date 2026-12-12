@@ -1,0 +1,35 @@
+{
+ "slug": "g3-perimeter-of-polygons",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "48 counters",
+  "Warm-up 2": "10 rulers",
+  "Warm-up 3": "1 paper square (to fold)",
+  "Warm-up 4": "6 base 10 flats, 10 base 10 rods, 14 base 10 unit cubes",
+  "Check 5": "17 linking cubes",
+  "Check 6": "40 linking cubes",
+  "Check 7": "1 book, 1 piece of string",
+  "I Do (slide 7)": "1 square card, 1 rhombus card",
+  "I Do (slide 8)": "4 straws, 1 ruler",
+  "I Do (slide 9)": "1 piece of string (38 cm), 1 ruler",
+  "We Do (slide 10)": "5 straws, 1 ruler",
+  "We Do (slide 11)": "6 straws",
+  "We Do (slide 12)": "1 piece of string (30 cm), 1 ruler",
+  "You Do (slide 13)": "3 straws, 1 ruler",
+  "You Do (slide 15)": "1 piece of string (34 cm), 1 ruler",
+  "1 · ★": "3 straws, 1 ruler",
+  "3 · ★★★": "1 piece of string (34 cm), 1 ruler",
+  "Exit 1": "3 straws, 1 ruler",
+  "Exit 2": "1 piece of string (26 cm), 1 ruler",
+  "You Do (slide 18)": "5 straws",
+  "You Do (slide 19)": "1 paper square",
+  "You Do (slide 20)": "14 base 10 rods, 20 base 10 unit cubes",
+  "You Do (slide 21)": "1 square card, 1 rhombus card",
+  "You Do (slide 22)": "5 straws"
+ },
+ "none": [
+  "2 · ★★",
+  "You Do (slide 14)"
+ ],
+ "guessed": []
+}

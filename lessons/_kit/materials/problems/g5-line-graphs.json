@@ -1,0 +1,38 @@
+{
+ "slug": "g5-line-graphs",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "77 counters",
+  "Warm-up 2": "2 paper strips, 1 protractor",
+  "Warm-up 3": "6 base 10 rods",
+  "Warm-up 4": "place value counters for both numbers",
+  "Check 5": "1 counter, 1 floor grid (tape) for the class",
+  "Check 6": "20 counters",
+  "Check 7": "4 base 10 rods, 24 base 10 unit cubes",
+  "I Do (slide 7)": "1 ruler",
+  "I Do (slide 8)": "1 toy car",
+  "We Do (slide 9)": "1 ruler",
+  "We Do (slide 10)": "1 ruler",
+  "We Do (slide 11)": "1 ruler",
+  "We Do (slide 12)": "5 cards, 5 counters, 1 grid board, 1 piece of string",
+  "You Do (slide 13)": "1 ruler",
+  "You Do (slide 14)": "1 ruler",
+  "You Do (slide 15)": "1 ruler",
+  "You Do (slide 16)": "1 ruler, 13 linking cubes",
+  "You Do (slide 18)": "5 cards, 5 counters, 1 grid board, 1 piece of string",
+  "1 · ★": "1 ruler",
+  "2 · ★": "1 ruler",
+  "3 · ★": "1 ruler",
+  "4 · ★★": "1 ruler, 13 linking cubes",
+  "6 · ★★★": "5 cards, 5 counters, 1 grid board, 1 piece of string",
+  "Exit 1": "1 ruler",
+  "You Do (slide 21)": "1 ruler",
+  "You Do (slide 22)": "1 ruler",
+  "You Do (slide 23)": "1 ruler, 30 linking cubes"
+ },
+ "none": [
+  "5 · ★★",
+  "You Do (slide 17)"
+ ],
+ "guessed": []
+}

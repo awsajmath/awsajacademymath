@@ -1,0 +1,37 @@
+{
+ "slug": "k-patterns-with-2d-and-3d-shapes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "7 counters",
+  "Warm-up 3": "9 counters, 1 ten frame",
+  "Warm-up 4": "3 3D shapes (cube, sphere, cone)",
+  "Check 5": "1 paper triangle, 1 pyramid",
+  "Check 6": "1 cube (3D shape)",
+  "I Do (slide 7)": "6 2D shapes (3 squares, 3 triangles), 3 hoops",
+  "I Do (slide 8)": "4 3D shapes (2 cubes, 1 pyramid, 1 sphere), 1 hoop",
+  "We Do (slide 9)": "5 3D shapes (3 cylinders, 2 cones), 2 hoops",
+  "We Do (slide 10)": "4 2D shapes (3 circles, 1 square), 1 hoop",
+  "We Do (slide 11)": "6 3D shapes (2 cubes, 2 pyramids, 2 spheres), 1 hoop",
+  "We Do (slide 12)": "6 shape cards (2 rectangles, 2 squares, 2 triangles)",
+  "You Do (slide 13)": "4 counters, 2 hoops",
+  "You Do (slide 14)": "3 2D shapes (2 rectangles, 1 square), 1 hoop",
+  "You Do (slide 15)": "5 2D shapes (3 triangles, 2 squares), 2 hoops",
+  "You Do (slide 16)": "4 2D shapes (2 triangles, 2 circles), 2 hoops",
+  "1 · ★": "4 counters, 2 hoops",
+  "2 · ★": "3 2D shapes (2 rectangles, 1 square), 1 hoop",
+  "3 · ★": "5 2D shapes (3 triangles, 2 squares), 2 hoops",
+  "4 · ★★": "4 2D shapes (2 triangles, 2 circles), 2 hoops",
+  "Exit 1": "6 2D shapes (4 circles, 2 squares), 2 hoops",
+  "You Do (slide 19)": "6 shape cards (2 rectangles, 2 squares, 2 triangles)",
+  "You Do (slide 20)": "5 3D shapes (3 cubes, 2 cylinders), 2 hoops",
+  "You Do (slide 21)": "6 shape cards (4 circles, 2 squares)",
+  "You Do (slide 22)": "6 2D shapes (3 triangles, 3 squares), 2 hoops",
+  "You Do (slide 23)": "6 2D shapes",
+  "You Do (slide 24)": "4 2D shapes (2 squares, 2 triangles), 1 hoop"
+ },
+ "none": [
+  "Check 7",
+  "Warm-up 2"
+ ],
+ "guessed": []
+}

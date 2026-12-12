@@ -1,0 +1,38 @@
+{
+ "slug": "k-find-a-quarter-of-a-quantity",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "5 linking cubes",
+  "Warm-up 2": "20 linking cubes",
+  "Warm-up 3": "8 counters, 1 ten frame",
+  "Check 5": "1 paper square",
+  "Check 6": "8 linking cubes, 2 plates",
+  "Check 7": "12 counters",
+  "I Do (slide 7)": "12 counters, 4 plates",
+  "I Do (slide 8)": "8 linking cubes",
+  "We Do (slide 9)": "16 counters, 4 plates",
+  "We Do (slide 10)": "8 counters, 4 plates",
+  "We Do (slide 11)": "8 counters, 4 plates",
+  "We Do (slide 12)": "20 linking cubes, 1 paper strip",
+  "You Do (slide 13)": "4 counters, 4 plates",
+  "You Do (slide 14)": "8 counters, 4 plates",
+  "You Do (slide 15)": "8 counters, 4 plates",
+  "You Do (slide 16)": "12 counters, 4 plates",
+  "You Do (slide 17)": "16 linking cubes, 1 paper strip",
+  "1 · ★": "4 counters, 4 plates",
+  "2 · ★": "8 counters, 4 plates",
+  "3 · ★": "8 counters, 4 plates",
+  "4 · ★★": "12 counters, 4 plates",
+  "5 · ★★": "16 linking cubes, 1 paper strip",
+  "Exit 1": "16 counters, 4 plates",
+  "You Do (slide 20)": "20 linking cubes, 1 paper strip",
+  "You Do (slide 21)": "8 apples, 4 plates",
+  "You Do (slide 22)": "8 counters, 4 plates",
+  "You Do (slide 23)": "12 linking cubes",
+  "You Do (slide 24)": "20 counters, 4 plates"
+ },
+ "none": [
+  "Warm-up 4"
+ ],
+ "guessed": []
+}

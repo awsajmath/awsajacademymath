@@ -1,0 +1,28 @@
+{
+ "slug": "pk-introduce-zero",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "1 rectangle tile",
+  "Warm-up 3": "5 linking cubes",
+  "Warm-up 4": "3 stars, 2 balls",
+  "Check 5": "5 counters, 1 five frame",
+  "Check 6": "2 counters, 2 plates",
+  "I Do (slide 7)": "3 counters, 2 bowls, 1 number card",
+  "I Do (slide 8)": "4 counters, 2 paper trees",
+  "We Do (slide 9)": "2 counters, 2 cups, 1 number card",
+  "We Do (slide 10)": "3 counters, 1 five frame, 1 set of number cards",
+  "We Do (slide 11)": "3 dates, 1 plate",
+  "We Do (slide 12)": "2 hoops, 1 set of dot cards",
+  "You Do (slide 13)": "2 counters, 2 cups",
+  "1 · ★": "2 counters, 2 cups",
+  "Exit 1": "4 counters, 2 plates",
+  "You Do (slide 16)": "3 counters, 2 paper trees",
+  "You Do (slide 17)": "3 counters, 2 plates",
+  "You Do (slide 18)": "3 number cards, 1 plate",
+  "You Do (slide 19)": "1 five frame"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

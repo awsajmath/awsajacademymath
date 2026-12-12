@@ -1,0 +1,28 @@
+{
+ "slug": "pk-compare-capacity",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "1 teddy, 2 balls, 1 toy duck",
+  "Warm-up 3": "3 socks",
+  "Warm-up 4": "6 counters",
+  "Check 5": "1 cup",
+  "Check 6": "2 boxes",
+  "I Do (slide 7)": "1 gift box, 1 small toy, 1 big toy",
+  "I Do (slide 8)": "3 boxes, 1 toy car, 1 pencil, 1 bottle",
+  "We Do (slide 9)": "1 small bottle, 1 big bottle",
+  "We Do (slide 10)": "1 cup, 1 bucket, sand",
+  "We Do (slide 11)": "1 bottle",
+  "We Do (slide 12)": "1 tall bottle, 1 wide cup",
+  "You Do (slide 13)": "1 cup, 1 bucket",
+  "You Do (slide 14)": "1 teddy, 1 ball, 2 boxes",
+  "1 · ★": "1 cup, 1 bucket",
+  "2 · ★★": "1 teddy, 1 ball, 2 boxes",
+  "Exit 1": "1 small cup, 1 big cup",
+  "You Do (slide 17)": "3 cups",
+  "You Do (slide 18)": "1 small toy, 1 box"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

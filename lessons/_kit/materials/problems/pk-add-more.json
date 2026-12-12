@@ -1,0 +1,28 @@
+{
+ "slug": "pk-add-more",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "9 counters, 1 ten frame",
+  "Warm-up 2": "11 linking cubes",
+  "Warm-up 3": "13 counters, 2 ten frames",
+  "Warm-up 4": "21 counters, 2 ten frames",
+  "Check 5": "6 counters, 1 ten frame",
+  "Check 6": "5 counters, 1 ten frame",
+  "I Do (slide 8)": "9 counters, 1 ten frame",
+  "We Do (slide 9)": "8 counters, 1 ten frame",
+  "We Do (slide 10)": "10 counters, 1 ten frame",
+  "We Do (slide 12)": "5 toy ducks, 1 sheet of blue paper",
+  "You Do (slide 13)": "8 counters, 1 ten frame",
+  "You Do (slide 14)": "9 balls",
+  "1 · ★": "8 counters, 1 ten frame",
+  "2 · ★★": "9 balls",
+  "Exit 1": "7 counters, 1 ten frame",
+  "You Do (slide 17)": "6 apples, 1 plate",
+  "You Do (slide 18)": "9 counters, 1 ten frame"
+ },
+ "none": [
+  "I Do (slide 7)",
+  "We Do (slide 11)"
+ ],
+ "guessed": []
+}

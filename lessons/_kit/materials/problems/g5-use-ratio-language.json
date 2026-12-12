@@ -1,0 +1,33 @@
+{
+ "slug": "g5-use-ratio-language",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "72 linking cubes",
+  "Warm-up 2": "1 paper triangle (to tear), 1 ruler",
+  "Warm-up 3": "6 base 10 thousand cubes, 7 base 10 flats, 5 base 10 rods",
+  "Warm-up 4": "2 hundred squares",
+  "Check 5": "12 linking cubes",
+  "Check 6": "12 counters, 4 cups",
+  "Check 7": "25 counters",
+  "I Do (slide 7)": "6 counters",
+  "I Do (slide 8)": "12 counters, 4 cups",
+  "I Do (slide 9)": "18 counters, 6 cups",
+  "We Do (slide 10)": "15 counters, 3 cups",
+  "We Do (slide 11)": "12 counters, 3 linking cubes",
+  "We Do (slide 12)": "9 counters, 3 cups",
+  "We Do (slide 13)": "10 counters, 2 cups",
+  "1 · ★": "12 counters, 3 cups",
+  "2 · ★": "7 counters",
+  "3 · ★★": "15 counters, 5 cups",
+  "4 · ★★★": "16 linking cubes",
+  "Exit 1": "9 counters, 3 cups",
+  "Exit 2": "16 linking cubes",
+  "You Do (slide 17)": "10 counters, 2 cups",
+  "You Do (slide 18)": "9 counters, 3 cups",
+  "You Do (slide 19)": "16 linking cubes",
+  "You Do (slide 20)": "18 counters, 6 cups",
+  "You Do (slide 21)": "30 counters, 6 cups"
+ },
+ "none": [],
+ "guessed": []
+}

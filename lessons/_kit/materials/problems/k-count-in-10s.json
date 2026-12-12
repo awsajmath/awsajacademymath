@@ -1,0 +1,33 @@
+{
+ "slug": "k-count-in-10s",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "7 counters",
+  "Warm-up 2": "1 square, 1 triangle, 1 circle",
+  "Warm-up 3": "3 base 10 rods, 9 base 10 unit cubes",
+  "Warm-up 4": "15 linking cubes",
+  "Check 5": "10 counters, 1 ten frame",
+  "Check 6": "65 counters, 7 ten frames",
+  "Check 7": "4 base 10 rods, 1 base 10 unit cube",
+  "I Do (slide 7)": "1 bead string (50 beads)",
+  "We Do (slide 8)": "50 linking cubes (5 bags of 10)",
+  "We Do (slide 9)": "40 linking cubes (4 bags of 10)",
+  "We Do (slide 10)": "5 base 10 rods",
+  "You Do (slide 11)": "30 counters, 3 ten frames",
+  "You Do (slide 12)": "20 counters, 2 ten frames",
+  "You Do (slide 13)": "50 linking cubes (5 bags of 10)",
+  "1 · ★": "30 counters, 3 ten frames",
+  "2 · ★": "20 counters, 2 ten frames",
+  "3 · ★★": "50 linking cubes (5 bags of 10)",
+  "Exit 1": "50 linking cubes (5 bags of 10)",
+  "You Do (slide 16)": "20 counters, 2 ten frames",
+  "You Do (slide 17)": "50 linking cubes (5 bags of 10)",
+  "You Do (slide 18)": "5 base 10 rods",
+  "You Do (slide 19)": "90 linking cubes (5 bags of 10 and 40 loose)",
+  "You Do (slide 20)": "2 base 10 rods, 6 base 10 unit cubes",
+  "You Do (slide 21)": "5 base 10 rods",
+  "You Do (slide 22)": "30 counters, 3 ten frames"
+ },
+ "none": [],
+ "guessed": []
+}

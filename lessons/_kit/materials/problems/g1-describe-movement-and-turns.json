@@ -1,0 +1,37 @@
+{
+ "slug": "g1-describe-movement-and-turns",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "12 counters, 2 ten frames",
+  "Warm-up 2": "1 toy star, 1 toy tree",
+  "Warm-up 3": "5 base 10 rods",
+  "Check 5": "1 arrow token, 1 grid mat",
+  "Check 6": "1 arrow card, 1 clock",
+  "Check 7": "1 set of arrow cards",
+  "I Do (slide 7)": "1 floor grid (tape) for the class, 1 arrow card",
+  "I Do (slide 8)": "1 floor grid (tape) for the class, 1 arrow card",
+  "We Do (slide 9)": "1 floor grid (tape) for the class, 1 arrow card",
+  "We Do (slide 11)": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 13)": "1 arrow token, 1 grid mat",
+  "You Do (slide 14)": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 15)": "1 floor grid (tape) for the class, 1 arrow card",
+  "1 · ★": "1 arrow token, 1 grid mat",
+  "2 · ★★": "1 floor grid (tape) for the class, 1 arrow card",
+  "3 · ★★★": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 19)": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 20)": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 21)": "2 arrow cards",
+  "You Do (slide 22)": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 23)": "1 floor grid (tape) for the class, 1 arrow card",
+  "You Do (slide 25)": "1 floor grid (tape) for the class, 1 arrow card"
+ },
+ "none": [
+  "Exit 1",
+  "Warm-up 4",
+  "We Do (slide 10)",
+  "We Do (slide 12)",
+  "You Do (slide 18)",
+  "You Do (slide 24)"
+ ],
+ "guessed": []
+}

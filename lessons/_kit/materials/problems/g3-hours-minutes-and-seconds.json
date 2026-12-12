@@ -1,0 +1,38 @@
+{
+ "slug": "g3-hours-minutes-and-seconds",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "42 counters",
+  "Warm-up 2": "1 clock",
+  "Warm-up 3": "4 straws, 1 ruler",
+  "Warm-up 4": "7 base 10 flats, 13 base 10 rods, 11 base 10 unit cubes",
+  "Check 5": "1 clock",
+  "Check 6": "36 base 10 rods",
+  "Check 7": "1 clock",
+  "I Do (slide 7)": "180 counters, 3 bags",
+  "I Do (slide 8)": "36 base 10 rods",
+  "I Do (slide 9)": "1 clock",
+  "We Do (slide 10)": "240 counters, 4 bags",
+  "We Do (slide 11)": "38 base 10 rods",
+  "We Do (slide 12)": "1 clock",
+  "We Do (slide 13)": "1 timer for the class",
+  "You Do (slide 14)": "120 counters, 2 bags",
+  "You Do (slide 15)": "30 base 10 rods",
+  "You Do (slide 16)": "1 clock",
+  "1 · ★": "120 counters, 2 bags",
+  "2 · ★★": "30 base 10 rods",
+  "3 · ★★★": "1 clock",
+  "Exit 1": "240 counters, 4 bags",
+  "You Do (slide 19)": "1 clock",
+  "You Do (slide 20)": "1 timer for the class",
+  "You Do (slide 21)": "72 counters",
+  "You Do (slide 22)": "1 timer for the class",
+  "You Do (slide 23)": "490 counters, 4 bags",
+  "You Do (slide 24)": "120 counters, 2 bags",
+  "You Do (slide 25)": "1 timer for the class"
+ },
+ "none": [
+  "Exit 2"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "g5-recipes",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "54 counters",
+  "Warm-up 2": "25 linking cubes",
+  "Warm-up 3": "2 bags (1 kg each), 1 bag (500 g), 1 balance scale per group",
+  "Warm-up 4": "30 counters",
+  "Check 5": "15 counters",
+  "Check 6": "6 counters",
+  "Check 7": "12 place value counters, 1 scale per group",
+  "I Do (slide 7)": "4 recipe cards",
+  "I Do (slide 8)": "12 counters",
+  "I Do (slide 9)": "20 place value counters",
+  "We Do (slide 10)": "6 recipe cards",
+  "We Do (slide 11)": "1 recipe card",
+  "We Do (slide 12)": "6 recipe cards",
+  "We Do (slide 13)": "3 recipe cards",
+  "1 · ★": "2 recipe cards",
+  "2 · ★": "4 recipe cards",
+  "3 · ★★": "6 recipe cards",
+  "4 · ★★★": "4 bags (50 g each)",
+  "Exit 1": "2 recipe cards",
+  "You Do (slide 17)": "3 recipe cards",
+  "You Do (slide 18)": "4 recipe cards",
+  "You Do (slide 20)": "3 recipe cards",
+  "You Do (slide 21)": "4 bags (60 g each)"
+ },
+ "none": [
+  "You Do (slide 19)"
+ ],
+ "guessed": []
+}

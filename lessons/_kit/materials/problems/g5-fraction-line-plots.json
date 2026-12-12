@@ -1,0 +1,33 @@
+{
+ "slug": "g5-fraction-line-plots",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "56 counters",
+  "Warm-up 2": "16 linking cubes",
+  "Warm-up 3": "12 counters",
+  "Warm-up 4": "18 place value counters",
+  "Check 5": "1 paper strip",
+  "Check 6": "3 fraction circle fourths",
+  "Check 7": "1 set of fraction strips",
+  "I Do (slide 7)": "9 paper crayons, 1 floor number line for the class",
+  "I Do (slide 8)": "1 set of picture cards, sticky notes",
+  "I Do (slide 9)": "3 cups, 1 jug per group",
+  "We Do (slide 10)": "1 set of fraction strips",
+  "We Do (slide 11)": "7 picture cards, 7 sticky notes",
+  "We Do (slide 13)": "4 bottles, 1 jug (1 L) per group",
+  "1 · ★": "1 sticky note",
+  "2 · ★★": "2 picture cards, 1 ruler",
+  "3 · ★★★": "1 set of fraction strips",
+  "Exit 1": "1 sticky note",
+  "You Do (slide 17)": "7 counters",
+  "You Do (slide 18)": "6 paper pencils, 1 floor number line for the class",
+  "You Do (slide 19)": "4 bags (half kg each)",
+  "You Do (slide 20)": "6 linking cubes",
+  "You Do (slide 21)": "8 beakers, 1 jug per group"
+ },
+ "none": [
+  "We Do (slide 12)",
+  "You Do (slide 22)"
+ ],
+ "guessed": []
+}

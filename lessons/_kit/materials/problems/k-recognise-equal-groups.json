@@ -1,0 +1,38 @@
+{
+ "slug": "k-recognise-equal-groups",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "8 counters, 1 ten frame",
+  "Warm-up 3": "1 square tile, 1 circle tile, 1 triangle tile",
+  "Warm-up 4": "3 base 10 rods, 3 base 10 unit cubes",
+  "Check 5": "4 counters, 1 plate",
+  "Check 6": "8 counters, 2 plates",
+  "Check 7": "6 linking cubes",
+  "I Do (slide 7)": "15 counters, 4 plates",
+  "I Do (slide 8)": "18 counters, 3 plates",
+  "We Do (slide 9)": "8 balls, 4 hoops",
+  "We Do (slide 10)": "10 apples, 3 plates",
+  "We Do (slide 11)": "12 counters, 3 plates",
+  "We Do (slide 12)": "9 counters, 3 plates",
+  "You Do (slide 13)": "15 counters, 3 plates",
+  "You Do (slide 14)": "9 stars, 3 hoops",
+  "You Do (slide 15)": "7 apples, 3 plates",
+  "You Do (slide 16)": "20 counters, 5 plates",
+  "You Do (slide 17)": "15 counters, 6 plates",
+  "1 · ★": "15 counters, 3 plates",
+  "2 · ★": "9 stars, 3 hoops",
+  "3 · ★": "7 apples, 3 plates",
+  "4 · ★★": "20 counters, 5 plates",
+  "5 · ★★": "15 counters, 6 plates",
+  "Exit 1": "14 counters, 3 plates",
+  "You Do (slide 20)": "9 counters, 3 plates",
+  "You Do (slide 21)": "6 counters, 3 plates",
+  "You Do (slide 22)": "15 counters, 3 plates",
+  "You Do (slide 24)": "8 counters, 2 hoops"
+ },
+ "none": [
+  "Warm-up 1",
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

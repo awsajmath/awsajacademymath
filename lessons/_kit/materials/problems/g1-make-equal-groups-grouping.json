@@ -1,0 +1,37 @@
+{
+ "slug": "g1-make-equal-groups-grouping",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "16 counters, 2 ten frames",
+  "Warm-up 3": "3 base 10 rods, 6 base 10 unit cubes",
+  "Warm-up 4": "4 base 10 rods",
+  "Check 5": "8 counters, 3 plates",
+  "Check 6": "8 linking cubes",
+  "Check 7": "6 counters",
+  "I Do (slide 7)": "10 apples, 5 plates",
+  "I Do (slide 8)": "30 linking cubes, 1 number line (0 to 30)",
+  "We Do (slide 9)": "15 counters",
+  "We Do (slide 10)": "20 counters",
+  "We Do (slide 11)": "30 linking cubes, 1 number line (0 to 30)",
+  "We Do (slide 12)": "40 counters",
+  "You Do (slide 13)": "12 counters",
+  "You Do (slide 14)": "12 counters",
+  "You Do (slide 15)": "20 linking cubes, 1 number line (0 to 20)",
+  "You Do (slide 16)": "5 base 10 rods",
+  "1 · ★": "12 counters",
+  "2 · ★": "12 counters",
+  "3 · ★★": "20 linking cubes, 1 number line (0 to 20)",
+  "4 · ★★★": "5 base 10 rods",
+  "Exit 1": "12 apples, 6 plates",
+  "You Do (slide 19)": "40 counters",
+  "You Do (slide 20)": "18 counters",
+  "You Do (slide 21)": "24 pencils, 12 pots",
+  "You Do (slide 22)": "35 counters",
+  "You Do (slide 23)": "20 linking cubes (10 red, 10 blue)",
+  "You Do (slide 24)": "20 counters"
+ },
+ "none": [
+  "Warm-up 2"
+ ],
+ "guessed": []
+}

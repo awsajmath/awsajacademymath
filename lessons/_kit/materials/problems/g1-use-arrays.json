@@ -1,0 +1,33 @@
+{
+ "slug": "g1-use-arrays",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 2": "3 coins",
+  "Warm-up 3": "14 base 10 rods, 14 base 10 unit cubes",
+  "Warm-up 4": "7 base 10 rods",
+  "Check 5": "15 linking cubes",
+  "Check 6": "6 counters, 3 plates",
+  "Check 7": "5 counters",
+  "I Do (slide 7)": "15 counters",
+  "I Do (slide 8)": "15 counters",
+  "We Do (slide 9)": "12 counters",
+  "We Do (slide 10)": "12 counters",
+  "We Do (slide 11)": "15 counters",
+  "We Do (slide 12)": "21 counters",
+  "1 · ★": "10 counters",
+  "2 · ★": "8 counters",
+  "3 · ★★": "18 counters",
+  "4 · ★★★": "12 counters",
+  "Exit 1": "18 counters",
+  "You Do (slide 16)": "15 counters",
+  "You Do (slide 17)": "6 counters",
+  "You Do (slide 18)": "12 counters",
+  "You Do (slide 19)": "6 counters",
+  "You Do (slide 20)": "20 counters",
+  "You Do (slide 21)": "10 counters",
+  "You Do (slide 22)": "21 counters"
+ },
+ "none": [],
+ "guessed": []
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "pk-compare-capacity-spring",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "1 balance scale per group, 1 feather, 1 teddy",
+  "Warm-up 3": "4 counters, 1 five frame",
+  "Warm-up 4": "4 linking cubes",
+  "Check 5": "1 jug per group, 4 stones, 1 set of number cards",
+  "Check 6": "3 cups",
+  "I Do (slide 7)": "3 glasses, 1 cup, 1 tray",
+  "I Do (slide 8)": "1 cup, 1 small glass",
+  "We Do (slide 9)": "1 cup, 1 tall glass",
+  "We Do (slide 10)": "1 cup, 1 big glass",
+  "We Do (slide 11)": "7 counters",
+  "We Do (slide 12)": "1 mug, 1 bottle, 1 bucket, 1 cup",
+  "You Do (slide 13)": "1 mug, 1 bucket",
+  "You Do (slide 14)": "7 counters",
+  "1 · ★": "1 mug, 1 bucket",
+  "2 · ★★": "7 counters",
+  "Exit 1": "9 counters",
+  "You Do (slide 17)": "3 counters, 3 cups, 1 set of number cards",
+  "You Do (slide 18)": "1 tall glass, 1 wide tub, 1 cup"
+ },
+ "none": [
+  "Warm-up 1"
+ ],
+ "guessed": []
+}

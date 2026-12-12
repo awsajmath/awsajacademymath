@@ -1,0 +1,36 @@
+{
+ "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "56 counters",
+  "Warm-up 2": "14 place value counters",
+  "Warm-up 3": "24 counters",
+  "Warm-up 4": "3 jugs (1 L) per group",
+  "Check 5": "1 counter, 1 floor grid (tape) for the class",
+  "Check 6": "9 linking cubes",
+  "Check 7": "2 cards (1 blue, 1 red)",
+  "I Do (slide 7)": "1 set of blank cards",
+  "I Do (slide 8)": "5 counters, 1 ruler",
+  "We Do (slide 9)": "2 cards",
+  "We Do (slide 10)": "2 counters",
+  "We Do (slide 11)": "5 counters",
+  "You Do (slide 12)": "2 cards",
+  "You Do (slide 13)": "5 counters, 1 ruler",
+  "You Do (slide 14)": "12 linking cubes",
+  "You Do (slide 16)": "21 linking cubes",
+  "1 · ★": "2 cards",
+  "2 · ★": "5 counters, 1 ruler",
+  "3 · ★": "12 linking cubes",
+  "5 · ★★★": "21 linking cubes",
+  "Exit 1": "2 paper strips",
+  "Exit 2": "9 linking cubes",
+  "You Do (slide 20)": "4 notes (QR 5)",
+  "You Do (slide 21)": "5 counters, 1 ruler"
+ },
+ "none": [
+  "4 · ★★",
+  "You Do (slide 15)",
+  "You Do (slide 19)"
+ ],
+ "guessed": []
+}

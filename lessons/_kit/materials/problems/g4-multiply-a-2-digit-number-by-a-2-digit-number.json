@@ -1,0 +1,33 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "63 counters",
+  "Warm-up 2": "1 clock",
+  "Warm-up 3": "28 place value counters",
+  "Warm-up 4": "4 coins",
+  "Check 5": "21 base 10 rods",
+  "Check 6": "1 base 10 flat, 14 base 10 rods, 21 base 10 unit cubes",
+  "Check 7": "6 base 10 flats, 14 base 10 rods, 4 base 10 unit cubes",
+  "I Do (slide 7)": "1 sheet of grid paper",
+  "I Do (slide 8)": "12 base 10 flats",
+  "We Do (slide 9)": "1 sheet of grid paper",
+  "We Do (slide 10)": "1 sheet of grid paper",
+  "You Do (slide 11)": "69 base 10 unit cubes, 69 base 10 rods",
+  "You Do (slide 12)": "1 sheet of grid paper",
+  "You Do (slide 13)": "1 sheet of grid paper",
+  "1 · ★": "69 base 10 unit cubes, 69 base 10 rods",
+  "2 · ★★": "1 sheet of grid paper",
+  "3 · ★★★": "1 sheet of grid paper",
+  "Exit 1": "1 sheet of grid paper",
+  "You Do (slide 16)": "1 sheet of grid paper",
+  "You Do (slide 17)": "1 sheet of grid paper",
+  "You Do (slide 18)": "1 sheet of grid paper",
+  "You Do (slide 19)": "14 base 10 rods, 24 base 10 unit cubes",
+  "You Do (slide 21)": "30 base 10 flats"
+ },
+ "none": [
+  "You Do (slide 20)"
+ ],
+ "guessed": []
+}

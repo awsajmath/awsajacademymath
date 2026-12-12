@@ -1,0 +1,41 @@
+{
+ "slug": "g3-number-line-to-1000",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "28 counters",
+  "Warm-up 2": "8 base 10 rods, 14 base 10 unit cubes",
+  "Warm-up 3": "1 note and 1 coin",
+  "Warm-up 4": "1 clock",
+  "Check 5": "7 base 10 flats",
+  "Check 6": "10 base 10 flats",
+  "Check 7": "10 base 10 rods",
+  "I Do (slide 7)": "10 base 10 flats, 1 floor number line for the class",
+  "I Do (slide 8)": "1 floor number line for the class",
+  "I Do (slide 9)": "1 paper strip",
+  "We Do (slide 10)": "5 base 10 flats, 1 floor number line for the class",
+  "We Do (slide 11)": "10 base 10 rods",
+  "We Do (slide 12)": "10 cards (50)",
+  "We Do (slide 13)": "1 floor number line for the class",
+  "We Do (slide 14)": "10 base 10 rods",
+  "You Do (slide 15)": "1 floor number line for the class",
+  "You Do (slide 16)": "1 floor number line for the class",
+  "You Do (slide 17)": "10 base 10 flats, 1 floor number line for the class",
+  "1 · ★": "1 floor number line for the class",
+  "2 · ★": "1 floor number line for the class",
+  "3 · ★": "10 base 10 flats, 1 floor number line for the class",
+  "Exit 1": "10 base 10 flats",
+  "Exit 2": "10 base 10 rods",
+  "You Do (slide 20)": "3 base 10 flats",
+  "You Do (slide 21)": "4 paper strips (250 each)",
+  "You Do (slide 23)": "10 base 10 rods",
+  "You Do (slide 24)": "1 paper strip",
+  "You Do (slide 25)": "1 bag of rice (1 kg), 1 kitchen scale per group",
+  "You Do (slide 26)": "10 base 10 rods",
+  "You Do (slide 27)": "1 floor number line for the class",
+  "You Do (slide 28)": "10 cards (50)"
+ },
+ "none": [
+  "You Do (slide 22)"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "g4-translation",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "56 counters",
+  "Warm-up 2": "6 straws, 1 ruler",
+  "Warm-up 3": "1 hundred square",
+  "Warm-up 4": "8 base 10 flats, 13 base 10 rods, 14 base 10 unit cubes",
+  "Check 5": "1 counter",
+  "Check 7": "1 counter",
+  "I Do (slide 7)": "1 counter",
+  "I Do (slide 8)": "1 paper square",
+  "I Do (slide 9)": "1 counter",
+  "We Do (slide 10)": "1 paper triangle",
+  "We Do (slide 11)": "1 paper rectangle",
+  "We Do (slide 12)": "1 counter",
+  "We Do (slide 13)": "1 paper shape",
+  "You Do (slide 14)": "1 counter",
+  "You Do (slide 15)": "1 paper square",
+  "You Do (slide 16)": "1 counter",
+  "You Do (slide 17)": "1 paper triangle",
+  "You Do (slide 18)": "1 counter",
+  "You Do (slide 19)": "1 sheet of tracing paper",
+  "You Do (slide 20)": "1 counter",
+  "You Do (slide 21)": "1 counter",
+  "1 · ★": "1 counter",
+  "2 · ★": "1 paper square",
+  "3 · ★": "1 counter",
+  "4 · ★★": "1 paper triangle",
+  "5 · ★★": "1 counter",
+  "6 · ★★": "1 sheet of tracing paper",
+  "7 · ★★★": "1 counter",
+  "8 · ★★★": "1 counter",
+  "Exit 1": "1 paper shape",
+  "You Do (slide 24)": "1 counter",
+  "You Do (slide 25)": "1 paper shape",
+  "You Do (slide 26)": "1 counter"
+ },
+ "none": [
+  "Check 6"
+ ],
+ "guessed": []
+}

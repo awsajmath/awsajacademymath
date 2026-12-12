@@ -1,0 +1,38 @@
+{
+ "slug": "g1-find-the-whole",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "15 counters, 2 ten frames",
+  "Warm-up 2": "10 linking cubes, 1 ruler",
+  "Warm-up 3": "5 base 10 rods, 6 base 10 unit cubes",
+  "Warm-up 4": "1 floor number line for the class",
+  "Check 5": "8 counters, 2 plates",
+  "Check 6": "1 paper strip",
+  "Check 7": "6 counters, 2 cups",
+  "I Do (slide 7)": "8 counters, 4 cups",
+  "I Do (slide 8)": "12 counters, 3 cups",
+  "I Do (slide 9)": "20 counters, 4 cups",
+  "We Do (slide 10)": "6 counters, 2 cups",
+  "We Do (slide 11)": "8 counters, 4 cups",
+  "We Do (slide 12)": "16 counters, 2 cups",
+  "We Do (slide 13)": "6 counters, 3 cups",
+  "You Do (slide 14)": "8 counters, 2 cups",
+  "You Do (slide 15)": "10 counters, 2 cups",
+  "You Do (slide 16)": "3 paper strips, 1 ruler",
+  "1 · ★": "8 counters, 2 cups",
+  "2 · ★★": "10 counters, 2 cups",
+  "3 · ★★★": "3 paper strips, 1 ruler",
+  "Exit 1": "15 counters, 3 cups",
+  "You Do (slide 19)": "9 counters, 3 cups",
+  "You Do (slide 20)": "4 counters, 4 cups",
+  "You Do (slide 21)": "18 counters, 3 cups",
+  "You Do (slide 22)": "26 counters, 6 cups",
+  "You Do (slide 24)": "6 counters, 3 cups",
+  "You Do (slide 25)": "16 counters, 2 cups",
+  "You Do (slide 26)": "12 counters, 4 cups"
+ },
+ "none": [
+  "You Do (slide 23)"
+ ],
+ "guessed": []
+}

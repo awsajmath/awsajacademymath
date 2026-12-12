@@ -1,0 +1,39 @@
+{
+ "slug": "g2-show-measurement-data-on-a-line-plot",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "3 coins",
+  "Warm-up 2": "6 base 10 rods, 6 base 10 unit cubes",
+  "Warm-up 3": "18 linking cubes",
+  "Warm-up 4": "9 base 10 rods, 12 base 10 unit cubes",
+  "Check 6": "1 counter, 1 number line",
+  "Check 7": "5 blank cards",
+  "I Do (slide 7)": "10 linking cubes, 1 paper strip",
+  "I Do (slide 8)": "5 sticky notes, 1 floor number line for the class",
+  "I Do (slide 9)": "10 linking cubes, 1 floor number line for the class",
+  "We Do (slide 10)": "5 sticky notes, 1 floor number line for the class",
+  "We Do (slide 11)": "10 linking cubes, 1 paper strip",
+  "We Do (slide 12)": "7 linking cubes, 1 floor number line for the class",
+  "We Do (slide 13)": "3 sticky notes, 1 floor number line for the class",
+  "You Do (slide 14)": "10 linking cubes, 1 paper strip",
+  "You Do (slide 15)": "4 sticky notes, 1 floor number line for the class",
+  "You Do (slide 16)": "6 sticky notes, 1 floor number line for the class",
+  "You Do (slide 17)": "10 linking cubes, 1 floor number line for the class",
+  "1 · ★": "10 linking cubes, 1 paper strip",
+  "2 · ★": "4 sticky notes, 1 floor number line for the class",
+  "3 · ★★": "6 sticky notes, 1 floor number line for the class",
+  "4 · ★★★": "10 linking cubes, 1 floor number line for the class",
+  "Exit 1": "5 sticky notes, 1 floor number line for the class",
+  "Exit 2": "10 linking cubes, 1 paper strip",
+  "You Do (slide 20)": "7 linking cubes, 1 floor number line for the class",
+  "You Do (slide 21)": "3 sticky notes, 1 floor number line for the class",
+  "You Do (slide 22)": "10 linking cubes, 1 paper strip",
+  "You Do (slide 23)": "10 linking cubes, 1 floor number line for the class",
+  "You Do (slide 24)": "4 sticky notes, 1 floor number line for the class",
+  "You Do (slide 25)": "10 linking cubes, 1 floor number line for the class"
+ },
+ "none": [
+  "Check 5"
+ ],
+ "guessed": []
+}

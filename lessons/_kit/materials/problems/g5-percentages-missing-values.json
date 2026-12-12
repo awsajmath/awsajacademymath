@@ -1,0 +1,33 @@
+{
+ "slug": "g5-percentages-missing-values",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "72 place value counters",
+  "Warm-up 2": "80 counters",
+  "Warm-up 3": "36 linking cubes, 4 bags",
+  "Warm-up 4": "5 hundred squares",
+  "Check 5": "80 place value counters",
+  "Check 6": "1 hundred square",
+  "Check 7": "7 place value counters",
+  "I Do (slide 7)": "500 linking cubes",
+  "I Do (slide 8)": "1000 linking cubes",
+  "I Do (slide 9)": "210 counters",
+  "We Do (slide 10)": "3420 linking cubes",
+  "We Do (slide 11)": "2000 linking cubes",
+  "We Do (slide 12)": "36 counters",
+  "We Do (slide 13)": "140 linking cubes",
+  "1 · ★": "240 linking cubes",
+  "2 · ★★": "400 linking cubes",
+  "3 · ★★★": "188 counters",
+  "Exit 1": "180 linking cubes",
+  "Exit 2": "90 counters",
+  "You Do (slide 17)": "684 linking cubes",
+  "You Do (slide 18)": "150 linking cubes",
+  "You Do (slide 20)": "300 counters",
+  "You Do (slide 21)": "30 counters"
+ },
+ "none": [
+  "You Do (slide 19)"
+ ],
+ "guessed": []
+}

@@ -1,0 +1,36 @@
+{
+ "slug": "g1-divide-by-5",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 1": "10 counters, 1 ten frame",
+  "Warm-up 2": "12 linking cubes, 2 plates",
+  "Warm-up 3": "3 paper coins",
+  "Warm-up 4": "7 base 10 rods",
+  "Check 6": "20 linking cubes",
+  "Check 7": "15 counters, 3 plates",
+  "I Do (slide 7)": "15 counters, 3 plates",
+  "I Do (slide 8)": "10 counters, 5 plates",
+  "I Do (slide 9)": "30 counters, 6 plates",
+  "We Do (slide 10)": "5 coins",
+  "We Do (slide 11)": "20 linking cubes",
+  "We Do (slide 12)": "35 counters",
+  "You Do (slide 13)": "10 counters, 2 plates",
+  "You Do (slide 15)": "5 coins, 5 plates",
+  "You Do (slide 16)": "25 stickers, 5 plates",
+  "1 · ★": "10 counters, 2 plates",
+  "3 · ★★": "5 coins, 5 plates",
+  "4 · ★★★": "25 stickers, 5 plates",
+  "Exit 1": "20 counters, 4 plates",
+  "Exit 2": "40 pencils, 5 plates",
+  "You Do (slide 19)": "45 counters, 9 plates",
+  "You Do (slide 20)": "30 linking cubes",
+  "You Do (slide 21)": "35 counters",
+  "You Do (slide 22)": "50 counters"
+ },
+ "none": [
+  "2 · ★",
+  "Check 5",
+  "You Do (slide 14)"
+ ],
+ "guessed": []
+}

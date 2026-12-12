@@ -1,0 +1,30 @@
+{
+ "slug": "pk-find-0-to-5",
+ "checked": "each line written by reading the problem's steps (11 Dec)",
+ "problems": {
+  "Warm-up 2": "4 counters",
+  "Warm-up 3": "3 2D shapes (square, circle, triangle)",
+  "Warm-up 4": "1 balance scale per group, 1 feather, 1 teddy",
+  "Check 5": "3 dot cards",
+  "I Do (slide 7)": "5 counters, 1 five frame",
+  "I Do (slide 8)": "4 toy strawberries",
+  "We Do (slide 9)": "4 balls",
+  "We Do (slide 10)": "2 cards (blank, 2), 2 hoops",
+  "We Do (slide 11)": "3 bean bags, 1 bucket",
+  "We Do (slide 12)": "6 counters, 1 number card, 1 dot card",
+  "You Do (slide 13)": "2 balls, 1 set of number cards",
+  "You Do (slide 14)": "4 linking cubes",
+  "1 · ★": "2 balls, 1 set of number cards",
+  "2 · ★": "4 linking cubes",
+  "Exit 1": "2 cards (4 dots, blank)",
+  "You Do (slide 17)": "5 linking cubes",
+  "You Do (slide 18)": "4 toy dates, 3 plates",
+  "You Do (slide 19)": "1 blank card, 2 number cards (0, 2)",
+  "You Do (slide 20)": "1 bowl"
+ },
+ "none": [
+  "Check 6",
+  "Warm-up 1"
+ ],
+ "guessed": []
+}
