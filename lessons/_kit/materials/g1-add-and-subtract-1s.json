@@ -28,10 +28,10 @@
    "example": "Put 6 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 2",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "You Do (slide 22)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -47,13 +47,13 @@
    "example": "Build 65: 6 rods and 5 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
+    "I Do (slide 10)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 19)",
+    "You Do (slide 20)",
     "... 1 more"
    ]
   },
@@ -70,13 +70,13 @@
    "example": "Build 38: 3 rods and 8 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "You Do (slide 14)",
+    "I Do (slide 10)",
+    "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 19)",
-    "You Do (slide 22)"
+    "You Do (slide 20)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -96,9 +96,9 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
+    "We Do (slide 11)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 6 more"
    ]
   },
@@ -129,10 +129,10 @@
    "used_in": "lesson",
    "example": "Put a counter on 19 on a 0 to 20 number track.",
    "sources": [
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 2",
-    "You Do (slide 21)",
-    "You Do (slide 23)",
+    "You Do (slide 22)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -148,8 +148,8 @@
    "used_in": "lesson",
    "example": "Build 43 on a tens and ones mat.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 15)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
     "2 · ★★",
     "Support line (Student sheet note)"
    ]

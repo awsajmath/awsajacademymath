@@ -27,13 +27,13 @@
    "example": "Share 36 counters into 4 cups: 9 each.",
    "sources": [
     "Warm-up 2",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
     "... 11 more"
    ]
   },
@@ -50,8 +50,8 @@
    "example": "Walk a floor number line from −1 to 4: count the steps across 0.",
    "sources": [
     "Check 7",
-    "We Do (slide 13)",
-    "You Do (slide 22)"
+    "We Do (slide 14)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -66,14 +66,14 @@
    "used_in": "lesson",
    "example": "Lay a ruler along the horizontal line. Slide a counter along it: it stays at height 3.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 9 more"
    ]
   },

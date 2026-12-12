@@ -27,11 +27,11 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 13 more"
    ]
   },
@@ -48,7 +48,7 @@
    "example": "Put 5 cubes in each.",
    "sources": [
     "Check 7",
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★★",
     "Support line (Student sheet note)"
    ]
@@ -67,8 +67,8 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4",
-    "We Do (slide 13)",
-    "You Do (slide 19)"
+    "We Do (slide 14)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -84,13 +84,13 @@
    "example": "Put out 5 plates.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
     "... 9 more"
    ]
   },
@@ -106,7 +106,7 @@
    "used_in": "lesson",
    "example": "Put out 2 dice.",
    "sources": [
-    "We Do (slide 10)",
+    "We Do (slide 11)",
     "Support line (Student sheet note)"
    ]
   },

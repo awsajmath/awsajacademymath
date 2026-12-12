@@ -25,11 +25,11 @@
    "example": "Take 6 thousands counters: 6,000.",
    "sources": [
     "Check 5",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
+    "We Do (slide 11)",
     "We Do (slide 13)",
-    "You Do (slide 15)",
+    "We Do (slide 14)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "2 · ★★",
     "3 · ★★★",
     "... 5 more"
@@ -47,13 +47,13 @@
    "used_in": "lesson",
    "example": "Cut a paper strip for the whole: 9,251. Cut it into the parts: 2,417 and 6,834.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
     "1 · ★",
     "... 7 more"
    ]

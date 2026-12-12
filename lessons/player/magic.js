@@ -1011,7 +1011,7 @@
   }
   function auditSlide(i) {                   // the current slide (the caller shows each in turn)
     const sl = slides[i], o = { boxes: 0, ok: 0, choices: 0, chOk: 0 };
-    if (!sl || /^(Title|Learn)$/.test(sl.dataset.sec) || /answers/i.test((sl.querySelector('.bar span') || {}).textContent || '')) return o;
+    if (!sl || /^(Title|Learn|Where we are)$/.test(sl.dataset.sec) || /answers/i.test((sl.querySelector('.bar span') || {}).textContent || '')) return o;
     const cells = [...sl.querySelectorAll(PROB_SEL)].filter(c => !c.matches('.ylist > li'));
     const probs = cells.length ? cells : [sl];
     probs.forEach(pr => {

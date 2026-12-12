@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find a fraction of an amount.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find a fraction of an amount.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "Which number is the denominator in 3/4?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "Which number is the denominator in 3/4?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we find 3/5 of 45?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Split 35 into 5 equal parts.",
    "ask": "What is 1/5 of 35?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "1 part is 7, and we want 3 parts.",
    "ask": "What is 3/5 of 35?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Divide by 3, then multiply by 2.",
    "ask": "What is 2/3 of 27?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Divide by 4, then multiply by 3.",
    "ask": "What is 3/4 of 48?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Divide by the denominator, not the numerator.",
    "ask": "Is Huda right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "The whole is 24 students.",
    "ask": "How many students walk?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Share 28 into 4 equal parts to find 1/4.",
    "ask": "What is 1/4 of 28?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Find 1 part with 48 ÷ 6, then multiply by 5.",
    "ask": "What is 5/6 of 48?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Find both amounts before you compare them.",
    "ask": "Which is greater: 2/3 of 30 or 4/5 of 20?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4/5 of 40?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Find 1 part first.",
    "ask": "What is 2/3 of 18?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Divide, then multiply.",
    "ask": "What is 3/8 of 40?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Work out each one, then compare.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "The rest are adults, so take the students away.",
    "ask": "How many adults go on the trip?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The question asks what is left.",
    "ask": "How much money does Omar have left?",
    "look_for": {

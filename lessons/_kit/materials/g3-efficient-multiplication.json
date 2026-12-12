@@ -28,13 +28,13 @@
    "example": "Make 3 rows of 20 counters: 60.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 14 more"
    ]
   },
@@ -51,9 +51,9 @@
    "example": "Take 8 ten rods.",
    "sources": [
     "Check 5",
-    "We Do (slide 12)",
+    "We Do (slide 13)",
     "Exit 2",
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -69,9 +69,9 @@
    "example": "Take 8 ten rods.",
    "sources": [
     "Check 5",
-    "We Do (slide 12)",
+    "We Do (slide 13)",
     "Exit 2",
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -116,7 +116,7 @@
    "used_in": "lesson",
    "example": "Lay a ruler down the middle: 4 and 4.",
    "sources": [
-    "I Do (slide 8)"
+    "I Do (slide 9)"
    ]
   },
   {

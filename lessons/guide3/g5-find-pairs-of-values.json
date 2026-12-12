@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find all the pairs of values for an equation with 2 unknowns.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to find all the pairs of values for an equation with 2 unknowns.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "If a + 3 = 10, what is a?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which is a factor pair of 12?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Fix one unknown, work out the other, and go in order.",
    "ask": "If a + b = 5 and a = 2, what is b?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Start at a = 0 and go up by 1.",
    "ask": "If a = 1, what is b?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Find the pairs that multiply to 15.",
    "ask": "If a = 3, what is b?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "e is 10 or less.",
    "ask": "If e = 8, what is f?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "ab means a × b.",
    "ask": "What times 3 makes 18?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "2a means 2 times a.",
    "ask": "Which pair makes 2a + b = 10?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many pens and pencils can Sara buy?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What pairs make a + b = 8?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "3a means 3 times a.",
    "ask": "If a = 2, what is b?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Try a = 2 and b = 6.",
    "ask": "Is Tiny right?",
    "look_for": {

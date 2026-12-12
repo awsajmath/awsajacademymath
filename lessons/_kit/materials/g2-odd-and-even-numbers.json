@@ -26,13 +26,13 @@
    "example": "Share 18 cubes into 2 equal towers: 9 and 9.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 11 more"
    ]
   },
@@ -49,7 +49,7 @@
    "example": "Jump a counter on a number line in 2s: 2, 4, 6, 8.",
    "sources": [
     "Check 5",
-    "We Do (slide 10)"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -79,7 +79,7 @@
    "used_in": "lesson",
    "example": "Lay number cards 11 to 15 in a row.",
    "sources": [
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {

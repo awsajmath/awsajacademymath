@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find the volume of a shape by counting cubes.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to convert between metric units.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "How many cubes are there?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "How many cubes are there?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What is volume?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Count every cube in the shape.",
    "ask": "What is the volume?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Count the cubes in each shape and compare.",
    "ask": "Is the volume the same or different?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Count by layers and find the hidden cube.",
    "ask": "What is the volume?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Count every cube: each one is 1 cm³.",
    "ask": "What is the volume?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Some cubes are hidden under the top layer.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Count the cubes in each shape, then compare.",
    "ask": "Which shape has the greater volume?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Each cube is 1 cm³, so count every cube.",
    "ask": "How many cubes make the solid?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Count each cube once and write cm³.",
    "ask": "What is the volume of the solid?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Count the cubes in each shape and look for 4.",
    "ask": "Which shapes have 4 cubes?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Count 1 layer of 6, then double it for 2 layers.",
    "ask": "What is the volume of the solid?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Count 4 on the bottom and 2 on top, with the hidden one.",
    "ask": "What is the volume, with the hidden cube?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Read each sentence, then circle True or False.",
    "ask": "Do we measure volume in cm²?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Start with a 2 by 2 square, then add 1 more layer.",
    "ask": "How many cubes will your solid have?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Join the towers and add the cubes.",
    "ask": "What is the volume?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the volume of the shape in problem 1?",
    "look_for": {

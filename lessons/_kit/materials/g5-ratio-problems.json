@@ -28,9 +28,9 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "I Do (slide 9)",
+    "I Do (slide 10)",
     "Exit 2",
-    "You Do (slide 24)",
+    "You Do (slide 25)",
     "... 1 more"
    ]
   },
@@ -47,13 +47,13 @@
    "example": "Make 3 equal towers with 12 cubes for pens: 4 in each.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "... 14 more"
    ]
   },
@@ -84,8 +84,8 @@
    "used_in": "lesson",
    "example": "Make 5 towers of 3 for water.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 21)"
+    "We Do (slide 13)",
+    "You Do (slide 22)"
    ]
   },
   {

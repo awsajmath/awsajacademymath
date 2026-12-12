@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we read, write and show numbers to 100,000.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read, write and show numbers to 10,000.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "Which place is empty in 2,050?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "Which place is empty in 2,050?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we read 36,847?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Read the number in 2 parts.",
    "ask": "What is the number in words?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "10 hundreds make 1 thousand.",
    "ask": "What are 36,847 + 30 and 36,847 + 300?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "The comma goes before the last 3 digits.",
    "ask": "What number is shown?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Look at the place of each digit in 65,048.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Count 4 places from the right.",
    "ask": "Which number has a 6 in the thousands?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Each mark is worth 1,000.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Find the value of the 4 in 40,020.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Count the counters in each column, from ten thousands to ones.",
    "ask": "How many ten thousands are there?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "There are no tens, so write 0 in the tens place.",
    "ask": "How many tens are there?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Read the part before the comma, say thousand, then read the rest.",
    "ask": "How do we read 42,163?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 58,036 in words?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Each mark is worth 1,000.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find the value of the 4 in 40,020.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find the place first.",
    "ask": "What is the value of the 3 in 83,145?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "One part for each place.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "There may be more than 1.",
    "ask": "Which numbers have a 7 in the ten thousands?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "After the comma we need 3 digits.",
    "ask": "What is the numeral?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Find what each mark is worth.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Watch the 9 hundreds.",
    "ask": "What is 28,950 + 300?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Look at the place of the 3.",
    "ask": "Why are 30,500 and 3,500 not the same?",
    "look_for": {

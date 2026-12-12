@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we multiply decimals using a hundredths grid and a whole-number fact.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to multiply a decimal by a whole number.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0.3 × 4?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 hundredths as a decimal?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Use a whole-number fact, then think about tenths and hundredths.",
    "ask": "What is 3 tenths × 4 tenths?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "The overlap shows the product.",
    "ask": "What is 0.3 × 0.4?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Tenths times tenths gives hundredths.",
    "ask": "What is 1.2 × 0.3?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Estimate first, then use a whole-number fact.",
    "ask": "What is 2.4 × 0.2?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Use the whole-number fact 12 × 25 first.",
    "ask": "How much does Max pay?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Now try this one on your own.",
    "ask": "” Is Kim correct?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 0.3 × 0.2 equal to 0.6?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 0.6 × 0.3?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Shade 2 columns and 3 rows.",
    "ask": "What is 0.2 × 0.3?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "35 × 4 = 140.",
    "ask": "What is 3.5 × 0.4?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Find the cost, then subtract from QR 5.",
    "ask": "How much change does Ella get?",
    "look_for": {

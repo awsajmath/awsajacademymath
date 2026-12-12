@@ -707,6 +707,11 @@ def build(L, youdo=None, extra=None, exits=None):
                      f'<div class="aval">= {esc(w["a"])}</div></div>' for i, w in enumerate(W4))
     S.append(slide("Warm-up", W4_CSS + bar("Warm-up answers", T, "Warm-up") + f'<div class="agrid w4ans">{acells}</div>',
                    notes_text(intro="Let's check the warm-up.", do="Students check each box. Work any missed problem out in its box.")))
+    # Where we are (M15, Tim): Last lesson -> Today -> Next, right after the warm-up; the same slide where_we_are.py adds to
+    # published lessons (where_we_are_html.py). Its entry has 'ww': the Guide's note for render_site's guideSlides.
+    import where_we_are_html as WW
+    _I = L.get("intro") or {}
+    S.append(WW.for_render(L, visual({k: _I[k] for k in ("img", "svg") if _I.get(k)}, "lvis"), SEC["Title"]))
     # check + answers
     def check_cells(show):
         out = ""

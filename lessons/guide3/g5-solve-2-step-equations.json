@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we solve a 2-step equation.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We will learn to solve a 2-step equation.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is a if 3a = 30?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What undoes + 5?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Undo the + or − first, then the × or ÷.",
    "ask": "What is the first step for 2s + 2 = 10?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Take 2 from both sides, then halve.",
    "ask": "What is 10 − 2?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Take 3 away first, then divide by 3.",
    "ask": "What is 21 − 3?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Add 4 to both sides first.",
    "ask": "What is 36 + 4?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Take away the 4 loose counters first.",
    "ask": "What is 16 − 4?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Take away the 10 first.",
    "ask": "What is 46 − 10?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Take away 1, then divide by 5.",
    "ask": "What is 30 ÷ 5?",
    "look_for": {
@@ -110,21 +119,12 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Check Tiny's steps in order.",
    "ask": "What do we undo first in 2x + 6 = 20?",
    "look_for": {
     "right": "False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20.",
     "mistake": "Saying True: divides 20 by 2 first."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "12",
-    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -141,7 +141,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "15",
+    "right": "12",
     "mistake": "Guesses without looking at the picture."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "48",
+    "right": "15",
     "mistake": "Guesses without looking at the picture."
    }
   },
@@ -159,12 +159,21 @@
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
-    "right": "x = 7",
+    "right": "48",
     "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "x = 7",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 10g if 10g − 2 = 46?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 19 − 4?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Write the steps as an equation.",
    "ask": "What is the equation for double n plus 3 is 15?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Brett is y + 3.",
    "ask": "What is y + y + 3?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Take 2 from both sides, then divide by 4.",
    "ask": "What is 26 − 2?",
    "look_for": {

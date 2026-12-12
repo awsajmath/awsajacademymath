@@ -31,12 +31,12 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 12)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
+    "You Do (slide 13)",
+    "You Do (slide 15)",
     "... 4 more"
    ]
   },
@@ -54,11 +54,11 @@
    "sources": [
     "Warm-up 2",
     "Warm-up 3",
-    "We Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
     "3 · ★★",
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -74,9 +74,9 @@
    "example": "Make 64 with 6 rods and 4 cubes.",
    "sources": [
     "Warm-up 2",
-    "We Do (slide 9)",
     "We Do (slide 10)",
-    "You Do (slide 20)"
+    "We Do (slide 11)",
+    "You Do (slide 21)"
    ]
   },
   {
@@ -93,8 +93,8 @@
    "sources": [
     "Warm-up 2",
     "Warm-up 4",
-    "We Do (slide 11)",
-    "You Do (slide 18)"
+    "We Do (slide 12)",
+    "You Do (slide 19)"
    ]
   },
   {
@@ -110,7 +110,7 @@
    "example": "Put it on a floor number line from 500 to 600.",
    "sources": [
     "Check 6",
-    "You Do (slide 13)",
+    "You Do (slide 14)",
     "2 · ★",
     "Support line (Student sheet note)"
    ]
@@ -157,7 +157,7 @@
    "used_in": "lesson",
    "example": "Use play notes: 2 notes of 100 dh (200 dh).",
    "sources": [
-    "You Do (slide 19)"
+    "You Do (slide 20)"
    ]
   },
   {
@@ -172,7 +172,7 @@
    "used_in": "lesson",
    "example": "Fill a jug to 813 ml (or make 813 with base 10).",
    "sources": [
-    "You Do (slide 15)",
+    "You Do (slide 16)",
     "4 · ★★★"
    ]
   },

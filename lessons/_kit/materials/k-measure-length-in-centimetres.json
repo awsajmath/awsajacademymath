@@ -28,12 +28,12 @@
    "example": "Check with 11 cubes in a line: they fit from 0 to 11.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
-    "You Do (slide 13)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
     "You Do (slide 14)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "1 · ★",
     "... 6 more"
    ]
@@ -65,14 +65,14 @@
    "used_in": "lesson",
    "example": "Cut 2 paper strips: 7 cm and 10 cm.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 10 more"
    ]
   },
@@ -89,13 +89,13 @@
    "example": "15 cm rulers, cubes and classroom objects to measure.",
    "sources": [
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 13)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 9 more"
    ]
   },
@@ -111,8 +111,8 @@
    "used_in": "lesson",
    "example": "Give a real ruler and a ribbon (or a paper strip 5 cm long).",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 15)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
     "3 · ★"
    ]
   },

@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we round any whole number to the nearest 10, 100, 1,000.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to compare and order whole numbers to 10,000,000.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes after 420,000 when we count in 10,000s?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 3,404 past 3,450?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Find the two multiples, then the midpoint, then the closer one.",
    "ask": "Is 427,241 past the midpoint 425,000?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Round 427,241 to the nearest 10,000.",
    "ask": "Is 427,241 closer to 420,000 or 430,000?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Now round the same number to the nearest 100,000.",
    "ask": "Is 427,241 closer to 400,000 or 500,000?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Tiny looks at the wrong digit.",
    "ask": "Which digit tells us how to round to the nearest 1,000?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find the multiples and the midpoint with me.",
    "ask": "Is 563,180 past 565,000?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Look at the millions and the digit after it.",
    "ask": "Is 8,982,604 closer to 8,000,000 or 9,000,000?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Round one number to four different places.",
    "ask": "What is 547,639 to the nearest 1,000?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Find the midpoints below and above 38,000.",
    "ask": "Does 38,500 round to 38,000?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "65,000 is right on the midpoint.",
    "ask": "Which way does a midpoint round?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 46,372 to the nearest 1,000?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Check your answer and fix any mistakes.",
    "ask": "Which digit tells you to round 46,372 down?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Which digit tells us how to round 4,712,300 to the nearest 1,000,000?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Round one number to four different places.",
    "ask": "What is 547,639 to the nearest 1,000?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find the midpoints below and above 38,000.",
    "ask": "Does 38,500 round to 38,000?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "65,000 is right on the midpoint.",
    "ask": "Which way does a midpoint round?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Round to the nearest 10,000.",
    "ask": "Which digit tells us how to round 273,815?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Round to the nearest 1,000,000.",
    "ask": "Is 3,250,000 past 3,500,000?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Round 68,547 to four different places.",
    "ask": "What is 68,547 to the nearest 10?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look at what Ali did to the number.",
    "ask": "What is 428,513 to the nearest 100,000?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Find the midpoints below and above 500,000.",
    "ask": "Which number rounds to 500,000?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "The missing digit is in the hundreds place.",
    "ask": "Which hundreds digits keep it at 14,000?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Think of the midpoint above 70,000.",
    "ask": "What is the greatest number that rounds to 70,000?",
    "look_for": {

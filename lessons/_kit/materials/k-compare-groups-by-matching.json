@@ -30,8 +30,8 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "... 18 more"
    ]
   },
@@ -47,14 +47,14 @@
    "used_in": "lesson",
    "example": "Put out 6 cubes for the children and 5 counters for the seats.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "... 12 more"
    ]
   },
@@ -70,7 +70,7 @@
    "used_in": "lesson",
    "example": "2 bears left over: not enough.",
    "sources": [
-    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "Exit 1"
    ]

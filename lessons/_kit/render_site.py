@@ -75,12 +75,17 @@ def render(L):
         wslide = L.get('warm_guide', '')
     per = ['', wslide, wslide, pre, pre, L.get('learn_guide', '')]
     per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [L['youdo'][i].get('guide', '') for i in yk] + [yd, ex] + [L[k][i].get('guide', '') for k, i in xk]   # one slide per You Do problem (Tim, 4 Dec), then the answers
+    # Where we are (M15): render_html.build adds it after the warm-up; its Guide note comes with it ('ww')
+    for k, s in enumerate(S):
+        if 'ww' in s: per.insert(k, s['ww'])
     assert len(per) == len(S), (len(per), len(S))
     # the student-facing line for each slide's guide (lesson line on the title and Learn slides, the problem's own line on
     # I Do, We Do and Extra Practice slides), shown first in the guide panel (Tim, Q9)
     si = L.get('student_intro', '')
     intros = [si, '', '', '', '', si] + [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + [R.student_line(L['youdo'][i]) for i in yk] + ['', '']
     intros += [R.student_line(L[k][i]) for k, i in xk]
+    for k, s in enumerate(S):
+        if 'ww' in s: intros.insert(k, '')
     per = [R.stack_fracs(x) for x in per]; intros = [R.stack_fracs(x) for x in intros]
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
               'ccss': L.get('ccss', ''), 'enrichment': bool(L.get('enrichment')), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
@@ -121,6 +126,7 @@ def render(L):
 <script src="../player/toolscol.js"></script>
 <script src="../player/player.js"></script>
 <script src="../player/nav.js"></script>
+<script src="../player/wherewe.js"></script>
 </body>
 </html>
 '''

@@ -29,11 +29,11 @@
     "Warm-up 1",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 9 more"
    ]
   },
@@ -51,11 +51,11 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
     "1 · ★",
     "... 2 more"
    ]
@@ -72,7 +72,7 @@
    "used_in": "lesson",
    "example": "Slide 5 red and 4 white beads on a real bead string.",
    "sources": [
-    "We Do (slide 13)"
+    "We Do (slide 14)"
    ]
   },
   {
@@ -87,9 +87,9 @@
    "used_in": "lesson",
    "example": "Put 2 hoops: “9” and “not 9”.",
    "sources": [
-    "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 21)"
+    "We Do (slide 12)",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "used_in": "lesson",
    "example": "Lay number cards 9 and 10. Put the frame by 10.",
    "sources": [
-    "I Do (slide 8)"
+    "I Do (slide 9)"
    ]
   },
   {

@@ -43,12 +43,12 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 16 more"
    ]
   },
@@ -79,7 +79,7 @@
    "used_in": "lesson",
    "example": "Only the water: 4 cm deep, not the 5 cm tank.",
    "sources": [
-    "You Do (slide 22)"
+    "You Do (slide 23)"
    ]
   },
   {
@@ -94,8 +94,8 @@
    "used_in": "lesson",
    "example": "Build each cuboid with 24 cubes if you can: 2 × 3 × 4, 6 × 2 × 2, 8 × 3 × 1.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 17)",
+    "We Do (slide 13)",
+    "You Do (slide 18)",
     "5 · ★★"
    ]
   },
