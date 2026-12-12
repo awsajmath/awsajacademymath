@@ -1848,6 +1848,13 @@
     if (model.script) { const M = model.script.length, evs = model.script.map((s, i) => ({ part: 0, what: 's', i, step: i, keys: [] }));
       evs.push({ part: 0, what: 'answer', final: true, step: M - 1, keys: [] });
       return { model, parts: [model], evs, ms: model.script.map(mentions), M }; }
+    // a last part that only goes back to the whole and counts up (factCheck): the other parts keep their own steps
+    const oc = model.kind === 'parts' ? model.parts.findIndex(x => x && x.onlyCheck) : -1;
+    if (oc > 0 && steps.length >= 3) {
+      const orig = model.parts.slice(0, oc), sub = plan(model._one ? orig[0] : Object.assign({}, model, { parts: orig }), steps.slice(0, -2)), M = steps.length;
+      const evs = sub.evs.filter(e => !e.final).concat([{ part: oc, what: 'whole', keys: [], i: 'whole', step: M - 2 }, { part: oc, what: 'check', keys: [], i: 'check', step: M - 1 }, { part: oc, what: 'answer', keys: [], final: true, step: M - 1 }]);
+      return { model, parts: model.parts, evs, ms: steps.map(mentions), M };
+    }
     const M = steps.length, ms = steps.map(mentions), evs = [];
     const add = (part, what, keys, extra) => evs.push(Object.assign({ part, what, keys: keys.filter(x => x != null && x !== '') }, extra || {}));
     const parts = model.kind === 'parts' ? model.parts : [model];
@@ -1864,6 +1871,8 @@
       } else if (v === 'groups') {
         const G = p.g;
         for (let g = 0; g < G; g++) add(pi, 'group', [(g + 1) * p.each, g === 0 ? 'group' : null], { g });
+      } else if (v === 'arr' && p.onlyCheck) {
+        add(pi, 'whole', ['back to the whole'], { i: 'whole' }); add(pi, 'check', ['count up in', 'count in', 'count by'], { i: 'check', lastOk: true });
       } else if (v === 'arr') {          // the lesson's array (arrOf): rows and columns, then the split parts or the rows counted
         add(pi, 'size', [p.unk === 'r' ? null : p.r, p.unk === 'c' ? null : p.c, 'rows', 'row', 'columns', 'array', 'groups'], { i: 'size' });
         if (p.split) { add(pi, 'a', [p.split * p.c], { i: 'a' }); add(pi, 'b', [(p.r - p.split) * p.c], { i: 'b' }); }
@@ -2336,6 +2345,38 @@
   }
   // Tim 12 Dec: a fact found from a stand-in fact (split arrays: 5 × 6 + 4 × 6) ends back on the whole, counting up in
   // the card's first number: 9 × 1 = 9 up to 9 × 6 = 54 (the L6 "Check it" look: strips of counters, the facts, the count)
+  // Tim 12 Dec: every × fact found from a stand-in fact (double 4 × 7, 10 × 6 − 6, 5 × 8 + 8) ends back on the whole and
+  // counts up in the card's first number. A split array gets it in its own picture (arrCheck); other pictures get a last
+  // part, the whole array then the strips of counters
+  function factCheck(it, src) {
+    const d = it.data; if (!d || !d.model) return null;
+    const m = d.model; if (m.script || (m.kind === 'parts' && m.check)) return null;
+    if (m.kind === 'arr' && m.split) { arrCheck(m, src); return m.check ? m : null; }
+    const P = String(src.prompt || ''), fs = [...P.matchAll(/(\d+) × (\d+) = (?:□|\?|_+)/g)]; if (!fs.length) return null;
+    const f = fs[fs.length - 1], a = +f[1], b = +f[2], N = a * b;
+    if (a < 2 || b < 2 || a > 12 || b > 12) return null;
+    const an = nums(src.answer || ''); if (!an.length || !near(an[an.length - 1], N)) return null;
+    if (fs.length > 1 || /= (?:□|\?|_+)[\s\S]*= (?:□|\?|_+)/.test(P)) {   // other blanks: only stand-in facts that make N
+      const ps = fs.slice(0, -1).map(x => +x[1] * +x[2]); if (ps.length !== (P.match(/= (?:□|\?|_+)/g) || []).length - 1) return null;
+      const ok = ps.length && (near(ps.reduce((x, y) => x + y, 0), N) || (ps.length === 2 && near(Math.abs(ps[0] - ps[1]), N)) || (ps.length === 1 && near(ps[0] * 2, N)));
+      if (!ok) return null;
+    }
+    const st = src.steps.map(x => x.text || '').join(' '), all = st + ' ' + P;
+    const other = [...all.matchAll(/(\d+)\s*×\s*(\d+)/g)].some(x => !((+x[1] === a && +x[2] === b) || (+x[1] === b && +x[2] === a)));
+    if (!other && !/\bdouble|\bhalve|take away|subtract|\b1 more|one more|\b1 less|one less|\bsplit/i.test(all)) return null;
+    if (!src._check && (/count (?:up )?in \d+s?[^.]*?(\d+, ){3}/i.test(st) || /\bcheck:/i.test(st))) return null;   // it counts up already
+    const v = m.kind === 'parts' ? null : (m.vis || m.kind);
+    if (v && !/^(groups|hops|arr|pwb|eq|chips|words)$/.test(v)) return null;
+    if (v === 'words' && /<svg|<img/i.test(m.html || '')) return null;
+    const chk = { kind: 'arr', vis: 'arr', r: a, c: b, n: N, split: 0, unk: 'n', ans: N, check: { a, b }, onlyCheck: true };
+    const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1)));
+    if (src._check !== 2) { src._check = 2;
+    src.steps.push({ text: `Back to the whole: ${a} × ${b} = ${fmt(N)}.`, say: `Now the whole array: ${a} × ${b} is ${fmt(N)}.`, ask: `How many rows in the whole array?` });
+    src.steps.push({ text: `Check: count up in ${a}s to ${fmt(N)}.`, say: `Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
+    if (v === 'words') return Object.assign(chk, { why: `Why? ${b} jumps of ${a} make ${fmt(N)}.` });
+    const parts = m.kind === 'parts' ? m.parts.concat([chk]) : [m, chk];
+    return Object.assign({}, m.kind === 'parts' ? m : {}, { kind: 'parts', parts, check: undefined, why: m.why, _one: m.kind !== 'parts' });
+  }
   function arrCheck(m, src) {
     if (!m.split || m.unk !== 'n') return;
     const pm = /(\d+)\s*[×x]\s*(\d+)/.exec(String(src.prompt || '') + ' ' + String(src.goal || '')); if (!pm) return;
@@ -2344,28 +2385,76 @@
     m.check = { a, b };
     if (!src._check) { src._check = 1;
       src.steps.push({ text: `Back to the whole: ${a} × ${b} = ${fmt(m.n)}.`, say: `Put the two parts back together. The whole array is ${a} × ${b}: ${fmt(m.n)}.`, ask: `How many rows in the whole array?` });
-      src.steps.push({ text: `Check: count up in ${a}s. ${list.join(', ')}.`, say: `Now the whole ${a} × ${b}. Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
+      src.steps.push({ text: `Check: count up in ${a}s to ${fmt(m.n)}.`, say: `Now the whole ${a} × ${b}. Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
     m.why = `Why? ${b} jumps of ${a} make ${fmt(m.n)}, the same as our two parts.`;
   }
+  // L6 Check it rules (Tim): rows come in one at a time and the count line grows with them, the last number bold blue;
+  // with 10 or more rows the first 10 join into one "a × 10" block, then the rest come in one at a time
   function drawArrCheck(p, st) {
-    const a = p.check.a, b = p.check.b, sh = Math.min(46, 330 / b), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
-    const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + b * sh + 110);
+    const a = p.check.a, b = p.check.b, big = b >= 10;
+    const items = big ? [{ k: 10, block: true }].concat(Array.from({ length: b - 10 }, (_, i) => ({ k: 11 + i }))) : Array.from({ length: b }, (_, i) => ({ k: i + 1 }));
+    const units = items.reduce((t, x) => t + (x.block ? 2.4 : 1), 0), sh = Math.min(46, 290 / units), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
+    const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + units * sh + 110), DL = 0.45;
     let s = svgOpen(H, 'ps-array ps-arraychk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
-    for (let k = 0; k < b; k++) {
-      const y = T0 + k * sh, cy = y + sh / 2, last = k === b - 1, dl = (k * 0.55).toFixed(2);
-      s += `<g style="opacity:0;animation:psChk .35s ease-out ${dl}s forwards">`;
-      s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(sh - 6).toFixed(1)}" rx="${((sh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
-      for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
-      s += `<rect x="${fx}" y="${(y + 3).toFixed(1)}" width="250" height="${(sh - 6).toFixed(1)}" rx="6" fill="#fff" stroke="${last ? C.res : '#9AA5B4'}" stroke-width="${last ? 4 : 2}"/>`;
-      s += T(fx + 125, cy + Math.min(11, sh * 0.25), `${a} × ${k + 1} = ${fmt(a * (k + 1))}`, ` text-anchor="middle" font-size="${Math.min(30, sh * 0.62).toFixed(0)}" font-weight="${last ? 800 : 600}" fill="${last ? C.res : '#222'}"`);
+    let y = T0;
+    items.forEach((it, i) => {
+      const hh = it.block ? sh * 2.4 : sh, cy = y + hh / 2, last = i === items.length - 1, dl = (i * DL).toFixed(2), fsz = Math.min(30, sh * 0.62);
+      s += `<g class="ps-ck" data-i="${i}">`;
+      s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(hh - 6).toFixed(1)}" rx="${(it.block ? 10 : (hh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
+      if (it.block) { const r2 = Math.min(rad, (hh - 12) / 20 * 0.9); for (let rr = 0; rr < 10; rr++) for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${(y + 6 + (rr + 0.5) * (hh - 12) / 10).toFixed(1)}" r="${r2.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1"/>`; }
+      else for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
+      s += `<rect x="${fx}" y="${(cy - sh / 2 + 3).toFixed(1)}" width="250" height="${(sh - 6).toFixed(1)}" rx="6" fill="#fff" stroke="${last ? C.res : '#9AA5B4'}" stroke-width="${last ? 4 : 2}"/>`;
+      s += T(fx + 125, cy + Math.min(11, sh * 0.25), `${a} × ${it.k} = ${fmt(a * it.k)}`, ` text-anchor="middle" font-size="${fsz.toFixed(0)}" font-weight="${last ? 800 : 600}" fill="${last ? C.res : '#222'}"`);
       s += '</g>';
-    }
-    const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1))), ly = T0 + b * sh + 52;
-    s += `<g style="opacity:0;animation:psChk .35s ease-out ${(b * 0.55).toFixed(2)}s forwards">` + `<text x="${x0}" y="${ly}" font-size="34" font-weight="700" fill="#222">${list.slice(0, -1).join(', ')}, <tspan font-size="38" font-weight="800" fill="${C.res}">${list[b - 1]}</tspan></text>` + '</g>';
-    return s + '<style>@keyframes psChk{from{opacity:0}to{opacity:1}}</style></svg>';
+      y += hh;
+    });
+    // the count line grows with the rows
+    const ly = y + 52, fs = items.length > 9 ? 28 : 34; let x = x0;
+    items.forEach((it, i) => { const last = i === items.length - 1, t = fmt(a * it.k) + (last ? '' : ',');
+      s += `<text x="${x.toFixed(1)}" y="${ly}" font-size="${last ? fs + 4 : fs}" font-weight="${last ? 800 : 700}" fill="${last ? C.res : '#222'}" class="ps-ck" data-i="${i}">${t}</text>`;
+      x += (t.length + 0.8) * fs * 0.6; });
+    return s + '</svg>';
   }
+  // the big count-up (Tim 12 Dec: "made quite big and centered, the problem then the solution, then it goes to its place so
+  // the whole class can see it"; he chose "teacher taps each fact"): on the count-up step each fact waits big in the
+  // middle as "9 × 3 = ?"; a tap (or Next, or the arrow key) shows its answer in blue; the next tap sends it to its place
+  // in the list, its row and its number in the count line come in, and the next fact comes up. "Show all" skips to the end.
+  function cuStop(st) { const cu = st.cu; if (!cu) return; clearTimeout(cu.t); if (cu.ov) cu.ov.remove(); st.box.classList.remove('ps-cuon'); st.cu = null; }
+  function cuShow(cu, i) { cu.svg.querySelectorAll(`.ps-ck[data-i="${i}"]`).forEach(e => e.classList.add('ps-ckon')); }
+  function cuStart(st) {
+    const svg = st.box.querySelector('.ps-parts svg.ps-arraychk'), gs = svg ? [...svg.querySelectorAll('g.ps-ck')] : [];
+    if (!gs.length) return;
+    st.box.classList.add('ps-cuon');
+    const ov = document.createElement('div'); ov.className = 'ps-cu';
+    ov.innerHTML = '<div class="ps-cu-dim"></div><button type="button" class="ps-cu-all">Show all</button>';
+    st.box.appendChild(ov);
+    st.cu = { svg, gs, i: 0, ph: 0, ov };
+    ov.addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); if (e.target.closest('.ps-cu-all')) cuAll(st); else cuTap(st); });
+    cuCard(st);
+  }
+  function cuCard(st) {
+    const cu = st.cu, t = cu.gs[cu.i].querySelector('text').textContent, [l, r] = t.split(' = ');
+    const c = document.createElement('div'); c.className = 'ps-cu-card';
+    c.innerHTML = `<span>${esc(l)} = </span><b class="ps-cu-a">${esc(r)}</b><b class="ps-cu-q">?</b>`;
+    cu.ov.appendChild(c); cu.card = c; cu.ph = 0; cu.ov.classList.add('ps-cu-on');
+    requestAnimationFrame(() => requestAnimationFrame(() => c.classList.add('ps-in')));
+  }
+  function cuTap(st) {
+    const cu = st.cu; if (!cu) return;
+    if (cu.fin) { clearTimeout(cu.t); return cu.fin(); }     // a tap while it moves: land it now
+    if (cu.ph === 0) { cu.card.classList.add('ps-ans'); cu.ph = 1; return; }
+    const g = cu.gs[cu.i], c = cu.card, i = cu.i, box = g.querySelectorAll('rect')[1], r = box.getBoundingClientRect(), cr = c.getBoundingClientRect(), orr = cu.ov.getBoundingClientRect();
+    c.style.left = (r.left + r.width / 2 - orr.left) + 'px'; c.style.top = (r.top + r.height / 2 - orr.top) + 'px';
+    c.style.transform = `translate(-50%,-50%) scale(${Math.max(0.05, r.height / cr.height * 1.1).toFixed(3)})`;
+    c.classList.add('ps-fly'); cu.ov.classList.remove('ps-cu-on');
+    cu.fin = () => { cu.fin = null; cuShow(cu, i); c.remove(); cu.i++;
+      if (cu.i < cu.gs.length) cuCard(st); else cuStop(st); };
+    cu.t = setTimeout(cu.fin, 700);
+  }
+  function cuAll(st) { const cu = st.cu; if (!cu) return; cu.fin = null; cu.gs.forEach((g, i) => cuShow(cu, i)); cuStop(st); }
   function drawArr(p, st) {
     if (p.check && (st.now.includes('check') || st.final)) return drawArrCheck(p, st);
+    if (p.onlyCheck && !st.now.includes('whole')) return drawArr(Object.assign({}, p, { split: 0, check: null, onlyCheck: false, plain: true }), Object.assign({}, st, { now: [], done: [], final: false }));
     if (p.check && st.now.includes('whole')) return drawArr(Object.assign({}, p, { split: 0, check: null, wholeView: true }), Object.assign({}, st, { now: [], done: [], final: false }));
     const R = p.r, Cn = p.c, d = Math.min(56, 520 / Cn, 280 / R), rad = d * 0.4, w = Cn * d, h = R * d, x0 = 200 + (520 - w) / 2, y0 = 62;
     const H = Math.round(y0 + h + (p.split ? 40 : 90)), lit = i => st.now.includes(i), was = i => st.done.includes(i) || st.final;
@@ -2390,7 +2479,7 @@
       s += T(x0 - 26, ys + B * d / 2 + 12, B + ' rows', ` text-anchor="end" font-size="34" font-weight="800" fill="${GOLD[1]}"`);
       s += T(x0 + w + 30, y0 + p.split * d / 2 + 12, aOn ? `${p.split} × ${Cn} = ${fmt(p.split * Cn)}` : `${p.split} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('a') ? C.nowText : RED[1]}"`);
       s += T(x0 + w + 30, ys + B * d / 2 + 12, bOn ? `${B} × ${Cn} = ${fmt(B * Cn)}` : `${B} rows of ${Cn}`, ` font-size="34" font-weight="800" fill="${lit('b') ? C.nowText : GOLD[1]}"`);
-    } else if (st.final || p.wholeView) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
+    } else if ((st.final || p.wholeView) && !p.plain) s += T(x0 + w / 2, y0 + h + 58, p.unk === 'n' ? `${R} × ${Cn} = ${fmt(p.n)}` : `${fmt(p.n)} ÷ ${p.unk === 'r' ? Cn : R} = ${fmt(p.ans)}`, ` text-anchor="middle" font-size="40" font-weight="800" fill="${C.res}"`);
     return s + '</svg>';
   }
   function drawPwb(p, st) {
@@ -3222,9 +3311,10 @@
       if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
-      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0 && pb0.kind === 'arr') arrCheck(pb0, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
+      const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
       if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+    try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
@@ -3861,6 +3951,7 @@
   let GIVEN = [], AREA_R = 0;
   function show(st, k) {
     const { data, box } = st, pl = data.plan, M = pl.M;
+    cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
@@ -3915,6 +4006,7 @@
     layoutSide(st);
     sizeInk(st);
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
+    if (!mg[k] && st.view !== 'all' && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
     const gl = stepGuide(data)[k] || {};
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
   }
@@ -4017,6 +4109,7 @@
     if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
   }
   function next() { const st = S.open; if (!st) return state(); const M = st.data.plan.M;
+    if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
     if (st.view === 'all') return state();
     if (st.k < M - 1) show(st, st.k + 1); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
@@ -4026,7 +4119,7 @@
   function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; show(st, 0); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
-    S.open = null;
+    S.open = null; cuStop(st);
     keepColors(st); saveInk();
     try { if (P.inkApi && P.inkApi.override) P.inkApi.override(null); } catch (e) { }
     st.box.remove(); if (st.pop) st.pop.remove();
@@ -4044,7 +4137,7 @@
   function state() {
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, view: st.view || 'step', source: st.data.src.from, why: st.data.src.why || '',
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
       visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
@@ -4244,7 +4337,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
-    picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}),
+    picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
     _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
