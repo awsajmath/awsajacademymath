@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-draw-scaled-picture-and-bar-graphs",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g3-draw-scaled-picture-and-bar-graphs/exit.json"
+   }
+  }
+ ]
+}

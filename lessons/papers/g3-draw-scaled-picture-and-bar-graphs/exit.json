@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw scaled picture and bar graphs",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Draw_scaled_picture_and_bar_graphs-exit-1",
+   "n": 1,
+   "prompt": "1 circle stands for 5 books. Draw the circles for 20 books.",
+   "kind": "number",
+   "answer_line": "___ circles",
+   "read_aloud": "Say: \"1 circle stands for 5 books. Draw the circles for 20 books.\" Point to the picture.",
+   "ccss": "3.MD.B.3",
+   "source_lesson": {
+    "title": "Draw scaled picture and bar graphs",
+    "url": "lessons/g3-draw-scaled-picture-and-bar-graphs/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 554 168\" width=\"554\" height=\"168\"><rect x=\"4\" y=\"6\" width=\"546\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><line x1=\"170\" y1=\"6\" x2=\"170\" y2=\"86\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"85.0\" y=\"58.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ali</text><text x=\"156.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">Key:</text><circle cx=\"214.0\" cy=\"126.0\" r=\"30\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"260.0\" y=\"138.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">= 5 books</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> circles</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "We draw 20 books with a key of 5.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow the 5s number line."
+   }
+  },
+  {
+   "id": "G3_Draw_scaled_picture_and_bar_graphs-exit-2",
+   "n": 2,
+   "prompt": "Draw the bar for Red: 30. The scale counts in 10s.",
+   "kind": "number",
+   "answer_line": "The bar stops at ___",
+   "read_aloud": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture.",
+   "ccss": "3.MD.B.3",
+   "source_lesson": {
+    "title": "Draw scaled picture and bar graphs",
+    "url": "lessons/g3-draw-scaled-picture-and-bar-graphs/",
+    "problem": "Exit 2"
+   },
+   "answer": "30",
+   "answer_full": "30",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 266\" width=\"468\" height=\"266\"><line x1=\"70\" y1=\"218.0\" x2=\"460\" y2=\"218.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"228.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"168.0\" x2=\"460\" y2=\"168.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"178.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">10</text><line x1=\"70\" y1=\"118.0\" x2=\"460\" y2=\"118.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"128.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">20</text><line x1=\"70\" y1=\"68.0\" x2=\"460\" y2=\"68.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"78.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">30</text><line x1=\"70\" y1=\"18.0\" x2=\"460\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"28.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">40</text><rect x=\"100\" y=\"118.0\" width=\"90\" height=\"100.0\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"145.0\" y=\"256.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Blue</text><text x=\"265.0\" y=\"256.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Red</text><rect x=\"340\" y=\"168.0\" width=\"90\" height=\"50.0\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"385.0\" y=\"256.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Green</text><line x1=\"70\" y1=\"12\" x2=\"70\" y2=\"218.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"70\" y1=\"218.0\" x2=\"460\" y2=\"218.0\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"frame\">The bar stops at <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We draw a bar to 30 on a scale of 10.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Point to the scale."
+   }
+  }
+ ]
+}
