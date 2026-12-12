@@ -2388,21 +2388,31 @@
       src.steps.push({ text: `Check: count up in ${a}s to ${fmt(m.n)}.`, say: `Now the whole ${a} × ${b}. Count up in ${a}s with me: ${list.join(', ')}.`, ask: `What is ${a} × ${b - 1}? What comes next?` }); }
     m.why = `Why? ${b} jumps of ${a} make ${fmt(m.n)}, the same as our two parts.`;
   }
+  // L6 Check it rules (Tim): rows come in one at a time and the count line grows with them, the last number bold blue;
+  // with 10 or more rows the first 10 join into one "a × 10" block, then the rest come in one at a time
   function drawArrCheck(p, st) {
-    const a = p.check.a, b = p.check.b, sh = Math.min(46, 290 / b), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
-    const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + b * sh + 110);
+    const a = p.check.a, b = p.check.b, big = b >= 10;
+    const items = big ? [{ k: 10, block: true }].concat(Array.from({ length: b - 10 }, (_, i) => ({ k: 11 + i }))) : Array.from({ length: b }, (_, i) => ({ k: i + 1 }));
+    const units = items.reduce((t, x) => t + (x.block ? 2.4 : 1), 0), sh = Math.min(46, 290 / units), rad = Math.min(sh * 0.4, 230 / (a * 2.3)), gap = rad * 2.3, sw = a * gap + 14;
+    const x0 = 120, fx = x0 + sw + 40, T0 = 56, H = Math.round(T0 + units * sh + 110), DL = 0.45;
     let s = svgOpen(H, 'ps-array ps-arraychk', 'count up') + `<rect x="${x0 - 70}" y="0" width="${fx + 350 - x0}" height="${H}" fill="none"/>`;
-    for (let k = 0; k < b; k++) {
-      const y = T0 + k * sh, cy = y + sh / 2, last = k === b - 1, dl = (k * 0.35).toFixed(2);
+    let y = T0;
+    items.forEach((it, i) => {
+      const hh = it.block ? sh * 2.4 : sh, cy = y + hh / 2, last = i === items.length - 1, dl = (i * DL).toFixed(2), fsz = Math.min(30, sh * 0.62);
       s += `<g style="opacity:0;animation:psChk .35s ease-out ${dl}s forwards">`;
-      s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(sh - 6).toFixed(1)}" rx="${((sh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
-      for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
-      s += `<rect x="${fx}" y="${(y + 3).toFixed(1)}" width="250" height="${(sh - 6).toFixed(1)}" rx="6" fill="#fff" stroke="${last ? C.res : '#9AA5B4'}" stroke-width="${last ? 4 : 2}"/>`;
-      s += T(fx + 125, cy + Math.min(11, sh * 0.25), `${a} × ${k + 1} = ${fmt(a * (k + 1))}`, ` text-anchor="middle" font-size="${Math.min(30, sh * 0.62).toFixed(0)}" font-weight="${last ? 800 : 600}" fill="${last ? C.res : '#222'}"`);
+      s += `<rect x="${x0}" y="${(y + 3).toFixed(1)}" width="${sw.toFixed(1)}" height="${(hh - 6).toFixed(1)}" rx="${(it.block ? 10 : (hh - 6) / 2).toFixed(1)}" fill="#FDECEC" stroke="#B71C1C" stroke-width="2"/>`;
+      if (it.block) { const r2 = Math.min(rad, (hh - 12) / 20 * 0.9); for (let rr = 0; rr < 10; rr++) for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${(y + 6 + (rr + 0.5) * (hh - 12) / 10).toFixed(1)}" r="${r2.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1"/>`; }
+      else for (let c = 0; c < a; c++) s += `<circle cx="${(x0 + 7 + gap / 2 + c * gap).toFixed(1)}" cy="${cy.toFixed(1)}" r="${rad.toFixed(1)}" fill="#E53935" stroke="#8E1B19" stroke-width="1.5"/>`;
+      s += `<rect x="${fx}" y="${(cy - sh / 2 + 3).toFixed(1)}" width="250" height="${(sh - 6).toFixed(1)}" rx="6" fill="#fff" stroke="${last ? C.res : '#9AA5B4'}" stroke-width="${last ? 4 : 2}"/>`;
+      s += T(fx + 125, cy + Math.min(11, sh * 0.25), `${a} × ${it.k} = ${fmt(a * it.k)}`, ` text-anchor="middle" font-size="${fsz.toFixed(0)}" font-weight="${last ? 800 : 600}" fill="${last ? C.res : '#222'}"`);
       s += '</g>';
-    }
-    const list = Array.from({ length: b }, (_, k) => fmt(a * (k + 1))), ly = T0 + b * sh + 52;
-    s += `<g style="opacity:0;animation:psChk .35s ease-out ${(b * 0.35).toFixed(2)}s forwards">` + `<text x="${x0}" y="${ly}" font-size="34" font-weight="700" fill="#222">${list.slice(0, -1).join(', ')}, <tspan font-size="38" font-weight="800" fill="${C.res}">${list[b - 1]}</tspan></text>` + '</g>';
+      y += hh;
+    });
+    // the count line grows with the rows
+    const ly = y + 52, fs = items.length > 9 ? 28 : 34; let x = x0;
+    items.forEach((it, i) => { const last = i === items.length - 1, t = fmt(a * it.k) + (last ? '' : ',');
+      s += `<text x="${x.toFixed(1)}" y="${ly}" font-size="${last ? fs + 4 : fs}" font-weight="${last ? 800 : 700}" fill="${last ? C.res : '#222'}" style="opacity:0;animation:psChk .35s ease-out ${(i * DL + 0.2).toFixed(2)}s forwards">${t}</text>`;
+      x += (t.length + 0.8) * fs * 0.6; });
     return s + '<style>@keyframes psChk{from{opacity:0}to{opacity:1}}</style></svg>';
   }
   function drawArr(p, st) {
