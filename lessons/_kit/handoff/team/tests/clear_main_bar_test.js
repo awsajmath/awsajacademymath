@@ -76,7 +76,7 @@ const point = async p => { for (let k = 0; k < 3 && (await tool(p)) !== 'point';
   /* ---------------- 2. a slide: pen, highlighter, Magic color, Magic answer; Clear; one Undo (A+, then classic) */
   for (const lay of ['aplus', 'classic']) {
     const T = `Clear on a slide (${lay})`;
-    const p = await open(b, LES + '#slide=10', lay);
+    const p = await open(b, LES + '#slide=11', lay);
     const S = '#stage section.on';
     const box = await mid(p, S + ' .sbox');
     ok(!!box, `${T}: an answer box on the slide`);
