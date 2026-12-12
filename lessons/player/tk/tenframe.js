@@ -96,7 +96,7 @@
     if (!/count|how many|write the number/i.test(text) || /more|less|after|before|left|take|part|double|add|subtract|[+−=]|differen|compare|equal|bond|make|gap|empty|missing|how many [a-z ]*(?:red|yellow|blue|green)|(?:red|yellow|blue|green) (?:ones|counters)\?/i.test(text)) return null;
     if (S0.five && n > 5) return null;
     if (ans.length && !has(n)) return null;
-    return { kind: 'count', n };
+    return { kind: 'count', n, cp: colorParts(text, n) };
   }
   const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
   // the picture: boxes for `need` counters (a five frame when the problem loaded one and it fits), every box empty
@@ -229,9 +229,26 @@
   const nums = (S, from, to) => { S.num = S.num || {}; for (let x = from; x <= to; x++) S.num[x - 1] = x; };
   /* Count (round 2, Fable spec 12 Dec): the counters as loaded (in order from the first box). Up to 5: count 1, 2, 3.
      6 to 10: the top row is 5, count on. 11 to 20: a full frame is 10, count on. */
+  // "4 red and 2 yellow": two colored parts in the words that add to the count (design review 12 Dec)
+  const CN = { red: '#e53935', yellow: '#fdd835', blue: '#1e6fd9', green: '#1e8a4c' };
+  function colorParts(text, n) {
+    const m = String(text || '').match(/(?<![\d.])(\d+) (red|yellow|blue|green)(?: [a-z]+)?,? and (\d+) (red|yellow|blue|green)\b/i);
+    if (!m) return null;
+    const a = +m[1], b = +m[3], ca = m[2].toLowerCase(), cb = m[4].toLowerCase();
+    return a >= 1 && b >= 1 && a + b === n && ca !== cb ? { a, b, ca, cb } : null;
+  }
   function countSteps(Q, S0) {
     const n = Q.n, B = TK.EQ.b;
     const keep = S => { S.f = S0.f.slice(); S.col = {}; S.five = S0.five; S.nf = S0.nf; S.sel = null; S.num = {}; S.ring = {}; };
+    if (Q.cp) {
+      // the words' two parts, in their two colors: count the first, count on the second
+      const { a, b, ca, cb } = Q.cp, paint = (S, i, k, c) => { for (let x = 0; x < k; x++) { S.f[i + x] = c === 'yellow' ? 2 : 1; if (c !== 'red' && c !== 'yellow') S.col[i + x] = CN[c]; } };
+      Q.end = [`${a} and ${b} make ${n}.`, `${a} and ${b} make ${B(n)}.`];
+      return [
+        { say: `Count the ${ca}: ${upto(1, a, false)}.`, run: S => { keep(S); paint(S, 0, a, ca); paint(S, a, b, cb); S.two = true; nums(S, 1, a); } },
+        { say: `Count on the ${cb}: ${upto(a + 1, n, false)}.`, run: S => { nums(S, a + 1, n); } },
+        { say: `There are ${SP('a', n)}.`, run: () => {} }];
+    }
     if (n <= 5) {
       Q.end = ['The last number we say tells how many.', `There ${n === 1 ? 'is' : 'are'} ${B(n)}.`];
       return [
@@ -286,6 +303,45 @@
       : w === 'more' ? [`1 more is the next number: ${n}, ${hi}.`, `1 more than ${n} is ${B(hi)}.`]
       : [`1 less is the number before: ${lo}, ${n}.`, `1 less than ${n} is ${B(lo)}.`];
     return st;
+  }
+
+  /* Show me on ONE frame (count, more to make, 1 more; design review 12 Dec): a frame is wide and short, so beside the
+     400 px step card it filled under half the picture area and the window's lower half was blank. Here the step card is
+     narrower (the frame grows with the room's width; same shape, still left of the card) and a floating window drops the
+     blank height under the frame and the tallest step card; leaving Show me gives the height back (Try it has its bar). */
+  function fitOne(ctx) {
+    const s = ctx.s, v = ctx.v, root = ctx.root; if (!v || !v.dm || !root) return;
+    const on = !!(ctx.dplan && ctx.mode === 'show' && s.nf === 1 && !s.bond && !s.tag) && !root.classList.contains('dmstack');
+    const w = on ? `calc(320px * var(--z, 1))` : '';
+    if (v.dm.style.width !== w) v.dm.style.width = w;
+    if (ctx._tfRaf) return;
+    ctx._tfRaf = requestAnimationFrame(() => { ctx._tfRaf = 0; try { trimWin(ctx, on); } catch (e) { /* the window keeps its size */ } });
+  }
+  function trimWin(ctx, on) {
+    const p = ctx.win, v = ctx.v, T = ctx._tfWin;
+    if (!p || !p.isConnected || p.dataset.docked === '1' || p.parentElement !== document.body) { ctx._tfWin = null; return; }
+    if (!on || !(ctx.dplan && ctx.mode === 'show')) {
+      // back to the height the window had (unless it was resized since)
+      if (T && Math.abs(p.offsetHeight - T.h1) <= 3) p.style.height = T.h0 + 'px';
+      ctx._tfWin = null; return;
+    }
+    const key = [ctx.dplan.steps.length, ctx.z || 1, p.offsetWidth].join(':');
+    if (T && T.plan === ctx.dplan && T.key === key) return;
+    if (ctx.allOn || v.dm.hidden) return;
+    const h0 = T && Math.abs(p.offsetHeight - T.h1) <= 3 ? T.h0 : p.offsetHeight;
+    // the picture at the room's full width, and the tallest step card at the card's width
+    const G = geo(ctx.s), aw = v.host.clientWidth, picH = aw * G.H / G.W;
+    const card = document.createElement('div'), cw = Math.max(120, v.dm.clientWidth - 4);
+    card.className = 'dm-card ans'; card.style.cssText = `position:absolute;visibility:hidden;left:0;top:0;width:${cw}px;box-sizing:border-box`;
+    v.dm.appendChild(card);
+    let ch = 0; ctx.dplan.steps.forEach((st, i) => { card.innerHTML = `<span class="dm-n">${i + 1}</span><span class="dm-t">${st.say}</span>`; ch = Math.max(ch, card.offsetHeight); });
+    card.remove();
+    const nav = v.dm.querySelector('.dm-nav'), dmH = 6 + ch + 12 + (nav ? nav.offsetHeight : 66) + 4;
+    const need = Math.ceil(Math.max(picH, dmH)) + 6, cut = v.host.clientHeight - need;
+    // too short for the tallest card (A+): grow, inside the screen
+    const h1 = cut > 20 ? Math.max(240, p.offsetHeight - cut) : cut < -4 ? Math.round(Math.min(p.offsetHeight - cut, (window.innerHeight || 768) - p.getBoundingClientRect().top - 8)) : p.offsetHeight;
+    if (h1 !== p.offsetHeight) p.style.height = h1 + 'px';
+    ctx._tfWin = { plan: ctx.dplan, key, h0, h1 };
   }
 
   const def = {
@@ -414,7 +470,7 @@
       if (s.ring) Object.keys(s.ring).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
         g += `<circle class="tf-ring" cx="${bx + B / 2}" cy="${by + B / 2}" r="${B * 0.45}" fill="none" stroke="${s.ring[k]}" stroke-width="7"/>`; });
       if (s.num) Object.keys(s.num).forEach(k => { const i = +k; if (!s.f[i]) return; const [bx, by] = G.box(i);
-        g += `<text class="tf-num" x="${bx + B / 2}" y="${by + B / 2 + 2}" text-anchor="middle" dominant-baseline="middle" font-size="${s.num[k] > 9 ? 34 : 40}" font-weight="800" fill="#fff" stroke="rgba(0,0,0,.35)" stroke-width="3" paint-order="stroke" style="pointer-events:none">${s.num[k]}</text>`; });
+        g += `<text class="tf-num" x="${bx + B / 2}" y="${by + B / 2 + 2}" text-anchor="middle" dominant-baseline="middle" font-size="${s.num[k] > 9 ? 34 : 40}" font-weight="800" ${s.f[i] === 2 && !s.col[i] ? 'fill="#1d2733" stroke="rgba(255,255,255,.6)"' : 'fill="#fff" stroke="rgba(0,0,0,.35)"'} stroke-width="3" paint-order="stroke" style="pointer-events:none">${s.num[k]}</text>`; });
       if (s.gone) Object.keys(s.gone).forEach(k => { const i = +k; if (s.f[i] || i >= s.f.length) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.36, q = r * 0.62, c = s.gone[k];
         g += `<g class="tf-gone" data-gone="${i}" style="stroke:${c}"><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke-width="4" stroke-dasharray="7 6"/>` +
           `<path d="M${cx - q} ${cy - q}L${cx + q} ${cy + q}M${cx + q} ${cy - q}L${cx - q} ${cy + q}" stroke-width="6" stroke-linecap="round"/></g>`; });
@@ -425,6 +481,7 @@
           bx(mx, top, bd.w, 'y') + bx(mx - 46, bot, bd.a, 'o') + bx(mx + 46, bot, bd.b, 'g') + `</g>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
       if (s.nf > 1) ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
+      fitOne(ctx);
     },
     add(ctx, i) { const s = ctx.s; if (i == null) i = s.f.indexOf(0); if (i < 0) { if (s.nf >= 10) { ctx.toast('Every frame is full'); return false; } this.grow(s, s.f.length + 1); i = s.f.indexOf(0); } s.f[i] = s.paint; delete s.col[i]; },
     takeLast(ctx) { const s = ctx.s; for (let i = s.f.length - 1; i >= 0; i--) if (s.f[i]) { s.f[i] = 0; delete s.col[i]; return; } ctx.toast('There are no counters to take away'); return false; },

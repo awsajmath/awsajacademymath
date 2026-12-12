@@ -45,7 +45,9 @@
     const n = s.cols.length, hasPt = s.cols.includes(0) && s.cols.includes(-1), PT = hasPt ? 36 : 0, r = 23, sp = 2 * r + 6;
     if (s.mode === 'rows') {
       // one row of digit cards per number (compare), or one row whose digits move (× ÷ 10) or light (value of a digit)
-      const R = s.rows || [], nr = Math.max(1, R.length), RH = 146, cw = Math.max(108, f.cw || 0), by = HB + 12;
+      // the rows grow taller (f.rh) when the room is taller than the chart's shape (design review 12 Dec: the chart fills
+      // the picture area); the digit cards are cw - 20 wide and RH - 18 tall, the digits as big as the card allows
+      const R = s.rows || [], nr = Math.max(1, R.length), RH = Math.max(146, f.rh || 0), cw = Math.max(108, f.cw || 0), by = HB + 12;
       const ch = Math.max(0, ...R.map(w => rowTxt(w).length)), LW = nr > 1 ? 64 + ch * 23 : 0;
       const bodyH = nr * RH + 12 + (s.tagRow ? 74 : 0), H = by + bodyH + 6, W = n * cw + PT + 8 + LW;
       const X = p => 4 + s.cols.indexOf(p) * cw + (p < 0 && hasPt ? PT : 0);
@@ -66,7 +68,18 @@
     let best = {}, bk = 0;
     if (rm.w > 40 && rm.h > 40) {
       const tries = [];
-      if (s.mode === 'rows') [108, 120, 140, 160, 180, 210, 240].forEach(cw => tries.push({ cw }));
+      if (s.mode === 'rows') {
+        // the rows chart: the column width and row height that fill the room most (cards at most 1.8 times as tall as wide;
+        // of two about as full, the shorter cards)
+        let bf = 0;
+        [108, 120, 140, 160, 180, 210, 240].forEach(cw => [146, 160, 175, 190, 210, 235, 260, 290, 320].forEach(rh => {
+          if ((rh - 18) / (cw - 20) > 1.8 && rh > 146) return;
+          const G = geo(s, { cw, rh }), k = Math.min(rm.w / G.W, rm.h / G.H), fl = G.W * G.H * k * k;
+          if (fl > bf * 1.01) { bf = fl; best = { cw, rh }; }
+        }));
+        Object.defineProperty(s, '_fit', { value: best, writable: true, configurable: true, enumerable: false });
+        return;
+      }
       else if (s.mode === 'digits') [150, 180, 210, 240, 280, 330].forEach(cw => tries.push({ cw }));
       else [3, 4, 5, 6, 7, 8, 10].forEach(per => [0, 20, 40, 60, 80].forEach(d => tries.push({ per, cw: per * 52 + 14 + d })));
       // a layout with room for the − / + steppers on its headings first (so they stay put as the room changes), then the biggest
@@ -139,14 +152,13 @@
     const t = String(P.text || ''), R = S0.rows, N = R.length, vals = R.map(rowVal), txt = R.map(rowTxt);
     if (N < 2 || N > 4) return null;
     const ord = /\border\b|\b(smallest|least|lowest) to\b|\b(greatest|largest|biggest|highest) to\b|ascending|descending/i.test(t);
-    const desc = /\b(greatest|largest|biggest|highest) to\b|descending/i.test(t);
-    const tgt = !ord && /\b(smaller|smallest|less|least|lowest|fewer|fewest)\b/i.test(t) && !/\b(greater|greatest|larger|largest|bigger|biggest|more|most)\b/i.test(t) ? 'min' : 'max';
+    if (ord) return orderPlan(S0, P);
+    const tgt = /\b(smaller|smallest|less|least|lowest|fewer|fewest)\b/i.test(t) && !/\b(greater|greatest|larger|largest|bigger|biggest|more|most)\b/i.test(t) ? 'min' : 'max';
     if (new Set(vals.map(v => v.toFixed(3))).size < N) return null;            // two the same: nothing to decide
     const ks = [].concat(...R.map(w => Object.keys(w.d).map(Number))), TOP = Math.max(...ks), LOW = Math.min(...ks);
     const dg = (i, p) => R[i].d[p] || 0, best = ds => tgt === 'min' ? Math.min(...ds) : Math.max(...ds);
     const hi = p => [`.pv-col[data-col="${p}"]`];
     const steps = [{ say: `Look at the biggest place first: the ${plural(TOP)}.`, run: S => { S.lit = TOP; S.blue = []; S.out = []; S.win = []; S.rank = null; }, hi: hi(TOP) }];
-    const seen = [];             // [place, the rows still in] for each place decided
     let cand = R.map((_, i) => i), same = [];
     for (let p = TOP; p >= LOW && cand.length > 1; p--) {
       const ds = cand.map(i => dg(i, p)), b = best(ds);
@@ -156,46 +168,89 @@
       const win = cand.filter(i => dg(i, p) === b), lose = cand.filter(i => dg(i, p) !== b), pp = p;
       const say = cand.length === 2 ? `${ds[0]} ${nmN(p, ds[0])} and ${ds[1]} ${nmN(p, ds[1])}. ${b} ${nmN(p, b)} is ${tgt === 'min' ? 'less' : 'more'}.`
         : `${andList(ds.map(String))} ${plural(p)}. ${b} ${nmN(p, b)} is the ${tgt === 'min' ? 'least' : 'most'}.`;
-      seen.push([p, cand.slice()]);
       steps.push({ say, run: S => { S.lit = pp; S.blue = (S.blue || []).concat(win.map(i => i + '_' + pp)); if (N > 2) S.out = (S.out || []).concat(lose); }, hi: hi(p) });
       cand = win;
     }
     if (cand.length !== 1) return null;
     const ans = (P.ans || []).filter(Number.isFinite);
-    if (!ord && ans.length && !ans.some(x => near(x, vals[cand[0]]))) return null;     // the problem's answer is another number
+    if (ans.length && !ans.some(x => near(x, vals[cand[0]]))) return null;     // the problem's answer is another number
     const w = cand[0], E = TK.EQ, B = E.b, why = 'We compare the biggest place first.';
     let fin, eq;
-    if (N === 2 && !ord) {
+    if (N === 2) {
       const o = 1 - w, sym = vals[0] < vals[1] ? '<' : '>', big = vals[w] > vals[o];
       fin = { say: `So ${SP('a', txt[w])} is ${tgt === 'min' ? 'smaller' : 'greater'}. ${txt[0]} ${SP('a', sym === '<' ? '&lt;' : '&gt;')} ${txt[1]}.` +
         E.end(why, `${B(txt[w])} is ${big ? 'greater' : 'less'} than ${txt[o]}.`), run: S => { S.lit = null; S.win = [w]; } };
       eq = done => `${E.g(txt[0])}${E.a(sym, done)}${E.g(txt[1])}`;
-    } else if (!ord) {
-      fin = { say: `So ${SP('a', txt[w])} is the ${tgt === 'min' ? 'smallest' : 'greatest'}.` + E.end(why, `${B(txt[w])} is the ${tgt === 'min' ? 'smallest' : 'greatest'}.`), run: S => { S.lit = null; S.win = [w]; } };
-      eq = done => `${txt.map(x => E.g(x)).join('<span class="eq-w"></span>')}<span class="eq-w">${tgt === 'min' ? 'smallest' : 'greatest'}:</span>${E.a(txt[w], done)}`;
     } else {
-      // order: the greatest first (above), then the rest; a pair the steps did not tell apart gets one more step (3 numbers only)
-      const up = R.map((_, i) => i).sort((a, b) => vals[a] - vals[b]), rest = up.filter(i => i !== w);
-      const told = (i, j) => seen.some(([p, c]) => c.includes(i) && c.includes(j) && dg(i, p) !== dg(j, p));
-      for (let k = 0; k + 1 < rest.length; k++) {
-        const i = rest[k], j = rest[k + 1]; if (told(i, j)) continue;
-        if (rest.length > 2) return null;
-        let q = TOP; while (q >= LOW && dg(i, q) === dg(j, q)) q--;
-        const qq = q, a = dg(i, q), b = dg(j, q);
-        steps.push({ say: `Now ${txt[i]} and ${txt[j]}: ${a} ${nmN(q, a)} and ${b} ${nmN(q, b)}. ${b} ${nmN(q, b)} is more.`,
-          run: S => { S.lit = qq; S.out = []; S.blue = (S.blue || []).concat([j + '_' + qq]); }, hi: hi(q) });
-      }
-      const L = desc ? up.slice().reverse() : up, rel = desc ? ' &gt; ' : ' &lt; ', chain = L.map(i => txt[i]).join(rel);
-      fin = { say: `So ${SP('a', chain)}.` + E.end(why, `${B(txt[up[0]])} is the smallest. ${B(txt[up[up.length - 1]])} is the greatest.`),
-        run: S => { S.lit = null; S.out = []; S.win = []; S.rank = {}; L.forEach((i, k) => { S.rank[i] = k + 1; }); } };
-      eq = done => done ? L.map(i => `<span class="eq-a">${esc(txt[i])}</span>`).join(`<span class="eq-op">${rel.trim()}</span>`)
-        : `${txt.map(x => E.g(x)).join('<span class="eq-w"></span>')}<span class="eq-op">→</span>${E.a('', false)}`;
+      fin = { say: `So ${SP('a', txt[w])} is the ${tgt === 'min' ? 'smallest' : 'greatest'}.` + E.end(why, `${B(txt[w])} is the ${tgt === 'min' ? 'smallest' : 'greatest'}.`), run: S => { S.lit = null; S.win = [w]; } };
+      eq = done => fitEq(`${txt.map(x => E.g(x)).join('<span class="eq-w"></span>')}<span class="eq-w">${tgt === 'min' ? 'smallest' : 'greatest'}:</span>${E.a(txt[w], done)}`, txt.join('').length + 9 + txt[w].length, N + 2);
     }
     steps.push(fin);
     if (steps.length < 3 || steps.length > 5) return null;
     return { eq, steps };
   }
 
+  // the equation row keeps one line beside Show me | Try it and the buttons (design review 12 Dec: 3 numbers pushed the
+  // gear under the switch): a long equation (n chars, k chips) is drawn smaller, down to 60% of its size
+  const fitEq = (h, n, k) => { const est = n * 23 + k * 42; return est <= 540 ? h : `<span class="pv-eqfit" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:${Math.max(0.6, 540 / est).toFixed(2)}em">${h}</span>`; };
+  /* Order 3 or 4 numbers (design review 12 Dec): one decision a step, in the direction the problem asks (smallest first for
+     "smallest to greatest"): "Look at the biggest place first: the ten thousands." "5,550 has no ten thousands. It is the
+     smallest." (its row numbered 1 and dimmed) "50,500 and 55,000: same ten thousands. Look at the thousands: 0 and 5."
+     "0 thousands is less. So 5,550 < 50,500 < 55,000." More than 5 steps: no plan. */
+  function orderPlan(S0, P) {
+    const t = String(P.text || ''), R = S0.rows, N = R.length, vals = R.map(rowVal), txt = R.map(rowTxt);
+    if (N < 2 || N > 4 || new Set(vals.map(v => v.toFixed(3))).size < N) return null;
+    const desc = /\b(greatest|largest|biggest|highest) to\b|descending/i.test(t);
+    const ks = [].concat(...R.map(w => Object.keys(w.d).map(Number))), TOP = Math.max(...ks), LOW = Math.min(...ks);
+    const dg = (i, p) => R[i].d[p] || 0, has = (i, p) => R[i].d[p] != null, hi = p => [`.pv-col[data-col="${p}"]`];
+    const ext = desc ? 'greatest' : 'smallest', cmpW = desc ? 'more' : 'less', byOrd = (a, b) => desc ? b - a : a - b;
+    const dTxt = (p, d) => d ? `${d} ${nmN(p, d)}` : `no ${plural(p)}`;
+    const steps = [{ say: `Look at the biggest place first: the ${plural(TOP)}.`, run: S => { S.lit = TOP; S.blue = []; S.out = []; S.win = []; S.rank = {}; }, hi: hi(TOP) }];
+    let next = 1;
+    // a step that ranks rows: they get their number (blue circle), their deciding digit blue, and dim
+    const rankStep = (say, p, rk, extra) => { const st = { say, rk, p, hi: hi(p), run: S => { S.lit = p; S.rank = Object.assign({}, S.rank || {}); st.rk.forEach(([i, n]) => { S.rank[i] = n; if (has(i, p)) S.blue = (S.blue || []).concat([i + '_' + p]); }); S.out = (S.out || []).concat(st.rk.map(x => x[0])); if (extra) extra(S); } }; steps.push(st); return st; };
+    const queue = [{ rows: R.map((_, i) => i), from: TOP }];
+    let guard = 0;
+    while (queue.length && guard++ < 20) {
+      const g = queue.shift();
+      if (g.rows.length === 1) { const st = steps[steps.length - 1]; if (!st.rk) return null; st.rk.push([g.rows[0], next++]); continue; }
+      let p = g.from; while (p >= LOW && g.rows.every(i => dg(i, p) === dg(g.rows[0], p))) p--;
+      if (p < LOW) return null;
+      const subs = [...new Set(g.rows.map(i => dg(i, p)))].sort(byOrd).map(d => g.rows.filter(i => dg(i, p) === d));
+      const sameP = []; for (let q = g.from; q > p; q--) sameP.push(q);
+      const pp = p;
+      if (g.rows.length === 2) {
+        const [i, j] = g.rows, a = dg(i, p), b = dg(j, p), first = subs[0][0], d0 = dg(first, p);
+        let say = `${d0} ${nmN(p, d0)} is ${cmpW}.`;
+        if (sameP.length) steps.push({ say: `${txt[i]} and ${txt[j]}: same ${andList(sameP.map(plural))}. Look at the ${plural(p)}: ${a} and ${b}.`, hi: hi(p), run: S => { S.lit = pp; } });
+        else say = `${txt[i]} and ${txt[j]}: ${a} and ${b} ${plural(p)}. ` + say;
+        rankStep(say, p, [[first, next++], [subs[1][0], next++]]);
+        continue;
+      }
+      if (sameP.length) steps.push({ say: `Same ${andList(sameP.map(plural))}. Look at the next place: the ${plural(p)}.`, hi: hi(p), run: S => { S.lit = pp; } });
+      const rest = [].concat(...subs.slice(1)), d0 = dg(subs[0][0], p);
+      if (subs[0].length === 1) {
+        const x = subs[0][0];
+        rankStep(`${txt[x]} has ${d0 ? `${dTxt(p, d0)}: the ${desc ? 'most' : 'fewest'}` : dTxt(p, d0)}. It is the ${ext}.`, p, [[x, next++]]);
+        queue.unshift({ rows: rest, from: p });
+      } else {
+        // a tie at the end the problem starts from: those rows come first, the rest after them
+        steps.push({ say: `${andList(subs[0].map(i => txt[i]))} have ${dTxt(p, d0)}: the ${desc ? 'most' : 'fewest'}.`, hi: hi(p), rk: [], run: S => { S.lit = pp; S.blue = (S.blue || []).concat(subs[0].filter(i => has(i, pp)).map(i => i + '_' + pp)); } });
+        queue.unshift({ rows: subs[0], from: p }, { rows: rest, from: p });
+      }
+    }
+    if (queue.length || next !== N + 1) return null;
+    const up = R.map((_, i) => i).sort((a, b) => vals[a] - vals[b]), L = desc ? up.slice().reverse() : up, rel = desc ? ' &gt; ' : ' &lt; ', chain = L.map(i => txt[i]).join(rel);
+    const E = TK.EQ, B = E.b, last = steps[steps.length - 1];
+    if (!last.rk || steps.length < 2 || steps.length > 5) return null;
+    last.say += ` So ${SP('a', chain)}.` + E.end('We compare the biggest place first.', `${B(txt[up[0]])} is the smallest. ${B(txt[up[up.length - 1]])} is the greatest.`);
+    const run0 = last.run;
+    last.run = S => { run0(S); S.lit = null; S.out = []; S.win = []; S.rank = {}; L.forEach((i, k) => { S.rank[i] = k + 1; }); };
+    const n = txt.join('').length;
+    const eq = done => fitEq(done ? L.map(i => `<span class="eq-a">${esc(txt[i])}</span>`).join(`<span class="eq-op">${rel.trim()}</span>`)
+      : `${txt.map(x => E.g(x)).join('<span class="eq-w"></span>')}<span class="eq-op">→</span>${E.a('', false)}`, n + 4, N + 1);
+    return { eq, steps: steps.map(st => ({ say: st.say, run: st.run, hi: st.hi })) };
+  }
   /* Read or write 1 number (spec 1, the default plan for one number): one place a step, biggest first ("1 ten. Write 1
      in the tens place."), empty places on the left skipped, a 0 inside the number its own step ("No hundreds. Write 0. It
      holds the place."); 5 or more places: one step per period ("2 millions.", "83 thousands.", "12 ones."). */
@@ -206,8 +261,11 @@
     const val = milli({ cols, n: S0.n }) / 1000, ans = (P.ans || []).filter(Number.isFinite), t = String(P.text || '');
     if (ans.length) { if (!ans.some(x => near(x, val))) return null; }
     else {
-      // no answer to check: the number is in the words, or the words ask for it, and they have no sum in them
+      // no answer to check (or one that is not a number, "the rod"): only when the words ask to write, read or count a
+      // number (design review 12 Dec: "Circle the ten: the rod or the cube?" ended "The number is 10."), the number is in
+      // the words or asked for, and they have no sum in them
       const W = wordNums(t);
+      if (!/\b(write|read|say)\b|\bcount\b|\bhow many\b|\b(what|which) (is )?(the |this )?number\b|\bthe number is\b|\bas a (decimal|number)\b|\bin (digits|numerals|words)\b/i.test(t)) return null;
       if (/\d\s*[+\-−–×÷=]|[+\-−–×÷=]\s*[\d(]/.test(t)) return null;
       if (W.length && !W.some(x => near(x.n, val)) && !/\b(write|what|which) (the |this )?number\b|as a (decimal|number)|\bhow many\b/i.test(t)) return null;
     }
@@ -396,18 +454,18 @@
   // s.blue ('row_place') turns digits blue, s.out dims rows, s.win rings rows, s.rank numbers them, s.tag shows a value
   const BLUE = '#1857b8', BLUE_SOFT = '#e3edfb';
   function rowCells(s, G, p) {
-    let o = ''; const R = s.rows || [], cx = G.X(p) + G.cw / 2, w = Math.min(G.cw - 20, 100), h = 128;
+    let o = ''; const R = s.rows || [], cx = G.X(p) + G.cw / 2, h = G.RH - 18, w = Math.min(G.cw - 20, Math.max(100, h * 0.78)), fs = Math.round(Math.min(h * 0.69, w));
     R.forEach((row, r) => {
       const y0 = G.by + 8 + r * G.RH, y = y0 + 6, d = row.d[p], bl = (s.blue || []).includes(r + '_' + p), out = (s.out || []).includes(r);
       if (d != null) {
         o += `<g class="pv-rc" data-rc="${r}_${p}"${out ? ' opacity=".3"' : ''}><rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="14" class="pv-card"${bl ? ` style="fill:${BLUE_SOFT};stroke:${BLUE};stroke-width:5"` : ''}/>` +
-          `<text x="${cx}" y="${y + h / 2 + 4}" font-size="88" font-weight="${bl ? 900 : 700}" text-anchor="middle" dominant-baseline="middle" class="t-ink"${bl ? ` style="fill:${BLUE}"` : ''}>${d}</text></g>`;
+          `<text x="${cx}" y="${y + h / 2 + 4}" font-size="${fs}" font-weight="${bl ? 900 : 700}" text-anchor="middle" dominant-baseline="middle" class="t-ink"${bl ? ` style="fill:${BLUE}"` : ''}>${d}</text></g>`;
       } else if ((row.gap || []).includes(p)) {
         o += `<g class="pv-rc gap"><rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="14" class="pv-card" style="stroke-dasharray:10 8;opacity:.8"/></g>`;
       } else if (s.lit === p && R.length > 1) {
         // a place this number does not have counts as 0 (shown faint while its column is lit)
         o += `<g class="pv-rc ph"${out ? ' opacity=".3"' : ''}><rect x="${cx - w / 2}" y="${y}" width="${w}" height="${h}" rx="14" class="pv-card" style="stroke-dasharray:10 8;opacity:.6"/>` +
-          `<text x="${cx}" y="${y + h / 2 + 4}" font-size="80" font-weight="700" text-anchor="middle" dominant-baseline="middle" style="fill:#98a2ad">0</text></g>`;
+          `<text x="${cx}" y="${y + h / 2 + 4}" font-size="${Math.round(fs * 0.9)}" font-weight="700" text-anchor="middle" dominant-baseline="middle" style="fill:#98a2ad">0</text></g>`;
       }
     });
     return o;
@@ -415,8 +473,8 @@
   function rowsExtra(s, G) {
     let o = ''; const R = s.rows || [];
     R.forEach((row, r) => {
-      const y0 = G.by + 8 + r * G.RH, cy = y0 + 70, out = (s.out || []).includes(r), win = (s.win || []).includes(r), rk = s.rank && s.rank[r];
-      if (G.hasPt && Object.keys(row.d).some(p => +p < 0)) o += `<circle cx="${G.X(-1) - G.PT / 2}" cy="${y0 + 118}" r="9" class="pv-pt"${out ? ' opacity=".3"' : ''}/>`;
+      const y0 = G.by + 8 + r * G.RH, cy = y0 + (G.RH - 6) / 2, out = (s.out || []).includes(r), win = (s.win || []).includes(r), rk = s.rank && s.rank[r];
+      if (G.hasPt && Object.keys(row.d).some(p => +p < 0)) o += `<circle cx="${G.X(-1) - G.PT / 2}" cy="${y0 + G.RH - 28}" r="9" class="pv-pt"${out ? ' opacity=".3"' : ''}/>`;
       if (win) o += `<rect x="1" y="${y0 + 1}" width="${G.W - 2}" height="${G.RH - 8}" rx="18" fill="none" stroke="${BLUE}" stroke-width="6"/>`;
       if (R.length > 1) {
         const x = G.lx + 14;
@@ -514,6 +572,9 @@
     // no plan, no Steps: the old steps read the loaded number, which is not the answer of a rounding problem (spec 1)
     hasAnswer: ctx => !ctx.loaded || !!ctx.dplan,
     steps(ctx) {
+      // a loaded problem with no Show me plan: no steps of our own (they read the loaded number, which may not be the answer)
+      if (ctx.loaded && !ctx.dplan) return [];
+      if (ctx.s.mode === 'rows') return [];
       const s = ctx.s, ps = s.cols.filter(p => cnt(s, p) || p >= 0), dec = Math.max(0, -Math.min(...s.cols));
       const f = m => { const I = Math.floor(m / 1000), F = Math.round(m % 1000); return fmt(I) + (dec && F ? '.' + String(F).padStart(3, '0').slice(0, dec).replace(/0+$/, '') : ''); };
       let tot = 0;

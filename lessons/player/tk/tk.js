@@ -496,11 +496,14 @@
   function paintBar(ctx) {
     const { s, v } = ctx, all = !!s.all, ans = hasAnswer(ctx), st = ctx.stp, n = st ? st.list.length : 0;
     const can = canLoad(ctx), playing = !!(st && st.play), dmo = !!ctx.dplan;
+    // a tool with Show me plans, a problem loaded, and no plan for it: its general steps and its own readout may not fit
+    // this problem (design review, 12 Dec: "240 ÷ 60 = 4", "Squares 54" on a parallelogram), so no Show steps / Show answer
+    const nod = !!(ctx.def.demo && ctx.loaded && !ctx.dplan);
     v.bar.innerHTML = '<div class="wy-bl">' +
       (BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load', hid: dmo,
         title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' })) +
-      `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
-      (BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans || dmo, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
+      `<button type="button" class="wy-eye" data-t="eye"${ans && !nod ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
+      (BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans || dmo || nod, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
       BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: dmo || !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' })) +
       // Clear: the tool's own clear and the drawing; a tool with no clear of its own has one button, Clear = Start again
       (clearCtl(ctx) ? BB('clear', 'eraser', 'Clear', { title: 'Clear: ' + (clearCtl(ctx).label || 'clear').replace(/^Clear:?\s*/i, '').toLowerCase() + ', and the drawing', ws: 'Clear' }) +

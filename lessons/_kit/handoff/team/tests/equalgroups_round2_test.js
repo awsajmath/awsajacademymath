@@ -11,7 +11,7 @@ const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
 //   eq: words the equation has, plates: counters on each plate at the end, total: counters at the end, out: plates outlined }
 const CASES = [
   { t: '3 groups of 2 =', ans: [6], cfg: { groups: 3, each: 2, total: 6 }, n: 4, last: ['3 groups of 2 is 6.', '3 × 2 = 6.'], eq: ['×'], total: 6, hideT: true },
-  { t: '8 × 2 =', ans: [16], ex: { a: 8, op: '*', b: 2, r: null }, cfg: { groups: 8, each: 2, total: 16 }, n: 4, last: ['8 groups of 2 is 16.', '8 × 2 = 16.', '2 added 8 times'], total: 16, hideT: true },
+  { t: '8 × 2 =', ans: [16], ex: { a: 8, op: '*', b: 2, r: null }, cfg: { groups: 8, each: 2, total: 16 }, n: 4, last: ['8 groups of 2 is 16.', '8 × 2 = 16.', 'Count in 2s 8 times: 2, 4, 6, 8, 10, 12, 14, 16.'], noLast: ['added'], total: 16, hideT: true },
   { t: '10 × 6 =', ans: [60], ex: { a: 10, op: '*', b: 6, r: null }, cfg: { groups: 6, each: 10, total: '?', answer: 60 }, n: 4, last: ['6 groups of 10 is 60.', '10 × 6 = 60.'], total: 60 },
   { t: '3 rows of 4 dots: 3 × 4 =', ans: [12], ex: { a: 3, op: '*', b: 4, r: null }, cfg: { groups: 3, each: 4, total: '?', answer: 12 }, n: 4, last: ['3 groups of 4 is 12.'], total: 12 },
   { t: '4 groups of 4 =', ans: [16], g: 'K', cfg: { groups: 4, each: 4, total: 16 }, n: 4, last: ['4 groups of 4 is 16.', '4 + 4 + 4 + 4 = 16.'], noLast: ['×'], eq: ['groups of'], total: 16 },
@@ -62,13 +62,16 @@ const CASES = [
         const ctx0 = { s: S0, shown: k => !!S0.rev[k] };
         const out = { big: S0.big ? [S0.G, S0.E, S0.bigT] : null, hidT: !(S0.rev || {}).t, read: d.read(ctx0).map(x => x.val) };
         const plan = d.demo({ start: JSON.stringify(S0) }, P);
-        if (!plan) return out;
+        // a loaded problem with no plan: no general steps of the tool's own, no Show answer
+        if (!plan) return Object.assign(out, { own: S0.big ? 0 : d.steps({ s: S0, loaded: cfg, dplan: null, shown: k => !!S0.rev[k] }).length, hasAns: d.hasAnswer({ s: S0, loaded: cfg, dplan: null }) });
         const S = JSON.parse(JSON.stringify(S0)), says = [], aAt = [];
-        plan.steps.forEach(st => { st.run(S); says.push(st.say); aAt.push(!!S.dmA); });
+        // pile: the "Left over" column is drawn at that step; np: counters in it
+        const pile = [], np = [];
+        plan.steps.forEach(st => { st.run(S); says.push(st.say); aAt.push(!!S.dmA); pile.push(!d.lay(S).noPile); np.push(d.pileOf(S).length); });
         const tx = h => h.replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
         const cnt = Array.from({ length: S.G }, (_, k) => S.items.filter(it => it.g === k).length);
         return Object.assign(out, { n: plan.steps.length, says: says.map(tx), raw: says, aAt, eq0: tx(plan.eq(false)), eq1: tx(plan.eq(true)), eqRaw0: plan.eq(false),
-          cnt, total: S.items.length, out: S.dmOut || 0, tags: says[says.length - 1] });
+          cnt, total: S.items.length, out: S.dmOut || 0, tags: says[says.length - 1], pile, np });
       } finally { L.grade = g0; }
     }, C);
     const id = C.t;
@@ -76,7 +79,7 @@ const CASES = [
       ok(r.big && r.big.join() === C.big.join(), `${id}: Load keeps the numbers ${C.big} (got ${r.big})`);
       ok(!r.read.includes('40') && !r.read.includes('120'), `${id}: no cut numbers in the readings (${r.read})`);
     }
-    if (!C.n) { ok(!r.n, `${id}: no plan (got ${r.n} steps: ${(r.says || []).join(' | ')})`); continue; }
+    if (!C.n) { ok(!r.n, `${id}: no plan (got ${r.n} steps: ${(r.says || []).join(' | ')})`); ok(!r.own, `${id}: no general steps of the tool's own (${r.own})`); ok(r.hasAns === false, `${id}: no Show answer with no plan`); continue; }
     ok(r.n === C.n, `${id}: ${r.n} steps (want ${C.n}): ${(r.says || []).join(' | ')}`); if (!r.n) continue;
     const last = r.says[r.n - 1];
     (C.last || []).forEach(w => ok(last.includes(w), `${id}: the last step says "${w}" ("${last}")`));
@@ -94,6 +97,8 @@ const CASES = [
     if (C.total != null) ok(r.total === C.total, `${id}: ${C.total} counters at the end (${r.total})`);
     if (C.out) ok(r.out === C.out, `${id}: ${C.out} plates outlined blue (${r.out})`);
     if (C.hideT) ok(r.hidT, `${id}: Load hides the total (the answer)`);
+    // the "Left over" column only at a step with counters to share in it, or the remainder (design review 12 Dec)
+    r.pile.forEach((on, i) => ok(on === (r.np[i] > 0), `${id}: step ${i + 1} ${on ? 'draws' : 'leaves out'} the Left over column with ${r.np[i]} counters in it`));
   }
   console.log(`${pass} passed, ${fail} failed`); await b.close(); process.exit(fail ? 1 : 0);
 })();

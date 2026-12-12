@@ -11,7 +11,8 @@ const CASES = [
   ['40 ÷ 2 = ', 20, { mode: 'share', total: 40, groups: 2, each: '?' }, 'There are 2 twenties in 40.'],
   ['500 ÷ 4 = ', 125, { mode: 'share', total: 500, groups: 4, each: '?' }, 'There are 4 groups of 125 in 500.'],
   ['48 ÷ 12 = ', 4, { mode: 'group', total: 48, each: 12, groups: '?' }, 'There are 4 twelves in 48.'],
-  ['3 × 5 = ', 15, { mode: 'equal', groups: 3, each: 5, total: '?' }, '3 fives make 15.'],
+  // round 2 (REDESIGN_SPEC_12DEC section 3, equal groups): "3 twelves are 36"
+  ['3 × 5 = ', 15, { mode: 'equal', groups: 3, each: 5, total: '?' }, '3 fives are 15.'],
 ];
 (async () => {
   const b = await chromium.launch(), p = await b.newPage(); let pass = 0, fail = 0;

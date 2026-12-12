@@ -97,7 +97,9 @@
     const np = pileOf(s).length;
     // Share and group (tool audit redesign 4, Tim 11 Dec): the counters to share stand in a column at the right ("Left over"
     // once sharing stops), the plates fill the rest; a finished picture with nothing left over has no column
-    const side = s.mode !== 'show' || np > 0;
+    // Show me (design review 12 Dec): the column only while it has counters to share or a remainder to show; with none
+    // the plates take its room
+    const side = (s.mode !== 'show' && !(s.dmNoPile && np === 0)) || np > 0;
     // Show me's groups-of plans and a big set-up have no counters to share: no "Left over" strip
     const noPile = !side && (s.dmNoPile || s.big);
     const pr = side ? clamp(Math.ceil(Math.sqrt(np / 1.6)), 4, 8) : PER_ROW, prow = Math.max(1, Math.ceil(np / pr));
@@ -249,7 +251,8 @@
       const Q = Math.floor(N0 / D), R = N0 - Q * D, A = R ? `${Q} r ${R}` : String(Q);
       if (!Q || Q > 40 || (!share && Q > 20)) return null;
       const ans = P.ans || [];
-      const reset = X => { X.items.forEach(it => { it.g = -1; }); if (!share) X.G = 0; X.rev = {}; X.dmA = false; X.dmHide = true; X.dmOut = 0; };
+      // dmNoPile: with nothing left over, the "Left over" column goes once every counter is shared (design review 12 Dec)
+      const reset = X => { X.items.forEach(it => { it.g = -1; }); if (!share) X.G = 0; X.rev = {}; X.dmA = false; X.dmHide = true; X.dmOut = 0; X.dmNoPile = !R; };
       const one = X => share ? def.shareRound(X) : def.makeGroup(X, null);
       const all = X => { let n = 0; while (!done(X) && n++ < 999) one(X); };
       // fraction of an amount (round 2): the share with fraction words; the problem's fraction must be these plates
@@ -313,8 +316,9 @@
       const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, B = E.b, yg = young();
       const words = !(mu && mu.x) && yg;          // Pre-K to grade 1: "3 groups of 2 = ▢" (unless the problem writes ×)
       const a = mu ? mu.a : G, b = mu ? mu.b : Ec;
-      const why = G <= 6 ? `${Array(G).fill(Ec).join(' + ')} = ${A}.` : `${G} groups of ${Ec} is ${Ec} added ${G} times: ${A}.`;
       const tot = []; for (let k = 1; k <= G; k++) tot.push(k * Ec);
+      // more than 6 plates: the skip count, not a long sum (design review 12 Dec)
+      const why = G <= 6 ? `${Array(G).fill(Ec).join(' + ')} = ${A}.` : `Count in ${Ec}s ${G} times: ${tot.join(', ')}.`;
       const count = `Count in ${Ec}s: ${tot.slice(0, -1).concat([SP('a', A)]).join(', ')}.`;
       const start = X => { X.dmNoPile = true; X.dmHide = true; X.dmRun = false; X.dmA = false; X.rev = {}; };
       const counting = X => { X.dmRun = true; X.dmA = true; };
@@ -334,10 +338,15 @@
       const eqW = `${E.g(G)}<span class="eq-w">group${G === 1 ? '' : 's'} of</span>${E.g(Ec)}`;
       return { eq: dn => `${words ? eqW : `${E.g(a)}${E.op('*')}${E.g(b)}`}<span class="eq-op">=</span>${E.a(A, dn)}`, steps };
     },
+    // a loaded problem with no Show me plan: no Show answer / Show steps of our own (as the place value chart)
+    hasAnswer: ctx => !ctx.loaded || !!ctx.dplan,
     // Show steps: one group (or one sharing round) at a time, lit, with the running total; grouped when there are many;
     // the last step gives the answer
     steps(ctx) {
       if (ctx.s.big) return [];
+      // a loaded problem with no Show me plan: no steps of our own (design review 12 Dec: "Group 3: 2. 4 + 2 = 6" on a
+      // "Circle the pictures with equal groups" problem), as the ten frame
+      if (ctx.loaded && !ctx.dplan) return [];
       const s = ctx.s, out = [], w = s.item ? ' ' + s.item : '', isIn = ks => ctx2 => ctx2.s.items.filter(it => ks.includes(it.g)).map(it => `[data-i="${it.id}"]`).concat(ks.map(k => `[data-g="${k}"]`));
       const left = s.hasR ? +s.ans.r || 0 : 0;
       if (s.mode === 'show') {

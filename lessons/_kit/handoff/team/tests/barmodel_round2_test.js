@@ -19,10 +19,13 @@ const CASES = [
     ['Amir is 345. Mo is 215.', 'Amir is longer. Why? 345 is more than 215. Class echo Amir is longer than Mo.']],
   ['two-step story, fewer + altogether (no NaN)', 'Huda scores 1,353 points. Ali scores 230 points fewer than Huda. How many points do they score altogether?', [],
     { mode: 'compare', bars: [{ label: 'Huda', value: 1353 }, { label: 'Ali', value: 1123 }], diff: '?' },
-    ['Huda has 1,353.', 'Ali has 230 fewer: 1,353 − 230 = 1,123.', 'In all: 1,353 + 1,123 = 2,476. Why? The two bars together: Huda 1,353 and Ali 1,123. Class echo Huda and Ali have 2,476 in all.']],
+    ['Huda has 1,353.', 'Ali has 230 fewer: 1,353 − 230 = 1,123.', 'In all: 1,353 + 1,123 = 2,476. Why? The two bars together: Huda 1,353 and Ali 1,123. Class echo Huda and Ali have 2,476 in all.'], null,
+    // the top line is the story in three chips (design review 12 Dec), not "1,353 + ( 1,353 − 230 ) ="
+    ['Huda 1,353 · Ali 230 fewer · In all', 'Huda 1,353 · Ali 230 fewer · In all 2,476']],
   ['two-step story, more + in all (spec)', 'Ben has 24 stickers. Sam has 13 more stickers than Ben. How many stickers do they have in all?', [61],
     { mode: 'compare', bars: [{ label: 'Ben', value: 24 }, { label: 'Sam', value: '?' }], diff: '?' },
-    ['Ben has 24.', 'Sam has 13 more: 24 + 13 = 37.', 'In all: 24 + 37 = 61. Why? The two bars together: Ben 24 and Sam 37. Class echo Ben and Sam have 61 in all.']],
+    ['Ben has 24.', 'Sam has 13 more: 24 + 13 = 37.', 'In all: 24 + 37 = 61. Why? The two bars together: Ben 24 and Sam 37. Class echo Ben and Sam have 61 in all.'], null,
+    ['Ben 24 · Sam 13 more · In all', 'Ben 24 · Sam 13 more · In all 61']],
   ['compare, nothing to work out: no plan, no NaN', 'Compare the bars.', [], { mode: 'compare', bars: [{ label: 'A', value: '?' }, { label: 'B', value: '?' }], diff: '?' }, null],
   ['equal groups 3 × 12 (spec)', '3 × 12 =', [36], { mode: 'equal', groups: 3, each: 12, total: '?' },
     ['3 equal parts. Each part is 12.', 'Count in 12s: 12, 24, 36.', '3 × 12 = 36. Why? 12 + 12 + 12 = 36. Class echo 3 twelves are 36.']],
@@ -35,7 +38,7 @@ const CASES = [
   ['equal groups, share "1/3 of an amount is 20" (whole worked out)', '1/3 of an amount is 20. Find the whole. The whole is', [], { mode: 'share', total: 60, groups: 3, each: 20 },
     ['3 equal parts. Each part is 20.', 'Count in 20s: 20, 40, 60.', '3 × 20 = 60. Why? 20 + 20 + 20 = 60. Class echo 3 twenties are 60.']],
   ['group, no stored answer', 'How many groups of 3 can be made from 30? 30 ÷ 3 =', [], { mode: 'group', total: 30, each: 3, groups: 10 },
-    ['The whole is 30. Each part is 3.', 'Count parts of 3 until we reach 30: 3, 6, ... 30.', '10 parts. 30 ÷ 3 = 10. Why? 10 × 3 = 30. Class echo There are 10 threes in 30.']],
+    ['The whole is 30. Each part is 3.', 'Count parts of 3 until we reach 30: 3, 6, ... 30.', '10 parts. 30 ÷ 3 = 10. Why? 10 × 3 = 30. Class echo There are 10 threes in 30.'], null, null, { grow: 10 }],
   ['group 27 ÷ 9 (spec)', '27 ÷ 9 =', [3], { mode: 'group', total: 27, each: 9, groups: '?' },
     ['The whole is 27. Each part is 9.', 'Count parts of 9 until we reach 27: 9, 18, 27.', '3 parts. 27 ÷ 9 = 3. Why? 3 × 9 = 27. Class echo There are 3 nines in 27.']],
   ['part-whole, whole worked out (spec)', 'The parts are 8, 6, 4 and 3. Find the whole.', [], { mode: 'partwhole', whole: 21, parts: [8, 6, 4, 3] },
@@ -61,7 +64,7 @@ const CASES = [
   const ok = (c, m) => { if (c) pass++; else { fail++; console.log('FAIL ' + m); } };
   await p.goto(`http://127.0.0.1:${PORT}/lessons/g3-6-times-table-and-division-facts/index.html`);
   await p.waitForFunction(() => window.AwsajTK && window.AwsajTK.defs && window.AwsajTK.defs.barmodel, null, { timeout: 25000 });
-  for (const [name, text, ans, cfg, want, ex] of CASES) {
+  for (const [name, text, ans, cfg, want, ex, eqWant, more] of CASES) {
     const r = await p.evaluate(([text, ans, cfg, ex]) => {
       const d = window.AwsajTK.defs.barmodel, P = { text, ans, ex: ex || null };
       // the player's load: the answer hidden (when the problem has one and does not give it), then fromProb
@@ -76,7 +79,12 @@ const CASES = [
       const says = plan.steps.map(s => { const x = document.createElement('div'); x.innerHTML = s.say.replace(/<br\s*\/?>/gi, ' ').replace(/<span class="dm-(whyl|echo)"/g, ' $&'); return x.textContent.replace(/\s+/g, ' ').replace(/\?(?=\S)/, '? ').trim(); });
       // each step's run applies from the loaded state without error (the picture of every step)
       let runErr = ''; const S = JSON.parse(JSON.stringify(S0)); plan.steps.forEach((s, i) => { try { if (s.run) s.run(S); } catch (e) { runErr = `step ${i + 1}: ${e}`; } });
-      return { says, eq0: eqOf(false), eq1: eqOf(true), runErr, oldSteps, dmA: S.dmA };
+      // the group count (design review 12 Dec): the parts are not all drawn before they are counted; they appear one by one
+      let grow = null; const st2 = plan.steps[1];
+      if (st2 && st2.anim) { const box = document.createElement('div'); box.innerHTML = '<svg>' + Array.from({ length: 10 }, (_, k) => `<g data-p="e${k}"><rect/></g>`).join('') + '</svg>';
+        const h = st2.anim({ v: { box } }), hid = () => [...box.querySelectorAll('g')].filter(g => g.style.visibility === 'hidden').length;
+        grow = { at0: hid(), h }; window.__bmGrow = { box, hid, h }; }
+      return { says, eq0: eqOf(false), eq1: eqOf(true), runErr, oldSteps, dmA: S.dmA, grow: grow && grow.at0 };
     }, [text, ans, cfg, ex]);
     ok(!(r.oldSteps || []).some(s => /NaN/.test(s)), `${name}: Show steps never say NaN (${(r.oldSteps || []).join(' | ')})`);
     if (want === null) { ok(r.none, `${name}: no plan (got ${r.says && r.says.join(' | ')})`); continue; }
@@ -90,6 +98,16 @@ const CASES = [
     ok(!says.slice(0, -1).some(s => /Class echo|Why\?/.test(s)), `${name}: Why and echo only on the last step`);
     ok(!r.runErr, `${name}: every step runs on the picture (${r.runErr})`);
     ok(!!r.dmA, `${name}: the last step shows the answer blue on the picture`);
+    // (chips: their text joined without the spaces the layout gives them)
+    const sq = x => x.replace(/\s+/g, '');
+    if (eqWant) { ok(sq(r.eq0) === sq(eqWant[0]), `${name}: the top line before the end is "${eqWant[0]}" (got "${r.eq0}")`); ok(sq(r.eq1) === sq(eqWant[1]), `${name}: the top line at the end is "${eqWant[1]}" (got "${r.eq1}")`); }
+    if (more && more.grow) {
+      ok(r.grow === more.grow, `${name}: the count step starts with no part drawn (${r.grow} of ${more.grow} hidden)`);
+      await p.waitForTimeout(800); const mid = await p.evaluate(() => window.__bmGrow.hid());
+      ok(mid > 0 && mid < more.grow, `${name}: the parts appear one by one (${mid} still hidden after 0.8 s)`);
+      await p.waitForTimeout(2600); const end = await p.evaluate(() => window.__bmGrow.hid());
+      ok(end === 0, `${name}: every part is drawn when the count ends (${end} hidden)`);
+    }
     // the answer box is empty until the end
     ok(!/\d\s*$/.test(r.eq0.replace(/\)$/, '')) || r.eq0 === '', `${name}: the equation's answer box is empty before the end (${r.eq0})`);
   }

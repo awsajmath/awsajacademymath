@@ -9,7 +9,10 @@ const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
 // [name, text, answers, sum (P.ex) or null, set-up, want: null (no plan) or { n steps, total counters after, answer, has: [words], eq, extra }]
 const CASES = [
-  ['count 6', '4 red and 2 yellow. Count the counters.', [], null, { count: 6 }, { n: 3, total: 6, ans: 6, has: ['The top row is full. That is 5.', 'Count on: 6.', 'There are 6.', '5 and 1 make 6.'], eq: 'How many?', nums: 1 }],
+  // two colored parts in the words (design review 12 Dec): the parts in their colors, counted on
+  ['count 6 (4 red and 2 yellow)', '4 red and 2 yellow. Count the counters.', [], null, { count: 6 }, { n: 3, total: 6, ans: 6, has: ['Count the red: 1, 2, 3, 4.', 'Count on the yellow: 5, 6.', 'There are 6.', 'Why? 4 and 2 make 6.', 'Class echo 4 and 2 make 6.'], eq: 'How many?', nums: 6, red: 4, yellow: 2 }],
+  ['count 6 (no colors in the words)', 'Count the counters.', [], null, { count: 6 }, { n: 3, total: 6, ans: 6, has: ['The top row is full. That is 5.', 'Count on: 6.', 'There are 6.', '5 and 1 make 6.'], nums: 1 }],
+  ['count: colors that do not add up', '4 red and 3 yellow. Count the counters.', [], null, { count: 6 }, { n: 3, total: 6, ans: 6, has: ['Count on: 6.'] }],
   ['count 5 (five frame)', 'How many counters? Circle the number. 456', [], null, { count: 5, five: true }, { n: 3, total: 5, ans: 5, has: ['Count: 1, 2, 3, 4, 5.', 'There are 5.'], nums: 5 }],
   ['count 8', 'Count the dots. How many?', [], null, { count: 8 }, { n: 3, total: 8, ans: 8, has: ['Count on: 6, 7, 8.', 'There are 8.', '5 and 3 make 8.'], nums: 3 }],
   ['count 13', 'Count the counters.', [], null, { count: 10, count2: 3 }, { n: 3, total: 13, ans: 13, has: ['A full frame is 10.', 'Count on: 11, 12, 13.', '10 and 3 make 13.'], nums: 3 }],
@@ -52,7 +55,7 @@ const CASES = [
       plan.steps.forEach((st, i) => { st.run(S); ansIn.push(/class="dm-a"/.test(st.say) ? i : -1); });
       const last = plan.steps[plan.steps.length - 1].say;
       return { n: plan.steps.length, total: S.f.filter(Boolean).length, five: !!S.five, full0: S.f.slice(0, 10).every(Boolean),
-        gone: Object.keys(S.gone || {}).length, ring: Object.keys(S.ring || {}).length, nums: Object.keys(S.num || {}).length,
+        red: S.f.filter(x => x === 1).length, yellow: S.f.filter(x => x === 2).length, gone: Object.keys(S.gone || {}).length, ring: Object.keys(S.ring || {}).length, nums: Object.keys(S.num || {}).length,
         words: plan.steps.map(s => T(s.say)), last: T(last), lastBlue: (last.match(/class="dm-a">([^<]*)</g) || []).map(x => x.replace(/.*>/, '').replace('<', '')),
         why: /dm-why-t/.test(last) && /dm-echo-t/.test(last), eq0: plan.eq ? T(plan.eq(false)) : '', eqDone: plan.eq ? T(plan.eq(true)) : '',
         firstBlue: ansIn.find(i => i >= 0) };
@@ -69,6 +72,7 @@ const CASES = [
     if (want.eq && want.eq !== '?') ok(r.eq0.includes(want.eq), `${name}: equation "${r.eq0}" has "${want.eq}"`);
     (want.has || []).forEach(h => ok(r.words.some(w => w.includes(h)), `${name}: a step says "${h}" (${JSON.stringify(r.words)})`));
     if (want.nums != null) ok(r.nums === want.nums, `${name}: ${r.nums} counters numbered (want ${want.nums})`);
+    if (want.red != null) ok(r.red === want.red && r.yellow === want.yellow, `${name}: ${r.red} red and ${r.yellow} yellow (want ${want.red} and ${want.yellow})`);
     if (want.gone != null) ok(r.gone === want.gone, `${name}: ${r.gone} crossed out (want ${want.gone})`);
     if (want.ring != null) ok(r.ring === want.ring, `${name}: ${r.ring} blue ring (want ${want.ring})`);
     if (want.five) ok(r.five, `${name}: a five frame`);

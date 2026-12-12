@@ -49,6 +49,8 @@
     return out;
   }
   const item = (s, k) => solve(s).find(x => x.k === k);
+  // a bar's label is a name ("Huda", "Bar A"), not its number ("13"): only a name is written on the left (design review 12 Dec)
+  const isName = l => { l = String(l == null ? '' : l).trim(); return !!l && !/^[\d.,\s]+$/.test(l); };
   const txt = (s, v) => typeof v === 'number' ? fmtU(v, s.unit) : String(v == null ? '' : v);
   const len = v => { const n = num(v); if (fin(n)) return n; const m = String(v || '').match(/(\d+(?:\.\d+)?)\s*kg(?:\s+(\d+)\s*g)?|(\d+(?:\.\d+)?)\s*g\b/); return m ? (m[1] ? +m[1] * 1000 + (+m[2] || 0) : +m[3]) : NaN; };
 
@@ -67,14 +69,15 @@
       extra.ly = y2 + bh + 30; H = y2 + bh + (s.m.labels ? 58 : 4);
     } else if (s.mode === 'compare') {
       // Show me's two-step story keeps room on the right for the total's brace (s.cmpRoom, s.m.tot)
-      const bs = it.filter(x => x.k[0] === 'b'), L = bs.map(b => len(b.v)), known = L.filter(fin), mx = Math.max(1, ...known), AW = W - LW - (s.cmpRoom || s.m.tot != null ? 250 : 40);
+      // the names column only when a bar has a name (a bar named by its number shows the number once, in the bar)
+      const bs = it.filter(x => x.k[0] === 'b'), lw = bs.some(b => isName(b.label)) ? LW : X, L = bs.map(b => len(b.v)), known = L.filter(fin), mx = Math.max(1, ...known), AW = W - lw - (s.cmpRoom || s.m.tot != null ? 250 : 40);
       const st = bh + Math.round(bh * 0.28);
-      bs.forEach((b, j) => { const l = fin(L[j]) && L[j] > 0 ? L[j] : mx * 0.6; R[b.k] = [LW, T + j * st, Math.max(70, l / mx * AW), bh]; });
-      extra.mx = mx; extra.AW = AW;
+      bs.forEach((b, j) => { const l = fin(L[j]) && L[j] > 0 ? L[j] : mx * 0.6; R[b.k] = [lw, T + j * st, Math.max(70, l / mx * AW), bh]; });
+      extra.mx = mx; extra.AW = AW; extra.lw = lw;
       const d = it.find(x => x.k === 'd');
       if (d && R.b0 && R.b1) {
         const a = R.b0, b = R.b1, short = a[2] < b[2] ? a : b, long = a[2] < b[2] ? b : a;
-        if (long[2] - short[2] > 4) R.d = [LW + short[2], short[1], long[2] - short[2], bh];
+        if (long[2] - short[2] > 4) R.d = [lw + short[2], short[1], long[2] - short[2], bh];
         extra.long = long;
       }
       H = T + bs.length * st - Math.round(bh * 0.28) + 4;
@@ -120,6 +123,15 @@
     els.forEach(r => { r.style.fill = '#ffffff'; });
     const ts = els.map((r, i) => setTimeout(() => { r.style.fill = keep[i]; }, 250 + i * gap));
     return { stop: () => { ts.forEach(clearTimeout); els.forEach((r, i) => { r.style.fill = keep[i]; }); } };
+  };
+  // the group plan's count (design review 12 Dec): only the parts counted so far are drawn; they appear one by one
+  const growAnim = ctx => {
+    const els = [...ctx.v.box.querySelectorAll('[data-p]')].filter(g => /^e\d+$/.test(g.getAttribute('data-p')));
+    if (!els.length) return null;
+    const gap = Math.min(420, 2400 / els.length);
+    els.forEach(g => { g.style.visibility = 'hidden'; });
+    const ts = els.map((g, i) => setTimeout(() => { g.style.visibility = ''; }, 250 + i * gap));
+    return { stop: () => { ts.forEach(clearTimeout); els.forEach(g => { g.style.visibility = ''; }); } };
   };
   function demo(ctx, P) {
     if (!ctx.start) return null;
@@ -313,7 +325,9 @@
         { say: `${Lo} has ${SP('y', dn)} ${word}: ${T(k)} ${op} ${T(dn)} = ${SP('g', X)}.`, hi: [hi(oo), '[data-p="d"] > rect'], run: S => { room(S); S.dmOff = {}; S.noGap = false; S.rev[oo] = true; S.rev.d = true; col(S, c2); } },
         { say: `In all: ${T(k)} + ${T(X)} = ${SP('a', TOT)}.${TK.EQ.end(`The two bars together: ${Lk} ${T(k)} and ${Lo} ${T(X)}.`, `${B_(esc(Lk))} and ${B_(esc(Lo))} have ${B_(U_(TOT))} in all.`)}`, hi: [hi(ko), hi(oo)], run: S => { room(S); S.rev[oo] = true; S.rev.d = true; col(S, c2); S.m.tot = TOT; S.rev.t = true; S.dmA = 't'; } },
       ];
-      return { eq: done => `${TK.EQ.g(T(k))}${TK.EQ.op('+')}<span class="eq-op">(</span>${TK.EQ.g(T(k))}${TK.EQ.op(more ? '+' : '-')}${TK.EQ.g(T(dn))}<span class="eq-op">)</span><span class="eq-op">=</span>${TK.EQ.a(T(TOT), done)}`, steps };
+      // the story in three chips, not "1,353 + (1,353 − 230) =" (design review 12 Dec: too hard to read for the grade)
+      const dot = '<span class="eq-op">·</span>';
+      return { eq: done => `${TK.EQ.g(`${Lk} ${T(k)}`)}${dot}${TK.EQ.g(`${Lo} ${T(dn)} ${word}`)}${dot}<span class="eq-w">In all</span>${TK.EQ.a(T(TOT), done)}`, steps };
     }
     const steps = [s1,
       { say: `${Lo} has ${SP('y', dn)} ${word}.`, hi: '[data-p="d"] > rect', run: S => { room(S); S.dmOff = {}; S.noGap = false; S.hid = Object.assign({}, S.hid, { [oo]: true }); S.rev[oo] = false; S.rev.d = true; col(S, { [ko]: DM.o, d: DM.y }); } },
@@ -363,7 +377,7 @@
     if (!ansOk(gn)) return null;
     const steps = [
       { say: `The whole is ${SP('y', t.v, 1)}. Each part is ${SP('o', e.v, 1)}.`, hi: [hi('t'), hi('e0')], run: S => col(S, { t: DM.y, e0: DM.o }) },
-      { say: `Count parts of ${T(e.v)} until we reach ${T(t.v)}: ${countLine(gn, en, T)}.`, hi: '[data-p^="e"] > rect', run: S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }, anim: fillAnim },
+      { say: `Count parts of ${T(e.v)} until we reach ${T(t.v)}: ${countLine(gn, en, T)}.`, hi: '[data-p^="e"] > rect', run: S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }, anim: growAnim },
       { say: `${SP('a', N(gn))} parts. ${T(t.v)} ÷ ${T(e.v)} = ${SP('a', N(gn))}.${end(`${N(gn)} × ${T(e.v)} = ${T(tn)}.`, echoIn)}`, hi: null, run: ansRun('g', S => { S.gsh = true; col(S, Object.assign({ t: DM.y }, all)); }) },
     ];
     return { eq: EQS([T(t.v), T(e.v)], '/', N(gn)), steps };
@@ -557,10 +571,10 @@
         const bs = L.it.filter(x => x.k[0] === 'b');
         // Show me: a bar not in the story yet (s.dmOff) is not drawn, nor the gap (s.noGap)
         const off = s.dmOff || {}, anyOff = bs.some(b => off[b.k]);
-        bs.forEach((b, j) => { if (off[b.k]) return; const r = L.R[b.k]; g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz * kz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
+        bs.forEach((b, j) => { if (off[b.k]) return; const r = L.R[b.k]; if (isName(b.label)) g += W1.textSVG(LW / 2, r[1] + r[3] / 2, b.label, W1.fitSize(b.label, LW - 24, 32 * tz * kz), 'bm-lab'); g += cell(b.k, r, 'c' + (j % 4), b.v); if (!b.q) grips += grip(b.k, r); });
         if (s.m.tot != null && L.R.b0 && L.R.b1) {
           // the two bars together: a brace on the right and the total ("?" until its step, then blue)
-          const x0 = L.extra.AW + LW + 26, y0 = L.R.b0[1], y1 = L.R.b1[1] + L.R.b1[3], ym = (y0 + y1) / 2, sh = !!s.rev.t, tt = sh ? txt(s, s.m.tot) : '?', cx = x0 + 128;
+          const x0 = L.extra.AW + L.extra.lw + 26, y0 = L.R.b0[1], y1 = L.R.b1[1] + L.R.b1[3], ym = (y0 + y1) / 2, sh = !!s.rev.t, tt = sh ? txt(s, s.m.tot) : '?', cx = x0 + 128;
           g += `<path class="bm-br" d="M${x0} ${y0} q16 0 16 16 V${ym - 16} q0 16 16 16 q-16 0 -16 16 V${y1 - 16} q0 16 -16 16"/>`;
           g += `<g data-p="t">` + (sh ? W1.textSVG(cx, ym, tt, W1.fitSize(tt, 180, 40 * tz * kz), s.dmA === 't' ? 'atxt' : 'bm-lab') : `<rect class="qbox" x="${cx - 44}" y="${ym - 28}" width="88" height="56" rx="10"/>` + W1.textSVG(cx, ym, '?', 36 * tz, 'qtxt')) + '</g>';
         }
