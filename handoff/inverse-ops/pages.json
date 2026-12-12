@@ -1,0 +1,5319 @@
+{
+"pages": [
+{
+"url": "lessons/g2-add-1s-across-a-10/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 5,
+"diff": 0
+},
+{
+"url": "lessons/g2-add-and-subtract-100s/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-add-and-subtract-10s/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g2-add-and-subtract-1s/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 4,
+"diff": 0
+},
+{
+"url": "lessons/g2-add-two-numbers-across-a-100/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 4,
+"diff": 0
+},
+{
+"url": "lessons/g2-add-two-numbers-no-exchange/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-apply-number-bonds-within-10/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/g2-collect-and-represent-data/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-draw-pictograms/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 2
+},
+{
+"url": "lessons/g2-equivalent-capacities-and-volumes-litres-and-millilitres/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 2
+},
+{
+"url": "lessons/g2-equivalent-masses-kilograms-and-grams/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 2
+},
+{
+"url": "lessons/g2-flexible-partitioning-of-numbers-to-1000/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 8,
+"diff": 0
+},
+{
+"url": "lessons/g2-inverse-operations/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g2-make-connections/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g2-make-decisions/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-partition-numbers-to-100/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 8,
+"diff": 0
+},
+{
+"url": "lessons/g2-read-time-on-a-digital-clock/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-solve-longer-by-problems-using-bar-models/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 4,
+"diff": 4
+},
+{
+"url": "lessons/g2-solve-one-step-word-problems-using-bar-models/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 10,
+"diff": 3
+},
+{
+"url": "lessons/g2-solve-shorter-by-problems-using-bar-models/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 4
+},
+{
+"url": "lessons/g2-solve-two-step-word-problems-identifying-both-operations/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-subtract-10s-across-a-100/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g2-subtract-1s-across-a-10/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-subtract-lengths/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g2-subtract-two-numbers-across-a-100/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g2-subtract-two-numbers-no-exchange/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g2-tell-the-time-to-the-minute/index.html",
+"grade": "G2",
+"source": "slides",
+"eq": 4,
+"diff": 0
+},
+{
+"url": "lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g3-checking-strategies/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g3-comparison-sum-and-difference/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 0,
+"diff": 3
+},
+{
+"url": "lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-2/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g3-efficient-subtraction/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 4,
+"diff": 3
+},
+{
+"url": "lessons/g3-find-the-rule-in-an-input-output-table/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g3-flexible-partitioning-of-numbers-to-10000/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/g3-interpret-charts/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g3-make-a-whole-with-tenths/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g3-round-to-the-nearest-100/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 0,
+"diff": 2
+},
+{
+"url": "lessons/g3-subtract-from-whole-amounts/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/g3-subtract-two-4-digit-numbers-no-exchange/index.html",
+"grade": "G3",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g4-add-to-a-mixed-number/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g4-efficient-strategies-for-adding-and-subtracting-decimals/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g4-find-missing-numbers/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 26,
+"diff": 0
+},
+{
+"url": "lessons/g4-find-the-difference/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 0,
+"diff": 8
+},
+{
+"url": "lessons/g4-inverse-operations-addition-and-subtraction/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g4-line-plots-with-fractions/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g4-multi-step-addition-and-subtraction-problems/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 0,
+"diff": 7
+},
+{
+"url": "lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 0,
+"diff": 2
+},
+{
+"url": "lessons/g4-numbers-to-10000/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g4-partition-numbers-to-1000000/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g4-read-and-interpret-tables/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g4-two-way-tables/index.html",
+"grade": "G4",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g5-dual-bar-charts/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g5-negative-numbers/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g5-numbers-to-1000000/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g5-numbers-to-10000000/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g5-pie-charts-with-percentages/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/g5-place-value-integers-and-decimals/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/g5-reason-from-known-facts/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/g5-solve-1-step-equations/index.html",
+"grade": "G5",
+"source": "slides",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-10s-across-a-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-10s-across-a-100/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-10s-across-a-100/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-1s-across-a-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-2-digit-and-3-digit-numbers/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-2-digit-and-3-digit-numbers/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-and-subtract-100s/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-and-subtract-100s/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-and-subtract-capacity-and-volume/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-and-subtract-mass/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-and-subtract-mass/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-fractions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-fractions/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-lengths/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-money-us-dollars-cents/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-money-us-dollars-cents/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-10/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-100/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-100/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-two-numbers-no-exchange/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-up-to-four-two-digit-numbers/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-add-up-to-four-two-digit-numbers/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-apply-number-bonds-within-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-apply-number-bonds-within-10/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-apply-number-bonds-within-10/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-calculate-perimeter/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-collect-and-represent-data/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-and-order-non-unit-fractions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-and-order-non-unit-fractions/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-and-order-unit-fractions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-and-order-unit-fractions/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-angles/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-angles/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-capacity-and-volume/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-lengths/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-mass/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-compare-units-inches-feet-yards-and-centimetres/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-complements-to-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-complements-to-100/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-convert-pounds-and-pence-us-dollars-cents/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-convert-pounds-and-pence-us-dollars-cents/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-count-in-50s/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-count-in-50s/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-count-in-50s/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-count-in-50s/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-count-in-fractions-on-a-number-line/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-days-and-hours/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-days-and-hours/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-days-and-hours/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-by-3/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-by-3/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-by-4/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-by-4/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-by-8/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-divide-by-8/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-doubling-and-halving/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-doubling-and-halving/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-draw-bar-charts/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-draw-bar-charts/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-draw-pictograms/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-draw-polygons/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-draw-polygons/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-capacities-and-volumes-litres-and-millilitres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-fractions-as-bar-models/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-fractions-as-bar-models/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-fractions-on-a-number-line/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-fractions-on-a-number-line/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-fractions-on-a-number-line/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-fractions-on-a-number-line/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-lengths-centimetres-and-millimetres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-lengths-metres-and-centimetres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-equivalent-masses-kilograms-and-grams/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-estimate-answers/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-estimate-on-a-number-line-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-find-1-10-or-100-more-or-less/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-find-change-us-dollars-cents/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-find-change-us-dollars-cents/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-flexible-partitioning-of-numbers-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-fractions-and-scales/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-fractions-and-scales/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-fractions-on-a-number-line/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-fractions-on-a-number-line/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-horizontal-and-vertical/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-horizontal-and-vertical/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-hours-and-minutes-use-durations/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-hours-and-minutes-use-start-and-end-times/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-how-many-ways/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-hundreds/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-hundreds/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-hundreds/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-interpret-bar-charts/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-interpret-bar-charts/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-interpret-bar-charts/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-interpret-pictograms/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-interpret-pictograms/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-inverse-operations/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-inverse-operations/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-inverse-operations/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-link-multiplication-and-division/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-link-multiplication-and-division/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-make-3d-shapes/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-make-3d-shapes/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-make-3d-shapes/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-make-connections/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-make-connections/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-make-decisions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-and-draw-accurately/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-and-draw-accurately/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-and-estimate-in-inches-and-feet/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-capacity-and-volume-in-litres-and-millilitres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-capacity-and-volume-in-litres-and-millilitres/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-capacity-and-volume-in-millilitres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-centimetres-and-millimetres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-centimetres-and-millimetres/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-metres-and-centimetres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-metres-and-centimetres/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-metres-and-centimetres/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-metres-and-centimetres/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-in-millimetres/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-mass-in-grams/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-mass-in-kilograms-and-grams/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-measure-perimeter/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-metres-centimetres-and-millimetres/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-minutes-and-seconds/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-minutes-and-seconds/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-minutes-and-seconds/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-10/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-10/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-2/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-2/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-5-and-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-5-and-10/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiples-of-5-and-10/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiplication-equal-groups/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiply-by-3/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiply-by-3/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiply-by-8/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-multiply-by-8/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-non-unit-fractions-of-a-set-of-objects/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-non-unit-fractions-of-a-set-of-objects/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-number-line-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-odd-and-even-numbers/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-order-numbers-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-order-numbers-to-1000/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-order-numbers-to-1000/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-parallel-and-perpendicular/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-parallel-and-perpendicular/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-a-rectangle-into-rows-and-columns-of-squares/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-a-rectangle-into-rows-and-columns-of-squares/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-a-rectangle-into-rows-and-columns-of-squares/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-100/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-100/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-100/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-1000/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-numbers-to-1000/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-the-whole/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-partition-the-whole/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-pounds-and-pence-us-dollars-cents/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-pounds-and-pence-us-dollars-cents/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-read-time-on-a-digital-clock/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-read-time-on-a-digital-clock/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-reasoning-about-multiplication/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-reasoning-about-multiplication/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-reasoning-with-fractions-of-an-amount/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-reasoning-with-fractions-of-an-amount/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-recognise-and-describe-2d-shapes/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-recognise-and-describe-2d-shapes/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-recognise-and-describe-3d-shapes/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-recognise-and-describe-3d-shapes/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-recognise-and-describe-3d-shapes/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-record-the-measurement-data-in-a-table/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-represent-numbers-to-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-represent-numbers-to-100/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-represent-numbers-to-1000/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-represent-numbers-to-1000/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-right-angles/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-roman-numerals-to-12/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-scaling/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-scaling/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-sharing-and-grouping/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-sharing-and-grouping/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-show-measurement-data-on-a-line-plot/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-show-measurement-data-on-a-line-plot/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-show-measurement-data-on-a-line-plot/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-longer-by-problems-using-bar-models/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-longer-by-problems-using-bar-models/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-longer-by-problems-using-bar-models/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-longer-by-problems-using-bar-models/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-one-step-word-problems-using-bar-models/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-one-step-word-problems-using-bar-models/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-problems-with-time/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-shorter-by-problems-using-bar-models/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-two-step-word-problems-identifying-both-operations/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-solve-two-step-word-problems-identifying-both-operations/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-spot-the-pattern/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-spot-the-pattern/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-10s-across-a-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-10s-across-a-100/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-1s-across-a-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-1s-across-a-10/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-fractions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-fractions/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-fractions/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-lengths/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-lengths/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-money-us-dollars-cents/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-money-us-dollars-cents/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-two-numbers-across-a-10/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-two-numbers-across-a-10/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-two-numbers-across-a-10/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-two-numbers-across-a-100/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-two-numbers-across-a-100/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-subtract-two-numbers-no-exchange/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-tell-the-time-to-5-minutes/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-2-4-and-8-times-tables/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-2-4-and-8-times-tables/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-3-times-table/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-3-times-table/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-3-times-table/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-3-times-table/warmup-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-4-times-table/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-8-times-table/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-the-8-times-table/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-turns-and-angles/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-turns-and-angles/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-two-way-tables/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-two-way-tables/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-denominators-of-unit-fractions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-denominators-of-unit-fractions/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-numerators-of-non-unit-fractions/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-numerators-of-non-unit-fractions/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-numerators-of-non-unit-fractions/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-whole/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-understand-the-whole/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-unit-fractions-of-a-set-of-objects/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-unit-fractions-of-a-set-of-objects/warmup-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-units-of-time/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-units-of-time/homework-support.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-use-am-and-pm/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-use-scales/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-what-is-perimeter/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g2-years-months-and-days/homework-core.json",
+"grade": "G2",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-6-times-table-and-division-facts/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-9-times-table-and-division-facts/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-add-and-subtract-1s-10s-100s-and-1000s/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-add-fractions-and-mixed-numbers/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-add-up-to-two-4-digit-numbers-no-exchange/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-add-up-to-two-4-digit-numbers-no-exchange/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-add-up-to-two-4-digit-numbers-no-exchange/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-area-as-multiplication/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-build-a-line-plot-from-inch-measurements/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-build-a-line-plot-from-inch-measurements/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-calculate-the-perimeter-of-rectilinear-shapes/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-compare-amounts-of-money/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-compare-amounts-of-money/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-compare-and-order-angles/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-compare-and-order-mixed-numbers/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-compare-areas/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-compare-areas/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-comparison-sum-and-difference/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-complete-a-symmetric-figure/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-convert-between-analogue-and-digital-times/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-convert-improper-fractions-to-mixed-numbers/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-convert-to-the-24-hour-clock/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-convert-to-the-24-hour-clock/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-count-squares/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-count-squares/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-describe-translation-on-a-grid/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-describe-translation-on-a-grid/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-describe-translation-on-a-grid/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-2-digit-number-by-10/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-2-digit-number-by-10/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-2-digit-number-by-a-1-digit-number-1/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-2-digit-number-by-a-1-digit-number-2/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-2-digit-number-by-a-1-digit-number-2/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-number-by-1-and-itself/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-divide-a-number-by-1-and-itself/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-draw-2-d-shapes-on-a-grid/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-draw-line-graphs/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-efficient-multiplication/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-equivalent-fraction-families/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-equivalent-lengths-kilometres-and-metres/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-estimate-answers/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-estimate-on-a-number-line-to-10000/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-find-missing-lengths-in-rectilinear-shapes/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-find-the-rule-in-an-input-output-table/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-flexible-partitioning-of-numbers-to-10000/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-flexibly-partition-decimals/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-hundredths-as-decimals/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-hundredths-as-fractions/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-hundredths-on-a-place-value-chart/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-identify-angles/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-identify-angles/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-informal-written-methods-for-multiplication/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-interpret-line-graphs/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-lines-of-symmetry/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-measure-in-kilometres-and-metres/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-measure-in-kilometres-and-metres/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-measure-to-the-half-and-quarter-inch/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-measure-to-the-half-and-quarter-inch/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-multiples-of-3/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-multiply-a-3-digit-number-by-a-1-digit-number/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-multiply-by-10/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-number-line-to-10000/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-order-decimals/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-order-numbers-to-10000/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-partition-a-mixed-number/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-partition-decimals/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-of-a-rectangle/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-of-a-rectangle/homework-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-of-polygons/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-of-rectilinear-shapes/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-of-regular-polygons/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-on-a-grid/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-on-a-grid/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-perimeter-on-a-grid/warmup-support.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-polygons/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-represent-numbers-to-1000/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-represent-numbers-to-10000/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-subtract-from-mixed-numbers/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-subtract-two-4-digit-numbers-more-than-one-exchange/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-subtract-two-4-digit-numbers-no-exchange/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-subtract-two-fractions/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-tenths-as-decimals/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-tenths-as-decimals/warmup-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-tenths-as-fractions/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-tenths-on-a-place-value-chart/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-translate-on-a-grid/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-two-step-word-problems-with-the-four-operations/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-understand-improper-fractions/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g3-write-money-using-decimals/homework-core.json",
+"grade": "G3",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-add-and-subtract-decimals-across-1/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-add-decimals-with-different-numbers-of-decimal-places/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-calculate-angles-on-a-straight-line/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-classify-angles/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-common-factors/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-common-factors/warmup-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-and-order-numbers-to-100000/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-and-order-numbers-to-100000/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-and-order-numbers-to-1000000/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-and-order-numbers-to-1000000/warmup-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-calculations/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-fractions-less-than-1/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-compare-volume/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-complements-to-1/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-convert-improper-fractions-to-mixed-numbers/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-count-through-zero-in-multiples/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-count-through-zero-in-multiples/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-cubic-centimetres/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-cubic-centimetres/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-cubic-centimetres/warmup-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-customary-capacity-cups-pints-quarts-and-gallons/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-decimal-sequences/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-decimal-sequences/warmup-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-decimals-up-to-2-decimal-places/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-draw-line-graphs/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-efficient-division/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-efficient-division/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-efficient-strategies-for-adding-and-subtracting-decimals/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-equivalent-fractions-and-decimals-tenths/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-equivalent-fractions-and-decimals-tenths/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-equivalent-fractions-decimals-and-percentages/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-estimate-angles/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-extend-growing-shape-patterns/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-fractions-equivalent-to-a-unit-fraction/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-fractions-equivalent-to-a-unit-fraction/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-missing-numbers/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-the-difference/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 2,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-the-difference/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-the-difference/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-find-the-difference/warmup-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-inverse-operations-addition-and-subtraction/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-inverse-operations-addition-and-subtraction/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-line-plots-with-fractions/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-line-plots-with-fractions/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-measure-angles-up-to-180/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-measurement-word-problems-distance-time-mass-money-and-capacity/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-measurement-word-problems-distance-time-mass-money-and-capacity/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multi-step-addition-and-subtraction-problems/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multi-step-addition-and-subtraction-problems/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multi-step-addition-and-subtraction-problems/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multi-step-addition-and-subtraction-problems/warmup-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multi-step-word-problems-divide-and-interpret-the-remainder/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multi-step-word-problems-divide-and-interpret-the-remainder/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiples-of-10-100-and-1000/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-2-digit-number-by-a-2-digit-number/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-3-digit-number-by-a-2-digit-number/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-4-digit-number-by-a-2-digit-number/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-mixed-number-by-an-integer/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-non-unit-fraction-by-an-integer/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-unit-fraction-by-an-integer/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-a-unit-fraction-by-an-integer/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-and-divide-decimals-missing-values/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-multiply-by-10-100-and-1000/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-number-line-to-1000000/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-number-line-to-1000000/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-numbers-to-1000000/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-numbers-to-1000000/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-perimeter-of-polygons/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-prime-numbers/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-recognise-equivalent-fractions/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-recognise-equivalent-fractions/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-regular-and-irregular-polygons/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-round-to-1-decimal-place/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-round-to-the-nearest-10-100-or-1000/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-square-numbers/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-subtract-decimals-with-the-same-number-of-decimal-places/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-subtract-two-mixed-numbers/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-subtract-two-mixed-numbers/homework-support.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-thousandths-on-a-place-value-chart/warmup-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-translation/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-two-way-tables/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g4-use-known-facts-to-add-and-subtract-decimals-within-1/homework-core.json",
+"grade": "G4",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-1-step-function-machines/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-1-step-function-machines/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-1-step-function-machines/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-any-two-fractions/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-any-two-fractions/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-any-two-fractions/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-any-two-fractions/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-decimals/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-decimals/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-decimals/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-decimals/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-integers/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-and-subtract-integers/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-mixed-numbers/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-mixed-numbers/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-mixed-numbers/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-mixed-numbers/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-or-multiply/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-or-multiply/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-or-multiply/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-add-or-multiply/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-circles/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-common-factors/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-common-factors/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-common-factors/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-common-multiples/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-common-multiples/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-common-multiples/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-convert-customary-units-of-length-inches-feet-yards-miles/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-convert-customary-units-of-length-inches-feet-yards-miles/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-convert-customary-units-of-length-inches-feet-yards-miles/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-decimal-and-fraction-equivalents/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-decimal-and-fraction-equivalents/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-decimal-and-fraction-equivalents/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-decimal-and-fraction-equivalents/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-a-fraction-by-an-integer/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-a-fraction-by-an-integer/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-a-fraction-by-an-integer/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-a-fraction-by-an-integer/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-any-fraction-by-an-integer/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-any-fraction-by-an-integer/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-any-fraction-by-an-integer/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-by-10-100-and-1000/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-by-10-100-and-1000/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-by-10-100-and-1000/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-divide-decimals-by-integers/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-draw-pie-charts/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-draw-pie-charts/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-draw-pie-charts/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-dual-bar-charts/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-dual-bar-charts/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-dual-bar-charts/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-dual-bar-charts/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-equivalent-fractions-decimals-and-percentages/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-equivalent-fractions-decimals-and-percentages/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-equivalent-fractions-decimals-and-percentages/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-factors/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-factors/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fraction-line-plots/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fraction-line-plots/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fraction-line-plots/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-as-division/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-as-division/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-as-division/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-as-division/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-to-percentages/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-to-percentages/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-fractions-to-percentages/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-imperial-measures/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-imperial-measures/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-imperial-measures/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-imperial-measures/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-introduction-to-the-ratio-symbol/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-introduction-to-the-ratio-symbol/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-introduction-to-the-ratio-symbol/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-measure-and-classify-angles/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-measure-and-classify-angles/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-measure-and-classify-angles/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-measure-and-classify-angles/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-miles-and-kilometres/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-miles-and-kilometres/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-miles-and-kilometres/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-mixed-questions-with-fractions/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-mixed-questions-with-fractions/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-mixed-questions-with-fractions/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-mixed-questions-with-fractions/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-in-context/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-in-context/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-in-context/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-and-divide-decimals-in-context/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-by-10-100-and-1000/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-by-10-100-and-1000/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-by-10-100-and-1000/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-by-10-100-and-1000/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-negative-numbers/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 2
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-negative-numbers/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-negative-numbers/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-number-line-to-10000000/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-1000000/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-1000000/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-1000000/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-1000000/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-10000000/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-10000000/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-10000000/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-numbers-to-10000000/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-order-fractions-decimals-and-percentages/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-order-fractions-decimals-and-percentages/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-order-fractions-decimals-and-percentages/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentage-of-an-amount-multi-step/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentage-of-an-amount-multi-step/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentage-of-an-amount-multi-step/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentage-of-an-amount-one-step/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentage-of-an-amount-one-step/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentage-of-an-amount-one-step/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentages-missing-values/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentages-missing-values/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-percentages-missing-values/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-pie-charts-with-percentages/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-pie-charts-with-percentages/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-pie-charts-with-percentages/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-place-value-integers-and-decimals/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-place-value-integers-and-decimals/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-place-value-integers-and-decimals/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-place-value-within-1/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-place-value-within-1/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-place-value-within-1/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-powers-of-10/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-powers-of-10/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-powers-of-10/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-powers-of-10/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-proportion-problems/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-proportion-problems/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-proportion-problems/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-ratio-and-fractions/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-ratio-and-fractions/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-ratio-and-fractions/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-ratio-problems/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-ratio-problems/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-ratio-problems/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-interpret-pie-charts/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-interpret-pie-charts/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-interpret-pie-charts/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-plot-points-in-four-quadrants/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-plot-points-in-four-quadrants/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-plot-points-in-four-quadrants/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-write-numbers-to-10000000/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-write-numbers-to-10000000/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-read-and-write-numbers-to-10000000/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reason-from-known-facts/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reason-from-known-facts/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reason-from-known-facts/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reason-from-known-facts/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-recipes/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-recipes/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-recipes/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reflections/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reflections/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reflections/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-reflections/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-scale-drawing/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-scale-drawing/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-scale-drawing/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-shapes-same-area/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-shapes-same-area/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-shapes-same-area/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-shapes-same-area/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-short-division/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 3,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-short-division/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-short-division/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-similar-shapes/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-similar-shapes/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-similar-shapes/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-coordinates/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-coordinates/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-coordinates/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-division/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-division/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-division/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-division/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-multiplication/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-multiplication/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-solve-problems-with-multiplication/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-square-and-cube-numbers/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-square-and-cube-numbers/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-square-and-cube-numbers/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-subtract-mixed-numbers/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-subtract-mixed-numbers/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-subtract-mixed-numbers/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-first-quadrant/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-first-quadrant/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-first-quadrant/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-first-quadrant/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-mean/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-mean/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-mean/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-the-mean/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-translations/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-translations/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-translations/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-understand-percentages/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-understand-percentages/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-understand-percentages/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-use-ratio-language/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-use-ratio-language/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-use-ratio-language/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-use-scale-factors/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-use-scale-factors/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-use-scale-factors/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-vertically-opposite-angles/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-counting-cubes/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-counting-cubes/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-counting-cubes/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-counting-cubes/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-of-a-cuboid/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-of-a-cuboid/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-volume-of-a-cuboid/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/homework-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 2,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/homework-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/warmup-core.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?src=lessons/papers/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/warmup-support.json",
+"grade": "G5",
+"source": "papers",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/g2-addition-and-subtraction/priority-pre-key.pdf",
+"grade": "G2",
+"source": "assessments",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/g2-addition-and-subtraction/priority-post-key.pdf",
+"grade": "G2",
+"source": "assessments",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/g2-addition-and-subtraction/essential-pre-key.pdf",
+"grade": "G2",
+"source": "assessments",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/g2-addition-and-subtraction/essential-post-key.pdf",
+"grade": "G2",
+"source": "assessments",
+"eq": 0,
+"diff": 1
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/g4-addition-and-subtraction/standard-pre-key.pdf",
+"grade": "G4",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/g4-addition-and-subtraction/standard-post-key.pdf",
+"grade": "G4",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/quiz-cpv-g2-place-value/priority-w03.json",
+"grade": "G2",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/quiz-cpv-g5-place-value/essential-w02.json",
+"grade": "G5",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/quiz-cpv-rung-g5/rung-w02.json",
+"grade": "G5",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/rung-addition-subtraction-g4/rung-pre-key.pdf",
+"grade": "G4",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/rung-addition-subtraction-g4/rung-post-key.pdf",
+"grade": "G4",
+"source": "assessments",
+"eq": 1,
+"diff": 0
+},
+{
+"url": "lessons/paper/?pdf=lessons/tests/rung-fractions-decimals-percentages-g2/rung-pre-key.pdf",
+"grade": "G2",
+"source": "assessments",
+"eq": 0,
+"diff": 1
+}
+],
+"kept_k_g1": {
+"G1 assessments": 11,
+"G1 papers": 163,
+"G1 slides": 63,
+"K assessments": 8,
+"K papers": 155,
+"K slides": 40,
+"PK papers": 182
+}
+}

@@ -319,6 +319,144 @@
       : `Check: ${sR} + ${sB} = ${sA}.`;
     return { kind: 'column', vis: 'column', dec: true, money, dp, D, op, a: +A, b: +B, r: ir / sc, sA, sB, sR, views, script, why, ans: Q + keyS };
   }
+  /* ---------------------------------------------------------------- M12 (Tim, 8 Dec; mockups m-jobs/m12-mockups, 12 Dec):
+     a missing addend or a missing subtrahend (58 + ? = 75, ? + 58 = 75, 75 = 58 + ?, 70 − ? = 47, and a "find the difference"
+     word problem: its number sentence written first) is found with the inverse: (1) "58 + ? = 75, so ? = 75 − 58" with the
+     part-whole bar; (2) the column subtraction, one column a step, the exchange shown (drawColumn as it is); (3) the check,
+     adding back (58 + 17 = 75), Why: addition and subtraction undo each other. A gap of 8 or less counts on in jumps of 1 on
+     a number line that shows both numbers (a hops part, checked by nlMisfit). Grades: K and G1 keep their own steps (count
+     on, make 10); columns from G2 (tens and ones), hundreds from G3. Bonds (to 10, 20, 100, 1,000), tens-and-ones splits
+     (57 = 50 + ?), decimals and an exchange across a zero keep their own steps. handoff/inverse-ops/LIST.md. */
+  function invGrade() {
+    const L0 = window.LESSON || {}, g0 = String(L0.grade || '').toUpperCase().replace(/^GRADE\s*/, 'G');
+    let h = ''; try { h = decodeURIComponent(location.pathname + ' ' + location.search); } catch (e) { h = location.pathname + ' ' + location.search; }
+    const m = /(?:lessons|papers|tests)\/(pk|k|g\d)[-\/]/i.exec(h) || /^(PK|K|G\d)$/.exec(g0);
+    if (!m) return null; const g = m[1].toUpperCase(); return g === 'PK' || g === 'K' ? 0 : +g.slice(1);
+  }
+  function invParse(src) {
+    const raw = clean(src.shownPrompt || src.prompt || ''), skip = why => { src.invSkip = why; return null; };
+    const P = normOps(raw).replace(/(\d),(?=\d{3}\b)/g, '$1').replace(/_{2,}|\[\s*\]|\?(?=\s*[+\-=])|(?<=[+\-=]\s*)\?/g, '□');
+    const N = '(\\d+)', B = '□', S = '\\s*';
+    const pats = [
+      [new RegExp('(?<![\\d.□])' + N + S + '([+-])' + S + B + S + '=' + S + N + '(?![\\d□])(?!\\s*[+\\-]\\s*[\\d□])'), m => ({ k: +m[1], op: m[2], r: +m[3], form: m[2] === '+' ? 'a?c' : 'a-?c' })],
+      [new RegExp('(?<![\\d.□]|[+\\-=]\\s*)' + B + S + '\\+' + S + N + S + '=' + S + N + '(?![\\d□])(?!\\s*[+\\-]\\s*[\\d□])'), m => ({ k: +m[1], op: '+', r: +m[2], form: '?bc' })],
+      [new RegExp('(?<![\\d.□]|[+\\-]\\s*)' + N + S + '=' + S + N + S + '([+-])' + S + B + '(?![\\d□])(?!\\s*[+\\-=]\\s*[\\d□])'), m => ({ k: +m[2], op: m[3], r: +m[1], form: m[3] === '+' ? 'c=a?' : 'c=a-?' })],
+      [new RegExp('(?<![\\d.□]|[+\\-]\\s*)' + N + S + '=' + S + B + S + '\\+' + S + N + '(?![\\d□])(?!\\s*[+\\-=]\\s*[\\d□])'), m => ({ k: +m[2], op: '+', r: +m[1], form: 'c=?b' })]];
+    const found = []; pats.forEach(([re, f]) => { const g = new RegExp(re.source, 'g'); let m; while ((m = g.exec(P))) found.push(Object.assign(f(m), { s: m[0] })); });
+    let e = null, wp = false;
+    const plain = () => !/\d\.\d|⁄|[*\/×÷%<>]|\btrue\b|\bfalse\b|\bcircle\b|\bcorrect\b|\bmistake\b|\bwrong\b|\bdigits?\b/i.test(P);
+    if (found.length && !plain()) return skip('not a plain + or − (a decimal, a fraction, a choice, a claim, a missing digit)');
+    if (found.length && (src.keys || []).length > 1) return skip('more than one box');
+    if (found.length === 1 && (P.match(/□/g) || []).length === 1) e = found[0];
+    else if (found.length) return skip(found.length > 1 ? 'more than one missing number' : 'more than one box');
+    else {
+      // a "find the difference" word problem with no number sentence: the sentence is written first (smaller + ? = larger)
+      if (!/\bdifference\b|\bhow (?:many|much) (?:more|fewer|less|longer|shorter|taller|heavier|lighter)\b/i.test(P) || /□|=/.test(P)) return null;
+      if (!plain() || (src.keys || []).length > 1) return null;
+      if (/\b(altogether|in all|total|sum|each|times|groups?|double|half|share)\b/i.test(P) || (src.choices || []).length) return skip('a word problem that is not one difference');
+      const t = P.replace(/^\s*\d{1,2}[.)]?\s+(?=[A-Z])/, ''), ns = (t.match(/\d+/g) || []).map(Number);
+      if (ns.length !== 2) return skip('a word problem without exactly two numbers');
+      const lo = Math.min(...ns), hi = Math.max(...ns); if (lo === hi) return null;
+      e = { k: lo, op: '+', r: hi, form: 'a?c', s: `${lo} + □ = ${hi}`, word: true }; wp = true;
+    }
+    const W = e.op === '+' ? e.r : e.k, K = e.op === '+' ? e.k : e.r, x = W - K;
+    if (!(x > 0) || !(K > 0) || ![W, K, x].every(Number.isInteger)) return skip('no missing number to find');
+    // the problem's own answer is the missing number
+    const key = (src.keys || [])[0] || ansCore(src.pageAns || src.answer || ''), kn = nums(String(key));
+    if (kn.length !== 1 || !near(kn[0], x)) return skip('the key (' + key + ') is not ' + x);
+    if ([10, 20, 100, 1000].includes(W)) return skip('a bond');
+    // a place value split (57 = 50 + ?, 522 = 500 + ?, 36 − ? = 30) or a lesson that partitions (53 = 40 + ?): its own steps
+    const tp = n => Math.pow(10, String(n).length);
+    if (K % tp(x) === 0 || x % tp(K) === 0 || /\b(partition|split|break|tens and ones|place value)/i.test(P)) return skip('a tens-and-ones split');
+    const u = '?', sent = { 'a?c': `${fmt(e.k)} + ${u} = ${fmt(e.r)}`, '?bc': `${u} + ${fmt(e.k)} = ${fmt(e.r)}`, 'c=a?': `${fmt(e.r)} = ${fmt(e.k)} + ${u}`, 'c=?b': `${fmt(e.r)} = ${u} + ${fmt(e.k)}`, 'a-?c': `${fmt(e.k)} − ${u} = ${fmt(e.r)}`, 'c=a-?': `${fmt(e.r)} = ${fmt(e.k)} − ${u}` }[e.form];
+    const filled = sent.replace(u, fmt(x)), check = e.op === '+' ? filled : `${fmt(K)} + ${fmt(x)} = ${fmt(W)}`;
+    return { W, K, x, op: e.op, form: e.form, sent, filled, check, word: wp };
+  }
+  function invModel(src) {
+    if (src.example || window.AWSAJ_INV_OFF) return null;
+    const e = invParse(src); if (!e) return null;
+    const g = invGrade(), skip = why => { src.invSkip = why; return null; };
+    if (g == null || g < 2) return skip('K and G1 keep count on and make 10');
+    const { W, K, x } = e, why = 'Why? Addition and subtraction undo each other.', goal = 'We find: ' + e.sent;
+    const first = e.word ? `Write the number sentence: ${e.sent}. ` : '';
+    if (x <= 8) {
+      // a small gap: count on in jumps of 1 from the part we know to the whole; the jumps (and so the answer) on the last step
+      const hops = []; for (let v = K; v < W; v++) hops.push({ from: v, to: v + 1, size: 1, step: 2 });
+      const steps = [
+        { text: `${first || 'We find the missing number. '}${fmt(K)} and ${fmt(W)} are close together.`, say: `${e.word ? `We write ${e.sent}. ` : ''}${fmt(K)} and ${fmt(W)} are close together. We find how far apart they are on a number line.`, ask: 'Which number do we start at?', look: { right: `Start at ${fmt(K)}.`, mistake: `Starting at 0.` }, lit: [K, W] },
+        { text: `Start at ${fmt(K)}.`, change: 'start at ' + fmt(K), say: `Put your finger on ${fmt(K)}, the number we know.`, ask: `Where do we stop?`, look: { right: `At ${fmt(W)}.`, mistake: '' }, lit: [K] },
+        { text: `Jump 1 at a time to ${fmt(W)}: ${x} ${x === 1 ? 'jump' : 'jumps'}. So ${e.filled}.`, say: `Count the jumps as we go: ${hops.map((h, i) => i + 1).join(', ')}. ${fmt(K)} + ${x} = ${fmt(W)}.`, ask: `How far apart are ${fmt(K)} and ${fmt(W)}?`, look: { right: `${x} jumps`, mistake: 'Counting the start as a jump.' }, lit: [W], fill: [0] }];
+      return { kind: 'parts', inv: 'hops', parts: [{ vis: 'hops', start: K, hops, end: W, ans: x, op: '+', blank: 'b', words: true, startStep: 1 }], steps, ans: String(x), why: `Why? Counting on from ${fmt(K)} to ${fmt(W)} finds how far apart they are.`, goal };
+    }
+    // the column subtraction W − K
+    const D = String(W).length;
+    if (g === 2 && D > 2) return skip('G2: hundreds columns start in G3');
+    if (D > 6) return skip('too many places');
+    const dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : 0; }, hasK = j => j < String(K).length;
+    const NAME = PLACE, one = j => NAME[j].replace(/s$/, ''), Cap = s => s[0].toUpperCase() + s.slice(1), amt = (n, j) => `${n} ${n === 1 ? one(j) : NAME[j]}`;
+    const A2 = []; for (let j = 0; j < D; j++) A2[j] = dig(W, j);
+    { const t = A2.slice(); for (let j = 0; j < D; j++) { if (t[j] < dig(K, j)) { if (j + 1 >= D || t[j + 1] === 0) return skip('an exchange across a zero'); t[j + 1]--; t[j] += 10; } } }
+    const script = [], views = [], w = [], ex = [], done = [];
+    const step = (s, v) => { script.push(s); views.push(Object.assign({ pic: 'col', col: { now: [], done: done.slice(), w: w.slice(), c: [], ex: ex.slice() } }, v)); };
+    script.push({ text: `${first}We find the missing number: we use the inverse. ${e.sent}, so ? = ${fmt(W)} − ${fmt(K)}.`, say: `${e.word ? `We write ${e.sent}. ` : ''}We know the whole, ${fmt(W)}, and one part, ${fmt(K)}. The missing part is the whole take away the part: ${fmt(W)} − ${fmt(K)}.`, ask: 'What is the whole? What part do we know?', look: { right: `? = ${fmt(W)} − ${fmt(K)}`, mistake: `Adding: ${fmt(W)} + ${fmt(K)}.` }, lit: [K, W] });
+    views.push({ pic: 'bar' });
+    const under = D >= 4 ? 'ones under ones, tens under tens, hundreds under hundreds' : D === 3 ? 'hundreds under hundreds, tens under tens, ones under ones' : 'tens under tens, ones under ones';
+    step({ text: `Write ${fmt(W)} − ${fmt(K)} in columns: ${under}.`, say: `We write ${fmt(K)} under ${fmt(W)}: ${under}.`, ask: 'Which column do we start with?', look: { right: 'Ones under ones.', mistake: 'Lining up the numbers on the left.' }, lit: [W, K] }, {});
+    for (let j = 0; j < D; j++) {
+      const y = dig(K, j);
+      if (A2[j] < y) {
+        A2[j + 1]--; A2[j] += 10; ex.push(j);
+        step({ text: `${Cap(NAME[j])}: ${A2[j] - 10} − ${y}? Not enough ${NAME[j]}. Exchange 1 ${one(j + 1)} for 10 ${NAME[j]}: ${amt(A2[j + 1], j + 1)} and ${amt(A2[j], j)}.`,
+          say: `${A2[j] - 10} take away ${y}: there are not enough ${NAME[j]}. We exchange 1 ${one(j + 1)} for 10 ${NAME[j]}. Now we have ${amt(A2[j + 1], j + 1)} and ${amt(A2[j], j)}.`,
+          ask: `Can we take ${y} from ${A2[j] - 10}?`, look: { right: 'Exchange first.', mistake: `Taking ${A2[j] - 10} from ${y} instead.` }, lit: [] }, { col: { now: [j], done: done.slice(), w: w.slice(), c: [], ex: ex.slice() } });
+      }
+      const d = A2[j] - y;
+      if (j === D - 1 && j > 0 && d === 0 && !hasK(j)) break;   // a leading 0 is not written
+      w.push(j);
+      step({ text: hasK(j) ? `${Cap(NAME[j])}: ${A2[j]} − ${y} = ${d}.` : `${Cap(NAME[j])}: nothing to take away. Bring down the ${d}.`, say: hasK(j) ? `Take away the ${NAME[j]}: ${A2[j]} − ${y} is ${d}.` : `There are no ${NAME[j]} to take away: we write ${d}.`, lit: [] },
+        { col: { now: [j], done: done.slice(), w: w.slice(), c: [], ex: ex.slice() } });
+      done.push(j);
+    }
+    script.push({ text: `Check: add back. ${e.check}. ${e.filled === e.check ? `The missing number is ${fmt(x)}` : `So ${e.filled}`}.`, say: `We add back: ${e.check}. It works, so the missing number is ${fmt(x)}.`, ask: 'How do we know it is right?', look: { right: e.check, mistake: '' }, lit: [K, W], fill: [0] });
+    views.push({ pic: 'check', final: true });
+    return { kind: 'inv', vis: 'inv', W, K, x, op: e.op, sent: e.sent, filled: e.filled, checkS: e.check, word: e.word, views, script, ans: String(x), why, goal, inv: 'col' };
+  }
+  // the inverse picture: the part-whole bar and the sentence (step 1), the columns (drawColumn as it is), the bar again with
+  // the answer and the check (the last step)
+  function drawInv(p, st) {
+    const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0];
+    if (v.pic === 'col') return drawColumn({ vis: 'column', a: p.W, b: p.K, r: p.x, op: '-', views: [v.col] }, { k: 0, now: [], done: [], lit: [] });
+    const fin = v.pic === 'check', H = 600, X0 = 110, X1 = 890, BW = X1 - X0;
+    const tx = (x, y, s, o) => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${o || ''}>${esc(s)}</text>`;
+    let s = svgOpen(H, 'ps-inv', 'part-whole bar: the whole, the part we know and the missing part');
+    s += tx(X0, 44, 'the whole', ` font-size="28" font-weight="700" fill="${C.done}"`);
+    s += `<rect x="${X0}" y="58" width="${BW}" height="92" rx="8" fill="#E3F0FD" stroke="${C.given}" stroke-width="5" class="inv-whole"/>` + tx(X0 + BW / 2, 122, fmt(p.W), ` text-anchor="middle" font-size="58" font-weight="800" fill="${C.given}"`);
+    const kw = Math.round(BW * Math.max(0.3, Math.min(0.75, p.K / p.W))), mx = X0 + kw;
+    s += `<rect x="${X0}" y="174" width="${kw}" height="92" rx="8" fill="#fff" stroke="${C.given}" stroke-width="5" class="inv-part"/>` + tx(X0 + kw / 2, 238, fmt(p.K), ` text-anchor="middle" font-size="58" font-weight="800" fill="${C.given}"`);
+    s += fin ? `<rect x="${mx + 6}" y="174" width="${BW - kw - 6}" height="92" rx="8" fill="#fff" stroke="${C.res}" stroke-width="5" class="inv-miss"/>` + tx(mx + 6 + (BW - kw - 6) / 2, 238, fmt(p.x), ` text-anchor="middle" font-size="58" font-weight="800" fill="${C.res}" class="inv-ans"`)
+      : `<rect x="${mx + 6}" y="174" width="${BW - kw - 6}" height="92" rx="8" fill="${C.nowFill}" stroke="${C.now}" stroke-width="5" stroke-dasharray="14 9" class="inv-miss"/>` + tx(mx + 6 + (BW - kw - 6) / 2, 240, '?', ` text-anchor="middle" font-size="62" font-weight="800" fill="${C.nowText}"`);
+    s += tx(X0, 302, 'the part we know', ` font-size="26" font-weight="700" fill="${C.done}"`) + tx(X1, 302, 'the missing part', ` text-anchor="end" font-size="26" font-weight="700" fill="${C.done}"`);
+    // the number sentence, big: the given numbers blue, the ? gold (the answer blue on the last step)
+    const sentence = (str, y, fs, ansAt) => { const parts = str.split(/(\?|\d[\d,]*)/).filter(z => z !== ''), cw = fs * 0.6;
+      const wd = parts.reduce((a, z) => a + (/^[\d,]+$/.test(z) ? z.length * cw : z === '?' ? cw : z.replace(/\s/g, '').length ? cw * 1.1 * z.trim().length + cw * 0.5 : cw * 0.35), 0);
+      let x = 500 - wd / 2, o = '';
+      parts.forEach(z => { const isN = /^[\d,]+$/.test(z), isQ = z === '?', w = isN ? z.length * cw : isQ ? cw : z.trim().length ? cw * 1.1 * z.trim().length + cw * 0.5 : cw * 0.35;
+        if (z.trim()) { const isA = ansAt != null && isN && near(+z.replace(/,/g, ''), ansAt.v) && ansAt.i-- === 0;
+          o += tx(x + w / 2, y, z.trim(), ` text-anchor="middle" font-size="${fs}" font-weight="800" fill="${isQ ? C.nowText : isA ? C.res : isN ? C.given : C.line}"`); }
+        x += w; });
+      return { svg: o, right: x }; };
+    if (!fin) {
+      s += sentence(p.sent, 400, 66).svg + tx(500, 452, 'so', ` text-anchor="middle" font-size="28" font-weight="700" fill="${C.done}"`);
+      s += `<rect x="330" y="478" width="340" height="96" rx="14" fill="#FFF7DA" stroke="${C.now}" stroke-width="4"/>` + sentence(`? = ${fmt(p.W)} − ${fmt(p.K)}`, 546, 58).svg;
+    } else {
+      // which number in the check is the answer (58 + 17 = 75: the 17; 47 + 23 = 70: the 23)
+      const ns = nums(p.checkS), ai = ns.findIndex((n, i) => near(n, p.x) && !(near(n, p.K) && i === 0 && !near(p.K, p.x)));
+      const c = sentence(p.checkS, 440, 72, { v: p.x, i: ns.slice(0, Math.max(0, ai)).filter(n => near(n, p.x)).length });
+      s += c.svg + `<path d="M${(c.right + 24).toFixed(1)} 418 l18 20 l34 -42" fill="none" stroke="#2E7D32" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="inv-tick"/>`;
+      s += tx(500, 530, 'Addition and subtraction undo each other.', ` text-anchor="middle" font-size="30" font-weight="700" fill="${C.done}"`);
+    }
+    return s + '</svg>';
+  }
   /* ---------------------------------------------------------------- rounding (M14; Tim, 8 Dec: mockup D, locked in;
      handoff/mockups/rounding/D3.png, D4.png). On every rounding problem: the number written large, the digit in the place
      we round to circled, the digit next to it (the decider) underlined; the rhyme ("5 or more? Raise the score! 4 or less?
@@ -2490,6 +2628,7 @@
     if (v === 'pv') return drawPV(p, st);
     if (v === 'bar') return drawBar(p, st);
     if (v === 'round') return drawRound(p, st);
+    if (v === 'inv') return drawInv(p, st);   // M12
     if (v === 'count') return drawCount(p, st);
     if (v === 'clock') return drawClock(p, st);
     if (v === 'coins') return drawCoins(p, st);
@@ -3054,7 +3193,10 @@
     // M16: a money or decimal + / − goes in columns even where the lesson's own steps were kept in words
     if (!src.example) src.decText = shownText;   // the problem as shown: its decimals whole (the main reading can drop the digits after a slide point)
     let dcm = null; if (words) { try { dcm = decAtoms(src); } catch (e) { } if (dcm) { words = false; delete S.words[it.q]; } }
-    let model = words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src);
+    // M12: a missing addend or subtrahend is found with the inverse (or counted on in jumps of 1 when the gap is 8 or less)
+    let inv = null; if (!dcm) { try { inv = invModel(src); } catch (e) { } if (inv) { words = false; delete S.words[it.q]; S.inv = S.inv || {}; S.inv[it.q] = inv.inv; } }
+    if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
+    let model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src));
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
     // the card's own picture
@@ -3136,7 +3278,7 @@
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) L.ask = src.why.replace(/^Why\? /, ''); } catch (e) { }
-    try { src.goal = model.kind === 'round' ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
+    try { src.goal = model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src); const so = soOf(it.data), L = src.steps[src.steps.length - 1];
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
       else if (so && L) {
@@ -4150,7 +4292,7 @@
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
-    _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
+    _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
