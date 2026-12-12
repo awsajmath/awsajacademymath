@@ -26,6 +26,7 @@ import coverage as cpv  # noqa: E402  (read only: KIT path; its reader is copied
 sys.path.insert(0, str(HERE / "strands"))
 import multdiv_params  # noqa: E402  (the Multiplication and Division types' own wording and size-class params)
 import measure_params  # noqa: E402  (the Measurement types' and the mean's own wording and size-class params)
+import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, jug, dial or thermometer style)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -422,6 +423,8 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
     if t.startswith("measure_") or t == "stats_mean":
         P.update(measure_params.wording(t, text))  # units, question words, kind and the size class (s; af for the ladder types)
+    if t.startswith("rj_"):
+        P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, jug, dial or thermometer style; af, st
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
