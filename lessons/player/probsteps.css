@@ -5,7 +5,7 @@
 @media print{.ps-layer,#pspop{display:none!important}}
 
 /* the steps view */
-.ps-layer{--psu:1;--psf:30px;--now:#C98A00;--nowfill:#FFE08A;--nowtext:#6E4300;--res:#2E7D32;--given:#1565C0;--carry:#D32F2F;--done:#5F6B7A;
+.ps-layer{--psu:1;--psf:30px;--now:#C98A00;--nowfill:#FFE08A;--nowtext:#6E4300;--res:#0D47A1;--given:#1565C0;--carry:#D32F2F;--done:#5F6B7A;
   box-sizing:border-box;display:flex;flex-direction:column;background:#fff;color:#111;font:400 var(--psf)/1.3 Andika,Lexend,sans-serif;text-align:left}
 .ps-layer.ps-inplace{position:absolute;inset:0;z-index:5;border:calc(4px * var(--psu)) solid var(--now);border-radius:12px;box-shadow:0 0 0 calc(3px * var(--psu)) rgba(201,138,0,.25)}
 section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-radius:0}
@@ -104,7 +104,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
    it (green); the given number the step uses lights up */
 .ps-q .ps-abox{--js:1.25em;margin:0 .12em;vertical-align:middle}
 .ps-q .ps-abox .kd{visibility:visible;color:var(--res);font-weight:700}
-.ps-q .ps-abox.ps-filled{border-color:var(--res);background:#EAF5EA}
+.ps-q .ps-abox.ps-filled{border-color:var(--res);background:#fff}
+.ps-q .ps-abox.ps-filled .kd{font-weight:800}
 .ps-q .ps-abox.ps-fill-now{box-shadow:0 0 0 .14em var(--nowfill),0 0 0 .22em var(--now)}
 .ps-q .ps-abox>.jd.ps-wide{width:auto;min-width:var(--js);padding:0 .3em;box-sizing:border-box}
 .ps-q .ps-abox>.jd.ps-wide>.kd{position:static;height:var(--js);white-space:nowrap}
@@ -150,6 +151,137 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-side.ps-cardoff .ps-cardpic{display:none}
 .ps-layer.ps-side.ps-cardoff .ps-scroll .ps-notes{grid-row:2 / 4}
 .ps-notes.ps-small .ps-note.ps-now{font-size:calc(var(--psf) * .68)}
+
+/* The new look (Tim, 11 Dec; mockup handoff steps-look combined): one big step at a time under a big picture, big round
+   arrows at its sides and dots; after the answer, Next shows all the steps beside the picture, and a tapped step opens big
+   again ("All steps" goes back). No title bar, no Why pill, no goal line (both stay in the Guide panel). Calm: white, ink,
+   blue for answers; fades only. */
+.ps-layer.ps-new .ps-head{background:#fff;border:0;color:#5F6B7A;min-height:0;justify-content:flex-end}
+.ps-layer.ps-new .ps-head .ps-t,.ps-layer.ps-new .ps-of{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#pspop .ps-layer.ps-new .ps-head{background:#fff;color:#5F6B7A}
+.ps-layer.ps-new .ps-ctl .ps-over,.ps-layer.ps-new .ps-ctl .ps-x,.ps-layer.ps-new .ps-head .ps-x,#pspop .ps-layer.ps-new .ps-head .ps-x{border-radius:50%;padding:0;justify-content:center;background:#fff;border:2px solid #C9D0DA;color:#6B7684;width:calc(48px * var(--psu));min-width:0}
+.ps-layer.ps-new .ps-ctl .ps-over span,.ps-layer.ps-new .ps-ctl .ps-x span,.ps-layer.ps-new .ps-head .ps-x span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ps-layer.ps-new .ps-allbtn{border:3px solid #1565C0;color:#1565C0;background:#fff;border-radius:.6em;font-weight:700}
+.ps-layer.ps-new .ps-allbtn[hidden]{display:none}
+.ps-layer.ps-new .ps-scroll{display:flex;flex-direction:column;overflow:hidden}
+.ps-layer.ps-new .ps-parts{flex:1;min-height:0;justify-content:center}
+.ps-layer.ps-new .ps-svg{max-height:calc(var(--psf) * 11)}
+.ps-layer.ps-new .ps-goal,.ps-layer.ps-new .ps-why,.ps-layer.ps-new .ps-foldnote{display:none}
+.ps-layer.ps-new:not(.ps-all) .ps-notes{display:none}
+.ps-stepnav{display:none}
+.ps-layer.ps-new .ps-stepnav{flex:none;display:flex;align-items:center;gap:calc(14px * var(--psu));margin-top:.2em}
+.ps-layer.ps-new .ps-big{flex:1;display:flex;justify-content:center}
+.ps-layer.ps-new .ps-big .ps-note{background:none;border:0;padding:0;color:#111;font-size:calc(var(--psf) * 1.2);font-weight:600;align-items:center;animation:psFade .2s ease-out}
+.ps-layer.ps-new .ps-n{display:inline-flex;align-items:center;justify-content:center;flex:none;width:1.4em;height:1.4em;border-radius:50%;background:#1565C0;color:#fff;font:800 .8em Lexend,Andika,sans-serif}
+.ps-layer.ps-new .ps-arr{flex:none;width:calc(var(--psf) * 2.4);height:calc(var(--psf) * 2.4);min-width:56px;min-height:56px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.ps-layer.ps-new .ps-arr .lu{width:55%;height:55%}
+.ps-layer.ps-new .ps-arr.ps-back{background:#fff;border:4px solid #C3C9D2;color:#6B7684}
+.ps-layer.ps-new .ps-arr.ps-next{background:#1565C0;border:0;color:#fff}
+.ps-layer.ps-new .ps-arr:disabled{opacity:.3;cursor:default}
+.ps-layer.ps-new .ps-arr:focus-visible,.ps-layer.ps-new .ps-note:focus-visible{outline:4px solid #FFC400;outline-offset:3px}
+.ps-layer.ps-new .ps-dots{flex:none;text-align:center;line-height:1;padding:.25em 0 .1em}
+.ps-layer.ps-new .ps-dots i{display:inline-block;width:.42em;height:.42em;border-radius:50%;margin:0 .2em;background:#CAD6EC}
+.ps-layer.ps-new .ps-dots i.ps-on{background:#1565C0}
+/* all the steps: the picture left, the steps right, each one a card to tap */
+.ps-layer.ps-new.ps-all .ps-scroll{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);column-gap:1em}
+.ps-layer.ps-new.ps-all .ps-q,.ps-layer.ps-new.ps-all .ps-cardpic{grid-column:1 / -1}
+.ps-layer.ps-new.ps-all .ps-stepnav,.ps-layer.ps-new.ps-all .ps-dots{display:none}
+.ps-layer.ps-new.ps-all .ps-notes{align-self:center;overflow-y:auto;max-height:100%;gap:.35em;animation:psFade .2s ease-out}
+.ps-layer.ps-new.ps-all .ps-note{cursor:pointer;color:#111;background:#fff;border:3px solid #D7E0EF;border-radius:.5em;padding:.35em .55em;font-size:calc(var(--psf) * .9);align-items:center;animation:none}
+.ps-layer.ps-new.ps-all .ps-note:hover{border-color:#1565C0}
+.ps-layer.ps-new.ps-all .ps-l{display:inline}
+/* many steps: two columns of cards, never smaller words, never a scroll bar if it can be helped */
+.ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)){display:grid;grid-template-columns:1fr 1fr}
+/* the class echo on the last step and with all the steps */
+.ps-layer.ps-new .ps-say{flex:none;margin:.2em calc(18px * var(--psu)) calc(12px * var(--psu));border:3px solid #1565C0;background:#E6F0FC;border-radius:.5em;padding:.3em .6em}
+.ps-layer.ps-new .ps-say[hidden]{display:none}
+@keyframes psFade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ps-layer.ps-new .ps-big .ps-note,.ps-layer.ps-new.ps-all .ps-notes{animation:none}}
+/* steps in words only: the card's own picture in the picture's place, as big as the room allows, never over the arrows */
+.ps-layer .ps-vis[data-vis="words"]{display:flex;justify-content:center;align-items:center}
+.ps-layer .ps-ownpic{width:auto!important;height:calc(var(--psf) * 9)!important;max-width:100%;max-height:calc(var(--psf) * 9)!important}
+.ps-layer.ps-new .ps-parts{overflow:hidden}
+.ps-layer.ps-new.ps-all .ps-ownpic{height:calc(var(--psf) * 7)!important}
+/* Tim, 11 Dec: the model on one side, the words on the other, at every step: the problem line across the top, the picture
+   left, the step (big) with its arrows and dots right; all the steps take the same right side */
+.ps-layer.ps-new:not(.ps-all) .ps-scroll{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;column-gap:1.2em}
+.ps-layer.ps-new:not(.ps-all) .ps-q,.ps-layer.ps-new:not(.ps-all) .ps-cardpic{grid-column:1 / -1}
+.ps-layer.ps-new:not(.ps-all) .ps-parts{grid-column:1;grid-row:2 / span 2;align-self:center}
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav{grid-column:2;grid-row:2;align-self:center;display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"big big big" "back . next";row-gap:.8em;margin:0}
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-back{grid-area:back}
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{grid-area:next}
+.ps-layer.ps-new:not(.ps-all) .ps-big{grid-area:big;justify-content:flex-start;min-height:4.2em;align-items:center}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{font-size:calc(var(--psf) * 1.15);text-align:left;align-items:flex-start;border-left:.2em solid #1565C0;padding:.3em .6em;background:#F2F7FF;border-radius:.3em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note .ps-l{display:inline}
+.ps-layer.ps-new:not(.ps-all) .ps-dots{grid-column:2;grid-row:3}
+/* a narrow or short view: one column again */
+.ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-scroll{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto}
+.ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-parts{grid-row:2}
+.ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-stepnav{grid-column:1;grid-row:3;grid-template-columns:auto 1fr auto;grid-template-areas:"back big next"}
+.ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-dots{grid-column:1;grid-row:4}
+/* the picture keeps its size and place in all three views (nothing jumps) */
+.ps-layer.ps-new .ps-ownpic,.ps-layer.ps-new.ps-all .ps-ownpic{height:calc(var(--psf) * 10)!important;max-height:calc(var(--psf) * 10)!important}
+.ps-layer.ps-new.ps-all .ps-scroll{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:1.2em}
+/* the step's Back and Next stay above the pen layer, as the bar's buttons did; round icons 48 px square */
+.ps-layer.ps-new .ps-stepnav .ps-arr{position:relative;z-index:5}
+.ps-layer.ps-new .ps-ctl .ps-over,.ps-layer.ps-new .ps-ctl .ps-x,.ps-layer.ps-new .ps-head .ps-x,#pspop .ps-layer.ps-new .ps-head .ps-x{width:calc(50px * var(--psu));height:calc(50px * var(--psu));min-width:0;min-height:0;flex:none}
+.ps-layer.ps-new .ps-arr{width:max(calc(var(--psf) * 2.4), calc(54px * var(--psu)));height:max(calc(var(--psf) * 2.4), calc(54px * var(--psu)))}
+/* clearer look (Tim, 11 Dec, "build it, layout first"): the goal line at the top; a bigger picture; beside it Step 2 of 3
+   with a bar, the earlier steps small and gray, the step big (its short name as a title), Back and "Next step" together
+   under it; the last step a green So card with a check */
+.ps-layer.ps-new .ps-head{justify-content:space-between;align-items:center}
+.ps-layer.ps-new .ps-goalbar{display:inline-flex;align-items:center;gap:.35em;background:#EEF4FC;color:#1565C0;border-radius:999px;padding:.2em .8em;font-size:calc(var(--psf) * .72);font-weight:600;margin-left:calc(14px * var(--psu))}
+.ps-layer.ps-new .ps-goalbar b{font-weight:800}
+.ps-layer.ps-new .ps-gi{font-size:1.15em;line-height:1}
+.ps-layer.ps-new:not(.ps-all) .ps-scroll{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.ps-layer.ps-new.ps-all .ps-scroll{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.ps-layer.ps-new .ps-svg{max-height:calc(var(--psf) * 13)}
+.ps-layer.ps-new .ps-dots{display:none!important}
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow) .ps-stepnav{grid-template-columns:auto 1fr;grid-template-areas:"prog prog" "prev prev" "big big" "back next";row-gap:.5em;align-content:center}
+.ps-layer.ps-new .ps-prog{grid-area:prog;display:flex;align-items:center;gap:.6em;color:#1565C0;font-weight:800;font-size:calc(var(--psf) * .7)}
+.ps-layer.ps-new .ps-bar{display:inline-flex;gap:.3em}
+.ps-layer.ps-new .ps-bar i{display:block;width:2.2em;height:.4em;border-radius:.2em;background:#D5DEF0}
+.ps-layer.ps-new .ps-bar i.ps-on{background:#1565C0}
+.ps-layer.ps-new .ps-prev{grid-area:prev;list-style:none;margin:0;padding:0;color:#7A8494;font-size:calc(var(--psf) * .66);line-height:1.35}
+.ps-layer.ps-new .ps-prev:empty{display:none}
+.ps-layer.ps-new .ps-prev li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ps-layer.ps-new .ps-pn{display:inline-flex;align-items:center;justify-content:center;width:1.3em;height:1.3em;border-radius:50%;border:2px solid #A9B3C1;font-size:.8em;font-weight:800}
+.ps-layer.ps-new .ps-st{display:block;color:#1565C0;font-size:.7em;font-weight:800;margin-bottom:.15em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{border-left-width:.25em;border-radius:.4em;padding:.45em .7em}
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav .ps-next{justify-self:start;width:auto;border-radius:999px;padding:0 .9em 0 1.1em;gap:.3em;font:800 calc(var(--psf) * .75) Lexend,Andika,sans-serif}
+.ps-layer.ps-new .ps-arr.ps-next .lu{width:1.1em;height:1.1em}
+.ps-layer.ps-new.ps-narrow .ps-nt{display:none}
+.ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-stepnav .ps-next{border-radius:50%;padding:0}
+.ps-layer.ps-new.ps-narrow .ps-prog,.ps-layer.ps-new.ps-narrow .ps-prev{display:none}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-note{background:#EAF6EA;border:3px solid #2E7D32;border-left-width:.25em}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-n{background:#2E7D32}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-st{color:#2E7D32}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-w::after{content:" ✔";color:#2E7D32;font-weight:800}
+/* the step's words, then its math under them (never squeezed side by side) */
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.5em;row-gap:.15em;align-items:start}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-n{grid-row:1 / span 2;margin-top:.1em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-w,.ps-layer.ps-new:not(.ps-all) .ps-big .ps-c{grid-column:2;margin:0}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-w::after{content:none}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-note > :last-child::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.8em}
+/* Tim, 11 Dec: the model fills its side, as big as it fits (never a small picture in white space) */
+.ps-layer.ps-new .ps-parts{align-self:stretch!important;display:flex;flex-direction:column;min-height:0;height:100%}
+.ps-layer.ps-new .ps-parts > .ps-part{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
+.ps-layer.ps-new .ps-parts > .ps-part:not(.ps-cur){flex:0 1 auto;max-height:40%}
+.ps-layer.ps-new .ps-part > .ps-vis{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
+.ps-layer.ps-new .ps-part > .ps-vis > svg{width:100%!important;height:100%!important;max-height:none!important;max-width:100%}
+.ps-layer.ps-new .ps-svg{max-height:none}
+.ps-layer.ps-new .ps-ownpic,.ps-layer.ps-new.ps-all .ps-ownpic{height:100%!important;max-height:100%!important;width:100%!important}
+/* "Step 3 of 8" on one line; a long run's bar shrinks to fit (quality check, 11 Dec) */
+.ps-layer.ps-new .ps-prog > span:first-child{white-space:nowrap;flex:none}
+.ps-layer.ps-new .ps-prog .ps-bar{flex:1 1 auto;min-width:0;max-width:calc(var(--psf) * 8)}
+.ps-layer.ps-new .ps-prog .ps-bar i{flex:1 1 0;min-width:4px}
+/* round 6: a boxed answer on a wrapped line never touches the box on the line above */
+.ps-note.ps-last .ps-w{line-height:1.6}
+.ps-r-res{display:inline-block;line-height:1.15;white-space:nowrap}
+/* round 6: the problem's own choices, apart, the answer ringed on the last step */
+.ps-chs{display:inline-flex;flex-wrap:wrap;gap:.45em;margin-left:.5em;vertical-align:middle}
+.ps-ch{display:inline-block;padding:.05em .55em;border:2px solid #9AA3AF;border-radius:999px;font-weight:700;line-height:1.3;white-space:nowrap}
+.ps-ch.ps-ch-on{border:.14em solid var(--res);color:var(--res);box-shadow:0 0 0 .12em #fff,0 0 0 .24em var(--res)}
 /* rounding's "You decide: Rest or Up?" (M14, mockup D; probsteps.js decideHTML) */
 .ps-decide{display:flex;gap:.6em;margin:.45em 0 .2em;flex-wrap:wrap}
 .ps-dec{flex:1 1 6em;min-height:46px;min-width:46px;padding:.25em .8em;border-radius:.4em;font:inherit;font-weight:800;font-size:1.15em;cursor:pointer;border:.14em solid}
@@ -162,3 +294,21 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-dfb.ps-dno{color:#B3261E}
 .ps-layer.ps-side.ps-rd .ps-scroll{grid-template-columns:minmax(0,1fr) minmax(0,clamp(300px,40%,640px))}
 .ps-rd .ps-decide{width:100%}
+/* Tim 11 Dec ("the yellow highlighting of the numbers, the outline of the answer, the squares look clunky"):
+   numbers in the problem are plain bold, the one in use turns blue (no gold box, no underline); the answer box is one
+   clean box with no digit cells; the answer in a step is bold blue with no box */
+.ps-layer .ps-r-given{color:inherit;text-decoration:none;font-weight:700}
+.ps-layer .ps-q .ps-r-given.ps-lit{background:none;box-shadow:none;color:var(--given);font-weight:800}
+.ps-layer .ps-r-res{border:0;padding:0;color:var(--res);font-weight:800}
+.ps-layer .ps-q .ps-abox{border:3px solid #9AA4B1;border-radius:.3em;background:#fff}
+.ps-layer .ps-q .ps-abox>.jd,.ps-layer .ps-q .ps-abox>.jd+.jd{border-left:0!important}
+.ps-layer .ps-q .ps-abox>.jd{width:.62em}
+.ps-layer .ps-q .ps-abox{padding:0 .18em}
+.ps-layer .ps-q .ps-abox.ps-fill-now{box-shadow:none;border-color:var(--res)}
+.ps-layer .ps-q .ps-abox.ps-filled{border-color:var(--res)}
+/* many steps (6+): one tidy column of short rows, like a checklist (Tim 11 Dec: the two-column cards wrapped and spilled) */
+.ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)){display:flex;flex-direction:column;gap:.18em;align-self:center}
+.ps-layer.ps-new.ps-all .ps-notes:has(> .ps-note:nth-child(6)) > .ps-note{font-size:calc(var(--psf) * .66);padding:.12em .5em;border-width:2px;border-radius:.4em;line-height:1.25}
+/* a number line is long and thin: it gets more of the width so it fills its side (Tim 11 Dec, "yes" to filling the space) */
+.ps-layer.ps-new:not(.ps-all):not(.ps-narrow):has(.ps-parts .ps-hops) .ps-scroll{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.ps-layer.ps-new.ps-all:has(.ps-parts .ps-hops) .ps-scroll{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
