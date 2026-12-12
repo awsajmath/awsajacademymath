@@ -214,7 +214,7 @@
         sec("Grade level pathway: pacing", "Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish each domain together.",
           h(Seg, { label: "Grade level pacing", value: c.pace, items: PACES.map(function (p) { return [p, p, PACE_HELP[p]]; }), onChange: function (v) { upd(function (n) { n.pace = v; }); },
             attr: function (v) { return { "data-gl-pace": v }; } })),
-        sec("Intervention pathway", "For an intervention group: the strand, the Grade Intervention level you start on, the pacing and the week you start. Leave the strand empty if you have no intervention group.",
+        sec("Intervention pathway", "Add this after a unit's strand assessment, once you and the grade band teacher leaders have decided on an intervention group: the strand, the Grade Intervention level it starts on, the pacing and the week it starts. It can change every unit, and each grade you teach keeps its own. Leave the strand empty if you have no intervention group.",
           h(React.Fragment, null, h("div", { className: "hm-iv" },
             h("label", null, h("span", null, "Strand"), h("select", { "data-iv": "strand", value: c.iv.strand, onChange: function (e) { var v = e.target.value; upd(function (n) {
               n.iv.strand = v; var s2 = strands.find(function (s) { return s.id === v; }); var rs = s2 ? s2.rungs.map(function (r) { return r.grade; }) : [];
@@ -299,7 +299,8 @@
     };
     return h("form", { className: "hm-setupcard hm-signup", "data-act": "signup", onSubmit: start },
       h("div", { className: "hm-su-t" }, h("h2", { className: "serif" }, "Welcome! Sign up in 10 seconds"),
-        h("p", null, "Your name and the grades you teach. The site then opens on today's lesson every time. It stays on this device: no password, no student data.")),
+        h("p", null, "Your name and the grades you teach. The site then opens on today's lesson every time. It stays on this device: no password, no student data."),
+        h("p", { className: "hm-su-path" }, "No pathway to choose now: every class starts on the Grade level pathway. The strand assessment at the start of each unit shows who needs Intervention; add that group later in More settings, for each grade you teach.")),
       h("label", { className: "hm-su-name" }, h("span", null, "Your name"),
         h("input", { type: "text", className: "hm-name", "data-signup-name": 1, value: name, maxLength: 60, placeholder: "e.g. Ms Sara", onChange: function (e) { setName(e.target.value); } })),
       h("div", { className: "hm-su-g" }, h("span", null, "Grades I teach ", h("small", null, "(tap one or more)")),
