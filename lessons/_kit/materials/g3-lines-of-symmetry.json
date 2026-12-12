@@ -25,13 +25,13 @@
    "example": "Fold it on the line. Do the 2 halves match exactly?",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 15 more"
    ]
   },
@@ -47,7 +47,7 @@
    "used_in": "lesson",
    "example": "Fold squared paper on the line. Shade a square.",
    "sources": [
-    "You Do (slide 21)",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },

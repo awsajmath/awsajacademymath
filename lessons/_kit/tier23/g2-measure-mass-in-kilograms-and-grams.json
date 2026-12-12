@@ -25,6 +25,8 @@
   "4a9592d790": "Prerequisite first: 10 ÷ 5 = 2, so 10 hundreds ÷ 5 = 2 hundreds.",
   "c5ed79872b": "Pattern first: count in 2s to 6, then in 200s to 600. Then count on from 2 kg.",
   "dec7847796": "Fewer: read scale A only, then scale B. Then ask, which is greater, 3 or 5?",
-  "ece0ca5d61": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 900."
+  "ece0ca5d61": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 900.",
+  "91444400b7": "Give the first step: 2 kg is written. Student counts the 1 interval past it.",
+  "c1a0427439": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

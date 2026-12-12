@@ -28,11 +28,11 @@
     "Warm-up 1",
     "Warm-up 2",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 6 more"
    ]
   },
@@ -48,14 +48,14 @@
    "used_in": "lesson",
    "example": "12 hundred flats shared into 4 groups: 3 flats each.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 17)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 18)",
     "4 · ★★",
     "Exit 1",
     "Exit 2",
-    "You Do (slide 21)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -72,10 +72,10 @@
    "sources": [
     "Warm-up 3",
     "Check 5",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 17)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 18)",
     "4 · ★★",
     "Exit 1",
     "... 1 more"
@@ -94,13 +94,13 @@
    "example": "Build 508 and 580 with base 10: same flats, compare the rods.",
    "sources": [
     "Warm-up 3",
-    "I Do (slide 9)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 17)",
+    "I Do (slide 10)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 18)",
     "4 · ★★",
     "Exit 1",
-    "You Do (slide 21)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -115,7 +115,7 @@
    "used_in": "lesson",
    "example": "Check Tiny with a multiplication chart: 28 groups of 6 is only 168.",
    "sources": [
-    "I Do (slide 9)",
+    "I Do (slide 10)",
     "Support line (Student sheet note)"
    ]
   },

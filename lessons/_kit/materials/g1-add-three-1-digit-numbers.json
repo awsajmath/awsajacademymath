@@ -30,10 +30,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 13 more"
    ]
   },
@@ -49,9 +49,9 @@
    "used_in": "lesson",
    "example": "Use 6 red, 5 blue and 4 green cubes.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 22)"
+    "I Do (slide 10)",
+    "We Do (slide 13)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -70,10 +70,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
-    "We Do (slide 10)",
+    "I Do (slide 8)",
+    "We Do (slide 11)",
     "Exit 2",
-    "You Do (slide 21)",
+    "You Do (slide 22)",
     "... 1 more"
    ]
   },
@@ -104,7 +104,7 @@
    "used_in": "lesson",
    "example": "Use 3 number cards: 5, 9, 1.",
    "sources": [
-    "I Do (slide 8)"
+    "I Do (slide 9)"
    ]
   },
   {

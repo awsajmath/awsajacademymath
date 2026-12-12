@@ -22,6 +22,7 @@
   "3a262e8d98": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "3074a34b32": "Give the first step: double 11 is 22 is written. Student doubles 22.",
   "d2b27d7d96": "Give the first step: 7 × 4 = 28 is written. Ask, is 28 greater or less than 30?",
-  "a9f3295b91": "Give the first step: double 6 is 12 is written. Student doubles 12."
+  "a9f3295b91": "Give the first step: double 6 is 12 is written. Student doubles 12.",
+  "da7adc8425": "Prerequisite first: 3 tens + 2 tens = 5 tens. Then 36 + 20."
  }
 }

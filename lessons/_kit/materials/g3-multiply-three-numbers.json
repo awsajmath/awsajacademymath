@@ -28,7 +28,7 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "You Do (slide 21)",
+    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
@@ -44,14 +44,14 @@
    "used_in": "lesson",
    "example": "Take 30 cubes. Split them into equal groups, then split each group again.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "... 12 more"
    ]
   },

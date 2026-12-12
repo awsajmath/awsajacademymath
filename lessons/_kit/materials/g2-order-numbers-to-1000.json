@@ -28,13 +28,13 @@
    "example": "Build 234, 432, 324 with place value counters, one row each on a H T O chart.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
+    "We Do (slide 13)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 10 more"
    ]
   },
@@ -51,7 +51,7 @@
    "example": "Build 45 with 4 rods and 5 cubes. Add 3 rods.",
    "sources": [
     "Warm-up 4",
-    "We Do (slide 10)"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -68,12 +68,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 13 more"
    ]
   },
@@ -89,8 +89,8 @@
    "used_in": "lesson",
    "example": "Write each list on number cards.",
    "sources": [
-    "We Do (slide 14)",
-    "You Do (slide 23)",
+    "We Do (slide 15)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },

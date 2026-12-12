@@ -27,6 +27,7 @@
   "1c74d69aaa": "Fewer: check 8,600, 8,340 and 9,105 only. Ask, closer to 9,000?",
   "8e4efb1dc9": "Fewer: nearest 10 and 1,000 only. Say the column to check first.",
   "86ebe6261e": "Fewer: check 2,400, 2,500 and 2,950 only. Ask, closer to 2,000 or 3,000?",
-  "7df52d98fc": "Prerequisite first: QR 1 = 100 dh. Then ask, how many dirhams in 2 of them?"
+  "7df52d98fc": "Prerequisite first: QR 1 = 100 dh. Then ask, how many dirhams in 2 of them?",
+  "835d1115c1": "Smaller: 3 + 1 first, then 3 hundreds + 1 hundred, then 3 thousands + 1 thousand."
  }
 }

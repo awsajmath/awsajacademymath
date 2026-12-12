@@ -25,6 +25,7 @@
   "3caf627072": "Give the first step: common factors 1, 2, 4, 8 are written. Student picks the greatest.",
   "438690963c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c11f103409": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "5e8bbf7550": "Prerequisite first: 15 × 3 = 45, so 15 is a factor of 45. Then check 5."
+  "5e8bbf7550": "Prerequisite first: 15 × 3 = 45, so 15 is a factor of 45. Then check 5.",
+  "f5b704b32e": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8."
  }
 }

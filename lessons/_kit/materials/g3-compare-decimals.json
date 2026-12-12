@@ -26,11 +26,11 @@
     "Warm-up 3",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "You Do (slide 13)",
+    "I Do (slide 10)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 3 more"
    ]
   },
@@ -48,7 +48,7 @@
    "sources": [
     "Warm-up 1",
     "Check 7",
-    "We Do (slide 12)"
+    "We Do (slide 13)"
    ]
   },
   {
@@ -63,7 +63,7 @@
    "used_in": "lesson",
    "example": "Make a floor number line from 2 to 3.2 in tenths. Stand on 2.5.",
    "sources": [
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {
@@ -79,12 +79,12 @@
    "example": "Shade 0.63 and 0.7 on 2 hundred squares: 6 tenths < 7 tenths.",
    "sources": [
     "Warm-up 2",
-    "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 1",
-    "You Do (slide 19)",
-    "You Do (slide 21)",
-    "You Do (slide 23)"
+    "You Do (slide 20)",
+    "You Do (slide 22)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -99,7 +99,7 @@
    "used_in": "lesson",
    "example": "Build 0.34. Try each digit card in 0.3_.",
    "sources": [
-    "You Do (slide 15)",
+    "You Do (slide 16)",
     "3 · ★★★"
    ]
   }

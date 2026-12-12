@@ -27,9 +27,9 @@
    "example": "Make 8 rows of 7 counters.",
    "sources": [
     "Warm-up 1",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 22)"
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -45,7 +45,7 @@
    "example": "Make a 6 by 4 rectangle with cm cubes or on a geoboard.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)"
+    "I Do (slide 8)"
    ]
   },
   {
@@ -61,13 +61,13 @@
    "example": "Make a train of 17 cubes.",
    "sources": [
     "Check 6",
-    "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
     "1 · ★",
-    "You Do (slide 20)",
     "You Do (slide 21)",
-    "You Do (slide 24)"
+    "You Do (slide 22)",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -82,9 +82,9 @@
    "used_in": "lesson",
    "example": "Make the shape with string round pegs on a geoboard.",
    "sources": [
-    "I Do (slide 7)",
-    "You Do (slide 19)",
-    "You Do (slide 23)"
+    "I Do (slide 8)",
+    "You Do (slide 20)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -100,8 +100,8 @@
    "example": "Make a 6 by 4 rectangle with cm cubes or on a geoboard.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
-    "You Do (slide 19)"
+    "I Do (slide 8)",
+    "You Do (slide 20)"
    ]
   },
   {
@@ -116,14 +116,14 @@
    "used_in": "lesson",
    "example": "Cut the shape from grid paper (10 by 8).",
    "sources": [
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 12)",
+    "I Do (slide 10)",
     "We Do (slide 13)",
-    "You Do (slide 15)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
     "2 · ★★",
     "Exit 1",
-    "You Do (slide 22)",
+    "You Do (slide 23)",
     "... 2 more"
    ]
   },

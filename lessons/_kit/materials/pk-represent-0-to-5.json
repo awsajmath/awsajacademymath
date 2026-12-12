@@ -25,13 +25,13 @@
    "example": "Put 5 counters on a five frame: full.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 9 more"
    ]
   },
@@ -48,7 +48,7 @@
    "example": "Put 3 cubes on one pan and a leaf on the other.",
    "sources": [
     "Warm-up 3",
-    "We Do (slide 10)"
+    "We Do (slide 11)"
    ]
   },
   {
@@ -63,13 +63,13 @@
    "used_in": "lesson",
    "example": "Put 4 counters on a five frame.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 12)",
-    "You Do (slide 18)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
     "You Do (slide 19)",
     "You Do (slide 20)",
+    "You Do (slide 21)",
     "Support line (Student sheet note)"
    ]
   },
@@ -86,10 +86,10 @@
    "example": "Hold up number cards 2, 0, 4.",
    "sources": [
     "Check 6",
-    "We Do (slide 9)",
-    "You Do (slide 13)",
+    "We Do (slide 10)",
     "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "2 · ★",
     "3 · ★"
@@ -107,7 +107,7 @@
    "used_in": "lesson",
    "example": "Take 3 shells or counters from a pile.",
    "sources": [
-    "We Do (slide 11)"
+    "We Do (slide 12)"
    ]
   },
   {

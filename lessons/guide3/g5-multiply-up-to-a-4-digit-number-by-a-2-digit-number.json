@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we multiply up to a 4-digit number by a 2-digit number.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to multiply a 4-digit number by a 1-digit number.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 147 × 6?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 × 60?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Multiply by the ones, then by the tens, then add.",
    "ask": "What is 1,207 × 6?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Add the 2 partial products.",
    "ask": "What is 1,207 × 36?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Estimate first: 4,000 × 30 = 120,000.",
    "ask": "What is 4,267 × 34?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Work out 356 × 7, then 356 × 40.",
    "ask": "What is 356 × 47?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Work out 1,235 × 3, then 1,235 × 50.",
    "ask": "What is 1,235 × 53?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Let's check the ones digit, as Eva says.",
    "ask": "Is Eva correct?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 4,036 × 24?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "The tens row needs a 0.",
    "ask": "What is 2,413 × 23?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Estimate first: 5,000 × 30.",
    "ask": "What is your answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Round first.",
    "ask": "Which is the best estimate for 2,031 × 29?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "2 steps: how many tiles, then the cost.",
    "ask": "What is your answer?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the best estimate for 2,031 × 29?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 312 × 23?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Work out both products.",
    "ask": "Which sign goes in the box?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find all the spaces, then subtract the cars.",
    "ask": "How many empty spaces are there?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Try the smallest 4-digit and 2-digit numbers.",
    "ask": "Is Dexter right?",
    "look_for": {

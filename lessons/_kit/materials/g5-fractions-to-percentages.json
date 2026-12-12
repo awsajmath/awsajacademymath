@@ -29,13 +29,13 @@
    "example": "Shade 1 half, 7 tenths and 2 fifths on 3 hundred squares.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 11 more"
    ]
   },
@@ -66,11 +66,11 @@
    "used_in": "lesson",
    "example": "Lay a 100 square. Split it into 10 equal parts (10 squares each), e.g. with string or color.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "You Do (slide 13)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "2 · ★★",
     "Exit 1",
@@ -89,8 +89,8 @@
    "used_in": "lesson",
    "example": "Split a hundred square into 20 parts of 5 squares.",
    "sources": [
-    "We Do (slide 11)",
-    "You Do (slide 15)",
+    "We Do (slide 12)",
+    "You Do (slide 16)",
     "3 · ★★★"
    ]
   },

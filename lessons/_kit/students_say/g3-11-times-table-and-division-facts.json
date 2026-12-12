@@ -25,6 +25,7 @@
   "bfb915e2bb": "A *multiple* of 11 / is in the 11s count. | [22], [88] and [121]. / 45 is not.",
   "9d007a2acf": "I check *each side*. / 11 × 10 is 10 tens / and 1 ten. | 11 × 8 = 88: [true]. / 11 × 10 = 1,010: [false]. / 99 ÷ 11 = 9: [true].",
   "215baec0cb": "11 groups of 11 is / 10 groups of 11 / and *1 more 11*. | 10 × 11 = [110]. / 110 + 11 = [121].",
-  "c00a1830bc": "11 groups of 11 is / 10 groups of 11 / and *1 more 11*. | 10 × 11 = [110]. / 110 + 11 = [121]. / 11 × 11 = [121]."
+  "c00a1830bc": "11 groups of 11 is / 10 groups of 11 / and *1 more 11*. | 10 × 11 = [110]. / 110 + 11 = [121]. / 11 × 11 = [121].",
+  "4c3d71e370": "11 is *10 and 1*. / × 10, then add 1 more group. | 6 × 11 = [66]. / 2 × 11 = [22]."
  }
 }
