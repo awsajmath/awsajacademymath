@@ -28,6 +28,7 @@ import multdiv_params  # noqa: E402  (the Multiplication and Division types' own
 import measure_params  # noqa: E402  (the Measurement types' and the mean's own wording and size-class params)
 import clockmoney_params  # noqa: E402  (clock_read and money_count: the lesson's own question, frame and size)
 import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, jug, dial or thermometer style)
+import compare_params  # noqa: E402  (the PK / K picture comparisons: the lesson's words, objects and Harder kind)
 import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 
@@ -479,6 +480,8 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(balance_params.wording(t, text, answer, pic, grade))  # the lesson's balance style, question and tier
         P["key"] = None  # the tier is set here (no numbers to size it by)
         return P
+    if t in ("cmp_length", "cmp_height", "cmp_capacity"):
+        P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))

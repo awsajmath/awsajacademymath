@@ -1275,17 +1275,19 @@
     }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
-    if (ch.style === 'circle') {
+    if (ch.style === 'circle' || ch.style === 'picture') {
+      // style 'picture' (strands/compare.js): the things drawn in the picture ARE the choices (PK cannot read words); the
+      // child circles one in the picture, the items only name them for the key ("the pink worm (top)", or the letter A)
       // circle in place (DESIGN_RULES 2: when the choices ARE the question): no letters; the answer is the circled item
       var it = ch.items.map(String), right = it[ch.right], why = ch.why || [];
       if (it.some(function (x, i) { return i !== ch.right && !why[i]; })) throw new Error('circle choices: every wrong item names its mistake');
-      p.choices = { style: 'circle', items: it, letters: [], right: ch.right, why: why };
+      p.choices = { style: ch.style, items: it, letters: [], right: ch.right, why: why };
       // circle a word in a printed sentence (L4 balances): ch.pre / ch.post are the words around the items
       // ("The melon is" heavier / lighter "than the apple."); the renderers draw them on the same line
       if (ch.pre != null || ch.post != null) { p.choices.pre = String(ch.pre || ''); p.choices.post = String(ch.post || ''); }
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
-      p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
+      if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
       return;
     }
     var L = LETTERS[ch.right];
