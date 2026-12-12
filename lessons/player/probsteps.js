@@ -1943,7 +1943,7 @@
   function tag(x, y, s, role, size) {
     size = size || 30; const w = Math.max(size * 1.1, String(s).length * size * 0.6 + size * 0.7), h = size * 1.35;
     if (role === 'call') return `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 2).toFixed(1)}" fill="#EAF2FC" stroke="#1565C0" stroke-width="2.5"/>` + T(x, y, s, ` text-anchor="middle" font-size="${size}" fill="#0D47A1" font-weight="700"`);
-    const box = role === 'resnow' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="${C.nowFill}" stroke="${C.now}" stroke-width="3"/>`
+    const box = role === 'resnow' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="#fff" stroke="${C.res}" stroke-width="3.5"/>`   // the answer as it lands: the plain blue answer box, no gold (Tim 11 Dec)
       : role === 'res' ? `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h * 0.78).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h / 4).toFixed(1)}" fill="#fff" stroke="${C.res}" stroke-width="3.5"/>` : '';
     return box + T(x, y, s, ` text-anchor="middle" font-size="${size}"` + roleTxt(role));
   }
@@ -2118,6 +2118,10 @@
       if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
       else { res = dig(p.r, j); }
       const crossed = p.op === '-' && Object.entries(ex).some(([k, e]) => e.from === j && exOn(+k));   // only once its own exchange is done   // the exchanged digit is crossed out on the exchange step
+      // an exchange across a zero (4,503 − 2,178: 5 hundreds → 4, the 0 tens → 10 → 9, the ones 13): the zero is crossed
+      // out and 9 written above it (random check, 12 Dec)
+      if (p.op === '-' && Object.entries(ex).some(([k, e]) => exOn(+k) && e.from > j && +k < j))
+        s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j), 108, '9', ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
       if (shown || (p.op === '-' && exOn(j)) || crossed) {
         if (p.op === '+' && c && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
         // Tim, 11 Dec: an exchange crosses out the digit and writes the new amount above it (the 5 ones crossed out, 15
