@@ -224,8 +224,11 @@
     },
     build: function (v, P) {
       var b = v.w - v.a, r = mulberry(v.ctx || 1);
-      var frame = v.miss ? fmt(v.a) + ' + [] = ' + fmt(v.w) : '[] + ' + fmt(v.a) + ' = ' + fmt(v.w);
-      var pic = v.miss ? partWhole(fmt(v.w), fmt(v.a), '?') : partWhole(fmt(v.w), '?', fmt(v.a));
+      // the lesson's form (addsub_bondwf, addsub_bondmake): the whole first (8 = 3 + []), or "3 and [] make 8."
+      var frame = P.form === 'wf' ? fmt(v.w) + ' = ' + (v.miss ? fmt(v.a) + ' + []' : '[] + ' + fmt(v.a))
+        : P.form === 'make' ? fmt(v.a) + ' and [] make ' + fmt(v.w) + '.'
+          : v.miss ? fmt(v.a) + ' + [] = ' + fmt(v.w) : '[] + ' + fmt(v.a) + ' = ' + fmt(v.w);
+      var pic = v.miss || P.form === 'make' ? partWhole(fmt(v.w), fmt(v.a), '?') : partWhole(fmt(v.w), '?', fmt(v.a));
       var steps = [
         { text: 'Find the whole and the part we know.', change: 'whole ' + v.w + ', part ' + v.a, say: 'The whole is ' + v.w + '. One part is ' + v.a + '.' },
         { text: 'Count on from the part to the whole.', change: v.a + ' to ' + v.w, say: v.w === 1000 ? 'Count on in hundreds, then in tens.' : v.w === 100 ? 'Count on in tens, then in ones.' : 'Count on from ' + v.a + ' to ' + v.w + '.' },
@@ -277,6 +280,19 @@
       var ten = add ? Math.ceil((v.a + 1) / 10) * 10 : Math.floor((v.a - 1) / 10) * 10;
       if ((add ? ans > ten : ans < ten) && ten % 10 === 0 && ten !== v.a) steps.push({ text: 'Stop at the ten on the way.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + Math.abs(ten - v.a) + ' = ' + fmt(ten), say: 'First hop to ' + fmt(ten) + '. Then ' + Math.abs(ans - ten) + ' more.' });
       steps.push({ text: 'Read where you land.', change: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = ' + fmt(ans), say: 'We land on ' + fmt(ans) + '.' });
+      if (P.form === 'start') {
+        // the lesson's form (addsub_counton, addsub_countback): "Start at 18. Count back 5. Where do you end?", no picture
+        var seq = [];
+        for (var q = 1; q <= v.b; q++) seq.push(fmt(v.a + (add ? q : -q)));
+        return {
+          prompt: 'Start at ' + fmt(v.a) + '. Count ' + (add ? 'on ' : 'back ') + v.b + '. Where do you end?', frame: 'I end at [].', picture: '', ans: [fmt(ans)],
+          steps: [
+            { text: 'Start at ' + fmt(v.a) + '.', change: 'start at ' + fmt(v.a), say: 'Say ' + fmt(v.a) + ' in your head. Do not count it.' },
+            { text: 'Count ' + (add ? 'on ' : 'back ') + v.b + '. One finger for each.', change: seq.join(', '), say: 'Count ' + v.b + ' numbers, one finger for each.' },
+            { text: 'The last number is where you end.', change: 'I end at ' + fmt(ans), say: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = ' + fmt(ans) + '.' }],
+          mistake: fmt(add ? ans - 1 : ans + 1) + ' = counted the start number.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans) }
+        };
+      }
       return {
         prompt: 'Use the number line.', frame: fmt(v.a) + ' ' + sym(v.op) + ' ' + v.b + ' = []',
         story: story(r, P, ['{name} hops on the number line.', '{name} counts ' + (add ? 'on' : 'back') + ' with hops.']),
@@ -360,8 +376,8 @@
     return out;
   }
   Regen.register('addsub_column', {
-    label: 'Column addition and subtraction', grades: ['G2', 'G3', 'G4'],
-    defaults: { G2: { D: 3, ex: 1 }, G3: { D: 3, ex: 2 }, G4: { D: 5, ex: 1 } },
+    label: 'Column addition and subtraction', grades: ['G2', 'G3', 'G4', 'G5'],
+    defaults: { G2: { D: 3, ex: 1 }, G3: { D: 3, ex: 2 }, G4: { D: 5, ex: 1 }, G5: { D: 6, ex: 2 } },
     tiers: function () {
       var list = [{ D: 2, ex: 0, simple: 1 }, { D: 2, ex: 1 }];
       for (var D = 3; D <= 6; D++) { list.push({ D: D, ex: 0, simple: 1 }); list.push({ D: D, ex: 1 }); list.push({ D: D, ex: 2 }); }
@@ -581,8 +597,12 @@
         : [
         { text: 'Two groups, the same size.', change: v.n + ' and ' + v.n, say: 'A double has two equal groups.' },
         { text: 'Add the two groups.', change: v.n + ' + ' + v.n + ' = ' + d, say: 'Double ' + v.n + ' is ' + d + '.' }];
+      // the lesson's form (addsub_doubleis, addsub_doubleis2): "Double 4 is []." (and "4 + 4 = []" under it)
+      var form = P.form === 'is' || P.form === 'is2';
       return {
-        prompt: 'Find the double.', frame: v.n + ' + ' + v.n + ' = []', picture: pic, ans: [String(d)], steps: steps,
+        prompt: P.form === 'is2' ? 'Complete the sentences.' : form ? 'Complete the sentence.' : 'Find the double.',
+        frame: P.form === 'is2' ? 'Double ' + v.n + ' is [].\n' + v.n + ' + ' + v.n + ' = []' : form ? 'Double ' + v.n + ' is [].' : v.n + ' + ' + v.n + ' = []',
+        picture: pic, ans: P.form === 'is2' ? [String(d), String(d)] : [String(d)], steps: steps,
         story: P.story ? K.storyName(mulberry(v.n * 31 + 7)) + ' makes a double.' : '',
         mistake: v.n === 1 ? '1 = counted only one group.' : (v.n + 1) + ' = said the next number, not the double.', meta: { n: v.n, max: d, pic: !!v.pic }
       };
@@ -966,6 +986,331 @@
       { label: 'K, 16 is 10 and []', params: { grade: 'K', tier: 0 }, values: { w: 16, a: 10, k: 'teen1' }, src: 'KG · Understand 14, 15 and 16 · "Complete the part-whole model. 16 is 10 and []." (exact)' },
       { label: 'G1, 48 in tens and ones', params: { grade: 'G1', tier: 2 }, values: { w: 48, a: 40, k: 'tens' }, src: 'Grade 1 · Partition numbers to 100 · "Complete the part-whole model." 40 and 8 (exact)' },
       { label: 'G1, 46 is 30 and []', params: { grade: 'G1', tier: 3 }, values: { w: 46, a: 30, k: 'flex' }, src: 'Grade 1 · Flexibly partition numbers · "Complete the part-whole model. 46 = 30 + []" (exact)' }]
+  });
+
+  // ======================================================================== round 1 for the lesson problems (L2, 11 Dec)
+  // The rules file sends a type only the grade and the lesson problem's size (coverage_strands.params_for), so a lesson
+  // form that must stay (its operation, the whole first, "Double 4 is []." ...) is a type name of its own: a variant is
+  // the same generator with that form fixed.
+  function variant(name, base, fixed, extra) {
+    var B = Regen.TYPES[base], merge = function (P) { return Object.assign({}, P, fixed); };
+    var def = {
+      label: B.label, grades: B.grades, defaults: B.defaults, kindParam: B.kindParam,
+      tiers: function (P) { return B.tiers(merge(P)); },
+      pick: function (r, t, P) { return B.pick(r, t, merge(P)); },
+      build: function (v, P) { return B.build(v, merge(P)); }
+    };
+    if (B.defaultTier) def.defaultTier = function (P, list) { return B.defaultTier(merge(P), list); };
+    Regen.register(name, Object.assign(def, extra || {}));
+  }
+  variant('addsub_bondwf', 'addsub_bond', { form: 'wf' }, { label: 'Number bonds: the whole first (8 = 3 + [])' });
+  variant('addsub_bondmake', 'addsub_bond', { form: 'make' }, { label: 'Number bonds: 3 and [] make 8' });
+  variant('addsub_doubleis', 'addsub_double', { form: 'is' }, { label: 'Doubles: Double 4 is []' });
+  variant('addsub_doubleis2', 'addsub_double', { form: 'is2' }, { label: 'Doubles: Double 4 is [], 4 + 4 = []', grades: ['K'] }); // K: the two lines fit the card with the ten frames
+  variant('addsub_counton', 'addsub_numberline', { form: 'start', op: '+' }, { label: 'Start at a number. Count on.', grades: ['K', 'G1', 'G2'] });
+  variant('addsub_countback', 'addsub_numberline', { form: 'start', op: MINUS }, { label: 'Start at a number. Count back.', grades: ['K', 'G1', 'G2'] });
+
+  // ------------------------------------------------------------ 15. a bare fact or calculation: 9 + 7 = [], 55 + 37 = []
+  // The lessons' Check boxes and "Find 18 - 8." problems: one line, no picture. Kinds, easiest first:
+  //   w5 within 5 | w10 within 10 | w20 across 10 (9 + 7, 14 - 5) | 2d1 a 2-digit number and ones, no new ten (34 + 5)
+  //   2d1x across a ten (38 + 5) | 2d10 add or take tens (45 + 30) | 2d2 two 2-digit numbers, no exchange | 2d2x one exchange
+  //   3d2x a 3-digit and a 2-digit number, one exchange in the ones (the Harder step after 2d2x)
+  // P.kind (fixed by the variant): 'fact' facts and a 2-digit number with ones (addsub_add, addsub_sub); 'two' two
+  // 2-digit numbers (addsub_add2, addsub_add2x, addsub_sub2, addsub_sub2x: Same without or with an exchange, P.ex);
+  // 'all' every kind (addsub_diffis)
+  var CALC_ALL = ['w5', 'w10', 'w20', '2d1', '2d1x', '2d10', '2d2', '2d2x', '3d2x'];
+  var CALC_KIND = { fact: CALC_ALL.slice(0, 5), two: CALC_ALL.slice(5), all: CALC_ALL };
+  function calcTiers(P) { return CALC_KIND[P.kind || 'fact'].map(function (k) { return { k: k, simple: 1 }; }); }
+  function calcDefault(P, list) {
+    var want = P.kind === 'two' ? (P.ex ? '2d2x' : '2d2') : P.kind === 'all' ? { K: 'w10', G1: 'w20', G2: '2d1x', G3: '2d2', G4: '2d2' }[P.grade] : { K: 'w10', G1: 'w20', G2: 'w20', G3: 'w20', G4: 'w20' }[P.grade];
+    for (var i = 0; i < list.length; i++) if (list[i].k === want) return i;
+    return 1;
+  }
+  function calcPick(r, k, op) {
+    var add = op === '+';
+    for (var tries = 0; tries < 2000; tries++) {
+      var a, b;
+      if (k === 'w5' || k === 'w10') {
+        var top = k === 'w5' ? ri(r, 2, 5) : ri(r, 6, 10);
+        b = ri(r, 1, top - 1); a = add ? top - b : top;
+      } else if (k === 'w20') {
+        if (add) { a = ri(r, 2, 9); b = ri(r, 2, 9); if (a + b < 11) continue; }
+        else { a = ri(r, 11, 18); b = ri(r, 2, 9); if (a - b >= 10) continue; }
+      } else if (k === '2d1' || k === '2d1x') {
+        a = ri(r, 21, 98); b = ri(r, 2, 9);
+        var cr = add ? a % 10 + b >= 10 : a % 10 < b;
+        if (cr !== (k === '2d1x') || (add && a + b > 99) || a % 10 === 0) continue;
+      } else if (k === '2d10') {
+        a = ri(r, 11, 89); b = 10 * ri(r, 1, 8);
+        if (a % 10 === 0 || (add ? a + b > 99 || a + b <= 20 : b >= a || a <= 20)) continue;
+      } else if (k === '3d2x') {
+        a = ri(r, 101, 899); b = ri(r, 11, 89);
+        if (a % 10 === 0 || b % 10 === 0) continue;
+        var t1 = Math.floor(a / 10) % 10, t2 = Math.floor(b / 10) % 10;
+        if (add ? a % 10 + b % 10 < 10 || t1 + t2 + 1 >= 10 : a % 10 >= b % 10 || t1 - 1 < t2) continue; // one exchange, in the ones
+      } else {
+        a = ri(r, 21, 89); b = ri(r, 11, 78);
+        if (a % 10 === 0 || b % 10 === 0) continue;
+        if (!add && b >= a) { var x = a; a = b; b = x; }
+        if (!add && a === b) continue;
+        var ex = add ? a % 10 + b % 10 >= 10 : a % 10 < b % 10;
+        if (ex !== (k === '2d2x') || (add && a + b > 99)) continue;
+      }
+      if (b < 1 || calc(a, op, b) < 0 || !add && a === b) continue;
+      return { a: a, b: b, op: op };
+    }
+    throw new Error('addsub_calc ' + k);
+  }
+  function calcSteps(k, a, op, b) {
+    var add = op === '+', ans = calc(a, op, b), S = sym(op), big = Math.max(a, b), small = Math.min(a, b), seq = [];
+    var last = { text: 'Write the answer.', change: fmt(a) + ' ' + S + ' ' + fmt(b) + ' = ' + fmt(ans), say: fmt(a) + (add ? ' plus ' : ' minus ') + fmt(b) + ' is ' + fmt(ans) + '.' };
+    if (k === 'w5' || k === 'w10') {
+      for (var i = 1; i <= (add ? small : b); i++) seq.push(add ? big + i : a - i);
+      return [{ text: add ? 'Start at the bigger number.' : 'Start at ' + a + '.', change: 'start at ' + (add ? big : a), say: add ? 'Put ' + big + ' in your head.' : 'Put ' + a + ' in your head.' },
+        { text: (add ? 'Count on ' : 'Count back ') + (add ? small : b) + '.', change: seq.join(', '), say: 'One finger for each number.' }, last];
+    }
+    if (k === 'w20') {
+      if (add) return [{ text: 'Make 10 first.', change: big + ' + ' + (10 - big) + ' = 10', say: big + ' and ' + (10 - big) + ' make 10.' },
+        { text: 'Add the rest.', change: '10 + ' + (small - (10 - big)) + ' = ' + ans, say: 'Split ' + small + ' into ' + (10 - big) + ' and ' + (small - (10 - big)) + '.' }, last];
+      return [{ text: 'Take away to get to 10.', change: a + ' ' + MINUS + ' ' + (a - 10) + ' = 10', say: 'Split ' + b + ' into ' + (a - 10) + ' and ' + (b - (a - 10)) + '.' },
+        { text: 'Take away the rest.', change: '10 ' + MINUS + ' ' + (b - (a - 10)) + ' = ' + ans, say: 'Then take away ' + (b - (a - 10)) + ' more.' }, last];
+    }
+    if (k === '2d1') return [{ text: (add ? 'Add the ones.' : 'Take away the ones.'), change: a % 10 + ' ' + S + ' ' + b + ' = ' + calc(a % 10, op, b), say: 'Only the ones change.' },
+      { text: 'The tens stay the same.', change: Math.floor(a / 10) + ' tens', say: 'We do not make a new ten.' }, last];
+    if (k === '2d1x') {
+      var ten = add ? a + 10 - a % 10 : a - a % 10, first = Math.abs(ten - a);
+      return [{ text: add ? 'Add to the next ten.' : 'Take away to the ten.', change: fmt(a) + ' ' + S + ' ' + first + ' = ' + fmt(ten), say: 'Split ' + b + ' into ' + first + ' and ' + (b - first) + '.' },
+        { text: add ? 'Add the rest.' : 'Take away the rest.', change: fmt(ten) + ' ' + S + ' ' + (b - first) + ' = ' + fmt(ans), say: 'Then ' + (b - first) + ' more.' }, last];
+    }
+    if (k === '2d10') return [{ text: add ? 'Add the tens.' : 'Take away the tens.', change: Math.floor(a / 10) + ' tens ' + S + ' ' + b / 10 + ' tens = ' + Math.floor(ans / 10) + ' tens', say: 'Count in tens.' },
+      { text: 'The ones stay the same.', change: a % 10 + ' ones', say: 'Only the tens change.' }, last];
+    var o1 = a % 10, o2 = b % 10, t1 = Math.floor(a / 10) % 10, t2 = Math.floor(b / 10) % 10, ta = Math.floor(ans / 10) % 10;
+    var hund = k === '3d2x' ? [{ text: 'The hundreds stay the same.', change: Math.floor(a / 100) + ' hundreds', say: 'No exchange in the tens.' }] : [];
+    if (k === '2d2') return [{ text: add ? 'Add the ones.' : 'Subtract the ones.', change: o1 + ' ' + S + ' ' + o2 + ' = ' + calc(o1, op, o2), say: 'Start with the ones.' },
+      { text: add ? 'Add the tens.' : 'Subtract the tens.', change: t1 + ' ' + S + ' ' + t2 + ' = ' + ta, say: 'Then the tens.' }, last];
+    if (add) return [{ text: 'Add the ones. Exchange 10 ones for 1 ten.', change: o1 + ' + ' + o2 + ' = ' + (o1 + o2), say: (o1 + o2) + ' ones is 1 ten and ' + (o1 + o2 - 10) + ' ones.' },
+      { text: 'Add the tens and the new ten.', change: t1 + ' + ' + t2 + ' + 1 = ' + ta, say: 'Do not forget the new ten.' }].concat(hund, [last]);
+    return [{ text: 'Not enough ones. Exchange 1 ten for 10 ones.', change: (o1 + 10) + ' ' + MINUS + ' ' + o2 + ' = ' + (o1 + 10 - o2), say: 'We cannot take ' + o2 + ' from ' + o1 + '.' },
+      { text: 'Subtract the tens. One ten is gone.', change: (t1 - 1) + ' ' + MINUS + ' ' + t2 + ' = ' + ta, say: 'We used one ten.' }].concat(hund, [last]);
+  }
+  function calcMistake(k, a, op, b) {
+    var ans = calc(a, op, b);
+    if (k === '2d2x' || k === '3d2x') return fmt(noExchange(a, b, op)) + (op === '+' ? ' = forgot the new ten.' : ' = took the smaller digit from the bigger.');
+    if (k === '2d1x') return fmt(op === '+' ? ans - 10 : ans + 10) + (op === '+' ? ' = did not make the new ten.' : ' = did not take a ten.');
+    if (k === '2d10') return fmt(calc(a, op, b / 10)) + ' = ' + (op === '+' ? 'added' : 'took away') + ' ones, not tens.';
+    if (k === '2d2') return fmt(op === '+' ? Math.abs(a - b) : a + b) + (op === '+' ? ' = subtracted instead of adding.' : ' = added instead of subtracting.');
+    return fmt(op === '+' ? ans - 1 : ans + 1) + ' = counted the start number.';
+  }
+  Regen.register('addsub_add', {
+    label: 'Add: a fact or a calculation', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    defaults: {},
+    tiers: calcTiers, defaultTier: calcDefault,
+    pick: function (r, t, P) { return calcPick(r, t.k, P.op || '+'); },
+    build: function (v, P) {
+      var k = 'w5', ans = calc(v.a, v.op, v.b);
+      // the kind from the numbers (the same test as pick)
+      var add = v.op === '+', top = add ? v.a + v.b : v.a, other = add ? Math.min(v.a, v.b) : v.b;
+      if (top <= 5) k = 'w5'; else if (top <= 10) k = 'w10'; else if (top <= 20) k = 'w20';
+      else if (other < 10) k = (add ? v.a % 10 + v.b >= 10 : v.a % 10 < v.b) ? '2d1x' : '2d1';
+      else if (other % 10 === 0 || add && Math.max(v.a, v.b) % 10 === 0) k = '2d10';
+      else if (Math.max(v.a, v.b) > 99) k = '3d2x';
+      else k = (add ? v.a % 10 + v.b % 10 >= 10 : v.a % 10 < v.b % 10) ? '2d2x' : '2d2';
+      var e = fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b);
+      if (P.form === 'diff') {
+        // "Find the difference." The difference between 7 and 4 is [].
+        var st = calcSteps(k, v.a, v.op, v.b);
+        st.unshift({ text: 'The difference: take the smaller from the bigger.', change: e, say: 'Difference means subtract.' });
+        if (st.length > 4) st.splice(1, 1);
+        st[st.length - 1] = { text: 'Write the difference.', change: e + ' = ' + fmt(ans), say: 'The difference between ' + fmt(v.a) + ' and ' + fmt(v.b) + ' is ' + fmt(ans) + '.' };
+        return {
+          prompt: 'Find the difference.', frame: 'The difference between ' + fmt(v.a) + ' and ' + fmt(v.b) + ' is [].', picture: '', ans: [fmt(ans)], steps: st,
+          mistake: fmt(v.a + v.b) + ' = added, not found the difference.', meta: { a: v.a, b: v.b, op: v.op, k: k, max: Math.max(v.a, v.b) }
+        };
+      }
+      return {
+        prompt: 'Find ' + e + '.', frame: e + ' = []', picture: '', ans: [fmt(ans)], steps: calcSteps(k, v.a, v.op, v.b),
+        mistake: calcMistake(k, v.a, v.op, v.b), meta: { a: v.a, b: v.b, op: v.op, k: k, max: Math.max(v.a, v.b, ans) }
+      };
+    }
+  });
+  variant('addsub_sub', 'addsub_add', { op: MINUS }, { label: 'Subtract: a fact or a calculation' });
+  variant('addsub_add2', 'addsub_add', { kind: 'two', ex: 0 }, { label: 'Add two 2-digit numbers (no exchange)', grades: ['G1', 'G2', 'G3', 'G4'] });
+  variant('addsub_add2x', 'addsub_add', { kind: 'two', ex: 1 }, { label: 'Add two 2-digit numbers (an exchange)', grades: ['G1', 'G2', 'G3', 'G4'] });
+  variant('addsub_sub2', 'addsub_add', { op: MINUS, kind: 'two', ex: 0 }, { label: 'Subtract two 2-digit numbers (no exchange)', grades: ['G1', 'G2', 'G3', 'G4'] });
+  variant('addsub_sub2x', 'addsub_add', { op: MINUS, kind: 'two', ex: 1 }, { label: 'Subtract two 2-digit numbers (an exchange)', grades: ['G1', 'G2', 'G3', 'G4'] });
+  variant('addsub_diffis', 'addsub_add', { op: MINUS, form: 'diff', kind: 'all' }, { label: 'Find the difference between two numbers' });
+
+  // ------------------------------------------------------------ 16. find the whole (part-whole model, the whole is "?")
+  // "Find the whole." Kinds: within 5, within 10, within 20, 2-digit, tens to a 3-digit whole (150 and 130), 3-digit.
+  var WHOLE_TIERS = [{ k: 'w5', simple: 1 }, { k: 'w10', simple: 1 }, { k: 'w20', simple: 1 }, { k: '2d', simple: 1 }, { k: 'tens3', simple: 1 }, { k: '3d', simple: 1 }];
+  Regen.register('addsub_whole', {
+    label: 'Find the whole (part-whole model)', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    defaults: { K: 1, G1: 2, G2: 3, G3: 4, G4: 4 },
+    tiers: function () { return WHOLE_TIERS; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 800; tries++) {
+        var a, b, w;
+        if (t.k === 'w5') { w = ri(r, 2, 5); a = ri(r, 1, w - 1); }
+        else if (t.k === 'w10') { w = ri(r, 6, 10); a = ri(r, 1, w - 1); }
+        else if (t.k === 'w20') { w = ri(r, 11, 20); a = ri(r, 2, w - 2); }
+        else if (t.k === '2d') { w = ri(r, 21, 99); a = ri(r, 11, w - 11); }
+        else if (t.k === 'tens3') { w = 10 * ri(r, 11, 99); a = 10 * ri(r, 3, w / 10 - 3); if (w % 100 === 0) continue; }
+        else { w = ri(r, 101, 999); a = ri(r, 21, w - 21); if (a % 10 === 0 || (w - a) % 10 === 0) continue; }
+        b = w - a;
+        if (a === b) continue;
+        return { a: a, b: b, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('addsub_whole');
+    },
+    build: function (v, P) {
+      var w = v.a + v.b, A = fmt(v.a), B = fmt(v.b), W = fmt(w), first = P.form === 'first';
+      return {
+        prompt: first ? 'Put the whole first. Complete.' : P.form === 'parts' ? 'The parts are ' + A + ' and ' + B + '. Write the whole.' : 'Find the whole.',
+        frame: first ? '[] = ' + A + ' + ' + B : 'The whole is [].',
+        picture: partWhole('?', A, B), ans: [W],
+        steps: [
+          { text: 'Find the two parts.', change: A + ' and ' + B, say: 'The parts are ' + A + ' and ' + B + '.' },
+          { text: 'Add the parts to find the whole.', change: A + ' + ' + B, say: 'Part plus part makes the whole.' },
+          { text: first ? 'Write the whole first.' : 'Write the whole.', change: W + ' = ' + A + ' + ' + B, say: 'The whole is ' + W + '.' }],
+        mistake: fmt(Math.abs(v.a - v.b)) + ' = subtracted the parts, not added them.', meta: { a: v.a, b: v.b, max: w }
+      };
+    }
+  });
+  variant('addsub_wholeparts', 'addsub_whole', { form: 'parts' }, { label: 'The parts are 3 and 5. Write the whole.', grades: ['K', 'G1'] });
+  variant('addsub_wholefirst', 'addsub_whole', { form: 'first' }, { label: 'Find the whole and write it first ([] = 5 + 3)', grades: ['K', 'G1'] });
+
+  // ------------------------------------------------------------ 17. add and subtract in a column within 5 (K)
+  // Tiers: within 3 and 4 to 5 with objects, then 5 without objects ("Write the answer.").
+  // (The lesson's "Write the answer." problems have no Regenerate: the practice page tells problems apart by prompt, frame
+  // and answer, and a column drawn as a picture with no objects has only 5 answers.)
+  // "Count. Write the answer." The sum goes down (2, + 1, a line) with objects beside it: red counters for the first
+  // number, yellow for the number added, or the last ones crossed out for take away. Without objects: "Write the answer."
+  var KC_TIERS = [{ k: 'w3', pic: 1, simple: 1 }, { k: 'w5', pic: 1, simple: 1 }, { k: 't5', pic: 0, simple: 1 }];
+  function kColumn(a, op, b, pic) {
+    var fs = 60, dx = 56, body = '', add = op === '+', s = 52, x0 = 150;
+    body += '<g data-part="ctop"><text x="' + (dx + 20) + '" y="64" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + '>' + a + '</text></g>';
+    body += '<g data-part="cbot"><text x="22" y="160" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + '>' + sym(op) + '</text>' +
+      '<text x="' + (dx + 20) + '" y="160" text-anchor="middle" font-size="' + fs + '" font-weight="700" ' + F + '>' + b + '</text></g>';
+    body += '<line x1="2" y1="182" x2="' + (dx + 54) + '" y2="182" stroke="#222" stroke-width="4"/>';
+    body += '<rect x="' + (dx - 6) + '" y="192" width="52" height="62" rx="5" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 5"/>';
+    if (pic) {
+      body += '<g data-part="row1">';
+      for (var i = 0; i < a; i++) body += counter(x0 + i * s + s / 2, 44, s, RED) + (!add && i >= a - b ? cross(x0 + i * s + s / 2, 44, s) : '');
+      body += '</g><g data-part="row2">';
+      if (add) for (var j = 0; j < b; j++) body += counter(x0 + j * s + s / 2, 140, s, YEL);
+      body += '</g>';
+    }
+    return svgWrap(pic ? x0 + 5 * s + 4 : dx + 58, 260, body, 'column sum');
+  }
+  Regen.register('addsub_kcolumn', {
+    label: 'Add or take away in a column within 5', grades: ['K'],
+    defaults: { K: 1 },
+    tiers: function () { return KC_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 300; tries++) {
+        var add = P.op ? P.op === '+' : r() < 0.5, top = t.k === 'w3' ? ri(r, 2, 3) : t.k === 't5' ? 5 : ri(r, 4, 5), b = ri(r, 1, top - 1), a = add ? top - b : top;
+        if (a < 1 || b < 1) continue;
+        return { a: a, b: b, op: add ? '+' : MINUS };
+      }
+      throw new Error('addsub_kcolumn');
+    },
+    build: function (v, P, t) {
+      var add = v.op === '+', ans = calc(v.a, v.op, v.b), pic = v.pic == null ? true : v.pic;
+      return {
+        prompt: pic ? 'Count. Write the answer.' : 'Write the answer.', frame: '', picture: kColumn(v.a, v.op, v.b, pic), ans: [String(ans)],
+        steps: [
+          { text: 'Read from the top. Look at the sign.', change: v.a + ', ' + (add ? 'add ' : 'take away ') + v.b, say: add ? 'The sign is add.' : 'The sign is take away.' },
+          pic ? (add ? { text: 'Count all the objects.', change: 'red ' + v.a + ', yellow ' + v.b, say: 'Count the red, then count on the yellow.' }
+            : { text: 'Count the ones not crossed out.', change: v.b + ' crossed out', say: 'Do not count the crossed out ones.' })
+            : { text: add ? 'Count on with your fingers.' : 'Count back with your fingers.', change: (add ? 'count on ' : 'count back ') + v.b, say: 'One finger for each.' },
+          { text: 'Write the answer under the line.', change: v.a + ' ' + sym(v.op) + ' ' + v.b + ' = ' + ans, say: v.a + (add ? ' add ' : ' take away ') + v.b + ' is ' + ans + '.' }],
+        mistake: add ? (v.a + v.b + 1 <= 6 ? (ans + 1) + ' = counted one object twice.' : (ans - 1) + ' = missed one object.') : (v.a + v.b) + ' = added, not taken away.',
+        meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, ans), pic: pic }
+      };
+    }
+  });
+  // the tier's picture flag reaches build through the values
+  (function () { var T = Regen.TYPES.addsub_kcolumn, p0 = T.pick; T.pick = function (r, t, P) { var v = p0(r, t, P); v.pic = !!t.pic; return v; }; })();
+
+  // ------------------------------------------------------------ 18. True or False / Yes or No for a fact said in words
+  // "The difference between 11 and 4 is 7. Circle True or False." "8 and 2 are a bond to 10. True or false?"
+  // "Tiny says 33 and 77 are complements to 100. Is Tiny right?"
+  // A checked Qatar name says the fact; answered from A True, B False (params.ask 'yesno': "Is Noor right?" with A Yes,
+  // B No, as the check_* family does: the type names start with check_ so coverage_strands reads the lesson's ask).
+  // A false fact is a real common mistake for its kind; the key names it with the right fact.
+  var TF_ITEMS = ['True', 'False'], YN_ITEMS = ['Yes', 'No'];
+  var TF_TIERS = {
+    diff: [{ k: 'w10', simple: 1 }, { k: 'w20', simple: 1 }, { k: '2d', simple: 1 }],
+    bond: [{ k: 5, simple: 1 }, { k: 10, simple: 1 }, { k: 100, tens: 1, simple: 1 }, { k: 100, simple: 1 }, { k: 1000, simple: 1 }]
+  };
+  function tfPick(kind, r, t) {
+    var truth = r() < 0.5;
+    for (var tries = 0; tries < 500; tries++) {
+      var v = { kind: kind, truth: truth, ctx: Math.floor(r() * 1e9) };
+      if (kind === 'diff') {
+        if (t.k === 'w10') { v.a = ri(r, 4, 10); v.b = ri(r, 1, v.a - 1); }
+        else if (t.k === 'w20') { v.a = ri(r, 11, 20); v.b = ri(r, 2, 9); }
+        else { v.a = ri(r, 31, 99); v.b = ri(r, 11, v.a - 11); }
+        if (v.a - v.b === v.b) continue;
+        var d = v.a - v.b;
+        // the mistakes: added the numbers, or counted one too many or too few
+        v.shown = truth ? d : r() < 0.5 && v.a + v.b <= 99 ? v.a + v.b : d + (r() < 0.5 ? 1 : -1);
+        if (!truth && (v.shown === d || v.shown < 0)) continue;
+        if (r() < 0.5) { var x = v.a; v.a = v.b; v.b = x; }   // either order: the difference is the same
+      } else if (kind === 'bond') {
+        var N = t.k;
+        if (N === 100 && t.tens) v.a = 10 * ri(r, 1, 9);
+        else if (N === 100) { v.a = ri(r, 11, 89); if (v.a % 10 === 0) continue; }
+        else if (N === 1000) { v.a = 10 * ri(r, 11, 89); if (v.a % 100 === 0) continue; }
+        else v.a = ri(r, 1, N - 1);
+        v.N = N; var right = N - v.a;
+        if (truth) v.b = right;
+        else if (N === 1000) v.b = 1100 - v.a;                                   // 340 and 760: the tens make 10 and the hundreds make 10 too
+        else if (N === 100 && !t.tens) v.b = 110 - v.a;                          // 33 and 77: the ones make 10 and the tens make 10 too
+        else if (N === 100) v.b = right + (right < 90 ? 10 : -10);
+        else v.b = right + (r() < 0.5 && right > 1 ? -1 : 1);
+        if (v.b < 1 || v.b === v.a && !truth) continue;
+      }
+      return v;
+    }
+    throw new Error('check_as ' + kind);
+  }
+  function tfBuild(v, P) {
+    var r = mulberry(v.ctx || 1), name = K.storyName(r), yn = P.ask === 'yesno', items = yn ? YN_ITEMS : TF_ITEMS;
+    var claim, work, rightText, mistake, max;
+    if (v.kind === 'diff') {
+      var hi = Math.max(v.a, v.b), lo = Math.min(v.a, v.b), d = hi - lo;
+      claim = 'The difference between ' + fmt(v.a) + ' and ' + fmt(v.b) + ' is ' + fmt(v.shown) + '.';
+      work = 'Subtract the smaller from the bigger.'; rightText = fmt(hi) + ' ' + MINUS + ' ' + fmt(lo) + ' = ' + fmt(d);
+      mistake = v.shown === v.a + v.b ? 'Added the numbers.' : 'Counted one too ' + (v.shown > d ? 'many.' : 'few.'); max = hi;
+    } else if (v.kind === 'bond') {
+      claim = fmt(v.a) + ' and ' + fmt(v.b) + (v.N >= 100 ? ' are complements to ' + fmt(v.N) + '.' : ' are a bond to ' + v.N + '.');
+      work = 'Add the two numbers.'; rightText = fmt(v.a) + ' + ' + fmt(v.N - v.a) + ' = ' + fmt(v.N);
+      mistake = v.N === 100 && v.a + v.b === 110 ? 'The ones make 10, so the tens must make 9.' : v.N === 1000 && v.a + v.b === 1100 ? 'The tens make 10, so the hundreds must make 9.'
+        : 'The two numbers make ' + fmt(v.a + v.b) + ', not ' + fmt(v.N) + '.'; max = v.N;
+    }
+    var truth = v.kind === 'bond' ? v.a + v.b === v.N : v.shown === Math.abs(v.a - v.b);
+    var right = truth ? 0 : 1, why = ['', ''];
+    why[1 - right] = truth ? 'Checking too fast: ' + rightText + '.' : mistake + ' ' + rightText + '.';
+    return {
+      prompt: yn ? 'Is ' + name + ' right?' : 'True or False?', story: name + ' says:', frame: claim, picture: '',
+      ans: [items[right]], choices: { items: items.slice(), right: right, why: why },
+      steps: [
+        { text: work, change: rightText, say: 'Work it out first. Then compare.' },
+        { text: 'Compare with ' + name + "'s number.", change: truth ? 'the same' : 'not the same', say: truth ? 'The numbers match.' : 'The numbers do not match.' },
+        { text: yn ? (truth ? name + ' is right.' : name + ' is not right.') : (truth ? 'So it is true.' : 'So it is false.'), change: items[right], say: 'Circle ' + items[right] + '.' }],
+      mistake: truth ? 'Choosing ' + items[1] + ' without working it out: ' + rightText + '.' : mistake + ' ' + rightText + '.',
+      meta: { kind: v.kind, truth: truth, max: max }
+    };
+  }
+  ['diff', 'bond'].forEach(function (kind) {
+    Regen.register('check_as' + kind, {
+      label: 'True or False: ' + ({ diff: 'the difference between two numbers', bond: 'a number bond or complement' })[kind],
+      grades: ['K', 'G1', 'G2'], defaults: kind === 'bond' ? { K: 1, G1: 1, G2: 3 } : { K: 1, G1: 1, G2: 2 },
+      tiers: function () { return TF_TIERS[kind]; },
+      pick: function (r, t) { return tfPick(kind, r, t); },
+      build: tfBuild
+    });
   });
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };

@@ -10,8 +10,8 @@
  *   multdiv_groups    equal groups: how many in all?                       G1 to G3
  *   multdiv_array     arrays: write the multiplication for the rows          G2 to G3
  *   multdiv_share     share into equal groups / put into groups of           G1 to G3
- *   multdiv_double    double and halve                                       K to G2
- *   multdiv_fact      times-table facts, × and ÷ (tables 2 to 12)            G2 to G4
+ *   multdiv_double    double and halve                                       K to G2 (G3, G5 prereqs)
+ *   multdiv_fact      times-table facts, × and ÷ (tables 2 to 12)            G2 to G4 (G5 prereqs)
  *   multdiv_missing   missing number in a × or ÷ fact                        G2 to G4
  *   multdiv_compare   <, > or = with × and ÷ (reasoning about multiplication) G2 to G3
  *   multdiv_tens      × and ÷ with multiples of 10, 100, 1,000 (2 steps)     G3 to G5
@@ -25,6 +25,18 @@
  *   multdiv_three     multiply three numbers (easiest pair first)            G3 to G4
  *   multdiv_primefactors  a number as a product of primes (factor trees)     G5
  *   multdiv_story     one-step word problems: multiply, share, group, how many needed  G2 to G5
+ * Round 1 (Dec 11), each in the lesson's own words and frame (params from lessons/regen/strands/multdiv_params.py):
+ *   multdiv_family    complete the fact family (4 facts, numbers given)       G2 to G3
+ *   multdiv_divfacts  a × b = p. Write the 2 division facts                  G2 to G4
+ *   multdiv_twofacts  two multiplications for an array                        G2 to G3
+ *   multdiv_fourfacts 4 facts for an array                                    G2
+ *   multdiv_doublefact use the 3s to find the 6s (h: 2, 3, 4)                 G2 to G3
+ *   multdiv_adjust    × 9 from × 10, × 99 / 101 / 999 from × 100 or 1,000 (m) G3 to G5
+ *   multdiv_split     split a factor: 7 = 5 + 2, 11 = 10 + 1 (factor, parts)  G3
+ *   multdiv_related   tens and hundreds from a known fact (op)                G3 to G5
+ *   multdiv_timesas   p = a × b: p is [] times as many as b                   G4
+ *   multdiv_nextfact  one or two more (fewer) groups from a known fact (dir) G2 to G5
+ *   multdiv_divfactors divide by factors in two steps                         G4 to G5
  * × and ÷ by 10, 100, 1,000 use the CPV type times10 (hops); counting in steps uses sequence.
  *
  * Pictures follow the lessons' own models (lessons/_kit/defs/_g2_mult.py groups and plates,
@@ -338,8 +350,8 @@
   // ---- 4. double and halve (params.op 'double' | 'half')
   function dclass(n) { return n <= 5 ? 0 : n <= 10 ? 1 : n <= 19 ? 2 : n % 10 === 0 ? 3 : 4; }
   D.multdiv_double = {
-    label: 'Double and halve', grades: ['K', 'G1', 'G2'],
-    defaults: { K: 1, G1: 2, G2: 3 },
+    label: 'Double and halve', grades: ['K', 'G1', 'G2', 'G3', 'G5'],
+    defaults: { K: 1, G1: 2, G2: 3, G3: 3, G5: 3 },  // G3 and G5: prereq doubles (Double 16 =)
     tiers: function () {
       return [{ c: 0, lo: 2, hi: 5, pic: true, simple: 1 }, { c: 1, lo: 6, hi: 10, pic: true, simple: 1 }, { c: 2, lo: 11, hi: 19, pic: true, simple: 1 },
         { c: 3, lo: 20, hi: 50, simple: 1 }, { c: 4, lo: 21, hi: 49, simple: 1 }];
@@ -379,8 +391,8 @@
   // ---- 5. times-table facts (params.table 2..12, params.op '×' | '÷')
   function aClass(a) { return a <= 5 ? 0 : a <= 10 ? 1 : 2; }
   D.multdiv_fact = {
-    label: 'Times-table facts', grades: ['G2', 'G3', 'G4'],
-    defaults: { G2: 1, G3: 2, G4: 2 },
+    label: 'Times-table facts', grades: ['G2', 'G3', 'G4', 'G5'],
+    defaults: { G2: 1, G3: 2, G4: 2, G5: 2 },  // G5: prereq facts
     tiers: function () {
       return [{ lo: 2, hi: 5, pic: true, simple: 1 }, { lo: 2, hi: 5, simple: 1 }, { lo: 6, hi: 10, simple: 1 }, { lo: 11, hi: 12, simple: 1 }];
     },
@@ -959,6 +971,316 @@
         prompt: 'Write ' + v.n + ' as a product of prime numbers. Smallest first.', frame: v.n + ' = ' + p.map(function () { return '[]'; }).join(' × '),
         picture: '', ans: p.map(String), join: ', ', leak: 'joined', steps: steps,
         mistake: p.length > 2 ? v.n + ' = ' + a + ' × ' + b + ' = stopped before every number is prime.' : 'Writing 1 × ' + v.n + ': 1 is not a prime number.', meta: { n: v.n, join: '×', answerText: p.join(' × ') }
+      };
+    }
+  };
+
+  // ================================================================ round 2 (Dec 11): derived facts, fact families,
+  // related facts. Each keeps the lesson's own question and frame. params come from the lesson's words
+  // (lessons/regen/strands/multdiv_params.py): table pairs, splits, the near number, the operation.
+  function cls12(a) { return a <= 5 ? 0 : a <= 10 ? 1 : a <= 12 ? 2 : a <= 30 ? 3 : a <= 99 ? 4 : 5; }
+  function pcls(p) { return p <= 20 ? 0 : p <= 40 ? 1 : p <= 72 ? 2 : 3; }
+  // c: the size class of the lesson's own numbers (multdiv_params.py reads it from the words, so Same keeps it)
+  var PROD_TIERS = [{ c: 0, lo: 4, hi: 20, simple: 1 }, { c: 1, lo: 21, hi: 40, simple: 1 }, { c: 2, lo: 41, hi: 72, simple: 1 }, { c: 3, lo: 73, hi: 144, simple: 1 }];
+  function pickPair(r, t, maxRows, name) {
+    for (var tries = 0; tries < 600; tries++) {
+      var a = ri(r, 2, 12), b = ri(r, 2, 12), p = a * b;
+      if (p < t.lo || p > t.hi || a === b || (maxRows && a > maxRows)) continue;
+      return { a: a, b: b };
+    }
+    throw new Error(name);
+  }
+
+  // ---- 18. fact families: complete the 4 facts (G2, G3: "Complete the fact family for the array. 6 × 7 = [] ...")
+  D.multdiv_family = {
+    label: 'Fact families: complete the 4 facts', grades: ['G2', 'G3'],
+    defaults: { G2: 1, G3: 2 },
+    tiers: function () { return PROD_TIERS; },
+    pick: function (r, t) { var v = pickPair(r, t, 10, 'multdiv_family'); v.pic = t.hi <= 72; return v; },
+    build: function (v) {
+      var a = v.a, b = v.b, p = a * b;
+      var steps = [
+        { text: v.pic ? 'Read the array.' : 'Find the two factors.', change: v.pic ? a + ' rows of ' + b : a + ' and ' + b, say: v.pic ? 'Count the rows. Count one row.' : 'The facts use ' + a + ', ' + b + ' and ' + p + '.' },
+        { text: 'Multiply. The order does not change the answer.', change: a + ' × ' + b + ' = ' + p + ', ' + b + ' × ' + a + ' = ' + p, say: a + ' groups of ' + b + ' is ' + p + '.' },
+        { text: 'Divide ' + p + ' by ' + a + '.', change: p + ' ÷ ' + a + ' = ' + b, say: p + ' shared into ' + a + ' groups is ' + b + ' in each.' },
+        { text: 'Divide ' + p + ' by ' + b + '.', change: p + ' ÷ ' + b + ' = ' + a, say: 'The two factors swap places.' }];
+      return {
+        prompt: v.pic ? 'Complete the fact family for the array.' : 'Complete the fact family.',
+        frame: a + ' × ' + b + ' = []\n' + b + ' × ' + a + ' = []\n' + p + ' ÷ ' + a + ' = []\n' + p + ' ÷ ' + b + ' = []',
+        picture: v.pic ? arrayPic(a, b) : '', ans: [String(p), String(p), String(b), String(a)], join: ', ', leak: 'joined', steps: steps,
+        mistake: p + ' ÷ ' + a + ' = ' + a + ' = wrote the same factor, not the other one.', meta: { a: a, b: b, max: p }
+      };
+    }
+  };
+
+  // ---- 19. the 2 division facts from a multiplication (G3: "6 × 7 = 42. Write the 2 division facts.")
+  D.multdiv_divfacts = {
+    label: 'Write the 2 division facts', grades: ['G2', 'G3', 'G4'],
+    defaults: { G2: 1, G3: 1, G4: 2 },
+    tiers: function () { return PROD_TIERS; },
+    pick: function (r, t) { return pickPair(r, t, 0, 'multdiv_divfacts'); },
+    build: function (v) {
+      var a = v.a, b = v.b, p = a * b;
+      var steps = [
+        { text: 'Find the whole and the two factors.', change: 'whole ' + p + ', factors ' + a + ' and ' + b, say: 'In a division fact the whole comes first.' },
+        { text: 'Divide by ' + a + '.', change: p + ' ÷ ' + a + ' = ' + b, say: a + ' × ' + b + ' = ' + p + ', so ' + p + ' ÷ ' + a + ' = ' + b + '.' },
+        { text: 'Divide by ' + b + '.', change: p + ' ÷ ' + b + ' = ' + a, say: 'The two factors swap places.' }];
+      return {
+        prompt: a + ' × ' + b + ' = ' + p + '. Write the 2 division facts.', frame: p + ' ÷ ' + a + ' = []\n' + p + ' ÷ ' + b + ' = []',
+        picture: '', ans: [String(b), String(a)], join: ', ', leak: 'joined', steps: steps,
+        mistake: p + ' ÷ ' + a + ' = ' + a + ' = wrote the same factor, not the other one.', meta: { a: a, b: b, max: p }
+      };
+    }
+  };
+
+  // ---- 20. two multiplications (or 4 facts) for an array (G2: "Write two multiplications for the array.")
+  // Rows first (as the lessons' keys write them): rows × columns, then columns × rows; divisions: whole ÷ rows, whole ÷ columns.
+  function arrayFacts(four) {
+    return {
+      label: four ? 'Write 4 facts for an array' : 'Write two multiplications for an array', grades: ['G2', 'G3'],
+      defaults: { G2: 1, G3: 2 },
+      tiers: function () { return PROD_TIERS.slice(0, 3); },
+      pick: function (r, t) { return pickPair(r, t, 10, 'multdiv_arrayfacts'); },
+      build: function (v) {
+        var a = v.a, b = v.b, p = a * b, ans = [a, b, p, b, a, p], frame = '[] × [] = []\n[] × [] = []';
+        var steps = [
+          { text: 'Count the rows. Count one row.', change: a + ' rows of ' + b, say: 'A row goes across.' },
+          { text: 'Write rows times one row.', change: a + ' × ' + b + ' = ' + p, say: a + ' rows of ' + b + ' is ' + p + '.' },
+          { text: 'Swap the factors. The total stays the same.', change: b + ' × ' + a + ' = ' + p, say: 'Turn the array. ' + b + ' columns of ' + a + '.' }];
+        if (four) {
+          ans = ans.concat([p, a, b, p, b, a]); frame += '\n[] ÷ [] = []\n[] ÷ [] = []';
+          steps.push({ text: 'Share the total into the rows.', change: p + ' ÷ ' + a + ' = ' + b, say: p + ' shared into ' + a + ' rows is ' + b + ' in each.' });
+          steps.push({ text: 'Share the total into the columns.', change: p + ' ÷ ' + b + ' = ' + a, say: 'The factors swap places again.' });
+        }
+        return {
+          prompt: four ? 'Here is an array. Write 4 facts.' : 'Write two multiplications for the array.', frame: frame, picture: arrayPic(a, b),
+          ans: ans.map(String), join: ', ', leak: 'joined', steps: steps,
+          mistake: (a + b) + ' = added the rows and the columns.', meta: { a: a, b: b, max: p, answerText: a + ' × ' + b + ' = ' + p + ', ' + b + ' × ' + a + ' = ' + p + (four ? ', ' + p + ' ÷ ' + a + ' = ' + b + ', ' + p + ' ÷ ' + b + ' = ' + a : '') + ' (the facts in either order)' }
+        };
+      }
+    };
+  }
+  D.multdiv_twofacts = arrayFacts(false);
+  D.multdiv_fourfacts = arrayFacts(true);
+  D.multdiv_fourfacts.grades = ['G2'];
+  D.multdiv_fourfacts.defaults = { G2: 1 };
+
+  // ---- 21. double a fact (params.h: the 2s to find the 4s, 3s to find the 6s, 4s to find the 8s)
+  D.multdiv_doublefact = {
+    label: 'Double a fact: use the 3s to find the 6s', grades: ['G2', 'G3'],
+    defaults: { G2: 1, G3: 1 },
+    tiers: function () { return [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 12, simple: 1 }]; },
+    pick: function (r, t, P) {
+      var h = P.h || (P.grade === 'G2' ? 2 : 3);
+      return { a: inRange(r, t.lo, t.hi, function (a) { return a !== h && a !== 2 * h; }), h: h };
+    },
+    build: function (v) {
+      var a = v.a, h = v.h, p = a * h;
+      var steps = [
+        { text: 'Find ' + a + ' × ' + h + '.', change: a + ' × ' + h + ' = ' + p, say: 'Count in ' + h + 's, or use a fact you know.' },
+        { text: 'The ' + 2 * h + 's are double the ' + h + 's.', change: a + ' × ' + 2 * h + ' = double ' + p, say: 'Each group is twice as big.' },
+        { text: 'Double ' + p + '.', change: p + ' + ' + p + ' = ' + 2 * p, say: 'Double ' + p + ' is ' + 2 * p + '.' }];
+      return {
+        prompt: 'Use the ' + h + 's to find the ' + 2 * h + 's.', frame: a + ' × ' + h + ' = []\nDouble it: ' + a + ' × ' + 2 * h + ' = []',
+        picture: '', ans: [String(p), String(2 * p)], join: ', ', leak: 'joined', steps: steps,
+        mistake: (p + 2) + ' = added 2, not doubled.', meta: { a: a, h: h, h2: 2 * h, max: 2 * p }
+      };
+    }
+  };
+
+  // ---- 22. near ten, hundred or thousand: × 9 from × 10, × 99 from × 100, × 101, × 999 (params.m)
+  function adjustTiers(m) {
+    return m === 9 || m === 11 ? [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 12, simple: 1 }]
+      : [{ c: 0, lo: 11, hi: 30, simple: 1 }, { c: 1, lo: 31, hi: 99, simple: 1 }, { c: 2, lo: 101, hi: 500, simple: 1 }];
+  }
+  D.multdiv_adjust = {
+    label: 'Use × 10 or × 100, then adjust', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 1, G5: 1 },
+    tiers: function (P) { return adjustTiers(P.m || (P.grade === 'G3' ? 9 : 99)); },
+    pick: function (r, t, P) {
+      var m = P.m || (P.grade === 'G3' ? 9 : 99);
+      return { a: inRange(r, t.lo, t.hi, function (a) { return a % 10 !== 0; }), m: m };
+    },
+    build: function (v) {
+      var a = v.a, m = v.m, near = m === 9 || m === 11 ? 10 : m === 999 ? 1000 : 100, up = m > near, big = a * near, res = a * m;
+      var sign = up ? '+' : '−', A = fmt(a), N = fmt(near), M = fmt(m);
+      var steps = [
+        { text: 'Find ' + A + ' × ' + N + '.', change: A + ' × ' + N + ' = ' + fmt(big), say: 'Multiplying by ' + N + ' is quick.' },
+        { text: A + ' × ' + M + ' is 1 group of ' + A + ' ' + (up ? 'more' : 'less') + '.', change: fmt(big) + ' ' + sign + ' ' + A, say: M + ' groups is 1 group ' + (up ? 'more than ' : 'less than ') + N + ' groups.' },
+        { text: (up ? 'Add ' : 'Take away ') + A + '.', change: fmt(big) + ' ' + sign + ' ' + A + ' = ' + fmt(res), say: A + ' × ' + M + ' is ' + fmt(res) + '.' }];
+      return {
+        prompt: 'Find ' + A + ' × ' + M + '. Use ' + A + ' × ' + N + ', then ' + (up ? 'add' : 'take away') + ' ' + A + '.',
+        frame: A + ' × ' + N + ' = []\n' + A + ' × ' + M + ' = [] ' + sign + ' ' + A + ' = []',
+        picture: '', ans: [fmt(big), fmt(big), fmt(res)], join: ', ', leak: 'joined', steps: steps,
+        mistake: fmt(up ? big + 1 : big - 1) + ' = ' + (up ? 'added' : 'took away') + ' 1, not 1 group of ' + A + '.', meta: { a: a, m: m, max: big }
+      };
+    }
+  };
+
+  // ---- 23. split a factor (params.factor and params.parts: 7 = 5 + 2, 11 = 10 + 1, 12 = 10 + 2, 9 = 6 + 3, 6 = 5 + 1)
+  var SPLITS = { 6: [5, 1], 7: [5, 2], 8: [5, 3], 9: [6, 3], 11: [10, 1], 12: [10, 2] };
+  D.multdiv_split = {
+    label: 'Split a factor: 7 × 8 is 5 × 8 and 2 × 8', grades: ['G3'],
+    defaults: { G3: 1 },
+    tiers: function () { return [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 12, simple: 1 }]; },
+    pick: function (r, t, P) {
+      var n = P.factor && SPLITS[P.factor] ? P.factor : 7, parts = P.parts && P.parts[0] + P.parts[1] === n ? P.parts : SPLITS[n];
+      return { b: inRange(r, t.lo, t.hi, function (b) { return b !== n && parts.indexOf(b) < 0; }), n: n, x: parts[0], y: parts[1] };
+    },
+    build: function (v) {
+      var b = v.b, n = v.n, x = v.x, y = v.y;
+      var steps = [
+        { text: n + ' groups is ' + x + ' groups and ' + y + ' groups.', change: n + ' = ' + x + ' + ' + y, say: 'Split ' + n + ' into ' + x + ' and ' + y + '.' },
+        { text: 'Find ' + x + ' × ' + b + ' and ' + y + ' × ' + b + '.', change: x * b + ' and ' + y * b, say: 'These are facts we know.' },
+        { text: 'Add the two parts.', change: x * b + ' + ' + y * b + ' = ' + n * b, say: n + ' × ' + b + ' is ' + n * b + '.' }];
+      return {
+        prompt: 'Split ' + n + ' into ' + x + ' + ' + y + '.', frame: x + ' × ' + b + ' = []\n' + y + ' × ' + b + ' = []\n' + n + ' × ' + b + ' = []',
+        picture: '', ans: [String(x * b), String(y * b), String(n * b)], join: ', ', leak: 'joined', steps: steps,
+        mistake: (x * b + y) + ' = added ' + y + ', not ' + y + ' groups of ' + b + '.', meta: { b: b, n: n, max: n * b }
+      };
+    }
+  };
+
+  // ---- 24. related facts: tens and hundreds from a known fact (params.op: "I know 8 × 7 = 56." or "I know 36 ÷ 4 = 9.")
+  var REL_TIERS = [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 9, simple: 1 }, { c: 2, lo: 11, hi: 12, simple: 1 }, { c: 3, lo: 13, hi: 99, simple: 1 }];
+  D.multdiv_related = {
+    label: 'Related facts: tens and hundreds', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 2, G5: 2 },
+    tiers: function () { return REL_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 600; tries++) {
+        var a = ri(r, t.lo, t.hi), b = ri(r, 2, t.lo > 12 ? 9 : t.hi), big = Math.max(a, b);
+        if (a === 10 || b === 10 || a === b || big < t.lo || big > t.hi) continue;
+        return { a: a, b: b, op: P.op === '÷' ? '÷' : '×' };
+      }
+      throw new Error('multdiv_related');
+    },
+    // params.tens 1: the lesson's first line in tens ("4 × 6 tens = [] tens", "21 tens ÷ 7 = [] tens"); params.side 'b':
+    // the tens and hundreds on the second factor, as the lesson writes them (4 × 60, 4 × 600)
+    build: function (v, P) {
+      var a = v.a, b = v.b, p = a * b, steps, frame, ans, prompt, tens = P && P.tens, sb = P && P.side === 'b' && v.op === '×';
+      if (v.op === '×') {
+        prompt = 'I know ' + a + ' × ' + b + ' = ' + fmt(p) + '. Complete.';
+        frame = sb ? a + ' × ' + fmt(b * 10) + ' = []\n' + a + ' × ' + fmt(b * 100) + ' = []' : fmt(a * 10) + ' × ' + b + ' = []\n' + fmt(a * 100) + ' × ' + b + ' = []'; ans = [fmt(p * 10), fmt(p * 100)];
+        if (tens) { frame = (sb ? a + ' × ' + b + ' tens' : a + ' tens × ' + b) + ' = [] tens\n' + frame; ans.unshift(fmt(p)); }
+        steps = sb ? [
+          { text: fmt(b * 10) + ' is ' + b + ' tens.', change: a + ' × ' + b + ' tens = ' + fmt(p) + ' tens', say: 'Use the fact we know, with tens.' },
+          { text: fmt(p) + ' tens is ' + fmt(p * 10) + '.', change: a + ' × ' + fmt(b * 10) + ' = ' + fmt(p * 10), say: 'The answer is 10 times as big.' },
+          { text: 'Now ' + a + ' × ' + b + ' hundreds.', change: a + ' × ' + fmt(b * 100) + ' = ' + fmt(p * 100), say: fmt(p) + ' hundreds is ' + fmt(p * 100) + '.' }] : [
+          { text: fmt(a * 10) + ' is ' + a + ' tens.', change: a + ' tens × ' + b + ' = ' + fmt(p) + ' tens', say: 'Use the fact we know, with tens.' },
+          { text: fmt(p) + ' tens is ' + fmt(p * 10) + '.', change: fmt(a * 10) + ' × ' + b + ' = ' + fmt(p * 10), say: 'The answer is 10 times as big.' },
+          { text: 'Now ' + a + ' hundreds × ' + b + '.', change: fmt(a * 100) + ' × ' + b + ' = ' + fmt(p * 100), say: fmt(p) + ' hundreds is ' + fmt(p * 100) + '.' }];
+      } else {
+        prompt = 'I know ' + fmt(p) + ' ÷ ' + b + ' = ' + a + '. Complete.';
+        frame = fmt(p * 10) + ' ÷ ' + b + ' = []\n' + fmt(p * 100) + ' ÷ ' + b + ' = []'; ans = [fmt(a * 10), fmt(a * 100)];
+        if (tens) { frame = fmt(p) + ' tens ÷ ' + b + ' = [] tens\n' + frame; ans.unshift(String(a)); }
+        steps = [
+          { text: fmt(p * 10) + ' is ' + fmt(p) + ' tens.', change: fmt(p) + ' tens ÷ ' + b + ' = ' + a + ' tens', say: 'Use the fact we know, with tens.' },
+          { text: a + ' tens is ' + fmt(a * 10) + '.', change: fmt(p * 10) + ' ÷ ' + b + ' = ' + fmt(a * 10), say: 'The answer is 10 times as big.' },
+          { text: 'Now ' + fmt(p) + ' hundreds ÷ ' + b + '.', change: fmt(p * 100) + ' ÷ ' + b + ' = ' + fmt(a * 100), say: a + ' hundreds is ' + fmt(a * 100) + '.' }];
+      }
+      return {
+        prompt: prompt, frame: frame, picture: '', ans: ans, join: ', ', leak: 'joined', steps: steps,
+        mistake: (v.op === '×' ? fmt(p * 1000) + ' = wrote too many zeros.' : fmt(a * 1000) + ' = wrote too many zeros.'), meta: { a: a, b: b, op: v.op, max: p * 100 }
+      };
+    }
+  };
+
+  // ---- 25. times as many: two sentences from one multiplication (G4: "42 = 6 × 7. Write two sentences.")
+  D.multdiv_timesas = {
+    label: 'Times as many: two sentences', grades: ['G4'],
+    defaults: { G4: 1 },
+    tiers: function () { return [{ c: 0, lo: 4, hi: 25, simple: 1 }, { c: 1, lo: 26, hi: 60, simple: 1 }, { c: 2, lo: 61, hi: 144, simple: 1 }]; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 600; tries++) {
+        var a = ri(r, 2, 12), b = ri(r, 2, 12), p = a * b;
+        if (a === b || p < t.lo || p > t.hi) continue;
+        return { a: a, b: b };
+      }
+      throw new Error('multdiv_timesas');
+    },
+    build: function (v) {
+      var a = v.a, b = v.b, p = a * b;
+      var steps = [
+        { text: p + ' = ' + a + ' × ' + b + ' means ' + a + ' groups of ' + b + '.', change: a + ' groups of ' + b, say: p + ' is ' + a + ' lots of ' + b + '.' },
+        { text: p + ' is ' + a + ' times as many as ' + b + '.', change: p + ' is ' + a + ' times as many as ' + b, say: 'The first factor tells how many times.' },
+        { text: 'Swap the factors.', change: p + ' is ' + b + ' times as many as ' + a, say: p + ' is also ' + b + ' groups of ' + a + '.' }];
+      return {
+        prompt: p + ' = ' + a + ' × ' + b + '. Write two sentences.', frame: p + ' is [] times as many as ' + b + '.\n' + p + ' is [] times as many as ' + a + '.',
+        picture: '', ans: [String(a), String(b)], join: ', ', leak: 'joined', steps: steps,
+        mistake: (p - b) + ' = found how many more, not how many times.', meta: { a: a, b: b, max: p }
+      };
+    }
+  };
+
+  // ---- 26. one or two more (or fewer) groups from a known fact (params.dir '+' | '−')
+  // G2, G3: "Use 12 × 3 = 36 to find 14 × 3. 14 × 3 = 36 + []"   G4, G5: "Use 45 × 5 = 225 to find 45 × 6." (the group comes first)
+  var NEXT_TIERS = [
+    { k: 0, g: ['G2', 'G3'], simple: 1 }, { k: 1, g: ['G2', 'G3', 'G4', 'G5'], simple: 1 }, { k: 2, g: ['G2', 'G3', 'G4', 'G5'], simple: 1 },
+    { k: 3, g: ['G4', 'G5'], simple: 1 }, { k: 4, g: ['G4', 'G5'], simple: 1 }];
+  function nextClass(g, k, d) { return g <= 10 && k <= 10 && d === 1 && [2, 5, 10].indexOf(g) >= 0 ? 0 : g <= 10 && k <= 10 && d === 1 ? 1 : g <= 12 ? 2 : k <= 9 ? 3 : 4; }
+  D.multdiv_nextfact = {
+    label: 'Use a fact: one or two more groups', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) { return NEXT_TIERS.filter(function (t) { return t.g.indexOf(P.grade) >= 0; }); },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      var dir = P.dir === '−' ? '−' : '+';
+      for (var tries = 0; tries < 800; tries++) {
+        var g, k, d = 1;
+        if (t.k === 0) { g = pick(r, [2, 5, 10]); k = ri(r, 2, 9); }
+        else if (t.k === 1) { g = ri(r, 3, 9); k = ri(r, 3, 9); }
+        else if (t.k === 2) { g = ri(r, 3, 9); k = pick(r, [10, 11, 12]); d = ri(r, 1, 2); }
+        else if (t.k === 3) { g = ri(r, 13, 99); k = ri(r, 3, 8); }
+        else { g = ri(r, 13, 99); k = ri(r, 10, 19); }
+        if (dir === '−' && k - d < 2) continue;
+        if (g % 10 === 0 || g === k || nextClass(g, k, d) !== t.k) continue;
+        return { g: g, k: k, d: d, dir: dir, first: t.k >= 3 || P.grade === 'G4' || P.grade === 'G5' ? 'g' : 'k' };
+      }
+      throw new Error('multdiv_nextfact');
+    },
+    build: function (v) {
+      var g = v.g, k = v.k, d = v.d, up = v.dir === '+', k2 = up ? k + d : k - d, p = g * k, dg = d * g, res = g * k2;
+      var f = function (x) { return v.first === 'g' ? fmt(g) + ' × ' + x : x + ' × ' + fmt(g); };
+      var sign = up ? '+' : '−', grp = d === 1 ? '1 group' : d + ' groups';
+      var steps = [
+        { text: f(k2) + ' is ' + grp + ' of ' + fmt(g) + ' ' + (up ? 'more' : 'less') + '.', change: k2 + ' = ' + k + ' ' + sign + ' ' + d, say: 'Compare the number of groups.' },
+        { text: (up ? 'Add ' : 'Take away ') + grp + ' of ' + fmt(g) + '.', change: fmt(p) + ' ' + sign + ' ' + fmt(dg), say: grp + ' of ' + fmt(g) + ' is ' + fmt(dg) + '.' },
+        { text: 'Work it out.', change: fmt(p) + ' ' + sign + ' ' + fmt(dg) + ' = ' + fmt(res), say: f(k2) + ' is ' + fmt(res) + '.' }];
+      return {
+        prompt: 'Use ' + f(k) + ' = ' + fmt(p) + ' to find ' + f(k2) + '.', frame: f(k2) + ' = ' + fmt(p) + ' ' + sign + ' [] = []',
+        picture: '', ans: [fmt(dg), fmt(res)], join: ', ', leak: 'joined', steps: steps,
+        mistake: fmt(up ? p + d : p - d) + ' = ' + (up ? 'added ' : 'took away ') + d + ', not ' + grp + ' of ' + fmt(g) + '.', meta: { g: g, k: k, d: d, dir: v.dir, max: Math.max(p, res) }
+      };
+    }
+  };
+
+  // ---- 27. divide by factors (G4, G5: "Find 396 ÷ 6. 6 = 2 × 3: divide by 2, then by 3.")
+  var DIVF = { 4: [2, 2], 6: [2, 3], 8: [2, 4], 9: [3, 3], 12: [3, 4], 14: [2, 7], 15: [5, 3], 16: [4, 4], 18: [2, 9], 24: [4, 6], 25: [5, 5], 32: [4, 8], 35: [5, 7], 36: [6, 6], 40: [10, 4], 45: [5, 9] };
+  var DIVF_TIERS = [{ big: 0, ds: [4, 6, 8, 9], nlo: 2, nhi: 2, simple: 1 }, { big: 0, ds: [4, 6, 8, 9], nlo: 3, nhi: 3, simple: 1 },
+    { big: 1, ds: [12, 14, 15, 16, 18, 24, 25], nlo: 3, nhi: 3, simple: 1 }, { big: 1, ds: [12, 14, 15, 16, 18, 24, 25, 32, 35, 36, 40, 45], nlo: 4, nhi: 4, simple: 1 }];
+  D.multdiv_divfactors = {
+    label: 'Divide by factors: two steps', grades: ['G4', 'G5'],
+    defaults: { G4: 1, G5: 2 },
+    tiers: function () { return DIVF_TIERS; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 800; tries++) {
+        var d = pick(r, t.ds), q = ri(r, 2, 999), n = q * d;
+        if (nd(n) < t.nlo || nd(n) > t.nhi || q % 10 === 0) continue;
+        return { n: n, d: d };
+      }
+      throw new Error('multdiv_divfactors');
+    },
+    build: function (v) {
+      var n = v.n, d = v.d, x = DIVF[d][0], y = DIVF[d][1], m = n / x, q = n / d, N = fmt(n);
+      var steps = [
+        { text: 'Split ' + d + ' into ' + x + ' × ' + y + '.', change: d + ' = ' + x + ' × ' + y, say: 'Dividing by ' + d + ' is dividing by ' + x + ', then by ' + y + '.' },
+        { text: 'Divide by ' + x + '.', change: N + ' ÷ ' + x + ' = ' + fmt(m), say: N + ' divided by ' + x + ' is ' + fmt(m) + '.' },
+        { text: 'Then divide by ' + y + '.', change: fmt(m) + ' ÷ ' + y + ' = ' + fmt(q), say: 'So ' + N + ' ÷ ' + d + ' = ' + fmt(q) + '.' }];
+      return {
+        prompt: 'Find ' + N + ' ÷ ' + d + '. Use ' + d + ' = ' + x + ' × ' + y + '.', frame: N + ' ÷ ' + x + ' = []\n[] ÷ ' + y + ' = []',
+        picture: '', ans: [fmt(m), fmt(m), fmt(q)], join: ', ', leak: 'joined', steps: steps,
+        mistake: x + y !== d && n % (x + y) === 0 ? fmt(n / (x + y)) + ' = divided by ' + (x + y) + ' (' + x + ' + ' + y + '), not ' + x + ' × ' + y + '.' : fmt(m) + ' = stopped after the first step.',
+        meta: { n: n, d: d, max: n }
       };
     }
   };

@@ -148,8 +148,25 @@ const solve = {
     }
     return { answer: [sym], score: [rank, p.picture ? 0 : 1] };
   },
+  fractions_numline_two(p, H) {
+    // each line: its ticks (equal intervals from 0 to 1) and the dot on one of them; both dots at the same place
+    const line = (name) => {
+      const g = H.part(p.picture, name), tk = ticks(g), dot = +/<circle data-dot="1" cx="([\d.]+)"/.exec(g)[1];
+      const gaps = tk.slice(1).map((x, i) => x - tk[i]); H.ok(gaps.every((x) => Math.abs(x - gaps[0]) < 0.03), 'fractions_numline_two: equal intervals');
+      const at = tk.findIndex((x) => Math.abs(x - dot) < 0.03), lab = texts(g).map((t) => t.t);
+      H.ok(at > 0 && at < tk.length - 1, 'fractions_numline_two: the dot sits on a tick between 0 and 1');
+      H.ok(lab.includes('0') && lab.includes('1'), 'fractions_numline_two: the line is labeled 0 and 1');
+      return { d: tk.length - 1, at, x: dot };
+    };
+    const a = line('lineA'), b = line('lineB');
+    H.ok(Math.abs(a.x - b.x) < 0.05, 'fractions_numline_two: the same point on both lines');
+    H.ok(a.at * b.d === b.at * a.d && a.d !== b.d, 'fractions_numline_two: two different equal fractions');
+    H.ok(p.prompt === 'Write the point two ways.', 'fractions_numline_two: the lesson wording');
+    const lo = Math.min(a.d, b.d), f = Math.max(a.d, b.d) / lo;
+    return { answer: [String(a.at), String(a.d), String(b.at), String(b.d)], score: [f, lo] };
+  },
   fractions_order(p) {
-    const fr = p.frame.split(/,\s+/).map((s) => parseQ(s)), up = /smallest to greatest/.test(p.prompt);
+    const fr = p.frame.split(/,\s+/).map((s) => parseQ(s)), up = /smallest to greatest|ascending order/.test(p.prompt);
     const s = fr.slice().sort((a, b) => (up ? 1 : -1) * (a[0] * b[1] - b[0] * a[1]));
     const rank = fr.every((f) => f[1] === fr[0][1]) ? 0 : fr.every((f) => f[0] === fr[0][0]) ? 1 : 2;
     return { answer: s.flatMap((f) => [String(f[0]), String(f[1])]), score: [rank, fr.length] };
@@ -169,7 +186,8 @@ const solve = {
     const m = new RegExp('^' + FR + ' ([+−]) ' + FR + ' = \\[\\]$').exec(p.frame), x = parseQ(m[1]), op = m[2], y = parseQ(m[3]);
     const n = op === '+' ? x[0] * y[1] + y[0] * x[1] : x[0] * y[1] - y[0] * x[1], d = x[1] * y[1];
     H.ok(n > 0, 'fractions_addsub: positive answer');
-    const mix = x[2] || y[2], rel = x[1] === y[1] ? 0 : (x[1] % y[1] === 0 || y[1] % x[1] === 0) ? 1 : 2;
+    // tenths and hundredths (3/10 + 7/100): related denominators, with a 2-digit numerator to think in hundredths
+    const mix = x[2] || y[2], rel = x[1] === y[1] ? 0 : x[1] * y[1] === 1000 ? 1.5 : (x[1] % y[1] === 0 || y[1] % x[1] === 0) ? 1 : 2;
     let big;
     if (!mix) big = op === '+' ? (n > d ? 1 : 0) : (x[0] > x[1] ? 1 : 0);
     else { const fx = (x[0] % x[1]) / x[1], fy = (y[0] % y[1]) / y[1]; big = op === '+' ? (fx + fy >= 1 ? 1 : 0) : (fx < fy ? 1 : 0); }
@@ -272,7 +290,7 @@ const solve = {
     const rem = u % sh, down = (u - rem) / sh, up = rem * 2 >= sh, res = up ? down + 1 : down;
     const next = Math.floor(rem / (sh / 10)), kept = down % 10;
     const kind = up && kept === 9 ? 2 : next === 5 ? 1 : 0;
-    return { answer: [dfmt(res, to)], score: [from, to, kind] };
+    return { answer: [dfmt(res, to)], score: [from, to, kind, Math.floor(u / 10 ** from) >= 20 ? 1 : 0] };
   },
   fractions_dec_addsub(p) {
     const m = /^([\d.]+) ([+−]) ([\d.]+) = \[\]$/.exec(p.frame), sub = m[2] === '−';
@@ -281,7 +299,9 @@ const solve = {
     const a = dparse(m[1]), b = dparse(m[3]);
     let A = String(same(a[0], a, dp)), B = String(same(b[0], b, dp)); const L = Math.max(A.length, B.length); A = A.padStart(L, '0'); B = B.padStart(L, '0');
     let ex = 0; for (let i = L - 1; i >= 0; i--) if (sub ? +A[i] < +B[i] : +A[i] + +B[i] >= 10) ex = 1;
-    return { answer: [dfmt(u, dp)], score: [dp, a[1] !== b[1] ? 1 : 0, ex] };
+    // size first: a tens-and-ones whole part (23.42 − 1.06) or thousandths are a bigger problem than ones with hundredths
+    const size = (Math.max(Math.floor(a[0] / 10 ** a[1]), Math.floor(b[0] / 10 ** b[1])) >= 10 ? 1 : 0) + (dp === 3 ? 1 : 0);
+    return { answer: [dfmt(u, dp)], score: [size, dp, a[1] !== b[1] ? 1 : 0, ex] };
   },
   fractions_dec_complement(p) {
     const m = /^([\d.]+) \+ \[\] = (\d+)$/.exec(p.frame), x = dparse(m[1]), T = +m[2];
@@ -510,7 +530,7 @@ leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer,
 
 const G = ['G3', 'G4', 'G5'];
 const params = {
-  fractions_order: [{ dir: 'up' }, { dir: 'down' }],
+  fractions_order: [{ dir: 'up' }, { dir: 'down' }, { dir: 'up', word: 'order' }, { dir: 'down', word: 'order' }],
   fractions_dec_order: [{ dir: 'up' }, { dir: 'down' }],
   fractions_addsub: [{ op: '+' }, { op: '−' }],
   fractions_dec_addsub: [{ op: '+' }, { op: '−' }],
