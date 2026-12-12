@@ -26,6 +26,7 @@ import coverage as cpv  # noqa: E402  (read only: KIT path; its reader is copied
 sys.path.insert(0, str(HERE / "strands"))
 import multdiv_params  # noqa: E402  (the Multiplication and Division types' own wording and size-class params)
 import measure_params  # noqa: E402  (the Measurement types' and the mean's own wording and size-class params)
+import clockmoney_params  # noqa: E402  (clock_read and money_count: the lesson's own question, frame and size)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -96,6 +97,12 @@ class PicRule:
 
 def load_rules(f):
     d = json.loads(f.read_text())
+    # a strand's extra rules files (strands/<name>_rules.part.json, "strand" the same): read with it, first, so a strand
+    # keeps one rules file name (and one row) in every report while its picture families live in their own files
+    for x in sorted(f.parent.glob("*_rules.part.json")):
+        e = json.loads(x.read_text())
+        if e.get("strand") == d.get("strand"):
+            d = dict(d, rules=e["rules"] + d["rules"])
     nyet = re.compile(d["not_yet"], re.I) if d.get("not_yet") else None
     rules = [(r["type"], PicRule(r["pattern"], r["pic"]) if r.get("pic") else re.compile(r["pattern"], re.I),
               set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
@@ -422,6 +429,8 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
     if t.startswith("measure_") or t == "stats_mean":
         P.update(measure_params.wording(t, text))  # units, question words, kind and the size class (s; af for the ladder types)
+    if t in ("clock_read", "money_count"):
+        P.update(clockmoney_params.wording(t, text, answer, pic))  # the lesson's question, answer frame and size (s, af)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))

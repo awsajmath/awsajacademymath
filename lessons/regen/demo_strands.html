@@ -135,11 +135,12 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 <main id="main"><p class="note">Loading ...</p></main>
 <script src="../player/fullscreen-link.js"></script>
 <script src="regen.js"></script>
+<script src="../paper/clock.js"></script>
 <script>
 'use strict';
 // Strand plug-ins live in lessons/regen/strands/<name>.js. A file that is not there yet is skipped.
 // Add ?strands=a,b to load other names. Every type they register shows in the Type menu.
-const STRAND_FILES = ['addsub', 'multdiv', 'fractions', 'measure'];
+const STRAND_FILES = ['addsub', 'multdiv', 'fractions', 'measure', 'clockmoney'];
 const CPV = new Set(Object.keys(Regen.TYPES));
 const owner = {};
 const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };

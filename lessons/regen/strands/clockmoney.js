@@ -1,0 +1,364 @@
+/* Awsaj Academy: Regenerate engine, Measurement strand, round L4: problems that READ A CLOCK or COUNT COINS AND NOTES,
+ * with the picture drawn here (strand id measurement in lessons/intervention/pathways.json: its time and money lessons).
+ *
+ * Load after lessons/regen/regen.js and the ONE house clock (lessons/paper/clock.js, a byte copy of lessons/_kit/clock.js:
+ * window.AwsajClock). Registers its types with Regen.register(type, def) and uses Regen.kit.
+ *   clock_read   What time is it? The shared clock (blue hour hand, red minute hand; the hour hand moves on with the
+ *                minutes). Tim, 12 Dec: the 5-minute numbers round the face appear ONLY on Easier, as a help.
+ *                params.kind: past ([] minutes past []) | to ([] minutes to []) | half (It is half past [].) |
+ *                oclock (It is [] o'clock.) | hour (Write the hour. []) | digital ([]:[]) | ampm (It is morning. []:[] a.m.) |
+ *                h24 (It is evening. Write the time on the 24-hour clock. []:[]); params.ask: the lesson's own question;
+ *                params.it: false drops "It is" from the half / o'clock frame; params.part: morning | afternoon | evening | night
+ *   money_count  Count the money. The lessons' one plain gray coins and notes style (lessons.coins_svg: QR notes, dh coins,
+ *                value only). Tim, 12 Dec: Easier draws them in order (notes first, then coins greatest to least); Same and
+ *                Harder mix them up, so the child must find the greatest first.
+ *                params.kind: dh ([] dirhams) | dhs ([] dh) | qrdhw ([] riyals and [] dirhams) | qrdh (QR [] and [] dh) |
+ *                riyals ([] riyals) | dec (QR [], coins labelled 0.25 as in the lesson); params.ask: the lesson's question;
+ *                params.words: true lists the money in the question ("How much money? QR 10, QR 5, 25 dh") with no picture
+ * Both climb Tim's answer ladder (11 Dec, def.formLadder): Easier = A/B/C choices whose wrong options are real mistakes (the
+ * number under the minute hand read as minutes, past and to mixed up, the hour read from the next number; a note counted as
+ * 1 dh, a coin forgotten, the coins counted, not their values); Same = digit boxes with the lesson's printed words; Harder =
+ * a writing line whose key lists every right way ("50 minutes past 8", "10 minutes to 9", "8:50"; "QR 17", "17 riyals",
+ * "1,700 dh"). Each size has three tiers (tier field af: abc, box, line), so Easier, Same and Harder are one step apart.
+ * Money: 100 dh = QR 1, "QR 3" beside amounts, "riyals" and "dirhams" in words.
+ * Solvers: clockmoney_test.js reads the picture (hand angles from the SVG lines, coin values from the drawn coins).
+ */
+(function (root) {
+  'use strict';
+  var Regen = (root && root.Regen) || (typeof require !== 'undefined' ? require('../regen.js') : null);
+  if (!Regen || !Regen.register) throw new Error('clockmoney.js: load regen.js first');
+  var K = Regen.kit, ri = K.ri, pick = K.pick, shuffle = K.shuffle, fmt = K.fmt;
+  function clockLib() {
+    var C = root && root.AwsajClock;
+    if (!C && typeof require !== 'undefined') { try { C = require('../../paper/clock.js'); } catch (e) { C = null; } }
+    if (!C || !C.clockSVG) throw new Error('clockmoney.js: load lessons/paper/clock.js (the house clock) first');
+    return C;
+  }
+  function two0(n) { return (n < 10 ? '0' : '') + n; }
+  function forms(sizes) {
+    var out = [];
+    sizes.forEach(function (t) { ['abc', 'box', 'line'].forEach(function (af) { out.push(Object.assign({}, t, { af: af, simple: 1 })); }); });
+    return out;
+  }
+  // the lesson problem's own tier: its size class (s) in its own answer form (af, the digit boxes unless it says)
+  function ownTier(P, list) {
+    var af = P.af || 'box', s = P.s != null ? P.s : list[0].s;
+    for (var i = 0; i < list.length; i++) if (list[i].s === s && list[i].af === af) return i;
+    for (var j = 0; j < list.length; j++) if (list[j].af === af) return j;
+    return 1;
+  }
+  // 2 or 3 lettered choices from [right, [wrong, why] ...]: no repeats; order from the problem's own numbers
+  function choicesOf(seed, right, wrong) {
+    var seen = {}, items = [[right, '']];
+    seen[right] = 1;
+    wrong.forEach(function (w) { if (w && w[0] && !seen[w[0]] && items.length < 3) { seen[w[0]] = 1; items.push(w); } });
+    if (items.length < 2) throw new Error('clockmoney: no wrong choice');
+    var order = shuffle(K.mulberry(seed), items.map(function (x, i) { return i; }));
+    return { items: order.map(function (i) { return items[i][0]; }), right: order.indexOf(0), why: order.map(function (i) { return items[i][1]; }) };
+  }
+  function safeAsk(a, dflt) { return typeof a === 'string' && a.length < 90 && !/\d|[<>]/.test(a) ? a : dflt; }
+  function writeIt(q) { return /\bWrite\b/.test(q) ? q : q + ' Write it.'; }
+
+  var D = {};
+
+  // ================================================================ 1. read a clock
+  // the house clock, with the 5-minute numbers round it on Easier only (the mockup l4-clock-mockup.png, row B)
+  function clockPic(h, m, fives) {
+    var s = clockLib().clockSVG(h, m, { size: 200, label: 'a clock' });
+    if (!fives) return s;
+    var body = s.slice(s.indexOf('>') + 1, s.lastIndexOf('</svg>')), t = '';
+    for (var n = 0; n < 12; n++) {
+      var a = n * 30 * Math.PI / 180, x = 100 + 117 * Math.sin(a), y = 100 - 117 * Math.cos(a);
+      t += '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, Arial, sans-serif" ' +
+        'font-weight="700" font-size="17" fill="#6a4c93" data-fives="1">' + n * 5 + '</text>';
+    }
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 272 272" width="272" height="272" role="img" aria-label="a clock" class="aclock">' + body + t + '</svg>';
+  }
+  var NEXT = function (h) { return h % 12 + 1; };
+  function mins(n) { return n + (n === 1 ? ' minute' : ' minutes'); }
+  // every right way to say a time in words and figures (the key of a writing line)
+  function waysOf(h, m) {
+    var nx = NEXT(h), w = [];
+    if (m === 0) w.push(h + " o'clock", h + ':00');
+    else if (m === 30) w.push('half past ' + h, '30 minutes past ' + h, h + ':30');
+    else if (m === 15) w.push('quarter past ' + h, '15 minutes past ' + h, h + ':15');
+    else if (m === 45) w.push('quarter to ' + nx, '15 minutes to ' + nx, '45 minutes past ' + h, h + ':45');
+    else if (m < 30) w.push(m + ' minutes past ' + h, h + ':' + two0(m));
+    else w.push((60 - m) + ' minutes to ' + nx, m + ' minutes past ' + h, h + ':' + two0(m));
+    return w;
+  }
+  var PART = { morning: [6, 11], afternoon: [12, 16], evening: [17, 20], night: [21, 23] };
+  var CLOCK_KINDS = {
+    past: [{ s: 0, ms: [5, 10, 15, 20, 25] }],
+    to: [{ s: 0, ms: [35, 40, 45, 50, 55] }],
+    half: [{ s: 0, ms: [30] }],
+    oclock: [{ s: 0, ms: [0] }],
+    hour: [{ s: 0, ms: [0] }],
+    // the digital kinds step through the minutes: o'clock, half past, quarter past and to, 5 minutes, any minute
+    digital: [{ s: 0, ms: [0] }, { s: 1, ms: [30] }, { s: 2, ms: [15, 45] }, { s: 3, ms: [5, 10, 20, 25, 35, 40, 50, 55] }, { s: 4, ms: 'any' }],
+    ampm: [{ s: 0, ms: [0, 15, 30, 45] }, { s: 1, ms: [5, 10, 20, 25, 35, 40, 50, 55] }, { s: 2, ms: 'any' }],
+    h24: [{ s: 0, ms: [0, 15, 30, 45] }, { s: 1, ms: [5, 10, 20, 25, 35, 40, 50, 55] }, { s: 2, ms: 'any' }]
+  };
+  var ASK = {
+    past: 'What time is it?', to: 'What time is it?', half: 'What time is it?', oclock: 'What time is it?', hour: 'Write the hour.',
+    digital: 'Write the time on the digital clock.', ampm: 'Write the digital time.', h24: 'Write the time on the 24-hour clock.'
+  };
+  function kindOf(P) { return CLOCK_KINDS[P.kind] ? P.kind : 'digital'; }
+  D.clock_read = {
+    label: 'Read the clock: What time is it?', grades: ['G1', 'G2', 'G3'], formLadder: true,
+    defaults: { G1: 1, G2: 1, G3: 1 },
+    demo: [
+      { label: 'G2 Tell the time to 5 minutes, I Do 1: [] minutes past []', params: { grade: 'G2', kind: 'past', s: 0, af: 'box', ask: 'What time is it?', tier: 1 },
+        values: { kind: 'past', h: 2, H: 2, m: 10, part: 'morning', af: 'box', ask: 'What time is it?', it: true }, src: 'G2_Tell_the_time_to_5_minutes ido 1 (10 minutes past 2)' },
+      { label: 'G2 Tell the time to 5 minutes, We Do 1: [] minutes to []', params: { grade: 'G2', kind: 'to', s: 0, af: 'box', ask: 'What time is it?', tier: 1 },
+        values: { kind: 'to', h: 8, H: 8, m: 50, part: 'morning', af: 'box', ask: 'What time is it?', it: true }, src: 'G2_Tell_the_time_to_5_minutes wedo 1 (10 minutes to 9)' },
+      { label: "G1 O'clock and half past, You Do 1: It is half past [].", params: { grade: 'G1', kind: 'half', s: 0, af: 'box', ask: 'What time is it?', it: true, tier: 1 },
+        values: { kind: 'half', h: 1, H: 1, m: 30, part: 'morning', af: 'box', ask: 'What time is it?', it: true }, src: 'G1_Oclock_and_half_past youdo 1 (half past 1)' },
+      { label: 'G2 Read time on a digital clock, I Do 1: []:[]', params: { grade: 'G2', kind: 'digital', s: 3, af: 'box', ask: 'Write the time on the digital clock.', tier: 10 },
+        values: { kind: 'digital', h: 3, H: 3, m: 20, part: 'morning', af: 'box', ask: 'Write the time on the digital clock.', it: true }, src: 'G2_Read_time_on_a_digital_clock ido 1 (3:20)' },
+      { label: 'G3 Analogue and digital times, I Do 2: []:[] p.m.', params: { grade: 'G3', kind: 'ampm', part: 'evening', s: 1, af: 'box', ask: 'Write the digital time.', tier: 4 },
+        values: { kind: 'ampm', h: 7, H: 19, m: 55, part: 'evening', af: 'box', ask: 'Write the digital time.', it: true }, src: 'G3_Convert_between_analogue_and_digital_times ido 2 (7:55 p.m.)' }
+    ],
+    tiers: function (P) { return forms(CLOCK_KINDS[kindOf(P)]); },
+    defaultTier: function (P, list) { return ownTier(P, list); },
+    pick: function (r, t, P) {
+      var kind = kindOf(P), part = PART[P.part] ? P.part : (kind === 'h24' ? 'evening' : 'morning');
+      for (var i = 0; i < 200; i++) {
+        var m = t.ms === 'any' ? ri(r, 1, 59) : pick(r, t.ms), h, H;
+        if (t.ms === 'any' && m % 5 === 0) continue;
+        if (kind === 'ampm' || kind === 'h24') { H = ri(r, PART[part][0], PART[part][1]); h = H % 12 || 12; }
+        else { h = ri(r, 1, 12); H = h; }
+        if ((kind === 'oclock' || kind === 'hour') && h === 12) continue;   // "12 o'clock" is also the long hand's number
+        return { kind: kind, h: h, H: H, m: m, part: part, af: t.af, ask: safeAsk(P.ask, ASK[kind]), it: P.it !== false };
+      }
+      throw new Error('clock_read');
+    },
+    build: function (v) {
+      var h = v.h, m = v.m, nx = NEXT(h), kind = v.kind, af = v.af, steps = [], M = [], ans, frame, boxAns, join = null;
+      var dig = h + ':' + two0(m), pm = v.H >= 12 ? 'p.m.' : 'a.m.';
+      var under = m === 0 ? 12 : m / 5;                   // the number the minute hand points to (when it is on one)
+      var hourStep = m === 0 ? { text: 'Look at the short blue hand.', change: 'on ' + h, say: 'The hour hand points to ' + h + '.' } :
+        m < 30 || kind === 'digital' || kind === 'ampm' || kind === 'h24' || kind === 'half' ?
+          { text: 'Look at the short blue hand.', change: 'just past ' + h, say: 'The hour hand has gone past ' + h + '. The hour is ' + h + '.' } :
+          { text: 'Look at the short blue hand.', change: 'nearly ' + nx, say: 'The hour hand is nearly at ' + nx + '. It is still ' + h + ' and some minutes.' };
+      var fives = function (n) { var o = []; for (var k = 5; k <= n; k += 5) o.push(k); return o.join(', '); };
+      var minStep = m % 5 ? { text: 'Count the red hand in 5s, then 1s.', change: fives(m - m % 5) + ', then ' + (m % 5) + ' more: ' + m, say: 'Count in 5s from 12, then count the little marks.' } :
+        m === 0 ? { text: 'Look at the long red hand.', change: 'on 12', say: "The minute hand on 12 means o'clock." } :
+          { text: 'Count the red hand in 5s from 12.', change: fives(m), say: 'The minute hand points to ' + under + '. That is ' + m + ' minutes.' };
+      if (kind === 'past') {
+        ans = m + ' minutes past ' + h; frame = '[] minutes past []'; boxAns = [String(m), String(h)];
+        steps = [hourStep, minStep];
+        M = [[mins(under) + ' past ' + h, 'read the number under the minute hand as the minutes'], [m + ' minutes to ' + h, 'mixed up past and to'], [m + ' minutes past ' + nx, 'read the hour from the next number']];
+      } else if (kind === 'to') {
+        var mt = 60 - m;
+        ans = mt + ' minutes to ' + nx; frame = '[] minutes to []'; boxAns = [String(mt), String(nx)];
+        steps = [hourStep, { text: 'Count the red hand in 5s up to 12.', change: fives(mt), say: 'The minute hand needs ' + mt + ' more minutes to get to 12.' }];
+        M = [[mt + ' minutes to ' + h, 'read the hour from the number before'], [mt + ' minutes past ' + nx, 'mixed up past and to'], [mins(12 - under) + ' to ' + nx, 'read the number of steps on the face as minutes']];
+      } else if (kind === 'half') {
+        ans = 'half past ' + h; frame = (v.it ? 'It is half past [].' : 'half past []'); boxAns = [String(h)];
+        steps = [{ text: 'The long red hand is on 6.', change: 'half past', say: 'Half way round: half past.' }, hourStep];
+        M = [['half past ' + nx, 'read the hour from the next number'], ['half past 6', 'read the minute hand as the hour'], [h + " o'clock", "mixed up o'clock and half past"]];
+      } else if (kind === 'oclock' || kind === 'hour') {
+        ans = h + " o'clock"; boxAns = [String(h)];
+        frame = kind === 'hour' ? '[]' : (v.it ? 'It is [] o’clock.' : '[] o’clock');
+        steps = [{ text: 'The long red hand is on 12.', change: "o'clock", say: "The minute hand on 12 means o'clock." }, hourStep];
+        M = [["12 o'clock", 'read the long hand, not the short hand'], ['half past ' + h, "mixed up o'clock and half past"], [nx + " o'clock", 'read the next number']];
+        if (kind === 'hour') M = [['12', 'read the long hand, not the short hand'], [String(nx), 'read the next number'], [String(h === 1 ? 12 : h - 1), 'read the number before']];
+      } else {
+        // the digital kinds: hours : minutes (2 digits)
+        var hh = kind === 'h24' ? v.H : h, txt = kind === 'h24' ? two0(v.H) + ':' + two0(m) : dig + (kind === 'ampm' ? ' ' + pm : '');
+        ans = txt; join = ':';
+        frame = '[]:[]' + (kind === 'ampm' ? ' ' + pm : ''); boxAns = [kind === 'h24' ? two0(v.H) : String(h), two0(m)];
+        steps = [hourStep, minStep];
+        if (kind === 'ampm') steps.push({ text: 'It is ' + v.part + ': ' + pm, change: pm, say: (pm === 'a.m.' ? 'Morning times are a.m.' : 'After noon the times are p.m.') });
+        if (kind === 'h24') steps.push(v.H === 12 ? { text: 'Noon: keep 12.', change: '12', say: 'Noon is 12 on the 24-hour clock.' } :
+          { text: 'It is ' + v.part + ': add 12 to the hour.', change: h + ' + 12 = ' + v.H, say: 'After noon the hours go on: 13, 14, 15 ...' });
+        var sfx = kind === 'ampm' ? ' ' + pm : '', H2 = function (x, mm) { return kind === 'h24' ? two0(x) + ':' + two0(mm) : x + ':' + two0(mm) + sfx; };
+        M = [];
+        if (m % 5 === 0 && m) M.push([H2(hh, under), 'wrote the number under the minute hand as the minutes']);
+        if (m > 30) M.push([H2(kind === 'h24' ? (v.H + 1) % 24 : nx, m), 'read the hour from the next number']);
+        if (m > 30 && m % 5 === 0) M.push([H2(kind === 'h24' ? (v.H + 1) % 24 : nx, 60 - m), 'wrote "' + (60 - m) + ' minutes to ' + nx + '" as ' + nx + ':' + two0(60 - m)]);
+        if (kind === 'ampm') M.push([dig + ' ' + (pm === 'a.m.' ? 'p.m.' : 'a.m.'), 'mixed up a.m. and p.m.']);
+        if (kind === 'h24') M.push([h + ':' + two0(m), 'did not add 12'], [two0(v.H - 2) + ':' + two0(m), 'added 10, not 12']);
+        if (m === 0) M.push([kind === 'h24' ? '12:' + two0(h * 5 % 60) : '12:' + two0(h * 5 % 60) + sfx, 'mixed up the two hands'], [H2(hh, 12), 'wrote the 12 under the minute hand as minutes']);
+        if (m % 5) M.push([H2(hh, Math.floor(m / 5)), 'counted the 5-minute steps, not the minutes']);
+        if (m % 5 && Math.round(m / 5) !== Math.floor(m / 5)) M.push([H2(hh, Math.round(m / 5)), 'wrote the number near the minute hand as the minutes']);
+        if (m && m < 30 && m % 5 === 0) M.push([H2(hh === 1 ? 12 : (kind === 'h24' ? v.H - 1 : hh - 1), m), 'read the hour from the number before']);
+        if (m === 30 || m === 15) M.push([H2(nx, m), 'read the hour from the next number']);
+      }
+      var last = { text: af === 'abc' ? 'Circle the time.' : 'Write the time.', change: ans, say: 'It is ' + ans + '.' };
+      if (kind === 'hour') last = { text: af === 'abc' ? 'Circle the hour.' : 'Write the hour.', change: af === 'line' ? h + " o'clock" : String(h), say: "It is " + h + " o'clock." };
+      steps.push(last);
+      var core = { picture: clockPic(h, m, af === 'abc'), steps: steps.slice(-6), meta: { h: h, m: m, H: v.H } };
+      var lead = kind === 'ampm' || kind === 'h24' ? 'It is ' + v.part + '. ' : '';
+      if (af === 'abc') {
+        var right = kind === 'hour' ? String(h) : ans;
+        core.prompt = lead + v.ask; core.ans = [right]; core.choices = choicesOf(h * 61 + m * 7 + v.H, right, M);
+      } else if (af === 'line') {
+        var acc = kind === 'h24' ? [ans] : kind === 'ampm' ? [ans, dig + ' ' + pm.replace(/\./g, '')] :
+          kind === 'digital' ? [dig] : kind === 'hour' ? [h + " o'clock", h + ':00'] : waysOf(h, m);
+        if (kind === 'to') acc = [ans].concat(waysOf(h, m).filter(function (x) { return x !== ans; }));
+        core.prompt = lead + writeIt(v.ask); core.ans = [acc[0]]; core.line = acc;
+        core.steps[core.steps.length - 1] = Object.assign({}, core.steps[core.steps.length - 1], { change: acc[0] });
+      } else {
+        core.prompt = lead + v.ask; core.frame = frame;
+        core.ans = boxAns; core.leak = 'joined'; core.meta.answerText = kind === 'hour' ? h + " o'clock" : ans;
+        if (join) core.join = join;
+      }
+      core.mistake = M.length ? M[0][0] + ' = ' + M[0][1] + '.' : '';
+      return core;
+    }
+  };
+
+  // ================================================================ 2. count coins and notes
+  var COIN_R = { 1: 25, 5: 27, 10: 28, 25: 30, 50: 32 }, COIN_FILL = '#efefef', NOTE_FILL = '#f4f4f4';
+  var NOTE_W = 92, NOTE_H = 50, GAP = 14, ROW_H = 70;
+  function coinLabel(v, dec) { return dec ? (v / 100).toFixed(2) : v + ' dh'; }
+  // a row (or two) of plain gray notes and coins: lessons.coins_svg's drawing, values in dirhams (100 and up = a QR note)
+  function moneyPic(vals, dec) {
+    var rows = vals.length > 4 ? [vals.slice(0, Math.ceil(vals.length / 2)), vals.slice(Math.ceil(vals.length / 2))] : [vals];
+    var parts = [], W = 0;
+    rows.forEach(function (row, ri2) {
+      var x = 6, y0 = ri2 * (ROW_H + 10);
+      row.forEach(function (v) {
+        if (v >= 100) {
+          var fs = NOTE_H * 0.42, y = y0 + (ROW_H - NOTE_H) / 2;
+          parts.push('<g data-money="note"><rect x="' + x + '" y="' + y + '" width="' + NOTE_W + '" height="' + NOTE_H + '" rx="5" fill="' + NOTE_FILL + '" stroke="#333" stroke-width="2"/>' +
+            '<text x="' + (x + NOTE_W / 2) + '" y="' + (y + NOTE_H / 2 + fs * 0.36).toFixed(1) + '" font-size="' + Math.round(fs) + '" font-family="Andika, Lexend, Arial, sans-serif" font-weight="700" text-anchor="middle">QR ' + v / 100 + '</text></g>');
+          x += NOTE_W + GAP;
+        } else {
+          var r = COIN_R[v];
+          parts.push('<g data-money="coin"><circle cx="' + (x + r) + '" cy="' + (y0 + ROW_H / 2) + '" r="' + r + '" fill="' + COIN_FILL + '" stroke="#333" stroke-width="2"/>' +
+            '<text x="' + (x + r) + '" y="' + (y0 + ROW_H / 2 + 5.5) + '" font-size="15" font-family="Andika, Lexend, Arial, sans-serif" font-weight="700" text-anchor="middle">' + coinLabel(v, dec) + '</text></g>');
+          x += 2 * r + GAP;
+        }
+      });
+      W = Math.max(W, x - GAP + 6);
+    });
+    var Hh = rows.length * ROW_H + (rows.length - 1) * 10;
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + Hh + '" width="' + W + '" height="' + Hh + '" role="img" aria-label="coins and notes" style="min-height:14mm">' + parts.join('') + '</svg>';
+  }
+  function money(c, kind) {
+    // an amount in the kind's own words: "91 dirhams", "85 dh", "6 riyals and 66 dirhams", "QR 6 and 66 dh", "7 riyals", "QR 6.62"
+    var Q = Math.floor(c / 100), d = c % 100;
+    if (kind === 'dh') return fmt(c) + (c === 1 ? ' dirham' : ' dirhams');
+    if (kind === 'dhs') return fmt(c) + ' dh';
+    if (kind === 'dec') return 'QR ' + fmt(Q) + '.' + two0(d);
+    if (kind === 'qrdhw' || kind === 'riyals') return (Q ? fmt(Q) + (Q === 1 ? ' riyal' : ' riyals') : '') + (Q && d ? ' and ' : '') + (d ? d + (d === 1 ? ' dirham' : ' dirhams') : '');
+    return (Q ? 'QR ' + fmt(Q) : '') + (Q && d ? ' and ' : '') + (d ? d + ' dh' : '');
+  }
+  function moneyWays(c, kind, grade) {
+    var Q = Math.floor(c / 100), d = c % 100, out = [money(c, kind)];
+    if (c >= 100) out.push(d ? 'QR ' + fmt(Q) + ' and ' + d + ' dh' : 'QR ' + fmt(Q), d ? fmt(Q) + (Q === 1 ? ' riyal' : ' riyals') + ' and ' + d + (d === 1 ? ' dirham' : ' dirhams') : fmt(Q) + (Q === 1 ? ' riyal' : ' riyals'));
+    out.push(fmt(c) + ' dh', fmt(c) + ' dirhams');
+    if (grade !== 'G1' && grade !== 'G2' && d && (c >= 100 || kind === 'dec')) out.push('QR ' + fmt(Q) + '.' + two0(d));
+    var seen = {};
+    return out.filter(function (x) { if (seen[x]) return false; seen[x] = 1; return true; });
+  }
+  // sizes: how many notes and coins, which notes and coins, and whether the coins make QR 1 or more (an exchange)
+  var MONEY_KINDS = {
+    dh: [{ s: 0, notes: [0, 0], coins: [2, 3], max: 60 }, { s: 1, notes: [0, 0], coins: [3, 5], max: 99 }, { s: 2, notes: [0, 0], coins: [5, 6], max: 99 }],
+    dhs: [{ s: 0, notes: [0, 0], coins: [2, 3], max: 60 }, { s: 1, notes: [0, 0], coins: [3, 4], max: 99 }, { s: 2, notes: [0, 0], coins: [5, 6], max: 99 }],
+    riyals: [{ s: 0, notes: [2, 3], coins: [0, 0], nv: [1, 5] }, { s: 1, notes: [3, 4], coins: [0, 0], nv: [1, 5, 10] }, { s: 2, notes: [4, 5], coins: [0, 0], nv: [1, 5, 10] }],
+    qrdhw: [{ s: 0, notes: [1, 2], coins: [2, 3], nv: [1, 5], max: 99 }, { s: 1, notes: [2, 3], coins: [3, 4], nv: [1, 5], max: 99 }, { s: 2, notes: [2, 3], coins: [4, 5], nv: [1, 5, 10], ex: 1 }],
+    qrdh: [{ s: 0, notes: [1, 2], coins: [2, 3], nv: [1, 5], max: 99 }, { s: 1, notes: [2, 3], coins: [3, 4], nv: [1, 5, 10], max: 99 }, { s: 2, notes: [2, 3], coins: [4, 5], nv: [1, 5, 10], ex: 1 }],
+    dec: [{ s: 0, notes: [1, 2], coins: [2, 3], nv: [1, 5], max: 99 }, { s: 1, notes: [2, 3], coins: [3, 4], nv: [1, 5, 10], max: 99 }, { s: 2, notes: [2, 3], coins: [4, 5], nv: [1, 5, 10], ex: 1 }]
+  };
+  var MASK = { dh: 'Count the money.', dhs: 'How much money?', riyals: 'Count the money.', qrdhw: 'Count the money.', qrdh: 'How much money?', dec: 'Count the money. Write the amount.' };
+  var COINS = [50, 25, 10, 5, 1];
+  function mKind(P) { return MONEY_KINDS[P.kind] ? P.kind : 'qrdh'; }
+  function sortDesc(a) { return a.slice().sort(function (x, y) { return y - x; }); }
+  D.money_count = {
+    label: 'Count the coins and notes', grades: ['G2', 'G3'], formLadder: true,
+    defaults: { G2: 1, G3: 1 },
+    demo: [
+      { label: 'G2 Riyals and dirhams, I Do 3: [] riyals and [] dirhams', params: { grade: 'G2', kind: 'qrdhw', s: 1, af: 'box', ask: 'Count the money.', tier: 4 },
+        values: { kind: 'qrdhw', vals: [500, 100, 50, 10, 5, 1], af: 'box', ask: 'Count the money.', words: false }, src: 'G2_Pounds_and_pence ido 3 (6 riyals and 66 dirhams)' },
+      { label: 'G2 Riyals and dirhams, I Do 2: [] dirhams', params: { grade: 'G2', kind: 'dh', s: 1, af: 'box', ask: 'Count the money. Start with the greatest coin.', tier: 4 },
+        values: { kind: 'dh', vals: [50, 25, 10, 5, 1], af: 'box', ask: 'Count the money. Start with the greatest coin.', words: false }, src: 'G2_Pounds_and_pence ido 2 (91 dirhams)' },
+      { label: 'G2 Add money, Exit 2: QR [] and [] dh', params: { grade: 'G2', kind: 'qrdh', s: 0, af: 'box', ask: 'How much money?', tier: 1 },
+        values: { kind: 'qrdh', vals: [500, 50, 25, 10], af: 'box', ask: 'How much money?', words: false }, src: 'G2_Add_money exit 2 (QR 5 and 85 dh)' },
+      { label: 'G3 Write money using decimals, We Do 1: QR []', params: { grade: 'G3', kind: 'dec', s: 1, af: 'box', ask: 'Count the money. Write the amount.', tier: 4 },
+        values: { kind: 'dec', vals: [1000, 500, 50, 25, 10, 5], af: 'box', ask: 'Count the money. Write the amount.', words: false }, src: 'G3_Write_money_using_decimals wedo 1 (QR 15.90)' }
+    ],
+    tiers: function (P) { return forms(MONEY_KINDS[mKind(P)]); },
+    defaultTier: function (P, list) { return ownTier(P, list); },
+    pick: function (r, t, P) {
+      var kind = mKind(P);
+      for (var i = 0; i < 600; i++) {
+        var nn = ri(r, t.notes[0], t.notes[1]), nc = ri(r, t.coins[0], t.coins[1]), notes = [], coins = [];
+        for (var a = 0; a < nn; a++) notes.push(100 * pick(r, t.nv));
+        for (var b = 0; b < nc; b++) coins.push(pick(r, t.s === 0 ? [50, 25, 10, 5] : COINS));
+        var cs = coins.reduce(function (x, y) { return x + y; }, 0), ns = notes.reduce(function (x, y) { return x + y; }, 0);
+        if (t.max && cs > t.max) continue;
+        if (t.ex && (cs < 100 || cs % 100 === 0 || cs > 190)) continue;
+        if (nc && t.s === 0 && new Set(coins).size < coins.length) continue;     // the smallest size: no two coins the same
+        if (nc && t.s > 0 && new Set(coins).size < 2) continue;
+        if (nn && kind !== 'riyals' && ns > 1600) continue;
+        var tot = cs + ns;
+        if (kind !== 'riyals' && kind !== 'dh' && kind !== 'dhs' && tot % 100 === 0) continue;  // an amount with dirhams
+        if (kind === 'riyals' && notes.length > 1 && new Set(notes).size < 2 && nn > 3) continue;
+        var vals = sortDesc(notes.concat(coins));
+        if (t.af !== 'abc') {
+          // Same and Harder: mixed up (never in order, and the greatest is not first)
+          var mix = vals, tries = 0;
+          do { mix = shuffle(r, vals); tries++; } while ((mix[0] === vals[0] || mix.join() === vals.join()) && tries < 40);
+          if (mix[0] === vals[0] && new Set(vals).size > 1) continue;
+          vals = mix;
+        }
+        return { kind: kind, vals: vals, af: t.af, ask: safeAsk(P.ask, MASK[kind]), words: !!P.words };
+      }
+      throw new Error('money_count');
+    },
+    build: function (v, P) {
+      var kind = v.kind, vals = v.vals, dec = kind === 'dec', tot = vals.reduce(function (x, y) { return x + y; }, 0);
+      var srt = sortDesc(vals), notes = srt.filter(function (x) { return x >= 100; }), coins = srt.filter(function (x) { return x < 100; });
+      var ns = notes.reduce(function (x, y) { return x + y; }, 0), cs = tot - ns, ordered = vals.join() === srt.join();
+      var lab = function (x) { return x >= 100 ? 'QR ' + x / 100 : coinLabel(x, dec); };
+      var steps = [];
+      steps.push(ordered ? { text: notes.length ? 'Notes first, then the coins.' : 'Start with the greatest coin.', change: srt.map(lab).join(', '), say: 'They are in order, greatest first.' } :
+        { text: 'Find the greatest first. Put them in order.', change: srt.map(lab).join(', '), say: notes.length ? 'Notes first, then the coins from the greatest.' : 'Start with the greatest coin.' });
+      if (notes.length) {
+        var run = [], acc = 0; notes.forEach(function (x) { acc += x / 100; run.push(acc); });
+        steps.push({ text: 'Count the riyals.', change: notes.length > 1 ? notes.map(function (x) { return 'QR ' + x / 100; }).join(' + ') + ' = QR ' + ns / 100 : 'QR ' + ns / 100, say: 'Count on: ' + run.join(', ') + ' riyals.' });
+      }
+      if (coins.length) {
+        var run2 = [], acc2 = 0; coins.forEach(function (x) { acc2 += x; run2.push(acc2); });
+        steps.push({ text: 'Count on the dirhams.', change: run2.join(', ') + ' dh', say: 'Count on: ' + run2.join(', ') + ' dirhams.' });
+      }
+      if (notes.length && cs >= 100) steps.push({ text: 'Change 100 dh for QR 1.', change: cs + ' dh = QR 1 and ' + (cs - 100) + ' dh', say: '100 dirhams make 1 riyal.' });
+      var ans = money(tot, kind);
+      steps.push({ text: v.af === 'abc' ? 'Circle the amount.' : 'Write the amount.', change: ans, say: 'The total is ' + money(tot, kind === 'dhs' ? 'dh' : kind === 'qrdh' || kind === 'dec' ? 'qrdhw' : kind) + '.' });
+      // the real mistakes: a note counted as its number of dirhams, a coin forgotten, the coins counted (not their values)
+      var M = [];
+      if (notes.length && coins.length) { var nv = notes[notes.length - 1]; M.push([money(tot - nv + nv / 100, kind), 'counted the QR ' + nv / 100 + ' note as ' + nv / 100 + ' dh']); }
+      if (coins.length) { var fc = coins[coins.length - 1]; M.push([money(tot - fc, kind), 'forgot the ' + coinLabel(fc, dec) + ' coin']); }
+      if (coins.length > 1) M.push([money(ns + coins.length, kind), 'counted the coins, not their values']);
+      if (!coins.length) { M.push([money(notes.length * 100, kind), 'counted the notes, not their values']); M.push([money(tot - notes[notes.length - 1], kind), 'forgot the QR ' + notes[notes.length - 1] / 100 + ' note']); }
+      if (coins.length) M.push([money(tot - coins[0], kind), 'forgot the ' + coinLabel(coins[0], dec) + ' coin']);
+      M = M.filter(function (w) { return w[0] && w[0] !== ans && !/^QR 0\./.test(w[0]); });
+      var list = vals.map(lab).join(', ');
+      var core = { picture: v.words ? '' : moneyPic(vals, dec), steps: steps.slice(-6), meta: { total: tot, notes: notes.length, coins: coins.length } };
+      var ask = v.words ? v.ask + ' ' + list : v.ask;
+      if (v.af === 'abc') {
+        core.prompt = ask; core.ans = [ans]; core.choices = choicesOf(tot * 7 + vals.length, ans, M);
+      } else if (v.af === 'line') {
+        var acc3 = moneyWays(tot, kind, P && P.grade);
+        core.prompt = v.words ? v.ask + ' ' + list + '. Write it.' : writeIt(v.ask); core.ans = [acc3[0]]; core.line = acc3;
+      } else {
+        var Q = Math.floor(tot / 100), d = tot % 100;
+        core.prompt = ask;
+        if (kind === 'dh' || kind === 'dhs') { core.frame = '[] ' + (kind === 'dh' ? 'dirhams' : 'dh'); core.ans = [fmt(tot)]; }
+        else if (kind === 'riyals') { core.frame = '[] riyals'; core.ans = [String(Q)]; }
+        else if (kind === 'qrdhw') { core.frame = '[] riyals and [] dirhams'; core.ans = [String(Q), String(d)]; }
+        else if (kind === 'dec') { core.frame = 'QR []'; core.ans = [Q + '.' + two0(d)]; }
+        else { core.frame = 'QR [] and [] dh'; core.ans = [String(Q), String(d)]; }
+        core.leak = 'joined'; core.meta.answerText = ans;
+      }
+      core.mistake = M.length ? M[0][0] + ' = ' + M[0][1] + '.' : '';
+      return core;
+    }
+  };
+
+  Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
+})(typeof window !== 'undefined' ? window : this);
