@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we write words as an expression with ( ).",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to work out expressions with ( ), [ ] and { }.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What does \"the sum of 4 and 5\" mean?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What do we do first in (5 + 7) × 2?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "The first step goes in ( ), and \"then\" goes outside.",
    "ask": "What does 3 × ( ) tell us?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Add 8 and 7 first, so it goes in ( ).",
    "ask": "What goes inside the ( )?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Do not work it out; look at the 3 ×.",
    "ask": "How many of 18,932 + 921 are there?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Subtract 3 from 10 first.",
    "ask": "What goes inside the ( )?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Add 6 and 9 first, then divide.",
    "ask": "What goes inside the ( )?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "The ( ) shows what happens first.",
    "ask": "What do we do first in 5 × (12 − 4)?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Look at what happens after the ( ).",
    "ask": "What does ÷ 2 do to the amount?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many of 2,345 + 678 are in 4 × (2,345 + 678)?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How many of 3,456 + 128 are there?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Do not work it out; look at the number outside the ( ).",
    "ask": "Which has more of 48 + 25?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Look at the sign before the 3.",
    "ask": "Which sign makes it 3 times as large?",
    "look_for": {

@@ -28,10 +28,10 @@
     "Warm-up 4",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
     "... 12 more"
    ]
   },
@@ -48,7 +48,7 @@
    "example": "Hold 5 cubes. Take 2 away. Say: take away.",
    "sources": [
     "Check 7",
-    "You Do (slide 17)",
+    "You Do (slide 18)",
     "Support line (Student sheet note)"
    ]
   },
@@ -65,13 +65,13 @@
    "example": "Then: move 2 away into a cup.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 7 more"
    ]
   },
@@ -87,8 +87,8 @@
    "used_in": "lesson",
    "example": "First: put out 10 toy cars.",
    "sources": [
-    "I Do (slide 7)",
-    "You Do (slide 14)",
+    "I Do (slide 8)",
+    "You Do (slide 15)",
     "2 · ★★"
    ]
   },

@@ -26,13 +26,13 @@
    "example": "Put 5 counters in a line: 3 red, 2 yellow.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 4 more"
    ]
   },
@@ -65,11 +65,11 @@
    "sources": [
     "Warm-up 2",
     "Check 5",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
-    "We Do (slide 12)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
     "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "... 7 more"
    ]
@@ -86,8 +86,8 @@
    "used_in": "lesson",
    "example": "Put 4 counters on a plate like a dice.",
    "sources": [
-    "We Do (slide 9)",
-    "You Do (slide 14)",
+    "We Do (slide 10)",
+    "You Do (slide 15)",
     "1 · ★"
    ]
   },
@@ -103,7 +103,7 @@
    "used_in": "lesson",
    "example": "Lay numeral cards 1 to 5 on the floor.",
    "sources": [
-    "We Do (slide 13)"
+    "We Do (slide 14)"
    ]
   },
   {

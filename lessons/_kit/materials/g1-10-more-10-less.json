@@ -28,12 +28,12 @@
    "sources": [
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
     "... 11 more"
    ]
   },
@@ -50,13 +50,13 @@
    "example": "Build 29 with rods and cubes.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "... 10 more"
    ]
   },
@@ -76,9 +76,9 @@
     "Warm-up 3",
     "Check 6",
     "Check 7",
-    "We Do (slide 10)",
-    "You Do (slide 20)",
-    "You Do (slide 22)"
+    "We Do (slide 11)",
+    "You Do (slide 21)",
+    "You Do (slide 23)"
    ]
   },
   {
@@ -108,7 +108,7 @@
    "used_in": "lesson",
    "example": "Build 15 on a tens and ones mat.",
    "sources": [
-    "You Do (slide 14)",
+    "You Do (slide 15)",
     "2 · ★★"
    ]
   },
@@ -124,10 +124,10 @@
    "used_in": "lesson",
    "example": "Make 15 dh with a 10 dh coin and 5 dh coins.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 15)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
     "3 · ★★★",
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {

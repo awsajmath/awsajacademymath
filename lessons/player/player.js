@@ -521,7 +521,7 @@
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
-    if (sec.dataset.sec === 'Title') return;
+    if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
       // grid slides: each problem grows in its own box; one exit problem gets the full width
@@ -1009,7 +1009,7 @@
   const H = { u: [], r: [] };
   let hGrp = null;                             // an eraser drag or a Clear: what is pushed meanwhile is one entry
   function hscope() {
-    if (inkOv) return 'steps';
+    if (inkOv) return inkOv.scope || 'steps';
     if (rgInk()) return 'rg';
     if (mode === 'sheet') return 'sheet';
     return pop >= 0 ? 's' + cur + ':y' + pop : 's' + cur;
@@ -2113,7 +2113,7 @@
   // Shows, for the current slide: "This problem" (L.guideSlides[i]) then the notes for that part of the lesson
   // (L.guide[section]). "Whole guide" lists every part, with a link to the Guide D PDF.
   const G = L.guide || {}, GS = L.guideSlides || [];
-  const ORDER = ['Title', 'Warm-up', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
+  const ORDER = ['Title', 'Warm-up', 'Where we are', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
   const PART = { Title: 'Lesson snapshot', Sheet: 'Student sheet' };
   let guideWhole = false;
   // sheet view: which problem the guide is showing (follows scrolling, or a click on a problem)
@@ -2805,7 +2805,7 @@
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
-    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,

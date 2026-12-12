@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find a missing number or operation.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to make a line plot with fractions and use it to solve problems.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What undoes × 100?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What undoes × 100?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we find a missing start number?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "The digits moved 2 places to the left.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Ron divided, so to go back we multiply.",
    "ask": "What was Ron's start number?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Look at which way the digits moved on the chart.",
    "ask": "Which way did the digits move, and how far?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Count how many places the digits move.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "The inverse of ÷ 100 is × 100.",
    "ask": "What is the start number?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "81 is bigger than 8.1, so the digits moved left.",
    "ask": "How many places did each digit move?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Count the places the 5 moves: ones to hundreds.",
    "ask": "How many places did the digits move?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Undo × 100: find 380 ÷ 100.",
    "ask": "What is 380 ÷ 100?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Check each one: × moves the digits left, ÷ moves them right.",
    "ask": "Which one is false, and what is the right answer?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the missing number in 7.7 × ___ = 770?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "The digits moved 1 place right, so divide by 10.",
    "ask": "How many places did the 7 move?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Use the inverse: find 6.5 ÷ 10 and 0.024 × 1,000.",
    "ask": "What number times 10 makes 6.5?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Undo the last step first.",
    "ask": "What is my number?",
    "look_for": {
