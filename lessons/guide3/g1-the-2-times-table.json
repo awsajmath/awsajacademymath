@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we count in 2s to find 2 times-table facts.", "ask": "What is 5 × 2?", "look_for": {"right": "10. 2, 4, 6, 8, 10.", "mistake": "Writes 7: adds 5 and 2 instead of counting 5 groups of 2."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 5 + 6?", "look_for": {"right": "1: 11 · 2: the triangle · 3: the top line · 4: 68", "mistake": "Box 4: writes 59, adding 1 not 10."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "Which line is longer?", "look_for": {"right": "1: 11 · 2: the triangle · 3: the top line · 4: 68", "mistake": "Box 2: circles a shape with 4 sides."}},
-  {"n": 4, "say": "Today we count in 2s to find facts in the 2 times-table.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to count in 2s to find facts in the 2 times-table.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we count in 2s to find facts in the 2 times-table.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to share a total into equal groups.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know about 2s.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "5: 8 · 6: 4 · 7: 3 × 2", "mistake": "7: writes 2 × 3, swapping."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "How many groups of 2 are there?", "look_for": {"right": "5: 8 · 6: 4 · 7: 3 × 2", "mistake": "6: writes 8, counting all the counters."}},
   {"n": 7, "say": "Count in 2s for each group.", "ask": "What is 5 × 2?", "look_for": {"right": "10. 2, 4, 6, 8, 10.", "mistake": "Writes 7: adds 5 and 2."}},

@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we count on and back in fractions on a number line.", "ask": "How many fourths make 1 whole?", "look_for": {"right": "4 fourths make 1 whole.", "mistake": "Says 5: counts the marks on the line, not the equal parts."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 5 × 7?", "look_for": {"right": "1: 35 · 2: 45 · 3: 100 dirhams · 4: 5", "mistake": "Writing 12 for 5 × 7: adding."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 92 − 47?", "look_for": {"right": "1: 35 · 2: 45 · 3: 100 dirhams · 4: 5", "mistake": "Writing 55: working out 7 − 2."}},
-  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What will we learn today?", "look_for": {"right": "Count on and back in fractions on a number line from 0 to 1.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "Fractions on a number line.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many fourths make 1 whole?", "look_for": {"right": "5: 4 · 6: 3/4 · 7: 8", "mistake": "Writes 2 for 5: mixes up fourths and halves."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What fraction is shaded?", "look_for": {"right": "5: 4 · 6: 3/4 · 7: 8", "mistake": "6: writes 3/1: puts the shaded parts over the unshaded part."}},
   {"n": 7, "say": "Start at 0 and count the jumps.", "ask": "What is 4 fourths the same as?", "look_for": {"right": "1 whole", "mistake": "Says 4: thinks 4 fourths is 4 wholes."}},

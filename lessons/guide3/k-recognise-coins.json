@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will name coins.", "ask": "What will we learn today?", "look_for": {"right": "I can name coins and say their value in dirhams.", "mistake": "Calls a coin “25” with no unit."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples?", "look_for": {"right": "1: 7 · 2: the square (2nd shape) · 3: 40 · 4: 52", "mistake": "Counts an apple twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What comes next: 31 or 40?", "look_for": {"right": "1: 7 · 2: the square (2nd shape) · 3: 40 · 4: 52", "mistake": "Box 3: circles 31: counts in 1s, not 10s."}},
-  {"n": 4, "say": "Today we name coins and say their value in dirhams.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to name coins and say their value in dirhams.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Today we name coins and say their value in dirhams.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to tell the time to the hour.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which number is 25: 52 or 25?", "look_for": {"right": "5: 25 · 6: 50 · 7: 10", "mistake": "Box A: circles 52: reads the digits the wrong way."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which is more: 10 or 1?", "look_for": {"right": "5: 25 · 6: 50 · 7: 10", "mistake": "Box C: circles 1: mixes up more and less."}},
   {"n": 7, "say": "Let's learn 3 words: coin, note and value.", "ask": "What does “coin” mean?", "look_for": {"right": "Coin means round money.", "mistake": "Calls a coin “25” with no unit."}},

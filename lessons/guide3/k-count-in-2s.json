@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will count in 2s.", "ask": "What will we learn today?", "look_for": {"right": "I can count in 2s.", "mistake": "Counts in 1s."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 5 + 5?", "look_for": {"right": "1: 10 · 2: 10 · 3: 13 · 4: 40", "mistake": "Box 1: writes 55, puts the two 5s side by side."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the smaller number: 31 or 13?", "look_for": {"right": "1: 10 · 2: 10 · 3: 13 · 4: 40", "mistake": "Box 3: circles 31, looks at the last digit only."}},
-  {"n": 4, "say": "Look at our path: today we count in 2s.", "ask": "What will we learn today?", "look_for": {"right": "We will learn to count in 2s.", "mistake": "Talks about the warm-up, not today’s lesson."}},
+  {"n": 4, "say": "Look at our path: today we count in 2s.", "ask": "What did we learn last lesson?", "look_for": {"right": "Count in tens to 100 and say how many tens.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 13 · 6: 8 · 7: 2", "mistake": "A: writes 14, skips 13."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "How many socks in 1 pair?", "look_for": {"right": "5: 13 · 6: 8 · 7: 2", "mistake": "Writes 1 (one pair)."}},
   {"n": 7, "say": "Let's learn 3 words: pair, count in 2s and altogether.", "ask": "What does “pair” mean?", "look_for": {"right": "Pair means 2 things that go together.", "mistake": "Says a pair is 1 thing."}},
