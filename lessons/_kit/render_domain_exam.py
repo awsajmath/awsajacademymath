@@ -49,6 +49,10 @@ NUM_CSS = ('.qh > .num, .cband > .num { width: 7mm; height: 7mm; line-height: 7m
 # one exam form, one picture: with 7 mm numbers G1.NBT post packs into 4 pages and the tens cards in Q11 had a box
 # too short for them (layout FAIL: 48% of the free height); a taller box lets them grow to fill the cell
 EXAM_CSS = {('DOMAIN.G1.NBT', 'post'): '.cell[data-q="youdo-10"] > .vis { min-height: 25mm !important; }'}
+# a lesson title as a key prints it: the US money lessons keep their names on the site, but no key says dollars (Tim: riyals only)
+def show_title(t): return re.sub(r'\s*\(US: dollars (?:&|and) cents\)', ' (riyals and dirhams)', t)
+
+
 DOM_EXTRA = re.compile(r'\b(test|tests|intervention|reteach)\b|\blots of\b|\bhops?\b|—', re.I)
 
 
@@ -303,7 +307,7 @@ def notes_html(E, form, its, P):
     rows = []
     for it in its:
         acc = ' · '.join(H.escape(a) for a in it['accept'])
-        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
+        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(show_title(it["lesson_title"]))}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td class="ans">{RT.RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RT.RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td><td><b>{" ".join(it["pacings"])}</b></td>'
                     f'<td>{link}<br><span style="color:#555">W{it["week"]:02d} · {H.escape(it["source"])}, {H.escape(it["how"])}</span></td>'

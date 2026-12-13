@@ -524,7 +524,7 @@ def rung_notes(P, form):
     rows = []
     for it in its:
         acc = ' · '.join(H.escape(a) for a in it['accept'])
-        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
+        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(RDE.show_title(it["lesson_title"]))}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td>{it["skill"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td>'
                     f'<td>{link}<br><span style="color:#555">{H.escape(it["source"])}, {H.escape(it["how"])}</span></td><td>{H.escape(it["read_aloud"])}</td></tr>')

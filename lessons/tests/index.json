@@ -8370,7 +8370,7 @@
     "pages": {
      "pre": 4,
      "post": 3,
-     "postb": 3
+     "postb": 4
     }
    },
    {
@@ -10093,9 +10093,9 @@
     "warn": 7
    },
    "addition-subtraction": {
-    "pages": 7,
+    "pages": 6,
     "fail": [],
-    "warn": 4
+    "warn": 3
    },
    "multiplication-division-operations": {
     "pages": 7,
@@ -10379,7 +10379,7 @@
      "A_key": "strand-addition-subtraction/A-key.pdf",
      "A_html": "strand-addition-subtraction/A.html",
      "A_key_html": "strand-addition-subtraction/A-key.html",
-     "B_pages": 7,
+     "B_pages": 6,
      "B": "strand-addition-subtraction/B.pdf",
      "B_key": "strand-addition-subtraction/B-key.pdf",
      "B_html": "strand-addition-subtraction/B.html",
