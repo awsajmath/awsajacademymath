@@ -56,7 +56,7 @@ def part_span(card, name):
     m = re.match(r'(<ol>.*?</ol>|<p>.*?</p>)', card[s:], re.S)
     if not m: return None
     e = s + m.end()
-    tm = re.match(r'<div class="gstool" data-role="%s" data-best="([^"]*)"></div>' % name, card[e:])
+    tm = re.match(r'<div class="gstool" data-role="%s" data-best="([^"]*)"(?: data-meta="[^"]*")?></div>' % name, card[e:])
     te = e + (tm.end() if tm else 0)
     tool = json.loads(html.unescape(tm.group(1))) if tm else None
     return s, e, te, m.group(1), tool
@@ -98,9 +98,21 @@ def fix_card(card, entries, slide=None):
             if not sp: continue
             s, e, te, body, tool = sp
             nb = body_html(hit['new'][name]) if name in hit['new'] else body
-            nt = hit['new'][name + '_tool'] if (name + '_tool') in hit['new'] else tool
-            card = card[:s] + nb + tool_div(name, nt) + card[te:]
-    return words(card), cands
+            if (name + '_tool') in hit['new']:
+                card = card[:s] + nb + tool_div(name, hit['new'][name + '_tool']) + card[te:]
+            else:                                    # tool kept: keep its div as it was (a planned tool keeps its data-meta)
+                card = card[:s] + nb + card[e:]
+    return dedupe(words(card)), cands
+
+
+DUP = re.compile(r'(<div class="gstool" data-role="(\w+)" data-best="[^"]*"></div>)'
+                 r'<div class="gstool" data-role="\2" data-best="[^"]*" data-meta="[^"]*"></div>')
+
+
+def dedupe(card):
+    """repair (13 Dec): an earlier run missed tool divs that carry data-meta (planned tools), so the new built tool
+    was added in front of the old planned one; keep the new one only"""
+    return DUP.sub(r'\1', card)
 
 
 def apply(slug, data, write=True):
