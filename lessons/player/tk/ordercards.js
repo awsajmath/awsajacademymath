@@ -124,10 +124,6 @@
 
   /* ---------------- geometry: one layout per mode (the card row runs left to right, Fable / Tim's look A) */
   function geo(s) {
-    if (s.m === 'order' && s.lay === 'list') {     // look B (a list, top to bottom): kept as an option behind the gear
-      const n = s.cards.length, cw = 190, ch = picOf(s.cards[0]) ? 150 : 80, gap = 22, W = 600;
-      return { W, H: 20 + n * (ch + gap), cw, ch, list: true, slot: i => [150, 14 + i * (ch + gap)], tray: i => [W - cw - 12, 14 + i * (ch + gap)], y0: 14, ty: 14 };
-    }
     if (s.m === 'order') {
       const n = s.cards.length, W = n > 4 ? 760 : 600, cw = Math.min(150, (W - 20) / n - 18), ch = cw * (picOf(s.cards[0]) ? 1.05 : 0.62);
       const gap = (W - n * cw) / (n + 1), y0 = 52, ty = y0 + ch + 72;
@@ -160,7 +156,7 @@
     key: 'ordercards', title: 'Order cards', icon: '🃏', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-order', ctrlAt: 'under',
     aliases: ['sequencecards', 'seqcards', 'sequence'],
     winW: (ctx, AW) => Math.min(AW * 0.7, 1000),
-    init(cfg) { const s = parse(cfg || {}); if ((cfg || {}).layout === 'list') s.lay = 'list'; s.rev = {}; s.sel = -1; s.lit = []; s.k = (cfg || {}).k; return s; },
+    init(cfg) { const s = parse(cfg || {}); s.rev = {}; s.sel = -1; s.lit = []; s.k = (cfg || {}).k; return s; },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; ctx.s.lit = ctx.s.lit || []; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
     read(ctx) {
@@ -259,12 +255,12 @@
       const all = !!s.all;
       s.slots.forEach((t, j) => {
         const [x, y] = G.slot(j), filled = s.at.includes(j);
-        g += (G.list ? pill(10, y + G.ch / 2 - 17, 128, t, filled) : pill(x + 6, y - 44, G.cw - 12, t, filled)) +
+        g += pill(x + 6, y - 44, G.cw - 12, t, filled) +
           `<g data-slot="${j}"><rect x="${x}" y="${y}" width="${G.cw}" height="${G.ch}" rx="14" fill="${s.sel >= 0 ? '#f3f8ff' : '#fafbfc'}" stroke="${s.sel >= 0 ? BLUE : '#b9c2cc'}" stroke-width="2.5" stroke-dasharray="8 7"/></g>`;
       });
       const [ax0] = G.slot(0), [ax1] = G.slot(s.slots.length - 1);
-      if (!G.list) { g += arrow(ax0 + 10, ax1 + G.cw - 14, G.y0 + G.ch + 28); g += `<text x="12" y="${G.ty - 12}" font-size="18" font-weight="700" fill="${GREY}">Cards</text>`; }
-      else { const y1 = G.slot(0)[1] + 10, y2 = G.slot(s.slots.length - 1)[1] + G.ch - 10; g += `<path d="M${150 + G.cw + 22} ${y1} V${y2}" stroke="${GREY}" stroke-width="4" stroke-linecap="round"/><path d="M${150 + G.cw + 22} ${y2 + 2} l-9 -14 h18z" fill="${GREY}"/>`; }
+      g += arrow(ax0 + 10, ax1 + G.cw - 14, G.y0 + G.ch + 28);
+      g += `<text x="12" y="${G.ty - 12}" font-size="18" font-weight="700" fill="${GREY}">Cards</text>`;
       // the tray's order is mixed up, so the cards do not start in their right order
       const tray = s.cards.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % 5) - ((b * 7 + 3) % 5) || a - b);
       if (tray.every((c, k) => s.want[c] === k) && tray.length > 1) tray.reverse();
