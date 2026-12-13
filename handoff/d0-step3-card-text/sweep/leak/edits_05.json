@@ -1,0 +1,2481 @@
+[
+ {
+  "lid": 1005,
+  "set": {
+   "concrete": [
+    "Put 3 plates with 3 counters each.",
+    "Line up the counters from each plate in rows.",
+    "Compare the lengths of the rows."
+   ],
+   "visual": [
+    "Draw a line from each counter to a counter on the next plate.",
+    "Look for any counters left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'equal' and 'none left over', the Check answer."
+ },
+ {
+  "lid": 1006,
+  "set": {
+   "concrete": [
+    "Put 10 counters in 2 rows of 5.",
+    "Count the first row: 5.",
+    "Count on along the second row."
+   ],
+   "visual": [
+    "Point to the top row of 5 counters.",
+    "Count on along the bottom row from 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Counted on to 10, the Check answer."
+ },
+ {
+  "lid": 1007,
+  "set": {
+   "concrete": [
+    "Make towers of 2 cubes.",
+    "Count in 2s: 2, 4, 6.",
+    "Add 1 more tower each time and keep counting."
+   ],
+   "visual": [
+    "Draw jumps of 2 on a number line from 6.",
+    "Write the numbers you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 8 and 10, the missing numbers."
+ },
+ {
+  "lid": 1008,
+  "set": {
+   "concrete": [
+    "Fill a ten frame for each group on the slide.",
+    "Count the frames.",
+    "Count the counters in 1 frame."
+   ],
+   "visual": [
+    "Point to each red circle and count the circles.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Stated 3 groups and 10 in each, the answer."
+ },
+ {
+  "lid": 1009,
+  "set": {
+   "concrete": [
+    "Put out a plate for each group on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Put out 5 plates of 2, the answer."
+ },
+ {
+  "lid": 1010,
+  "set": {
+   "concrete": [
+    "Build A, B and C with counters.",
+    "Count the groups in each one.",
+    "Count the counters in 1 group.",
+    "Circle the ones with 4 groups of 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Named A and C, the answer."
+ },
+ {
+  "lid": 1011,
+  "set": {
+   "concrete": [
+    "Put out 2 cups for Ali and 2 cups for Sara. They are the bags.",
+    "Put 5 cubes in each cup. They are the dates.",
+    "Count the cups.",
+    "Count the cubes in 5s."
+   ],
+   "visual": [
+    "Draw 2 circles for Ali and 2 circles for Sara. They are the bags.",
+    "Draw 5 dots in each circle.",
+    "Count the circles.",
+    "Jump in 5s on a number line, 1 jump for each circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4 groups and 20 dates, the answer."
+ },
+ {
+  "lid": 1012,
+  "set": {
+   "concrete": [
+    "Put out a plate for each group on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Put out 5 plates of 4, the answer."
+ },
+ {
+  "lid": 1013,
+  "set": {
+   "concrete": [
+    "Put out a hoop for each group on the slide.",
+    "Put counters in each hoop to match the slide.",
+    "Count the hoops.",
+    "Count the counters in 1 hoop."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Put out 2 hoops of 5, the answer."
+ },
+ {
+  "lid": 1017,
+  "set": {
+   "concrete": [
+    "Build 3 groups of 5 with plates and counters.",
+    "Build 5 groups of 3 next to it.",
+    "Count the plates in each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'they are different', the explanation asked for."
+ },
+ {
+  "lid": 1019,
+  "set": {
+   "concrete": [
+    "Put counters on 3 plates: 3, 2, 3.",
+    "Line them up in rows.",
+    "Compare the lengths of the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'not equal', the Check answer."
+ },
+ {
+  "lid": 1020,
+  "set": {
+   "concrete": [
+    "Make towers of 2 cubes.",
+    "Count in 2s: 2, 4, 6.",
+    "Add 1 more tower and keep counting."
+   ],
+   "visual": [
+    "Jump in 2s on a number line: 2, 4, 6.",
+    "Make 1 more jump.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 8, the missing number."
+ },
+ {
+  "lid": 1021,
+  "set": {
+   "concrete": [
+    "Count out 6 counters.",
+    "Push 2 together to make a group. Then 2 more.",
+    "Stop when none are left.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Point to each blue circle.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Counted 3 groups, the answer."
+ },
+ {
+  "lid": 1022,
+  "set": {
+   "concrete": [
+    "Take 4 cube sticks of 10: 40.",
+    "Break them into sticks of 5.",
+    "Check for cubes left over.",
+    "Break them into sticks of 2.",
+    "Check for cubes left over."
+   ],
+   "visual": [
+    "Jump in 5s from 0 on a number line.",
+    "Check if you land on 40."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Showed groups of 5 and 2 work, the answer."
+ },
+ {
+  "lid": 1023,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Push 2 together to make a group. Then 2 more.",
+    "Stop when none are left.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Circle 2 dots at a time on the slide.",
+    "Count the circles.",
+    "Write the number in the box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted 6 groups, the answer."
+ },
+ {
+  "lid": 1024,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Push 4 together to make a group. Then 4 more.",
+    "Stop when none are left.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Point to each blue circle.",
+    "Count the dots in 1 circle: 4.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted 3 groups, the answer."
+ },
+ {
+  "lid": 1025,
+  "set": {
+   "concrete": [
+    "Lay cube sticks of 2 along a 0 to 20 number line.",
+    "Count the sticks."
+   ],
+   "visual": [
+    "Draw jumps of 2 from 0 to 20.",
+    "Number each jump: 1, 2, 3 ...",
+    "Count the jumps.",
+    "Write the number in the box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 10, the answer."
+ },
+ {
+  "lid": 1026,
+  "set": {
+   "concrete": [
+    "Count out 50 with ten rods.",
+    "Count the rods.",
+    "Check if there are 5 rods."
+   ],
+   "visual": [
+    "Jump in 10s from 0 to 50.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 5 rods and 'true', the answer."
+ },
+ {
+  "lid": 1031,
+  "set": {
+   "visual": [
+    "Draw a bar: 10 and 10 make 20.",
+    "Draw 20 dots.",
+    "Circle groups of 5.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1033,
+  "set": {
+   "concrete": [
+    "Put 3 plates with 3 counters each.",
+    "Line up each plate's counters in a row.",
+    "Compare the lengths of the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'equal', the Check answer."
+ },
+ {
+  "lid": 1034,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Push 3 together at a time.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Point to each plate: 3 dots.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted 4 groups, the Check answer."
+ },
+ {
+  "lid": 1035,
+  "set": {
+   "concrete": [
+    "Lay a ten rod on the table.",
+    "Snap cubes into a row next to it until they are the same length.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Point to the yellow ten rod.",
+    "Count the cubes in the rod."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 10, the Check answer."
+ },
+ {
+  "lid": 1036,
+  "set": {
+   "concrete": [
+    "Put out 4 plates and 8 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to each of the 4 plates.",
+    "Count the counters on 1 plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 2, the answer."
+ },
+ {
+  "lid": 1037,
+  "set": {
+   "concrete": [
+    "Put out 2 plates and 10 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to each of the 2 plates.",
+    "Count the counters on 1 plate.",
+    "Write the number in the box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 5, the answer."
+ },
+ {
+  "lid": 1038,
+  "set": {
+   "concrete": [
+    "Put out 3 plates and 9 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 3 empty circles.",
+    "Draw 1 dot in each circle, around and around, until 9 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 3, the answer."
+ },
+ {
+  "lid": 1039,
+  "set": {
+   "concrete": [
+    "Put 20 counters on 5 paper strips, 1 at a time.",
+    "Count the counters on 1 strip."
+   ],
+   "visual": [
+    "Point to the bar of 20 and its 5 parts.",
+    "Draw 1 dot in each part, around and around, until 20 dots.",
+    "Count the dots in 1 part.",
+    "Write that number in each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4, the answer."
+ },
+ {
+  "lid": 1040,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods.",
+    "Deal the rods onto 2 plates, 1 at a time.",
+    "Count the tens on 1 plate."
+   ],
+   "visual": [
+    "Point to the 4 yellow ten rods.",
+    "Circle the rods in 2 equal groups.",
+    "Count the tens in 1 group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 20, the answer."
+ },
+ {
+  "lid": 1044,
+  "set": {
+   "visual": [
+    "Draw a bar: 10 and 10 make 20.",
+    "Draw 4 circles.",
+    "Draw 1 dot in each circle, around and around, until 20 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1046,
+  "set": {
+   "visual": [
+    "Point to A.",
+    "Point to B.",
+    "Find the shape that is flat."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said A is the flat 2D shape, the Check answer."
+ },
+ {
+  "lid": 1047,
+  "set": {
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Find the one with a round base and 1 point."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named B, the Check answer."
+ },
+ {
+  "lid": 1048,
+  "set": {
+   "concrete": [
+    "Act it out: arm up, arm down, up, down.",
+    "Say the next move."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'up', the Check answer."
+ },
+ {
+  "lid": 1049,
+  "set": {
+   "concrete": [
+    "Lay out circle, rectangle, circle, rectangle, circle with card shapes.",
+    "Say it aloud as you touch each one.",
+    "Circle the part that repeats.",
+    "Put the shape that comes next."
+   ],
+   "visual": [
+    "Point to each shape and say its name.",
+    "Circle each circle, rectangle pair.",
+    "Draw the next shape in the ? box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named the rectangle, the answer."
+ },
+ {
+  "lid": 1050,
+  "set": {
+   "concrete": [
+    "Lay out the solids with a gap: cylinder, ?, cone, cylinder, sphere.",
+    "Say the names as you touch each one.",
+    "Find the solid that fills the gap."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said the gap is a sphere, the answer."
+ },
+ {
+  "lid": 1051,
+  "set": {
+   "concrete": [
+    "Lay out hexagon, circle, hexagon, circle ... to 10.",
+    "Count along to the 10th shape.",
+    "Say its name."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said the 10th is a circle, the answer."
+ },
+ {
+  "lid": 1059,
+  "set": {
+   "concrete": [
+    "Hold up 1 hand: 5. Another hand: 10.",
+    "Add 1 more hand at a time and keep counting in 5s."
+   ],
+   "visual": [
+    "Jump in 5s on a number line from 0.",
+    "Say each number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 5,
+     "labels": [
+      0,
+      5,
+      10,
+      20
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?"
+      },
+      {
+       "at": 25,
+       "show": "?"
+      }
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Counted to 15 and 25, and the line labeled them."
+ },
+ {
+  "lid": 1060,
+  "set": {
+   "concrete": [
+    "Fill a ten frame: 10.",
+    "Put 2 more counters next to it.",
+    "Count on from 10."
+   ],
+   "visual": [
+    "Draw 1 ten rod and 2 cubes.",
+    "Count on from 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "b": 2,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Counted to 12 and the tool loaded 12, the Check answer."
+ },
+ {
+  "lid": 1061,
+  "set": {
+   "concrete": [
+    "Use shape tiles to copy the circles and squares on the slide.",
+    "Pick out only the circles.",
+    "Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Stated 4 circles, the Check answer."
+ },
+ {
+  "lid": 1062,
+  "set": {
+   "concrete": [
+    "Lay a tower of 5 cubes on the gate.",
+    "Lay 1 cube on each of the other 4 marks.",
+    "Count the tower: 5.",
+    "Count on the single cubes."
+   ],
+   "visual": [
+    "Circle the gate and write 5 by it.",
+    "Count in 5s, then count on the single marks."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 9,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Counted to 9 and the tally showed its total."
+ },
+ {
+  "lid": 1063,
+  "set": {
+   "concrete": [
+    "Lay 1 cube on each apple mark and each pear mark.",
+    "Count each row of cubes in 5s.",
+    "Make 8 cubes into towers of 5.",
+    "Draw 1 gate for each tower and 1 mark for each cube left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "apple",
+      "banana",
+      "pear"
+     ],
+     "counts": [
+      11,
+      0,
+      6
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave the banana marks and the tool drew them."
+ },
+ {
+  "lid": 1064,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "star",
+      "circle"
+     ],
+     "counts": [
+      0,
+      0
+     ],
+     "hide": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "star",
+      "circle"
+     ],
+     "counts": [
+      0,
+      0
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools drew the finished tally chart, the answer."
+ },
+ {
+  "lid": 1065,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tally tool drew 14 as gates and marks, the answer."
+ },
+ {
+  "lid": 1066,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tally tool drew 7 as gates and marks, the answer."
+ },
+ {
+  "lid": 1067,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tally tool drew 13 as gates and marks, the answer."
+ },
+ {
+  "lid": 1072,
+  "set": {
+   "concrete": [
+    "Hold a 25 dh play coin.",
+    "Read the number on it."
+   ],
+   "visual": [
+    "Point to the coin on the slide.",
+    "Read the number on it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 25, the Check answer."
+ },
+ {
+  "lid": 1073,
+  "set": {
+   "concrete": [
+    "Lay the coins: 10, 10, 5.",
+    "Count on from 10."
+   ],
+   "visual": [
+    "Write the running total under each coin."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 25, the Check answer."
+ },
+ {
+  "lid": 1074,
+  "set": {
+   "concrete": [
+    "Put 20 cubes in a tower.",
+    "Snap off 10.",
+    "Count the other part."
+   ],
+   "visual": [
+    "Point to the whole, 20, and the part, 10.",
+    "Write the other part in the empty circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 10, the Check answer."
+ },
+ {
+  "lid": 1075,
+  "set": {
+   "concrete": [
+    "Put one 10 dh coin on the table.",
+    "Lay 5 dh coins next to it, counting in 5s.",
+    "Stop at 10.",
+    "Count the 5 dh coins."
+   ],
+   "visual": [
+    "Draw a bar of 10.",
+    "Split it into parts of 5.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 2 coins, the answer."
+ },
+ {
+  "lid": 1076,
+  "set": {
+   "concrete": [
+    "Put 50 dh of play coins on a part-whole mat.",
+    "Add 1 coin to make 60 dh.",
+    "Say the value of the coin you added."
+   ],
+   "visual": [
+    "Draw a number line from 50 to 60.",
+    "Jump from 50 to 60.",
+    "Write how much the jump is."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 10 dh, the answer."
+ },
+ {
+  "lid": 1077,
+  "set": {
+   "concrete": [
+    "Lay 2 coins of 25 dh and 3 coins of 10 dh.",
+    "Count them on, greatest coin first.",
+    "Swap them for 3 coins worth the same.",
+    "Count the 3 coins to check."
+   ],
+   "visual": [
+    "Draw a bar for the total.",
+    "Split it into 3 coin values."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 80 dh and the 3 coins, the answer."
+ },
+ {
+  "lid": 1083,
+  "set": {
+   "concrete": [
+    "Give Ali 5 play coins that are all the same.",
+    "Give Sara 2 play coins that are all the same.",
+    "Count both sets.",
+    "Swap coins until the amounts match."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1085,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the pencil in the picture.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4, the Check answer."
+ },
+ {
+  "lid": 1086,
+  "set": {
+   "concrete": [
+    "Stand a bottle on the table.",
+    "Run a finger from the bottom to the top.",
+    "Run a finger across the table.",
+    "Say which one is height and which is length."
+   ],
+   "visual": [
+    "Point to the arrow.",
+    "Trace it from the bottom to the top."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'height', the Check answer."
+ },
+ {
+  "lid": 1087,
+  "set": {
+   "concrete": [
+    "Lay 7 cubes in a row.",
+    "Touch and count: 1, 2, 3, 4.",
+    "Say the next number."
+   ],
+   "visual": [
+    "Write 1, 2, 3, 4 on a strip of boxes.",
+    "Write the number after 4 in the next box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted through 5, the missing number."
+ },
+ {
+  "lid": 1088,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the eraser in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Put a finger on the first cube.",
+    "Touch each cube once to the end."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4, the answer."
+ },
+ {
+  "lid": 1089,
+  "set": {
+   "concrete": [
+    "Make a cube tower as tall as the bottle in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Put a finger on the first cube.",
+    "Touch each cube once to the top."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 6, the answer."
+ },
+ {
+  "lid": 1090,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as the pencil in the picture.",
+    "Check that the ends line up.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Put a finger on the first cube.",
+    "Touch each cube once to the end."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 11, the answer."
+ },
+ {
+  "lid": 1092,
+  "set": {
+   "concrete": [
+    "Make a cube train as long as A.",
+    "Make a cube train as long as B.",
+    "Count each train."
+   ],
+   "visual": [
+    "Count the cubes under A.",
+    "Count the cubes under B."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 3 and 7, the answer."
+ },
+ {
+  "lid": 1093,
+  "set": {
+   "concrete": [
+    "Put 7 cubes in a row.",
+    "Take away the 1 cube at the start.",
+    "Take away the 1 cube at the end.",
+    "Count the cubes left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the green cubes under the crayon.",
+    "Count the green cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave 5 and the tower was built to 5."
+ },
+ {
+  "lid": 1094,
+  "set": {
+   "concrete": [
+    "Put 12 cubes in a row.",
+    "Take away the 3 cubes at the start.",
+    "Take away the 2 cubes at the end.",
+    "Count the cubes left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      12
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the green cubes under the stick.",
+    "Count the green cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave 7 and the tower was built to 7."
+ },
+ {
+  "lid": 1098,
+  "set": {
+   "concrete": [
+    "Put a book and an apple on a balance.",
+    "Point to the side that goes up.",
+    "Say: up means lighter."
+   ],
+   "visual": [
+    "Point to the side that went up.",
+    "Circle that object."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named the apple, the Check answer."
+ },
+ {
+  "lid": 1099,
+  "set": {
+   "concrete": [
+    "Put out 5 rods, then 2 more rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Start at 50.",
+    "Jump 2 tens.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Gave 70, the Check answer."
+ },
+ {
+  "lid": 1100,
+  "set": {
+   "concrete": [
+    "Put out pairs of cubes.",
+    "Count on in 2s from 10: 12, 14.",
+    "Add 1 more pair and keep counting."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 16, the missing number."
+ },
+ {
+  "lid": 1101,
+  "set": {
+   "concrete": [
+    "Put two 10 g weights on the table.",
+    "Count in 10s."
+   ],
+   "visual": [
+    "Point to the 2 weights on the balance.",
+    "Count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 20 g, the answer."
+ },
+ {
+  "lid": 1102,
+  "set": {
+   "concrete": [
+    "Put two 20 g weights on a kitchen scale: 40 g.",
+    "Add small weights until the pointer matches the slide.",
+    "Read the pointer."
+   ],
+   "visual": [
+    "Point to 40 on the dial.",
+    "Count the small marks to the pointer in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 46 g, the answer."
+ },
+ {
+  "lid": 1103,
+  "set": {
+   "concrete": [
+    "Build the mass on each scale with rods and cubes.",
+    "Find the one with the fewest rods.",
+    "Match it to its fruit."
+   ],
+   "visual": [
+    "Read the mass on scale A.",
+    "Read the mass on scale B.",
+    "Read the mass on scale C.",
+    "Circle the fruit with the smallest mass."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named C at 38 g, the answer."
+ },
+ {
+  "lid": 1111,
+  "set": {
+   "concrete": [
+    "Put a 50 g weight on a kitchen scale.",
+    "Add weights until the pointer matches the slide.",
+    "Read the pointer."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Read the number it points to."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 60 g, the Check answer."
+ },
+ {
+  "lid": 1112,
+  "set": {
+   "concrete": [
+    "Put a full ten frame and 5 counters.",
+    "Say 10, then count on the 5 counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 15, the Check answer."
+ },
+ {
+  "lid": 1113,
+  "set": {
+   "concrete": [
+    "Put out pairs of cubes.",
+    "Count on in 2s from 12: 14, 16.",
+    "Add 1 more pair and keep counting."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 18, the missing number."
+ },
+ {
+  "lid": 1114,
+  "set": {
+   "concrete": [
+    "Put out weight cards: 10 kg, 2 kg.",
+    "Start at 10.",
+    "Count on 2."
+   ],
+   "visual": [
+    "Point to the 10 kg weight on the balance.",
+    "Count on as you touch the 2 kg weight."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 12 kg, the answer."
+ },
+ {
+  "lid": 1115,
+  "set": {
+   "concrete": [
+    "Put a counter on 16 on a desk number line, 0 to 20.",
+    "Move it 1 mark.",
+    "Say the number with the unit."
+   ],
+   "visual": [
+    "Point to 16 on the dial.",
+    "Count 1 mark to the pointer."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 17 kg, the answer."
+ },
+ {
+  "lid": 1116,
+  "set": {
+   "concrete": [
+    "Use weight cards: 5 kg, 2 kg, 2 kg, 1 kg, 1 kg.",
+    "Pick 3 cards that make 9.",
+    "Pick 4 cards that make 9."
+   ],
+   "visual": [
+    "Draw a number line 0 to 9.",
+    "Jump 5 first.",
+    "Jump 2s and 1s to land on 9."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave both ways, the answer."
+ },
+ {
+  "lid": 1123,
+  "set": {
+   "concrete": [
+    "Pour water into a beaker to match the slide.",
+    "Count the lines in 10s up to the water."
+   ],
+   "visual": [
+    "Put a finger on the water line.",
+    "Read the number beside it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 40 mL, the Check answer."
+ },
+ {
+  "lid": 1124,
+  "set": {
+   "concrete": [
+    "Make towers of 2 cubes.",
+    "Count in 2s: 2, 4, 6.",
+    "Add 1 more tower and keep counting."
+   ],
+   "visual": [
+    "Jump in 2s on a number line from 0.",
+    "Say each number you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 8, the missing number."
+ },
+ {
+  "lid": 1125,
+  "set": {
+   "visual": [
+    "Draw a line at the top of each glass.",
+    "Find the glass where the water reaches the top line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named A, the Check answer."
+ },
+ {
+  "lid": 1126,
+  "set": {
+   "concrete": [
+    "Pour 3 L into an empty bucket: half full.",
+    "Pour 3 L more: full.",
+    "Add the two amounts."
+   ],
+   "visual": [
+    "Point to the water at 3 L: half full.",
+    "Point to the top of the bucket.",
+    "Add the two halves."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 6 L, the answer."
+ },
+ {
+  "lid": 1127,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 1 L.",
+    "Hold it next to the jug on the slide.",
+    "Count up the cubes to the water line."
+   ],
+   "visual": [
+    "Point to the 1 L and 2 L lines: each line is 1 L.",
+    "Point to the water.",
+    "Read the line it is on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4 L, the answer."
+ },
+ {
+  "lid": 1128,
+  "set": {
+   "concrete": [
+    "Build a tower of 10 cubes. Each cube is 1 L.",
+    "Hold it next to the jug on the slide.",
+    "Count up the cubes to the water line."
+   ],
+   "visual": [
+    "Point to 6 L on the jug.",
+    "Count up the lines to the water."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 7 L, the answer."
+ },
+ {
+  "lid": 1129,
+  "set": {
+   "concrete": [
+    "Build a tower of 10 cubes. It is 10 L.",
+    "Split it into equal parts, 1 for each space up to 10 L on the jug.",
+    "Count the cubes in 1 part.",
+    "Count up the lines from 10 L to the water in that step."
+   ],
+   "visual": [
+    "Count the spaces from the bottom to 10 L.",
+    "Work out what 1 line is worth.",
+    "Point to 10 L on the jug.",
+    "Count up the lines to the water."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 2 L a line and 14 L, the answer."
+ },
+ {
+  "lid": 1130,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes. Each cube is 2 L.",
+    "Count up in 2s to 6.",
+    "Put a finger on the top of the cube you stop on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named the 3rd line, the answer."
+ },
+ {
+  "lid": 1132,
+  "set": {
+   "concrete": [
+    "Hold a 1 L bottle.",
+    "Hold a small cup.",
+    "Compare how much each one holds.",
+    "Think of a bath next to them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The rule 'big amounts use liters' gave the answer."
+ },
+ {
+  "lid": 1136,
+  "set": {
+   "concrete": [
+    "Build a tower of 5 cubes, 1 for each line up to 10 L.",
+    "Count up in 1s.",
+    "Check if you reach 10.",
+    "Find the step that reaches 10."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 1s does not reach 10 and to count in 2s, the answer."
+ },
+ {
+  "lid": 1137,
+  "set": {
+   "concrete": [
+    "Lay a cm ruler on the table.",
+    "Lay a paper strip from 0 as long as the crayon on the slide.",
+    "Read the number at the end."
+   ],
+   "visual": [
+    "Point to 0 at the start of the crayon.",
+    "Count the 1 cm gaps to the tip."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 7 cm, the Check answer."
+ },
+ {
+  "lid": 1138,
+  "set": {
+   "concrete": [
+    "Hold a ruler and a meter stick.",
+    "Put a finger on the very first mark of each.",
+    "Read the number there."
+   ],
+   "visual": [
+    "Draw a ruler with numbers on the marks.",
+    "Circle the number at the start."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 0, the Check answer."
+ },
+ {
+  "lid": 1139,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 8 and 5 cubes long.",
+    "Line up the left ends.",
+    "Find the one that goes further."
+   ],
+   "visual": [
+    "Point to the red line where A and B start.",
+    "Point to the end of the pink bar A.",
+    "Point to the end of the blue bar B.",
+    "Circle the bar that goes further."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named A, the Check answer."
+ },
+ {
+  "lid": 1140,
+  "set": {
+   "concrete": [
+    "Lay 3 meter sticks end to end on the floor: no gaps.",
+    "Lay a strip of tape as long as the 3 sticks. It is the rug.",
+    "Touch each stick and count in meters."
+   ],
+   "visual": [
+    "Point to each 1 m stick under the rug.",
+    "Count the sticks."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 3 m, the answer."
+ },
+ {
+  "lid": 1141,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a school bag next to it.",
+    "Compare the tops."
+   ],
+   "visual": [
+    "Point to the top of the 1 m stick.",
+    "Point to the top of the school bag.",
+    "Find the top that is lower."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'shorter', the answer."
+ },
+ {
+  "lid": 1142,
+  "set": {
+   "concrete": [
+    "Hold up a meter stick.",
+    "Walk it along the playground.",
+    "Say which unit fits better: cm or m."
+   ],
+   "visual": [
+    "Point to the playground on the slide.",
+    "Draw meter sticks along it.",
+    "Circle the better unit."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'use m', the answer."
+ },
+ {
+  "lid": 1143,
+  "set": {
+   "concrete": [
+    "The teacher stands meter sticks up a wall, one on top of the other.",
+    "Count the sticks from the floor."
+   ],
+   "visual": [
+    "Point to 0 m at the bottom of the scale.",
+    "Follow a line from the palm top to the scale.",
+    "Read the number there."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4 m, the answer."
+ },
+ {
+  "lid": 1144,
+  "set": {
+   "concrete": [
+    "Lay a 3 m tape measure on the floor.",
+    "Lay a paper strip from 0 m to just past 2 m. It is the whiteboard.",
+    "Put one hand on 2 m and one hand on 3 m.",
+    "Find the hand the end is closer to."
+   ],
+   "visual": [
+    "Point to the end of the whiteboard on the scale.",
+    "Count the small marks back to 2 m.",
+    "Count the small marks on to 3 m.",
+    "Find the closer meter."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Said 'about 2 m', the answer."
+ },
+ {
+  "lid": 1145,
+  "set": {
+   "concrete": [
+    "Lay 1 meter stick along a wall.",
+    "Make a chalk mark at its end.",
+    "Move the stick to start at the mark.",
+    "Do it once for each stick on the slide.",
+    "Count the moves."
+   ],
+   "visual": [
+    "Point to the 1st, 2nd and 3rd stick on the wall.",
+    "Count the sticks."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 3 m, the answer."
+ },
+ {
+  "lid": 1150,
+  "set": {
+   "visual": [
+    "Draw a line at the top of each glass.",
+    "Find the glass that reaches the top line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Named A, the Check answer."
+ },
+ {
+  "lid": 1151,
+  "set": {
+   "concrete": [
+    "Lay ten rods one at a time.",
+    "Count in 10s: 10, 20, 30.",
+    "Lay 1 more rod and keep counting."
+   ],
+   "visual": [
+    "Jump in 10s on a number line: 10, 20, 30.",
+    "Make 1 more jump.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counted to 40, the missing number."
+ },
+ {
+  "lid": 1152,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods and 5 cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Start at 40 on a number line.",
+    "Jump 5 ones.",
+    "Read where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 45, the Check answer."
+ },
+ {
+  "lid": 1153,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water to match the slide.",
+    "Count up the lines in 10s."
+   ],
+   "visual": [
+    "Point to 20 on the beaker.",
+    "Count up the lines to the water."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 30 mL, the answer."
+ },
+ {
+  "lid": 1154,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water to match the slide.",
+    "Count up the lines in 10s."
+   ],
+   "visual": [
+    "Point to 80 on the beaker.",
+    "Count up the lines to the water."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 90 mL, the answer."
+ },
+ {
+  "lid": 1155,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water to match the slide.",
+    "Count up the lines in 10s."
+   ],
+   "visual": [
+    "Point to 40 and 60 on the beaker.",
+    "Point to the water line between them.",
+    "Work out what that line is worth."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 50 mL, the answer."
+ },
+ {
+  "lid": 1156,
+  "set": {
+   "concrete": [
+    "Use a beaker with a line for each 10 mL.",
+    "Pour water to match the slide.",
+    "Find the 2 lines the water is between."
+   ],
+   "visual": [
+    "Point to 60 on the beaker.",
+    "Point to the 70 line above it.",
+    "Find the number halfway between them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 65 mL, the answer."
+ },
+ {
+  "lid": 1157,
+  "set": {
+   "concrete": [
+    "Pour water into 2 beakers to match A and B.",
+    "Stand them side by side.",
+    "Find the higher water."
+   ],
+   "visual": [
+    "Read the water in beaker A.",
+    "Read the water in beaker B.",
+    "Circle the beaker with more water."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Named B, the answer."
+ },
+ {
+  "lid": 1161,
+  "set": {
+   "concrete": [
+    "Use a beaker marked like the slide.",
+    "Point to 20 and 40 on it.",
+    "Count the jumps between them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "A beaker 'with a line for each 5 mL' gave the line value."
+ },
+ {
+  "lid": 1165,
+  "set": {
+   "visual": [
+    "Draw a bar for 1 minute.",
+    "Draw a bar for 1 hour: 60 minutes.",
+    "Compare the bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "'Short bar' and 'long bar' gave the answer."
+ },
+ {
+  "lid": 1169,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      10
+     ],
+     "unit": "minutes"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The bar tool showed the whole, 70, the answer."
+ },
+ {
+  "lid": 1171,
+  "set": {
+   "concrete": [
+    "Make 6 rods for 1 hour.",
+    "Make 5 rods for 50 minutes.",
+    "Line them up.",
+    "Find the longer train."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1172,
+  "set": {
+   "concrete": [
+    "Amir: put 6 rods and 5 cubes.",
+    "Ann: put 7 rods.",
+    "Line them up.",
+    "Find the longer one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 5,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tool loaded 65, the answer."
+ },
+ {
+  "lid": 1173,
+  "set": {
+   "concrete": [
+    "Move the minute hand all the way round.",
+    "Count in 5s as it moves.",
+    "Move it half way round.",
+    "Count in 5s again."
+   ],
+   "visual": [
+    "Point to 12 on the slide clock.",
+    "Trace half way round to 6.",
+    "Count the 5s you pass."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 30 and 'half of 60 is 30', the answer."
+ },
+ {
+  "lid": 1175,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      15
+     ],
+     "unit": "minutes"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The bar tool showed the whole, 75, the answer."
+ },
+ {
+  "lid": 1178,
+  "set": {
+   "concrete": [
+    "Make a tower of 10 + 6 cubes.",
+    "Make a tower of 12 + 4 cubes.",
+    "Stand them side by side.",
+    "Compare the heights."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      10,
+      6,
+      12,
+      4
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools showed 16 and 16, the Check answer."
+ },
+ {
+  "lid": 1179,
+  "set": {
+   "concrete": [
+    "Build 34 with 3 rods and 4 cubes.",
+    "Take away 7: 27 left.",
+    "Build 30 with 3 rods.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away cubes until 27 is left.",
+    "Count the cubes you took away."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Mark 27 and 30.",
+    "Jump back from 30 to 27.",
+    "Count the jump: that is the missing number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "30 has no loose cubes to take, and lines had two actions."
+ },
+ {
+  "lid": 1180,
+  "set": {
+   "concrete": [
+    "Build 43 + 5 with rods and cubes on the left: 48.",
+    "Build 42 on the right.",
+    "Add cubes on the right until both sides show 48.",
+    "Count the cubes you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1181,
+  "set": {
+   "concrete": [
+    "Left: 10 red and 4 yellow counters: 14.",
+    "Right: 12 blue counters.",
+    "Add blue until both show 14.",
+    "Count the blue counters you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1182,
+  "set": {
+   "concrete": [
+    "Put 17 counters on two ten frames.",
+    "The other side is 10 + 2 = 12.",
+    "Take away counters until 12 are left.",
+    "Count the counters you took away."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1183,
+  "set": {
+   "concrete": [
+    "Build 32 + 17 with rods and cubes on the left: 49.",
+    "Build 35 on the right.",
+    "Add cubes on the right until both sides show 49.",
+    "Count the cubes you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1184,
+  "set": {
+   "concrete": [
+    "Take 9 cubes.",
+    "Split off 5.",
+    "Put the 5 with 20: 25.",
+    "Count the cubes that are left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1185,
+  "set": {
+   "concrete": [
+    "Build 53 with 5 rods and 3 cubes.",
+    "Take away 9: 44 left.",
+    "Build 50 with 5 rods.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away cubes until 44 is left.",
+    "Count the cubes you took away."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Mark 44 and 50.",
+    "Jump back from 50 to 44.",
+    "Count the jump: that is the missing number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "50 has no loose cubes to take, and lines had two actions."
+ },
+ {
+  "lid": 1186,
+  "set": {
+   "concrete": [
+    "Build 56 with 5 rods and 6 cubes.",
+    "Take away 9: 47 left.",
+    "Build 50 with 5 rods.",
+    "Swap 1 rod for 10 cubes.",
+    "Take away cubes until 47 is left.",
+    "Count the cubes you took away."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Mark 47 and 50.",
+    "Jump back from 50 to 47.",
+    "Count the jump: that is the missing number."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "50 has no loose cubes to take, and lines had two actions."
+ },
+ {
+  "lid": 1187,
+  "set": {
+   "concrete": [
+    "Build QR 28 and QR 43 with QR 10 and QR 1 bills: QR 71.",
+    "Build QR 41 with bills.",
+    "Add bills to QR 41 until it is QR 71.",
+    "Count the bills you added."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1189,
+  "set": {
+   "concrete": [
+    "Build 31 and 26 with rods and cubes.",
+    "Push the ones together.",
+    "Count the ones.",
+    "Push the tens together.",
+    "Count the tens."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 1190,
+  "set": {
+   "concrete": [
+    "Take 1 ten stick of cubes.",
+    "Break it into single cubes.",
+    "Count the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "'Cube stick of 10' gave 10, the Check answer."
+ },
+ {
+  "lid": 1191,
+  "set": {
+   "concrete": [
+    "Put a counter on 37 on your desk number line, 35 to 45.",
+    "Jump on 2.",
+    "Read the number.",
+    "Put the counter on 44.",
+    "Jump back 3.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to 37 on the slide number line.",
+    "Trace 2 jumps to the right.",
+    "Point to 44.",
+    "Trace 3 jumps to the left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two or three actions."
+ },
+ {
+  "lid": 1194,
+  "set": {
+   "concrete": [
+    "Build 45 with rods and cubes.",
+    "Add 16: put 1 rod and 6 cubes with it.",
+    "Count them all.",
+    "Build 45 again.",
+    "Take away 16.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two or three actions."
+ },
+ {
+  "lid": 1195,
+  "set": {
+   "concrete": [
+    "Build 36 with rods and cubes.",
+    "Add 21: put 2 rods and 1 cube with it.",
+    "Count them all.",
+    "Build 36 again.",
+    "Take away 21.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two or three actions."
+ },
+ {
+  "lid": 1196,
+  "set": {
+   "concrete": [
+    "Build 26 and 35 with rods and cubes.",
+    "Push the ones together: 11 ones.",
+    "Exchange 10 cubes for 1 rod.",
+    "Push the tens together.",
+    "Count the rods and cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 1198,
+  "set": {
+   "concrete": [
+    "Build Sara's 35: 3 rods and 5 cubes.",
+    "Take away 16 for Noor.",
+    "Count what is left.",
+    "Add 28 for Huda.",
+    "Count them all."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Jump back 16 from 35.",
+    "Jump on 28 from there."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 1199,
+  "set": {
+   "concrete": [
+    "Make 68 with rods and cubes.",
+    "Take away the 11 more.",
+    "Count what is left.",
+    "Check: add the 11 back to make 68."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1201,
+  "set": {
+   "concrete": [
+    "Make a tower of 3 cubes for each 3 you see.",
+    "Count the towers.",
+    "Count the cubes in each tower."
+   ],
+   "visual": [
+    "Draw a circle with 3 dots for each 3 you see.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4 groups of 3, the Check answer."
+ },
+ {
+  "lid": 1204,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate.",
+    "Skip count, one plate at a time.",
+    "Write the × sentence."
+   ],
+   "visual": [
+    "Count the plates on the slide.",
+    "Count the counters on 1 plate.",
+    "Jump on a number line, 1 jump for each plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 9 groups of 1, the answer."
+ },
+ {
+  "lid": 1205,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate.",
+    "Skip count, one plate at a time.",
+    "Write the × sentence."
+   ],
+   "visual": [
+    "Count the plates on the slide.",
+    "Count the counters on 1 plate.",
+    "Jump on a number line, 1 jump for each plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 4 × 3, the answer."
+ },
+ {
+  "lid": 1206,
+  "set": {
+   "concrete": [
+    "Put out a plate for each box on the slide.",
+    "Put counters on each plate to match the box. They are the shoes.",
+    "Count the plates.",
+    "Count the counters on 1 plate.",
+    "Skip count, one plate at a time.",
+    "Write the × sentence."
+   ],
+   "visual": [
+    "Count the boxes of shoes.",
+    "Count the shoes in 1 box.",
+    "Jump on a number line, 1 jump for each box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 5 × 2, the answer."
+ },
+ {
+  "lid": 1207,
+  "set": {
+   "concrete": [
+    "Take 10 counters.",
+    "Make groups of 2.",
+    "Count the groups.",
+    "Make groups of 5.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Draw 10 dots in a 2 by 5 array.",
+    "Circle the rows.",
+    "Circle the columns."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split lines with two actions."
+ },
+ {
+  "lid": 1208,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate.",
+    "Skip count, one plate at a time.",
+    "Write the × sentence."
+   ],
+   "visual": [
+    "Count the plates on the slide.",
+    "Count the counters on 1 plate.",
+    "Jump on a number line, 1 jump for each plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 5 × 4, the answer."
+ },
+ {
+  "lid": 1209,
+  "set": {
+   "concrete": [
+    "Take 12 counters.",
+    "Make groups of 2, then 3, then 4, then 6.",
+    "Pick one way.",
+    "Write the × sentence."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1210,
+  "set": {
+   "concrete": [
+    "Put out a plate for each plate on the slide.",
+    "Put counters on each plate to match the slide.",
+    "Count the plates.",
+    "Count the counters on 1 plate.",
+    "Skip count, one plate at a time.",
+    "Write the × sentence."
+   ],
+   "visual": [
+    "Count the plates on the slide.",
+    "Count the counters on 1 plate.",
+    "Jump on a number line, 1 jump for each plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave 6 × 5, the answer."
+ },
+ {
+  "lid": 1213,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 3 cubes.",
+    "Make 3 towers of 2 cubes.",
+    "Count each set.",
+    "Compare."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ },
+ {
+  "lid": 1214,
+  "set": {
+   "concrete": [
+    "Take 15 counters.",
+    "Make equal groups of 5.",
+    "Count the groups.",
+    "Write the × sentence."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Split a line with two actions."
+ }
+]

@@ -1,0 +1,3 @@
+Items checked: 194
+Items changed: 53
+Kinds: math 53, picture 0, steps 4, tool 12, wording 5

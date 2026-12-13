@@ -1,0 +1,418 @@
+[
+ {
+  "id": 3194,
+  "slug": "g2-add-lengths",
+  "slide": 18,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "visual has no convert step (mixed mm and cm on one line)",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "two actions in one line (Find... Read...; Draw... Mark...)"
+  },
+  "problem": "Visual marks 50 mm then jumps 8 cm on a cm line without a step to change mm to cm, so a child may add 50 + 8.",
+  "suggested": {
+   "visual": [
+    "Draw a ruler line in cm.",
+    "Change 50 mm to cm. Mark it.",
+    "Jump on 8 cm.",
+    "Read where you land."
+   ]
+  }
+ },
+ {
+  "id": 3977,
+  "slug": "g2-equivalent-fractions-on-a-number-line",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "no tool though fractionstrips fits (optional)",
+   "wording": "'1 of 2', '5 of 10' unclear; say 1 half, 5 tenths"
+  },
+  "problem": "Concrete says '1 of 2' and '5 of 10' instead of 1 half and 5 tenths; visual lays a ruler on the slide picture.",
+  "suggested": {
+   "concrete": [
+    "Take the printed halves and tenths strips.",
+    "Lay them one above the other. Line up the 0 ends.",
+    "Find the end of 1 half.",
+    "Read the tenths under it: 5 tenths."
+   ],
+   "visual": [
+    "Point to the halves line and the tenths line.",
+    "Slide a finger straight down from 1 half.",
+    "Read the tenth you land on: 5 tenths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      10
+     ],
+     "line": "1/2"
+    }
+   ]
+  }
+ },
+ {
+  "id": 4132,
+  "slug": "g2-find-change-us-dollars-cents",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "count line ends on the answer 50 on the question slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Warm-up question slide has a separate answers slide, but the concrete line counts to 50, the answer.",
+  "suggested": {
+   "concrete": [
+    "Put out 5 rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 5 sticks of 10.",
+    "Count the sticks in 10s."
+   ]
+  }
+ },
+ {
+  "id": 4024,
+  "slug": "g2-equivalent-lengths-metres-and-centimetres",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 4276,
+  "slug": "g2-hours-and-minutes-use-start-and-end-times",
+  "slide": 7,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 5158,
+  "slug": "g2-parallel-and-perpendicular",
+  "slide": 14,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "slide shows a grid; visual does not use it",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "two actions in one line; '=' symbol used as a word"
+  },
+  "problem": "Visual packs two actions in one line, uses the '=' sign as a word, and ignores the grid the slide shows.",
+  "suggested": {
+   "concrete": [
+    "Make train tracks with 2 straws: parallel.",
+    "Make a letter L with 2 straws: perpendicular."
+   ],
+   "visual": [
+    "Point to the grid on the slide.",
+    "Trace 2 grid lines that never meet.",
+    "Trace 2 grid lines that make a square corner."
+   ]
+  }
+ },
+ {
+  "id": 6059,
+  "slug": "g2-the-3-times-table",
+  "slide": 9,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual ignores the slide's number track",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "numbertrack (step of 3 may not be supported) would match the slide better; numberline is acceptable",
+   "wording": "ok"
+  },
+  "problem": "The slide shows a number track with boxes, but the visual draws a new 0 to 36 number line instead of pointing to the track.",
+  "suggested": {
+   "visual": [
+    "Point to 3 and 6 on the track.",
+    "Count on 3 to the empty box.",
+    "Write the number in each empty box."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 3,
+     "to": 36,
+     "hide": [
+      9,
+      15,
+      21,
+      24,
+      30,
+      36
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": 6026,
+  "slug": "g2-tell-the-time-to-the-minute",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 4088,
+  "slug": "g2-estimate-on-a-number-line-to-1000",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "second arrow is between marks; visual does not say halfway",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Move on to 180. Half a jump more: 185.' is two actions"
+  },
+  "problem": "Second arrow sits halfway between two marks, but the visual only says to count marks in 10s; one concrete line has two actions.",
+  "suggested": {
+   "concrete": [
+    "Put a counter on 100 on your desk number line, 100 to 200.",
+    "Move the counter 2 jumps of 10: 120.",
+    "Move the counter on to 180.",
+    "Move half a jump more: 185."
+   ],
+   "visual": [
+    "Point to 100 on the line.",
+    "Count the marks in 10s to the first arrow.",
+    "Count the marks in 10s to 180.",
+    "The second arrow is halfway to 190. Write the numbers in the boxes."
+   ]
+  }
+ },
+ {
+  "id": 4109,
+  "slug": "g2-find-1-10-or-100-more-or-less",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer 60 on a question slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "jump 70 to 60 shows the hidden answer; range 50-80 not 60-70 as text says",
+   "wording": "ok"
+  },
+  "problem": "Check is a question slide, but concrete ('Read the blocks: 60'), visual ('land on 60') and the number line tool (jump 70 to 60) all give the answer; tool range 50 to 80 also differs from the text.",
+  "suggested": {
+   "concrete": [
+    "Build 70: 7 rods.",
+    "Take away 1 rod.",
+    "Read the blocks."
+   ],
+   "visual": [
+    "Draw a number line from 50 to 80 in 10s.",
+    "Put a finger on 70.",
+    "Jump back 10. Read where you land."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      70
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": 6100,
+  "slug": "g2-the-8-times-table",
+  "slide": 4,
+  "verdict": "fail",
+  "checks": {
+   "math": "gives the answer 2 on a question slide",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Check is a question slide, but 'Count the towers: 2' and 'Count the jumps: 2' give the answer.",
+  "suggested": {
+   "concrete": [
+    "Take 16 cubes.",
+    "Snap them into towers of 8.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 16.",
+    "Draw jumps of 8.",
+    "Count the jumps."
+   ]
+  }
+ },
+ {
+  "id": 5811,
+  "slug": "g2-subtract-1s-across-a-10",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "visual is not a picture step",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Circle the ones that are less' ambiguous; four problems packed in one line"
+  },
+  "problem": "Visual is digit writing, not a picture; 'Circle the ones that are less' is unclear; concrete packs four problems in a line and the cube tool loads only 5.",
+  "suggested": {
+   "concrete": [
+    "Make the ones of 95 with cubes: 5.",
+    "Try to take away 8 cubes.",
+    "Not enough cubes: it crosses a 10.",
+    "Do the same for 613 - 5, 238 - 7 and 452 - 6."
+   ],
+   "visual": [
+    "Draw dots for the ones: 5, 3, 8, 2.",
+    "Cross out 8, 5, 7 and 6 dots.",
+    "Circle the ones where the dots run out."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": 4233,
+  "slug": "g2-horizontal-and-vertical",
+  "slide": 11,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "no grid on the slide; card does not name grid paper",
+   "pedagogy": "concrete is drawing on a grid, no hands-on make-it step",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Slide shows no grid, and the card never says to take grid paper; concrete is a drawing step, not hands-on; visual is one line about a line not yet drawn.",
+  "suggested": {
+   "concrete": [
+    "Lay 4 square tiles in a row.",
+    "Lay a straw along the bottom edge.",
+    "The straw goes straight across: horizontal."
+   ],
+   "visual": [
+    "Take grid paper.",
+    "Put a finger on a grid corner.",
+    "Slide it straight across 4 squares.",
+    "Draw along that grid line with a ruler."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 5
+    }
+   ]
+  }
+ },
+ {
+  "id": 3070,
+  "slug": "g2-add-and-subtract-1s",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 4438,
+  "slug": "g2-link-multiplication-and-division",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

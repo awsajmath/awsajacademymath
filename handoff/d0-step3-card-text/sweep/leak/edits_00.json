@@ -1,0 +1,3029 @@
+[
+ {
+  "lid": 0,
+  "set": {
+   "concrete": [
+    "Lay down 2 rods: 10, 20.",
+    "Lay down 1 more rod. Count the rods in 10s.",
+    "Lay down 1 more rod: 40."
+   ],
+   "visual": [
+    "Find 20 on the hundred square.",
+    "Move down 1 row. Say the number in the empty square.",
+    "Move down 1 more row: 40."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 30, the hidden answer to the count in 10s."
+ },
+ {
+  "lid": 1,
+  "set": {
+   "concrete": [
+    "Build 56 with rods and cubes.",
+    "Count the rods. Write the number of tens.",
+    "Count the cubes. Write the number of ones."
+   ],
+   "visual": [
+    "Point to the yellow rods on the slide.",
+    "Count them in 10s.",
+    "Point to the red cubes. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 5 tens and 6 ones for 56 = tens and ones."
+ },
+ {
+  "lid": 2,
+  "set": {
+   "concrete": [
+    "Make a tower of 17 cubes.",
+    "Take 1 cube off.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 16 for 1 less than 17."
+ },
+ {
+  "lid": 3,
+  "set": {
+   "concrete": [
+    "Build 23 with rods and cubes. Add 1 rod. Count.",
+    "Build 23 again. Take 1 rod away. Count.",
+    "Build 43. Take 1 rod away. Count.",
+    "Build 73. Add 1 rod. Count."
+   ],
+   "visual": [
+    "Mark 43 on the number line.",
+    "Draw a jump of 10 back from 43.",
+    "Write the number you land on.",
+    "Do the same from 73 with a jump of 10 forward."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 90,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      43,
+      73
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 33, 13, 33 and 83, and the number line jumps started at the answers."
+ },
+ {
+  "lid": 4,
+  "set": {
+   "concrete": [
+    "Make 15 dh with a 10 dh coin and a 5 dh coin.",
+    "Take the 10 dh coin away. Count what is left.",
+    "Do the same for 22, 35 and 86."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 dh, the first new price."
+ },
+ {
+  "lid": 11,
+  "set": {
+   "concrete": [
+    "Build 16: 1 rod and 6 cubes.",
+    "Add 1 rod. Count. Add 1 more rod each time.",
+    "Stop at 56. Look at the cubes each time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the ones digit is always 6, the hidden answer."
+ },
+ {
+  "lid": 13,
+  "set": {
+   "concrete": [
+    "Build 56. Add 1 rod. Count.",
+    "Take 2 rods away. Count.",
+    "Look at the cubes each time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card showed the ones always stay 6, which answers True."
+ },
+ {
+  "lid": 15,
+  "set": {
+   "concrete": [
+    "Put a counter on 57 on a number track.",
+    "Move it 1 box at a time: 58, 59.",
+    "Move 1 more box. Say the number."
+   ],
+   "visual": [
+    "Find 57 on the hundred square.",
+    "Move right 1 square at a time: 58, 59.",
+    "Move 1 more square. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 60, the next number after 59."
+ },
+ {
+  "lid": 16,
+  "set": {
+   "concrete": [
+    "Lay 10 rods in a row.",
+    "Count in 10s along them: 10, 20, 30.",
+    "Keep counting in 10s. Stop at the arrow."
+   ],
+   "visual": [
+    "Point to 0, 50 and 100 on the line.",
+    "Write 10, 20, 30 and on under the marks.",
+    "Read the mark under the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 70, the number under the arrow."
+ },
+ {
+  "lid": 17,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on your desk number line.",
+    "Move it 1 jump at a time to 40.",
+    "Count the jumps."
+   ],
+   "visual": [
+    "Color each gap on the line.",
+    "Count the colored gaps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 intervals, the hidden answer."
+ },
+ {
+  "lid": 18,
+  "set": {
+   "concrete": [
+    "Put a counter on 70 on your desk number line, 70 to 80.",
+    "Move it 2 jumps on to the first arrow. Say the number.",
+    "Put a counter on 80. Move it 2 jumps back. Say the number."
+   ],
+   "visual": [
+    "Point to 70 and 80 at the ends of the line.",
+    "Count on from 70 to the first arrow.",
+    "Count back from 80 to the second arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 72 and 78, the numbers the arrows point to."
+ },
+ {
+  "lid": 19,
+  "set": {
+   "concrete": [
+    "Put a counter on 28 on your desk number line, 28 to 38.",
+    "Move it 1 jump at a time to the arrow. Say each number.",
+    "Point to 38, the end. 58 is not on this line."
+   ],
+   "visual": [
+    "Label the marks 28 to 38.",
+    "Read the mark under the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 31, the number under the arrow."
+ },
+ {
+  "lid": 20,
+  "set": {
+   "visual": [
+    "Draw a jump of 1 over each interval.",
+    "Count on in 1s as you draw.",
+    "Write each number in its box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card listed the missing numbers 48 to 54."
+ },
+ {
+  "lid": 21,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 60,
+     "to": 70,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool put boxes on 61 and 68, showing where the arrows go."
+ },
+ {
+  "lid": 29,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 24,
+     "to": 34,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool put boxes on 25, 29 and 30, showing where the arrows go."
+ },
+ {
+  "lid": 31,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 55,
+     "to": 65,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool put a box on 59, showing where the arrow goes."
+ },
+ {
+  "lid": 32,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 78,
+     "to": 88,
+     "step": 1,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool put boxes on 80, 83 and 87, showing where the arrows go."
+ },
+ {
+  "lid": 34,
+  "set": {
+   "concrete": [
+    "Lay down base 10 rods one at a time: 10, 20, 30.",
+    "Add 1 more rod.",
+    "Count all the rods in 10s."
+   ],
+   "visual": [
+    "Find 10, 20, 30 on the hundred square: they go down one column.",
+    "Read the next one down."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 40, the next number in the count."
+ },
+ {
+  "lid": 35,
+  "set": {
+   "concrete": [
+    "Lay 6 rods: count 10, 20 ... 60.",
+    "Add 1 more rod.",
+    "Count again in 10s."
+   ],
+   "visual": [
+    "Find 60 on the hundred square.",
+    "Move down 1 row. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 70 for 10 more than 60."
+ },
+ {
+  "lid": 36,
+  "set": {
+   "concrete": [
+    "Lay base 10 rods end to end from 0 to 50.",
+    "Each rod fills 1 interval.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Color each gap on the line.",
+    "Count the colored gaps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 intervals, the hidden answer."
+ },
+ {
+  "lid": 37,
+  "set": {
+   "visual": [
+    "Draw a jump of 10 over each interval.",
+    "Count on in 10s as you draw.",
+    "Write each number in its box. Check it fits the next label."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card listed the missing 10s 40 to 90."
+ },
+ {
+  "lid": 38,
+  "set": {
+   "concrete": [
+    "Lay 10 rods in a row: 1 rod for each interval from 0 to 100.",
+    "Count in 10s from 0 to the first arrow. Say the number.",
+    "Count on in 10s from 50 to the second arrow. Say the number."
+   ],
+   "visual": [
+    "Write the 10s under the marks.",
+    "Read each arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 30 and 80, the numbers the arrows point to."
+ },
+ {
+  "lid": 39,
+  "set": {
+   "concrete": [
+    "Lay base 10 rods along the line: 1 rod in each interval from 40.",
+    "Touch each rod and count in 10s from 40.",
+    "Stop at the arrow. Say the number."
+   ],
+   "visual": [
+    "Point to 40 and 100 at the ends of the line.",
+    "Draw a jump of 10 over each interval.",
+    "Write the 10s under the marks.",
+    "Read the mark under the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 70, the number the arrow is on."
+ },
+ {
+  "lid": 40,
+  "set": {
+   "concrete": [
+    "Lay 10 base 10 rods along a 0 to 100 line.",
+    "Count in 10s from 0 to 40. Put a counter on that mark.",
+    "Count in 10s from 0 to 70. Put a counter on that mark."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the 4th and 7th marks and the tool marked 40 and 70."
+ },
+ {
+  "lid": 52,
+  "set": {
+   "concrete": [
+    "Lay 10 base 10 rods along a 0 to 100 line.",
+    "Count in 10s from 0 to 20. Put a counter on that mark.",
+    "Count in 10s from 0 to 50. Put a counter on that mark.",
+    "Count in 10s from 0 to 90. Put a counter on that mark."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      0,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the 2nd, 5th and 9th marks and the tool marked 20, 50 and 90."
+ },
+ {
+  "lid": 53,
+  "set": {
+   "concrete": [
+    "Put 8 counters on a ten frame.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Draw a ten frame with 8 dots.",
+    "Draw more dots to fill it.",
+    "Count the dots you drew."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2, the bond to 10 for 8."
+ },
+ {
+  "lid": 54,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 cubes.",
+    "Snap off 4.",
+    "Count the part left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide: 5 and 4.",
+    "Point to the empty part. Say the missing number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 1 and the cube tool was loaded with towers 4 and 1."
+ },
+ {
+  "lid": 55,
+  "set": {
+   "concrete": [
+    "Lay down 1 rod and 3 cubes.",
+    "Say 10. Count on the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "b": 3,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a full ten frame and 3 dots.",
+    "Count 1 ten and 3 ones. Write the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 13 and wrote 13, and both tools loaded 13."
+ },
+ {
+  "lid": 56,
+  "set": {
+   "concrete": [
+    "Build 25 with rods and cubes. Get 7 more cubes.",
+    "Move cubes to fill the ten. Count how many you moved.",
+    "Count the cubes left. Say the total."
+   ],
+   "visual": [
+    "Point to 25 on the slide's number line.",
+    "Draw a jump to the next ten. Count the jumps.",
+    "Draw a jump of the rest. Say where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 25,
+     "to": 33,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 5, 30, 2 and 32, and the tool loaded parts 5 and 2."
+ },
+ {
+  "lid": 57,
+  "set": {
+   "concrete": [
+    "Build 78 with rods and cubes. Get 6 more cubes.",
+    "Move 2 cubes to fill the ten.",
+    "Count the cubes left. Say the total."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide: 6 is 2 and a missing part.",
+    "On a number line, draw a jump from 78 to the next ten.",
+    "Draw a jump of the rest. Say where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 6,
+     "parts": [
+      2,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 80, 4 and 84, and the tool loaded the missing part 4."
+ },
+ {
+  "lid": 58,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 16,
+     "to": 22,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      16
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tool jumps landed on 20, 21 and 22, the answers."
+ },
+ {
+  "lid": 69,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes.",
+    "Take 3 cubes off.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3 for 6 minus 3."
+ },
+ {
+  "lid": 70,
+  "set": {
+   "concrete": [
+    "Lay down 5 bundles of 10 straws.",
+    "Touch each one and count in 10s."
+   ],
+   "visual": [
+    "Point to the 5 packs on the slide.",
+    "Touch each pack and count in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 50, the hidden answer."
+ },
+ {
+  "lid": 71,
+  "set": {
+   "concrete": [
+    "Build 76: 7 rods, 6 cubes.",
+    "Take away 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Find 76 on the hundred square.",
+    "Go up 1 row. Say the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      61,
+      80
+     ],
+     "shade": [
+      76
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 66 and the hundred square shaded 66."
+ },
+ {
+  "lid": 79,
+  "set": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Count the rods in 10s: 10, 20, 30.",
+    "Count on the cubes from 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 4,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 3 yellow rods on the slide. Count in 10s: 10, 20, 30.",
+    "Point to the 4 red cubes. Count on from 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 4,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 34 and both tools loaded 34, the number to write."
+ },
+ {
+  "lid": 80,
+  "set": {
+   "concrete": [
+    "Build 25 with base 10.",
+    "Add 1 cube.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Find 25 on a number track.",
+    "Step on 1 box. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 26 for 1 more than 25."
+ },
+ {
+  "lid": 81,
+  "set": {
+   "concrete": [
+    "Build 38 with base 10.",
+    "Take 1 cube away.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Find 38 on a number track.",
+    "Step back 1 box. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 37 for 1 less than 38."
+ },
+ {
+  "lid": 91,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a 0 to 50 number track.",
+    "Move it on 5 times. There are still many moves to go.",
+    "Look for a number on the track that makes counting on shorter."
+   ],
+   "visual": [
+    "Draw a number line 40 to 50.",
+    "Find a number from 2 + 47 on it.",
+    "Count on the other number in jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card told the better way, start at 47 and count on 2, the hidden answer."
+ },
+ {
+  "lid": 92,
+  "set": {
+   "concrete": [
+    "Put 6 counters on a ten frame.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Draw a ten frame with 6 dots.",
+    "Draw dots in the empty squares.",
+    "Count the dots you drew."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 4 and the ten frame was loaded with the 4 missing counters."
+ },
+ {
+  "lid": 93,
+  "set": {
+   "concrete": [
+    "Show a full ten frame and 3 counters.",
+    "Say 10. Count on the 3 counters."
+   ],
+   "visual": [
+    "Draw 1 ten stick and 3 dots.",
+    "Count 1 ten and 3 ones. Write the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 13 and wrote 13, the hidden answer."
+ },
+ {
+  "lid": 94,
+  "set": {
+   "concrete": [
+    "Make a tower of 5 cubes.",
+    "Snap off 2.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3 for 5 = 2 + ?."
+ },
+ {
+  "lid": 95,
+  "set": {
+   "concrete": [
+    "Put 8 red counters on a ten frame and 5 blue on another.",
+    "Move blue counters to fill the first frame. Count how many you moved.",
+    "Count the full frame as 10. Count on the blue counters left."
+   ],
+   "visual": [
+    "Draw a part-whole model for 5.",
+    "Split 5 so one part fills the ten with 8.",
+    "Draw a jump from 8 to 10. Then draw a jump of the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 2, 3 and 13 and the tool loaded parts 2 and 3."
+ },
+ {
+  "lid": 96,
+  "set": {
+   "concrete": [
+    "Put 8 and 6 on two ten frames.",
+    "Move 2 to fill the first frame. Count what is left.",
+    "Put 9 and 3 on two ten frames.",
+    "Move 1 to fill the first frame. Count what is left."
+   ],
+   "visual": [
+    "Draw two ten frames with 8 dots and 6 dots.",
+    "Circle 2 of the 6 dots. They fill the first frame.",
+    "Count the dots that are not circled.",
+    "Do the same for 9 + 3."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card said False and True, and drawn dots cannot be moved."
+ },
+ {
+  "lid": 97,
+  "set": {
+   "concrete": [
+    "Put 9 red counters on a ten frame and 3 blue on another.",
+    "Move blue counters to fill the first frame. Count how many you moved.",
+    "Count the full frame as 10. Count on the blue counters left."
+   ],
+   "visual": [
+    "Draw a part-whole model for 3.",
+    "Split 3 so one part fills the ten with 9.",
+    "Draw a jump from 9 to 10. Then draw a jump of the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 3,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 1, 2 and 12 and the tool loaded parts 1 and 2."
+ },
+ {
+  "lid": 98,
+  "set": {
+   "concrete": [
+    "Put 7 and 5 on two ten frames.",
+    "Move 3 to fill the first frame. Count what is left.",
+    "Put 9 and 8 on two ten frames.",
+    "Move 1 to fill the first frame. Count what is left."
+   ],
+   "visual": [
+    "Draw a part-whole model for 5. Put 3 in one part.",
+    "Draw a part-whole model for 8. Put 1 in one part.",
+    "Write the part that is left in the box."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      3,
+      "?"
+     ]
+    },
+    {
+     "k": "partwhole",
+     "whole": 8,
+     "parts": [
+      1,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 2 and 7 and the tools loaded those parts."
+ },
+ {
+  "lid": 99,
+  "set": {
+   "concrete": [
+    "Put 9 red and 5 blue counters on ten frames.",
+    "Move 1 to fill the frame. Count all the counters.",
+    "Add 2 more. Count again."
+   ],
+   "visual": [
+    "Draw a bar: 9, 5 and 2.",
+    "On a number line, start at 9.",
+    "Jump 1 to 10. Then jump the rest of the 5.",
+    "Jump 2 more. Say where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "marks": [
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card stated 14 and 16 and the tool jumps landed on them."
+ },
+ {
+  "lid": 100,
+  "set": {
+   "concrete": [
+    "Put 9 red counters on a ten frame and 7 blue on another.",
+    "Move 1 blue to fill the first frame.",
+    "Count the blue counters left."
+   ],
+   "visual": [
+    "Draw a part-whole model for 7. Put 1 in one part.",
+    "Draw a jump from 9 to 10.",
+    "Count what is left of the 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 7,
+     "parts": [
+      1,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 6 for 9 + 7 = 10 + ? and the tool loaded it."
+ },
+ {
+  "lid": 101,
+  "set": {
+   "concrete": [
+    "Put 6 red counters on a ten frame and 5 blue on another.",
+    "Move blue counters to fill the first frame. Count how many you moved.",
+    "Count the full frame as 10. Count on the blue counters left."
+   ],
+   "visual": [
+    "Draw a part-whole model for 5.",
+    "Split 5 so one part fills the ten with 6.",
+    "Draw a jump from 6 to 10. Then draw a jump of the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 4, 1 and 11 and the tool loaded parts 4 and 1."
+ },
+ {
+  "lid": 102,
+  "set": {
+   "concrete": [
+    "Put 8 red counters on a ten frame and 7 blue on another.",
+    "Move 2 blue to fill the first frame.",
+    "Count the full frame as 10. Count on the blue counters left."
+   ],
+   "visual": [
+    "Point to the +2 jump from 8 to 10.",
+    "Point to the +5 jump.",
+    "7 is 2 and 5. Write the number the jumps end on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 8 + 7 = 15, the hidden answer."
+ },
+ {
+  "lid": 103,
+  "set": {
+   "concrete": [
+    "Put 9 and 5 on two ten frames.",
+    "Move 1 to fill the first frame. Count what is left.",
+    "Trade the full frame for 1 rod. Count the tens and ones."
+   ],
+   "visual": [
+    "Draw a part-whole model for 5. Put 1 in one part.",
+    "Write the other part in the box.",
+    "Write the tens and the ones in the columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 5,
+     "parts": [
+      1,
+      "?"
+     ]
+    },
+    {
+     "k": "column",
+     "op": "+",
+     "a": 9,
+     "b": 5,
+     "mode": "steps"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 1 ten and 4 ones and the tool loaded parts 1 and 4."
+ },
+ {
+  "lid": 104,
+  "set": {
+   "concrete": [
+    "Put 9 and 4 on two ten frames.",
+    "Move counters to fill the first frame. Count what is left.",
+    "Do the same with 8 + 5, 7 + 5 and 6 + 7."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 10 and 3 for 9 + 4 and said 7 + 5 is not 13."
+ },
+ {
+  "lid": 105,
+  "set": {
+   "concrete": [
+    "Put 9 and 6 on two ten frames.",
+    "Move 1 to fill the first frame: 10 and 5.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Draw the frames: 9 + 6 becomes 10 + 5.",
+    "Count each set of frames. Write the total under each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 15, the hidden answer."
+ },
+ {
+  "lid": 106,
+  "set": {
+   "concrete": [
+    "Put out 1 plate for each group, or for each number in the addition.",
+    "Put counters on each plate to match its group or its number.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the groups, or draw a circle for each number in the addition.",
+    "Draw dots in each circle to match its number.",
+    "Count the groups.",
+    "Count the dots in 1 group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 4 groups of 3, 3 in each group and 12."
+ },
+ {
+  "lid": 107,
+  "set": {
+   "concrete": [
+    "Put out 1 plate for each group, or for each number in the addition.",
+    "Put counters on each plate to match its group or its number.",
+    "Count the counters on 1 plate.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the groups, or draw a circle for each number in the addition.",
+    "Draw dots in each circle to match its number.",
+    "Write the number in each group under it.",
+    "Draw a jump for each group on a number line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 5 + 5 + 5 and 15, the Check and Exit answers."
+ },
+ {
+  "lid": 108,
+  "set": {
+   "concrete": [
+    "Make pairs of cubes.",
+    "Count the pairs in 2s: 2, 4, 6.",
+    "Keep counting in 2s."
+   ],
+   "visual": [
+    "Point to the number track: 2, 4, 6.",
+    "Jump 2 more on the track. Say the number.",
+    "Jump 2 more. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 8 and 10, the hidden answers."
+ },
+ {
+  "lid": 109,
+  "set": {
+   "concrete": [
+    "Lay out 5 coin cards of 10 dh.",
+    "Put a ten rod on each coin.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Point to the 5 coins.",
+    "Touch each coin and say 10.",
+    "Draw 5 jumps of 10 on a number line. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 50 dh, the hidden answer."
+ },
+ {
+  "lid": 110,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 5 cubes.",
+    "Break them into towers of 2: 5 towers.",
+    "Count the cubes both ways."
+   ],
+   "visual": [
+    "Point to the 2 groups of 5 red dots.",
+    "Point to the 5 groups of 2 blue dots.",
+    "Count the dots in each picture."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated that both make 10."
+ },
+ {
+  "lid": 111,
+  "set": {
+   "concrete": [
+    "Put out 1 plate for each group on the slide.",
+    "Copy each group onto a plate with counters.",
+    "Count the plates.",
+    "Count the counters on 1 plate. Count all the counters."
+   ],
+   "visual": [
+    "Point to the groups of green dots.",
+    "Count the groups.",
+    "Count the dots in 1 group.",
+    "Write the number for each group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 4 groups of 2 and 2 + 2 + 2 + 2 = 8."
+ },
+ {
+  "lid": 112,
+  "set": {
+   "concrete": [
+    "Put out 1 plate for each group on the slide.",
+    "Copy each group onto a plate with counters.",
+    "Count the counters on 1 plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Point to the 3 groups of blue dots.",
+    "Count the dots in 1 group.",
+    "Write that number once for each group.",
+    "Circle the addition that matches."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 4 + 4 + 4, the addition to circle."
+ },
+ {
+  "lid": 113,
+  "set": {
+   "concrete": [
+    "Take 12 counters.",
+    "Make 6 + 6 with them. Look for counters left over.",
+    "Do the same for 4 + 4 + 4, 5 + 5 and 3 + 3 + 3 + 3."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card showed which additions make 12 and that 5 + 5 is only 10."
+ },
+ {
+  "lid": 114,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Put 6 counters on each plate.",
+    "Count in 6s, one plate at a time."
+   ],
+   "visual": [
+    "Draw 3 circles with 6 dots in each.",
+    "Write the number under each circle.",
+    "Draw 3 jumps of 6 on a number line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 6 + 6 + 6 and 18, the Exit answer."
+ },
+ {
+  "lid": 115,
+  "set": {
+   "concrete": [
+    "Put out 1 plate for each group on the slide.",
+    "Copy each group onto a plate with counters.",
+    "Count the counters on 1 plate.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the 2 groups of red dots.",
+    "Count the dots in 1 group.",
+    "Write that number once for each group."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 6 + 6 and 12, the hidden answer."
+ },
+ {
+  "lid": 116,
+  "set": {
+   "concrete": [
+    "Lay down 3 ten rods.",
+    "Count in 10s."
+   ],
+   "visual": [
+    "Draw 3 sticks.",
+    "Draw 3 jumps of 10 on a number line. Write where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 30, the hidden answer."
+ },
+ {
+  "lid": 117,
+  "set": {
+   "concrete": [
+    "Use coin cards.",
+    "Put down 10 dh coins until you have 20 dh. Count the coins.",
+    "Put down 5 dh coins until you have 20 dh. Count the coins."
+   ],
+   "visual": [
+    "Draw a bar of 20.",
+    "Split it into parts of 10. Count the parts.",
+    "Draw another bar of 20. Split it into parts of 5. Count the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 coins and 4 coins, the hidden answers."
+ },
+ {
+  "lid": 118,
+  "set": {
+   "concrete": [
+    "Make towers of 2, 2, 2 and 3 cubes.",
+    "Stand them side by side.",
+    "Find the tower that is taller."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the group of 3, the hidden answer."
+ },
+ {
+  "lid": 119,
+  "set": {
+   "concrete": [
+    "Put 7 counters on a ten frame.",
+    "Put 3 more counters in the empty squares.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Draw a ten frame with 7 dots.",
+    "Draw 3 more dots. Count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 7,
+     "count2": 3,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 10 and the ten frame tool was loaded full."
+ },
+ {
+  "lid": 120,
+  "set": {
+   "concrete": [
+    "Put a full ten frame and 6 counters.",
+    "Say 10. Count on the 6 counters."
+   ],
+   "visual": [
+    "Draw 1 rod and 6 dots.",
+    "Count 1 ten and 6 ones. Write the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "b": 6,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 16 and the base 10 tool loaded 16."
+ },
+ {
+  "lid": 121,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a ten frame.",
+    "Add 5 counters. Check if the frame is full.",
+    "Take them off. Add 6 counters. Check again."
+   ],
+   "visual": [
+    "Draw a ten frame with 4 dots.",
+    "Count the empty squares."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 6 and the ten frame tool showed the 6 extra counters."
+ },
+ {
+  "lid": 122,
+  "set": {
+   "concrete": [
+    "Make groups of 2, 5 and 8 counters.",
+    "Put the 2 and 8 together: 10.",
+    "Add the 5. Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "apple",
+       "n": 2,
+       "color": "red"
+      },
+      {
+       "kind": "apple",
+       "n": 5,
+       "color": "green"
+      },
+      {
+       "kind": "apple",
+       "n": 8,
+       "color": "yellow"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 red, 5 blue and 8 yellow dots.",
+    "Circle the 2 red and the 8 yellow dots: 10.",
+    "Count on the 5 blue dots from 10."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 15 and the counters tool was loaded with 15."
+ },
+ {
+  "lid": 123,
+  "set": {
+   "concrete": [
+    "Make 9, 2 and 3 counters.",
+    "Put the 2 and the 3 together: 5.",
+    "Put 9 on a ten frame. Move 1 of the 5 to fill it.",
+    "Count the full frame and the counters left."
+   ],
+   "visual": [
+    "Draw a number line.",
+    "Start at 9. Jump 1 to 10.",
+    "Jump the rest of the 5. Say where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "marks": [
+      9
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 14 and the number line jumps landed on 14."
+ },
+ {
+  "lid": 124,
+  "set": {
+   "concrete": [
+    "Put out 5, 8 and 5 counters. Count them all.",
+    "Put out 8 and 10 counters. Count them all.",
+    "Put out 3, 7 and 4 counters. Count them all.",
+    "Compare each total with the other side."
+   ],
+   "visual": [
+    "Draw two ten frames for 5 + 8 + 5.",
+    "Draw two ten frames for 3 + 7 + 4.",
+    "Count the dots in each. Compare with the other side."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said True and False, the hidden answers."
+ },
+ {
+  "lid": 125,
+  "set": {
+   "concrete": [
+    "Make 8, 5 and 2 counters.",
+    "Put the 8 and 2 on a frame: full.",
+    "Add the 5. Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "count2": 2,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a ten frame. Fill it with the 8 and the 2.",
+    "Draw the 5 in a second ten frame.",
+    "Count the dots in both frames."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "count2": 2,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 15 and both tools were loaded with 15."
+ },
+ {
+  "lid": 126,
+  "set": {
+   "concrete": [
+    "Put 8 counters on a ten frame.",
+    "Add counters until there are 15.",
+    "Count the ones you added."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 8,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a number line 8 to 15.",
+    "Draw jumps of 1 from 8 to 15.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 7 and the ten frame tool showed the 7 added counters."
+ },
+ {
+  "lid": 127,
+  "set": {
+   "concrete": [
+    "Make 9, 2 and 1 counters.",
+    "Put the 9 and 1 on a frame: full.",
+    "Add the 2. Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 9,
+     "count2": 1,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a ten frame. Fill it with the 9 and the 1.",
+    "Draw the 2 in a second ten frame.",
+    "Count the dots in both frames."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 9,
+     "count2": 1,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 12 and both tools were loaded with 12."
+ },
+ {
+  "lid": 128,
+  "set": {
+   "concrete": [
+    "Make 6, 4 and 7 counters.",
+    "Put the 6 and 4 on a frame: full.",
+    "Add the 7. Count them all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 4,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw a ten frame. Fill it with the 6 and the 4.",
+    "Draw the 7 in a second ten frame.",
+    "Count the dots in both frames."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 4,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 17 and both tools were loaded with 17."
+ },
+ {
+  "lid": 129,
+  "set": {
+   "concrete": [
+    "Put 9 counters on a ten frame.",
+    "Add counters until there are 14.",
+    "Count the ones you added."
+   ],
+   "visual": [
+    "Draw a number line 9 to 14.",
+    "Draw jumps of 1 from 9 to 14.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5, the missing number."
+ },
+ {
+  "lid": 130,
+  "set": {
+   "concrete": [
+    "Use 6 red, 6 blue and 5 green cubes.",
+    "Double 6: 12.",
+    "Count on the 5 green cubes."
+   ],
+   "visual": [
+    "Draw 6, 6 and 5 dots for the crayons.",
+    "Circle the 2 groups of 6: 12.",
+    "Count on 5 more."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 17 crayons, the hidden answer."
+ },
+ {
+  "lid": 131,
+  "set": {
+   "concrete": [
+    "Lay out the 4 number cards: 9, 1, 5 and 4.",
+    "Find 2 cards that make 10. Fill a ten frame with that many counters.",
+    "Find the card that makes 15. Add that many counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw 2 ten frames.",
+    "In the first frame, draw dots for 2 cards that make 10.",
+    "Draw dots for a third card in the second frame. Check the total is 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 0,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card picked 9, 1 and 5 and the tools showed 10 and 5."
+ },
+ {
+  "lid": 132,
+  "set": {
+   "concrete": [
+    "Put 7 counters on a ten frame.",
+    "Fill the empty squares. Count the counters you added."
+   ],
+   "visual": [
+    "Point to the 7 red counters in the ten frame.",
+    "Count the empty squares.",
+    "Draw a part-whole model: 10 is 7 and a missing part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3 and drew 10 is 7 and 3."
+ },
+ {
+  "lid": 133,
+  "set": {
+   "concrete": [
+    "Build 57 with rods and cubes.",
+    "Touch only the cubes. Count them."
+   ],
+   "visual": [
+    "Draw 57 as ten sticks and dots.",
+    "Circle the dots. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7 ones for 57."
+ },
+ {
+  "lid": 134,
+  "set": {
+   "concrete": [
+    "Build 43: 4 rods and 3 cubes.",
+    "Add cubes until the ones make a ten.",
+    "Exchange the 10 cubes for a rod. Count the rods in 10s."
+   ],
+   "visual": [
+    "Shade 43 on a printed hundred chart.",
+    "Go to the end of its row. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 50, the next 10 after 43."
+ },
+ {
+  "lid": 135,
+  "set": {
+   "concrete": [
+    "Build 72: 7 rods and 2 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod. Count the rods."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card worked 72 + 8 to 80, which answers Yes."
+ },
+ {
+  "lid": 136,
+  "set": {
+   "concrete": [
+    "Build 26: 2 rods and 6 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod: 30."
+   ],
+   "visual": [
+    "Point to 26 on the number line.",
+    "Draw one jump from 26 to 30.",
+    "Count the steps in the jump. Write the number on the jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4, the missing number."
+ },
+ {
+  "lid": 137,
+  "set": {
+   "concrete": [
+    "Fill 2 ten frames with counters.",
+    "Put 8 counters on a third frame: 28.",
+    "Add 2 counters. Count the counters in 10s."
+   ],
+   "visual": [
+    "Point to the 2 empty squares in the last frame.",
+    "Draw 2 dots in them.",
+    "Count the full frames in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 30 and counted the frames to 30."
+ },
+ {
+  "lid": 138,
+  "set": {
+   "concrete": [
+    "Build 32: 3 rods and 2 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod: 40."
+   ],
+   "visual": [
+    "Point to 32 on the number line.",
+    "Draw one jump from 32 to 40.",
+    "Count the steps in the jump. Write the number on the jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8, the missing number."
+ },
+ {
+  "lid": 139,
+  "set": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Add 6 cubes. Trade 10 cubes for a rod. Count.",
+    "Do the same with 44 and 54."
+   ],
+   "visual": [
+    "On a printed hundred chart, shade 4, 14 and 24.",
+    "Jump 6 from each one. Say where you land.",
+    "Shade the next number down the column. Jump 6 from it."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      70
+     ],
+     "shade": [
+      4,
+      14,
+      24,
+      10,
+      20,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the facts 40, 50 and 60 and the hundred square shaded them."
+ },
+ {
+  "lid": 140,
+  "set": {
+   "concrete": [
+    "Build 67: 6 rods and 7 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod: 70."
+   ],
+   "visual": [
+    "Point to 67 on the number line.",
+    "Draw one jump from 67 to 70.",
+    "Count the steps in the jump. Write the number on the jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3, the missing number."
+ },
+ {
+  "lid": 141,
+  "set": {
+   "concrete": [
+    "Build 64: 6 rods and 4 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod: 70."
+   ],
+   "visual": [
+    "Draw a number line 60 to 70.",
+    "Draw one jump from 64 to 70.",
+    "Count the steps in the jump. Write the number on the jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 6, the missing number."
+ },
+ {
+  "lid": 142,
+  "set": {
+   "concrete": [
+    "For each number, put its ones on a ten frame: 7, 5, 8, 1.",
+    "Count the empty squares on each frame."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card listed 3, 5, 2 and 9, the hidden answers."
+ },
+ {
+  "lid": 143,
+  "set": {
+   "concrete": [
+    "Build 56: 5 rods and 6 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod: 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 56 on the number line.",
+    "Draw one jump from 56 to 60.",
+    "Count the steps in the jump. Write the number on the jump."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 4 and the base 10 tool loaded 4 as the second number."
+ },
+ {
+  "lid": 144,
+  "set": {
+   "concrete": [
+    "Build 53: 5 rods and 3 cubes.",
+    "Add cubes until the ones make a ten. Count the cubes you added.",
+    "Exchange the 10 cubes for a rod: 60."
+   ],
+   "visual": [
+    "Draw a number line 50 to 60.",
+    "Draw one jump from 53 to 60.",
+    "Count the steps in the jump. Write the number on the jump."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7, the missing number."
+ },
+ {
+  "lid": 145,
+  "set": {
+   "visual": [
+    "Shade each number on a printed hundred chart.",
+    "Go to the end of its row. Say the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card listed 30, 20, 50 and 90, the hidden answers."
+ },
+ {
+  "lid": 146,
+  "set": {
+   "concrete": [
+    "Put 5 and 6 counters on two ten frames.",
+    "Move 5 to fill the first frame.",
+    "Count the full frame and the counter left."
+   ],
+   "visual": [
+    "Draw a number line 0 to 12.",
+    "Start at 5. Jump to 10.",
+    "Jump the rest of the 6. Say where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "marks": [
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 11 and the number line jumps landed on 11."
+ },
+ {
+  "lid": 147,
+  "set": {
+   "concrete": [
+    "Count 14 cubes.",
+    "Snap 10 into a tower.",
+    "Count the towers of 10. Count the cubes left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 14
+    }
+   ],
+   "visual": [
+    "Point to the 14 red dots.",
+    "Circle 10 dots.",
+    "Count the dots left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 1 ten and 4 ones and the cube tool was loaded as 10 and 4."
+ },
+ {
+  "lid": 148,
+  "set": {
+   "concrete": [
+    "Build 35 and 21 with rods and cubes on a tens and ones mat.",
+    "Push the ones together. Count them.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Sketch 35 and 21 as sticks and dots.",
+    "There are not 10 ones to circle.",
+    "Count the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 56, the hidden answer."
+ },
+ {
+  "lid": 149,
+  "set": {
+   "concrete": [
+    "Build 36 and 27 with rods and cubes on a tens and ones mat.",
+    "Push the ones together: 13 ones.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Sketch 36 and 27 as sticks and dots.",
+    "Circle 10 dots and draw them as 1 new stick.",
+    "Count the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 63, the hidden answer."
+ },
+ {
+  "lid": 150,
+  "set": {
+   "concrete": [
+    "Count 12 cubes onto ten frames.",
+    "Exchange the full frame for a rod.",
+    "Count the tens and the ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 12
+    }
+   ],
+   "visual": [
+    "Point to the 12 cubes in the ones column.",
+    "Circle 10 of the cubes.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 1 ten and 2 ones and the ten frame showed 10 and 2 in two colors."
+ },
+ {
+  "lid": 151,
+  "set": {
+   "concrete": [
+    "Build 26 and 15 with rods and cubes on a tens and ones mat.",
+    "Push the ones together: 11 ones.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Point to the 6 cubes and the 5 cubes in the ones column.",
+    "Circle 10 of the cubes: 1 new ten.",
+    "Count the tens and the ones. Compare with 311."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 41 and 4 tens and 1 one."
+ },
+ {
+  "lid": 152,
+  "set": {
+   "concrete": [
+    "Build 62: 6 rods and 2 cubes.",
+    "Put 9 cubes and 3 cubes together: 12 ones, 1 new ten.",
+    "Take away the new ten: 5 rods are left.",
+    "Split the 5 rods into 2 piles. Write a tens digit for each pile."
+   ],
+   "visual": [
+    "Draw 9 dots and 3 dots for the ones.",
+    "Circle 10 dots. Draw them as 1 new ten stick.",
+    "Draw more ten sticks until you have 6 tens.",
+    "Split the sticks you added into 2 groups."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card gave the tens digits, and drew ones as sticks."
+ },
+ {
+  "lid": 153,
+  "set": {
+   "concrete": [
+    "Build 35 and 26 with rods and cubes on a tens and ones mat.",
+    "Push the ones together. Count them.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Point to the 5 cubes and the 6 cubes in the ones column.",
+    "Circle 10 of the cubes: 1 new ten.",
+    "Count the tens: 3, 2 and 1 new ten.",
+    "Count the ones left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 61 and 11 ones, the hidden answers."
+ },
+ {
+  "lid": 154,
+  "set": {
+   "concrete": [
+    "Build 47 and 15 with rods and cubes on a tens and ones mat.",
+    "Push the ones together. Count them.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Point to the 7 cubes and the 5 cubes in the ones column.",
+    "Circle 10 of the cubes: 1 new ten.",
+    "Count the tens: 4, 1 and 1 new ten.",
+    "Count the ones left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 62 and 12 ones, the hidden answers."
+ },
+ {
+  "lid": 155,
+  "set": {
+   "concrete": [
+    "Build 18 and 64 with rods and cubes on a tens and ones mat.",
+    "Push the ones together: 12 ones.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Sketch 18 and 64 as sticks and dots.",
+    "Circle 10 dots and draw them as 1 new stick.",
+    "Count the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 82, the hidden answer."
+ },
+ {
+  "lid": 156,
+  "set": {
+   "concrete": [
+    "Build 16 + 47 with rods and cubes.",
+    "Build 46 + 17 with rods and cubes.",
+    "Exchange 10 cubes for a rod each time.",
+    "Count each pile. Compare."
+   ],
+   "visual": [
+    "Draw 16 + 47 as sticks and dots: 5 sticks and 13 dots.",
+    "Draw 46 + 17 the same way: 5 sticks and 13 dots.",
+    "Circle 10 dots for a new stick. Count each drawing."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 63 both times, the hidden answer."
+ },
+ {
+  "lid": 157,
+  "set": {
+   "concrete": [
+    "Build 28 and 6 with rods and cubes on a tens and ones mat.",
+    "Push the ones together: 14 ones.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods in 10s, then the cubes."
+   ],
+   "visual": [
+    "Sketch 28 and 6 as sticks and dots.",
+    "Circle 10 dots and draw them as 1 new stick.",
+    "Count the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 34, the hidden answer."
+ },
+ {
+  "lid": 158,
+  "set": {
+   "concrete": [
+    "Build 46: 4 rods and 6 cubes.",
+    "Add 2 rods. Add cubes until you can exchange 10.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Sketch 46 as sticks and dots.",
+    "Draw 2 more sticks. Draw dots until you can circle 10 dots.",
+    "Circle 10 dots and draw them as 1 new stick.",
+    "Count the tens and the ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools worked the example 46 + 27 = 73 from the answer."
+ },
+ {
+  "lid": 159,
+  "set": {
+   "concrete": [
+    "Put 3 and 1 counters on a ten frame. Check if it is full.",
+    "Put 7 and 5 counters on two ten frames. Check for a full frame."
+   ],
+   "visual": [
+    "Draw a ten frame with 3 dots and 1 dot. Check if it is full.",
+    "Draw two ten frames with 7 dots and 5 dots. Check for a full frame."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said No and Yes, the hidden answers."
+ },
+ {
+  "lid": 160,
+  "set": {
+   "concrete": [
+    "Build 42 with rods and cubes.",
+    "Count the rods.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw 42 as ten sticks and dots.",
+    "Count the sticks. Write the number under T.",
+    "Count the dots. Write the number under O."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 tens and 2 ones for 42."
+ },
+ {
+  "lid": 161,
+  "set": {
+   "concrete": [
+    "Put out 3 rods, then 4 more rods.",
+    "Count all the rods."
+   ],
+   "visual": [
+    "Draw 3 sticks and 4 sticks.",
+    "Count all the sticks."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7 tens, the hidden answer."
+ },
+ {
+  "lid": 162,
+  "set": {
+   "concrete": [
+    "Build 42 with rods and cubes.",
+    "Add 3 rods. Count on in 10s from 42."
+   ],
+   "visual": [
+    "Shade 42 on a printed hundred chart.",
+    "Jump down 3 rows. Say each number."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "shade": [
+      42
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 72 and the hundred square shaded 72."
+ },
+ {
+  "lid": 163,
+  "set": {
+   "concrete": [
+    "Build 11 and 36 with rods and cubes.",
+    "Count all.",
+    "Swap the 2 groups.",
+    "Count again."
+   ],
+   "visual": [
+    "Draw 11 then 36 as sticks and dots.",
+    "Draw 36 then 11.",
+    "Compare the two drawings."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 47 twice and that the order gives the same."
+ },
+ {
+  "lid": 164,
+  "set": {
+   "concrete": [
+    "Build 12 with 1 rod and 2 cubes. It is Mariam.",
+    "Build 12 again. Add 13 more. Count. It is Khalid.",
+    "Put both piles together. Count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 12,
+     "b": 13,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 bars: Mariam 12, Khalid 12 and 13 more.",
+    "Add the bars."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Khalid",
+       "value": "?"
+      },
+      {
+       "label": "Mariam",
+       "value": 12
+      }
+     ],
+     "diff": 13
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 25 and 37 and the tools loaded Khalid's 25."
+ },
+ {
+  "lid": 165,
+  "set": {
+   "concrete": [
+    "Build 32 and 15 with rods and cubes.",
+    "Push the ones together. Count them.",
+    "Push the tens together. Count them."
+   ],
+   "visual": [
+    "Point to the 2 cubes and the 5 cubes in the ones column. Count them.",
+    "Point to the 3 rods and the 1 rod in the tens column. Count them.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 7 ones, 4 tens and 47."
+ },
+ {
+  "lid": 166,
+  "set": {
+   "concrete": [
+    "Build 21 and 13 with rods and cubes.",
+    "Count the rods, then the cubes.",
+    "Build 17 and 32. Count the same way."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 34 and 49, the hidden answers."
+ },
+ {
+  "lid": 167,
+  "set": {
+   "concrete": [
+    "Build 31 and 14 with rods and cubes.",
+    "Push the ones together. Count them.",
+    "Push the tens together. Count them."
+   ],
+   "visual": [
+    "Point to the 1 cube and the 4 cubes in the ones column. Count them.",
+    "Point to the 3 rods and the 1 rod in the tens column. Count them.",
+    "Write the tens and the ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 5 ones, 4 tens and 45."
+ },
+ {
+  "lid": 168,
+  "set": {
+   "concrete": [
+    "Put out 2 cubes and 3 cubes: 5 ones.",
+    "Put out 6 rods for the 6 tens in 65.",
+    "Split the 6 rods into 2 piles. Write a tens digit for each pile."
+   ],
+   "visual": [
+    "Draw 2 dots and 3 dots in the ones: 5 ones.",
+    "Draw 6 ten sticks in the tens: 65.",
+    "Split the sticks into 2 groups. Write the tens digits."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the tens digits and 22 + 43."
+ },
+ {
+  "lid": 169,
+  "set": {
+   "concrete": [
+    "Build 43 and 25 with rods and cubes.",
+    "Push the ones together. Count them.",
+    "Push the tens together. Count them."
+   ],
+   "visual": [
+    "Draw 43 and 25 as sticks and dots.",
+    "Count the sticks.",
+    "Count the dots. Write the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8 ones, 6 tens and 68."
+ },
+ {
+  "lid": 170,
+  "set": {
+   "concrete": [
+    "Build 11 with 1 rod and 1 cube. It is Hamad.",
+    "Build 11 again. Add 14 more. Count. It is Noor.",
+    "Put both piles together. Count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 11,
+     "b": 14,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 bars: Hamad 11, Noor 11 and 14 more.",
+    "Add the bars."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Noor",
+       "value": "?"
+      },
+      {
+       "label": "Hamad",
+       "value": 11
+      }
+     ],
+     "diff": 14
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 25 and 36 and the tools loaded Noor's 25."
+ },
+ {
+  "lid": 171,
+  "set": {
+   "concrete": [
+    "Build 34 with rods and cubes.",
+    "Add rods and cubes until you have 76.",
+    "Count what you added."
+   ],
+   "visual": [
+    "Point to the 34 on the mat: 3 rods and 4 cubes.",
+    "In the empty box, draw sticks and dots until there are 76.",
+    "Count what you drew."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 tens and 2 ones, the missing number."
+ },
+ {
+  "lid": 172,
+  "set": {
+   "concrete": [
+    "Build a cube tower as tall as A.",
+    "Stand it next to the scale.",
+    "Read the number its top lines up with."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube"
+    }
+   ],
+   "visual": [
+    "Put a ruler across the top of the A column.",
+    "Read the number on the scale."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card built and read 6, and the cube tool was loaded with 6."
+ },
+ {
+  "lid": 173,
+  "set": {
+   "concrete": [
+    "Build towers of 4, 7 and 2 cubes.",
+    "Stand them in a row.",
+    "Find the highest top."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named B, the tallest tower."
+ },
+ {
+  "lid": 174,
+  "set": {
+   "concrete": [
+    "Build towers of 9 and 7 cubes.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Count on from 7 to 9. Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "jumps": [
+      [
+       7,
+       9,
+       "+?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 2 and the jump was labeled +2."
+ },
+ {
+  "lid": 175,
+  "set": {
+   "concrete": [
+    "Build a cube tower as tall as the dog column.",
+    "Stand it next to the scale.",
+    "Read the number its top lines up with."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube"
+    }
+   ],
+   "visual": [
+    "Put a ruler across the top of the dog column.",
+    "Read the number on the scale."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card built and read 8, and the cube tool was loaded with 8."
+ },
+ {
+  "lid": 176,
+  "set": {
+   "concrete": [
+    "Build towers of 6, 8, 2 and 5 cubes.",
+    "Find the shortest tower."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named fish, the hidden answer."
+ },
+ {
+  "lid": 178,
+  "set": {
+   "concrete": [
+    "Build a tower of 8 cubes for dog.",
+    "Build a tower of 6 cubes for cat.",
+    "Stand them side by side on the table.",
+    "Count the cubes above the shorter tower."
+   ],
+   "visual": [
+    "Draw a line across from the top of cat.",
+    "Count the blocks of dog above the line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 more, the hidden answer."
+ },
+ {
+  "lid": 179,
+  "set": {
+   "concrete": [
+    "Build towers for cat 6, dog 8, bird 5.",
+    "Snap them into one long tower.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw a bar model: 6, 8 and 5.",
+    "Add 6 + 8 first. Then add 5."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 19, the hidden answer."
+ },
+ {
+  "lid": 180,
+  "set": {
+   "concrete": [
+    "Build a tower of 11 cubes for yellow.",
+    "Build a tower of 5 cubes for red.",
+    "Stand them side by side on the table.",
+    "Count the cubes above the shorter tower."
+   ],
+   "visual": [
+    "Draw a line across from the top of red.",
+    "Count the blocks of yellow above the line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 6 more, the hidden answer."
+ },
+ {
+  "lid": 181,
+  "set": {
+   "concrete": [
+    "Build a cube tower as tall as the mint column.",
+    "Stand it next to the scale.",
+    "Read the number its top lines up with."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube"
+    }
+   ],
+   "visual": [
+    "Put a ruler across the top of the mint column.",
+    "Read the number on the scale."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card built and read 3, and the cube tool was loaded with 3."
+ },
+ {
+  "lid": 182,
+  "set": {
+   "concrete": [
+    "Count each tally.",
+    "Make a cube tower for each.",
+    "Shade the same number of blocks."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "scissors",
+      "eraser",
+      "pen"
+     ],
+     "counts": [
+      4,
+      9,
+      6
+     ]
+    },
+    {
+     "k": "barchart",
+     "cats": [
+      "scissors",
+      "eraser",
+      "pen"
+     ],
+     "vals": [
+      0,
+      0,
+      0
+     ],
+     "step": 1,
+     "max": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 4, 9 and 6 and the tools showed the shaded answer."
+ },
+ {
+  "lid": 183,
+  "set": {
+   "concrete": [
+    "Build the 4 towers: 6, 8, 2 and 5.",
+    "Make a tower of 5 as a guide.",
+    "Find the towers taller than 5."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named cat and dog, the hidden answer."
+ },
+ {
+  "lid": 184,
+  "set": {
+   "concrete": [
+    "Build a tower of 9 cubes for orange.",
+    "Build a tower of 5 cubes for red.",
+    "Stand them side by side on the table.",
+    "Count the cubes above the shorter tower."
+   ],
+   "visual": [
+    "Draw a line across from the top of red.",
+    "Count the blocks of orange above the line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 more, the hidden answer."
+ },
+ {
+  "lid": 185,
+  "set": {
+   "concrete": [
+    "Put 3 counters on a five frame.",
+    "Count the empty squares."
+   ],
+   "visual": [
+    "Point to the 3 red counters on the slide.",
+    "Circle the empty boxes. Count them."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 and 3 and 2 make 5."
+ },
+ {
+  "lid": 186,
+  "set": {
+   "concrete": [
+    "Put 4 red and 2 yellow counters on a ten frame.",
+    "Say 4. Count on the yellow counters."
+   ],
+   "visual": [
+    "Point to the 4 red counters on the slide.",
+    "Point to the 2 yellow counters.",
+    "Say 4. Count on the yellow counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 6, the hidden answer."
+ },
+ {
+  "lid": 187,
+  "set": {
+   "concrete": [
+    "Fill one ten frame: 10.",
+    "Put 2 on the next frame. Count on from 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 2,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw 1 ten stick and 2 dots.",
+    "Count 1 ten and 2 ones. Write the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "b": 2,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 12 and both tools loaded 12."
+ },
+ {
+  "lid": 188,
+  "set": {
+   "concrete": [
+    "Put 6 and 4 counters on a ten frame. Count them.",
+    "Put 10 counters. Take away 3. Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 and 7, the hidden answers."
+ },
+ {
+  "lid": 195,
+  "set": {
+   "visual": [
+    "Draw a ten frame for each one.",
+    "Draw the dots. A full frame is 10.",
+    "Circle True if the frame is full. Circle False if not."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card told students to circle True for every sum."
+ }
+]

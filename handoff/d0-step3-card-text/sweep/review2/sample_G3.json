@@ -1,0 +1,1480 @@
+[
+ {
+  "id": 9569,
+  "slug": "g3-triangles",
+  "slide": 19,
+  "section": "Exit",
+  "slide_text": "Exit ticket Triangles 1 A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it? a) equilateral b) isosceles c) scalene 2 True or false? A shape with 3 sides and one curved side is a triangle. True False Then tick: ☐ I can do this.   ☐ I need more practice. Answer: c) scalene | False. Sides must be straight.",
+  "old": {
+   "concrete": [
+    "Cut 3 straws: 7 cm, 4 cm and 5 cm. Make the triangle.",
+    "Lay the straws side by side. Which are the same length?",
+    "It is scalene."
+   ],
+   "visual": [
+    "Draw 3 lines: 7 cm, 4 cm, 5 cm.",
+    "Put a tick mark on equal lengths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        1,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "scalene triangle"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Cut 3 straws: 7 cm, 4 cm and 5 cm.",
+    "Make the triangle.",
+    "Lay the straws side by side.",
+    "Look for straws of the same length."
+   ],
+   "visual": [
+    "Draw a triangle.",
+    "Write 7 cm, 4 cm and 5 cm on the sides.",
+    "Put the same small mark on equal sides."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "scalene triangle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "fix": "math, tool, wording: Exit slide: answer was given; geoboard did not match; question and check mark wording.",
+  "all_slides": [
+   19
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-triangles",
+    "grade": "G3",
+    "slide": 19,
+    "q": 1,
+    "concrete": [
+     "Cut 3 straws: 7 cm, 4 cm and 5 cm.",
+     "Make the triangle.",
+     "Lay the straws side by side.",
+     "Look for straws of the same length."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw a triangle.",
+     "Write 7 cm, 4 cm and 5 cm on the sides.",
+     "Put the same small mark on equal sides."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "scalene triangle"
+      ],
+      "show": [
+       "sides"
+      ],
+      "hideNames": true
+     }
+    ],
+    "teacher": "“Count the equal sides.”",
+    "intro": "In this problem we name a triangle.",
+    "point": "c) scalene."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-triangles_s19.png"
+ },
+ {
+  "id": 8561,
+  "slug": "g3-order-decimals",
+  "slide": 9,
+  "section": "We Do",
+  "slide_text": "We Do Order decimals 1 Write the numbers A, B, C and D. Order them in ascending order. 0 . 0 1 . 0 2 . 0 A B C D 0 3 , 0 8 , 1 1 , 1 4 Answer: 0.3, 0.8, 1.1, 1.4",
+  "old": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 2 in tenths. A student walks to 0.3.",
+    "On your desk number line, 0 to 2, put a counter on each arrow.",
+    "Read each mark: 0.3, 0.8, 1.1, 1.4.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Draw the line. Write each tenth.",
+    "Left to right is ascending."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2,
+     "step": 0.1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2,
+     "step": 0.1
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 2 in tenths. A student walks to 0.3.",
+    "On your desk number line, 0 to 2, put a counter on each red dot.",
+    "Read each mark: 0.3, 0.8, 1.1, 1.4.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to A, B, C and D on the line.",
+    "Left to right is ascending."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2,
+     "step": 0.1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2,
+     "step": 0.1
+    }
+   ]
+  },
+  "fix": "picture: Slide shows red dots, not arrows, and already draws the line.",
+  "all_slides": [
+   9
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-order-decimals",
+    "grade": "G3",
+    "slide": 9,
+    "q": 1,
+    "concrete": [
+     "Once, whole class: tape a floor line from 0 to 2 in tenths. A student walks to 0.3.",
+     "On your desk number line, 0 to 2, put a counter on each red dot.",
+     "Read each mark: 0.3, 0.8, 1.1, 1.4.",
+     "Move to the picture when you are ready."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "step": 0.1
+     }
+    ],
+    "visual": [
+     "Point to A, B, C and D on the line.",
+     "Left to right is ascending."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 2,
+      "step": 0.1
+     }
+    ],
+    "teacher": "“Further right is greater.”",
+    "intro": "In this problem we use a number line.",
+    "point": "Numbers further right are greater: A 0.3, C 0.8, D 1.1, B 1.4."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-order-decimals_s9.png"
+ },
+ {
+  "id": 7504,
+  "slug": "g3-draw-line-graphs",
+  "slide": 1,
+  "section": "Warm-up",
+  "slide_text": "Warm-up Draw line graphs 1 Multiply facts 7 × 3 = 2 1 2 Time 1 hour = 6 0 minutes 3 Money 50 dh + 30 dh = 4 Subtract 618 − 245 = 3 7 3",
+  "old": {
+   "concrete": [
+    "Put out a 50 dh coin and 3 10 dh coins.",
+    "Count on: 50, 60, 70, 80."
+   ],
+   "visual": [
+    "Draw the coins.",
+    "Count on in 10s."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Put out a 50 dh coin and 3 10 dh coins.",
+    "Count on: 50, 60, 70, 80."
+   ],
+   "visual": [
+    "Draw the coins.",
+    "Count on in 10s."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   1,
+   2
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-draw-line-graphs",
+    "grade": "G3",
+    "slide": 1,
+    "q": 3,
+    "concrete": [
+     "Put out a 50 dh coin and 3 10 dh coins.",
+     "Count on: 50, 60, 70, 80."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw the coins.",
+     "Count on in 10s."
+    ],
+    "visual_tool": null,
+    "teacher": "“5 tens + 3 tens = 8 tens.”",
+    "intro": "In this box we add money.",
+    "point": "50 dh and 30 dh are 5 tens and 3 tens: 8 tens."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-draw-line-graphs_s1.png"
+ },
+ {
+  "id": 8837,
+  "slug": "g3-perimeter-on-a-grid",
+  "slide": 1,
+  "section": "Warm-up",
+  "slide_text": "Warm-up Perimeter on a grid 1 Multiplication 3 × 7 = 2 1 2 Money 500 dh − 150 dh = 3 Fractions What fraction is shaded? 4 Addition 356 + 128 = 4 8 4",
+  "old": {
+   "concrete": [
+    "Make 356 and 128 with place value counters.",
+    "Put the ones together: 14. Exchange 10 ones for 1 ten.",
+    "Count: 4 hundreds, 8 tens, 4 ones."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw dots for each number.",
+    "Ring 10 ones and move them to the tens.",
+    "Read 484."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 356
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 356
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Make 356 and 128 with base 10 blocks.",
+    "Put the cubes together: 14. Exchange 10 cubes for 1 rod.",
+    "Count: 4 flats, 8 rods, 4 cubes: 484."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw quick pictures of 356 and 128.",
+    "Circle 10 ones and move them to the tens.",
+    "Read 484."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 356,
+     "b": 128,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 356,
+     "b": 128,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "fix": "steps, tool, wording: 3-digit numbers now use base 10 blocks with a matching tool; the circle step now says Circle.",
+  "all_slides": [
+   1,
+   2
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-perimeter-on-a-grid",
+    "grade": "G3",
+    "slide": 1,
+    "q": 4,
+    "concrete": [
+     "Make 356 and 128 with base 10 blocks.",
+     "Put the cubes together: 14. Exchange 10 cubes for 1 rod.",
+     "Count: 4 flats, 8 rods, 4 cubes: 484."
+    ],
+    "concrete_tool": [
+     {
+      "k": "base10",
+      "a": 356,
+      "b": 128,
+      "op": "+",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "visual": [
+     "Draw a place value chart.",
+     "Draw quick pictures of 356 and 128.",
+     "Circle 10 ones and move them to the tens.",
+     "Read 484."
+    ],
+    "visual_tool": [
+     {
+      "k": "base10",
+      "a": 356,
+      "b": 128,
+      "op": "+",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     }
+    ],
+    "teacher": "“Each place holds only 9, so 10 ones become 1 ten.”",
+    "intro": "In this box we add 356 + 128 with the column method.",
+    "point": "Line up the places. 6 + 8 = 14: exchange 10 ones for 1 ten."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-perimeter-on-a-grid_s1.png"
+ },
+ {
+  "id": 9668,
+  "slug": "g3-understand-the-whole",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Understand the whole 5 What fraction is shaded? 6 Which is a unit fraction? Circle. 1 sixth 4 sixths 7 Are the parts of the circle equal?",
+  "old": {
+   "concrete": [
+    "Fold a strip into 6 parts. Shade 1, then shade 4 on another.",
+    "A unit fraction is just 1 part: 1 sixth."
+   ],
+   "visual": [
+    "Draw 2 bars in sixths. Shade 1 and 4.",
+    "The one with 1 part is the unit fraction."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 6,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 6,
+     "shaded": 1
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Fold 2 strips into 6 equal parts.",
+    "Shade 1 part on one strip.",
+    "Shade 4 parts on the other strip.",
+    "The unit fraction is just 1 part."
+   ],
+   "visual": [
+    "Draw 2 bars in sixths.",
+    "Shade 1 part on the first bar.",
+    "Shade 4 parts on the second bar.",
+    "Circle the bar with 1 shaded part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 6,
+     "shade": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 6,
+     "shaded": 1
+    }
+   ]
+  },
+  "fix": "wording: One action per line.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-understand-the-whole",
+    "grade": "G3",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Fold 2 strips into 6 equal parts.",
+     "Shade 1 part on one strip.",
+     "Shade 4 parts on the other strip.",
+     "The unit fraction is just 1 part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "paperfold",
+      "shape": "strip",
+      "parts": 6,
+      "shade": 1
+     }
+    ],
+    "visual": [
+     "Draw 2 bars in sixths.",
+     "Shade 1 part on the first bar.",
+     "Shade 4 parts on the second bar.",
+     "Circle the bar with 1 shaded part."
+    ],
+    "visual_tool": [
+     {
+      "k": "fractionbar",
+      "den": 6,
+      "shaded": 1
+     }
+    ],
+    "teacher": "“A unit fraction has 1 on top.”",
+    "intro": "In this problem we find a unit fraction.",
+    "point": "A unit fraction has numerator 1: 1 part."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-understand-the-whole_s4.png"
+ },
+ {
+  "id": 8484,
+  "slug": "g3-number-line-to-1000",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Number line to 1,000 5 100 less than 700 = 6 0 0 6 1,000 ÷ 10 = 1 0 0 7 0 to 100 in 5 equal intervals. Each interval = 2 0 0 100",
+  "old": {
+   "concrete": [
+    "Take 10 hundreds counters: 1,000.",
+    "Share them into 10 groups: 1 counter each.",
+    "Each group is 100."
+   ],
+   "visual": [
+    "Draw a bar of 1,000 in 10 equal parts.",
+    "Write 100 in each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "1,000"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 1000,
+     "groups": 10,
+     "each": "?",
+     "answer": 100
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 1 thousand counter on a place value chart: 1,000.",
+    "Exchange it for 10 hundreds counters.",
+    "Share them into 10 groups: 1 counter each.",
+    "Each group is 100."
+   ],
+   "visual": [
+    "Draw a bar of 1,000 in 10 equal parts.",
+    "Write 100 in each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "1,000"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 1000,
+     "groups": 10,
+     "each": "?",
+     "answer": 100
+    }
+   ]
+  },
+  "fix": "tool: Pvchart shows 1 thousand counter, not 10 hundreds counters.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-number-line-to-1000",
+    "grade": "G3",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Put 1 thousand counter on a place value chart: 1,000.",
+     "Exchange it for 10 hundreds counters.",
+     "Share them into 10 groups: 1 counter each.",
+     "Each group is 100."
+    ],
+    "concrete_tool": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "1,000"
+     }
+    ],
+    "visual": [
+     "Draw a bar of 1,000 in 10 equal parts.",
+     "Write 100 in each part."
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 1000,
+      "groups": 10,
+      "each": "?",
+      "answer": 100
+     }
+    ],
+    "teacher": "“10 groups of 100 make 1,000.”",
+    "intro": "In this problem we divide 1,000 by 10.",
+    "point": "Divide to share equally: 1,000 ÷ 10."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-number-line-to-1000_s4.png"
+ },
+ {
+  "id": 7221,
+  "slug": "g3-describe-position-using-coordinates",
+  "slide": 20,
+  "section": "You Do",
+  "slide_text": "Extra Practice Describe position using coordinates 2 ★ Circle the right word. In (5, 2) the first number is the … ( 5 , 2 ) x-coordinate y-coordinate Answer: x-coordinate (5 across)",
+  "old": {
+   "concrete": [
+    "Walk a floor grid: 5 steps across, then 2 steps up.",
+    "The first number was the steps across."
+   ],
+   "visual": [
+    "Write (5, 2).",
+    "Color the 5 blue: x. Color the 2 red: y."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it 5 across.",
+    "Slide it 2 up.",
+    "Say which number told you to go across."
+   ],
+   "visual": [
+    "Point to the 5 in the blue box.",
+    "Point to the 2 in the red box.",
+    "On grid paper, draw an arrow 5 across, then an arrow 2 up."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "floor, math, picture: No floor walk on You Do; do not give x-coordinate; slide already shows (5, 2).",
+  "all_slides": [
+   20
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-describe-position-using-coordinates",
+    "grade": "G3",
+    "slide": 20,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 0 on a printed grid.",
+     "Slide it 5 across.",
+     "Slide it 2 up.",
+     "Say which number told you to go across."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the 5 in the blue box.",
+     "Point to the 2 in the red box.",
+     "On grid paper, draw an arrow 5 across, then an arrow 2 up."
+    ],
+    "visual_tool": null,
+    "teacher": "“x comes first, like in the alphabet: x, then y.”",
+    "intro": "Circle the right word.",
+    "point": "The first number is the x-coordinate: across."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-describe-position-using-coordinates_s20.png"
+ },
+ {
+  "id": 6993,
+  "slug": "g3-convert-between-analogue-and-digital-times",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Convert between analogue and digital times 5 What time does the clock show? 1 2 3 4 5 6 7 8 9 10 11 12 2 2 5 6 Lunch: a.m. or p.m.? 7 The minute hand points to 3: how many minutes past? 1 5",
+  "old": {
+   "concrete": [
+    "Show a picture of lunch at school.",
+    "a.m. is from midnight to noon. Lunch is after noon: p.m."
+   ],
+   "visual": [
+    "Draw a day line: midnight, noon, midnight.",
+    "Put lunch after noon."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:30"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 5,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 30,
+       "show": "?",
+       "answer": 30
+      }
+     ],
+     "label": "Minutes past the hour"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Set a real clock to 12:00 noon.",
+    "Move the hands on to lunch time.",
+    "Tell a partner: is lunch before or after noon."
+   ],
+   "visual": [
+    "Draw a day line: midnight, noon, midnight.",
+    "Mark lunch on the line.",
+    "Before noon is a.m. After noon is p.m."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ]
+    }
+   ]
+  },
+  "fix": "math, steps, tool: Check slide: removed the answer p.m.; hands-on clock step; day line tool.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-convert-between-analogue-and-digital-times",
+    "grade": "G3",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Set a real clock to 12:00 noon.",
+     "Move the hands on to lunch time.",
+     "Tell a partner: is lunch before or after noon."
+    ],
+    "concrete_tool": [
+     {
+      "k": "clock",
+      "time": "12:00"
+     }
+    ],
+    "visual": [
+     "Draw a day line: midnight, noon, midnight.",
+     "Mark lunch on the line.",
+     "Before noon is a.m. After noon is p.m."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": [
+       0,
+       12,
+       24
+      ]
+     }
+    ],
+    "teacher": "“Before noon is a.m. After noon is p.m.”",
+    "intro": "In this problem we choose a.m. or p.m.",
+    "point": "Lunch is after 12 noon, so p.m."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-convert-between-analogue-and-digital-times_s4.png"
+ },
+ {
+  "id": 7683,
+  "slug": "g3-estimate-on-a-number-line-to-10000",
+  "slide": 13,
+  "section": "We Do",
+  "slide_text": "We Do Estimate on a number line to 10,000 4 What is the end point of the number line? 0 4,000 4,000 + 4,000 = 8 0 0 0 Answer: 8,000 (4,000 is the midpoint)",
+  "old": {
+   "concrete": [
+    "Take a blank desk number line. Put a sticky note at the midpoint: 4,000.",
+    "Move a counter from 0 to 4,000. Move the same again: 8,000."
+   ],
+   "visual": [
+    "Draw the line. Mark 0 and 4,000 in the middle.",
+    "4,000 + 4,000 = 8,000."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Take a blank desk number line. Put a sticky note at the midpoint: 4,000.",
+    "Move a counter from 0 to 4,000. Move the same again: 8,000."
+   ],
+   "visual": [
+    "Point to 0 and the middle mark, 4,000.",
+    "Point to the end mark.",
+    "4,000 + 4,000 = 8,000."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "picture: The slide shows the line; point to it.",
+  "all_slides": [
+   13,
+   25
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-estimate-on-a-number-line-to-10000",
+    "grade": "G3",
+    "slide": 13,
+    "q": 1,
+    "concrete": [
+     "Take a blank desk number line. Put a sticky note at the midpoint: 4,000.",
+     "Move a counter from 0 to 4,000. Move the same again: 8,000."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to 0 and the middle mark, 4,000.",
+     "Point to the end mark.",
+     "4,000 + 4,000 = 8,000."
+    ],
+    "visual_tool": null,
+    "teacher": "“Double the midpoint to find the end.”",
+    "intro": "In this problem we find the end of the line.",
+    "point": "The end point is not always 10,000: the midpoint 4,000 means the end is 8,000."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-estimate-on-a-number-line-to-10000_s13.png"
+ },
+ {
+  "id": 9297,
+  "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+  "slide": 8,
+  "section": "I Do",
+  "slide_text": "I Do Subtract two 3-digit numbers - more than one exchange 2 Subtract 402 − 119. There are no tens. H T O 4 0 2 1 1 9 − Answer: 283",
+  "old": {
+   "concrete": [
+    "Make 402 with place value counters on a H | T | O chart.",
+    "Start with the ones. Not enough? Exchange 1 counter from the next column for 10.",
+    "Take away 119, one column at a time.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw the counters in a chart.",
+    "Cross out 1 counter and draw 10 in the next column for each exchange.",
+    "Write the new digit small above the crossed digit."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "402"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "402"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Make 402 with place value counters on a H | T | O chart.",
+    "Start with the ones. Not enough? Exchange 1 counter from the next column for 10.",
+    "Take away 119, one column at a time.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw the counters in a chart.",
+    "Cross out 1 counter and draw 10 in the next column for each exchange.",
+    "Write the new digit small above the crossed digit."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "402"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "402"
+    }
+   ]
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   8
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+    "grade": "G3",
+    "slide": 8,
+    "q": 1,
+    "concrete": [
+     "Make 402 with place value counters on a H | T | O chart.",
+     "Start with the ones. Not enough? Exchange 1 counter from the next column for 10.",
+     "Take away 119, one column at a time.",
+     "Count what is left."
+    ],
+    "concrete_tool": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "402"
+     }
+    ],
+    "visual": [
+     "Draw the counters in a chart.",
+     "Cross out 1 counter and draw 10 in the next column for each exchange.",
+     "Write the new digit small above the crossed digit."
+    ],
+    "visual_tool": [
+     {
+      "k": "pvchart",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "402"
+     }
+    ],
+    "teacher": "“No tens: 1 hundred becomes 10 tens, then 1 ten becomes 10 ones.”",
+    "intro": "In this problem we subtract 402 − 119. There are no tens.",
+    "point": "Across a 0: 1 hundred becomes 10 tens, then 1 ten becomes 10 ones."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-subtract-two-4-digit-numbers-more-than-one-exchange_s8.png"
+ },
+ {
+  "id": 8184,
+  "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+  "slide": 8,
+  "section": "I Do",
+  "slide_text": "I Do Measure and estimate mass and liquid volume (g, kg, ml, l) 2 Read the liquid volume. 200 400 600 800 1000 mL 6 0 0 mL Answer: 600 mL",
+  "old": {
+   "concrete": [
+    "Use a real scale or jug. Find 0.",
+    "Count the long lines in 100s with a finger.",
+    "Stop at the pointer or the top of the liquid: 600 mL."
+   ],
+   "visual": [
+    "Draw the scale as a number line from 0.",
+    "Mark every 100.",
+    "Mark 600 mL."
+   ],
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "value": 600,
+     "max": 1000,
+     "step": 100,
+     "minor": 2,
+     "unit": "mL"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 50,
+     "labels": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 600,
+       "show": "?",
+       "answer": 600
+      }
+     ],
+     "label": "mL"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Pour water into a 1 liter measuring jug up to the 600 line.",
+    "Count the lines in 100s from the bottom with a finger.",
+    "Stop at the top of the water: 600 mL."
+   ],
+   "visual": [
+    "Draw the scale as a number line from 0.",
+    "Mark every 100.",
+    "Mark 600 mL."
+   ],
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "value": 600,
+     "max": 1000,
+     "step": 100,
+     "minor": 2,
+     "unit": "mL"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 50,
+     "labels": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 600,
+       "show": "?",
+       "answer": 600
+      }
+     ],
+     "label": "mL"
+    }
+   ]
+  },
+  "fix": "steps: Concrete was a generic scale or jug line; now a real measuring jug.",
+  "all_slides": [
+   8
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "grade": "G3",
+    "slide": 8,
+    "q": 1,
+    "concrete": [
+     "Pour water into a 1 liter measuring jug up to the 600 line.",
+     "Count the lines in 100s from the bottom with a finger.",
+     "Stop at the top of the water: 600 mL."
+    ],
+    "concrete_tool": [
+     {
+      "k": "jug",
+      "value": 600,
+      "max": 1000,
+      "step": 100,
+      "minor": 2,
+      "unit": "mL"
+     }
+    ],
+    "visual": [
+     "Draw the scale as a number line from 0.",
+     "Mark every 100.",
+     "Mark 600 mL."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 50,
+      "labels": [
+       0,
+       100,
+       200,
+       300,
+       400,
+       500,
+       600,
+       700,
+       800,
+       900,
+       1000
+      ],
+      "marks": [
+       {
+        "at": 600,
+        "show": "?",
+        "answer": 600
+       }
+      ],
+      "label": "mL"
+     }
+    ],
+    "teacher": "“A scale is a number line. Find what each line is worth, then count to 600.”",
+    "intro": "In this problem we read the liquid volume in a jug.",
+    "point": "The labels go up in 200s with lines between: each line is 100 mL."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l_s8.png"
+ },
+ {
+  "id": 6922,
+  "slug": "g3-compare-numbers-to-10000",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Compare numbers to 10,000 5 How many hundreds are in 509? 5 6 Circle the greater number. 352 523 7 Circle the sign: 145 ○ 129",
+  "old": {
+   "concrete": [
+    "Build 352 and 523 with counters, one row each.",
+    "Compare the hundreds first: 3 and 5.",
+    "5 hundreds is more: 523."
+   ],
+   "visual": [
+    "Write 352 above 523 in an H T O chart.",
+    "Ring the hundreds: 3 and 5."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Build 352 and 523 with counters, one row each.",
+    "Compare the hundreds first: 3 and 5.",
+    "5 hundreds is more: 523."
+   ],
+   "visual": [
+    "Write 352 above 523 in an H T O chart.",
+    "Circle the hundreds: 3 and 5."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "wording: US word Circle used.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-compare-numbers-to-10000",
+    "grade": "G3",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Build 352 and 523 with counters, one row each.",
+     "Compare the hundreds first: 3 and 5.",
+     "5 hundreds is more: 523."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Write 352 above 523 in an H T O chart.",
+     "Circle the hundreds: 3 and 5."
+    ],
+    "visual_tool": null,
+    "teacher": "“Start with the hundreds. 5 hundreds is more than 3 hundreds.”",
+    "intro": "In this problem we circle the greater number.",
+    "point": "Compare the hundreds first: 5 hundreds is more than 3 hundreds."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-compare-numbers-to-10000_s4.png"
+ },
+ {
+  "id": 9688,
+  "slug": "g3-use-factor-pairs",
+  "slide": 1,
+  "section": "Warm-up",
+  "slide_text": "Warm-up Use factor pairs 1 Multiplication facts 4 × 9 = 3 6 2 Factor pairs Write a factor pair of 12. 3 Multiply 3 numbers 2 × 3 × 4 = 2 4 4 Add 2-digit numbers 46 + 38 = 8 4",
+  "old": {
+   "concrete": [
+    "Make 2 rows of 3 counters: 6.",
+    "Make 4 of those: 24."
+   ],
+   "visual": [
+    "Draw 4 arrays of 2 by 3.",
+    "Count in 6s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 4,
+     "showTotal": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 4,
+     "showTotal": true
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Make 2 rows of 3 counters: 6.",
+    "Make 4 of those: 24."
+   ],
+   "visual": [
+    "Draw 4 arrays of 2 by 3.",
+    "Count in 6s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 6,
+     "total": 24
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 6,
+     "total": 24
+    }
+   ]
+  },
+  "fix": "tool: Tools now show 4 groups of 6 as the steps say.",
+  "all_slides": [
+   1,
+   2
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-use-factor-pairs",
+    "grade": "G3",
+    "slide": 1,
+    "q": 3,
+    "concrete": [
+     "Make 2 rows of 3 counters: 6.",
+     "Make 4 of those: 24."
+    ],
+    "concrete_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 6,
+      "total": 24
+     }
+    ],
+    "visual": [
+     "Draw 4 arrays of 2 by 3.",
+     "Count in 6s."
+    ],
+    "visual_tool": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": 6,
+      "total": 24
+     }
+    ],
+    "teacher": "“2 × 3 = 6. 6 × 4 = 24.”",
+    "intro": "In this box we multiply 3 numbers.",
+    "point": "We multiply 2 numbers at a time, in any order."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-use-factor-pairs_s1.png"
+ },
+ {
+  "id": 8512,
+  "slug": "g3-number-line-to-10000",
+  "slide": 7,
+  "section": "I Do",
+  "slide_text": "I Do Number line to 10,000 1 Complete the number line. 0 10,000 1 0 0 0 0 ÷ 1 0 = 1 0 0 0 each Answer: 10,000 · 10 intervals · 10,000 ÷ 10 = 1,000 each: 1,000, 2,000 … 9,000",
+  "old": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 10,000 in 10 steps. A student walks it.",
+    "Count the gaps on your desk number line, 0 to 10,000: 10.",
+    "10,000 ÷ 10 = 1,000. Jump a counter along. Say each number.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Draw jump arcs over the 10 gaps.",
+    "Write 1,000 on each jump.",
+    "Count on from the start."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 10,000. A student walks to 1,000.",
+    "Count the 10 gaps on your desk number line, 0 to 10,000.",
+    "Jump a counter 1 gap at a time: 1,000, 2,000 ... 10,000.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Draw jump arcs over the 10 gaps.",
+    "Write 1,000 on each jump.",
+    "Count on from the start."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "floor, steps: Floor line did not use the set wording and concrete had 5 parts in 4 lines.",
+  "all_slides": [
+   7,
+   17,
+   19
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-number-line-to-10000",
+    "grade": "G3",
+    "slide": 7,
+    "q": 1,
+    "concrete": [
+     "Once, whole class: tape a floor line from 0 to 10,000. A student walks to 1,000.",
+     "Count the 10 gaps on your desk number line, 0 to 10,000.",
+     "Jump a counter 1 gap at a time: 1,000, 2,000 ... 10,000.",
+     "Move to the picture when you are ready."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw jump arcs over the 10 gaps.",
+     "Write 1,000 on each jump.",
+     "Count on from the start."
+    ],
+    "visual_tool": null,
+    "teacher": "“The difference is 10,000. 10 intervals. Each is 1,000.”",
+    "intro": "In this problem we find each interval from 0 to 10,000.",
+    "point": "0 to 10,000 in 10 intervals: 10,000 ÷ 10 = 1,000 each."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-number-line-to-10000_s7.png"
+ },
+ {
+  "id": 9334,
+  "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+  "slide": 22,
+  "section": "You Do",
+  "slide_text": "Extra Practice Subtract two 4-digit numbers - no exchange 3 ★★ Circle all the subtractions that are equal to 2,000. 5,400 − 3,400 6,500 − 4,000 8,275 − 6,275 9,000 − 7,500 Answer: 5,400 − 3,400 and 8,275 − 6,275",
+  "old": {
+   "concrete": [
+    "Make 5,400 with place value counters. Take away 3,400: 2,000 left.",
+    "Do the same for each card."
+   ],
+   "visual": [
+    "Subtract the thousands, then the hundreds, for each card.",
+    "Ring every answer of 2,000."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Make 5,400 with place value counters.",
+    "Take away 3,400. Count what is left.",
+    "Do the same for each card."
+   ],
+   "visual": [
+    "Draw the first number of each card as counters in a Th H T O chart.",
+    "Cross out the second number.",
+    "Circle every card with 2,000 left."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "math, wording, steps: Gave away an answer; wrong word for circle; visual was not a picture step.",
+  "all_slides": [
+   22
+  ],
+  "live_cards": [
+   {
+    "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+    "grade": "G3",
+    "slide": 22,
+    "q": 1,
+    "concrete": [
+     "Make 5,400 with place value counters.",
+     "Take away 3,400. Count what is left.",
+     "Do the same for each card."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Draw the first number of each card as counters in a Th H T O chart.",
+     "Cross out the second number.",
+     "Circle every card with 2,000 left."
+    ],
+    "visual_tool": null,
+    "teacher": "“Check every card. More than 1 can be right.”",
+    "intro": "In this problem we circle all the subtractions equal to 2,000.",
+    "point": "Work out each one: 2,000, 2,500, 2,000, 1,500. Circle 2 of them."
+   }
+  ],
+  "png": "/tmp/s3/review/png/g3-subtract-two-4-digit-numbers-no-exchange_s22.png"
+ }
+]

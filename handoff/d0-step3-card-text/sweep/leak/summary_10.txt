@@ -1,0 +1,5 @@
+Chunk 10
+Items checked: 204
+Items changed: 105
+Kinds: math 89, tool 35, steps 19, wording 17, picture 1
+Check: edits_10.json is valid JSON, every lid is from chunk_10, no em or en dashes, no "Ring", every tool key is in TOOL_KEYS.md (the script flagged base10 "cols" and numberline "marks" because "|" inside the key text broke its split; grep shows both keys are listed).

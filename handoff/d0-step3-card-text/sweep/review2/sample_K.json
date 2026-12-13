@@ -1,0 +1,1771 @@
+[
+ {
+  "id": 10132,
+  "slug": "k-build-and-draw-shapes",
+  "slide": 21,
+  "section": "You Do",
+  "slide_text": "Extra Practice Build and draw shapes 1 ★★★ Circle True or False. Tiny says: “I can build a square with 3 sticks.” True False 4 sticks Answer: False. A square needs 4 sticks.",
+  "old": {
+   "concrete": [
+    "Give 3 straws. Try to build a square.",
+    "There is a gap: 1 more straw is needed."
+   ],
+   "visual": [
+    "Point to the 3 sticks on the slide. Count: 3.",
+    "A square needs 4 sticks.",
+    "3 sticks are not enough. Circle False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square",
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Give 3 straws.",
+    "Try to build a square.",
+    "Look for a gap."
+   ],
+   "visual": [
+    "Point to the 3 sticks on the slide.",
+    "Count the sticks.",
+    "Say how many sides a square has.",
+    "Circle True or False."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square",
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "fix": "math, tool: Gave away the Extra Practice answer; concrete tool was a geoboard for straws.",
+  "all_slides": [
+   21
+  ],
+  "live_cards": [
+   {
+    "slug": "k-build-and-draw-shapes",
+    "grade": "K",
+    "slide": 21,
+    "q": 1,
+    "concrete": [
+     "Give 3 straws.",
+     "Try to build a square.",
+     "Look for a gap."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the 3 sticks on the slide.",
+     "Count the sticks.",
+     "Say how many sides a square has.",
+     "Circle True or False."
+    ],
+    "visual_tool": [
+     {
+      "k": "shapes2d",
+      "shape": "square",
+      "show": [
+       "sides",
+       "vertices"
+      ]
+     }
+    ],
+    "teacher": "“A square has 4 sides, so it needs 4 sticks. Tiny is wrong.”",
+    "intro": "In this problem Tiny says a square needs 3 sticks. Is Tiny right?",
+    "point": "★★★ Sides of a square."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-build-and-draw-shapes_s21.png"
+ },
+ {
+  "id": 10983,
+  "slug": "k-find-a-quarter-of-a-quantity",
+  "slide": 12,
+  "section": "We Do",
+  "slide_text": "We Do Find a fourth of a quantity 4 Complete the sentence. ? 20 A fourth of 20 is 5 . Answer: 5",
+  "old": {
+   "concrete": [
+    "Put 20 cubes on a strip folded into 4.",
+    "Share them: 5 in each part."
+   ],
+   "visual": [
+    "Point to the bar of 20 on the slide: 4 equal parts.",
+    "Write 5 in each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": "?",
+     "answer": 20
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 20,
+     "groups": 4,
+     "each": 5
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 20 cubes on a strip folded into 4.",
+    "Share them: 5 in each part."
+   ],
+   "visual": [
+    "Point to the bar of 20 on the slide: 4 equal parts.",
+    "Write 5 in each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 20,
+     "groups": 4,
+     "mode": "share",
+     "answer": 5
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 20,
+     "groups": 4,
+     "each": 5
+    }
+   ]
+  },
+  "fix": "tool: Concrete tool asked for the total 20; the step shares 20 into 4.",
+  "all_slides": [
+   12,
+   20
+  ],
+  "live_cards": [
+   {
+    "slug": "k-find-a-quarter-of-a-quantity",
+    "grade": "K",
+    "slide": 12,
+    "q": 1,
+    "concrete": [
+     "Put 20 cubes on a strip folded into 4.",
+     "Share them: 5 in each part."
+    ],
+    "concrete_tool": [
+     {
+      "k": "sharemat",
+      "total": 20,
+      "groups": 4,
+      "mode": "share",
+      "answer": 5
+     }
+    ],
+    "visual": [
+     "Point to the bar of 20 on the slide: 4 equal parts.",
+     "Write 5 in each part."
+    ],
+    "visual_tool": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 20,
+      "groups": 4,
+      "each": 5
+     }
+    ],
+    "teacher": "“The 4 parts are equal. 1 part of 20 is 5.”",
+    "intro": "In this problem the bar is 20 in 4 equal parts.",
+    "point": "Each part is the same: 5."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-find-a-quarter-of-a-quantity_s12.png"
+ },
+ {
+  "id": 10866,
+  "slug": "k-fact-families-the-eight-facts",
+  "slide": 8,
+  "section": "I Do",
+  "slide_text": "I Do Fact families - the eight facts 2 The whole is 9. The parts are 5 and 4. Write all 8 facts. 5 + 4 = 9 − 5 = 4 + = 9 9 − = 5 9 = 5 + = 9 − 5 9 = + 5 5 = 9 − Answer: 5 + 4 = 9, 4 + 5 = 9, 9 = 5 + 4, 9 = 4 + 5, 9 − 5 = 4, 9 − 4 = 5, 4 = 9 − 5, 5 = 9 − 4",
+  "old": {
+   "concrete": [
+    "Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.",
+    "Say each fact as you move them.",
+    "Lay 8 fact cards in 2 columns. Count: 8."
+   ],
+   "visual": [
+    "Draw the model: 9 on top, 5 and 4 below.",
+    "Write 4 add facts on the left, 4 subtract facts on the right.",
+    "Check off each fact: 1 to 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.",
+    "Say each fact as you move them.",
+    "Lay 8 fact cards in 2 columns. Count: 8."
+   ],
+   "visual": [
+    "Draw the model: 9 on top, 5 and 4 below.",
+    "Write 4 add facts on the left, 4 subtract facts on the right.",
+    "Check off each fact: 1 to 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   8
+  ],
+  "live_cards": [
+   {
+    "slug": "k-fact-families-the-eight-facts",
+    "grade": "K",
+    "slide": 8,
+    "q": 1,
+    "concrete": [
+     "Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.",
+     "Say each fact as you move them.",
+     "Lay 8 fact cards in 2 columns. Count: 8."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 9,
+      "parts": [
+       5,
+       4
+      ],
+      "start": "whole"
+     }
+    ],
+    "visual": [
+     "Draw the model: 9 on top, 5 and 4 below.",
+     "Write 4 add facts on the left, 4 subtract facts on the right.",
+     "Check off each fact: 1 to 8."
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": 9,
+      "parts": [
+       5,
+       4
+      ]
+     }
+    ],
+    "teacher": "“Same 3 numbers, 8 facts. 4 add and 4 subtract.”",
+    "intro": "In this problem we write all 8 facts for 9, 5 and 4.",
+    "point": "All 8 facts from 5, 4 and 9."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-fact-families-the-eight-facts_s8.png"
+ },
+ {
+  "id": 9985,
+  "slug": "k-add-ones-using-number-bonds",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? Add ones using number bonds 5 4 + 5 = 9 6 5 + 4 = 9 7 1 full ten frame and 5 more. How many? 1 5",
+  "old": {
+   "concrete": [
+    "Put 9 counters on a part-whole mat.",
+    "Move 5 to one part.",
+    "Count the other part: 4."
+   ],
+   "visual": [
+    "Draw a part-whole model: 9 at the top, 5 in a part.",
+    "Count on from 5 to 9: 6, 7, 8, 9. The other part is 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      "?"
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 9 counters on a part-whole mat.",
+    "Move 5 to one part.",
+    "Count the other part: 4."
+   ],
+   "visual": [
+    "Draw a part-whole model: 9 at the top, 5 in a part.",
+    "Count on from 5 to 9: 6, 7, 8, 9.",
+    "Write 4 in the other part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      "?"
+     ]
+    }
+   ]
+  },
+  "fix": "wording: One action per line.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "k-add-ones-using-number-bonds",
+    "grade": "K",
+    "slide": 4,
+    "q": 2,
+    "concrete": [
+     "Put 9 counters on a part-whole mat.",
+     "Move 5 to one part.",
+     "Count the other part: 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "partmat",
+      "whole": 9,
+      "parts": [
+       5,
+       4
+      ],
+      "start": "whole"
+     }
+    ],
+    "visual": [
+     "Draw a part-whole model: 9 at the top, 5 in a part.",
+     "Count on from 5 to 9: 6, 7, 8, 9.",
+     "Write 4 in the other part."
+    ],
+    "visual_tool": [
+     {
+      "k": "partwhole",
+      "whole": 9,
+      "parts": [
+       5,
+       "?"
+      ]
+     }
+    ],
+    "teacher": "“The whole is 9. 5 is one part. The other part is 4.”",
+    "intro": "In this problem we find a missing part.",
+    "point": "5 and 4 make 9, so the missing part is 4."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-add-ones-using-number-bonds_s4.png"
+ },
+ {
+  "id": 10165,
+  "slug": "k-compare-capacity",
+  "slide": 7,
+  "section": "I Do",
+  "slide_text": "I Do Compare capacity 1 Which has the greater capacity? Circle A or B. A B Answer: A",
+  "old": {
+   "concrete": [
+    "Fill it with one small cup of rice or water. Count each cup.",
+    "Jug A: 5 cups. Glass B: 3 cups.",
+    "Line up 5 counters and 3 counters. A has more."
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Look at 5 cups for A and 3 for B.",
+    "Match cup to cup: A has 2 left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.9,
+      0.5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 3,
+     "kind_a": "cup",
+     "kind_b": "cup",
+     "spread": "even"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 5 counters in a row. They are the cups for A.",
+    "Put 3 counters under them. They are the cups for B.",
+    "Match them 1 to 1. A has 2 left over."
+   ],
+   "visual": [
+    "Point to A and B on the slide.",
+    "Look at 5 cups for A and 3 for B.",
+    "Match cup to cup: A has 2 left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 3,
+     "kind_a": "counter",
+     "kind_b": "counter",
+     "spread": "even"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "matchline",
+     "a": 5,
+     "b": 3,
+     "kind_a": "cup",
+     "kind_b": "cup",
+     "spread": "even"
+    }
+   ]
+  },
+  "fix": "steps, tool, wording: Concrete used vague real filling with exact counts; now counters stand for the cups.",
+  "all_slides": [
+   7
+  ],
+  "live_cards": [
+   {
+    "slug": "k-compare-capacity",
+    "grade": "K",
+    "slide": 7,
+    "q": 1,
+    "concrete": [
+     "Put 5 counters in a row. They are the cups for A.",
+     "Put 3 counters under them. They are the cups for B.",
+     "Match them 1 to 1. A has 2 left over."
+    ],
+    "concrete_tool": [
+     {
+      "k": "matchline",
+      "a": 5,
+      "b": 3,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "spread": "even"
+     }
+    ],
+    "visual": [
+     "Point to A and B on the slide.",
+     "Look at 5 cups for A and 3 for B.",
+     "Match cup to cup: A has 2 left over."
+    ],
+    "visual_tool": [
+     {
+      "k": "matchline",
+      "a": 5,
+      "b": 3,
+      "kind_a": "cup",
+      "kind_b": "cup",
+      "spread": "even"
+     }
+    ],
+    "teacher": "“More cups to fill it means it holds more.”",
+    "intro": "In this problem we compare by counting cups.",
+    "point": "5 cups fill A, 3 fill B. More cups means A holds more."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-compare-capacity_s7.png"
+ },
+ {
+  "id": 11193,
+  "slug": "k-make-doubles",
+  "slide": 1,
+  "section": "Warm-up",
+  "slide_text": "Warm-up Make doubles 1 Counting Count the cubes. 7 2 Shape Circle the triangle. 3 Compare Circle the greater number: 14, 19. 4 Count to 100 What comes after 49? 47, 48, 49, 5 0 47 48 49",
+  "old": {
+   "concrete": [
+    "Build a tower of 7 cubes.",
+    "Take off 1 cube at a time and count."
+   ],
+   "visual": [
+    "Put a dot on each cube.",
+    "Count the dots: 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Build a tower of 7 cubes.",
+    "Take off 1 cube at a time and count."
+   ],
+   "visual": [
+    "Point to the 7 cubes on the slide.",
+    "Touch each cube as you count: 1 to 7."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 7
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 7,
+     "kind": "cube",
+     "layout": "line"
+    }
+   ]
+  },
+  "fix": "k_picture: K visual did not point to the slide cubes.",
+  "all_slides": [
+   1,
+   2
+  ],
+  "live_cards": [
+   {
+    "slug": "k-make-doubles",
+    "grade": "K",
+    "slide": 1,
+    "q": 1,
+    "concrete": [
+     "Build a tower of 7 cubes.",
+     "Take off 1 cube at a time and count."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "n": 7
+     }
+    ],
+    "visual": [
+     "Point to the 7 cubes on the slide.",
+     "Touch each cube as you count: 1 to 7."
+    ],
+    "visual_tool": [
+     {
+      "k": "countmat",
+      "n": 7,
+      "kind": "cube",
+      "layout": "line"
+     }
+    ],
+    "teacher": "“The last number tells how many: 7.”",
+    "intro": "In this box we count 7 cubes.",
+    "point": "The last number we say tells how many: 7."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-make-doubles_s1.png"
+ },
+ {
+  "id": 10506,
+  "slug": "k-count-in-2s",
+  "slide": 8,
+  "section": "I Do",
+  "slide_text": "I Do Count in 2s 2 How many gloves? 0 1 2 3 4 5 6 7 8 9 10 +2 +2 +2 +2 +2 There are 1 0 gloves in all. Answer: 10 gloves",
+  "old": {
+   "concrete": [
+    "Make 5 pairs: 5 towers of 2 cubes, one tower for each pair of gloves.",
+    "Touch one tower at a time.",
+    "Say one number for each pair: 2, 4, 6, 8, 10.",
+    "Check: count every cube in 1s. Same answer: 10."
+   ],
+   "visual": [
+    "Ring each pair with a loop: 5 loops.",
+    "Write the 2s under the loops: 2, 4, 6, 8, 10.",
+    "Show the jumps of 2 on a number line to 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "step": 2,
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Make 5 pairs: 5 towers of 2 cubes, one tower for each pair of gloves.",
+    "Touch one tower at a time.",
+    "Say one number for each pair: 2, 4, 6, 8, 10.",
+    "Check: count every cube in 1s. Same answer: 10."
+   ],
+   "visual": [
+    "Point to each blue box: 1 pair of gloves.",
+    "Say 2, 4, 6, 8, 10 as you point.",
+    "Point to each jump of 2 on the number line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "step": 2,
+     "jumps": [
+      [
+       0,
+       2,
+       "+2"
+      ],
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "fix": "picture, wording, tool: Pairs are already boxed and jumps already drawn on the slide; old loop word changed to Circle; cube towers of 2.",
+  "all_slides": [
+   8
+  ],
+  "live_cards": [
+   {
+    "slug": "k-count-in-2s",
+    "grade": "K",
+    "slide": 8,
+    "q": 1,
+    "concrete": [
+     "Make 5 pairs: 5 towers of 2 cubes, one tower for each pair of gloves.",
+     "Touch one tower at a time.",
+     "Say one number for each pair: 2, 4, 6, 8, 10.",
+     "Check: count every cube in 1s. Same answer: 10."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    ],
+    "visual": [
+     "Point to each blue box: 1 pair of gloves.",
+     "Say 2, 4, 6, 8, 10 as you point.",
+     "Point to each jump of 2 on the number line."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "labels": "all",
+      "step": 2,
+      "jumps": [
+       [
+        0,
+        2,
+        "+2"
+       ],
+       [
+        2,
+        4,
+        "+2"
+       ],
+       [
+        4,
+        6,
+        "+2"
+       ],
+       [
+        6,
+        8,
+        "+2"
+       ],
+       [
+        8,
+        10,
+        "+2"
+       ]
+      ]
+     }
+    ],
+    "teacher": "“Each pair is 2 gloves, so each pair is 2 more. 5 pairs make 10 gloves.”",
+    "intro": "In this problem we count gloves in 2s.",
+    "point": "One pair is one jump of 2."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-count-in-2s_s8.png"
+ },
+ {
+  "id": 12258,
+  "slug": "k-the-number-line-to-20",
+  "slide": 4,
+  "section": "Check",
+  "slide_text": "Check: what do I already know? The number line to 20 5 14, 15, 1 6 6 1 less than 13 is 1 2 7 Write seventeen. 1 7",
+  "old": {
+   "concrete": [
+    "Walk a floor number track: 14, 15.",
+    "One more step: 16."
+   ],
+   "visual": [
+    "Point to 14, 15 on a track. The next box is 16."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20,
+     "marker": 15
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      14,
+      15,
+      {
+       "at": 16,
+       "show": "?",
+       "answer": 16
+      }
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put a counter on 14 on a desk number track.",
+    "Move it 1 box: 15.",
+    "Move it 1 more box: 16."
+   ],
+   "visual": [
+    "Find 14 and 15 on a number line.",
+    "Jump 1 more mark: 16."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 10,
+     "to": 20,
+     "marker": 14
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      14,
+      15,
+      {
+       "at": 16,
+       "show": "?",
+       "answer": 16
+      }
+     ]
+    }
+   ]
+  },
+  "fix": "floor, tool: No floor walk on a Check slide; track marker starts at 14; visual names the number line its tool shows.",
+  "all_slides": [
+   4,
+   5
+  ],
+  "live_cards": [
+   {
+    "slug": "k-the-number-line-to-20",
+    "grade": "K",
+    "slide": 4,
+    "q": 1,
+    "concrete": [
+     "Put a counter on 14 on a desk number track.",
+     "Move it 1 box: 15.",
+     "Move it 1 more box: 16."
+    ],
+    "concrete_tool": [
+     {
+      "k": "numbertrack",
+      "from": 10,
+      "to": 20,
+      "marker": 14
+     }
+    ],
+    "visual": [
+     "Find 14 and 15 on a number line.",
+     "Jump 1 more mark: 16."
+    ],
+    "visual_tool": [
+     {
+      "k": "numberline",
+      "from": 10,
+      "to": 20,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       14,
+       15,
+       {
+        "at": 16,
+        "show": "?",
+        "answer": 16
+       }
+      ]
+     }
+    ],
+    "teacher": "“After 15 comes 16.”",
+    "intro": "In this problem we count on from 14.",
+    "point": "Count on in 1s: 14, 15, then 16."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-the-number-line-to-20_s4.png"
+ },
+ {
+  "id": 10108,
+  "slug": "k-before-and-after",
+  "slide": 18,
+  "section": "You Do",
+  "slide_text": "Extra Practice Before and after 2 ★ When do we eat breakfast? Circle the word. breakfast morning afternoon evening Answer: morning",
+  "old": {
+   "concrete": [
+    "Hold up a sun card (morning), a half sun (afternoon) and a moon card (evening).",
+    "Act out: eat breakfast.",
+    "Hold it next to the right card: morning."
+   ],
+   "visual": [
+    "Point to the sun in the picture.",
+    "The sky is light. That is morning.",
+    "Circle morning."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "new": {
+   "concrete": [
+    "Hold up a sun card for morning, a half sun for afternoon and a moon card for evening.",
+    "Act out eating breakfast.",
+    "Hold it next to the card that matches."
+   ],
+   "visual": [
+    "Point to the sun in the picture.",
+    "Look at the color of the sky.",
+    "Circle the time of day that matches."
+   ],
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "fix": "math, wording: Gave away the Extra Practice answer and used asides in brackets.",
+  "all_slides": [
+   18
+  ],
+  "live_cards": [
+   {
+    "slug": "k-before-and-after",
+    "grade": "K",
+    "slide": 18,
+    "q": 1,
+    "concrete": [
+     "Hold up a sun card for morning, a half sun for afternoon and a moon card for evening.",
+     "Act out eating breakfast.",
+     "Hold it next to the card that matches."
+    ],
+    "concrete_tool": null,
+    "visual": [
+     "Point to the sun in the picture.",
+     "Look at the color of the sky.",
+     "Circle the time of day that matches."
+    ],
+    "visual_tool": null,
+    "teacher": "“We eat breakfast in the morning. The sky shows the time of day.”",
+    "intro": "In this problem we choose the time of day.",
+    "point": "★ We eat breakfast in the morning."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-before-and-after_s18.png"
+ },
+ {
+  "id": 11082,
+  "slug": "k-heavier-and-lighter",
+  "slide": 1,
+  "section": "Warm-up",
+  "slide_text": "Warm-up Heavier and lighter 1 Add within 5 2 + 2 = 4 2 Count to 50 47, 48, 49, 5 0 47 48 49 3 Subtract 6 balls. Cross out 1. 6 − 1 = 5 4 Difference 7 cubes and 4 cubes. The difference is 3 . 7 4",
+  "old": {
+   "concrete": [
+    "Put 2 cubes and 2 cubes together.",
+    "Count all: 4."
+   ],
+   "visual": [
+    "Point to the 2 dots and 2 dots on the slide.",
+    "Count all: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 2,
+     "layout": "line",
+     "parts": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 2 cubes and 2 cubes together.",
+    "Count all: 4."
+   ],
+   "visual": [
+    "Point to the 2 dots and 2 dots on the slide.",
+    "Count all: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "domino",
+     "parts": [
+      2,
+      2
+     ]
+    }
+   ]
+  },
+  "fix": "tool: Tools showed one tower of 2 and a dot card of 2, not 2 and 2.",
+  "all_slides": [
+   1,
+   2
+  ],
+  "live_cards": [
+   {
+    "slug": "k-heavier-and-lighter",
+    "grade": "K",
+    "slide": 1,
+    "q": 1,
+    "concrete": [
+     "Put 2 cubes and 2 cubes together.",
+     "Count all: 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       2,
+       2
+      ]
+     }
+    ],
+    "visual": [
+     "Point to the 2 dots and 2 dots on the slide.",
+     "Count all: 4."
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 4,
+      "layout": "domino",
+      "parts": [
+       2,
+       2
+      ]
+     }
+    ],
+    "teacher": "“2 and 2 make 4.”",
+    "intro": "In this box we add 2 and 2.",
+    "point": "Adding puts the two parts together: 2 and 2 make 4."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-heavier-and-lighter_s1.png"
+ },
+ {
+  "id": 12420,
+  "slug": "k-understand-20",
+  "slide": 7,
+  "section": "I Do",
+  "slide_text": "I Do Understand 20 1 19 and 1 more. Write the number. 2 0 Answer: 20",
+  "old": {
+   "concrete": [
+    "Put 19 counters on 2 ten frames.",
+    "Find the 1 empty space.",
+    "Add 1 counter: both frames full, 20."
+   ],
+   "visual": [
+    "Point to the 10 red and 9 yellow counters on the slide: 19.",
+    "Point to the 1 green counter: 1 more.",
+    "Both frames are full. Write 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 9,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 9,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 19 counters on 2 ten frames.",
+    "Find the 1 empty space.",
+    "Add 1 counter: both frames full, 20."
+   ],
+   "visual": [
+    "Point to the 10 red and 9 yellow counters on the slide: 19.",
+    "Point to the 1 green counter: 1 more.",
+    "Both frames are full. Write 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 9,
+     "frames": 2
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 9,
+     "frames": 2
+    },
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 10,
+     "frames": 2
+    }
+   ]
+  },
+  "fix": "unchanged in the sweep",
+  "all_slides": [
+   7
+  ],
+  "live_cards": [
+   {
+    "slug": "k-understand-20",
+    "grade": "K",
+    "slide": 7,
+    "q": 1,
+    "concrete": [
+     "Put 19 counters on 2 ten frames.",
+     "Find the 1 empty space.",
+     "Add 1 counter: both frames full, 20."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 9,
+      "frames": 2
+     }
+    ],
+    "visual": [
+     "Point to the 10 red and 9 yellow counters on the slide: 19.",
+     "Point to the 1 green counter: 1 more.",
+     "Both frames are full. Write 20."
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 9,
+      "frames": 2
+     },
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 10,
+      "frames": 2
+     }
+    ],
+    "teacher": "“19 and 1 more fills the frame: 20.”",
+    "intro": "In this problem 19 and 1 more makes 20.",
+    "point": "19 has 1 empty space. 1 more fills it: both frames are full, 20."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-understand-20_s7.png"
+ },
+ {
+  "id": 11805,
+  "slug": "k-recognise-numbers-as-words",
+  "slide": 8,
+  "section": "I Do",
+  "slide_text": "I Do Recognize numbers as words 2 Count the counters. Circle the word. four five six Answer: four",
+  "old": {
+   "concrete": [
+    "Put 4 counters on a ten frame.",
+    "Lay word cards four and five. Read them: f-o-u-r, f-i-v-e."
+   ],
+   "visual": [
+    "Point to each counter on the slide: 4.",
+    "Ring the word four."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Put 4 counters on a ten frame.",
+    "Lay word cards four and five.",
+    "Read them: f-o-u-r, f-i-v-e."
+   ],
+   "visual": [
+    "Point to each red counter on the slide: 4.",
+    "Circle the word four."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 4,
+     "frames": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 4
+    }
+   ]
+  },
+  "fix": "wording: Circle wording fixed; one action per line.",
+  "all_slides": [
+   8
+  ],
+  "live_cards": [
+   {
+    "slug": "k-recognise-numbers-as-words",
+    "grade": "K",
+    "slide": 8,
+    "q": 1,
+    "concrete": [
+     "Put 4 counters on a ten frame.",
+     "Lay word cards four and five.",
+     "Read them: f-o-u-r, f-i-v-e."
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 4,
+      "frames": 1
+     }
+    ],
+    "visual": [
+     "Point to each red counter on the slide: 4.",
+     "Circle the word four."
+    ],
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 4
+     }
+    ],
+    "teacher": "“4 dots is four. Look past the f.”",
+    "intro": "In this problem we count, then circle the word.",
+    "point": "4 dots is four. four and five both start with f: look at the next letter."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-recognise-numbers-as-words_s8.png"
+ },
+ {
+  "id": 10338,
+  "slug": "k-compare-volume",
+  "slide": 9,
+  "section": "I Do",
+  "slide_text": "I Do Compare volume 3 Circle the glass that is half full. A B C Answer: B",
+  "old": {
+   "concrete": [
+    "Fold a paper cup shape in half: the fold is halfway.",
+    "Fill a clear cup to the fold line.",
+    "Find the cup that looks the same: B."
+   ],
+   "visual": [
+    "Point to the middle of each glass on the slide.",
+    "The water that stops at the middle is half full: B."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      0.15,
+      0.5,
+      1
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.15,
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Cut a paper strip as tall as a clear cup.",
+    "Fold the strip in half. Hold it by the cup.",
+    "Fill the cup up to the fold.",
+    "Find the glass on the slide that looks the same: B."
+   ],
+   "visual": [
+    "Point to the middle of each glass on the slide.",
+    "The water that stops at the middle is half full: B."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pour",
+     "containers": [
+      "cup",
+      "jug",
+      "bucket"
+     ],
+     "levels": [
+      0.15,
+      0.5,
+      1
+     ],
+     "mode": "pour"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      0.15,
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  "fix": "steps: Folding a paper cup shape did not mark the cup; now a folded strip held by the cup.",
+  "all_slides": [
+   9
+  ],
+  "live_cards": [
+   {
+    "slug": "k-compare-volume",
+    "grade": "K",
+    "slide": 9,
+    "q": 1,
+    "concrete": [
+     "Cut a paper strip as tall as a clear cup.",
+     "Fold the strip in half. Hold it by the cup.",
+     "Fill the cup up to the fold.",
+     "Find the glass on the slide that looks the same: B."
+    ],
+    "concrete_tool": [
+     {
+      "k": "pour",
+      "containers": [
+       "cup",
+       "jug",
+       "bucket"
+      ],
+      "levels": [
+       0.15,
+       0.5,
+       1
+      ],
+      "mode": "pour"
+     }
+    ],
+    "visual": [
+     "Point to the middle of each glass on the slide.",
+     "The water that stops at the middle is half full: B."
+    ],
+    "visual_tool": [
+     {
+      "k": "jug",
+      "scale": false,
+      "jugs": [
+       0.15,
+       0.5,
+       1
+      ]
+     }
+    ],
+    "teacher": "“Half full: the water stops halfway up. Not the top, not the bottom.”",
+    "intro": "In this problem we find half full.",
+    "point": "Half full is halfway up the glass."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-compare-volume_s9.png"
+ },
+ {
+  "id": 9919,
+  "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+  "slide": 9,
+  "section": "I Do",
+  "slide_text": "I Do Add and subtract within 5 written vertically (column form) 3 1 + 3 goes down in a column. Write the answer. 1 + 3 = 1 3 + Answer: 1 + 3 = 4 · column: 1, + 3, line, 4",
+  "old": {
+   "concrete": [
+    "Lay number cards 1, +, 3 across.",
+    "Move them into a column: 1 on top, + 3 under it.",
+    "Count 1 cube and 3 cubes: 4."
+   ],
+   "visual": [
+    "Write 1 + 3 across. Draw an arrow.",
+    "Write it down: 1, + 3, line, 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 1
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "line",
+     "parts": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Lay number cards 1, +, 3 across.",
+    "Move them into a column: 1 on top, + 3 under it.",
+    "Count 1 cube and 3 cubes: 4."
+   ],
+   "visual": [
+    "Point to 1 + 3 across on the slide.",
+    "Point to the 1 and the + 3 in the column.",
+    "Draw 1 dot and 3 dots.",
+    "Count all the dots: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      3
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 4,
+     "layout": "line",
+     "parts": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  "fix": "k_picture, tool: The slide already shows 1 + 3 across and down, so the K visual points to it; cube tool shows 1 and 3.",
+  "all_slides": [
+   9
+  ],
+  "live_cards": [
+   {
+    "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+    "grade": "K",
+    "slide": 9,
+    "q": 1,
+    "concrete": [
+     "Lay number cards 1, +, 3 across.",
+     "Move them into a column: 1 on top, + 3 under it.",
+     "Count 1 cube and 3 cubes: 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       1,
+       3
+      ]
+     }
+    ],
+    "visual": [
+     "Point to 1 + 3 across on the slide.",
+     "Point to the 1 and the + 3 in the column.",
+     "Draw 1 dot and 3 dots.",
+     "Count all the dots: 4."
+    ],
+    "visual_tool": [
+     {
+      "k": "dotcards",
+      "n": 4,
+      "layout": "line",
+      "parts": [
+       1,
+       3
+      ]
+     }
+    ],
+    "teacher": "“Same numbers, same sign, same answer. Only the way it goes is new.”",
+    "intro": "In this problem we write 1 + 3 down, in a column.",
+    "point": "Same sum, across or down: the numbers and the sign do not change, so the answer does not change."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-add-and-subtract-within-5-written-vertically-column-form_s9.png"
+ },
+ {
+  "id": 10391,
+  "slug": "k-count-backwards-within-10",
+  "slide": 15,
+  "section": "You Do",
+  "slide_text": "You Do Count backwards within 10 2 ★ Count the cubes. Write the numbers. 7, 6, 5 , 4 Answer: 5, 4",
+  "old": {
+   "concrete": [
+    "Build towers of 7, 6, 5, 4 cubes in a row.",
+    "Point to each tower. Say the number.",
+    "Write 5 and 4."
+   ],
+   "visual": [
+    "Point to each tower on the slide.",
+    "Say each number: 7, 6, 5, 4.",
+    "Write 5 and 4 in the gaps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      6,
+      5,
+      4
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 7,
+     "to": 4
+    }
+   ]
+  },
+  "new": {
+   "concrete": [
+    "Build towers of 7, 6, 5, 4 cubes in a row.",
+    "Point to each tower. Say the number.",
+    "Write 5 and 4."
+   ],
+   "visual": [
+    "Point to each tower on the slide.",
+    "Say each number: 7, 6, 5, 4.",
+    "Write 5 and 4 in the box."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      6,
+      5,
+      4
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      6,
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  "fix": "picture, tool: The slide has 1 answer box, not gaps; tool now the towers.",
+  "all_slides": [
+   15,
+   17
+  ],
+  "live_cards": [
+   {
+    "slug": "k-count-backwards-within-10",
+    "grade": "K",
+    "slide": 15,
+    "q": 1,
+    "concrete": [
+     "Build towers of 7, 6, 5, 4 cubes in a row.",
+     "Point to each tower. Say the number.",
+     "Write 5 and 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       7,
+       6,
+       5,
+       4
+      ]
+     }
+    ],
+    "visual": [
+     "Point to each tower on the slide.",
+     "Say each number: 7, 6, 5, 4.",
+     "Write 5 and 4 in the box."
+    ],
+    "visual_tool": [
+     {
+      "k": "cube",
+      "towers": [
+       7,
+       6,
+       5,
+       4
+      ]
+     }
+    ],
+    "teacher": "“Each tower is 1 cube less. Each number is 1 less.”",
+    "intro": "In this problem we count the cubes.",
+    "point": "★ Each tower is 1 less: 7, 6, 5, 4."
+   }
+  ],
+  "png": "/tmp/s3/review/png/k-count-backwards-within-10_s15.png"
+ }
+]

@@ -1,0 +1,10 @@
+Chunk 07 summary
+Items checked: 207
+Items changed: 134
+Kinds (an item can have more than one):
+  math: 125
+  tool: 33
+  steps: 19
+  wording: 5
+  picture: 0
+Checks run on edits_07.json: valid JSON, every lid in chunk 07, no duplicate lids, no em or en dashes, no "Ring", every tool key in TOOL_KEYS.md or already on that card.

@@ -1,0 +1,2672 @@
+[
+ {
+  "lid": 1221,
+  "set": {
+   "concrete": [
+    "Build each card with fraction strips.",
+    "Look at each top number.",
+    "Find the cards with a top number more than 1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A step was a question."
+ },
+ {
+  "lid": 1245,
+  "set": {
+   "visual": [
+    "Draw 2 ten frames.",
+    "Fill one frame with dots.",
+    "Draw 2 dots in the other frame.",
+    "Write the number."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "frames": 2,
+     "count2": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The visual tool showed 12 counters as one number; one line had two actions."
+ },
+ {
+  "lid": 1247,
+  "set": {
+   "concrete": [
+    "Read the word card fifteen.",
+    "Build it with rods and cubes.",
+    "Do the same for eighteen."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw fifteen as sticks and dots.",
+    "Draw eighteen as sticks and dots.",
+    "Write each number."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the tens and ones of the numerals to write."
+ },
+ {
+  "lid": 1249,
+  "set": {
+   "concrete": [
+    "Set a student clock to match the slide clock in box 5.",
+    "Point to the long hand on 12.",
+    "Point to the short hand.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the slide clock in box 5.",
+    "Point to the long red hand on 12.",
+    "Trace the short blue hand to its number."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "8:00"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps named the hour 8 and the digital clock showed 8:00."
+ },
+ {
+  "lid": 1250,
+  "set": {
+   "concrete": [
+    "Lay a short pencil and a long pencil on a paper clock.",
+    "Set them like the hands on the slide clock.",
+    "Hold up the pencil that points to the hour."
+   ],
+   "visual": [
+    "Draw a clock with a short thick hand and a long thin hand.",
+    "Write H by the hand that points to the hour."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the short hand is the hour hand."
+ },
+ {
+  "lid": 1251,
+  "set": {
+   "concrete": [
+    "Hold a paper plate clock.",
+    "Put a finger on 12 at the top.",
+    "Count round to the bottom."
+   ],
+   "visual": [
+    "Point to the top of the clock in box 7.",
+    "Trace a line straight down.",
+    "Circle the number at the bottom."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the bottom number 6."
+ },
+ {
+  "lid": 1252,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand on 6.",
+    "Point to the number the short hand has passed.",
+    "Say the time."
+   ],
+   "visual": [
+    "Draw a circle.",
+    "Draw a line from 12 down to 6: 2 halves.",
+    "Shade the half from 12 to 6.",
+    "Copy the short hand from the slide clock."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps named the hour 1; one line had two actions."
+ },
+ {
+  "lid": 1253,
+  "set": {
+   "concrete": [
+    "Set a student clock to match the slide clock.",
+    "Point to the long hand on 12.",
+    "Point to the short hand.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the slide clock.",
+    "Point to the long hand on 12.",
+    "Trace the short hand to its number."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:00"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps named the hour 4 and the digital clock showed 4:00."
+ },
+ {
+  "lid": 1254,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 9 o’clock.",
+    "Turn the long hand half way round.",
+    "Watch where the short hand moves.",
+    "Say “half past 9”, then write 9:30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "9:00"
+    }
+   ],
+   "visual": [
+    "Draw a circle.",
+    "Draw a line from 12 down to 6: 2 halves.",
+    "Shade the half from 12 to 6.",
+    "Draw the short hand where the geared clock showed it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Steps and the clock tool showed where the hands go for 9:30."
+ },
+ {
+  "lid": 1255,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 1 o’clock.",
+    "Turn the long hand forward slowly.",
+    "Stop at each time on the slide.",
+    "Write the times in the order you stop."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "1:00"
+    }
+   ],
+   "visual": [
+    "Draw a time line: 2, 3, 4.",
+    "Mark each time on the line.",
+    "Read the marks from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 4,
+     "den": 2,
+     "labels": [
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and marks put the times in order."
+ },
+ {
+  "lid": 1256,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "6:00"
+    }
+   ],
+   "visual": [
+    "Draw a circle.",
+    "Draw a line from 12 down to 6: 2 halves.",
+    "Shade the half from 12 to 6.",
+    "Draw the short hand where the geared clock showed it."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The clock tool showed the hands for 6:30; one line had two actions."
+ },
+ {
+  "lid": 1257,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "2:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The digital clock showed 2:00."
+ },
+ {
+  "lid": 1262,
+  "set": {
+   "concrete": [
+    "Make 3 pairs of cubes.",
+    "Count in 2s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step counted to 6."
+ },
+ {
+  "lid": 1263,
+  "set": {
+   "concrete": [
+    "Put 4 counters on each ten frame.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Draw 2 rows of 4 dots.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 8."
+ },
+ {
+  "lid": 1264,
+  "set": {
+   "concrete": [
+    "Build 47 with rods and cubes.",
+    "Point to the cubes: they are the ones.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw 47 as sticks for the tens and dots for the ones.",
+    "Circle the dots.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the ones digit 7."
+ },
+ {
+  "lid": 1265,
+  "set": {
+   "concrete": [
+    "Count out 8 cubes.",
+    "Snap them into pairs.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Point to the 8 blue dots.",
+    "Point to each dashed loop.",
+    "Look for a dot with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said even."
+ },
+ {
+  "lid": 1266,
+  "set": {
+   "concrete": [
+    "Count out 11 cubes.",
+    "Snap them into pairs.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Point to the blue dots in loops.",
+    "Point to the red dot.",
+    "Look for a partner for the red dot."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said odd."
+ },
+ {
+  "lid": 1268,
+  "set": {
+   "concrete": [
+    "Cover the tens digit with your hand.",
+    "Look at the ones digit: 6.",
+    "Pair up 6 cubes.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Draw a box for the hidden tens.",
+    "Draw 6 dots for the ones.",
+    "Join the 6 dots in pairs.",
+    "Look for a dot with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said even."
+ },
+ {
+  "lid": 1271,
+  "set": {
+   "concrete": [
+    "Build 45 with rods and cubes.",
+    "Pair up the loose cubes.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Draw 45 as sticks and dots.",
+    "Join the dots in pairs.",
+    "Look for a dot with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the ones digit 5."
+ },
+ {
+  "lid": 1275,
+  "set": {
+   "concrete": [
+    "Cut a paper strip as long as the slide line.",
+    "Lay the strip on a real ruler.",
+    "Put the end on 0.",
+    "Count the 1 cm spaces."
+   ],
+   "visual": [
+    "Point to the blue line above the ruler.",
+    "Point to 0 where it starts.",
+    "Count the 1 cm spaces to the end of the line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the length 6 cm."
+ },
+ {
+  "lid": 1276,
+  "set": {
+   "concrete": [
+    "Build towers of 5 and 3 cubes.",
+    "Stand them on the table.",
+    "Point to the higher top."
+   ],
+   "visual": [
+    "Point to the line under the towers.",
+    "Count the cubes in each tower.",
+    "Point to the taller tower."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps named the taller tower A."
+ },
+ {
+  "lid": 1277,
+  "set": {
+   "concrete": [
+    "Build cube towers of 8, 5 and 7.",
+    "Stand them side by side.",
+    "Find the tallest tower."
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Mark 8, 5 and 7.",
+    "Circle the number furthest along."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the greatest number 8."
+ },
+ {
+  "lid": 1278,
+  "set": {
+   "concrete": [
+    "Make cube trains: A = 5 cubes, B = 9 cubes, C = 7 cubes.",
+    "Line them up on one start line.",
+    "Take out the shortest first, then the next.",
+    "Write the letters in that order."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step gave the order A, C, B."
+ },
+ {
+  "lid": 1279,
+  "set": {
+   "concrete": [
+    "Make cube towers: A = 4 cubes, B = 7 cubes, C = 5 cubes.",
+    "Stand them on the table side by side.",
+    "Find the tallest tower.",
+    "Circle its letter."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step gave the order B, C, A."
+ },
+ {
+  "lid": 1280,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 40.",
+    "Mark 25, 18, 31.",
+    "Read the marks from 0."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step read out the order."
+ },
+ {
+  "lid": 1281,
+  "set": {
+   "concrete": [
+    "Build A: 22 cubes in sticks of 10.",
+    "Share another 22 cubes into 2 equal towers.",
+    "Keep one tower as B.",
+    "Build C: 14 cubes.",
+    "Stand A, B and C side by side.",
+    "Order them, tallest first."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 22
+    }
+   ],
+   "visual": [
+    "Draw a bar for A: 22.",
+    "Draw B half as long.",
+    "Draw C: 14.",
+    "Order the bars, tallest first."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "A",
+       "value": 22
+      },
+      {
+       "label": "C",
+       "value": 14
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Steps and tools gave B = 11 and the order A, C, B."
+ },
+ {
+  "lid": 1284,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The bar tool showed 1 m as 100 next to 15."
+ },
+ {
+  "lid": 1286,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The bar tool showed 1 m as 100, the explanation asked for."
+ },
+ {
+  "lid": 1288,
+  "set": {
+   "concrete": [
+    "Build 45 and 54 with rods and cubes.",
+    "Count the rods in each.",
+    "Point to the one with fewer rods."
+   ],
+   "visual": [
+    "Find both on a hundred square.",
+    "Point to the one that comes first."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said 45 is smaller."
+ },
+ {
+  "lid": 1289,
+  "set": {
+   "concrete": [
+    "Build 38 and 83 with rods and cubes.",
+    "Count the rods in each.",
+    "Point to the one with more rods."
+   ],
+   "visual": [
+    "Find both on a hundred square.",
+    "Point to the one that comes later."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said 83 is greater."
+ },
+ {
+  "lid": 1290,
+  "set": {
+   "concrete": [
+    "Build 2 rods and 6 cubes.",
+    "Count in 10s, then count on the cubes."
+   ],
+   "visual": [
+    "Point to the 2 yellow rods in box 7.",
+    "Point to the 6 red cubes.",
+    "Count 10, 20, then count on the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to 26."
+ },
+ {
+  "lid": 1291,
+  "set": {
+   "concrete": [
+    "Count each group on the slide.",
+    "Build each group with rods and cubes.",
+    "Compare the rods first, then the cubes.",
+    "Point to the greatest and the smallest."
+   ],
+   "visual": [
+    "Mark each count on a number line.",
+    "Point to the mark furthest right.",
+    "Point to the mark furthest left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 60,
+     "step": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and marks gave the counts and the letters."
+ },
+ {
+  "lid": 1292,
+  "set": {
+   "concrete": [
+    "Build 87, 78, 83 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1293,
+  "set": {
+   "concrete": [
+    "Say each word.",
+    "Build each number with bundles of 10 straws.",
+    "Count the bundles in each.",
+    "Order them: fewest bundles first."
+   ],
+   "visual": [
+    "Write each word as a number.",
+    "Mark them on a number line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and marks gave the numerals."
+ },
+ {
+  "lid": 1294,
+  "set": {
+   "concrete": [
+    "Build 57, 12, 49, 75, 59 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1295,
+  "set": {
+   "concrete": [
+    "Count each group.",
+    "Build them with rods and cubes.",
+    "Compare the rods first, then the cubes."
+   ],
+   "visual": [
+    "Mark each count on a number line.",
+    "Read the marks from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 30,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and marks gave the counts 22, 17, 26."
+ },
+ {
+  "lid": 1296,
+  "set": {
+   "concrete": [
+    "Count each group.",
+    "Build them with rods and cubes.",
+    "Fewest rods is the smallest.",
+    "If the rods match, compare the cubes."
+   ],
+   "visual": [
+    "Mark each count on a number line.",
+    "Read the marks from left to right."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 50,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Steps and marks gave the counts 36, 29, 43."
+ },
+ {
+  "lid": 1297,
+  "set": {
+   "concrete": [
+    "Build 73, 37, 70 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1298,
+  "set": {
+   "visual": [
+    "Mark 58, 85 and 8 on a hundred square."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The visual step listed the numbers in answer order."
+ },
+ {
+  "lid": 1299,
+  "set": {
+   "concrete": [
+    "Count each group.",
+    "Build them with rods and cubes.",
+    "Fewest rods is the smallest.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "A step was a question."
+ },
+ {
+  "lid": 1300,
+  "set": {
+   "concrete": [
+    "Build 27, 22, 30 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1301,
+  "set": {
+   "concrete": [
+    "Build 50, 15, 35 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1302,
+  "set": {
+   "concrete": [
+    "Build 68, 61, 64 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1304,
+  "set": {
+   "visual": [
+    "Draw 24 and 21 as sticks and dots.",
+    "Draw 19 and 31 as sticks and dots.",
+    "Compare the sticks first, then the dots."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "The visual step named pairs the slide does not show."
+ },
+ {
+  "lid": 1305,
+  "set": {
+   "concrete": [
+    "Use cards 4, 9, 2.",
+    "Make 3 different 2-digit numbers.",
+    "Build each with rods and cubes.",
+    "Put them in order, smallest first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step gave the example answer 24, 49, 92."
+ },
+ {
+  "lid": 1306,
+  "set": {
+   "concrete": [
+    "Build 31, 42, 29, 36, 9 with rods and cubes.",
+    "Line them up.",
+    "Compare the rods first.",
+    "If the rods match, compare the cubes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "A step was a question with asides in brackets."
+ },
+ {
+  "lid": 1307,
+  "set": {
+   "concrete": [
+    "Build 3 rods and 5 cubes.",
+    "Count the rods: 10, 20, 30.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the 3 yellow rods: 10, 20, 30.",
+    "Point to the 5 red cubes.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to 35."
+ },
+ {
+  "lid": 1308,
+  "set": {
+   "concrete": [
+    "Build 67 with rods and cubes.",
+    "Put the rods on the T side of a chart.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw 67 as sticks and dots.",
+    "Circle the sticks.",
+    "Count the sticks."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 67,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the bundles tool gave 6 tens."
+ },
+ {
+  "lid": 1309,
+  "set": {
+   "concrete": [
+    "Count out 17 counters.",
+    "Move 5 to one side.",
+    "Count the rest."
+   ],
+   "visual": [
+    "Point to 17 at the top of the slide model.",
+    "Point to the 5 part.",
+    "Count on from 5 to 17.",
+    "Write how many in the empty circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the other part 12."
+ },
+ {
+  "lid": 1310,
+  "set": {
+   "concrete": [
+    "Build 32: 3 rods and 2 cubes.",
+    "Count Tiny's parts: 3 cubes and 2 cubes is only 5.",
+    "Count the rods in tens."
+   ],
+   "visual": [
+    "Draw 3 sticks and 2 dots.",
+    "Count the sticks in tens.",
+    "Write that number under the sticks."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 30."
+ },
+ {
+  "lid": 1311,
+  "set": {
+   "concrete": [
+    "Build 87: 8 rods and 7 cubes.",
+    "Count the rods in tens.",
+    "Find the card that matches the rods and cubes."
+   ],
+   "visual": [
+    "Draw 8 sticks and 7 dots.",
+    "Count the sticks in tens.",
+    "Check 8 + 7: only 15."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 80 + 7."
+ },
+ {
+  "lid": 1312,
+  "set": {
+   "concrete": [
+    "Build 34 with ten rods and one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ],
+   "visual": [
+    "Draw a part-whole model with 34 on top.",
+    "Draw the tens as sticks in one part.",
+    "Draw the ones as dots in the other part.",
+    "Write the number for each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 34,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      30,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the part-whole tool gave both parts."
+ },
+ {
+  "lid": 1313,
+  "set": {
+   "concrete": [
+    "Build 41 with ten rods and one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cube in the other part circle.",
+    "Count each part."
+   ],
+   "visual": [
+    "Draw a part-whole model with 41 on top.",
+    "Draw the tens as sticks in one part.",
+    "Draw the ones as dots in the other part.",
+    "Write the number for each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 41,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      40,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the part-whole tool gave both parts."
+ },
+ {
+  "lid": 1314,
+  "set": {
+   "concrete": [
+    "Build 72 with ten rods and one cubes.",
+    "Put the rods in one part circle on a mat.",
+    "Put the cubes in the other part circle.",
+    "Count each part."
+   ],
+   "visual": [
+    "Draw a part-whole model with 72 on top.",
+    "Draw the tens as sticks in one part.",
+    "Draw the ones as dots in the other part.",
+    "Write the number for each part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 72,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      70,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the part-whole tool gave both parts."
+ },
+ {
+  "lid": 1315,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 74,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      70,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The part-whole tool showed the parts 70 and 4."
+ },
+ {
+  "lid": 1316,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 8,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The base 10 tool had the answer 58 loaded."
+ },
+ {
+  "lid": 1319,
+  "set": {
+   "concrete": [
+    "Build 93 with rods and cubes.",
+    "Then build 8 rods and 5 cubes.",
+    "Count the rods in tens, then the cubes."
+   ],
+   "visual": [
+    "Draw 93 as sticks and dots.",
+    "Draw 8 sticks and 5 dots.",
+    "Count each picture in tens, then ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 8,
+     "ones": 5
+    }
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 80,
+     "b": 5,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the bundles tool gave 9 tens and 3 ones."
+ },
+ {
+  "lid": 1320,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 9,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The base 10 tool had the whole 59 loaded."
+ },
+ {
+  "lid": 1321,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods, 5 cubes.",
+    "Lay each model on a mat with the rods and cubes.",
+    "Swap the 2 parts.",
+    "Count the rods and cubes again."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said the swapped model is still 45."
+ },
+ {
+  "lid": 1322,
+  "set": {
+   "concrete": [
+    "Pick 2 digit cards.",
+    "Build the number with rods and cubes.",
+    "Split the rods from the cubes.",
+    "Count each part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave a full answer, 59 = 50 + 9."
+ },
+ {
+  "lid": 1323,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 90,
+     "b": 3,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The base 10 tool had the whole 93 loaded."
+ },
+ {
+  "lid": 1324,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand on 6.",
+    "Point to the number the short hand has passed."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 6.",
+    "Trace half way round from 12 to 6.",
+    "Point to the number the short hand has passed."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps named the hour 7."
+ },
+ {
+  "lid": 1325,
+  "set": {
+   "visual": [
+    "Point to the circle in box 6.",
+    "Check that the 4 parts are equal.",
+    "Count the blue parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said the blue part is 1 quarter."
+ },
+ {
+  "lid": 1326,
+  "set": {
+   "concrete": [
+    "Put a finger on 12 on a student clock.",
+    "Slide it around to the right a quarter of the way.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to 12 on the clock in box 7.",
+    "Trace a quarter of the way round to the right.",
+    "Circle the number on the right side."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the number 3."
+ },
+ {
+  "lid": 1327,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand on 3.",
+    "Point to the number the short hand has passed.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the long hand on 3.",
+    "Trace the quarter from 12 to 3.",
+    "Point to the number the short hand has passed."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps named the hour 2."
+ },
+ {
+  "lid": 1328,
+  "set": {
+   "concrete": [
+    "Set a geared clock to match the slide clock.",
+    "Point to the long hand on 9.",
+    "Point to the number the short hand is nearly at.",
+    "Say the time."
+   ],
+   "visual": [
+    "Point to the long hand on 9.",
+    "Trace the quarter left from 9 to 12.",
+    "Point to the number the short hand is nearly at."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps named the hour 11."
+ },
+ {
+  "lid": 1329,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 8 o’clock.",
+    "Turn the long hand on until 1 quarter is left to 12.",
+    "Watch where the short hand moves.",
+    "Say “quarter to 9”."
+   ],
+   "visual": [
+    "Point to the empty clock on the slide.",
+    "Shade the last quarter before 12.",
+    "Draw the long hand where the shading starts.",
+    "Draw the short hand where the geared clock showed it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave where both hands go."
+ },
+ {
+  "lid": 1330,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3 o’clock.",
+    "Turn the long hand forward slowly.",
+    "Stop at each time on the slide.",
+    "Write the times in the order you stop."
+   ],
+   "visual": [
+    "Draw a time line 3 to 5.",
+    "Mark each time on the line.",
+    "Read the marks from left to right."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps put the times in order."
+ },
+ {
+  "lid": 1335,
+  "set": {
+   "concrete": [
+    "Give card shapes: square, triangle, circle.",
+    "Count the sides of each.",
+    "Find the shape with 3 sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Step named the triangle and the tools showed shape names."
+ },
+ {
+  "lid": 1336,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "sphere",
+      "cylinder"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to the orange cube, the red ball and the purple cylinder.",
+    "Find the round one with no flat faces.",
+    "Circle it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Step said B is the sphere and the tool showed names."
+ },
+ {
+  "lid": 1337,
+  "set": {
+   "concrete": [
+    "Give a card pentagon and a card hexagon.",
+    "Lay a straw on each side.",
+    "Count the straws."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Mark each side on the picture.",
+    "Count the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Step said 5 sides is the pentagon and the tools showed names."
+ },
+ {
+  "lid": 1338,
+  "set": {
+   "concrete": [
+    "Give card shapes.",
+    "Count the sides of each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "rectangle",
+      "pentagon",
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Mark each side on the pictures.",
+    "Match each side count to a name."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "rectangle",
+      "pentagon",
+      "hexagon"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps matched every shape to its name."
+ },
+ {
+  "lid": 1340,
+  "set": {
+   "concrete": [
+    "Tiny's shape is flat: put away the solid.",
+    "Count the sides of the flat ones.",
+    "Find the flat one with 5 sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon",
+      "pentagon",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Step named the pentagon and the tool showed names."
+ },
+ {
+  "lid": 1344,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cuboid"
+     ],
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Point to shapes A, B and C.",
+    "Look at the faces of each one.",
+    "Write each letter next to its name."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cuboid"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Step matched each letter to its name and the tools showed names."
+ },
+ {
+  "lid": 1346,
+  "set": {
+   "concrete": [
+    "Give card shapes A to D.",
+    "Lay a straw on each side.",
+    "Count the straws.",
+    "3 sides: a triangle, even when it is turned or long."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "triangle",
+       "rotate": 180
+      },
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "right triangle",
+      "square"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "triangle",
+       "rotate": 180
+      },
+      {
+       "name": "triangle",
+       "regular": false
+      },
+      "right triangle"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools named the triangles; one line had two actions."
+ },
+ {
+  "lid": 1348,
+  "set": {
+   "concrete": [
+    "Cut out a paper rectangle like the picture.",
+    "Fold it on the line.",
+    "Check if the 2 parts match."
+   ],
+   "visual": [
+    "Point to the 2 parts of the rectangle.",
+    "Look at the size of each part.",
+    "Check if the parts are the same size."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the parts are equal."
+ },
+ {
+  "lid": 1349,
+  "set": {
+   "concrete": [
+    "Cut a paper circle in 2 equal parts.",
+    "Count the parts."
+   ],
+   "visual": [
+    "Point to each part of the circle.",
+    "Number each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to 2."
+ },
+ {
+  "lid": 1350,
+  "set": {
+   "concrete": [
+    "Share 10 cubes onto 2 plates: 1 for you, 1 for you.",
+    "Count the cubes on 1 plate."
+   ],
+   "visual": [
+    "Point to the 10 red cubes and the 2 plates.",
+    "Draw 1 dot on each plate in turn for each cube.",
+    "Count the dots on 1 plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 5."
+ },
+ {
+  "lid": 1353,
+  "set": {
+   "concrete": [
+    "Cut out a paper kite like the picture.",
+    "Fold it on the line.",
+    "Check if the 2 parts match."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said the parts are equal."
+ },
+ {
+  "lid": 1354,
+  "set": {
+   "concrete": [
+    "Fold a paper circle like the picture.",
+    "Count the equal parts and the shaded parts."
+   ],
+   "visual": [
+    "Point to the 2 parts of the circle.",
+    "Point to the blue part.",
+    "Count the equal parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said 1 of 2 equal parts."
+ },
+ {
+  "lid": 1359,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half"
+     ]
+    }
+   ],
+   "visual": [
+    "Mark the middle of the top side.",
+    "Mark the middle of the bottom side.",
+    "Join the marks with your line.",
+    "Check that both parts are the same size."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The visual step and tools showed the line through the middle."
+ },
+ {
+  "lid": 1361,
+  "set": {
+   "concrete": [
+    "Cut a paper strip like the slide bar.",
+    "Lay the parts on top of each other.",
+    "Check if they match."
+   ],
+   "visual": [
+    "Point to each part of the bar.",
+    "Compare the sizes of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the parts are not equal."
+ },
+ {
+  "lid": 1362,
+  "set": {
+   "concrete": [
+    "Fold a paper square in half, then in half again.",
+    "Open it.",
+    "Put 1 counter on each part.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the 2 lines on the square.",
+    "Number the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to 4."
+ },
+ {
+  "lid": 1363,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Check the 2 parts match.",
+    "Color 1 part.",
+    "Compare it with the slide bar."
+   ],
+   "visual": [
+    "Point to the line in the middle of the bar.",
+    "Point to the blue part.",
+    "Check if the 2 parts are equal."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said 1 of 2 equal parts is blue."
+ },
+ {
+  "lid": 1364,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 4,
+     "shaded": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools showed a circle with 1 fourth colored."
+ },
+ {
+  "lid": 1366,
+  "set": {
+   "concrete": [
+    "Fold 2 paper squares into 4.",
+    "Color the top left part of one, the bottom right of the other.",
+    "Cut out the 2 colored parts.",
+    "Lay one part on the other."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said the 2 parts match."
+ },
+ {
+  "lid": 1368,
+  "set": {
+   "concrete": [
+    "Give paper squares the same size as the picture.",
+    "Put squares together with no gaps.",
+    "Stop when the squares make the whole."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw the small square.",
+    "Draw more squares the same size next to it.",
+    "Stop when the squares make the whole."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the whole of 4 squares."
+ },
+ {
+  "lid": 1369,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Open it.",
+    "Count the 4 parts.",
+    "Color 1 part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "folds": [
+      "half",
+      "half"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "The tools showed 4 equal parts for the draw lines question."
+ },
+ {
+  "lid": 1373,
+  "set": {
+   "concrete": [
+    "Cut a paper strip into the 3 parts in the picture.",
+    "Lay the parts on top of each other.",
+    "Check if they match."
+   ],
+   "visual": [
+    "Draw a bar in 3 equal parts above the picture.",
+    "Compare the lines."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said the parts are not equal."
+ },
+ {
+  "lid": 1374,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half.",
+    "Check the 2 parts match.",
+    "Color 1 part.",
+    "Compare it with the slide circle."
+   ],
+   "visual": [
+    "Point to the line on the circle.",
+    "Point to the blue part.",
+    "Check if the 2 parts are equal."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said 1 of 2 equal parts is blue."
+ },
+ {
+  "lid": 1375,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 3.",
+    "Put 1 counter on each part.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to each part of the bar.",
+    "Number the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to 3."
+ },
+ {
+  "lid": 1377,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle into 3 equal parts, like a letter.",
+    "Open it.",
+    "Check the 3 parts are the same size.",
+    "Color 1 part."
+   ],
+   "visual": [
+    "Point to the 2 lines on the rectangle.",
+    "Number the parts.",
+    "Point to the 1 blue part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Numbering 1, 2, 3 gave the count; one line had two actions."
+ },
+ {
+  "lid": 1378,
+  "set": {
+   "concrete": [
+    "Make each shape from paper.",
+    "Count the parts.",
+    "Lay them on top of each other.",
+    "Keep the shapes with 3 equal parts and 1 colored."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 1379,
+  "set": {
+   "concrete": [
+    "Give paper pieces the same size as the picture.",
+    "Put pieces side by side.",
+    "Stop when the pieces make the whole."
+   ],
+   "visual": [
+    "Draw the piece.",
+    "Draw more pieces the same size next to it.",
+    "Stop when the pieces make the whole."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the whole of 3 pieces."
+ },
+ {
+  "lid": 1381,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half and in half again.",
+    "Open it.",
+    "Count the parts.",
+    "Check the parts are the same size."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 1382,
+  "set": {
+   "concrete": [
+    "Fold 2 strips the same length: one in 2, one in 3.",
+    "Cut out 1 half and 1 third.",
+    "Lay them on top of each other.",
+    "Compare the 2 parts."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 1383,
+  "set": {
+   "visual": [
+    "Draw a bar in 3 equal parts above the picture.",
+    "Compare the lines."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Step said the lines do not line up."
+ },
+ {
+  "lid": 1384,
+  "set": {
+   "concrete": [
+    "Put cubes on a plate like the picture.",
+    "Move each cube off as you count it.",
+    "Say the last number."
+   ],
+   "visual": [
+    "Point to each blue counter on the plate.",
+    "Touch each one as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 5."
+ },
+ {
+  "lid": 1385,
+  "set": {
+   "concrete": [
+    "Make towers of 3 cubes.",
+    "Add 1 tower at a time.",
+    "Count in 3s as you add each tower."
+   ],
+   "visual": [
+    "Draw a number line 0 to 15.",
+    "Draw jumps of 3 from 0.",
+    "Write the numbers you land on after 9."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave 12 and 15."
+ },
+ {
+  "lid": 1386,
+  "set": {
+   "concrete": [
+    "Put cubes on 2 plates like the picture.",
+    "Line the cubes of each plate up side by side.",
+    "Look for a cube with no partner."
+   ],
+   "visual": [
+    "Point to the 2 plates of red counters.",
+    "Draw a line from each counter to a partner on the other plate.",
+    "Look for a counter with no partner."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said same number."
+ },
+ {
+  "lid": 1387,
+  "set": {
+   "concrete": [
+    "Put cubes on paper plates like the picture.",
+    "Count each plate.",
+    "Say the number.",
+    "Find the plate that is different."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step gave the counts 5, 5, 4, 5."
+ },
+ {
+  "lid": 1388,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates on the table.",
+    "Put 5 cubes on each plate, one plate at a time.",
+    "Count the cubes on one plate.",
+    "Count the plates.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave 2 groups of 5 and 10 altogether."
+ },
+ {
+  "lid": 1389,
+  "set": {
+   "concrete": [
+    "Put paper plates on the table like the picture.",
+    "Put cubes on each plate like the picture.",
+    "Count the cubes on one plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Point to each plate.",
+    "Count the counters on each plate.",
+    "Count the plates.",
+    "Say the groups and the number in each."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave 4 groups of 2."
+ },
+ {
+  "lid": 1390,
+  "set": {
+   "concrete": [
+    "Put paper plates on the table like the picture.",
+    "Put cubes on each plate like the picture.",
+    "Count the cubes on one plate.",
+    "Count the plates.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Point to each plate.",
+    "Count the counters on each plate.",
+    "Count the plates.",
+    "Count all the counters in 5s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave 3, 5 and 15."
+ },
+ {
+  "lid": 1392,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 2 cubes.",
+    "Count all the cubes.",
+    "Push them together.",
+    "Make 2 groups of 4.",
+    "Count all the cubes again."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave 8."
+ },
+ {
+  "lid": 1393,
+  "set": {
+   "concrete": [
+    "Put 3 paper plates on the table.",
+    "Put 2 cubes on each plate, one plate at a time.",
+    "Count the cubes on one plate.",
+    "Count the plates.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 1395,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates on the table.",
+    "Put 4 cubes on each plate, one plate at a time.",
+    "Count the cubes on one plate.",
+    "Count the plates.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 1396,
+  "set": {
+   "concrete": [
+    "Put cubes on paper plates like the picture.",
+    "Count each plate.",
+    "Say the number.",
+    "Find the plate that is different."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step gave the counts 5, 5, 4."
+ },
+ {
+  "lid": 1397,
+  "set": {
+   "concrete": [
+    "Make a joined group and a spread out group with cubes, like the picture.",
+    "Count each group.",
+    "Join the spread ones.",
+    "Count again."
+   ],
+   "visual": [
+    "Point to the joined group.",
+    "Count the cubes.",
+    "Point to the spread out group.",
+    "Count the counters.",
+    "Write the number under each group."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Step gave 3 in each group."
+ },
+ {
+  "lid": 1398,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with counters.",
+    "Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe"
+    }
+   ],
+   "visual": [
+    "Point to the ten frame.",
+    "Touch each red counter as you count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the ten frame gave 10."
+ },
+ {
+  "lid": 1399,
+  "set": {
+   "concrete": [
+    "Lay out bundles of 10 straws one at a time.",
+    "Count in 10s as you lay each bundle.",
+    "Say the next 2 numbers after 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 0
+    }
+   ],
+   "visual": [
+    "Draw a number line 0 to 60.",
+    "Draw jumps of 10 from 0.",
+    "Write the numbers you land on after 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      20,
+      30
+     ],
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the jumps gave 40 and 50."
+ },
+ {
+  "lid": 1400,
+  "set": {
+   "concrete": [
+    "Lay 10 cubes next to a rod.",
+    "Compare the lengths.",
+    "Hold up the one that is worth 10."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the red cube.",
+    "Point to the yellow rod.",
+    "Count the squares on the rod.",
+    "Circle the one that is 1 ten."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and the base 10 mat said the rod is the ten."
+ },
+ {
+  "lid": 1401,
+  "set": {
+   "concrete": [
+    "Build the picture with ten rods and one cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual": [
+    "Count the yellow rods in tens.",
+    "Count on the red cubes.",
+    "Write the number: tens first, then ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to the number and wrote it."
+ },
+ {
+  "lid": 1402,
+  "set": {
+   "concrete": [
+    "Build the picture with bundles of 10 straws and loose straws.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual": [
+    "Count the bundles in tens.",
+    "Count on the loose straws.",
+    "Write the number: tens first, then ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to the number and wrote it."
+ },
+ {
+  "lid": 1403,
+  "set": {
+   "concrete": [
+    "Build the picture with bundles of 10 straws and loose straws.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual": [
+    "Count the bundles in tens.",
+    "Count on the loose straws.",
+    "Write the number: tens first, then ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to the number and wrote it."
+ },
+ {
+  "lid": 1404,
+  "set": {
+   "concrete": [
+    "Build the picture with ten rods and one cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual": [
+    "Draw a long stick for each rod in the picture.",
+    "Draw a small square for each cube.",
+    "Count the sticks in tens, then count on the squares.",
+    "Write the number: tens first, then ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to the number and wrote it."
+ },
+ {
+  "lid": 1405,
+  "set": {
+   "concrete": [
+    "Build the picture with ten rods and one cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual": [
+    "Draw a long stick for each rod in the picture.",
+    "Draw a small square for each cube.",
+    "Count the sticks in tens, then count on the squares.",
+    "Write the number: tens first, then ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to the number and wrote it."
+ },
+ {
+  "lid": 1406,
+  "set": {
+   "concrete": [
+    "Build the picture with ten rods and one cubes.",
+    "Touch each ten and count in tens.",
+    "Count on the ones.",
+    "Put the tens under T and the ones under O on a chart."
+   ],
+   "visual": [
+    "Draw a long stick for each rod in the picture.",
+    "Draw a small square for each cube.",
+    "Count the sticks in tens, then count on the squares.",
+    "Write the number: tens first, then ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps counted to the number and wrote it."
+ },
+ {
+  "lid": 1407,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each rod. Count in tens.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The first step gave the tens and ones of the answer."
+ },
+ {
+  "lid": 1408,
+  "set": {
+   "concrete": [
+    "Put out bundles of 10 straws like the picture.",
+    "Touch each bundle. Count in tens.",
+    "Look for loose straws."
+   ],
+   "visual": [
+    "Point to each bundle on the slide.",
+    "Count the bundles in tens.",
+    "Look for loose straws."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps said there are no loose straws."
+ },
+ {
+  "lid": 1409,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each rod. Count in tens.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The first step gave the tens and ones of the answer."
+ },
+ {
+  "lid": 1410,
+  "set": {
+   "concrete": [
+    "Build the picture with bundles of 10 straws and loose straws.",
+    "Touch each bundle. Count in tens.",
+    "Count on the loose straws."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The first step gave the tens and ones of the answer."
+ },
+ {
+  "lid": 1412,
+  "set": {
+   "concrete": [
+    "Build the picture with bundles and loose straws.",
+    "Touch each bundle. Count in tens.",
+    "Count on the loose straws.",
+    "Compare your number with 70."
+   ],
+   "visual": [
+    "Point to each bundle. Count in tens.",
+    "Point to each loose straw. Count on.",
+    "Compare your number with 70."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the tens and ones of the answer."
+ },
+ {
+  "lid": 1414,
+  "set": {
+   "concrete": [
+    "Build the picture with rods and cubes.",
+    "Touch each rod. Count in tens.",
+    "Count on the cubes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "The first step gave the tens and ones of the answer."
+ }
+]

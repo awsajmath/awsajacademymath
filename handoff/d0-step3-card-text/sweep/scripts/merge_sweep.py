@@ -10,7 +10,7 @@ pos=collections.defaultdict(set)
 for l in open('/tmp/s3/cards_now.jsonl'):
     r=json.loads(l); pos[key(r)].add((r['slide'],r['q']))
 d=json.load(open(P))
-BAD=[('em dash','—'),('en dash','–'),('Ring',r'\b[Rr]ing\b'),('hop',r'\b[Hh]op(s|ped|ping)?\b'),('lots of',r'\b[Ll]ots of\b'),('tick',r'\bticks?\b'),('sweets',r'\bsweets\b'),('colour',r'olour')]
+BAD=[('em dash','—'),('en dash','–'),('Ring',r'\b[Rr]ing\b'),('hop',r'\b[Hh]op(s|ped|ping)?\b'),('lots of',r'\b[Ll]ots of\b'),('tick',r'\bticks?\b(?! marks?)'),('sweets',r'\bsweets\b'),('colour',r'olour')]
 files=[f for a in sys.argv[1:] if a!='--write' for f in sorted(glob.glob(a))]
 mainc={}; ok=0; bad=[]; seen={}; slugs=set(); appended=updated=0; kinds=collections.Counter(); per=collections.Counter()
 for f in files:
@@ -19,6 +19,9 @@ for f in files:
         if i not in byid: bad.append((f,i,'no card')); continue
         if i in seen: bad.append((f,i,'dup with '+seen[i])); continue
         r=byid[i]; slug=r['slug']; prob=[]
+        for k in ('concrete','visual'):
+            if isinstance(s.get(k),list):
+                s[k]=[re.sub(r'\bticks\b','tick marks',re.sub(r'\bMark a tick at\b','Draw a tick mark at',re.sub(r'\b(in a|red) ring\b',r'\1 circle',x))) if isinstance(x,str) else x for x in s[k]]
         for k,v in s.items():
             if k not in ('concrete','visual','concrete_tool','visual_tool'): prob.append('field '+k); continue
             if k in ('concrete','visual'):
@@ -29,7 +32,7 @@ for f in files:
             elif v is not None:
                 if not isinstance(v,list) or not v: prob.append('tool shape '+k); continue
                 for t in v:
-                    if not isinstance(t,dict) or t.get('k') not in T.EXISTING: prob.append('tool key '+str(t.get('k') if isinstance(t,dict) else t))
+                    if not isinstance(t,dict) or (t.get('k') not in T.EXISTING and t.get('k') not in {o.get('k') for o in (r.get(k) or []) if isinstance(o,dict)}): prob.append('tool key '+str(t.get('k') if isinstance(t,dict) else t))
         if not s: prob.append('empty set')
         if prob: bad.append((f.split('/')[-1],i,slug,prob)); continue
         seen[i]=f.split('/')[-1]
