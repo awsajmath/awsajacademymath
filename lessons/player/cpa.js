@@ -242,7 +242,7 @@
       // the last number sentence in the steps, else the problem's own (with its answers)
       const EQ = /(\d[\d,.]*\s*[×÷+−\-]\s*\d[\d,.]*(\s*[×÷+−\-]\s*\d[\d,.]*)*\s*=\s*\d[\d,.]*)/;
       let last = ''; for (let j = steps.length - 1; j >= 0 && !last; j--) { const t = txt(String(steps[j].text || '')); if (EQ.test(t)) last = t; }
-      if (!last) { const c = st.it.el.cloneNode(true); c.querySelectorAll('.bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove()); c.querySelectorAll('.answer, .jbox, div, p, br').forEach(x => x.after(' ')); last = c.textContent.replace(/\s+/g, ' '); }
+      if (!last) { const c = st.it.el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove()); c.querySelectorAll('.answer, .jbox, div, p, br').forEach(x => x.after(' ')); last = c.textContent.replace(/\s+/g, ' '); }
       const m = /(\d[\d,.]*\s*[×÷+−\-]\s*\d[\d,.]*(\s*[×÷+−\-]\s*\d[\d,.]*)*\s*=\s*\d[\d,.]*)/.exec(last);
       say = m ? echo(m[1].replace(/\.$/, '')) : [];
     }

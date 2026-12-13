@@ -112,6 +112,49 @@
   } });
 
 
+  /* ---------------------------------------------------------------- number-bonds: part-whole, find a part or the whole (K to G2, to 20)
+     Make it: counters on ten frames, the known part turned red (find a part), or the two parts pushed together (find
+     the whole). See it: the part-whole (cherry) model with the unknown as a gold ?. K: See it is point to the picture. */
+  const YEL = '#F2B705';
+  function bondFrames(n, col) {   // n counters on ten frames (one or two), col(i) -> color
+    const fr = n > 10 ? 2 : 1; let s = '';
+    for (let f = 0; f < fr; f++) s += frame(20 + f * (5 * C + 24), 20, i => { const k = f * 10 + i; return k < n ? { c: col(k) } : null; });
+    return svg(40 + fr * 5 * C + (fr - 1) * 24, 2 * C + 40, s);
+  }
+  function pwPic(w, a, b, ask, red) {  // whole w, parts a (left) and b (right); ask: 'a' | 'b' | 'w' shows a gold ?; red: the known red part ('a' | 'b')
+    red = red || 'a'; const R = 54, cx = 250, P = [[cx, 76, w, 'w', '#E8F0FB', 'whole'], [120, 260, a, 'a', red === 'a' ? '#FDECEC' : '#FFE07A', 'part'], [380, 260, b, 'b', red === 'b' ? '#FDECEC' : '#FFE07A', 'part']];
+    let s = `<line x1="${cx}" y1="${76 + R}" x2="120" y2="${260 - R}" stroke="${INK}" stroke-width="3"/><line x1="${cx}" y1="${76 + R}" x2="380" y2="${260 - R}" stroke="${INK}" stroke-width="3"/>`;
+    for (const [x, y, v, k, bg, lab] of P) { const q = k === ask;
+      s += `<circle cx="${x}" cy="${y}" r="${R}" fill="${q ? '#FFF8E1' : bg}" stroke="${q ? GOLD : INK}" stroke-width="${q ? 4 : 3}"/>` + txt(x, y + 2, q ? '?' : v, { size: 44, w: 800, fill: q ? GOLD : k === red ? RED : k === 'w' ? INK : '#6E4300' })
+        + (k === 'w' ? txt(x + R + 14, y, lab, { size: 20, w: 600, fill: '#5F6B7A', anchor: 'start' }) : txt(x, y + R + 22, lab, { size: 20, w: 600, fill: '#5F6B7A' })); }
+    return svg(520, 350, s);
+  }
+  T.push({ id: 'number-bonds', match(t) {
+    const G = String((window.LESSON || {}).grade || '').toUpperCase(); if (!/^(K|G1|G2)$/.test(G)) return null;
+    if (/[×÷]|\d\s*of\b|\d\s*\/\s*\d|fact famil/i.test(t)) return null;   // fractions of, fact families: other types
+    const many = (t.match(/=/g) || []).length > 1;   // several facts in one problem: no one model
+    let w = null, a = null, b = null, m, left = false;   // left: the unknown part is written first (_ + 8 = 10)   // find a part: w and a known; find the whole: a and b known
+    if ((m = /parts are (\d+) and (\d+)/i.exec(t)) || (m = /(\d+) is a part\.? (\d+) is a part/i.exec(t)) || (m = /(\d+) [a-z]+ and (\d+) [a-z]+\. How many in all/i.exec(t))) { a = +m[1]; b = +m[2]; }
+    else if ((m = /whole is (\d+)\.? (?:One |The )?(?:one )?part is (\d+)/i.exec(t)) || (m = /whole is (\d+)\.? (\d+) is a part/i.exec(t))) { w = +m[1]; a = +m[2]; }
+    else if ((m = /(\d+) and make (\d+)/i.exec(t))) { w = +m[2]; a = +m[1]; }
+    else if (many) return null;
+    else if ((m = /(?:^|[^\d+=] )(\d+) \+ = (\d+)(?! *[+−\d])/.exec(t)) || (m = /(?:^|[^\d] )\+ (\d+) = (\d+)/.exec(t))) { w = +m[2]; a = +m[1]; left = !/(\d+) \+ = /.test(m[0]); }
+    else if ((m = /(\d+) = \+ (\d+)/.exec(t)) || (m = /(\d+) = (\d+) \+(?! *\d)/.exec(t))) { w = +m[1]; a = +m[2]; left = / = \+ /.test(m[0]); }
+    else return null;
+    const K = G === 'K';
+    if (w != null) { if (!(w <= 20 && a < w && a >= 0)) return null; const r = w - a;
+      return { type: 'number-bonds',
+        make: [{ text: `Count out ${w} counters.`, pic: () => bondFrames(w, () => YEL) },
+          { text: `Turn ${a} counter${a === 1 ? '' : 's'} red.`, pic: () => bondFrames(w, i => i < a ? RED : YEL) }],
+        see: [{ text: K ? `Point to the whole, ${w}. Point to the part, ${a}.` : `Draw a part-whole model. Whole ${w}, part ${a}.`, pic: () => left ? pwPic(w, r, a, 'a', 'b') : pwPic(w, a, r, 'b') }] };
+    }
+    if (!(a + b <= 20)) return null;
+    return { type: 'number-bonds',
+      make: [{ text: `Put ${a} red and ${b} yellow counters.`, pic: () => bondFrames(a + b, i => i < a ? RED : YEL) },
+        { text: 'Push them together. Count them all.', pic: () => bondFrames(a + b, i => i < a ? RED : YEL) }],
+      see: [{ text: K ? `Point to the parts, ${a} and ${b}.` : `Draw a part-whole model. Parts ${a} and ${b}.`, pic: () => pwPic(a + b, a, b, 'w') }] };
+  } });
+
   /* ---------------------------------------------------------------- times-table-array: multiply and divide facts
      Make it: counters in rows (a rows of b); division deals onto plates (shared equally into n) or rings groups of n
      (n in each, fit in, groups of n): L5 decision Q3. See it: the dot array counted row by row, or the grid split where
@@ -206,7 +249,7 @@
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
   function words(el) {
-    const c = el.cloneNode(true); c.querySelectorAll('.answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
+    const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
     c.querySelectorAll('div, p, br, li, .jbox').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
