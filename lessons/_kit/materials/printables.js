@@ -158,6 +158,16 @@
         (['6', '9'].includes(t) ? ln(x + w / 2 - 8, y + h - 9, x + w / 2 + 8, y + h - 9, { sw: 1.4 }) : ''); }),
       { title: 'Digit cards and sign cards', how: CUT })];
   }
+  // a riyal note (Ana 13 Dec, "improved riyal notes"): value color, light inner frame, big "QR 5", the word, corner numbers.
+  // Plain value cards, not copies of real notes. The lesson pictures (lessons.py _note) use the same design and colors.
+  const NOTE_C = { 1: '#e3d3b0', 5: '#f3bf98', 10: '#b5dcaa', 50: '#f4b3ac', 100: '#cfbfea', 200: '#acdcd5', 500: '#f2da82' };
+  function noteCard(x, y, v, w, h) {
+    const k = h / 40, big = String(v).length > 2 ? 12.5 : 15;
+    return rect(x, y, w, h, { f: NOTE_C[v] || '#e6e6e6', sw: 0.7 * k, rx: 2.5 * k }) +
+      `<rect x="${r1(x + 3 * k)}" y="${r1(y + 3 * k)}" width="${r1(w - 6 * k)}" height="${r1(h - 6 * k)}" rx="${r1(1.6 * k)}" fill="#ffffff" fill-opacity=".55" stroke="${C.ink}" stroke-width="${r1(0.3 * k)}"/>` +
+      tx(x + w / 2, y + h * 0.6, 'QR ' + v, big * k, { b: 1 }) + tx(x + w / 2, y + h * 0.83, v === 1 ? '1 riyal' : v + ' riyals', 4.8 * k) +
+      tx(x + 9 * k, y + 10.5 * k, v, 5 * k, { b: 1 }) + tx(x + w - 9 * k, y + h - 6 * k, v, 5 * k, { b: 1 });
+  }
   // 11. Qatar coins (dirhams) and notes (riyals): coins page + notes page. Plain value cards, not copies of real money.
   function money() {
     const coins = [1, 5, 10, 25, 50], cs = 30, x0 = (210 - 6 * cs) / 2;
@@ -165,11 +175,8 @@
       return circ(x + cs / 2, y + cs / 2, rad, { f: v >= 25 ? '#e9e3d0' : '#f0c98a', sw: 0.7 }) + circ(x + cs / 2, y + cs / 2, rad - 1.6, { sw: 0.3 }) +
         tx(x + cs / 2, y + cs / 2 + 0.6, v, 6.4, { b: 1 }) + tx(x + cs / 2, y + cs / 2 + 5.4, 'dirham' + (v > 1 ? 's' : ''), 2.6); }) +
       tx(105, 272, '100 dirhams = 1 riyal (QR 1)', 5, { b: 1 }), { title: 'Qatar coins (dirhams)', how: CUT });
-    const notes = [1, 5, 10, 50, 100], nc = ['#f2e1a8', '#d9c4e8', '#c9e5c5', '#f5c8b8', '#bcd8ef'], nw = 90, nh = 42, nx = (210 - 2 * nw) / 2;
-    const np = page(cells(nx, 22, 2, 6, nw, nh, (x, y, i, c, r) => { const k = r % 5, v = notes[k];
-      return rect(x + 3, y + 3, nw - 6, nh - 6, { f: nc[k], sw: 0.7, rx: 2 }) + rect(x + 6, y + 6, nw - 12, nh - 12, { sw: 0.3, rx: 1.5 }) +
-        tx(x + nw / 2, y + nh / 2 + 4, 'QR ' + v, 13, { b: 1 }) + tx(x + 14, y + 13, v, 5, { b: 1 }) + tx(x + nw - 14, y + nh - 9, v, 5, { b: 1 }) +
-        tx(x + nw / 2, y + nh - 8, v === 1 ? '1 riyal' : v + ' riyals', 3.6); }),
+    const notes = [1, 5, 10, 50, 100, 1], nw = 90, nh = 42, nx = (210 - 2 * nw) / 2;
+    const np = page(cells(nx, 22, 2, 6, nw, nh, (x, y, i, c, r) => noteCard(x + 3, y + 1, notes[r], nw - 6, nh - 2)),
       { title: 'Qatar notes (riyals)', how: CUT });
     return [cp, np];
   }
