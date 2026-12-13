@@ -25,6 +25,13 @@ Chosen from the problem's words, its answer and its steps' equations:
   steps do), more / less than, counting sequences, small times and divide facts as equal jumps;
 - **column** method: 3-digit and bigger add / subtract, or any problem whose steps go column by column; the column of
   the step lit, the digits written as the steps go, carries and exchanges in red;
+- **decimal column** (M16): every money (QR 2.50) or decimal add / subtract of two amounts: the points lined up in a
+  column of their own (riyals / dirhams over the places for money; ones . tenths hundredths otherwise; a 0 written to hold
+  an empty place), each place from the right with the exchange shown (old digit crossed out, new amount above), "Bring
+  the point straight down", then the last place and "So ..."; Why: the points line up (subtraction: the check by adding
+  back). Not where the lesson teaches a mental strategy (count on, make 1, jumps, round and adjust, known facts), nor
+  for QR 3 and 45 dh (riyals and dirhams apart). Counts: `node lessons/_kit/money_column_scan.js --write` gives
+  `handoff/money-column/LIST.md`;
 - **place-value chart** (compare, order, digit value, tens and ones): the place the step names lit; base-ten blocks
   (flats, rods, cubes) under one number below 1,000;
 - **equal groups** circled one by one with the count under each (times and divide facts up to 60);
