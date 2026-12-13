@@ -428,7 +428,7 @@ async function stations(b) {
   ok(['L', 'S', 'I'].every(k => /SCRIPT/i.test(S[k].text) && /ROUTINE/i.test(S[k].text) && /“[^”]{5,}”/.test(S[k].text)), 'each station has a script with real words and a routine');
   ok(!/carry the 1|borrow/i.test(S.L.text), 'the script leaves out the words the guide says to avoid');
   ok(S.flow.join('|') === '1. Get it|2. Answer|3. Check', 'independent flow: the same 3 steps (get it, answer, check) ' + S.flow.join(', '));
-  ok(S.mins.join() === '15*,18,20' && S.time === '15:00', 'minutes 15 / 18 / 20, 15 by default ' + S.mins.join());
+  ok(S.mins.join() === '1,3,5,10,15*,18,20,30,45' && S.time === '15:00', 'minutes 1 to 45 (Tim 11 Dec), 15 by default ' + S.mins.join());
   ok(S.rows.length === 3 && S.rows.every(r => r.length === 3) && S.rows.map(r => r[0]).sort().join() === 'Independent practice,Lesson,Small group instruction', '3 groups: each group meets each station once ' + JSON.stringify(S.rows));
   const real = h => { const m = /^lessons\/paper\/\?src=([^&]+)/.exec(h); return m ? fs.existsSync(path.join(ROOT, decodeURIComponent(m[1]))) : fs.existsSync(path.join(ROOT, h.split('#')[0], /\/$/.test(h.split('#')[0]) ? 'index.html' : '')); };
   const links = [].concat(S.L.mats, S.S.mats, S.I.mats).filter(([, h]) => h && h !== 'button');

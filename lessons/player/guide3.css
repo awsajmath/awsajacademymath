@@ -39,7 +39,8 @@ html.aplus #guide details.gsplit:not(.g3x){display:block!important}       /* its
 #guide .g3gh{font-size:13px;color:#5a6a80;margin:2px 0 4px}
 /* the best tool buttons at the very top: one compact row (the set-up label is in the button's title) */
 #guide.g3act .gbest-top{padding:5px 8px;margin-bottom:8px}
-#guide.g3act .gbest-top .gbh2{display:none}
+/* M18 (Tim 8 Dec): the row keeps its title, "Best tools for this problem", small, on its own line above the chips */
+#guide.g3act .gbest-top .gbh2{display:block;font:700 15px Lexend,sans-serif;margin:0 0 5px}
 #guide.g3act .gbest-top .gbrow{gap:6px}
 #guide.g3act .gbest-top .gbb{min-height:46px;padding:3px 12px 3px 5px;font-size:15.5px}
 #guide.g3act .gbest-top .gbsub,#guide.g3act .gbest-top .gbs{display:none}

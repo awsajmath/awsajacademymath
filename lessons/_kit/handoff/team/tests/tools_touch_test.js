@@ -307,6 +307,9 @@ async function steps(b) {
         for (let i = 1; i < out.n; i++) { st().click(); await sleep(50); }
         out.all = !!c.s.all;
         const play = c.v.bar.querySelector('[data-t="play"]'); out.play = !!play && !play.hidden && getComputedStyle(play).display !== 'none';
+        // Play steps (Tim, 12 Dec): the steps play when the button is pressed, never by themselves
+        out.selfPlay = !!(c.stp && c.stp.play);
+        if (out.play && !out.selfPlay) { play.click(); await sleep(60); }
         out.playing = !!(c.stp && c.stp.play);
         const i0 = c.stp ? c.stp.i : -1; out.moved = false; for (let t = 0; t < 22; t++) { await sleep(200); if (c.stp && c.stp.i !== i0) out.moved = true; }
         c.v.bar.querySelector('[data-t="reset"]').click(); await sleep(60);
@@ -329,7 +332,7 @@ async function steps(b) {
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
       if (!rm) ok(r.hi > 0, `${tag}: the first step lights the part it is about (${r.hi} lit)`);
       ok(r.all, `${tag}: the last step is the answer (${r.n} steps)`);
-      if (!rm) { ok(r.play && r.playing && r.moved, `${tag}: after the answer the steps play by themselves with Pause / Play (button ${r.play}, playing ${r.playing}, moved ${r.moved})`); }
+      if (!rm) { ok(r.play && !r.selfPlay && r.playing && r.moved, `${tag}: Play steps plays the steps (and they never start by themselves) (button ${r.play}, by itself ${r.selfPlay}, playing ${r.playing}, moved ${r.moved})`); }
       else ok(!r.play && !r.playing && !r.moved, `${tag}: nothing plays by itself (button ${r.play}, playing ${r.playing}, moved ${r.moved})`);
       ok(r.stopped, `${tag}: Start again stops the steps`);
       ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);

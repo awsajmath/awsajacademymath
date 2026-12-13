@@ -359,6 +359,9 @@ def main():
                    'items': catalogue, 'lessons': index}, f, indent=1, ensure_ascii=False)
         f.write('\n')
     print('wrote', n, 'lessons to', OUT)
+    import importlib.util  # the served copy for the kit page (lessons/materials/lists/)
+    sp = importlib.util.spec_from_file_location('materials_publish', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'materials_publish.py'))
+    mp = importlib.util.module_from_spec(sp); sp.loader.exec_module(mp); mp.main()
 
 if __name__ == '__main__':
     main()
