@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-bonds-to-10",
@@ -379,6 +380,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
@@ -432,7 +434,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -546,23 +548,22 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find 11 − 4. Partition 4.",
-       "form_prompt": "Find 11 − 4. Partition 4. 11 − 1 = (a) ___ 10 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Add or subtract.",
+       "form_prompt": "Add or subtract.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 3; 7",
+       "answer": "8",
        "accept": [
-        "10; 3; 7",
-        "10, 3, 7"
+        "8"
        ],
-       "paper_answer": "7",
-       "answer_full": "10; 10 − 3 = 7",
+       "paper_answer": "8",
+       "answer_full": "8 · 3 · 8",
        "points": 1,
-       "help": "Find 11 − 4. Partition 4. What is 11 minus 1? What numbers are missing in the number sentence?",
-       "read_aloud": "Find 11 − 4. Partition 4. What is 11 minus 1? What numbers are missing in the number sentence?",
+       "help": "Add or subtract.",
+       "read_aloud": "Add or subtract.",
        "model_boxes": false,
-       "answer_line": "11 − 1 = ___ 10 − ___ = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -576,8 +577,8 @@
         "url": "/lessons/g1-subtract-across-10/",
         "slug": "g1-subtract-across-10",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "pw_split"
+        "problem": "Exit ticket 2",
+        "helper": "vfacts"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -595,22 +596,23 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find 14 − 5. Draw the jumps.",
-       "form_prompt": "Find 14 − 5. Draw the jumps. 14 − 5 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find 15 − 7. Get to 10 first.",
+       "form_prompt": "Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "10; 8",
        "accept": [
-        "9"
+        "10; 8",
+        "10, 8"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "8",
+       "answer_full": "10; 8",
        "points": 1,
-       "help": "Find 14 − 5. Draw the jumps. What is 14 minus 5?",
-       "read_aloud": "Find 14 − 5. Draw the jumps. What is 14 minus 5?",
+       "help": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
+       "read_aloud": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
        "model_boxes": false,
-       "answer_line": "14 − 5 = ___",
+       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -624,8 +626,8 @@
         "url": "/lessons/g1-subtract-across-10/",
         "slug": "g1-subtract-across-10",
         "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "jl"
+        "problem": "You Do 1",
+        "helper": "TF_"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -742,6 +744,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-bonds-to-100-tens",
@@ -1145,6 +1148,7 @@
       5
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-add-and-subtract-10s",
@@ -1418,54 +1422,6 @@
        "ccss": [
         "1.NBT.C.4"
        ],
-       "prompt": "Use base 10. Find 35 + 26.",
-       "form_prompt": "Use base 10. Find 35 + 26. 35 + 26 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "61",
-       "accept": [
-        "61"
-       ],
-       "paper_answer": "11 ones = 1 ten 1 one",
-       "answer_full": "11 ones = 1 ten 1 one · 61",
-       "points": 1,
-       "help": "Use base 10. Find 35 + 26. What is 35 plus 26?",
-       "read_aloud": "Use base 10. Find 35 + 26. What is 35 plus 26?",
-       "model_boxes": false,
-       "answer_line": "35 + 26 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g1/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G1_Add_two_2digit_across_10",
-        "title": "Add two 2-digit numbers (across a 10)",
-        "url": "/lessons/g1-add-two-2-digit-numbers-across-a-10/",
-        "slug": "g1-add-two-2-digit-numbers-across-a-10",
-        "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": "TC"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g1-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.C.4"
-       ],
        "prompt": "Count the ones. Exchange 10 ones.",
        "form_prompt": "Count the ones. Exchange 10 ones. (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1488,7 +1444,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-addition-subtraction-g1/w04.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Add_two_2digit_across_10",
@@ -1498,6 +1454,54 @@
         "week": "Week 4",
         "problem": "You Do 1",
         "helper": "to_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g1-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.C.4"
+       ],
+       "prompt": "Use base 10. Find 47 + 15.",
+       "form_prompt": "Use base 10. Find 47 + 15. 47 + 15 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "12 ones = 1 ten 2 ones",
+       "answer_full": "12 ones = 1 ten 2 ones · 62",
+       "points": 1,
+       "help": "Use base 10. Find 47 + 15. What is 47 plus 15?",
+       "read_aloud": "Use base 10. Find 47 + 15. What is 47 plus 15?",
+       "model_boxes": false,
+       "answer_line": "47 + 15 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g1/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G1_Add_two_2digit_across_10",
+        "title": "Add two 2-digit numbers (across a 10)",
+        "url": "/lessons/g1-add-two-2-digit-numbers-across-a-10/",
+        "slug": "g1-add-two-2-digit-numbers-across-a-10",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "TC"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

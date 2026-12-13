@@ -34,6 +34,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-count-objects",
@@ -244,6 +245,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-recognise-numbers-as-words",
@@ -296,20 +298,20 @@
        "ccss": [
         "K.CC.A.3"
        ],
-       "prompt": "Draw two counters.",
-       "form_prompt": "Draw two counters. How many do you draw? Type the number.",
+       "prompt": "Circle four cubes.",
+       "form_prompt": "Circle four cubes. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "2 counters",
-       "answer_full": "2 counters",
+       "paper_answer": "Any 4 cubes circled",
+       "answer_full": "Any 4 cubes circled.",
        "points": 1,
-       "help": "Draw two counters.",
-       "read_aloud": "Draw two counters.",
+       "help": "Circle four cubes.",
+       "read_aloud": "Circle four cubes.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -325,8 +327,8 @@
         "url": "/lessons/k-recognise-numbers-as-words/",
         "slug": "k-recognise-numbers-as-words",
         "week": "W02",
-        "problem": "You Do 4",
-        "helper": "EMPTY"
+        "problem": "You Do 5",
+        "helper": "cubes"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -558,6 +560,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-count-backwards-within-10",
@@ -924,6 +927,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-less-than-greater-than-equal-to",
@@ -1075,37 +1079,35 @@
        "ccss": [
         "K.CC.A.3"
        ],
-       "prompt": "Circle four cubes.",
-       "form_prompt": "Circle four cubes. How many do you circle? Type the number.",
+       "prompt": "Write the numeral for each word.",
+       "form_prompt": "Write the numeral for each word. eight (a) ___ three (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "8; 3",
        "accept": [
-        "4"
+        "8; 3",
+        "8, 3"
        ],
-       "paper_answer": "Any 4 cubes circled",
-       "answer_full": "Any 4 cubes circled.",
+       "paper_answer": "8",
+       "answer_full": "8 · 3",
        "points": 1,
-       "help": "Circle four cubes.",
-       "read_aloud": "Circle four cubes.",
+       "help": "Write the numeral for each word.",
+       "read_aloud": "Write the numeral for each word.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "eight ___ three ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w04.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "K_Recognise_numbers_as_words",
         "title": "Recognize numbers as words",
         "url": "/lessons/k-recognise-numbers-as-words/",
         "slug": "k-recognise-numbers-as-words",
         "week": "W02",
-        "problem": "You Do 5",
-        "helper": "cubes"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1184,6 +1186,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-order-objects-and-numbers",
@@ -1500,6 +1503,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-1-more-and-1-less",
@@ -1547,7 +1551,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1558,22 +1562,22 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "There are 15 cars. 1 car goes. How many cars are left?",
-       "form_prompt": "There are 15 cars. 1 car goes. How many cars are left? 1 less than 15 is ___ .",
+       "prompt": "Color 1 more than 14 on the track.",
+       "form_prompt": "Color 1 more than 14 on the track. 1 more than 14 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "15",
        "accept": [
-        "14"
+        "15"
        ],
-       "paper_answer": "1 less than 15 is 14",
-       "answer_full": "1 less than 15 is 14.",
+       "paper_answer": "Color 15",
+       "answer_full": "Color 15. 1 more than 14 is 15.",
        "points": 1,
-       "help": "There are 15 cars. 1 car goes. How many cars are left? What is 1 less than 15?",
-       "read_aloud": "There are 15 cars. 1 car goes. How many cars are left? What is 1 less than 15?",
+       "help": "Color 1 more than 14 on the track. What is 1 more than 14?",
+       "read_aloud": "Color 1 more than 14 on the track. What is 1 more than 14?",
        "model_boxes": false,
-       "answer_line": "1 less than 15 is ___ .",
+       "answer_line": "1 more than 14 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1587,8 +1591,8 @@
         "url": "/lessons/k-1-more-and-1-less/",
         "slug": "k-1-more-and-1-less",
         "week": "W06",
-        "problem": "You Do 4",
-        "helper": "objs"
+        "problem": "You Do 5",
+        "helper": "T"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1815,6 +1819,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-estimate-on-a-number-line-to-20",
@@ -2138,6 +2143,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-count-from-20-to-50",
@@ -2511,6 +2517,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-1-more-1-less",
@@ -2839,6 +2846,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-tens-to-100",
@@ -3154,6 +3162,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-part-whole-model",
@@ -3369,22 +3378,22 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "The whole is 7. One part is 5. Find the other part.",
-       "form_prompt": "The whole is 7. One part is 5. Find the other part. 5 + ___ = 7",
+       "prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no.",
+       "form_prompt": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. Yes No 3 + 1 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "4",
        "accept": [
-        "2"
+        "4"
        ],
-       "paper_answer": "2",
-       "answer_full": "2. 5 + 2 = 7",
+       "paper_answer": "No",
+       "answer_full": "No. 3 + 1 = 4, not 3. A bond to 3 is e.g. 2 + 1",
        "points": 1,
-       "help": "The whole is 7. One part is 5. Find the other part. What number is missing in 5 plus box equals 7?",
-       "read_aloud": "The whole is 7. One part is 5. Find the other part. What number is missing in 5 plus box equals 7?",
+       "help": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
+       "read_aloud": "Tiny says 3 + 1 is a bond to 3. Is Tiny right? Circle yes or no. What is 3 plus 1?",
        "model_boxes": false,
-       "answer_line": "5 + ___ = 7",
+       "answer_line": "Yes No 3 + 1 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3398,14 +3407,15 @@
         "url": "/lessons/k-number-bonds-within-10/",
         "slug": "k-number-bonds-within-10",
         "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "pw"
+        "problem": "Exit ticket 2",
+        "helper": "crow"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "6": "5",
-        "8": "7"
+        "5": "3",
+        "4": "2",
+        "6": "4"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3529,6 +3539,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-number-bonds-to-10",
@@ -3791,6 +3802,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-addition-add-more",
@@ -4108,6 +4120,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-fact-families-the-eight-facts",
@@ -4122,7 +4135,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
@@ -4138,19 +4151,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W14 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W14 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4212,22 +4219,22 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Find the other part.",
-       "form_prompt": "Find the other part. 6 − 2 = ___",
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 7 − 6 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4. 6 − 2 = 4",
+       "paper_answer": "1",
+       "answer_full": "1. 7 − 6 = 1",
        "points": 1,
-       "help": "Find the other part. What is 6 minus 2?",
-       "read_aloud": "Find the other part. What is 6 minus 2?",
+       "help": "Find the missing part. What is 7 minus 6?",
+       "read_aloud": "Find the missing part. What is 7 minus 6?",
        "model_boxes": false,
-       "answer_line": "6 − 2 = ___",
+       "answer_line": "7 − 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4241,12 +4248,15 @@
         "url": "/lessons/k-subtraction-find-a-part/",
         "slug": "k-subtraction-find-a-part",
         "week": "W14",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 4",
         "helper": "pw_small"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "7": "6",
+        "8": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4370,10 +4380,11 @@
      "key": "quiz-k-priority/w15-key.pdf",
      "html": "quiz-k-priority/w15.html",
      "key_html": "quiz-k-priority/w15-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-subtraction-take-away-cross-out-how-many-left",
@@ -4409,7 +4420,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4420,20 +4431,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "4 frogs. 1 jumps away. Complete the sentence.",
-       "form_prompt": "4 frogs. 1 jumps away. Complete the sentence. Now there are ___ .",
+       "prompt": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left.",
+       "form_prompt": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left. Now there are ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
-       "paper_answer": "Now there are 3",
-       "answer_full": "Now there are 3. (First there were 4. Then 1 was taken away.)",
+       "paper_answer": "Cross out 3",
+       "answer_full": "Cross out 3. First 7, then 3 taken away, now 4.",
        "points": 1,
-       "help": "4 frogs. 1 jumps away. Complete the sentence. What are now there?",
-       "read_aloud": "4 frogs. 1 jumps away. Complete the sentence. What are now there?",
+       "help": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left. What are now there?",
+       "read_aloud": "7 apples. 3 are eaten. Cross out 3 apples. Count how many are left. What are now there?",
        "model_boxes": false,
        "answer_line": "Now there are ___ .",
        "scoring": "auto",
@@ -4449,14 +4460,15 @@
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
         "slug": "k-subtraction-take-away-cross-out-how-many-left",
         "week": "W15",
-        "problem": "You Do 1",
-        "helper": "take_row"
+        "problem": "You Do 4",
+        "helper": "plain_row"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "5": "4",
-        "4": "3"
+        "4": "3",
+        "9": "7",
+        "5": "4"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4521,25 +4533,22 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "The jumps show 5 − 2. Circle the answer.",
-       "form_prompt": "The jumps show 5 − 2. Circle the answer.",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 8 − 3 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2",
-        "3"
-       ],
-       "answer": "3",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "3"
+        "5"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "8 − 3 = 5",
+       "answer_full": "8 − 3 = 5",
        "points": 1,
-       "help": "The jumps show 5 − 2. Circle the answer. Is it 2 or 3?",
-       "read_aloud": "The jumps show 5 − 2. Circle the answer. Is it 2 or 3?",
+       "help": "Use the number line. Complete the subtraction. What is 8 minus 3?",
+       "read_aloud": "Use the number line. Complete the subtraction. What is 8 minus 3?",
        "model_boxes": false,
-       "answer_line": "2 3",
+       "answer_line": "8 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4553,15 +4562,15 @@
         "url": "/lessons/k-subtraction-on-a-number-line/",
         "slug": "k-subtraction-on-a-number-line",
         "week": "W15",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "nl10"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "3": "2",
-        "5": "3",
-        "8": "5"
+        "2": "3",
+        "9": "8",
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4689,6 +4698,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-add-or-subtract-1-or-2",
@@ -4954,6 +4964,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-add-by-counting-on-within-20",
@@ -5222,6 +5233,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-subtraction-counting-back",
@@ -5274,7 +5286,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5383,22 +5395,22 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw the same on the empty plate. Complete.",
-       "form_prompt": "Draw the same on the empty plate. Complete. Double 3 is ___ .",
+       "prompt": "Draw the same on the empty ten frame. Complete.",
+       "form_prompt": "Draw the same on the empty ten frame. Complete. Double 7 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "14",
        "accept": [
-        "6"
+        "14"
        ],
-       "paper_answer": "Draw 3",
-       "answer_full": "Draw 3. Double 3 is 6.",
+       "paper_answer": "Draw 7",
+       "answer_full": "Draw 7. Double 7 is 14.",
        "points": 1,
-       "help": "Draw the same on the empty plate. Complete. What is double 3?",
-       "read_aloud": "Draw the same on the empty plate. Complete. What is double 3?",
+       "help": "Draw the same on the empty ten frame. Complete. What is double 7?",
+       "read_aloud": "Draw the same on the empty ten frame. Complete. What is double 7?",
        "model_boxes": false,
-       "answer_line": "Double 3 is ___ .",
+       "answer_line": "Double 7 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5412,8 +5424,8 @@
         "url": "/lessons/k-make-doubles/",
         "slug": "k-make-doubles",
         "week": "W18",
-        "problem": "You Do 3",
-        "helper": "plates"
+        "problem": "You Do 5",
+        "helper": "TF2"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5602,6 +5614,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-understand-11-12-and-13",
@@ -5929,22 +5942,23 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Use the number line. Complete the subtraction.",
-       "form_prompt": "Use the number line. Complete the subtraction. 8 − 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the subtraction for the jumps.",
+       "form_prompt": "Write the subtraction for the jumps. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "6; 5; 1",
        "accept": [
-        "5"
+        "6; 5; 1",
+        "6, 5, 1"
        ],
-       "paper_answer": "8 − 3 = 5",
-       "answer_full": "8 − 3 = 5",
+       "paper_answer": "6 − 5 = 1",
+       "answer_full": "6 − 5 = 1",
        "points": 1,
-       "help": "Use the number line. Complete the subtraction. What is 8 minus 3?",
-       "read_aloud": "Use the number line. Complete the subtraction. What is 8 minus 3?",
+       "help": "Write the subtraction for the jumps. What numbers are missing in the number sentence?",
+       "read_aloud": "Write the subtraction for the jumps. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "8 − 3 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5958,15 +5972,14 @@
         "url": "/lessons/k-subtraction-on-a-number-line/",
         "slug": "k-subtraction-on-a-number-line",
         "week": "W15",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "nl10"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2": "3",
-        "9": "8",
-        "7": "5"
+        "7": "5",
+        "8": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5987,6 +6000,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-count-by-making-groups-of-tens",
@@ -6143,22 +6157,22 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Match each double to its addition.",
-       "form_prompt": "Match each double to its addition. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Draw the same on the empty ten frame. Complete.",
+       "form_prompt": "Draw the same on the empty ten frame. Complete. Double 7 is ___ .",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "14",
        "accept": [
-        "1"
+        "14"
        ],
-       "paper_answer": "Double 1 → 1 + 1",
-       "answer_full": "Double 1 → 1 + 1. Double 4 → 4 + 4. Double 6 → 6 + 6.",
+       "paper_answer": "Draw 7",
+       "answer_full": "Draw 7. Double 7 is 14.",
        "points": 1,
-       "help": "Match each double to its addition.",
-       "read_aloud": "Match each double to its addition.",
+       "help": "Draw the same on the empty ten frame. Complete. What is double 7?",
+       "read_aloud": "Draw the same on the empty ten frame. Complete. What is double 7?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Double 7 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6172,8 +6186,8 @@
         "url": "/lessons/k-make-doubles/",
         "slug": "k-make-doubles",
         "week": "W18",
-        "problem": "You Do 4",
-        "helper": "match"
+        "problem": "You Do 5",
+        "helper": "TF2"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6252,6 +6266,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-partition-into-tens-and-ones",
@@ -6580,6 +6595,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-compare-lengths-and-heights",
@@ -6804,6 +6820,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-heavier-and-lighter",
@@ -6863,22 +6880,25 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "The scale is level. Circle the words.",
-       "form_prompt": "The scale is level. Circle the words.",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "the same",
-       "accept": [
-        "the same"
+       "kind": "choice",
+       "choices": [
+        "clip",
+        "book"
        ],
-       "paper_answer": "the same",
-       "answer_full": "the same",
+       "answer": "the book",
+       "accept": [
+        "the book"
+       ],
+       "paper_answer": "the book",
+       "answer_full": "the book",
        "points": 1,
-       "help": "The scale is level. Circle the words.",
-       "read_aloud": "The scale is level. Circle the words.",
+       "help": "Circle the heavier one. Is it clip or book?",
+       "read_aloud": "Circle the heavier one. Is it clip or book?",
        "model_boxes": false,
-       "answer_line": "the same not the same",
+       "answer_line": "clip book",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6892,10 +6912,10 @@
         "url": "/lessons/k-heavier-and-lighter/",
         "slug": "k-heavier-and-lighter",
         "week": "W23",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "balance"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6962,23 +6982,22 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "form_prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "False",
+       "answer": "5",
        "accept": [
-        "False",
-        "false"
+        "5"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. The balloon is 1 cube; the ball is 3 cubes.",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "read_aloud": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "help": "Count the cubes. How many cubes?",
+       "read_aloud": "Count the cubes. How many cubes?",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6992,13 +7011,13 @@
         "url": "/lessons/k-compare-mass/",
         "slug": "k-compare-mass",
         "week": "W23",
-        "problem": "You Do 6",
-        "helper": "pair"
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3"
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7128,6 +7147,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-measure-capacity",
@@ -7348,6 +7368,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-compare-capacity",
@@ -7401,7 +7422,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -7412,24 +7433,24 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the container with the smaller capacity.",
-       "form_prompt": "Circle the container with the smaller capacity.",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "A",
         "B"
        ],
-       "answer": "B",
+       "answer": "A",
        "accept": [
-        "B",
-        "b"
+        "A",
+        "a"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "A",
+       "answer_full": "A",
        "points": 1,
-       "help": "Circle the container with the smaller capacity. Is it A or B?",
-       "read_aloud": "Circle the container with the smaller capacity. Is it A or B?",
+       "help": "Circle the container with the greater capacity. Is it A or B?",
+       "read_aloud": "Circle the container with the greater capacity. Is it A or B?",
        "model_boxes": false,
        "answer_line": "A B",
        "scoring": "auto",
@@ -7445,7 +7466,7 @@
         "url": "/lessons/k-compare-capacity/",
         "slug": "k-compare-capacity",
         "week": "W25",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
@@ -7682,6 +7703,13 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "k-ordinal-numbers",
+       "title": "Ordinal numbers",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "k-describe-position-forwards-and-backwards",
@@ -7960,6 +7988,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-recognise-and-name-3d-shapes",
@@ -8008,7 +8037,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8020,8 +8049,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Circle all the pyramids.",
-       "form_prompt": "Circle all the pyramids. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the cone.",
+       "form_prompt": "Circle the cone. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -8029,11 +8058,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Circle all the pyramids.",
-       "read_aloud": "Circle all the pyramids.",
+       "help": "Circle the cone.",
+       "read_aloud": "Circle the cone.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -8049,7 +8078,7 @@
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
         "slug": "k-recognise-and-name-3d-shapes",
         "week": "W27",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "row3"
        },
        "how": "as in the lesson, no number to change",
@@ -8236,6 +8265,13 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-count-sides-on-2d-shapes",
+       "title": "Count sides on 2D shapes",
+       "why": "Its CCSS code (1.G.A.1) is above Kindergarten, so a quiz question would be off grade."
+      }
+     ],
      "lessons": [
       {
        "slug": "k-recognise-and-name-2d-shapes",
@@ -8461,6 +8497,13 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-count-vertices-on-2d-shapes",
+       "title": "Count vertices on 2D shapes",
+       "why": "Its CCSS code (1.G.A.1) is above Kindergarten, so a quiz question would be off grade."
+      }
+     ],
      "lessons": [
       {
        "slug": "g1-count-vertices-on-2d-shapes",
@@ -8685,34 +8728,41 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 7 cups ___ 2 cups",
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
        ],
-       "paper_answer": ">",
-       "answer_full": ">",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Write <, > or =.",
-       "read_aloud": "Write <, > or =.",
+       "help": "Circle the container with the greater capacity. Is it A or B?",
+       "read_aloud": "Circle the container with the greater capacity. Is it A or B?",
        "model_boxes": false,
-       "answer_line": "7 cups ___ 2 cups",
+       "answer_line": "A B",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w29.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "slug": "k-compare-capacity",
         "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8739,6 +8789,23 @@
       38
      ],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "k-days-of-the-week",
+       "title": "Days of the week",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      },
+      {
+       "slug": "k-before-and-after",
+       "title": "Before and after",
+       "why": "Its CCSS code (1.MD.B.3) is above Kindergarten, so a quiz question would be off grade."
+      },
+      {
+       "slug": "k-months-of-the-year",
+       "title": "Months of the year",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "k-build-and-draw-shapes",
@@ -8870,22 +8937,25 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "prompt": "Count the squares in the big square.",
-       "form_prompt": "Count the squares in the big square.",
+       "prompt": "Circle the shape the 2 rectangles make.",
+       "form_prompt": "Circle the shape the 2 rectangles make.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "square",
+        "circle"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (one rectangle on top of the other)",
        "points": 1,
-       "help": "Count the squares in the big square. What number is missing in box?",
-       "read_aloud": "Count the squares in the big square. What number is missing in box?",
+       "help": "Circle the shape the 2 rectangles make. Is it square or circle?",
+       "read_aloud": "Circle the shape the 2 rectangles make. Is it square or circle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "square circle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8899,8 +8969,8 @@
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "slug": "k-compose-shapes-from-smaller-shapes",
         "week": "W30",
-        "problem": "You Do 3",
-        "helper": "tiles"
+        "problem": "You Do 1",
+        "helper": "stacked_q"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-count-objects",
@@ -377,6 +378,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-count-on-from-any-number",
@@ -732,6 +734,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-compare-groups-by-matching",
@@ -1092,6 +1095,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-1-more-and-1-less",
@@ -1162,54 +1166,6 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "There are 15 cars. 1 car goes. How many cars are left?",
-       "form_prompt": "There are 15 cars. 1 car goes. How many cars are left? 1 less than 15 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "14",
-       "accept": [
-        "14"
-       ],
-       "paper_answer": "1 less than 15 is 14",
-       "answer_full": "1 less than 15 is 14.",
-       "points": 1,
-       "help": "There are 15 cars. 1 car goes. How many cars are left? What is 1 less than 15?",
-       "read_aloud": "There are 15 cars. 1 car goes. How many cars are left? What is 1 less than 15?",
-       "model_boxes": false,
-       "answer_line": "1 less than 15 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-k/w04.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_1_more_and_1_less",
-        "title": "1 more and 1 less",
-        "url": "/lessons/k-1-more-and-1-less/",
-        "slug": "k-1-more-and-1-less",
-        "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "objs"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-k-w04-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4"
-       ],
        "prompt": "Color 1 more than 14 on the track.",
        "form_prompt": "Color 1 more than 14 on the track. 1 more than 14 is ___ .",
        "form": "as on paper",
@@ -1231,7 +1187,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-k/w04.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_1_more_and_1_less",
@@ -1241,6 +1197,51 @@
         "week": "Week 4",
         "problem": "You Do 5",
         "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Say it both ways. Fill in the numbers.",
+       "form_prompt": "Say it both ways. Fill in the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12 · 13",
+       "points": 1,
+       "help": "Say it both ways. Fill in the numbers.",
+       "read_aloud": "Say it both ways. Fill in the numbers.",
+       "model_boxes": false,
+       "answer_line": "13 is 1 more than ___ . 12 is 1 less than ___ .",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "slug": "k-1-more-and-1-less",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1456,6 +1457,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-order-numbers-to-20",
@@ -1822,6 +1824,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-1-more-1-less",
@@ -2175,6 +2178,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-understand-10",
@@ -2538,6 +2542,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-understand-17-18-and-19",
@@ -2896,6 +2901,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-groups-of-tens-and-ones",

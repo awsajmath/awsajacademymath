@@ -34,6 +34,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-convert-metric-measures",
@@ -358,6 +359,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-convert-customary-units-of-weight-and-capacity",
@@ -542,13 +544,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24; 22",
+       "answer": "28; 22",
        "accept": [
-        "24; 22",
-        "24, 22"
+        "28; 22",
+        "28, 22"
        ],
-       "paper_answer": "Area: 24 square cm",
-       "answer_full": "Area: 24 square cm. Perimeter: 22 cm.",
+       "paper_answer": "Area: 28 square cm",
+       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
        "points": 1,
        "help": "Find the area and the perimeter.",
        "read_aloud": "Find the area and the perimeter.",
@@ -567,7 +569,7 @@
         "url": "/lessons/g5-area-and-perimeter/",
         "slug": "g5-area-and-perimeter",
         "week": "Week 2",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "rect"
        },
        "how": "as in the lesson, no number to change",
@@ -587,24 +589,23 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
-       "prompt": "A square has sides of 5 m. Find the area and the perimeter.",
-       "form_prompt": "A square has sides of 5 m. Find the area and the perimeter. Area = (a) ___ square m Perimeter = (b) ___ m Type the answers in order, with a ; between them.",
+       "prompt": "Find the area and the perimeter of the rectilinear shape.",
+       "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25; 20",
+       "answer": "28 cm",
        "accept": [
-        "25; 20",
-        "25, 20"
+        "28 cm"
        ],
-       "paper_answer": "Area: 25 square m",
-       "answer_full": "Area: 25 square m. Perimeter: 20 m.",
+       "paper_answer": "28 cm",
+       "answer_full": "Area: 5 × 6 = 30 and 3 × 3 = 9, so 39 square cm. Perimeter: 5 + 3 + 3 + 3 + 8 + 6 = 28 cm.",
        "points": 1,
-       "help": "A square has sides of 5 m. Find the area and the perimeter.",
-       "read_aloud": "A square has sides of 5 m. Find the area and the perimeter.",
+       "help": "Find the area and the perimeter of the rectilinear shape.",
+       "read_aloud": "Find the area and the perimeter of the rectilinear shape.",
        "model_boxes": false,
-       "answer_line": "Area = ___ square m Perimeter = ___ m",
-       "scoring": "teacher",
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -617,8 +618,8 @@
         "url": "/lessons/g5-area-and-perimeter/",
         "slug": "g5-area-and-perimeter",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "rect"
+        "problem": "Exit ticket 2",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -741,6 +742,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-volume-of-a-cuboid",

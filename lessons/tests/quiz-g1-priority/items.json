@@ -34,6 +34,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-bonds-to-10",
@@ -247,6 +248,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-add-and-subtract-1s",
@@ -306,22 +308,22 @@
         "1.OA.C.5",
         "1.NBT.C.4"
        ],
-       "prompt": "Add 3 ones.",
-       "form_prompt": "Add 3 ones. 42 + 3 = ___",
+       "prompt": "Take away 2 ones.",
+       "form_prompt": "Take away 2 ones. 57 − 2 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "55",
        "accept": [
-        "45"
+        "55"
        ],
-       "paper_answer": "45",
-       "answer_full": "45",
+       "paper_answer": "55",
+       "answer_full": "55",
        "points": 1,
-       "help": "Add 3 ones. What is 42 plus 3?",
-       "read_aloud": "Add 3 ones. What is 42 plus 3?",
+       "help": "Take away 2 ones. What is 57 minus 2?",
+       "read_aloud": "Take away 2 ones. What is 57 minus 2?",
        "model_boxes": false,
-       "answer_line": "42 + 3 = ___",
+       "answer_line": "57 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -335,7 +337,7 @@
         "url": "/lessons/g1-add-and-subtract-1s/",
         "slug": "g1-add-and-subtract-1s",
         "week": "W02",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "b10t"
        },
        "how": "as in the lesson, no number to change",
@@ -562,6 +564,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-add-by-making-10",
@@ -609,7 +612,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -670,8 +673,8 @@
         "1.OA.A.2",
         "1.OA.B.3"
        ],
-       "prompt": "",
-       "form_prompt": "",
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -682,8 +685,8 @@
        "paper_answer": "12",
        "answer_full": "12",
        "points": 1,
-       "help": "What is 9 plus 2 plus 1?",
-       "read_aloud": "What is 9 plus 2 plus 1?",
+       "help": "Work it out.",
+       "read_aloud": "Work it out.",
        "model_boxes": false,
        "answer_line": "9 + 2 + 1 =",
        "scoring": "auto",
@@ -715,23 +718,22 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find 11 − 4. Partition 4.",
-       "form_prompt": "Find 11 − 4. Partition 4. 11 − 1 = (a) ___ 10 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Add or subtract.",
+       "form_prompt": "Add or subtract.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 3; 7",
+       "answer": "8",
        "accept": [
-        "10; 3; 7",
-        "10, 3, 7"
+        "8"
        ],
-       "paper_answer": "7",
-       "answer_full": "10; 10 − 3 = 7",
+       "paper_answer": "8",
+       "answer_full": "8 · 3 · 8",
        "points": 1,
-       "help": "Find 11 − 4. Partition 4. What is 11 minus 1? What numbers are missing in the number sentence?",
-       "read_aloud": "Find 11 − 4. Partition 4. What is 11 minus 1? What numbers are missing in the number sentence?",
+       "help": "Add or subtract.",
+       "read_aloud": "Add or subtract.",
        "model_boxes": false,
-       "answer_line": "11 − 1 = ___ 10 − ___ = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -745,8 +747,8 @@
         "url": "/lessons/g1-subtract-across-10/",
         "slug": "g1-subtract-across-10",
         "week": "W03",
-        "problem": "You Do 2",
-        "helper": "pw_split"
+        "problem": "Exit ticket 2",
+        "helper": "vfacts"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -877,6 +879,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-compare-number-sentences",
@@ -924,7 +927,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1088,37 +1091,35 @@
         "1.OA.C.5",
         "1.NBT.C.4"
        ],
-       "prompt": "Take away 2 ones.",
-       "form_prompt": "Take away 2 ones. 57 − 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 34 + 5 = (a) ___ 78 − 6 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "55",
+       "answer": "39; 72",
        "accept": [
-        "55"
+        "39; 72",
+        "39, 72"
        ],
-       "paper_answer": "55",
-       "answer_full": "55",
+       "paper_answer": "72",
+       "answer_full": "39; 72",
        "points": 1,
-       "help": "Take away 2 ones. What is 57 minus 2?",
-       "read_aloud": "Take away 2 ones. What is 57 minus 2?",
+       "help": "Find the answers. What is 34 plus 5? What is 78 minus 6?",
+       "read_aloud": "Find the answers. What is 34 plus 5? What is 78 minus 6?",
        "model_boxes": false,
-       "answer_line": "57 − 2 = ___",
+       "answer_line": "34 + 5 = ___ 78 − 6 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w04.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "slug": "g1-add-and-subtract-1s",
         "week": "W02",
-        "problem": "You Do 2",
-        "helper": "b10t"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1191,10 +1192,11 @@
      "key": "quiz-g1-priority/w05-key.pdf",
      "html": "quiz-g1-priority/w05.html",
      "key_html": "quiz-g1-priority/w05-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-numbers-to-20",
@@ -1219,8 +1221,14 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W05 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W05 3",
@@ -1235,7 +1243,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 5
      },
      "items": [
       {
@@ -1246,22 +1254,23 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Subtract. Write the answer in the column.",
-       "form_prompt": "Subtract. Write the answer in the column.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count. Use the full ten frame first.",
+       "form_prompt": "Count. Use the full ten frame first. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "1; 11",
        "accept": [
-        "10"
+        "1; 11",
+        "1, 11"
        ],
-       "paper_answer": "10",
-       "answer_full": "10 (take away the 5 ones: 1 ten is left)",
+       "paper_answer": "10 + 1 = 11",
+       "answer_full": "10 + 1 = 11",
        "points": 1,
-       "help": "Subtract. Write the answer in the column.",
-       "read_aloud": "Subtract. Write the answer in the column.",
+       "help": "Count. Use the full ten frame first. What numbers are missing in the number sentence?",
+       "read_aloud": "Count. Use the full ten frame first. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1275,15 +1284,12 @@
         "url": "/lessons/g1-numbers-to-20/",
         "slug": "g1-numbers-to-20",
         "week": "W05",
-        "problem": "You Do 5",
-        "helper": "colsum"
+        "problem": "Exit ticket 1",
+        "helper": "nc"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "6": "5",
-        "16": "15"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1348,22 +1354,22 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. The number is ___ .",
+       "prompt": "Tiny says the number is 14. Is Tiny right? What is the number?",
+       "form_prompt": "Tiny says the number is 14. Is Tiny right? What is the number? Yes No The number is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "6",
        "accept": [
-        "45"
+        "6"
        ],
-       "paper_answer": "4 tens 5 ones",
-       "answer_full": "4 tens 5 ones · 45",
+       "paper_answer": "No",
+       "answer_full": "No. 86 (8 tens and 6 ones)",
        "points": 1,
-       "help": "Write the number. What is the number?",
-       "read_aloud": "Write the number. What is the number?",
+       "help": "Tiny says the number is 14. Is Tiny right? What is the number?",
+       "read_aloud": "Tiny says the number is 14. Is Tiny right? What is the number?",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": "Yes No The number is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1377,7 +1383,7 @@
         "url": "/lessons/g1-recognise-tens-and-ones/",
         "slug": "g1-recognise-tens-and-ones",
         "week": "W05",
-        "problem": "Exit ticket 1",
+        "problem": "Exit ticket 2",
         "helper": "B10"
        },
        "how": "as in the lesson, no number to change",
@@ -1557,6 +1563,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-partition-numbers-to-100",
@@ -1586,8 +1593,14 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W06 3",
@@ -1602,7 +1615,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1613,22 +1626,22 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 80 + 7 = ___",
+       "prompt": "Tiny says the whole is 59. Is Tiny right? Circle.",
+       "form_prompt": "Tiny says the whole is 59. Is Tiny right? Circle. Yes No The whole is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "87",
+       "answer": "63",
        "accept": [
-        "87"
+        "63"
        ],
-       "paper_answer": "87",
-       "answer_full": "87",
+       "paper_answer": "No",
+       "answer_full": "No. 60 + 3 = 63",
        "points": 1,
-       "help": "Find the whole. What is 80 plus 7?",
-       "read_aloud": "Find the whole. What is 80 plus 7?",
+       "help": "Tiny says the whole is 59. Is Tiny right? Circle. What is the whole?",
+       "read_aloud": "Tiny says the whole is 59. Is Tiny right? Circle. What is the whole?",
        "model_boxes": false,
-       "answer_line": "80 + 7 = ___",
+       "answer_line": "Yes No The whole is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1642,15 +1655,15 @@
         "url": "/lessons/g1-partition-numbers-to-100/",
         "slug": "g1-partition-numbers-to-100",
         "week": "W06",
-        "problem": "You Do 7",
+        "problem": "You Do 8",
         "helper": "PW"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "9": "7",
-        "50": "80",
-        "59": "87"
+        "39": "59",
+        "90": "60",
+        "93": "63"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1665,22 +1678,22 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count the cubes. Write how many.",
-       "form_prompt": "Count the cubes. Write how many. ___ cubes",
+       "prompt": "Count the cubes. Write how many in numerals and in words.",
+       "form_prompt": "Count the cubes. Write how many in numerals and in words.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "26",
+       "answer": "53",
        "accept": [
-        "26"
+        "53"
        ],
-       "paper_answer": "26 cubes",
-       "answer_full": "26 cubes",
+       "paper_answer": "53; fifty-three",
+       "answer_full": "53; fifty-three",
        "points": 1,
-       "help": "Count the cubes. Write how many. How many cubes?",
-       "read_aloud": "Count the cubes. Write how many. How many cubes?",
+       "help": "Count the cubes. Write how many in numerals and in words. What number is missing in box?",
+       "read_aloud": "Count the cubes. Write how many in numerals and in words. What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "___ cubes",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1694,14 +1707,12 @@
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
         "slug": "g1-write-numbers-to-100-in-words",
         "week": "W06",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": "cubes"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "36": "26"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1975,6 +1986,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-10s-and-1s-on-the-number-line-to-100",
@@ -2016,7 +2028,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2087,24 +2099,25 @@
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Draw an arrow to estimate 55.",
-       "form_prompt": "Draw an arrow to estimate 55. 55 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "The letters show 46, 53 and 64. Match them.",
+       "form_prompt": "The letters show 46, 53 and 64. Match them. 46 is (a) ___ 53 is (b) ___ 64 is (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "50; 60",
+       "answer": "C ·; A ·; B",
        "accept": [
-        "50; 60",
-        "50, 60"
+        "C ·; A ·; B",
+        "C ·, A ·, B",
+        "c ·; a ·; b"
        ],
-       "paper_answer": "Halfway between 50 and 60",
-       "answer_full": "Halfway between 50 and 60.",
+       "paper_answer": "46 is C",
+       "answer_full": "46 is C · 53 is A · 64 is B",
        "points": 1,
-       "help": "Draw an arrow to estimate 55.",
-       "read_aloud": "Draw an arrow to estimate 55.",
+       "help": "The letters show 46, 53 and 64. Match them.",
+       "read_aloud": "The letters show 46, 53 and 64. Match them.",
        "model_boxes": false,
-       "answer_line": "55 is between ___ and ___ .",
-       "scoring": "auto",
+       "answer_line": "46 is ___ 53 is ___ 64 is ___",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2117,15 +2130,15 @@
         "url": "/lessons/g1-estimate-numbers-on-a-number-line/",
         "slug": "g1-estimate-numbers-on-a-number-line",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 7",
         "helper": "nl"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "65": "55",
-        "60": "50",
-        "70": "60"
+        "36": "46",
+        "63": "53",
+        "84": "64"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2249,22 +2262,23 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find 14 − 5. Draw the jumps.",
-       "form_prompt": "Find 14 − 5. Draw the jumps. 14 − 5 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find 15 − 7. Get to 10 first.",
+       "form_prompt": "Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "10; 8",
        "accept": [
-        "9"
+        "10; 8",
+        "10, 8"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "8",
+       "answer_full": "10; 8",
        "points": 1,
-       "help": "Find 14 − 5. Draw the jumps. What is 14 minus 5?",
-       "read_aloud": "Find 14 − 5. Draw the jumps. What is 14 minus 5?",
+       "help": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
+       "read_aloud": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
        "model_boxes": false,
-       "answer_line": "14 − 5 = ___",
+       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2278,8 +2292,8 @@
         "url": "/lessons/g1-subtract-across-10/",
         "slug": "g1-subtract-across-10",
         "week": "W03",
-        "problem": "You Do 3",
-        "helper": "jl"
+        "problem": "You Do 1",
+        "helper": "TF_"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2303,6 +2317,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-order-objects-and-numbers",
@@ -2507,20 +2522,20 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Tiny says the whole is 59. Is Tiny right? Circle.",
-       "form_prompt": "Tiny says the whole is 59. Is Tiny right? Circle. Yes No The whole is ___ .",
+       "prompt": "Tiny says the whole is 69. Is Tiny right? Circle.",
+       "form_prompt": "Tiny says the whole is 69. Is Tiny right? Circle. Yes No The whole is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "63",
+       "answer": "83",
        "accept": [
-        "63"
+        "83"
        ],
        "paper_answer": "No",
-       "answer_full": "No. 60 + 3 = 63",
+       "answer_full": "No. 80 + 3 = 83",
        "points": 1,
-       "help": "Tiny says the whole is 59. Is Tiny right? Circle. What is the whole?",
-       "read_aloud": "Tiny says the whole is 59. Is Tiny right? Circle. What is the whole?",
+       "help": "Tiny says the whole is 69. Is Tiny right? Circle. What is the whole?",
+       "read_aloud": "Tiny says the whole is 69. Is Tiny right? Circle. What is the whole?",
        "model_boxes": false,
        "answer_line": "Yes No The whole is ___ .",
        "scoring": "auto",
@@ -2542,9 +2557,9 @@
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "39": "59",
-        "90": "60",
-        "93": "63"
+        "39": "69",
+        "90": "80",
+        "93": "83"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2620,6 +2635,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-count-on-to-120",
@@ -3016,6 +3032,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-10-more-10-less",
@@ -3238,6 +3255,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-add-and-subtract-10s",
@@ -3406,22 +3424,23 @@
        "ccss": [
         "1.NBT.C.4"
        ],
-       "prompt": "Use base 10. Find 35 + 26.",
-       "form_prompt": "Use base 10. Find 35 + 26. 35 + 26 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the ones. Exchange 10 ones.",
+       "form_prompt": "Count the ones. Exchange 10 ones. (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "61",
+       "answer": "1; and 2",
        "accept": [
-        "61"
+        "1; and 2",
+        "1, and 2"
        ],
-       "paper_answer": "11 ones = 1 ten 1 one",
-       "answer_full": "11 ones = 1 ten 1 one · 61",
+       "paper_answer": "1 ten and 2 ones",
+       "answer_full": "1 ten and 2 ones",
        "points": 1,
-       "help": "Use base 10. Find 35 + 26. What is 35 plus 26?",
-       "read_aloud": "Use base 10. Find 35 + 26. What is 35 plus 26?",
+       "help": "Count the ones. Exchange 10 ones. How many ten? How many ones?",
+       "read_aloud": "Count the ones. Exchange 10 ones. How many ten? How many ones?",
        "model_boxes": false,
-       "answer_line": "35 + 26 = ___",
+       "answer_line": "___ ten ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3435,8 +3454,8 @@
         "url": "/lessons/g1-add-two-2-digit-numbers-across-a-10/",
         "slug": "g1-add-two-2-digit-numbers-across-a-10",
         "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "TC"
+        "problem": "You Do 1",
+        "helper": "to_chart"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3576,6 +3595,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-mixed-addition-and-subtraction",
@@ -3748,23 +3768,24 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Count the vertices. Write the name.",
-       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "5; 3",
        "accept": [
-        "6"
+        "5; 3",
+        "5, 3"
        ],
-       "paper_answer": "A hexagon has 6 vertices",
-       "answer_full": "A hexagon has 6 vertices.",
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A triangle has 3 vertices.",
        "points": 1,
-       "help": "Count the vertices. Write the name.",
-       "read_aloud": "Count the vertices. Write the name.",
+       "help": "Count the vertices.",
+       "read_aloud": "Count the vertices.",
        "model_boxes": false,
-       "answer_line": "A ________ has ___ vertices.",
-       "scoring": "auto",
+       "answer_line": "A pentagon has ___ vertices. A triangle has ___ vertices.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -3777,8 +3798,8 @@
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "slug": "g1-count-vertices-on-2d-shapes",
         "week": "W12",
-        "problem": "You Do 3",
-        "helper": "pic"
+        "problem": "You Do 1",
+        "helper": "replace"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3904,6 +3925,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-draw-2d-shapes",
@@ -3963,7 +3985,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4022,22 +4044,22 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Write the sorting rule.",
-       "form_prompt": "Write the sorting rule.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Sort: triangles and pentagons.",
+       "form_prompt": "Sort: triangles and pentagons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "squares and circles",
+       "answer": "1",
        "accept": [
-        "squares and circles"
+        "1"
        ],
-       "paper_answer": "squares and circles",
-       "answer_full": "squares and circles",
+       "paper_answer": "triangles: A, D, F",
+       "answer_full": "triangles: A, D, F · pentagons: B, C, E",
        "points": 1,
-       "help": "Write the sorting rule.",
-       "read_aloud": "Write the sorting rule.",
+       "help": "Sort: triangles and pentagons.",
+       "read_aloud": "Sort: triangles and pentagons.",
        "model_boxes": false,
-       "answer_line": "________ and ________",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4051,8 +4073,8 @@
         "url": "/lessons/g1-sort-2d-shapes/",
         "slug": "g1-sort-2d-shapes",
         "week": "W13",
-        "problem": "You Do 3",
-        "helper": "hp"
+        "problem": "You Do 1",
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4123,22 +4145,22 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Mark each vertex. Count the vertices.",
-       "form_prompt": "Mark each vertex. Count the vertices. It has ___ vertices.",
+       "prompt": "Count the vertices. Write the name.",
+       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "4",
        "accept": [
-        "8"
+        "4"
        ],
-       "paper_answer": "8 vertices",
-       "answer_full": "8 vertices",
+       "paper_answer": "A square has 4 vertices",
+       "answer_full": "A square has 4 vertices.",
        "points": 1,
-       "help": "Mark each vertex. Count the vertices.",
-       "read_aloud": "Mark each vertex. Count the vertices.",
+       "help": "Count the vertices. Write the name.",
+       "read_aloud": "Count the vertices. Write the name.",
        "model_boxes": false,
-       "answer_line": "It has ___ vertices.",
+       "answer_line": "A ________ has ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4152,7 +4174,7 @@
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "slug": "g1-count-vertices-on-2d-shapes",
         "week": "W12",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
@@ -4235,6 +4257,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-sort-3d-shapes",
@@ -4462,6 +4485,13 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-recognise-2d-and-3d-shapes",
+       "title": "Recognize 2D and 3D shapes",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "g1-recognise-2d-and-3d-shapes",
@@ -4687,6 +4717,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-introduction-to-parts-and-whole",
@@ -4746,7 +4777,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4964,22 +4995,22 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Circle the shapes with 4 vertices.",
-       "form_prompt": "Circle the shapes with 4 vertices. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the vertices. Write the name.",
+       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "B, C and E",
-       "answer_full": "B, C and E",
+       "paper_answer": "A hexagon has 6 vertices",
+       "answer_full": "A hexagon has 6 vertices.",
        "points": 1,
-       "help": "Circle the shapes with 4 vertices.",
-       "read_aloud": "Circle the shapes with 4 vertices.",
+       "help": "Count the vertices. Write the name.",
+       "read_aloud": "Count the vertices. Write the name.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A ________ has ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4993,8 +5024,8 @@
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "slug": "g1-count-vertices-on-2d-shapes",
         "week": "W12",
-        "problem": "You Do 5",
-        "helper": "pics"
+        "problem": "You Do 3",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5018,6 +5049,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-find-a-half",
@@ -5350,6 +5382,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-find-the-whole",
@@ -5630,6 +5663,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-recognise-three-quarters",
@@ -5858,6 +5892,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-measure-length-using-objects",
@@ -6130,6 +6165,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-compare-lengths-and-heights",
@@ -6403,6 +6439,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-o-clock-and-half-past",
@@ -6463,20 +6500,21 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Draw the hands. Show 9:30.",
-       "form_prompt": "Draw the hands. Show 9:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2; 00",
        "accept": [
-        "1"
+        "2; 00",
+        "2, 00"
        ],
-       "paper_answer": "minute hand to 6; hour hand halfway between 9 and 10",
-       "answer_full": "minute hand to 6; hour hand halfway between 9 and 10",
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
        "points": 1,
-       "help": "Draw the hands. Show 9:30.",
-       "read_aloud": "Draw the hands. Show 9:30.",
+       "help": "Write the time.",
+       "read_aloud": "Write the time.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6492,8 +6530,8 @@
         "url": "/lessons/g1-o-clock-and-half-past/",
         "slug": "g1-o-clock-and-half-past",
         "week": "W22",
-        "problem": "You Do 4",
-        "helper": "clock_digi"
+        "problem": "You Do 3",
+        "helper": "clk"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6621,6 +6659,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-minutes-in-an-hour",
@@ -6685,7 +6724,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -6898,28 +6937,22 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle all the clocks that show half past.",
-       "form_prompt": "Circle all the clocks that show half past.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "answer": "A and C",
+       "prompt": "Draw the hands. Show 9:30.",
+       "form_prompt": "Draw the hands. Show 9:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "A and C",
-        "a and c"
+        "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "minute hand to 6; hour hand halfway between 9 and 10",
+       "answer_full": "minute hand to 6; hour hand halfway between 9 and 10",
        "points": 1,
-       "help": "Circle all the clocks that show half past. Is it A, B, C or D?",
-       "read_aloud": "Circle all the clocks that show half past. Is it A, B, C or D?",
+       "help": "Draw the hands. Show 9:30.",
+       "read_aloud": "Draw the hands. Show 9:30.",
        "model_boxes": false,
-       "answer_line": "A B C D",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6933,8 +6966,8 @@
         "url": "/lessons/g1-o-clock-and-half-past/",
         "slug": "g1-o-clock-and-half-past",
         "week": "W22",
-        "problem": "You Do 5",
-        "helper": "clocks"
+        "problem": "You Do 4",
+        "helper": "clock_digi"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7010,6 +7043,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-draw-pictograms-1-1",
@@ -7119,28 +7153,28 @@
        "ccss": [
         "1.MD.B.3"
        ],
-       "prompt": "Circle the time.",
-       "form_prompt": "Circle the time.",
+       "prompt": "Circle all the clocks that show half past.",
+       "form_prompt": "Circle all the clocks that show half past.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 5 o’clock",
-        "b) half past 5",
-        "c) half past 6"
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "answer": "b) half past 5",
+       "answer": "A and C",
        "accept": [
-        "b) half past 5",
-        "b",
-        "half past 5"
+        "A and C",
+        "a and c"
        ],
-       "paper_answer": "b) half past 5",
-       "answer_full": "b) half past 5",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Circle the time. Is it a) 5 o’clock, b) half past 5 or c) half past 6?",
-       "read_aloud": "Circle the time. Is it a) 5 o’clock, b) half past 5 or c) half past 6?",
+       "help": "Circle all the clocks that show half past. Is it A, B, C or D?",
+       "read_aloud": "Circle all the clocks that show half past. Is it A, B, C or D?",
        "model_boxes": false,
-       "answer_line": "a) 5 o’clock b) half past 5 c) half past 6",
+       "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7154,8 +7188,8 @@
         "url": "/lessons/g1-o-clock-and-half-past/",
         "slug": "g1-o-clock-and-half-past",
         "week": "W22",
-        "problem": "You Do 6",
-        "helper": "clk"
+        "problem": "You Do 5",
+        "helper": "clocks"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7233,6 +7267,13 @@
       33
      ],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-doubling-and-halving",
+       "title": "Doubling and halving",
+       "why": "Its CCSS code (2.OA.C.3, 3.OA.A.1) is above Grade 1, so a quiz question would be off grade."
+      }
+     ],
      "lessons": [
       {
        "slug": "g1-interpret-pictograms-1-1",

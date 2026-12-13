@@ -34,6 +34,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-numbers-to-1000000",
@@ -308,6 +309,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-number-line-to-10000000",
@@ -678,6 +680,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
@@ -1025,6 +1028,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-division-using-factors",
@@ -1413,6 +1417,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-solve-problems-with-division",
@@ -1739,6 +1744,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-place-value-integers-and-decimals",
@@ -2052,6 +2058,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
@@ -2109,7 +2116,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2280,12 +2287,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6.15",
+       "answer": "1.44",
        "accept": [
-        "6.15"
+        "1.44"
        ],
-       "paper_answer": "6.15",
-       "answer_full": "6.15",
+       "paper_answer": "1.44",
+       "answer_full": "1.44",
        "points": 1,
        "help": "Subtract in columns.",
        "read_aloud": "Subtract in columns.",
@@ -2304,15 +2311,15 @@
         "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
         "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "colsub"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2.18": "1.18",
-        "7.43": "7.33",
-        "5.25": "6.15"
+        "3.42": "5.42",
+        "5.86": "6.86",
+        "2.44": "1.44"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2492,6 +2499,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multiply-by-10-100-and-1000",
@@ -2870,6 +2878,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multiply-decimals-by-decimals",
@@ -3261,6 +3270,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-mental-calculations-and-estimation",
@@ -3371,21 +3381,21 @@
        "ccss": [
         "5.G.A.1"
        ],
-       "prompt": "Find the point at (7, 2). Write its letter.",
-       "form_prompt": "Find the point at (7, 2). Write its letter.",
+       "prompt": "Write 2 more points on the line through A and B.",
+       "form_prompt": "Write 2 more points on the line through A and B.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "Q",
+       "answer": "Any",
        "accept": [
-        "Q",
-        "q"
+        "Any",
+        "any"
        ],
-       "paper_answer": "Q",
-       "answer_full": "Q",
+       "paper_answer": "Any",
+       "answer_full": "Any (x, 5), for example (6, 5) and (9, 5).",
        "points": 1,
-       "help": "Find the point at (7, 2). Write its letter.",
-       "read_aloud": "Find the point at (7, 2). Write its letter.",
+       "help": "Write 2 more points on the line through A and B.",
+       "read_aloud": "Write 2 more points on the line through A and B.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3401,7 +3411,7 @@
         "url": "/lessons/g4-read-and-plot-coordinates/",
         "slug": "g4-read-and-plot-coordinates",
         "week": "W10",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
@@ -3536,6 +3546,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-the-first-quadrant",
@@ -3810,6 +3821,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-add-and-subtract-simple-fractions",
@@ -4036,6 +4048,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-add-and-subtract-any-two-fractions",
@@ -4321,6 +4334,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-subtract-mixed-numbers",
@@ -4392,7 +4406,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4455,22 +4469,29 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "5 1/4",
-       "accept": [
-        "5 1/4"
+       "kind": "choice",
+       "choices": [
+        "a) 4 1/2",
+        "b) 3/24",
+        "c) 18/24",
+        "d) 3 1/4"
        ],
-       "paper_answer": "5 1/4",
-       "answer_full": "5 1/4",
+       "answer": "a) 4 1/2",
+       "accept": [
+        "a) 4 1/2",
+        "a",
+        "4 1/2"
+       ],
+       "paper_answer": "a) 4 1/2",
+       "answer_full": "a) 4 1/2 (18/4 = 4 2/4 = 4 1/2)",
        "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
+       "help": "Circle the answer. Is it a) 4 1/2, b) 3/24, c) 18/24 or d) 3 1/4?",
+       "read_aloud": "Circle the answer. Is it a) 4 1/2, b) 3/24, c) 18/24 or d) 3 1/4?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) 4 1/2 b) 3/24 c) 18/24 d) 3 1/4",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4484,8 +4505,8 @@
         "url": "/lessons/g5-multiply-fractions-by-integers/",
         "slug": "g5-multiply-fractions-by-integers",
         "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 4",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4659,6 +4680,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multiplication-as-scaling",
@@ -4717,7 +4739,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4932,29 +4954,22 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Circle the answer.",
-       "form_prompt": "Circle the answer.",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 4 1/2",
-        "b) 3/24",
-        "c) 18/24",
-        "d) 3 1/4"
-       ],
-       "answer": "a) 4 1/2",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "6/7",
        "accept": [
-        "a) 4 1/2",
-        "a",
-        "4 1/2"
+        "6/7"
        ],
-       "paper_answer": "a) 4 1/2",
-       "answer_full": "a) 4 1/2 (18/4 = 4 2/4 = 4 1/2)",
+       "paper_answer": "6/7",
+       "answer_full": "6/7",
        "points": 1,
-       "help": "Circle the answer. Is it a) 4 1/2, b) 3/24, c) 18/24 or d) 3 1/4?",
-       "read_aloud": "Circle the answer. Is it a) 4 1/2, b) 3/24, c) 18/24 or d) 3 1/4?",
+       "help": "Find the product.",
+       "read_aloud": "Find the product.",
        "model_boxes": false,
-       "answer_line": "a) 4 1/2 b) 3/24 c) 18/24 d) 3 1/4",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4968,8 +4983,8 @@
         "url": "/lessons/g5-multiply-fractions-by-integers/",
         "slug": "g5-multiply-fractions-by-integers",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "E"
+        "problem": "You Do 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5046,6 +5061,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-mixed-questions-with-fractions",
@@ -5377,6 +5393,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
@@ -5699,6 +5716,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-metric-measures",
@@ -5915,12 +5933,12 @@
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
-       "answer": "6/7",
+       "answer": "8/9",
        "accept": [
-        "6/7"
+        "8/9"
        ],
-       "paper_answer": "6/7",
-       "answer_full": "6/7",
+       "paper_answer": "8/9",
+       "answer_full": "8/9",
        "points": 1,
        "help": "Find the product.",
        "read_aloud": "Find the product.",
@@ -5939,7 +5957,7 @@
         "url": "/lessons/g5-multiply-fractions-by-integers/",
         "slug": "g5-multiply-fractions-by-integers",
         "week": "W14",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -5964,6 +5982,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-calculate-with-metric-measures",
@@ -6236,6 +6255,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-convert-customary-units-of-weight-and-capacity",
@@ -6454,6 +6474,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-cubic-centimetres",
@@ -6676,6 +6697,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-volume-counting-cubes",
@@ -6896,6 +6918,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-volume-of-a-cuboid",
@@ -7224,6 +7247,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-fraction-line-plots",
@@ -7443,6 +7467,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-line-graphs",
@@ -7719,6 +7744,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
@@ -7947,6 +7973,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-order-of-operations",
@@ -8226,6 +8253,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
@@ -8546,6 +8574,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-form-ordered-pairs-from-corresponding-terms",
@@ -8827,6 +8856,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
@@ -9101,6 +9131,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-add-and-subtract-decimals-across-1",
@@ -9373,6 +9404,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",

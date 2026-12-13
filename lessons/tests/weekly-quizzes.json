@@ -2,19 +2,19 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet.",
  "generated": "2026-12-13",
  "counts": {
-  "quizzes": 759,
-  "questions": 3780,
-  "week": 2596,
-  "as_is": 2928,
-  "same_problem": 74,
-  "new_problem": 3226,
-  "same_question": 480,
+  "quizzes": 760,
+  "questions": 3787,
+  "week": 2601,
+  "as_is": 2920,
+  "same_question": 483,
+  "new_problem": 3258,
   "gate_fail": 0,
-  "gate_warn": 4252,
+  "gate_warn": 4248,
   "layout_fail": 0,
-  "layout_warn": 1332,
-  "review": 1184,
-  "numbers": 852
+  "layout_warn": 1335,
+  "review": 1186,
+  "numbers": 867,
+  "same_problem": 46
  },
  "quizzes": [
   {
@@ -53,7 +53,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -88,7 +88,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -236,7 +236,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -380,7 +380,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -1119,7 +1119,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -1268,7 +1268,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -1301,7 +1301,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -1447,7 +1447,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -1589,7 +1589,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -2419,7 +2419,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -2451,7 +2451,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -2485,7 +2485,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -2521,7 +2521,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 10,
     "layout_fail": 0
    }
   },
@@ -2556,7 +2556,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -3905,7 +3905,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 1,
+    "warn": 0,
     "layout_fail": 0
    }
   },
@@ -3941,7 +3941,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -4944,7 +4944,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -6011,7 +6011,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -6045,7 +6045,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -6727,7 +6727,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -6799,7 +6799,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -6835,7 +6835,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 1,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -7621,7 +7621,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -7659,7 +7659,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -8459,7 +8459,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -8532,7 +8532,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -9698,7 +9698,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -9737,7 +9737,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -9809,7 +9809,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -9829,7 +9829,7 @@
     "items": "lessons/tests/quiz-g2-standard/items.json"
    },
    "path": "versions.standard.forms.w19.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g2-subtract-money-us-dollars-cents",
@@ -9844,7 +9844,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -9879,7 +9879,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -9949,7 +9949,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -9979,7 +9979,7 @@
    ],
    "ccss": [
     "2.MD.A.1",
-    "2.MD.C.7",
+    "2.MD.C.8",
     "2.MD.D.10"
    ],
    "merged_weeks": [],
@@ -10732,7 +10732,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -10768,7 +10768,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -10875,7 +10875,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -10895,7 +10895,7 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w20.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g2-subtract-money-us-dollars-cents",
@@ -10911,7 +10911,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -10947,7 +10947,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -10979,7 +10979,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11748,7 +11748,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -11922,7 +11922,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -11942,7 +11942,7 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w21.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g2-find-change-us-dollars-cents",
@@ -11956,7 +11956,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -11992,7 +11992,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -12493,7 +12493,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -13000,7 +13000,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -13020,7 +13020,7 @@
     "items": "lessons/tests/quiz-g3-standard/items.json"
    },
    "path": "versions.standard.forms.w22.items",
-   "questions": 4,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g2-add-and-subtract-mass",
@@ -13032,12 +13032,14 @@
     "3.MD.A.2",
     "3.MD.C.5",
     "3.MD.C.6",
-    "3.MD.D.8"
+    "3.MD.D.8",
+    "3.NBT.A.1",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -13100,8 +13102,8 @@
    ],
    "ccss": [
     "3.MD.A.1",
-    "3.MD.A.2",
-    "3.MD.D.8"
+    "3.MD.D.8",
+    "3.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -13173,13 +13175,13 @@
    ],
    "ccss": [
     "3.MD.A.1",
-    "3.MD.A.2",
-    "3.MD.B.3"
+    "3.MD.B.3",
+    "3.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -13248,7 +13250,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -13580,7 +13582,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -13729,7 +13731,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -14078,7 +14080,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -14114,7 +14116,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -14134,7 +14136,7 @@
     "items": "lessons/tests/quiz-g3-priority/items.json"
    },
    "path": "versions.priority.forms.w23.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g3-calculate-with-money-us-dollars-cents",
@@ -14144,7 +14146,8 @@
     "3.MD.A.1",
     "3.MD.A.2",
     "3.MD.C.7",
-    "3.MD.C.7.A"
+    "3.MD.C.7.A",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -14183,7 +14186,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -15105,7 +15108,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15130,8 +15133,7 @@
    "lessons": [
     "g2-measure-capacity-and-volume-in-litres-and-millilitres",
     "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-    "g2-add-and-subtract-mass",
-    "g3-calculate-with-money-us-dollars-cents"
+    "g2-add-and-subtract-mass"
    ],
    "ccss": [
     "3.MD.A.2",
@@ -15139,12 +15141,44 @@
     "3.MD.C.7",
     "3.MD.C.7.C"
    ],
-   "merged_weeks": [
-    23
-   ],
+   "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 4,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G3",
+   "pacing": "essential",
+   "strand": null,
+   "week": 23,
+   "title": "Week 23 quiz",
+   "subtitle": "Measurement",
+   "files": {
+    "paper": "lessons/tests/quiz-g3-essential/w23.pdf",
+    "key": "lessons/tests/quiz-g3-essential/w23-key.pdf",
+    "html": "lessons/tests/quiz-g3-essential/w23.html",
+    "key_html": "lessons/tests/quiz-g3-essential/w23-key.html",
+    "items": "lessons/tests/quiz-g3-essential/items.json"
+   },
+   "path": "versions.essential.forms.w23.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g3-calculate-with-money-us-dollars-cents"
+   ],
+   "ccss": [
+    "3.MD.A.2",
+    "3.MD.C.7",
+    "3.MD.C.7.A",
+    "3.OA.D.8"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -15276,13 +15310,13 @@
    ],
    "ccss": [
     "3.MD.A.1",
-    "3.MD.A.2",
-    "3.MD.B.4"
+    "3.MD.B.4",
+    "3.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15645,7 +15679,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -15870,7 +15904,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -15943,7 +15977,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16020,7 +16054,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -16058,7 +16092,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -16345,7 +16379,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -16492,7 +16526,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -16783,7 +16817,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -17008,7 +17042,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -17121,7 +17155,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -17158,7 +17192,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -17195,7 +17229,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17417,7 +17451,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -17877,7 +17911,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -18139,7 +18173,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -18212,7 +18246,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -18541,7 +18575,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -22016,7 +22050,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 11,
+    "warn": 12,
     "layout_fail": 0
    }
   },
@@ -22085,7 +22119,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -22225,7 +22259,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -22439,7 +22473,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -22780,7 +22814,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -23017,7 +23051,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 1,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -23428,7 +23462,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 0,
     "layout_fail": 0
    }
   },
@@ -24044,7 +24078,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 11,
     "layout_fail": 0
    }
   },
@@ -24361,7 +24395,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -24496,7 +24530,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -24597,7 +24631,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 1,
     "layout_fail": 0
    }
   },
@@ -24903,7 +24937,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -24923,7 +24957,7 @@
     "items": "lessons/tests/quiz-path-fractions-decimals-percentages-g4/items.json"
    },
    "path": "versions.pathway.forms.w04.items",
-   "questions": 6,
+   "questions": 5,
    "review": 0,
    "lessons": [
     "g4-add-fractions-with-total-greater-than-1",
@@ -24936,7 +24970,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 11,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -25193,7 +25227,7 @@
     "items": "lessons/tests/quiz-path-fractions-decimals-percentages-g5/items.json"
    },
    "path": "versions.pathway.forms.w05.items",
-   "questions": 6,
+   "questions": 5,
    "review": 0,
    "lessons": [
     "g5-compare-and-order-denominator",
@@ -25207,7 +25241,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 11,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -25227,7 +25261,7 @@
     "items": "lessons/tests/quiz-path-fractions-decimals-percentages-g5/items.json"
    },
    "path": "versions.pathway.forms.w06.items",
-   "questions": 6,
+   "questions": 4,
    "review": 0,
    "lessons": [
     "g5-add-mixed-numbers",
@@ -25242,7 +25276,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -25378,7 +25412,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 10,
     "layout_fail": 0
    }
   },
@@ -25480,7 +25514,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -25621,7 +25655,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -25756,7 +25790,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -25776,20 +25810,24 @@
     "items": "lessons/tests/quiz-path-measurement-g2/items.json"
    },
    "path": "versions.pathway.forms.w07.items",
-   "questions": 6,
+   "questions": 8,
    "review": 0,
    "lessons": [
+    "g2-find-change-us-dollars-cents",
     "g2-tell-the-time-to-5-minutes",
     "g2-read-time-on-a-digital-clock",
     "g2-use-am-and-pm"
    ],
    "ccss": [
-    "2.MD.C.7"
+    "2.MD.C.7",
+    "2.MD.C.8"
    ],
-   "merged_weeks": [],
+   "merged_weeks": [
+    8
+   ],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -26585,7 +26623,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -26627,7 +26665,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 5,
     "layout_fail": 0
    }
   },

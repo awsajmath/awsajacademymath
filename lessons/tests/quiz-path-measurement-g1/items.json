@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-measure-in-centimetres",
@@ -402,6 +403,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-compare-mass",
@@ -449,7 +451,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -662,6 +664,55 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 00",
+       "accept": [
+        "2; 00",
+        "2, 00"
+       ],
+       "paper_answer": "2:00",
+       "answer_full": "2:00",
+       "points": 1,
+       "help": "Write the time.",
+       "read_aloud": "Write the time.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g1/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "slug": "g1-o-clock-and-half-past",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "clk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g1-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.B.3"
+       ],
        "prompt": "Draw the hands. Show 9:30.",
        "form_prompt": "Draw the hands. Show 9:30. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -683,7 +734,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g1/w02.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
@@ -693,60 +744,6 @@
         "week": "Week 2",
         "problem": "You Do 4",
         "helper": "clock_digi"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g1-w02-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "prompt": "Circle all the clocks that show half past.",
-       "form_prompt": "Circle all the clocks that show half past.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "answer": "A and C",
-       "accept": [
-        "A and C",
-        "a and c"
-       ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
-       "points": 1,
-       "help": "Circle all the clocks that show half past. Is it A, B, C or D?",
-       "read_aloud": "Circle all the clocks that show half past. Is it A, B, C or D?",
-       "model_boxes": false,
-       "answer_line": "A B C D",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g1/w02.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G1_Oclock_and_half_past",
-        "title": "O'clock and half past",
-        "url": "/lessons/g1-o-clock-and-half-past/",
-        "slug": "g1-o-clock-and-half-past",
-        "week": "Week 2",
-        "problem": "You Do 5",
-        "helper": "clocks"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

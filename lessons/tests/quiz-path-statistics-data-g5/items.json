@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-the-mean",
@@ -311,28 +312,30 @@
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "Which sport did the most Grade 5 students choose? Circle one.",
-       "form_prompt": "Which sport did the most Grade 5 students choose? Circle one.",
+       "prompt": "Which sport has a difference of 3 between the grades? Circle one.",
+       "form_prompt": "Which sport has a difference of 3 between the grades? Circle one.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "Football",
-        "Basketball",
-        "Swimming",
-        "Running"
+        "a) Football",
+        "b) Basketball",
+        "c) Swimming",
+        "d) Running"
        ],
-       "answer": "Basketball",
+       "answer": "d) Running",
        "accept": [
-        "Basketball",
-        "basketball"
+        "d) Running",
+        "d",
+        "Running",
+        "d) running"
        ],
-       "paper_answer": "Basketball",
-       "answer_full": "Basketball",
+       "paper_answer": "d) Running",
+       "answer_full": "d) Running (9 − 6)",
        "points": 1,
-       "help": "Which sport did the most Grade 5 students choose? Circle one. Is it Football, Basketball, Swimming or Running?",
-       "read_aloud": "Which sport did the most Grade 5 students choose? Circle one. Is it Football, Basketball, Swimming or Running?",
+       "help": "Which sport has a difference of 3 between the grades? Circle one. Is it a) Football, b) Basketball, c) Swimming or d) Running?",
+       "read_aloud": "Which sport has a difference of 3 between the grades? Circle one. Is it a) Football, b) Basketball, c) Swimming or d) Running?",
        "model_boxes": false,
-       "answer_line": "Football Basketball Swimming Running",
+       "answer_line": "a) Football b) Basketball c) Swimming d) Running",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -346,7 +349,7 @@
         "url": "/lessons/g5-dual-bar-charts/",
         "slug": "g5-dual-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "SPORT"
        },
        "how": "as in the lesson, no number to change",
@@ -365,22 +368,22 @@
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "How many more Grade 4 than Grade 5 students chose swimming?",
-       "form_prompt": "How many more Grade 4 than Grade 5 students chose swimming? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "How many students chose running in all?",
+       "form_prompt": "How many students chose running in all? ___ students",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "15",
        "accept": [
-        "1"
+        "15"
        ],
-       "paper_answer": "4",
-       "answer_full": "4 (10 − 6)",
+       "paper_answer": "15",
+       "answer_full": "15 (6 + 9)",
        "points": 1,
-       "help": "How many more Grade 4 than Grade 5 students chose swimming? How many more students?",
-       "read_aloud": "How many more Grade 4 than Grade 5 students chose swimming? How many more students?",
+       "help": "How many students chose running in all?",
+       "read_aloud": "How many students chose running in all?",
        "model_boxes": false,
-       "answer_line": "___ more students",
+       "answer_line": "___ students",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -394,7 +397,7 @@
         "url": "/lessons/g5-dual-bar-charts/",
         "slug": "g5-dual-bar-charts",
         "week": "Week 1",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "SPORT"
        },
        "how": "as in the lesson, no number to change",

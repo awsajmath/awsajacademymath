@@ -36,6 +36,7 @@
       2
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-the-first-quadrant",
@@ -60,7 +61,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -79,18 +80,6 @@
         "where": "quiz-path-geometry-g5 W01 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-g5 W01 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-g5 W01 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -351,7 +340,7 @@
         "helper": "parts_at"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "62": "72",
         "28": "18"
@@ -402,7 +391,7 @@
         "helper": "parts_at"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "62": "52",
         "28": "38"

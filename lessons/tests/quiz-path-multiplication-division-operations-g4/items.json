@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-by-10-100-and-1000",
@@ -92,57 +93,6 @@
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Find 45 × 10.",
-       "form_prompt": "Find 45 × 10. 45 × 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "450",
-       "accept": [
-        "450"
-       ],
-       "paper_answer": "450",
-       "answer_full": "450",
-       "points": 1,
-       "help": "Find 45 × 10. What is 45 times 10?",
-       "read_aloud": "Find 45 × 10. What is 45 times 10?",
-       "model_boxes": false,
-       "answer_line": "45 × 10 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g4/w01.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
-        "slug": "g4-multiply-by-10-100-and-1000",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "25": "45",
-        "250": "450"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g4-w01-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.A.1"
-       ],
        "prompt": "Complete.",
        "form_prompt": "Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -181,6 +131,58 @@
         "70": "80",
         "700": "800",
         "7000": "8000"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g4-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 57 × 10 = (a) ___ 57 × 100 = (b) ___ 57 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "570; 5,700; 57,000",
+       "accept": [
+        "570; 5,700; 57,000",
+        "570; 5700; 57000",
+        "570, 5,700, 57,000"
+       ],
+       "paper_answer": "570, 5,700 and 57,000",
+       "answer_full": "570, 5,700 and 57,000",
+       "points": 1,
+       "help": "Complete. What is 57 times 10? What is 57 times 100?",
+       "read_aloud": "Complete. What is 57 times 10? What is 57 times 100?",
+       "model_boxes": false,
+       "answer_line": "57 × 10 = ___ 57 × 100 = ___ 57 × 1,000 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g4-multiply-by-10-100-and-1000/",
+        "slug": "g4-multiply-by-10-100-and-1000",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "47": "57",
+        "470": "570",
+        "4700": "5700",
+        "47000": "57000"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -401,6 +403,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
@@ -420,7 +423,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -460,9 +463,21 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W02 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g4 W02 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g4 W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -703,7 +718,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -751,7 +766,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -772,6 +787,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-short-division",
@@ -1137,6 +1153,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-factors",
@@ -1500,6 +1517,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
