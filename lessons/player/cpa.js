@@ -127,7 +127,7 @@
   function pre(el) {
     const c = forProblem(el); if (!c || c.mode === 'pill') return null;
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
-    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el) : null;
+    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic }));
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
@@ -143,6 +143,10 @@
     const big = box.querySelector('.ps-big'); if (big) big.insertBefore(b, big.firstChild);
   }
   function progH(i, N) { return N > 1 ? `<span>Step ${i + 1} of ${N}</span><span class="ps-bar">${Array.from({ length: N }, (_, j) => `<i class="${j <= i ? 'ps-on' : ''}"></i>`).join('')}</span>` : ''; }
+  function cardPicShown(box) {   // the Steps box already shows the slide's picture (multi-part look): no second copy
+    const c = box.querySelector('.ps-cardpic'); if (!c || !c.querySelector('svg, img')) return false;
+    const r = c.getBoundingClientRect(); return r.width > 60 && r.height > 60;
+  }
   function slidePic(st) {
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
     const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb') && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
@@ -174,9 +178,10 @@
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
-    pic = pic || slidePic(st);
+    const card = cardPicShown(box);   // multi-part look: its own picture stays, the step keeps its column
+    pic = card ? '' : pic || slidePic(st);
     box.querySelector('.ps-parts').innerHTML = pic;
-    box.classList.toggle('cpa-nopic', !pic);   // no picture: the step takes the whole width (no empty half)
+    box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text)}</span></div>`;
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
