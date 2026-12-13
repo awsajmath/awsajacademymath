@@ -126,6 +126,11 @@ def main():
         'lesson_unit': lesson_unit,
         'units': out_units,
     }
+    # the L8 unit map (lock_pacing_tidy.py UNIT, FOLD, RETIRE): lessons from another grade's folder and the lessons the
+    # pacing lock added belong to a unit too; prereq.json knows a step's own-grade unit only
+    sys.path.insert(0, os.path.join(HERE, '..'))
+    import lock_pacing_tidy
+    lock_pacing_tidy.patch_built_doc(doc)
     for d in (HERE, os.path.join(ROOT, 'lessons', 'intervention')):   # the site copy: lessons/intervention/ is published to main
         with open(os.path.join(d, 'intervention_units.json'), 'w', encoding='utf-8') as f:
             json.dump(doc, f, ensure_ascii=False, separators=(',', ':'))

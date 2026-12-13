@@ -32,9 +32,10 @@ SKILLS = {
     'charts': 'read a scaled pictogram or bar chart (key or scale of 2, 5, 10)',
     'drawline': 'drawing a line graph: the missing scale number, the best scale, circle the right point',
     'readline': 'read a line graph: a value, when, how much warmer or how much it grew, the hottest',
+    'drawscaled': 'draw a scaled picture graph or bar graph (key or scale of 2, 5, 10): the row of circles, how many circles, the scale',
 }
 TITLES = {'build a line plot from inch measurements': 'fracplot', 'comparison, sum and difference': 'barcmp',
-          'interpret charts': 'charts', 'draw line graphs': 'drawline', 'interpret line graphs': 'readline'}
+          'interpret charts': 'charts', 'draw scaled picture and bar graphs': 'drawscaled', 'draw line graphs': 'drawline', 'interpret line graphs': 'readline'}
 
 
 def skill_of(title, grade):
@@ -520,7 +521,67 @@ def charts(grade, level, rng):
     return barcmp(grade, level, rng, kinds=['read', 'read', 'more'] if level == 'Support' else ['read', 'more', 'total'])
 
 
-GEN = {'fracplot': fracplot, 'barcmp': barcmp, 'charts': charts, 'drawline': drawline, 'readline': readline}
+# ---------------------------------------------------------------- draw scaled picture graphs and bar graphs (3.MD.B.3)
+DS_UNITS = ['books', 'shells', 'stickers', 'children', 'riyals']
+
+
+def drawscaled(grade, level, rng):
+    """the lesson's own steps: 1 circle stands for 2, 5 or 10 (whole circles only: half circles are the lesson's Harder
+    level), and a bar graph scale that counts in 2s, 5s or 10s. The items keep the base skills ('drawpicto', 'scale'),
+    so base.solve reads the drawing back."""
+    sup = level == 'Support'
+    key = rng.choice([2, 5] if sup else [2, 5, 10])
+    kind = rng.choice(['row', 'row', 'scale'] if sup else ['row', 'count', 'scale'])
+    S = base.S
+    if kind == 'scale':
+        n = 3
+        k, c, cats = base._ctx(rng, n, names_ok=not sup)
+        kk = rng.choice([5, 6])
+        vals = [v * key for v in base._distinct(rng, 1, kk, n)]
+        miss = rng.randint(2, kk - 1)
+        pic = D.bar_chart(cats, vals, key, key * kk, missing=miss)
+        a = miss * key
+        return base._it('scale', grade, level, f'The scale counts in {key}s. What number goes in the box?', base._digits(a), pic,
+                        base._mis(a, [(miss, 'counted the lines in 1s'), (a + key, 'counted one step too many'), (a - key, 'counted one step too few')]),
+                        f'Read the numbers on the scale. It counts in {key}s.',
+                        f'If stuck, say or show: counting in {key}s from 0 on a number track (the scale is a number line standing up).',
+                        'Point up the scale and count together. Stop at the box: "What comes next?"',
+                        f'Give a number track in {key}s. Lay it beside the scale and match each line.',
+                        [S(f'The scale counts in {key}s.', f'+{key}'), S('Count up from 0 to the box.', ', '.join(str(key * m) for m in range(miss + 1))),
+                         S(f'The missing number is {a}.', str(a))], dict(step=key), focus=True)
+    unit = rng.choice([u for u in DS_UNITS if kind == 'row' or u != 'children'])
+    s = rng.randint(2, 4) if sup else rng.randint(3, 6)
+    v = s * key
+    count_in = ', '.join(str(key * m) for m in range(1, s + 1))
+    if kind == 'count':
+        nm = rng.choice(['Huda', 'Ali', 'Mona', 'Omar', 'Noor', 'Ahmed'])
+        has = f'{nm} has QR {v}' if unit == 'riyals' else f'{nm} has {v} {unit}'
+        p = f'1 circle stands for {key} {unit}. {has}. How many circles does {nm} need?'
+        return mk('drawscaled', grade, level, p, dg(s), calc=dict(key=key, target=v), focus=False,
+                  steps=[S(f'1 circle stands for {key} {unit}.', str(key)), S(f'Count in {key}s to {v}.', count_in), S(f'{nm} needs {s} circles.', str(s))],
+                  mistakes=mis(s, [(v, 'one circle for each: forgot the key'), (s + 1, 'counted one step too many'), (s - 1, 'counted one step too few')]),
+                  say=f'Each circle is {key}. Count in {key}s to {v}. How many counts?',
+                  stuck=f'If stuck, say or show: skip counting in {key}s on a number track; stop at {v} and count the jumps.',
+                  ell=f'Say: "1 circle stands for {key}." Count in {key}s on fingers together.',
+                  tier2=f'Give cubes in towers of {key}. Build {v}, then draw one circle for each tower.')
+    opts = [s]
+    for alt in ([v] if v <= 8 else []) + [s + 1, s - 1, s + 2]:
+        if len(opts) < 3 and alt not in opts and alt > 0: opts.append(alt)
+    rng.shuffle(opts)
+    slots = max(5, max(opts))
+    amount = f'QR {v}' if unit == 'riyals' else f'{v} {unit}'
+    return base._it('drawpicto', grade, level, f'1 circle stands for {key} {unit}. Circle the row for {amount}.',
+                    {'type': 'circle', 'options': [D.symbol_row(o, slots) for o in opts], 'right': opts.index(s), 'stack': True}, '',
+                    'The row with one circle for each: forgot the key. A row with one circle more or less: miscounted.',
+                    f'Each circle is {key}. Count in {key}s as you touch the circles.',
+                    f'If stuck, say or show: skip counting in {key}s on a number track; stop at {v} and count the jumps.',
+                    f'Say: "1 circle stands for {key}." Point to each row and count in {key}s together. Accept pointing.',
+                    f'Give cubes in towers of {key}. Build {v}, then match one circle to each tower.',
+                    [S(f'1 circle stands for {key} {unit}.', f'{key}'), S(f'Count in {key}s to {v}.', count_in),
+                     S(f'That is {s} circles.', amount), S('Circle that row.', f'{s} circles')], dict(key=key, target=v), focus=False)
+
+
+GEN = {'drawscaled': drawscaled, 'fracplot': fracplot, 'barcmp': barcmp, 'charts': charts, 'drawline': drawline, 'readline': readline}
 
 
 # ---------------------------------------------------------------- solve: read the drawing back
@@ -530,6 +591,11 @@ def solve(it):
     if sk == 'readline': return solve_readline(it)
     if sk == 'drawline': return solve_drawline(it)
     if sk == 'fracplot': return solve_fracplot(it)
+    if sk == 'drawscaled':                                   # how many circles: count in the key up to the amount
+        n, tot = 0, 0
+        while tot < c['target']: tot += c['key']; n += 1
+        if tot != c['target']: raise ValueError('not whole circles')
+        return base._n(n)
     if sk == 'barcmp':
         data = dict(zip(c['cats'], D.decode_bars(pic)))
         base._check(data, c)
