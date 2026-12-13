@@ -74,7 +74,7 @@
     {
      "id": "G4_Understand_and_use_degrees",
      "title": "Understand and use degrees",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "4.MD.C.6"
      ],
@@ -452,7 +452,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "clock_turn",
         "slug": "g4-understand-and-use-degrees"
@@ -973,7 +973,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 5",
         "helper": "clock_turn",
         "slug": "g4-understand-and-use-degrees"

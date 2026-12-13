@@ -522,7 +522,7 @@
     {
      "id": "G2_Draw_bar_charts",
      "title": "Draw bar charts",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -536,7 +536,7 @@
     {
      "id": "G2_Collect_and_represent_data",
      "title": "Collect and represent data",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -548,7 +548,7 @@
     {
      "id": "G2_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "2.MD.D.10"
      ],
@@ -766,13 +766,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W24) has no item: the exam samples the lessons"
+      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Collect and represent data\" (G2_Collect_and_represent_data, W24) has no item: the exam samples the lessons"
+      "msg": "\"Collect and represent data\" (G2_Collect_and_represent_data, W23) has no item: the exam samples the lessons"
      }
     ]
    },
@@ -1503,7 +1503,7 @@
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g2-two-way-tables/",
-        "week": "W24",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "ttable",
         "slug": "g2-two-way-tables"
@@ -2251,7 +2251,7 @@
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g2-two-way-tables/",
-        "week": "W24",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "ttable",
         "slug": "g2-two-way-tables"

@@ -19,8 +19,8 @@
   "K": "Measurement & Data (W21)",
   "G1": "Number & Operations in Base Ten (W04)",
   "G2": "Measurement & Data (W12)",
-  "G3": "Measurement & Data (W18)",
-  "G4": "Number & Operations: Fractions (W10)",
+  "G3": "Geometry (W27)",
+  "G4": "Number & Operations: Fractions (W11)",
   "G5": "Operations & Algebraic Thinking (W09)"
  },
  "normalize": [

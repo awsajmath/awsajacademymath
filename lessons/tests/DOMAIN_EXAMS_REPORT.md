@@ -2,7 +2,7 @@
 
 Built by `lessons/_kit/render_domain_exam.py` from `lessons/_kit/assess/sequence.json`. For each exam: the on-grade standards its block lessons teach, those with no question, and why. Lessons left out of an exam are listed too (off-grade, unpublished, no code).
 
-Totals: 28 exams, 314 questions per form, 164 of 166 taught standards tested.
+Totals: 28 exams, 316 questions per form, 167 of 169 taught standards tested.
 
 ## K CC (Counting and Cardinality): 10 questions, 7 of 7 standards
 
@@ -89,13 +89,13 @@ Pre W25, post W29; blocks W25-W29.
 
 ## G3 OA (Operations and Algebraic Thinking): 16 questions, 9 of 9 standards
 
-Pre W01, post W30; blocks W01-W06, W29-W30.
+Pre W01, post W30; blocks W01-W07, W29-W30.
 
 - Every standard taught in the block has a question.
 
 ## G3 NF (Number and Operations: Fractions): 8 questions, 4 of 4 standards
 
-Pre W06, post W10; blocks W06-W10.
+Pre W08, post W10; blocks W08-W10.
 
 - Every standard taught in the block has a question.
 
@@ -112,7 +112,7 @@ Pre W18, post W27; blocks W18-W27.
 - **3.NBT.A.1** not tested: g3-estimate-with-money-us-dollars-cents: the item builder reads no You Do or exit ticket problem from its def file
 - **3.OA.D.8** not tested: g3-calculate-with-money-us-dollars-cents: the item builder reads no You Do or exit ticket problem from its def file
 
-## G3 G (Geometry): 8 questions, 1 of 1 standards
+## G3 G (Geometry): 8 questions, 2 of 2 standards
 
 Pre W27, post W29; blocks W27-W29.
 
@@ -133,7 +133,7 @@ Pre W08, post W32; blocks W08-W10, W31-W32.
 
 ## G4 NF (Number and Operations: Fractions): 16 questions, 8 of 8 standards
 
-Pre W10, post W20; blocks W10-W20.
+Pre W11, post W20; blocks W11-W20.
 
 - Every standard taught in the block has a question.
 
@@ -143,7 +143,7 @@ Pre W20, post W24; blocks W20-W24.
 
 - Every standard taught in the block has a question.
 
-## G4 MD (Measurement and Data): 16 questions, 8 of 8 standards
+## G4 MD (Measurement and Data): 18 questions, 9 of 9 standards
 
 Pre W25, post W31; blocks W25-W31.
 
@@ -176,7 +176,7 @@ Pre W18, post W26; blocks W18-W26.
 
 - Every standard taught in the block has a question.
 
-## G5 G (Geometry): 8 questions, 3 of 3 standards
+## G5 G (Geometry): 8 questions, 4 of 4 standards
 
 Pre W26, post W28; blocks W26-W28.
 

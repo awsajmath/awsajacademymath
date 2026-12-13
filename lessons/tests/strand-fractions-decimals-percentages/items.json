@@ -16,8 +16,8 @@
  "first_blocks": {
   "G1": "Geometry (W12)",
   "G2": "Geometry (W25)",
-  "G3": "Number & Operations: Fractions (W06)",
-  "G4": "Operations & Algebraic Thinking (W08)",
+  "G3": "Number & Operations: Fractions (W08)",
+  "G4": "Number & Operations: Fractions (W11)",
   "G5": "Number & Operations in Base Ten (W01)"
  },
  "normalize": [

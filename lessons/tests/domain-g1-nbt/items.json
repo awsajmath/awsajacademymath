@@ -60,7 +60,7 @@
     {
      "id": "G1_Recognise_tens_and_ones",
      "title": "Recognize tens and ones",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "1.NBT.B.2"
      ],
@@ -466,7 +466,7 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W04) has no item: the exam samples the lessons"
+      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W05) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",

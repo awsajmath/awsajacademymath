@@ -59,7 +59,7 @@
     {
      "id": "G1_Draw_2D_shapes",
      "title": "Draw 2D shapes",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.1",
       "2.G.A.1",
@@ -300,7 +300,7 @@
     {
      "id": "G1_Shape_patterns_with_turns",
      "title": "Shape patterns with turns",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "1.G.A.1"
      ],
@@ -402,7 +402,7 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Draw 2D shapes\" (G1_Draw_2D_shapes, W12) has no item: the exam samples the lessons"
+      "msg": "\"Draw 2D shapes\" (G1_Draw_2D_shapes, W13) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -462,7 +462,7 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Shape patterns with turns\" (G1_Shape_patterns_with_turns, W20) has no item: the exam samples the lessons"
+      "msg": "\"Shape patterns with turns\" (G1_Shape_patterns_with_turns, W19) has no item: the exam samples the lessons"
      }
     ]
    },

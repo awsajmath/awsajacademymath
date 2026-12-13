@@ -31,7 +31,7 @@
     {
      "id": "G3_Round_to_the_nearest_10",
      "title": "Round to the nearest 10",
-     "week": "W12",
+     "week": "W10",
      "codes": [
       "3.NBT.A.1"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G3_Round_to_the_nearest_100",
      "title": "Round to the nearest 100",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "3.NBT.A.1"
      ],
@@ -74,7 +74,7 @@
     {
      "id": "G3_Add_two_4digit_numbers_one_exchange",
      "title": "Add two 3-digit numbers - one exchange",
-     "week": "W14",
+     "week": "W13",
      "codes": [
       "3.NBT.A.2",
       "4.NBT.B.4"
@@ -272,7 +272,7 @@
       "level": "WARN",
       "where": "DOMAIN.G3.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Round to the nearest 10\" (G3_Round_to_the_nearest_10, W12) has no item: the exam samples the lessons"
+      "msg": "\"Round to the nearest 10\" (G3_Round_to_the_nearest_10, W10) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -321,7 +321,7 @@
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
-        "week": "W12",
+        "week": "W11",
         "problem": "You Do 2",
         "helper": "half",
         "slug": "g3-round-to-the-nearest-100"
@@ -430,7 +430,7 @@
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "colm",
         "slug": "g3-add-two-4-digit-numbers-one-exchange"
@@ -961,7 +961,7 @@
         "id": "G3_Round_to_the_nearest_100",
         "title": "Round to the nearest 100",
         "url": "/lessons/g3-round-to-the-nearest-100/",
-        "week": "W12",
+        "week": "W11",
         "problem": "You Do 2",
         "helper": "half",
         "slug": "g3-round-to-the-nearest-100"
@@ -1070,7 +1070,7 @@
         "id": "G3_Add_two_4digit_numbers_one_exchange",
         "title": "Add two 3-digit numbers - one exchange",
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "week": "W14",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "colm",
         "slug": "g3-add-two-4-digit-numbers-one-exchange"

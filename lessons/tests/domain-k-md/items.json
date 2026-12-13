@@ -158,7 +158,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W25",
+     "week": "W24",
      "codes": [
       "K.MD.A.2"
      ],
@@ -226,7 +226,7 @@
       "level": "WARN",
       "where": "DOMAIN.K.MD Domain",
       "rule": "sampled",
-      "msg": "\"Compare capacity\" (K_Compare_capacity, W25) has no item: the exam samples the lessons"
+      "msg": "\"Compare capacity\" (K_Compare_capacity, W24) has no item: the exam samples the lessons"
      }
     ]
    },

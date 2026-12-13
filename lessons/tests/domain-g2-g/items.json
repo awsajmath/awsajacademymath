@@ -60,7 +60,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -250,7 +250,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.G Domain",
       "rule": "sampled",
-      "msg": "\"Recognize and describe 2D shapes\" (G2_Recognise_and_describe_2D_shapes, W27) has no item: the exam samples the lessons"
+      "msg": "\"Recognize and describe 2D shapes\" (G2_Recognise_and_describe_2D_shapes, W26) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",

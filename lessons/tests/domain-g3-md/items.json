@@ -148,7 +148,7 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "3.MD.D.8"
      ],
@@ -351,7 +351,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "3.MD.A.1"
      ],
@@ -365,7 +365,7 @@
     {
      "id": "G2_Tell_the_time_to_the_minute",
      "title": "Tell the time to the minute",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "3.MD.A.1"
      ],
@@ -379,7 +379,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W24",
+     "week": "W23",
      "codes": [
       "3.MD.A.1"
      ],
@@ -701,7 +701,7 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W20) has no item: the exam samples the lessons"
+      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W19) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -761,13 +761,13 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Hours, minutes and seconds\" (G3_Hours_minutes_and_seconds, W24) has no item: the exam samples the lessons"
+      "msg": "\"Hours, minutes and seconds\" (G3_Hours_minutes_and_seconds, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Tell the time to the minute\" (G2_Tell_the_time_to_the_minute, W24) has no item: the exam samples the lessons"
+      "msg": "\"Tell the time to the minute\" (G2_Tell_the_time_to_the_minute, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -1372,7 +1372,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W24",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "clock",
         "slug": "g3-convert-between-analogue-and-digital-times"
@@ -2214,7 +2214,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W24",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "clock",
         "slug": "g3-convert-between-analogue-and-digital-times"

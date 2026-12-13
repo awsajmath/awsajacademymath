@@ -31,7 +31,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W08",
+     "week": "W09",
      "codes": [
       "4.OA.B.4"
      ],
@@ -101,7 +101,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "4.OA.A.2"
      ],
@@ -291,7 +291,7 @@
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W08) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W09) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -575,7 +575,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "U",
         "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
@@ -1154,7 +1154,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W09",
+        "week": "W10",
         "problem": "You Do 1",
         "helper": "U",
         "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"

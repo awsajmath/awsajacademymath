@@ -497,7 +497,7 @@
     {
      "id": "G4_Divide_4digit_by_1digit",
      "title": "Divide a 4-digit number by a 1-digit number",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -774,7 +774,7 @@
       "level": "WARN",
       "where": "DOMAIN.G4.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Divide a 4-digit number by a 1-digit number\" (G4_Divide_4digit_by_1digit, W07) has no item: the exam samples the lessons"
+      "msg": "\"Divide a 4-digit number by a 1-digit number\" (G4_Divide_4digit_by_1digit, W08) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",

@@ -891,11 +891,11 @@
  },
  "layout": {
   "strand-counting-place-value A": {
-   "pages": 6,
+   "pages": 7,
    "fail": []
   },
   "strand-counting-place-value B": {
-   "pages": 6,
+   "pages": 7,
    "fail": []
   },
   "strand-addition-subtraction A": {
@@ -911,7 +911,7 @@
    "fail": []
   },
   "strand-multiplication-division-operations B": {
-   "pages": 6,
+   "pages": 7,
    "fail": []
   },
   "strand-fractions-decimals-percentages A": {

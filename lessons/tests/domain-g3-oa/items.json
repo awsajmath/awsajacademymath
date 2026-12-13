@@ -359,7 +359,7 @@
     {
      "id": "G3_12_times_table_and_division_facts",
      "title": "12 times-table and division facts",
-     "week": "W05",
+     "week": "W06",
      "codes": [
       "3.OA.B.6",
       "3.OA.C.7"
@@ -444,7 +444,7 @@
     {
      "id": "G3_Use_factor_pairs",
      "title": "Use factor pairs",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "3.OA.B.5",
       "4.OA.B.4"
@@ -458,7 +458,7 @@
     {
      "id": "G3_Correspondence_problems",
      "title": "Correspondence problems",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "3.OA.A.3",
       "3.OA.D.8"
@@ -472,7 +472,7 @@
     {
      "id": "G3_Efficient_multiplication",
      "title": "Efficient multiplication",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "3.OA.B.5"
      ],
@@ -823,19 +823,19 @@
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain",
       "rule": "sampled",
-      "msg": "\"Use factor pairs\" (G3_Use_factor_pairs, W06) has no item: the exam samples the lessons"
+      "msg": "\"Use factor pairs\" (G3_Use_factor_pairs, W07) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain",
       "rule": "sampled",
-      "msg": "\"Correspondence problems\" (G3_Correspondence_problems, W06) has no item: the exam samples the lessons"
+      "msg": "\"Correspondence problems\" (G3_Correspondence_problems, W07) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.OA Domain",
       "rule": "sampled",
-      "msg": "\"Efficient multiplication\" (G3_Efficient_multiplication, W06) has no item: the exam samples the lessons"
+      "msg": "\"Efficient multiplication\" (G3_Efficient_multiplication, W07) has no item: the exam samples the lessons"
      }
     ]
    },
@@ -897,7 +897,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -956,7 +956,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1014,7 +1014,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1072,7 +1072,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1128,7 +1128,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1169,7 +1169,7 @@
         "id": "G3_12_times_table_and_division_facts",
         "title": "12 times-table and division facts",
         "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 2",
         "helper": "pvc12",
         "slug": "g3-12-times-table-and-division-facts"
@@ -1184,7 +1184,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1241,7 +1241,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1299,7 +1299,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1353,7 +1353,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1407,7 +1407,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1462,7 +1462,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1517,7 +1517,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1571,7 +1571,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1627,7 +1627,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1682,7 +1682,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1737,7 +1737,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1805,7 +1805,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1864,7 +1864,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1922,7 +1922,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -1980,7 +1980,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2035,7 +2035,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2075,7 +2075,7 @@
         "id": "G3_12_times_table_and_division_facts",
         "title": "12 times-table and division facts",
         "url": "/lessons/g3-12-times-table-and-division-facts/",
-        "week": "W05",
+        "week": "W06",
         "problem": "You Do 3",
         "helper": "eggbox",
         "slug": "g3-12-times-table-and-division-facts"
@@ -2090,7 +2090,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2147,7 +2147,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2205,7 +2205,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2260,7 +2260,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2314,7 +2314,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2369,7 +2369,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2424,7 +2424,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2478,7 +2478,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2534,7 +2534,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2588,7 +2588,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2643,7 +2643,7 @@
        "blocks": [
         {
          "id": "1",
-         "weeks": "W01-W06"
+         "weeks": "W01-W07"
         },
         {
          "id": "6",
@@ -2663,7 +2663,7 @@
  "blocks": [
   {
    "id": "1",
-   "weeks": "W01-W06"
+   "weeks": "W01-W07"
   },
   {
    "id": "6",

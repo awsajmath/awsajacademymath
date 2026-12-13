@@ -9260,9 +9260,9 @@
     "warn": 4
    },
    "counting-place-value": {
-    "pages": 6,
+    "pages": 7,
     "fail": [],
-    "warn": 6
+    "warn": 7
    },
    "addition-subtraction": {
     "pages": 7,
@@ -9270,9 +9270,9 @@
     "warn": 5
    },
    "multiplication-division-operations": {
-    "pages": 6,
+    "pages": 7,
     "fail": [],
-    "warn": 6
+    "warn": 11
    },
    "fractions-decimals-percentages": {
     "pages": 6,
@@ -9518,12 +9518,12 @@
     "slug": "counting-place-value",
     "strand": "Counting and Place Value",
     "files": {
-     "A_pages": 6,
+     "A_pages": 7,
      "A": "strand-counting-place-value/A.pdf",
      "A_key": "strand-counting-place-value/A-key.pdf",
      "A_html": "strand-counting-place-value/A.html",
      "A_key_html": "strand-counting-place-value/A-key.html",
-     "B_pages": 6,
+     "B_pages": 7,
      "B": "strand-counting-place-value/B.pdf",
      "B_key": "strand-counting-place-value/B-key.pdf",
      "B_html": "strand-counting-place-value/B.html",
@@ -9578,7 +9578,7 @@
      "A_key": "strand-multiplication-division-operations/A-key.pdf",
      "A_html": "strand-multiplication-division-operations/A.html",
      "A_key_html": "strand-multiplication-division-operations/A-key.html",
-     "B_pages": 6,
+     "B_pages": 7,
      "B": "strand-multiplication-division-operations/B.pdf",
      "B_key": "strand-multiplication-division-operations/B-key.pdf",
      "B_html": "strand-multiplication-division-operations/B.html",

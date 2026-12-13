@@ -60,7 +60,7 @@
     {
      "id": "G1_Make_equal_groups",
      "title": "Make equal groups",
-     "week": "W09",
+     "week": "W10",
      "codes": [
       "2.OA.C.4"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "G2_Odd_and_even_numbers",
      "title": "Odd and even numbers",
-     "week": "W12",
+     "week": "W11",
      "codes": [
       "2.OA.C.3"
      ],
@@ -386,7 +386,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -501,7 +501,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W12",
+        "week": "W11",
         "problem": "Exit ticket 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -556,7 +556,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W12",
+        "week": "W11",
         "problem": "You Do 1",
         "helper": "pairs",
         "slug": "g2-odd-and-even-numbers"
@@ -847,7 +847,7 @@
         "id": "G1_Make_equal_groups",
         "title": "Make equal groups",
         "url": "/lessons/g1-make-equal-groups/",
-        "week": "W09",
+        "week": "W10",
         "problem": "Exit ticket 2",
         "helper": "plates",
         "slug": "g1-make-equal-groups"
@@ -962,7 +962,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W12",
+        "week": "W11",
         "problem": "You Do 2",
         "helper": "tower",
         "slug": "g2-odd-and-even-numbers"
@@ -1017,7 +1017,7 @@
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
-        "week": "W12",
+        "week": "W11",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g2-odd-and-even-numbers"
