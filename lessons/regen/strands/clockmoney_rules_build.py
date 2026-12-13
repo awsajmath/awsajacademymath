@@ -1,4 +1,5 @@
-"""Writes clockmoney_rules.part.json: the coverage rules of lessons/regen/strands/clockmoney.js (clock_read, money_count).
+"""Writes clockmoney_rules.part.json: the coverage rules of lessons/regen/strands/clockmoney.js (clock_read, money_count,
+clock_match).
 
 A ".part.json" rules file adds its rules to its strand's own rules file (here measure_rules.json, strand measurement):
 coverage_strands.load_rules reads it with the strand's file, so one strand keeps one row in every report. Every rule here
@@ -17,6 +18,9 @@ NOTES = r"^(?:QR (?:1|5|10|20|50|100) ?){2,}$"                                  
 MIXED = r"^(?:QR (?:1|5|10|20|50|100) )+(?:(?:1|5|10|25|50) dh ?)+$"                # notes then coins, as the lessons draw them
 DEC = r"^(?:QR (?:1|5|10|20|50|100) )+(?:0\.(?:01|05|10|25|50) ?)+$"                # notes and coins labelled 0.25 (a decimal lesson)
 PART = r"(?:morning|afternoon|evening|night)"
+FACE = r"1 2 3 4 5 6 7 8 9 10 11 12"
+CARD_FACE = rf"^\d{{1,2}}:\d\d {FACE}$"                                              # a digital card, then one blank face
+MATCH = rf"^(?:(?:{FACE}|\d{{1,2}}:\d\d) [A-D] ?){{3,4}}$"                           # clocks and cards, each with its letter
 
 RULES = [
     # clock: What time is it? | minutes past / minutes to (G2), It is half past . / It is o'clock. (G1)
@@ -30,6 +34,11 @@ RULES = [
     ("clock_read", "G1 G2 G3", r"^\| Write the time\. \[PIC\]$", CLOCK, "the Check: Write the time."),
     ("clock_read", "G2 G3", rf"^It is {PART}\. Write the (?:digital )?time\. \| [ap]\.m\.$", CLOCK, "It is morning. Write the digital time. | []:[] a.m."),
     ("clock_read", "G3", rf"^It is {PART}\. Write the time on the 24-hour clock\. \|$", CLOCK, "It is evening. Write the time on the 24-hour clock."),
+    # match the clocks: a digital card beside (or above) a blank clock, "Draw the hands. Show 4:30." (G1 to G3: all 13
+    # draw problems with a card); the clocks and cards to match, "Circle all the clocks that show 6:35. | A B C D"
+    ("clock_match", "G1 G2 G3", r"^Draw the hands(?:\. Show (?:the time|\d{1,2}:\d\d)| to show \d{1,2}:\d\d)\. \|$", CARD_FACE,
+     "Draw the hands. Show 4:30. (a digital card and a blank clock)"),
+    ("clock_match", "G1 G2 G3", r"^Circle all the clocks that show \d{1,2}:\d\d\. \| A B C D$", MATCH, "Circle all the clocks that show 6:35."),
     # money: count the drawn coins and notes
     ("money_count", "G2 G3", r"^(?:\| )?Count the money\.(?: Start with the greatest coin\.)? (?:\[PIC\] )?(?:\| )?dirhams$", COINS, "Count the money. | [] dirhams"),
     ("money_count", "G2 G3", r"^\| How much money\? \[PIC\] dh$", COINS, "the Check: How much money? [] dh"),
@@ -47,7 +56,7 @@ WORDS = [
 
 def main():
     out = {"strand": "measurement", "part_of": "measure_rules.json",
-           "about": "Picture rules for clock_read and money_count (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. "
+           "about": "Picture rules for clock_read, clock_match and money_count (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. "
                     "Read with measure_rules.json (coverage_strands.load_rules); picture rules are tried first.",
            "rules": [dict(type=t, grades=g, pattern=p, pic=pc, note=n) for t, g, p, pc, n in RULES] +
                     [dict(type=t, grades=g, pattern=p, note=n) for t, g, p, n in WORDS]}
