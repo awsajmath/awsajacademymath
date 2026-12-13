@@ -5,10 +5,10 @@ Two kinds, both built from the one sequence (assess/sequence.json, made by asses
 lessons/intervention/pathways.json):
 
 1. Grade level, PK to G5, each pacing on its own (Standard, Priority, Essential): one quiz per calendar week that teaches
-   at least one new lesson in that pacing (Enrichment block weeks too). "This week": 1 question per new lesson (2 each
-   when the week has only 1 or 2 new lessons). "Review": 2 questions from lessons the same pacing taught about 1, 2 and
-   4 weeks before (any domain). PK about 6 questions, K-G5 about 7, never more than 8. A week whose new lessons give no
-   usable problem joins the week before (reported).
+   at least one new lesson in that pacing (Enrichment block weeks too). "This week": 1 question per new lesson (decision
+   3). "Review": 2 questions from lessons the same pacing taught about 1, 2 and 4 weeks before (any domain). Never more
+   than 8 questions (a week with more new lessons is spread out). A week whose new lessons give no usable problem joins
+   the week before (reported).
 2. Pathway review-day quiz: per strand and grade rung, the rung's core steps in order (optional steps only when the rung
    has too few), 3 new lessons a week (pathway pace: 3 new lessons + 1 review day; the quiz is given on review day),
    2 questions per lesson = 6, no review section.
@@ -387,7 +387,8 @@ def build_quiz(Q, n):
             for le in ls: add(le, 'week')
         its.sort(key=lambda it: [x.id for x in ls].index(it['lesson']))
     else:
-        target = TARGET.get(g, 7)
+        # decision 3 (Tim): 1 question per new lesson this week, then a 2-question Review from lessons this pacing taught
+        # 1, 2 and 4 weeks before. Never more than CAP_Q in all: a week with more new lessons than room is spread out.
         rev = review_pick(Q, n, REVIEW_N, {x.id for x in ls})
         room = CAP_Q - len(rev)
         wl = ls
@@ -395,23 +396,16 @@ def build_quiz(Q, n):
             step = len(ls) / room
             wl = [ls[int(i * step)] for i in range(room)]
             Q['sampled'][n] = [x.slug for x in ls if x not in wl]
-        per = 2 if len(wl) <= 2 else 1
+        per = 2 if os.environ.get('WQ_THIN_DOUBLE') and len(wl) <= 2 else 1   # (mockup of the other choice for thin weeks only)
         for r in range(per):
             for le in wl: add(le, 'week')
-        k = 0                                             # top up to the target with more of this week (never past 3 a lesson)
-        while len(its) + len(rev) < target and k < 3 * len(wl):
-            le = wl[k % len(wl)]; k += 1
-            if sum(1 for it in its if it['lesson'] == le.id) < 3: add(le, 'week')
-        wk_its = sorted(its, key=lambda it: [x.id for x in wl].index(it['lesson']))
-        its[:] = wk_its
+        its.sort(key=lambda it: [x.id for x in wl].index(it['lesson']))
         for le, gap in rev: add(le, 'review', gap)
-        nw = sum(1 for it in its if it['section'] == 'week')
-        if len(its) < target - 1 and nw >= len(its) - nw + 2:      # still short: a third review question (this week stays the most)
-            more = [x for x in review_pick(Q, n, 3, {x.id for x in ls}) if x[0].id not in {y[0].id for y in rev}]
-            for le, gap in more[:1]: add(le, 'review', gap)
-        while sum(1 for it in its if it['section'] == 'review') >= sum(1 for it in its if it['section'] == 'week') and \
-                any(it['section'] == 'review' for it in its):       # a lesson with too few problems: fewer review questions
-            its.pop()
+        if len(rev) < REVIEW_N:                           # a lesson had no problem left: the next nearest lesson instead
+            more = [x for x in review_pick(Q, n, REVIEW_N + 2, {x.id for x in ls}) if x[0].id not in {y[0].id for y in rev}]
+            for le, gap in more:
+                if sum(1 for it in its if it['section'] == 'review') >= REVIEW_N: break
+                add(le, 'review', gap)
     for i, it in enumerate(its, 1):
         it['n'] = i
         it['id'] = f'{Q["folder"]}-w{n:02d}-{i}'
@@ -468,6 +462,10 @@ def say_line(it):
             q = _blank_q(s)
             if q and q.lower().rstrip('?') not in pr.lower(): qs.append(q)
         out += qs[:2]
+    if not any(out) and w:                              # no prompt and no blank: a bare number sentence ("9 + 2 + 1 =")
+        l = w.strip().rstrip('.').strip()
+        if re.fullmatch(r'[\d,./\s+−×÷=<>()-]+', l) and re.search(r'[+−×÷]', l):
+            out.append(f'What is {_eq_words(l.rstrip("=").strip())}?' if l.endswith('=') else f'Solve {_eq_words(l)}.')
     s = ' '.join(x for x in out if x).replace('___', '').strip()
     s = re.sub(r'\s+', ' ', s).replace(' ?', '?').replace(' .', '.')
     if s and s[-1] not in '.?!': s += '.'
@@ -491,7 +489,7 @@ def gate(Q, n, its):
         if nr: add('FAIL', name, 'review', 'a pathway quiz has no review section')
         if len(its) != PATH_PACE * PATH_PER: add('WARN', name, 'count', f'{len(its)} questions (pathway: {PATH_PACE * PATH_PER})')
     else:
-        if nw <= nr: add('FAIL', name, 'balance', f'{nw} on this week, {nr} review: most must be on this week')
+        if nw <= nr: add('WARN', name, 'balance', f'{nw} on this week, {nr} review (decision 3: 1 per new lesson + 2 review)')
         if nr > 3: add('FAIL', name, 'review', f'{nr} review questions (2, at most 3)')
         if nr < 2 and before: add('WARN', name, 'review', f'only {nr} review question(s)')
         if not before: add('WARN', name, 'review', 'nothing taught before this week in this pacing: no review')
@@ -547,16 +545,37 @@ QCSS = """
 .bar .hint { color: #fff !important; opacity: 1 !important; font-weight: 400; }
 .row > .cell, .cell.full { border: 2px solid #1f5fa8 !important; border-radius: 3mm !important; }
 .row > .cell.rvc { border-color: #5b6b7b !important; }
-.qh > .num, .cband > .num { width: 10mm; height: 10mm; line-height: 10mm; font-size: 17pt; background: #1f5fa8; flex: none; margin-right: 2.6mm; }
-.qh > .prompt { padding-top: 1.6mm; font-weight: 700; }
-.cell.calcA .cband { padding-left: 14mm !important; padding-top: 2mm !important; }
-.cell.calcA .cband > .ccss { float: none !important; display: table; margin: 0 -12mm 1mm auto !important; }
+/* 7 mm blue circled numbers on every assessment (Tim, 13 Dec) */
+.qh > .num, .cband > .num { width: 7mm; height: 7mm; line-height: 7mm; font-size: 12.5pt; background: #1f5fa8; flex: none; margin-right: 2.2mm; }
+.qh > .prompt { padding-top: 0.5mm; font-weight: 700; }
+/* a narrow cell (2 a row): the prompt keeps its own column beside the number, never wrapping under it */
+.row > .cell:not(:only-child) > .qh > .num { float: left; }
+.row > .cell:not(:only-child) > .qh > .prompt { display: block; margin-left: 9.2mm; }
+.cell.calcA .cband { padding-left: 11mm !important; padding-top: 2mm !important; }
+.cell.calcA .cband > .ccss { float: none !important; display: table; margin: 0 -9mm 1mm auto !important; }
 .cell.calcA .cband > .cpr { font-weight: 700; text-align: left; }
 .pick.kc { outline: 0.9mm solid #c62828; outline-offset: 0.6mm; border-radius: 2mm; color: #c62828; }
 """
 
 
 def gname(g): return RU.GNAME[g]
+
+
+_PKU = None
+
+
+def pk_unit_of():
+    """PK lesson title (lower case) -> its site unit name (unit_map.json step_titles)."""
+    global _PKU
+    if _PKU is None:
+        _PKU = {}
+        try:
+            um = json.load(open(os.path.join(B, 'handoff', 'team', 'tests', 'unit_map.json'), encoding='utf-8'))
+            for u in um['units']:
+                if u.get('grade') != 'PK': continue
+                for t in u.get('step_titles') or []: _PKU.setdefault(t.strip().lower(), u['name'].replace(' & ', ' and '))
+        except Exception: pass
+    return _PKU
 
 
 def dark(hx, f=0.72):
@@ -567,8 +586,12 @@ def dark(hx, f=0.72):
 def subtitle(Q, n, its=None):
     g = Q['grade']
     if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · review day'
-    if g == 'PK': return (Q['block'].get(n) or {}).get('name', '')
     ls = Q['weeks'][n]
+    if g == 'PK':                                   # the site unit most of this week's lessons belong to (a week on a block
+        c = collections.Counter(pk_unit_of().get(x.l.title.strip().lower()) for x in ls)   # boundary can teach the next block)
+        c.pop(None, None)
+        if c: return c.most_common(1)[0][0]
+        return (Q['block'].get(n) or {}).get('name', '')
     c = collections.Counter(x.extra.get('strand') for x in ls if x.extra.get('strand'))
     if c:
         top = c.most_common()
@@ -772,7 +795,7 @@ def notes_html(Q, n, its):
         link = f'<a href="../../{it["slug"]}/">{H.escape(it["lesson_title"])}</a>'
         qs = ', '.join(str(x['n']) for x in grp)
         few = f'Review {link} in the Short lesson Review part, or use its support pills with those students.'
-        most = f'Reteach {link} to the whole class before going on.'
+        most = f'Teach {link} again to the whole class before going on.'
         nx.append(f'<tr><td><b>{qs}</b></td><td>{link}<br><span style="color:#555">{when_text(Q, it)}</span></td><td>{few}</td><td>{most}</td></tr>')
     nw = sum(1 for it in its if it['section'] == 'week')
     sub = subtitle(Q, n)
@@ -840,7 +863,7 @@ def item_json(Q, n, it):
                                    problem=it['source'], helper=it['helper']),
                 how=it['how'], reuse=it['reuse'], numbers_changed=it['mapping'],
                 next=dict(few_miss='Review it in the Short lesson Review part or with its support pills.',
-                          most_miss='Reteach the lesson to the whole class.'))
+                          most_miss='Teach the lesson again to the whole class.'))
 
 
 def write_items(Q, built):
@@ -895,6 +918,23 @@ def run_folder(Q, weeks, check_only, fc, report):
         if not check_only and its and not nf:
             pages, r = build_files(Q, n, its, fc, report)
             L = r['findings']
+            while any(f['level'] == 'FAIL' and f['rule'] == 'pages' for f in L) and len(its) > 3:
+                # over the page cap: one question fewer (a second review question first, then a lesson's extra question,
+                # never a lesson's only question) and print it again
+                cnt = collections.Counter(it['lesson'] for it in its if it['section'] == 'week')
+                drop = next((i for i in range(len(its) - 1, -1, -1) if its[i]['section'] == 'review'), None) if nr >= 2 else None
+                if drop is None:
+                    drop = next((i for i in range(len(its) - 1, -1, -1) if its[i]['section'] == 'week' and cnt[its[i]['lesson']] > 1), None)
+                if drop is None: break
+                print(f"    over the page cap: dropped Q{its[drop]['n']} ({its[drop]['section']}) and printed again", flush=True)
+                its.pop(drop)
+                for i, it in enumerate(its, 1): it['n'] = i; it['id'] = f'{Q["folder"]}-w{n:02d}-{i}'
+                F = gate(Q, n, its); nf = sum(f['level'] == 'FAIL' for f in F)
+                nr = sum(1 for it in its if it['section'] == 'review')
+                report.pop()
+                if nf: break
+                pages, r = build_files(Q, n, its, fc, report)
+                L = r['findings']
         built[n] = (its, pages, F, L)
         res.append(dict(folder=Q['folder'], week=n, items=len(its), review=nr, fail=nf, warn=len(F) - nf,
                         layout_fail=sum(f['level'] == 'FAIL' for f in L), layout_warn=sum(f['level'] == 'WARN' for f in L)))
