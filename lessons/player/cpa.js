@@ -126,9 +126,13 @@
   const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
   function pre(el) {
     const c = forProblem(el); if (!c || c.mode === 'pill') return null;
-    const make = c.make.map(text => ({ stage: 'make', text })), see = c.see.map(text => ({ stage: 'see', text }));
-    if (c.mode === 'line') return { lines: see, fold: make, mode: c.mode };   // after the first We Do: "Make it if you need to"
-    return { lines: make.concat(see), fold: [], mode: c.mode };
+    // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
+    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el) : null;
+    const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic })),
+      see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic }));
+    if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
+    if (c.mode === 'line') return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to"
+    return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
   }
   function foldBtn(st, show) {
     const box = st.box; box.querySelectorAll('.cpa-fold').forEach(x => x.remove());
@@ -151,7 +155,8 @@
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M;
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
-    const pic = (window.AwsajCPA.pic && window.AwsajCPA.pic(st, x, i)) || slidePic(st);
+    let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
+    pic = pic || slidePic(st);
     box.querySelector('.ps-parts').innerHTML = pic;
     box.classList.toggle('cpa-nopic', !pic);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
@@ -187,6 +192,8 @@
     foldBtn(st, show);
   }
 
+  // the problem types' Make it and See it (cpa_types.js), loaded beside this file
+  if (!window.AwsajCPATypes && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; document.head.appendChild(sc); } catch (e) { } }
   window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON ? pre(el) : null, paintPre, paintWrite, pic: null };
 
   let tries = 0;

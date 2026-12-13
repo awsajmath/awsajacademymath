@@ -11,7 +11,8 @@
 section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 @media print{.cpa-chips,.cpa-pill{display:none!important}}
 /* the Steps: stage tag on each step, "Make it if you need to" line */
-.cpa-tag{display:inline-flex;align-items:center;gap:.35em;margin-right:.3em;vertical-align:.12em;font:800 .55em/1 Lexend,sans-serif;letter-spacing:.06em}
+.cpa-tag{display:flex;align-items:center;gap:.35em;margin:0 0 .3em;width:max-content;font:800 .55em/1 Lexend,sans-serif;letter-spacing:.06em}
+.ps-big .ps-w>.cpa-tag+br{display:none}
 .cpa-tag i{font-style:normal;font-weight:700;letter-spacing:0;color:#fff;padding:.18em .5em;border-radius:999px}
 .cpa-t-make b{color:#2E7D32}.cpa-t-make i{background:#2E7D32}
 .cpa-t-see b{color:#6A1B9A}.cpa-t-see i{background:#6A1B9A}
@@ -27,3 +28,6 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-parts{display:none}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-stepnav{grid-column:1 / -1;grid-row:2;justify-self:center;width:min(100%,36em)}
 .ps-layer.ps-new.cpa-nopic:not(.ps-all) .ps-dots{grid-column:1 / -1}
+/* a type's own Make it / See it picture (cpa_types.js): as big as its half allows */
+.ps-layer .cpa-own svg{width:100%;height:100%;max-height:calc(var(--psf, 28px) * 13)}
+.ps-layer.ps-new.cpa-on .ps-parts:has(.cpa-own){align-self:stretch}

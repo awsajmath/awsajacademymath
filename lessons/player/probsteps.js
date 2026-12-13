@@ -3835,7 +3835,7 @@
       sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
     build(st);
     // Make it, See it, Write it (L6, cpa.js): the Make it and See it steps run before these steps; opts.stage opens there
-    const CPA = window.AwsajCPA; st.pre = CPA && CPA.pre ? CPA.pre(it.el) : null; st.pi = -1;
+    const CPA = window.AwsajCPA; st.pre = CPA && CPA.pre && !data.src.example ? CPA.pre(it.el) : null; st.pi = -1;   // a worked example of another problem: Write it only
     if (st.pre && opts.step == null && opts.stage !== 'write') { const f = opts.stage ? st.pre.lines.findIndex(x => x.stage === opts.stage) : 0; if (f >= 0 && st.pre.lines.length) st.pi = f; }
     if (st.pi >= 0) showPre(st); else show(st, opts.step != null ? opts.step : 0);
     document.body.classList.add('ps-open');
