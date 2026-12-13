@@ -1,38 +1,38 @@
 {
- "G2.MD.1 standard-pre": {
-  "pages": 7,
+ "G5.OA.2 standard-pre": {
+  "pages": 5,
   "fail": 0,
-  "warn": 8,
+  "warn": 7,
   "findings": []
  },
- "G2.MD.1 standard-post": {
-  "pages": 3,
+ "G5.OA.2 standard-post": {
+  "pages": 2,
   "fail": 0,
-  "warn": 5,
+  "warn": 1,
   "findings": []
  },
- "G2.MD.1 priority-pre": {
-  "pages": 7,
+ "G5.OA.2 priority-pre": {
+  "pages": 5,
   "fail": 0,
-  "warn": 8,
+  "warn": 7,
   "findings": []
  },
- "G2.MD.1 priority-post": {
-  "pages": 3,
+ "G5.OA.2 priority-post": {
+  "pages": 2,
   "fail": 0,
-  "warn": 5,
+  "warn": 1,
   "findings": []
  },
- "G2.MD.1 essential-pre": {
-  "pages": 7,
+ "G5.OA.2 essential-pre": {
+  "pages": 5,
   "fail": 0,
-  "warn": 8,
+  "warn": 7,
   "findings": []
  },
- "G2.MD.1 essential-post": {
-  "pages": 3,
+ "G5.OA.2 essential-post": {
+  "pages": 2,
   "fail": 0,
-  "warn": 5,
+  "warn": 1,
   "findings": []
  }
 }

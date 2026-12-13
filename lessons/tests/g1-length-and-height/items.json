@@ -246,11 +246,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; ,; A",
+       "answer": "C; A; B",
        "accept": [
-        "C; ,; A",
-        "C, ,, A",
-        "c; ,; a"
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -834,11 +834,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; ,; A",
+       "answer": "C; A; B",
        "accept": [
-        "C; ,; A",
-        "C, ,, A",
-        "c; ,; a"
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -1422,11 +1422,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C; ,; A",
+       "answer": "C; A; B",
        "accept": [
-        "C; ,; A",
-        "C, ,, A",
-        "c; ,; a"
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
