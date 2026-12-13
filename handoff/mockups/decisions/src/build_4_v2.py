@@ -195,12 +195,12 @@ def build_6v2():
     head = ('<div class="as-when"><span class="as-num">3</span>Last day · STOP</div><div class="as-what">End of Unit: Fractions A. Unit post-assessment (Standard)</div>')
     card = lambda inner: f'<div class="mk-card2"><div class="as-step as-stop">{head}{inner}</div></div>'
     facts = lambda rows: '<ul class="mk-facts">' + ''.join(f'<li><b>{k}</b>{v}</li>' for k, v in rows) + '</ul>'
-    a = ('<div class="mk-opt mk-oa"><div class="mk-oh">Option A: mark "Given". Scores stay in the Google Form<span class="mk-pick">the pick</span></div><div class="mk-ob2">' +
-         card(given_btn(True) + '<div class="as-btns"><span class="as-b as-key">Print</span><span class="as-b as-key">Key</span><span class="as-b as-r">Open results</span></div>'
-              '<p class="mk-line">"Open results" opens the Google Form\'s response sheet, or the paper tally sheet.</p>') +
+    a = ('<div class="mk-opt mk-oa"><div class="mk-oh">Option A: mark "Given". Teachers keep the paper results<span class="mk-pick">Tim\'s choice</span></div><div class="mk-ob2">' +
+         card(given_btn(True) + '<div class="as-btns"><span class="as-b as-key">Print</span><span class="as-b as-key">Key</span></div>'
+              '<p class="mk-line">Paper for now. The teacher keeps the marked papers and results. If Google Forms are used later, their results go to a spreadsheet, and this row could get a link to it.</p>') +
          facts([('What the site keeps', 'Given or not given, per assessment. On this device.'),
                 ('Why', 'Keeps the "no student data" rule. One tap, the same as "Mark taught".'),
-                ('The catch', 'The site cannot show who passed. The teacher opens the sheet for that. Each form needs a results link.')]) + '</div></div>')
+                ('The catch', 'The site cannot show who passed. The teacher\'s own paper record has that.')]) + '</div></div>')
     b = ('<div class="mk-opt mk-ob"><div class="mk-oh">Option B: a class tally on this device<small>A count only, no names</small></div><div class="mk-ob2">' +
          card(given_btn(True) + '<div class="mk-tal2">Passed: <span class="hm-btn">−</span><span class="v">7</span><span class="hm-btn">+</span> of 10</div>'
               '<p class="mk-line">The teacher sets the count from the key or the tally sheet, with the big − and + buttons.</p>') +
@@ -216,9 +216,9 @@ def build_6v2():
                 ('Why', 'Everything in one place: who redoes which key skill, who takes After B.'),
                 ('The catch', 'The tracker refuses any field named student, name, id or score. It needs logins, a new database and a privacy review.')]) + '</div></div>')
     body = ('<p class="mk-lead"><b>The rule today:</b> the site keeps no student data. My class holds only a grade, pacings, a strand and grade, a week and five switches. '
-            'The assessments are given on paper and as Google Forms, so the scores already have a home outside the site. The same assessment is drawn three ways.</p>'
+            'The assessments are given on paper for now, and teachers keep the results. The same assessment is drawn three ways.</p>'
             f'<div class="mk-opts">{a}{b}{c}</div>'
-            '<div class="mk-ask"><b>The pick: Option A.</b> Mockups 4a, 4b and 5 are drawn with Option A. Option B could be added later to the step checks only, where the count decides when a class moves up.</div>')
+            '<div class="mk-ask"><b>Tim\'s choice (13 Dec): Option A.</b> Paper for now, teachers keep the results, the site only marks Given. Google Forms are not used yet; if they are, their results go to a spreadsheet.</div>')
     write2('6-assessment-results-options-v2', body, '6. Decision: where do assessment results live?', 'The same assessment under each option · Grade 5, Unit: Fractions A, unit post-assessment')
 
 if __name__ == '__main__':
