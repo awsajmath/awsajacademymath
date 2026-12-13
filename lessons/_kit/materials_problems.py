@@ -5,13 +5,13 @@ Builds on M9 (materials_build.py): the same reading of each problem's "Concrete 
 problem, with the amount that problem needs (not the lesson's biggest build), and every problem listed (the M9
 `sources` list stops at 8).
 
-Writes lessons/_kit/materials/problems/<slug>.json:
-  {"slug": ..., "problems": {"<where>": "10 counters, 1 ten frame", ...}, "none": [...], "guessed": [...]}
+Writes lessons/materials/problems/<grade>.json (pk, k, g1 ... g5):
+  {"grade": ..., "lessons": {"<slug>": {"problems": {"<where>": "10 counters, 1 ten frame", ...}, "none": [...], "guessed": [...]}}}
 Every line there was written by reading the problem's steps (11 Dec). This script keeps them and only adds a
 rule-based guess for a problem that has no line yet.
 <where> is the same key as M9's `sources`: the problem's heading on a slide with several problems ("Warm-up 2",
 "Check 5"), else "<section> (slide N)" with N the 1-based slide number ("I Do (slide 7)").
-lessons/player/guide3.js reads it and shows "Materials: ..." under the problem's Look for line.
+lessons/player/guide3.js reads the lesson's grade file and shows "Materials: ..." under the problem's Look for line.
 
 Run after materials_build.py:  python3 -I lessons/_kit/materials_problems.py
 """
@@ -20,7 +20,8 @@ import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import materials_build as M  # noqa: E402
 
-OUT = os.path.join(M.OUT, 'problems')
+# published (lessons/_kit is not): one file per grade keeps the site under the hosts' file limits
+OUT = os.path.join(M.ROOT, 'lessons', 'materials', 'problems')
 
 # short name per item for the line: (one, many). Items counted as "1 set", "1 chart" read as one thing.
 SHORT = {
@@ -297,29 +298,73 @@ def lesson(path):
     return {'slug': slug, 'problems': probs}
 
 
-def main():
-    """Keep every hand-checked line (11 Dec: each problem's steps read one by one). Only a problem that has no line
-    yet (a new or renamed problem after lesson edits) gets the rule-based guess, listed under "guessed" so it can be
-    checked by hand. Problems checked as needing nothing are listed under "none"."""
-    os.makedirs(OUT, exist_ok=True)
-    n = added = 0
-    for path in sorted(glob.glob(os.path.join(M.ROOT, 'lessons', '*', 'index.html'))):
-        r = lesson(path)
-        if not r:
+def problem_steps(path):
+    """(key, steps text) for each problem with Concrete steps, keyed the same way as the guide (gqh heading, else
+    '<section> (slide N)'). The steps text is what the hand check read, so its hash finds the checked line even after
+    slides move."""
+    s = open(path, encoding='utf-8').read()
+    m = re.search(r'window\.LESSON = (\{.*?\});?\s*</script>', s, re.S)
+    if not m:
+        return []
+    L = json.loads(m.group(1))
+    secs = re.findall(r'<section data-sec="([^"]*)"', s)
+    out, seen = [], set()
+    for i, g in enumerate(L.get('guideSlides') or []):
+        if not g:
             continue
-        fn = os.path.join(OUT, r['slug'] + '.json')
-        old = json.load(open(fn)) if os.path.exists(fn) else {'slug': r['slug'], 'problems': {}, 'none': [], 'guessed': []}
-        done = set(old['problems']) | set(old.get('none', []))
-        for k, v in r['problems'].items():
-            if k not in done:
-                old['problems'][k] = v
-                old.setdefault('guessed', []).append(k)
+        heads = re.findall(r'class="gqh">(.*?)<', g)
+        for j, b in enumerate(re.findall(r'<h5>Concrete \(hands-on\)</h5><ol>(.*?)</ol>', g, re.S)):
+            w = heads[j] if heads and j < len(heads) else '%s (slide %d)' % (secs[i] if i < len(secs) else 'lesson', i + 1)
+            if w in seen:
+                continue
+            seen.add(w)
+            steps = [M.clean(x).strip() for x in re.findall(r'<li>(.*?)</li>', b, re.S)]
+            out.append((w, ' / '.join(steps)))
+    return out
+
+
+LINES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'materials_lines.json')
+
+
+def main():
+    """Hand-checked lines (11 Dec: every problem's steps read one by one) live in materials_lines.json, keyed by lesson
+    and a hash of the problem's Concrete steps, so a line follows its problem when slides move. A problem whose steps
+    are new or changed gets the rule-based guess, listed under "guessed" so it can be checked by hand. Problems checked
+    as needing nothing are listed under "none". Writes lessons/materials/problems/<grade>.json (published)."""
+    import hashlib
+    os.makedirs(OUT, exist_ok=True)
+    hand = json.load(open(LINES, encoding='utf-8'))['lessons']
+    n = added = 0
+    files = {}
+    for path in sorted(glob.glob(os.path.join(M.ROOT, 'lessons', '*', 'index.html'))):
+        slug = os.path.basename(os.path.dirname(path))
+        items = problem_steps(path)
+        if not items:
+            continue
+        r = lesson(path) or {'problems': {}}
+        h = hand.get(slug, {})
+        e = {'problems': {}, 'none': [], 'guessed': []}
+        for k, st in items:
+            key = hashlib.sha1(st.encode('utf-8')).hexdigest()[:12]
+            if key in h:
+                if h[key]:
+                    e['problems'][k] = h[key]
+                else:
+                    e['none'].append(k)
+            elif r['problems'].get(k):
+                e['problems'][k] = r['problems'][k]
+                e['guessed'].append(k)
                 added += 1
-        with open(fn, 'w') as f:
-            json.dump(old, f, indent=1, ensure_ascii=False)
-            f.write('\n')
+        gr = slug.split('-')[0]
+        files.setdefault(gr, {'grade': gr, 'about': 'Materials line per problem for the teacher Guide. Built by '
+                              'lessons/_kit/materials_problems.py from materials_lines.json (hand-checked); "guessed" = '
+                              'rule guess, not checked yet.', 'lessons': {}})['lessons'][slug] = e
         n += 1
-    print('checked', n, 'lessons;', added, 'new problems got a guessed line (see "guessed" in each file)')
+    for gr, d in files.items():
+        with open(os.path.join(OUT, gr + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(d, f, ensure_ascii=False, separators=(',', ':'))
+            f.write('\n')
+    print('checked', n, 'lessons;', added, 'problems got a guessed line (see "guessed" in each file)')
 
 
 if __name__ == '__main__':

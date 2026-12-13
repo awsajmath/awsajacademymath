@@ -55,11 +55,12 @@
       if (!j || !Array.isArray(j.slides)) return;
       j.slides.forEach(e => { if (e && +e.n > 0) HAND[+e.n] = e; }); sched();
     }).catch(() => { }).then(() => { handDone = true; });
-  // Materials line per problem (Tim, 11 Dec: "Materials: 10 counters, 1 ten frame"): lessons/_kit/materials/problems/<slug>.json
-  // (materials_problems.py, from the M9 lists), keyed like M9's sources: "Warm-up 2", "I Do (slide 7)"
+  // Materials line per problem (Tim, 11 Dec: "Materials: 10 counters, 1 ten frame"): lessons/materials/problems/<grade>.json
+  // (materials_problems.py; one file per grade, as lessons/_kit is not published), keyed by lesson, then like M9's
+  // sources: "Warm-up 2", "I Do (slide 7)"
   let MATS = {};
-  if (SLUG && window.fetch) fetch('../_kit/materials/problems/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
-    .then(r => r.ok ? r.json() : null).then(j => { if (j && j.problems) { MATS = j.problems; sched(); } }).catch(() => { });
+  if (SLUG && window.fetch) fetch('../materials/problems/' + encodeURIComponent(SLUG.split('-')[0]) + '.json')
+    .then(r => r.ok ? r.json() : null).then(j => { const e = j && j.lessons && j.lessons[SLUG]; if (e && e.problems) { MATS = e.problems; sched(); } }).catch(() => { });
   // a slide's key: its problem's heading when it has several ("Warm-up 2"), else "I Do (slide 7)"
   function matKey(i, k) {
     const sl = (P.slides || [])[i]; if (!sl) return '';
