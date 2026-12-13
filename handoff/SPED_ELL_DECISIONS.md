@@ -668,3 +668,23 @@ Spot-check a sample from each grade and each form (not only the example Tim show
 - 11 Dec (Tim): S15, S13 and S10 approved to go live (each after the full test list passes on the merge). S15's 3 pages (g4-common-multiples p4, g5-numbers-to-1000000 p5, g5-read-and-write-numbers-to-10000000 p1) are OK.
 - 11 Dec (Tim): the stray dot above decimals on PDFs is fixed now (one bigger decimal point on the line). The 2 G2 sheets S15 skipped (g2-turns-and-angles, g2-read-and-write-numbers-to-1000...) are fixed now, not in S14, with every problem kept.
 - 11 Dec (Tim): a long number sentence that wraps onto 2 lines gets clear space between the lines (line-height about 2.1, as on g5-numbers-to-1000000 p5), wherever the problem has room. Not a site-wide redo: apply it only when we change or re-print problems (S18 standing rule).
+
+## Short lesson: groups, My setup, homework box, one labeled packet, folded pages (Tim, 13 Dec)
+Plan: /mnt/project-files/short-homework/PLAN.md (mockups 1-5). Built in lessons/player/short.js and shortprint.js.
+- Groups switch: 2 groups (2 parts x 20 min) or 3 groups (3 tables x 15 min, rotate Review with the instructional
+  assistant / Teach with the teacher / Practice on their own). The Stations timer follows when it is not running.
+- 3 groups: Teach = the same 9 slides, Learn + I Do 5, We Do 5, You Do 1 3, Exit 2. Review A 5 + 10; B 5 + 5 + 5;
+  C 4 + 7 + 4. Practice = the practice sheet (warm-up paper front, fluency page back; Get it, Answer, Check).
+- D Teach + Practice: 2 groups as before; 3 groups = the Review / Teach / Practice rotation.
+- My setup: tick grid (rows = lesson parts with a picture each, columns Review / Teach / Practice / Home, one tick per
+  row, no tick = skip today); teaching parts never Home; minutes per group, over turns red; named, saved (awsajShort).
+- Homework and practice box: the problems not reached by label (You Do 2, 3), the homework paper, "the rest the
+  teacher says out loud", it comes back for the next day's Review; Practice this = the I can line. Only what was taught
+  goes home: a cut teaching part moves to tomorrow's review. After class "What did we reach?" ticks change only
+  tomorrow's Review (saved per lesson on the device), never today's print.
+- Papers: Core / Support switch (default Core, saved).
+- Print: ONE student packet = the long lesson's sheet pages, labeled at print time only (Review orange loop arrow,
+  Teach blue board, Practice purple pencil, Homework green house, Not today gray dashed), then yesterday's practice,
+  the practice sheet, the homework paper, the Extra practice sheet (when on) and the Extra Practice pages (when on).
+  Adult set: teaching slides, folded pages (Review and Teach, several problems per page, page strip), the Practice
+  table card, the homework note, keys. Double-sided: each paper starts on a new sheet. Show all prints unlabeled.

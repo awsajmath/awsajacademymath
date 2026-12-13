@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extra practice sheet · preview</title>
+<!-- The Extra practice sheet (xpsheet.js) of one lesson, its pages and its key, for checking and screenshots.
+     xpsheet_preview.html?lesson=<slug>&level=core|support[&count=8][&only=sheet|key]
+     window.__xpReady is true when it is drawn; window.__xp is build()'s result (with its fit report). -->
+<style>
+@font-face{font-family:Lexend;src:url(fonts/lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(fonts/lexend-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Andika;src:url(fonts/andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(fonts/andika-700.woff) format('woff');font-weight:700}
+html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
+#xpbar{position:sticky;top:0;z-index:2;display:flex;gap:14px;align-items:center;padding:10px 18px;background:#fff;border-bottom:1px solid #d6dce6;font:700 17px Lexend,sans-serif;color:#1F4E8C}
+#xpbar small{font:400 14px Andika,sans-serif;color:#555}
+#xpbar button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.xpw{padding:16px 0}
+.xpw .page{margin:0 auto 18px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+#xpmsg{padding:40px;font-size:20px;color:#333}
+@media print{#xpbar{display:none}html,body{background:#fff}.xpw{padding:0}.xpw .page{margin:0;box-shadow:none;break-after:page;page-break-after:always}@page{size:A4;margin:0}}
+</style>
+<style id="xpcss"></style>
+</head>
+<body>
+<div id="xpbar"><span id="xpt">Extra practice sheet</span><button type="button" onclick="print()">Print</button></div>
+<div id="xpmsg">Making the sheet…</div>
+<div class="xpw" id="sheet"></div>
+<div class="xpw" id="key"></div>
+<script>
+(function () {
+  'use strict';
+  var q = new URLSearchParams(location.search), slug = q.get('lesson') || 'g2-add-10s-across-a-100', level = q.get('level') === 'support' ? 'support' : 'core';
+  var only = q.get('only') || '', count = +q.get('count') || undefined;
+  var msg = document.getElementById('xpmsg');
+  // the lesson's window.LESSON, read from its page
+  function lessonOf(html) {
+    var i = html.indexOf('window.LESSON'); if (i < 0) throw new Error('no LESSON');
+    var s = html.indexOf('{', i), dep = 0, str = false, e = s;
+    for (; e < html.length; e++) { var c = html[e];
+      if (str) { if (c === '\\') e++; else if (c === '"') str = false; continue; }
+      if (c === '"') str = true; else if (c === '{') dep++; else if (c === '}' && !--dep) break; }
+    return JSON.parse(html.slice(s, e + 1));
+  }
+  // for the audits: build another lesson's sheet in this page (window.LESSON changes; the engine stays loaded)
+  window.__xpBuild = function (sl, lv, n) {
+    return fetch('../' + encodeURIComponent(sl) + '/index.html').then(function (r) { if (!r.ok) throw new Error('No lesson ' + sl); return r.text(); }).then(function (h) {
+      window.LESSON = lessonOf(h);
+      return AwsajXpSheet.available().then(function (ok) { return ok ? AwsajXpSheet.build({ level: lv || 'core', count: n }) : { none: true }; });
+    });
+  };
+  fetch('../' + encodeURIComponent(slug) + '/index.html').then(function (r) { if (!r.ok) throw new Error('No lesson ' + slug); return r.text(); }).then(function (h) {
+    window.LESSON = lessonOf(h);
+    document.title = 'Extra practice · ' + window.LESSON.title + ' · ' + level;
+    return new Promise(function (res) { var s = document.createElement('script'); s.src = 'xpsheet.js'; s.onload = res; document.head.appendChild(s); });
+  }).then(function () { return AwsajXpSheet.available(); }).then(function (ok) {
+    if (!ok) { window.__xp = { none: true }; msg.textContent = 'No Extra practice sheet: the problem maker cannot make 6 problems on this lesson\'s skill.'; window.__xpReady = true; return; }
+    return AwsajXpSheet.build({ level: level, count: count }).then(function (B) {
+      window.__xp = B;
+      document.getElementById('xpcss').textContent = B.css;
+      if (only !== 'key') document.getElementById('sheet').innerHTML = B.pages.join('');
+      if (only !== 'sheet') document.getElementById('key').innerHTML = B.keyPages.join('');
+      document.getElementById('xpt').innerHTML = 'Extra practice sheet <small>' + window.LESSON.title + ' · ' + (level === 'support' ? 'Support' : 'Core') + ' · ' + B.pages.length + ' page(s) + key · ' + B.types.map(function (t) { return t.label; }).join(', ') + '</small>';
+      msg.remove();
+      return document.fonts.ready.then(function () { window.__xpReady = true; });
+    });
+  }).catch(function (e) { msg.textContent = 'The sheet could not be made: ' + (e.message || e); window.__xp = { error: String(e.message || e) }; window.__xpReady = true; });
+})();
+</script>
+</body>
+</html>
