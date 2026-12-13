@@ -61,6 +61,8 @@ SEC_CSS = """
 
 
 # ------------------------------------------------------------------ the pathway
+KEPT_SHORT = {('Fractions, Decimals and Percentages', 'K'), ('Operations and Algebra', 'PK')}   # short step checks kept as they are (Tim, 13 Dec)
+
 def pathways():
     return json.load(open(PATHWAYS, encoding='utf-8'))
 
@@ -712,7 +714,8 @@ def write_report(deleted=()):
         if nc < MIN_SKILLS:
             filled = [f'{k["step"]} ({k["role"]})' for k in ks if k['role'] != 'key skill']
             few.append(f'- **{R["name"]} {R["grade"]}**: {nc} critical step(s) make questions'
-                       + (f'; filled with {", ".join(filled)}' if filled else '; nothing else on the rung makes questions') + '.')
+                       + (f'; filled with {", ".join(filled)}' if filled else '; nothing else on the rung makes questions') + '.'
+                       + (' Kept as it is (Tim, 13 Dec): it only checks what the step teaches.' if (R['name'], R['grade']) in KEPT_SHORT else ''))
         if g.get('n_crit_all', 0) > nc and nc >= MIN_SKILLS:
             cap.append(f'- {R["name"]} {R["grade"]}: {nc} of {g["n_crit_all"]} critical steps (cap {MAX_SKILLS[R["grade"]]}, one per standard first)')
     L += ['## Step checks (rung assessments)', '',
