@@ -215,6 +215,9 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note{font-size:calc(var(--psf) * 1.15);text-align:left;align-items:flex-start;border-left:.2em solid #1565C0;padding:.3em .6em;background:#F2F7FF;border-radius:.3em}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-note .ps-l{display:inline}
 .ps-layer.ps-new:not(.ps-all) .ps-dots{grid-column:2;grid-row:3}
+/* L5 (13 Dec): a step column taller than its row never rises over the problem line (multi-part runs, the count-up part):
+   centred while it fits, else from the top of its row */
+.ps-layer.ps-new:not(.ps-all) .ps-stepnav,.ps-layer.ps-new:not(.ps-all) .ps-parts{align-self:safe center}
 /* a narrow or short view: one column again */
 .ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-scroll{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto auto}
 .ps-layer.ps-new.ps-narrow:not(.ps-all) .ps-parts{grid-row:2}

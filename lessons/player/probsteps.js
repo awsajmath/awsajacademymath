@@ -2102,6 +2102,9 @@
   // a number line with hops; st: { done: [hop indexes], now: [hop indexes], showStart, startRole, endRole, lit: [numbers] }
   function nlRange(lo0, hi0, p) {
     if (p && p.range && p.range[1] > p.range[0]) return lineSteps(p.range[0], p.range[1]);   // the problem's own line
+    // L5 Q2: a skip count from 0 (Count in 7s, 6 times): the line runs 0 to one jump past the last, a tick and a label on
+    // every multiple, so each landing reads (7, 14, 21, ...) and the jumps fill the line
+    if (p && p.wskip && p.hops && p.hops.length) { const d = Math.abs(p.hops[0].size); return { lo: 0, hi: hi0 + d, tick: d, lab: d }; }
     // equal jumps counted one by one (270, 280, ... 330): the line round them, a tick per jump, so every landing has room
     if (p && p.hops && p.hops.length >= 2 && !p.groups && !p.skip && p.hops.every(h => h.size && h.size === p.hops[0].size)) { const d = Math.abs(p.hops[0].size);
       if (d >= 10 && (hi0 - lo0) / d <= 10) { const lo = Math.max(lo0 >= 0 ? 0 : -Infinity, Math.floor(lo0 / d) * d - d), hi = Math.ceil(hi0 / d) * d + d; return { lo, hi, tick: d, lab: d }; } }
@@ -2142,7 +2145,7 @@
       const runEnd = !(tiny && nx && Math.abs(X(nx.to) - X(nx.from)) < 34 && (st.now.includes(i + 1) || st.done.includes(i + 1)));
       // a count run (3 or more equal small jumps, "count on 7"; Tim 11 Dec "clunky"): the jumps are numbered 1, 2, 3 so the
       // class counts them, and only the start and the end of the run get big labels (the tick labels show the rest)
-      const same = j => p.hops[j] && p.hops[j].size === h.size && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) < 80 && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) >= 34;
+      const same = j => p.hops[j] && p.hops[j].size === h.size && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) < (p.wskip ? 1e9 : 80) && Math.abs(X(p.hops[j].to) - X(p.hops[j].from)) >= 34;
       let r0 = i; while (same(r0 - 1)) r0--; let r1 = i; while (same(r1 + 1)) r1++;
       if (!tiny && same(i) && r1 - r0 >= 2) {
         const drawnNext = st.now.includes(i + 1) || st.done.includes(i + 1);
