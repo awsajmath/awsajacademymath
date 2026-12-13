@@ -140,7 +140,9 @@
   }
   function progH(i, N) { return N > 1 ? `<span>Step ${i + 1} of ${N}</span><span class="ps-bar">${Array.from({ length: N }, (_, j) => `<i class="${j <= i ? 'ps-on' : ''}"></i>`).join('')}</span>` : ''; }
   function slidePic(st) {
-    const sec = st.it.el.closest('section'), src = (sec && (st.it.el.querySelector('.pvis') || sec.querySelector('.pvis'))) || st.it.el.querySelector('svg');
+    // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
+    const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb') && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
+    const src = st.it.el.querySelector('.pvis') || (st.it.kind === 'slide' && sec ? sec.querySelector('.pvis') : null) || big;
     if (!src) return '';
     const c = src.cloneNode(true); c.querySelectorAll('.answer, .jbox, .ps-btn').forEach(x => x.remove());
     return `<div class="cpa-pic">${c.outerHTML}</div>`;
@@ -151,6 +153,7 @@
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
     const pic = (window.AwsajCPA.pic && window.AwsajCPA.pic(st, x, i)) || slidePic(st);
     box.querySelector('.ps-parts').innerHTML = pic;
+    box.classList.toggle('cpa-nopic', !pic);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text)}</span></div>`;
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
@@ -162,6 +165,7 @@
     const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'Next step';
     const of = box.querySelector('.ps-of'); if (of) of.textContent = `Step ${i + 1} of ${N}`;
     const say = box.querySelector('.ps-say'); if (say) say.hidden = true;
+    const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;   // All steps comes after the answer (Write it)
     box.dataset.step = String(i + 1);
     foldBtn(st, show);
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
@@ -169,6 +173,7 @@
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M;
     box.classList.add('cpa-on'); box.dataset.stage = 'write';
+    box.classList.remove('cpa-nopic');
     if (!P0 && !st.pre.fold.length) return;
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
     const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);
