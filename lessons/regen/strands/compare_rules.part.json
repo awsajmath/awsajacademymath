@@ -1,0 +1,36 @@
+{
+ "strand": "measurement",
+ "about": "Coverage rules for the PK and K picture comparisons with no numbers (lessons/regen/strands/compare.js): longer or shorter, taller or shorter, holds more; the answer is the circled picture. The words alone decide (most of these pictures have no text); a question with a number, a count, a balance or cupfuls is never matched. Read with measure_rules.json, first (grades PK and K only).",
+ "rules": [
+  {
+   "type": "cmp_length",
+   "grades": "PK K",
+   "pattern": "^(?:\\| )?(?:(?:1\\. )?Compare the ends\\. (?:2\\. )?)?(?:(?:Circle|Find) the (?:long|short|longer|shorter|longest|shortest) (?:worm|ribbon|pencil|train)|Circle the (?:long|short|longer|shorter) one)\\.(?: \\[PIC\\])? ?(?:\\| ?(?:A B)?)?$",
+   "note": "Circle the longer worm. | ; Find the shorter ribbon. | ; | Circle the long ribbon. [PIC] ; Circle the longer train. | A B ; 1. Compare the ends. 2. Find the longer pencil. |; Circle the long one. (Circle only: \"Find the shorter one.\" is a height problem)"
+  },
+  {
+   "type": "cmp_length",
+   "grades": "PK K",
+   "pattern": "^(?:Which (?:ribbon|pencil|worm|train) is (?:longer|shorter)\\?|The (?:pencils|ribbons) do not start at the same line\\. Which is (?:longer|shorter)\\?) ?\\| ?(?:A B)?$",
+   "note": "Which ribbon is longer? | ; The pencils do not start at the same line. Which is longer? | A B"
+  },
+  {
+   "type": "cmp_height",
+   "grades": "PK K",
+   "pattern": "^(?:\\| )?(?:Circle|Find) the (?:tall|short|taller|shorter|tallest|shortest) (?:tower|flower|tree|bottle)\\.(?: \\[PIC\\])? ?(?:\\| ?(?:A B)?)?$",
+   "note": "Circle the taller tower. | ; | Circle the short flower. [PIC] ; Circle the shorter tree. | A B ; Find the tallest tower. |"
+  },
+  {
+   "type": "cmp_height",
+   "grades": "PK",
+   "pattern": "^(?:Which tower is (?:taller|shorter)\\?|Find who is (?:taller|shorter)\\.) ?\\|$",
+   "note": "Which tower is taller? | ; Find who is taller. |"
+  },
+  {
+   "type": "cmp_capacity",
+   "grades": "PK K",
+   "pattern": "^(?:\\| )?(?:(?:Tall or wide\\? )?Circle the one that holds more\\.|Which (?:bottle |container )?holds (?:more|the most)(?:: the \\w+ or the \\w+)?\\?|Which can hold more\\? Circle\\.)(?: \\[PIC\\]\\[PIC\\] \\w+ \\w+)? ?(?:\\| ?(?:A B)?)?$",
+   "note": "Circle the one that holds more. | ; Which bottle holds more? | ; Which holds more: the bucket or the cup? | ; Which container holds the most? | ; Which can hold more? Circle. | A B ; Tall or wide? Circle the one that holds more. |"
+  }
+ ]
+}

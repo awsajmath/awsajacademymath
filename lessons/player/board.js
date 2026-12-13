@@ -110,10 +110,11 @@
     document.documentElement.classList.add('bd-open');
     const api = P.inkApi;
     prevOv = api && api.current ? api.current() : null;
-    if (api && api.override) api.override({ scope: 'board', get: () => (pg() ? pg().ink : []), set: l => { if (pg()) pg().ink = l; }, redraw, save });
-    // a pen in the hand: the Magic pen off, the pointer becomes the pen
-    const MG = window.AwsajMagic; try { if (MG && MG.mode && MG.mode()) MG.off(); } catch (e) { }
-    if (P.tool && !['pen', 'hl', 'eraser'].includes(P.tool())) P.setTool('pen');
+    if (api && api.override) api.override({ scope: 'board', cv, get: () => (pg() ? pg().ink : []), set: l => { if (pg()) pg().ink = l; }, redraw, save });
+    // a pen in the hand: the pointer becomes the pen (the Magic pen stays on: it fills shapes drawn on the board)
+    const MG = window.AwsajMagic, mgOn = (() => { try { return !!(MG && MG.mode && MG.mode() === 'color'); } catch (e) { return false; } })();
+    try { if (!mgOn && MG && MG.mode && MG.mode()) MG.off(); } catch (e) { }
+    if (!mgOn && P.tool && !['pen', 'hl', 'eraser'].includes(P.tool())) P.setTool('pen');
     fit(); rail();
   }
   function close() {
@@ -161,6 +162,8 @@
 #bdBox .bd-area{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:8px;box-sizing:border-box}
 #bdBox .bd-cv{display:block;background:#fff;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.18);touch-action:none}
 html.aplus #apPen [data-pa=board].on{color:var(--c-acc,#1a56c4)}
+/* the Class echo banner (stems.js) hides while the board is open and comes back when it closes (Tim, 12 Dec) */
+html.bd-open #stemBanner{display:none!important}
 @media print{#bdBox{display:none!important}}`;
   document.head.appendChild(css);
 
