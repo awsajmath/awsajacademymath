@@ -42,6 +42,7 @@ PAGE = '''<!doctype html>
 <main id="pw"><p class="pw-load">Loading the Intervention pathway…</p></main>
 <script src="{up}../player/fullscreen-link.js"></script>
 <script src="{up}../../home/wsprev.js"></script>
+<script src="{up}../player/progress_api.js"></script>
 <script src="{up}pathway.js"></script>
 </body>
 </html>

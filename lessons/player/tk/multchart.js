@@ -25,7 +25,8 @@
 .wyt .mc-ring { fill: none; stroke: var(--q); stroke-width: 5; pointer-events: none; }
 .wyt .mc-edge { fill: none; stroke: var(--grid-edge); stroke-width: 3; pointer-events: none; }
 .wyt .mc-arrow { stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; fill: none; pointer-events: none; }
-.wyt .mc-head { fill: var(--accent); pointer-events: none; }`;
+.wyt .mc-head { fill: var(--accent); pointer-events: none; }
+.wyt .mc-t.h.on { fill: #fff; }`;
     document.head.appendChild(st);
   }
   const Z = N => N > 12 ? 50 : 64;                           // cell size
@@ -39,6 +40,12 @@
     if (r && c) { s.hit = [r, c]; s.hc = 0; s.hr = 0; } else if (c) { s.hc = c; s.hr = 0; s.hit = null; } else if (r) { s.hr = r; s.hc = 0; s.hit = null; }
   }
   const curCol = s => s.hit ? s.hit[1] : s.hc;
+  // colour follows the factor (Tim, 13 Dec): row k and column k share one hue, so the chart is a set of matching L shapes
+  // (cell r x c takes the smaller factor's hue, light); the factor numbers on top and side carry the strong hue
+  const HUE = [0, 28, 48, 90, 140, 175, 200, 220, 255, 280, 310, 335];
+  const hue = k => HUE[(k - 1) % 12];
+  const bandFill = k => `hsl(${hue(k)} 78% 90%)`;
+  const headFill = k => `hsl(${hue(k)} 62% 50%)`;
   const curRow = s => s.hit ? s.hit[0] : s.hr;
   const cid = (r, c) => r + '_' + c;
   function colourLine(s, a, k, x) {        // a whole column (a = 'c') or row ('r') in one colour
@@ -75,6 +82,7 @@
         { t: 'step', k: 'c', label: 'Column', val: c, html: c ? String(c) : '–', min: 0, max: s.N, opt: true, inc: () => mv(r, c + 1), dec: () => { if (c <= 1) { s.hit = null; s.hc = 0; if (r) s.hr = r; return; } mv(r, c - 1); } },
         { t: 'seg', k: 'up', label: 'Chart up to', val: s.N, opt: true, opts: opts.map(n => [n, 'Up to ' + n]), pick: v => this.upTo(s, +v) },
         { t: 'btn', k: 'hide', label: c && this.lineHidden(s, 'c', c) ? `Show the ${c} column` : c ? `Hide the ${c} column` : 'Hide a column', ic: 'eyeoff', opt: true, dis: !c, why: 'Light a column first (tap its top number)', run: () => this.hideLine(s, 'c', c, !this.lineHidden(s, 'c', c)) },
+        { t: 'btn', k: 'plain', label: s.plain ? 'Colors on' : 'Plain chart (no colors)', ic: 'palette', opt: true, run: () => { s.plain = !s.plain; } },
         { t: 'btn', k: 'clr', label: 'Clear the highlights', ic: 'reset', opt: true, dis: !s.hit && !s.hc && !s.hr, why: 'Nothing is lit up yet', run: () => { s.hit = null; s.hc = s.hr = 0; } },
       ];
     },
@@ -140,14 +148,15 @@
       const lit = (r, c) => f ? ((c === f[1] && r <= f[0]) || (r === f[0] && c <= f[1])) : (s.hc && c === s.hc) || (s.hr && r === s.hr);
       let g = `<rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${zw}" height="${z}"/>` + `<text class="mc-t h" x="${zw / 2}" y="${z / 2 + 1}" font-size="${fs + 4}" text-anchor="middle" dominant-baseline="central">×</text>`;
       for (let k = 1; k <= s.N; k++) {
-        const hc = (f && f[1] === k) || s.hc === k, hr = (f && f[0] === k) || s.hr === k;
-        g += `<rect class="mc-h${hc ? ' lit' : ''}${sel === cid(0, k) ? ' sel' : ''}" data-r="0" data-c="${k}" x="${G.X(k)}" y="0" width="${zw}" height="${z}"/><text class="mc-t h" x="${G.X(k) + zw / 2}" y="${z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
-        g += `<rect class="mc-h${hr ? ' lit' : ''}${sel === cid(k, 0) ? ' sel' : ''}" data-r="${k}" data-c="0" x="0" y="${G.Y(k)}" width="${zw}" height="${z}"/><text class="mc-t h" x="${zw / 2}" y="${G.Y(k) + z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
+        const hc = (f && f[1] === k) || s.hc === k, hr = (f && f[0] === k) || s.hr === k, cl = s.plain ? '' : ' on';
+        g += `<rect class="mc-h${hc ? ' lit' : ''}${sel === cid(0, k) ? ' sel' : ''}" data-r="0" data-c="${k}" x="${G.X(k)}" y="0" width="${zw}" height="${z}"${!s.plain && !hc ? ` style="fill:${headFill(k)}"` : ''}/><text class="mc-t h${hc ? '' : cl}" x="${G.X(k) + zw / 2}" y="${z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
+        g += `<rect class="mc-h${hr ? ' lit' : ''}${sel === cid(k, 0) ? ' sel' : ''}" data-r="${k}" data-c="0" x="0" y="${G.Y(k)}" width="${zw}" height="${z}"${!s.plain && !hr ? ` style="fill:${headFill(k)}"` : ''}/><text class="mc-t h${hr ? '' : cl}" x="${zw / 2}" y="${G.Y(k) + z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
       }
       for (let r = 1; r <= s.N; r++) for (let c = 1; c <= s.N; c++) {
         const id = cid(r, c), col = s.col[id], hit = f && f[0] === r && f[1] === c, hid = s.hid[id] && !s.all, x = G.X(c), y = G.Y(r);
         const cls = 'mc-c' + (hit ? ' hit' : lit(r, c) ? ' lit' : '') + (sel === id ? ' sel' : '');
-        g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : ''}/>`;
+        const tint = !s.plain && !hit && !lit(r, c) && !col && !hid ? bandFill(Math.min(r, c)) : null;
+        g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : tint ? ` style="fill:${tint}"` : ''}/>`;
         const tc = hid ? 'qtxt' : col ? 'mc-t ' + (dark(col) ? 'dk' : 'lt') : hit ? 'mc-t hit' : 'mc-t';
         const txt = hid || (hit && !ctx.shown('p')) ? '?' : String(r * c);
         g += `<text class="${tc}" x="${x + zw / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;

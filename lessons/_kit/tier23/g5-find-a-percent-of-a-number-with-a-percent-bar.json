@@ -1,0 +1,31 @@
+{
+ "slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+ "lines": {
+  "cd12471631": "Prerequisite first: 6 tens on a place value chart. Move them one place right.",
+  "2732c82042": "Smaller: 3 × 2 and 3 × 6 first, then add them.",
+  "df3686aea5": "Prerequisite first: 45 tens is 450. Student moves the digits one place right on a place value chart.",
+  "374417c71a": "Smaller: half of 30 and half of 6 first, then add them.",
+  "fa20b6b2b5": "Prerequisite first: 9 tens on a place value chart. Move them one place right.",
+  "1f3e81bf25": "Smaller: double 7 is 14, then double 14.",
+  "3595a67729": "Smaller: 8 ÷ 4 first. Then 8 tens ÷ 4.",
+  "cb01377a41": "Act it out: fold a paper strip into 10 parts, write 8 in each part, color 3 parts.",
+  "d05b2d6682": "Prerequisite first: 60 ÷ 10 on a place value chart. Then the student writes it in one part.",
+  "1c24f9fea9": "Give the first step: 10% = 5 is written in every part. Student colors 4 parts and adds.",
+  "004c869ea7": "Prerequisite first: 80 ÷ 4 with the bar model tool (4 equal parts). Then the student colors 1 part.",
+  "c9e5409f1c": "Give the first step: 10% = 7 is written in every part. Student colors 2 parts and adds.",
+  "c13440d2b2": "Give the first step: 10% = 4 is written in every part. Student colors 6 parts and adds.",
+  "c941561a64": "Give the first step: 10% = 20 is written in every part. Student colors 9 parts and adds.",
+  "559fdbeb57": "Prerequisite first: 36 ÷ 4 with the bar model tool (4 equal parts). Then the student colors 1 part.",
+  "c1b015ab57": "Prerequisite first: 90 ÷ 10 on a place value chart. Then the student writes it in one part.",
+  "8c83d4e0bc": "Prerequisite first: 60 ÷ 4 with the bar model tool (4 equal parts). Then the student colors 3 parts.",
+  "941d1ce1cb": "Give the first step: 10% = 6 is written in every part. Student colors 2 parts and adds.",
+  "f8bddc15b0": "Give the first step: 10% = 9 is written in every part. Student colors 3 parts and adds.",
+  "bc56c866e9": "Prerequisite first: 60 ÷ 4 with the bar model tool (4 equal parts). Then the student colors 1 part.",
+  "1476acfe69": "Give the first step: 10% = 5 is written in every part. Student colors 3 parts and adds.",
+  "109c9f9197": "Give the first step: 10% = 12 is written in every part. Student colors 2 parts and adds.",
+  "5703ae9bf5": "Give the first step: 10% = 12 is written in every part. Student colors 7 parts and adds.",
+  "5b4b723aa2": "Give the first step: 10% = 35 is written in every part. Student colors 8 parts and adds.",
+  "ea0384a650": "Prerequisite first: 40 ÷ 4 with the bar model tool (4 equal parts). Then the student colors 3 parts.",
+  "40f3ba1cb6": "Pair it: student finds 10% of 100 and 10% of 50, then says which one is 10."
+ }
+}

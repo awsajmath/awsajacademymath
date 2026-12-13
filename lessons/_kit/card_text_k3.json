@@ -18865,6 +18865,34 @@
  ],
  "g1-divide-by-2": [
   {
+   "slide": 5,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put 8 counters in rings of 2.",
+     "Check each ring: 2, 2, 2, 2.",
+     "All the same: equal groups."
+    ],
+    "visual": [
+     "Draw the rings.",
+     "Write 2 in each ring."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put 8 counters in circles of 2.",
+     "Check each circle: 2, 2, 2, 2.",
+     "All the same: equal groups."
+    ],
+    "visual": [
+     "Point to each red circle.",
+     "Count the counters in each: 2."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
    "slide": 4,
    "part": "",
    "old": {
@@ -18880,12 +18908,12 @@
    },
    "new": {
     "concrete": [
-     "Put 8 counters in rings of 2.",
-     "Check each ring: 2, 2, 2, 2.",
+     "Put 8 counters in circles of 2.",
+     "Check each circle: 2, 2, 2, 2.",
      "All the same: equal groups."
     ],
     "visual": [
-     "Point to each red ring.",
+     "Point to each red circle.",
      "Count the counters in each: 2."
     ],
     "concrete_tool": null,
@@ -18910,12 +18938,12 @@
    },
    "new": {
     "concrete": [
-     "Put 8 counters in rings of 2.",
-     "Check each ring: 2, 2, 2, 2.",
+     "Put 8 counters in circles of 2.",
+     "Check each circle: 2, 2, 2, 2.",
      "All the same: equal groups."
     ],
     "visual": [
-     "Point to each red ring.",
+     "Point to each red circle.",
      "Count the counters in each: 2."
     ],
     "concrete_tool": null,
@@ -19137,9 +19165,9 @@
      "Count the pairs: 4."
     ],
     "visual": [
-     "Point to the 4 red rings.",
+     "Point to the 4 red circles.",
      "Count 2 apples in each.",
-     "Count the rings: 4 bags."
+     "Count the circles: 4 bags."
     ]
    },
    "fix": "sweep: steps,wording,picture",
@@ -88788,6 +88816,64 @@
  ],
  "g2-partition-a-rectangle-into-rows-and-columns-of-squares": [
   {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Fold a paper rectangle 2 times across and 3 times down.",
+     "Count the squares in one row: 4.",
+     "Add the rows: 4 + 4 + 4 = 12."
+    ],
+    "visual": [
+     "Draw 3 rows of 4 squares on squared paper.",
+     "Write 4 at the end of each row. Add: 12."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay square tiles on a paper rectangle: 3 rows and 4 columns.",
+     "Count the squares in one row: 4.",
+     "Add the rows: 4 + 4 + 4 = 12."
+    ],
+    "visual": [
+     "Join the tick marks on the slide: 2 lines across, 3 lines down.",
+     "Write 4 at the end of each row.",
+     "Add: 12."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Fold a paper rectangle 1 time across and 1 time down.",
+     "Count the squares in one row: 2.",
+     "Add the rows: 2 + 2 = 4."
+    ],
+    "visual": [
+     "Draw 2 rows of 2 squares on squared paper.",
+     "Write 2 at the end of each row. Add: 4."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Fold a paper rectangle 1 time across and 1 time down.",
+     "Count the squares in one row: 2.",
+     "Add the rows: 2 + 2 = 4."
+    ],
+    "visual": [
+     "Join the tick marks on the slide: 1 line across, 1 line down.",
+     "Write 2 at the end of each row.",
+     "Add: 4."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
    "slide": 8,
    "part": "",
    "old": {
@@ -88808,7 +88894,7 @@
      "Add the rows: 3 + 3 + 3 = 9."
     ],
     "visual": [
-     "Join the ticks on the slide: 2 lines across, 2 lines down.",
+     "Join the tick marks on the slide: 2 lines across, 2 lines down.",
      "Write 3 at the end of each row.",
      "Add: 9."
     ],
@@ -88851,7 +88937,7 @@
      "Add the rows."
     ],
     "visual": [
-     "Join the ticks on the slide: 1 line across, 3 lines down.",
+     "Join the tick marks on the slide: 1 line across, 3 lines down.",
      "Write the number at the end of each row.",
      "Add the rows."
     ],
@@ -88895,7 +88981,7 @@
      "Add the rows: 3 + 3 = 6."
     ],
     "visual": [
-     "Join the ticks on the slide: 1 line across, 2 lines down.",
+     "Join the tick marks on the slide: 1 line across, 2 lines down.",
      "Write 3 at the end of each row.",
      "Add: 6."
     ],
@@ -88939,7 +89025,7 @@
      "Add the rows: 2 + 2 = 4."
     ],
     "visual": [
-     "Join the ticks on the slide: 1 line across, 1 line down.",
+     "Join the tick marks on the slide: 1 line across, 1 line down.",
      "Write 2 at the end of each row.",
      "Add: 4."
     ],
@@ -88983,7 +89069,7 @@
      "Add the rows: 2 + 2 = 4."
     ],
     "visual": [
-     "Join the ticks on the slide: 1 line across, 1 line down.",
+     "Join the tick marks on the slide: 1 line across, 1 line down.",
      "Write 2 at the end of each row.",
      "Add: 4."
     ],
@@ -89027,7 +89113,7 @@
      "Add the rows: 2 + 2 + 2 + 2 = 8."
     ],
     "visual": [
-     "Draw lines across at the ticks on the slide: 4 rows.",
+     "Draw lines across at the tick marks on the slide: 4 rows.",
      "Write 2 at the end of each row.",
      "Add: 8."
     ],
@@ -89071,7 +89157,7 @@
      "Add the rows."
     ],
     "visual": [
-     "Draw lines down at the ticks on the slide.",
+     "Draw lines down at the tick marks on the slide.",
      "Write the number at the end of each row.",
      "Add the rows."
     ],
@@ -89114,7 +89200,7 @@
      "Add the rows: 4 + 4 + 4 = 12."
     ],
     "visual": [
-     "Join the ticks on the slide: 2 lines across, 3 lines down.",
+     "Join the tick marks on the slide: 2 lines across, 3 lines down.",
      "Write 4 at the end of each row.",
      "Add: 12."
     ],
@@ -89157,7 +89243,7 @@
      "Add the rows: 4 + 4 + 4 = 12."
     ],
     "visual": [
-     "Join the ticks on the slide: 2 lines across, 3 lines down.",
+     "Join the tick marks on the slide: 2 lines across, 3 lines down.",
      "Write 4 at the end of each row.",
      "Add: 12."
     ],
@@ -139496,6 +139582,34 @@
  ],
  "g3-equivalent-fractions-on-a-number-line": [
   {
+   "slide": 5,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a floor line from 1 to 2. Fold the gap into 4 equal parts.",
+     "Label 1 and 1 fourth, 1 and 2 fourths, 1 and 3 fourths."
+    ],
+    "visual": [
+     "Draw the line from 1 to 2 in 4 jumps.",
+     "Write the fourths after the 1."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Take a blank desk number line. Write 1 and 2 at the ends.",
+     "Lay a printed fourths strip between 1 and 2.",
+     "Draw a tick mark at the end of each fourth.",
+     "Label 1 and 1 fourth, 1 and 2 fourths, 1 and 3 fourths."
+    ],
+    "visual": [
+     "Point to the 4 jumps on the line in box 7.",
+     "Write the fourths after the 1 in each box."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
    "slide": 4,
    "part": "",
    "old": {
@@ -139512,7 +139626,7 @@
     "concrete": [
      "Take a blank desk number line. Write 1 and 2 at the ends.",
      "Lay a printed fourths strip between 1 and 2.",
-     "Mark a tick at the end of each fourth.",
+     "Draw a tick mark at the end of each fourth.",
      "Label 1 and 1 fourth, 1 and 2 fourths, 1 and 3 fourths."
     ],
     "visual": [
@@ -139558,7 +139672,7 @@
     "concrete": [
      "Take a blank desk number line. Write 1 and 2 at the ends.",
      "Lay a printed fourths strip between 1 and 2.",
-     "Mark a tick at the end of each fourth.",
+     "Draw a tick mark at the end of each fourth.",
      "Label 1 and 1 fourth, 1 and 2 fourths, 1 and 3 fourths."
     ],
     "visual": [
@@ -235880,6 +235994,64 @@
  ],
  "k-days-of-the-week": [
   {
+   "slide": 24,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay the 7 day cards in a line, Sunday to Saturday.",
+     "Bend the line into a ring: Saturday touches Sunday.",
+     "Walk a counter past Saturday: Sunday again."
+    ],
+    "visual": [
+     "Draw the week as a circle with 7 days.",
+     "Draw an arrow from Saturday to Sunday."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay the 7 day cards in a line, Sunday to Saturday.",
+     "Bend the line into a circle: Saturday touches Sunday.",
+     "Walk a counter past Saturday: Sunday again."
+    ],
+    "visual": [
+     "Point to Saturday on the slide's week strip.",
+     "Move your finger from Saturday to the next day: Sunday."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 7 day cards in a line, Sunday first. Join the ends into a ring.",
+     "Stand a counter on Sunday.",
+     "The day after: move the counter 1 card on.",
+     "Read the card: Monday."
+    ],
+    "visual": [
+     "Point to the week strip, day by day, from Sunday.",
+     "Draw an arrow from Sunday to the next day: Monday."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay 7 day cards in a circle, Sunday first.",
+     "Stand a counter on Sunday.",
+     "The day after: move the counter 1 card on.",
+     "Read the card: Monday."
+    ],
+    "visual": [
+     "Point to the week strip, day by day, from Sunday.",
+     "Move your finger from Sunday to the next day: Monday."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
    "slide": 13,
    "part": "",
    "old": {
@@ -235896,7 +236068,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Sunday.",
      "The day after: move the counter 1 card on.",
      "Read the card: Monday."
@@ -235954,7 +236126,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Sunday.",
      "The day after: move the counter 1 card on.",
      "Read the card: Monday."
@@ -236012,7 +236184,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Monday.",
      "Tomorrow: move the counter 1 card on.",
      "Read the card."
@@ -236070,7 +236242,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Saturday.",
      "Tomorrow: move the counter 1 card on.",
      "Read the card."
@@ -236129,7 +236301,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Monday.",
      "Yesterday: move the counter 1 card back.",
      "Read the card: Sunday."
@@ -236303,7 +236475,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Wednesday.",
      "Tomorrow: move the counter 1 card on.",
      "Read the card: Thursday."
@@ -236361,7 +236533,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Stand a counter on Thursday.",
      "The day before: move the counter 1 card back.",
      "Read the card."
@@ -236419,7 +236591,7 @@
    },
    "new": {
     "concrete": [
-     "Lay 7 day cards in a ring, Sunday first.",
+     "Lay 7 day cards in a circle, Sunday first.",
      "Put a counter on Monday. It is tomorrow.",
      "Move the counter back 1 card.",
      "Read the card. That is today."
@@ -236665,6 +236837,11 @@
        8
       ]
      }
+    ],
+    "concrete": [
+     "Lay the 7 day cards in a line, Sunday to Saturday.",
+     "Bend the line into a circle: Saturday touches Sunday.",
+     "Walk a counter past Saturday: Sunday again."
     ]
    },
    "fix": "k_draw: point to slide strip | sweep: tool",
@@ -402898,6 +403075,274 @@
    },
    "fix": "sweep: math,wording",
    "fix2": "Steps gave the You Do answer; removed asides in brackets."
+  }
+ ],
+ "g3-draw-scaled-picture-and-bar-graphs": [
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make it: 3 QR 10 notes and 1 QR 5 note.",
+     "QR 5 is half of QR 10."
+    ],
+    "visual": [
+     "See it: 3 circles and a half circle."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make it: 3 QR 10 bills and 1 QR 5 bill.",
+     "QR 5 is half of QR 10."
+    ],
+    "visual": [
+     "See it: 3 circles and a half circle."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make it: 3 QR 10 notes and 1 QR 5 note.",
+     "QR 5 is half of QR 10."
+    ],
+    "visual": [
+     "See it: 3 circles and a half circle."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make it: 3 QR 10 bills and 1 QR 5 bill.",
+     "QR 5 is half of QR 10."
+    ],
+    "visual": [
+     "See it: 3 circles and a half circle."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put out 3 play QR 10 notes.",
+     "Count 10, 20, 30."
+    ],
+    "visual": [
+     "Count the circles in 10s."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put out 3 play QR 10 bills.",
+     "Count 10, 20, 30."
+    ],
+    "visual": [
+     "Count the circles in 10s."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 3,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put out 3 play QR 10 notes.",
+     "Count 10, 20, 30."
+    ],
+    "visual": [
+     "Count the circles in 10s."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put out 3 play QR 10 bills.",
+     "Count 10, 20, 30."
+    ],
+    "visual": [
+     "Count the circles in 10s."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  }
+ ],
+ "g3-one-step-multiplication-and-division-word-problems": [
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 28 counters.",
+     "Put them in groups of 4.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw 28 dots. Ring groups of 4.",
+     "28 ÷ 4 = 7."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 28 counters.",
+     "Put them in groups of 4.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw 28 dots. Circle groups of 4.",
+     "28 ÷ 4 = 7."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 30 counters.",
+     "Put them in groups of 5.",
+     "Count the groups: 6."
+    ],
+    "visual": [
+     "Draw 30 dots. Ring groups of 5.",
+     "30 ÷ 5 = 6."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 30 counters.",
+     "Put them in groups of 5.",
+     "Count the groups: 6."
+    ],
+    "visual": [
+     "Draw 30 dots. Circle groups of 5.",
+     "30 ÷ 5 = 6."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 18 counters.",
+     "Put them in groups of 3.",
+     "Count the groups: 6."
+    ],
+    "visual": [
+     "Draw 18 dots. Ring groups of 3.",
+     "18 ÷ 3 = 6."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 18 counters.",
+     "Put them in groups of 3.",
+     "Count the groups: 6."
+    ],
+    "visual": [
+     "Draw 18 dots. Circle groups of 3.",
+     "18 ÷ 3 = 6."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 20 counters.",
+     "Put them in groups of 4.",
+     "Count the groups: 5."
+    ],
+    "visual": [
+     "Draw 20 dots. Ring groups of 4.",
+     "20 ÷ 4 = 5."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 20 counters.",
+     "Put them in groups of 4.",
+     "Count the groups: 5."
+    ],
+    "visual": [
+     "Draw 20 dots. Circle groups of 4.",
+     "20 ÷ 4 = 5."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 2,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 35 counters.",
+     "Put them in groups of 5.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw 35 dots. Ring groups of 5.",
+     "35 ÷ 5 = 7."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 35 counters.",
+     "Put them in groups of 5.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw 35 dots. Circle groups of 5.",
+     "35 ÷ 5 = 7."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 35 counters.",
+     "Put them in groups of 5.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw 35 dots. Ring groups of 5.",
+     "35 ÷ 5 = 7."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 35 counters.",
+     "Put them in groups of 5.",
+     "Count the groups: 7."
+    ],
+    "visual": [
+     "Draw 35 dots. Circle groups of 5.",
+     "35 ÷ 5 = 7."
+    ]
+   },
+   "fix": "sweep: wording (circle, tick marks, bills)",
+   "fix2": ""
   }
  ]
 }
