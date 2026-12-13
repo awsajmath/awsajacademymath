@@ -591,8 +591,15 @@ def fix_machine(a, full):
     """audit 2: the machine answer kept the full answer's numbers whole. "8; ; 5" -> "8; 5"; "5; 530; 80" from
     "5,530, 80,500, 85,000" -> "5,530; 80,500; 85,000"; "1" from "1,300, then 3,900" -> "1,300; 3,900"."""
     if not a or not isinstance(a, str): return a
-    parts = [x.strip() for x in a.split(';')]
-    parts = [x for x in parts if x]
+    pairs = re.findall(r'\(\s*[−-]?\d+\s*,\s*[−-]?\d+\s*\)', full or '')
+    if len(pairs) >= 2 and a.count('(') < len(pairs): return '; '.join(pairs)     # "(0, 0)," -> every ordered pair
+    raw = [x.strip() for x in a.split(';')]
+    parts = [x.strip(',').strip() for x in raw]
+    parts = [x for x in parts if x]                      # "6; , 12; , 8" -> "6; 12; 8" (an empty slot is not an answer)
+    if len(parts) < len(raw) and full:                   # a slot was empty: the full answer's list, if it is a plain one
+        toks = [t.strip() for t in re.split(r'[;,]\s+', full) if t.strip()]
+        short = [(re.match(r'[−-]?\d[\d.]*(?:/\d+)?', t) or re.fullmatch(r'[A-Za-z]', t)) for t in toks]
+        if len(toks) > len(parts) and all(short): parts = [m.group(0) for m in short]
     whole = [m.group(0) for m in NUM_FULL.finditer(full or '')]
     big = [w for w in whole if ',' in w]
     frag = lambda x: re.fullmatch(r'\d{1,3}', x) and x not in whole and any(x in w.split(',') for w in big)
