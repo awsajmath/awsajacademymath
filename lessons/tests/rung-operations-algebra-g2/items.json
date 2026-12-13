@@ -29,6 +29,15 @@
    "lessons_per_week": 2,
    "lessons": [
     {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "week": "W00",
+     "codes": [
+      "1.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
      "week": "W00",
@@ -49,13 +58,31 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 31,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G2 Step pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+      "rule": "alignment",
+      "msg": "G1_Word_problems_within_20_bar_models is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step pre 1",
+      "rule": "ccss",
+      "msg": "1.OA.A.1 is below G2 (the lesson has no G2 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step pre 2",
+      "rule": "alignment",
+      "msg": "G1_Word_problems_within_20_bar_models is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step pre 2",
+      "rule": "ccss",
+      "msg": "1.OA.A.1 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
@@ -65,27 +92,57 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step pre 2",
+      "where": "RUNG.operations-algebra.G2 Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step pre 4",
+      "rule": "language",
+      "msg": "prompt has 20 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_One_step_word_problems_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step pre 3",
+      "where": "RUNG.operations-algebra.G2 Step pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step pre 4",
+      "where": "RUNG.operations-algebra.G2 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G2 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+      "rule": "alignment",
+      "msg": "G1_Word_problems_within_20_bar_models is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step post 1",
+      "rule": "ccss",
+      "msg": "1.OA.A.1 is below G2 (the lesson has no G2 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step post 2",
+      "rule": "alignment",
+      "msg": "G1_Word_problems_within_20_bar_models is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step post 2",
+      "rule": "ccss",
+      "msg": "1.OA.A.1 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
@@ -95,33 +152,63 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step post 2",
+      "where": "RUNG.operations-algebra.G2 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step post 4",
+      "rule": "language",
+      "msg": "prompt has 20 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_One_step_word_problems_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step post 3",
+      "where": "RUNG.operations-algebra.G2 Step post 5",
       "rule": "language",
       "msg": "prompt has 19 words (the lesson's own wording)"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step post 3",
+      "where": "RUNG.operations-algebra.G2 Step post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step post 4",
+      "where": "RUNG.operations-algebra.G2 Step post 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.operations-algebra.G2 Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+      "rule": "alignment",
+      "msg": "G1_Word_problems_within_20_bar_models is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step postb 1",
+      "rule": "ccss",
+      "msg": "1.OA.A.1 is below G2 (the lesson has no G2 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step postb 2",
+      "rule": "alignment",
+      "msg": "G1_Word_problems_within_20_bar_models is a G1 lesson, not G2 (placed on this rung by the pathway)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step postb 2",
+      "rule": "ccss",
+      "msg": "1.OA.A.1 is below G2 (the lesson has no G2 code)"
      },
      {
       "level": "WARN",
@@ -131,19 +218,31 @@
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step postb 2",
+      "where": "RUNG.operations-algebra.G2 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_One_step_word_problems_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step postb 4",
+      "rule": "language",
+      "msg": "prompt has 20 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G2 Step postb 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G2_One_step_word_problems_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step postb 3",
+      "where": "RUNG.operations-algebra.G2 Step postb 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.operations-algebra.G2 Step postb 4",
+      "where": "RUNG.operations-algebra.G2 Step postb 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
      }
@@ -154,12 +253,100 @@
      "name": "Before",
      "paper": "rung-operations-algebra-g2/rung-pre.pdf",
      "key": "rung-operations-algebra-g2/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_operations-algebra_G2-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.OA.A.1",
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "8 + 4 = 12 apples",
+       "answer_full": "8 + 4 = 12 apples",
+       "points": 1,
+       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "7": "8",
+        "13": "12"
+       },
+       "skill": 1,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.OA.A.1",
+       "prompt": "Write the numbers in the bar model. There are 41 pencils. Ali brings 2 more. Find how many pencils there are now.",
+       "form_prompt": "Write the numbers in the bar model. There are 41 pencils. Ali brings 2 more. Find how many pencils there are now. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "43",
+       "accept": [
+        "43"
+       ],
+       "paper_answer": "whole ?, parts 41 and 2",
+       "answer_full": "whole ?, parts 41 and 2 · 41 + 2 = 43 pencils",
+       "points": 1,
+       "help": "Say: \"Write the numbers in the bar model. There are 41 pencils. Ali brings 2 more. Find how many pencils there are now.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers in the bar model. There are 41 pencils. Ali brings 2 more. Find how many pencils there are now.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "11": "41",
+        "14": "43"
+       },
+       "skill": 1,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-pre-3",
+       "n": 3,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -187,7 +374,7 @@
        "answer_line": "72 + 35 = ? 72 − 35 = ? 35 − 72 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -198,12 +385,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g2-solve-one-step-word-problems-using-bar-models"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_operations-algebra_G2-rung-pre-4",
+       "n": 4,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -232,7 +419,7 @@
        "answer_line": "38 + ? = 60 60 − 38 = ? 38 + 60 = ? 60 + 38 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -243,12 +430,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g2-solve-one-step-word-problems-using-bar-models"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-pre-3",
-       "n": 3,
+       "id": "RUNG_operations-algebra_G2-rung-pre-5",
+       "n": 5,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -272,7 +459,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-5.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -283,12 +470,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g2-solve-two-step-word-problems-identifying-both-operations"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G2-rung-pre-6",
+       "n": 6,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -312,7 +499,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -323,7 +510,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g2-solve-two-step-word-problems-identifying-both-operations"
       }
      ]
@@ -332,12 +519,100 @@
      "name": "After · Form A",
      "paper": "rung-operations-algebra-g2/rung-post.pdf",
      "key": "rung-operations-algebra-g2/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_operations-algebra_G2-rung-post-1",
        "n": 1,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.OA.A.1",
+       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "9 + 5 = 14 apples",
+       "answer_full": "9 + 5 = 14 apples",
+       "points": 1,
+       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "7": "9",
+        "13": "14"
+       },
+       "skill": 1,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.OA.A.1",
+       "prompt": "Write the numbers in the bar model. There are 31 pencils. Ali brings 2 more. Find how many pencils there are now.",
+       "form_prompt": "Write the numbers in the bar model. There are 31 pencils. Ali brings 2 more. Find how many pencils there are now. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "33",
+       "accept": [
+        "33"
+       ],
+       "paper_answer": "whole ?, parts 31 and 2",
+       "answer_full": "whole ?, parts 31 and 2 · 31 + 2 = 33 pencils",
+       "points": 1,
+       "help": "Say: \"Write the numbers in the bar model. There are 31 pencils. Ali brings 2 more. Find how many pencils there are now.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers in the bar model. There are 31 pencils. Ali brings 2 more. Find how many pencils there are now.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-2.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "11": "31",
+        "14": "33"
+       },
+       "skill": 1,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-post-3",
+       "n": 3,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -365,7 +640,7 @@
        "answer_line": "72 + 35 = ? 72 − 35 = ? 35 − 72 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-3.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -376,12 +651,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g2-solve-one-step-word-problems-using-bar-models"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-post-2",
-       "n": 2,
+       "id": "RUNG_operations-algebra_G2-rung-post-4",
+       "n": 4,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -410,7 +685,7 @@
        "answer_line": "38 + ? = 60 60 − 38 = ? 38 + 60 = ? 60 + 38 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-4.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -421,12 +696,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g2-solve-one-step-word-problems-using-bar-models"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-post-3",
-       "n": 3,
+       "id": "RUNG_operations-algebra_G2-rung-post-5",
+       "n": 5,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -450,7 +725,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-5.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -461,12 +736,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g2-solve-two-step-word-problems-identifying-both-operations"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-post-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G2-rung-post-6",
+       "n": 6,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -490,7 +765,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-post-6.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -501,7 +776,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g2-solve-two-step-word-problems-identifying-both-operations"
       }
      ]
@@ -510,12 +785,99 @@
      "name": "After · Form B",
      "paper": "rung-operations-algebra-g2/rung-postb.pdf",
      "key": "rung-operations-algebra-g2/rung-postb-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_operations-algebra_G2-rung-postb-1",
        "n": 1,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.OA.A.1",
+       "prompt": "There are 8 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "13",
+       "accept": [
+        "13"
+       ],
+       "paper_answer": "8 + 5 = 13 apples",
+       "answer_full": "8 + 5 = 13 apples",
+       "points": 1,
+       "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "7": "8"
+       },
+       "skill": 1,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": true,
+       "ccss_label": "Review · 1.OA.A.1",
+       "prompt": "Write the numbers in the bar model. There are 21 pencils. Ali brings 2 more. Find how many pencils there are now.",
+       "form_prompt": "Write the numbers in the bar model. There are 21 pencils. Ali brings 2 more. Find how many pencils there are now. ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "23",
+       "accept": [
+        "23"
+       ],
+       "paper_answer": "whole ?, parts 21 and 2",
+       "answer_full": "whole ?, parts 21 and 2 · 21 + 2 = 23 pencils",
+       "points": 1,
+       "help": "Say: \"Write the numbers in the bar model. There are 21 pencils. Ali brings 2 more. Find how many pencils there are now.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers in the bar model. There are 21 pencils. Ali brings 2 more. Find how many pencils there are now.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "11": "21",
+        "14": "23"
+       },
+       "skill": 1,
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+      },
+      {
+       "id": "RUNG_operations-algebra_G2-rung-postb-3",
+       "n": 3,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -543,7 +905,7 @@
        "answer_line": "72 + 35 = ? 72 − 35 = ? 35 − 72 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-1.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-3.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -554,12 +916,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g2-solve-one-step-word-problems-using-bar-models"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-postb-2",
-       "n": 2,
+       "id": "RUNG_operations-algebra_G2-rung-postb-4",
+       "n": 4,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -588,7 +950,7 @@
        "answer_line": "38 + ? = 60 60 − 38 = ? 38 + 60 = ? 60 + 38 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-2.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-4.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -599,12 +961,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 1,
+       "skill": 2,
        "step": "g2-solve-one-step-word-problems-using-bar-models"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-postb-3",
-       "n": 3,
+       "id": "RUNG_operations-algebra_G2-rung-postb-5",
+       "n": 5,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -628,7 +990,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-3.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-5.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -639,12 +1001,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g2-solve-two-step-word-problems-identifying-both-operations"
       },
       {
-       "id": "RUNG_operations-algebra_G2-rung-postb-4",
-       "n": 4,
+       "id": "RUNG_operations-algebra_G2-rung-postb-6",
+       "n": 6,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -668,7 +1030,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-4.png",
+       "image": "/lessons/tests/rung-operations-algebra-g2/img/RUNG_operations-algebra_G2-rung-postb-6.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -679,7 +1041,7 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 2,
+       "skill": 3,
        "step": "g2-solve-two-step-word-problems-identifying-both-operations"
       }
      ]
@@ -698,6 +1060,16 @@
  "key_skills": [
   {
    "skill": 1,
+   "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+   "title": "Solve one-step word problems within 20 using bar models",
+   "ccss": "1.OA.A.1",
+   "role": "earlier step",
+   "lessons": [
+    "G1_Word_problems_within_20_bar_models"
+   ]
+  },
+  {
+   "skill": 2,
    "step": "g2-solve-one-step-word-problems-using-bar-models",
    "title": "Solve one-step word problems using bar models",
    "ccss": "2.OA.A.1",
@@ -707,7 +1079,7 @@
    ]
   },
   {
-   "skill": 2,
+   "skill": 3,
    "step": "g2-solve-two-step-word-problems-identifying-both-operations",
    "title": "Solve two-step word problems identifying both operations",
    "ccss": "2.OA.A.1",

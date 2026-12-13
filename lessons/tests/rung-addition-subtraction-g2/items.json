@@ -1825,12 +1825,6 @@
    ]
   }
  ],
- "not_used": [
-  {
-   "step": "g2-inverse-operations",
-   "role": "key skill",
-   "why": "only one problem makes an item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

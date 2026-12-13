@@ -1,0 +1,675 @@
+{
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
+ "unit": "RUNG.operations-algebra.PK",
+ "name": "Operations and Algebra",
+ "grade": "PK",
+ "strand": "Operations and Algebra",
+ "slug": "rung-operations-algebra-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Pathway step check",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "PK_Deepen_understanding",
+     "title": "Deepen understanding",
+     "week": "W00",
+     "codes": [
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Patterns_and_relationships",
+     "title": "Patterns and relationships",
+     "week": "W00",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Patterns_and_relationships as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Patterns_and_relationships as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Patterns_and_relationships as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Patterns_and_relationships as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Patterns_and_relationships as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.PK Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Patterns_and_relationships as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Before",
+     "paper": "rung-operations-algebra-pk/rung-pre.pdf",
+     "key": "rung-operations-algebra-pk/rung-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_PK-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the marbles. Circle the number.",
+       "form_prompt": "Count the marbles. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-deepen-understanding"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the legs. Color a box for each leg.",
+       "form_prompt": "Count the legs. Color a box for each leg.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 boxes colored",
+       "accept": [
+        "4 boxes colored"
+       ],
+       "paper_answer": "4 boxes colored",
+       "answer_full": "4 boxes colored (2 legs and 2 legs)",
+       "points": 1,
+       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-deepen-understanding"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Count the red rods. Match the brown rod.",
+       "form_prompt": "Count the red rods. Match the brown rod.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "accept": [
+        "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+        "4. “4 red rods measure the same as 1 brown rod.” check: line up and count again"
+       ],
+       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "answer_full": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again.",
+       "points": 1,
+       "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-patterns-and-relationships"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the small rods that match the long rod.",
+       "form_prompt": "Circle the small rods that match the long rod. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom row",
+       "answer_full": "the bottom row (4 small rods)",
+       "points": 1,
+       "help": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-patterns-and-relationships"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-operations-algebra-pk/rung-post.pdf",
+     "key": "rung-operations-algebra-pk/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the marbles. Circle the number.",
+       "form_prompt": "Count the marbles. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-1.png",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-deepen-understanding"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the legs. Color a box for each leg.",
+       "form_prompt": "Count the legs. Color a box for each leg.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 boxes colored",
+       "accept": [
+        "4 boxes colored"
+       ],
+       "paper_answer": "4 boxes colored",
+       "answer_full": "4 boxes colored (2 legs and 2 legs)",
+       "points": 1,
+       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-deepen-understanding"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the rod that is double the red rod.",
+       "form_prompt": "Circle the rod that is double the red rod. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the purple rod",
+       "answer_full": "the purple rod (the third rod: 2 red rods measure the same)",
+       "points": 1,
+       "help": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-patterns-and-relationships"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Count the red rods. Match the brown rod.",
+       "form_prompt": "Count the red rods. Match the brown rod.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "accept": [
+        "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+        "4. “4 red rods measure the same as 1 brown rod.” check: line up and count again"
+       ],
+       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "answer_full": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again.",
+       "points": 1,
+       "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-post-4.png",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-patterns-and-relationships"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-operations-algebra-pk/rung-postb.pdf",
+     "key": "rung-operations-algebra-pk/rung-postb-key.pdf",
+     "pages": 1,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the marbles. Circle the number.",
+       "form_prompt": "Count the marbles. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-deepen-understanding"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the legs. Color a box for each leg.",
+       "form_prompt": "Count the legs. Color a box for each leg.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 boxes colored",
+       "accept": [
+        "4 boxes colored"
+       ],
+       "paper_answer": "4 boxes colored",
+       "answer_full": "4 boxes colored (2 legs and 2 legs)",
+       "points": 1,
+       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-deepen-understanding"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the small rods that match the long rod.",
+       "form_prompt": "Circle the small rods that match the long rod. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom row",
+       "answer_full": "the bottom row (4 small rods)",
+       "points": 1,
+       "help": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-3.png",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-patterns-and-relationships"
+      },
+      {
+       "id": "RUNG_operations-algebra_PK-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the rod that is double the red rod.",
+       "form_prompt": "Circle the rod that is double the red rod. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the purple rod",
+       "answer_full": "the purple rod (the third rod: 2 red rods measure the same)",
+       "points": 1,
+       "help": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the rod that is double the red rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-pk/img/RUNG_operations-algebra_PK-rung-postb-4.png",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-patterns-and-relationships"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "operations-algebra",
+ "rung": "PK",
+ "part": "Operations and Algebra",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
+  {
+   "skill": 1,
+   "step": "pk-deepen-understanding",
+   "title": "Deepen understanding",
+   "ccss": "",
+   "role": "key skill",
+   "lessons": [
+    "PK_Deepen_understanding"
+   ]
+  },
+  {
+   "skill": 2,
+   "step": "pk-patterns-and-relationships",
+   "title": "Patterns and relationships",
+   "ccss": "",
+   "role": "key skill",
+   "lessons": [
+    "PK_Patterns_and_relationships"
+   ]
+  }
+ ],
+ "not_used": [],
+ "dropped": {
+  "PK_Patterns_and_relationships You Do 1": "ccss"
+ }
+}

@@ -670,11 +670,11 @@
        "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-9",
        "n": 9,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3.B"
        ],
        "review": false,
-       "ccss_label": "4.NF.B.3.b · 4.NF.B.3.B",
+       "ccss_label": "4.NF.B.3.B · 4.NF.B.3.B",
        "prompt": "Write 4/6 as a sum in two different ways.",
        "form_prompt": "Write 4/6 as a sum in two different ways.",
        "form": "as on paper",
@@ -712,11 +712,11 @@
        "id": "RUNG_fractions-decimals-percentages_G4-rung-pre-10",
        "n": 10,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3.B"
        ],
        "review": false,
-       "ccss_label": "4.NF.B.3.b · 4.NF.B.3.B",
+       "ccss_label": "4.NF.B.3.B · 4.NF.B.3.B",
        "prompt": "Complete the sum.",
        "form_prompt": "Complete the sum. How many do you complete? Type the number.",
        "form": "rephrased",
@@ -1246,11 +1246,11 @@
        "id": "RUNG_fractions-decimals-percentages_G4-rung-post-9",
        "n": 9,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3.B"
        ],
        "review": false,
-       "ccss_label": "4.NF.B.3.b · 4.NF.B.3.B",
+       "ccss_label": "4.NF.B.3.B · 4.NF.B.3.B",
        "prompt": "Look at the colors. Complete the sum.",
        "form_prompt": "Look at the colors. Complete the sum.",
        "form": "as on paper",
@@ -1287,11 +1287,11 @@
        "id": "RUNG_fractions-decimals-percentages_G4-rung-post-10",
        "n": 10,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3.B"
        ],
        "review": false,
-       "ccss_label": "4.NF.B.3.b · 4.NF.B.3.B",
+       "ccss_label": "4.NF.B.3.B · 4.NF.B.3.B",
        "prompt": "Look at the colors. Complete the sum.",
        "form_prompt": "Look at the colors. Complete the sum.",
        "form": "as on paper",
@@ -1821,11 +1821,11 @@
        "id": "RUNG_fractions-decimals-percentages_G4-rung-postb-9",
        "n": 9,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3.B"
        ],
        "review": false,
-       "ccss_label": "4.NF.B.3.b · 4.NF.B.3.B",
+       "ccss_label": "4.NF.B.3.B · 4.NF.B.3.B",
        "prompt": "Use the jumps. Write 6/10 as a sum.",
        "form_prompt": "Use the jumps. Write 6/10 as a sum.",
        "form": "as on paper",
@@ -1862,11 +1862,11 @@
        "id": "RUNG_fractions-decimals-percentages_G4-rung-postb-10",
        "n": 10,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3.B"
        ],
        "review": false,
-       "ccss_label": "4.NF.B.3.b · 4.NF.B.3.B",
+       "ccss_label": "4.NF.B.3.B · 4.NF.B.3.B",
        "prompt": "Write 4/5 as a sum of unit fractions.",
        "form_prompt": "Write 4/5 as a sum of unit fractions.",
        "form": "as on paper",

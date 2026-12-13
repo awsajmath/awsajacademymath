@@ -102,6 +102,33 @@ def codes_of(s):
     return [c for c in re.split(r'[,;]\s*', s or '') if RU.CODE_RE.match(c)]
 
 
+# Lessons the pathway places on a rung below their own CCSS codes (or with no code), by problem: the code printed when the
+# lesson has no code at or below the rung's grade (13 Dec, step 3 known gaps: Multiplication and Division G1 and Operations
+# and Algebra PK had no section). Only the problems listed make items there; the others (halving at G1: 3.OA.A.2) stay out.
+PROB_CODES = {
+    'G1_Doubling_and_halving': {'You Do 1': '1.OA.C.6', 'You Do 2': '1.OA.C.6', 'You Do 6': '1.OA.C.6, 1.NBT.C.4', 'Exit ticket 1': '1.OA.C.6'},
+    'PK_Deepen_understanding': {'You Do 1': 'K.CC.B.5', 'You Do 2': 'K.CC.C.6', 'You Do 3': 'K.CC.B.5', 'You Do 4': 'K.CC.B.5',
+                                'Exit ticket 1': 'K.CC.B.5'},
+    'PK_Patterns_and_relationships': {'You Do 1': 'K.CC.B.5', 'You Do 2': 'K.MD.A.2', 'You Do 3': 'K.MD.A.2', 'You Do 4': 'K.MD.A.2',
+                                      'Exit ticket 1': 'K.MD.A.2'},
+}
+
+
+def prob_codes(lid, g):
+    """{problem label: [codes]} for a PROB_CODES lesson whose own codes do not fit grade g, else None."""
+    m = PROB_CODES.get(lid)
+    L = lesson_by_id(lid)
+    if not m or not L: return None
+    own = [c.strip() for c in (L.get('ccss') or '').split(',') if RU.CODE_RE.match(c.strip())]
+    if any(RU.code_g(c) <= RU.gnum(g) for c in own): return None
+    return {k: [c for c in codes_of(v) if RU.code_g(c) <= RU.gnum(g)] for k, v in m.items()}
+
+
+def norm_code(c):
+    """4.NF.B.3.b -> 4.NF.B.3.B: one way of writing a sub-standard on every page (the school list writes the capital)."""
+    return re.sub(r'(\.\d+\.)([a-d])$', lambda m: m.group(1) + m.group(2).upper(), c)
+
+
 def register(uid, R, kind, title, slug):
     RU.EXTRA_UNITS[uid] = dict(unit=uid, grade=R['grade'], strand=R['strand'], strand_slug=R['sid'], kind=kind, kind_title=title,
                                name=R['name'], code=f'{R["name"]} · {RU.GNAME[R["grade"]]} step', slug=slug,
@@ -118,10 +145,14 @@ def step_lessons(uid, st, g, drop=()):
         if not os.path.isfile(os.path.join(RT.SITE, T.lesson_slug(L), 'index.html')): left.append((lid, 'not published')); continue
         lc = [c.strip() for c in (L.get('ccss') or '').split(',') if c.strip()]
         lc += [c for c in codes_of(st.get('ccss')) if c not in lc]
+        pc = prob_codes(lid, g)
+        if pc:                    # the lesson's code: the one most of its problems test (each item prints its own)
+            import collections
+            lc = [collections.Counter(c for v in pc.values() for c in v[:1]).most_common(1)[0][0]]
         l = T.Lesson(L['title'], 0, L, True, lc)
         if not RU.item_codes(l, g, uid): left.append((lid, f'no CCSS code at or below {g}')); continue
         cands = [x for x in RU.lesson_candidates(l, uid) if (lid, x[1].label) not in drop and
-                 len(CF.split(lid, x[1].label, x[2][0], x[1].mod)) == 1]
+                 len(CF.split(lid, x[1].label, x[2][0], x[1].mod)) == 1 and (not pc or pc.get(x[1].label))]
         if cands: good.append((l, cands))
         else: left.append((lid, 'no problem makes a parallel item'))
     return good, left
@@ -171,6 +202,11 @@ def slots(uid, good, k, nf):
     need = k - len(out)
     if need:
         best = max(((l, [x for x in cands if x[2][1]['how'] != 'numbers']) for l, cands in good), key=lambda t: len(t[1]), default=None)
+        if not (best and len(best[1]) >= need):       # 13 Dec: a thin step: its numbered problems not used yet, as in the lesson
+            best = max(((l, [x for x in cands if x[2][1]['how'] != 'numbers' or x not in used]) for l, cands in good),
+                       key=lambda t: len(t[1]), default=None)
+        if not (best and len(best[1]) >= need):       # still short: any problem of the step again, with new numbers
+            best = max(((l, list(cands)) for l, cands in good), key=lambda t: len(t[1]), default=None)
         if best and len(best[1]) >= need:
             l, N = best; m = len(N); cnt = {}
             for j in range(need):
@@ -178,19 +214,73 @@ def slots(uid, good, k, nf):
                 for i in range(nf):
                     x = N[(j + i * need) % m]
                     cnt[x[1].label] = cnt.get(x[1].label, 0) + 1
-                    vs.append(as_lesson(uid, l, x, cnt[x[1].label] - 1))
+                    v = as_lesson(uid, l, x, cnt[x[1].label] - 1)
+                    if x[2][1]['how'] == 'numbers':     # a numbered problem used again: new numbers each time (13 Dec)
+                        seen_ = [(LI.visible_numbers(d), LI.svg_numbers(d)) for d, _, _ in vs]
+                        for t in range(1, 40):
+                            if (LI.visible_numbers(v[0]), LI.svg_numbers(v[0])) not in seen_: break
+                            v = as_lesson(uid, l, x, cnt[x[1].label] - 1 + 1000 * t)
+                    vs.append(v)
                 out.append((l, vs))
     return out
+
+
+FRAC1 = re.compile(r'^\s*(?:(\d+)\s+)?(\d+)/(\d+)(\s*[a-zA-Z]+(?:\s+[a-zA-Z]+)?)?\s*$')   # unit: km, square units
+
+
+def simplest(a):
+    """a key answer that is one fraction or mixed number not in simplest form: the answer with its simplest form
+    (13 Dec, known gaps: "some fraction answers are not simplified"), e.g. 4/30 -> "4/30 = 2/15", 6/4 km -> "6/4 km = 1 1/2 km".
+    Anything else: None."""
+    m = FRAC1.match(str(a or ''))
+    if not m: return None
+    w, n, d, unit = int(m.group(1) or 0), int(m.group(2)), int(m.group(3)), (m.group(4) or '')
+    if not d or math.gcd(n, d) == 1 or d in (10, 100, 1000): return None   # tenths and hundredths stay as written
+    q, r = divmod(n, d); w += q
+    if r == 0: s_ = f'{w}'
+    else:
+        k = math.gcd(r, d); s_ = (f'{w} ' if w else '') + f'{r // k}/{d // k}'
+    s_ += unit
+    return None if s_.replace(' ', '') == str(a).replace(' ', '') else f'{str(a).strip()} = {s_}'
 
 
 def itemize(uid, form, n, l, d, info, P):
     g = RU.unit_info(uid)['grade']
     d = CF.prepare(l.L['id'], P.label, d)
     it = RU.make_item(uid, TR, form, n, l, P, d, info, g, 99)
+    pc = prob_codes(l.L['id'], g)
+    if pc and pc.get(P.label): it['ccss'] = pc[P.label][:2]
+    it['ccss'] = [norm_code(c) for c in it['ccss']]
+    ka = simplest(it.get('answer_full') or it.get('answer'))
+    if ka and not re.search(r'equivalent|same as|=\s*$', RU.plain(it.get('prompt')), re.I):
+        it['key_answer'] = ka
+        if isinstance(it.get('accept'), list): it['accept'] = it['accept'] + [ka.split(' = ')[-1]]
     return RDE.fix_words(CF.apply(l.L['id'], P.label, it))
 
 
 # ------------------------------------------------------------------ choosing the key skills
+_STEPS = None
+
+
+def earlier_steps(R):
+    """the steps a thin rung builds on, from earlier rungs (requires, then the chain), nearest grade first, oldest first
+    within a grade: they fill a rung that has too few steps of its own to make 3 key skills."""
+    global _STEPS
+    if _STEPS is None:
+        _STEPS = {}
+        for s in pathways()['strands']:
+            for r in s['rungs']:
+                for st in r['steps']: _STEPS.setdefault(st['step'], (r['grade'], st))
+    here = {st['step'] for st in R['steps']}
+    gi = GR.index(R['grade'])
+    want = []
+    for st in R['steps']:
+        for q in (st.get('requires') or []) + [c['step'] for c in st.get('chain') or []]:
+            if q not in here and q not in want and q in _STEPS and GR.index(_STEPS[q][0]) < gi: want.append(q)
+    want.sort(key=lambda q: -GR.index(_STEPS[q][0]))
+    return [_STEPS[q][1] for q in want]
+
+
 def spread(xs, n, code):
     """n of xs: one per standard first (pathway order), then evenly over the rung; kept in pathway order."""
     if len(xs) <= n: return list(xs)
@@ -232,8 +322,14 @@ def plan(R, drop=()):
     n_crit = len(skills)
     if len(skills) < MIN_SKILLS: skills += take(pre_, 'prerequisite', MIN_SKILLS - len(skills))
     if len(skills) < MIN_SKILLS: skills += take(core, 'core step', MIN_SKILLS - len(skills))
+    if len(skills) < MIN_SKILLS:                      # 13 Dec: the rung's optional steps, then the steps it builds on
+        opt = [st for st in steps if st not in crit and st not in pre_ and st not in core]
+        skills += take(opt, 'step on this rung', MIN_SKILLS - len(skills))
+    if len(skills) < MIN_SKILLS:
+        skills += take(earlier_steps(R), 'earlier step', MIN_SKILLS - len(skills))
     order = {st['step']: i for i, st in enumerate(steps)}
-    skills.sort(key=lambda s: order[s['step']['step']])
+    early = {st['step']: i for i, st in enumerate(earlier_steps(R))}
+    skills.sort(key=lambda s: (s['step']['step'] in order, order.get(s['step']['step'], early.get(s['step']['step'], 0))))
     forms = {f: [] for f, _, _ in FORMS}
     for k, s in enumerate(skills, 1):
         for l, vs in s['slots']:

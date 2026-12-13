@@ -110,13 +110,7 @@
    "items": 6,
    "warn": 18,
    "dropped": {},
-   "not_used": [
-    {
-     "step": "g5-calculate-angles",
-     "role": "core step",
-     "why": "only one problem makes an item"
-    }
-   ]
+   "not_used": []
   }
  ],
  "layout": {
@@ -165,6 +159,21 @@
    "fail": [],
    "warn": 5
   },
+  "RUNG.geometry.G2 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.G2 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G2 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 3
+  },
   "RUNG.geometry.G3 rung-pre": {
    "pages": 2,
    "fail": [],
@@ -209,21 +218,6 @@
    "pages": 2,
    "fail": [],
    "warn": 1
-  },
-  "RUNG.geometry.G2 rung-pre": {
-   "pages": 5,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.geometry.G2 rung-post": {
-   "pages": 3,
-   "fail": [],
-   "warn": 0
-  },
-  "RUNG.geometry.G2 rung-postb": {
-   "pages": 5,
-   "fail": [],
-   "warn": 3
   }
  }
 }
