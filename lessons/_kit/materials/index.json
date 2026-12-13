@@ -12778,6 +12778,25 @@
     "counters",
     "cubes"
    ]
+  },
+  "g4-divide-with-an-area-model": {
+   "title": "Divide with an area model",
+   "grade": "G4",
+   "manipulatives": [
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "mult_chart",
+    "counters"
+   ]
+  },
+  "g5-divide-by-a-2-digit-number-with-an-area-model": {
+   "title": "Divide by a 2-digit number with an area model",
+   "grade": "G5",
+   "manipulatives": [
+    "paper_to_fold",
+    "pv_counters"
+   ]
   }
  }
 }

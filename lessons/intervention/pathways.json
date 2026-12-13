@@ -11958,6 +11958,61 @@
        ]
       },
       {
+       "step": "g4-divide-with-an-area-model",
+       "kind": "core",
+       "title": "Divide with an area model",
+       "critical": false,
+       "ccss": "4.NBT.B.6",
+       "unit": "G4.NBT.3",
+       "unit_name": "Multiplication and Division B",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+       ],
+       "chain": [
+        {
+         "grade": "G3",
+         "step": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-multiplication-equal-groups"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-doubling-and-halving"
+        },
+        {
+         "grade": "K",
+         "step": "k-make-doubles"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G4_Divide_with_an_area_model"
+       ],
+       "level": 6,
+       "grade_of": "G4",
+       "connection": false,
+       "builds_on": [
+        {
+         "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
        "step": "g4-short-division",
        "kind": "core",
        "title": "Short division",
@@ -12000,7 +12055,7 @@
        "lessons": [
         "G4_Short_division"
        ],
-       "level": 6,
+       "level": 7,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
@@ -12054,7 +12109,7 @@
        "lessons": [
         "G4_Divide_4digit_by_1digit"
        ],
-       "level": 7,
+       "level": 8,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
@@ -12108,7 +12163,7 @@
        "lessons": [
         "G4_Divide_with_remainders"
        ],
-       "level": 8,
+       "level": 9,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
@@ -12165,7 +12220,7 @@
        "lessons": [
         "G4_Efficient_division"
        ],
-       "level": 9,
+       "level": 10,
        "grade_of": "G4"
       },
       {
@@ -12211,7 +12266,7 @@
        "lessons": [
         "G4_Multiples"
        ],
-       "level": 10,
+       "level": 11,
        "grade_of": "G4"
       },
       {
@@ -12251,7 +12306,7 @@
        ],
        "built": true,
        "lessons": [],
-       "level": 11,
+       "level": 12,
        "grade_of": "G4"
       },
       {
@@ -12297,7 +12352,7 @@
        "lessons": [
         "G4_Factors"
        ],
-       "level": 12,
+       "level": 13,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
@@ -12345,7 +12400,7 @@
        ],
        "built": true,
        "lessons": [],
-       "level": 13,
+       "level": 14,
        "grade_of": "G4"
       },
       {
@@ -12391,7 +12446,7 @@
        "lessons": [
         "G4_Prime_numbers"
        ],
-       "level": 14,
+       "level": 15,
        "grade_of": "G4",
        "connection": true,
        "needed_for": [
@@ -12445,7 +12500,7 @@
        "lessons": [
         "G4_Multiplicative_comparison_times_as_many"
        ],
-       "level": 15,
+       "level": 16,
        "grade_of": "G4",
        "builds_on": [
         {
@@ -12505,7 +12560,7 @@
        "lessons": [
         "G4_Multiplicative_comparison_word_problems"
        ],
-       "level": 16,
+       "level": 17,
        "grade_of": "G4"
       },
       {
@@ -12550,7 +12605,7 @@
        "lessons": [
         "G4_Multiples_of_10_100_and_1000"
        ],
-       "level": 17,
+       "level": 18,
        "grade_of": "G4"
       },
       {
@@ -12596,7 +12651,7 @@
        "lessons": [
         "G4_Solve_problems_with_multiplication"
        ],
-       "level": 18,
+       "level": 19,
        "grade_of": "G4",
        "builds_on": [
         {
@@ -12656,7 +12711,7 @@
        "lessons": [
         "G4_Solve_problems_mult_and_div"
        ],
-       "level": 19,
+       "level": 20,
        "grade_of": "G4",
        "builds_on": [
         {
@@ -12978,6 +13033,70 @@
        ]
       },
       {
+       "step": "g5-divide-by-a-2-digit-number-with-an-area-model",
+       "kind": "core",
+       "title": "Divide by a 2-digit number with an area model",
+       "critical": true,
+       "ccss": "5.NBT.B.6",
+       "unit": "G5.NBT.2",
+       "unit_name": "Four Operations",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g5-division-using-factors",
+        "g4-divide-with-an-area-model"
+       ],
+       "chain": [
+        {
+         "grade": "G4",
+         "step": "g4-divide-with-an-area-model"
+        },
+        {
+         "grade": "G3",
+         "step": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+        },
+        {
+         "grade": "G2",
+         "step": "g2-multiplication-equal-groups"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-doubling-and-halving"
+        },
+        {
+         "grade": "K",
+         "step": "k-make-doubles"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G5_Divide_by_a_2digit_number_with_an_area_model"
+       ],
+       "level": 6,
+       "grade_of": "G5",
+       "builds_on": [
+        {
+         "step": "g5-division-using-factors",
+         "title": "Division using factors",
+         "strand": "multiplication-division-operations",
+         "grade": "G5"
+        },
+        {
+         "step": "g4-divide-with-an-area-model",
+         "title": "Divide with an area model",
+         "strand": "multiplication-division-operations",
+         "grade": "G4"
+        }
+       ]
+      },
+      {
        "step": "g5-introduction-to-long-division",
        "kind": "core",
        "title": "Introduction to long division",
@@ -13024,7 +13143,7 @@
        "lessons": [
         "G5_Introduction_to_long_division"
        ],
-       "level": 6,
+       "level": 7,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13088,7 +13207,7 @@
        "lessons": [
         "G5_Long_division_with_remainders"
        ],
-       "level": 7,
+       "level": 8,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13152,7 +13271,7 @@
        "lessons": [
         "G5_Solve_problems_with_division"
        ],
-       "level": 8,
+       "level": 9,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13215,7 +13334,7 @@
        "lessons": [
         "G5_Reason_from_known_facts"
        ],
-       "level": 9,
+       "level": 10,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13279,7 +13398,7 @@
        "lessons": [
         "G5_Multiply_by_10_100_and_1000"
        ],
-       "level": 10,
+       "level": 11,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13343,7 +13462,7 @@
        "lessons": [
         "G5_Divide_by_10_100_and_1000"
        ],
-       "level": 11,
+       "level": 12,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13401,7 +13520,7 @@
        ],
        "built": true,
        "lessons": [],
-       "level": 12,
+       "level": 13,
        "grade_of": "G5"
       },
       {
@@ -13445,7 +13564,7 @@
        ],
        "built": true,
        "lessons": [],
-       "level": 13,
+       "level": 14,
        "grade_of": "G5"
       },
       {
@@ -13494,7 +13613,7 @@
        "lessons": [
         "G5_Mental_calculations_and_estimation"
        ],
-       "level": 14,
+       "level": 15,
        "grade_of": "G5",
        "builds_on": [
         {
@@ -13557,7 +13676,7 @@
        "lessons": [
         "G5_Rules_of_divisibility"
        ],
-       "level": 15,
+       "level": 16,
        "grade_of": "G5"
       },
       {
@@ -13607,7 +13726,7 @@
        "lessons": [
         "G5_Primes_to_100"
        ],
-       "level": 16,
+       "level": 17,
        "grade_of": "G5"
       },
       {
@@ -13653,7 +13772,7 @@
        "lessons": [
         "G5_Factors"
        ],
-       "level": 17,
+       "level": 18,
        "grade_of": "G5"
       }
      ]
