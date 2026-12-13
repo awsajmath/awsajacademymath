@@ -328,6 +328,14 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-cu-card.ps-ans .ps-cu-q{display:none}
 .ps-cu-card.ps-fly{box-shadow:none}
 .ps-cu-all{position:absolute;right:24px;bottom:20px;font:700 22px Lexend,Andika,sans-serif;color:#1565C0;background:#fff;border:3px solid #1565C0;border-radius:999px;padding:.35em 1.1em;cursor:pointer}
+
+/* the Class echo on the last step (lessons/_kit/students_say via stems.js): same look as the strip, numbers bold blue */
+.ps-layer.ps-new .ps-say{color:#0D47A1;font-weight:600;line-height:1.35}
+.ps-layer.ps-new .ps-say .ps-sayt{display:block;font-size:.7em;letter-spacing:.06em;text-transform:uppercase;color:#1565C0}
+.ps-layer.ps-new .ps-say .st-n,.ps-layer.ps-new .ps-say b.st-key{color:#0D47A1;font-weight:800}
+.ps-layer.ps-new .ps-say .st-cut{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:#90CAF9;margin:0 .6em;vertical-align:.2em}
+/* on a short screen the echo shrinks and scrolls, so the step itself stays in view */
+.ps-layer.ps-new .ps-say{flex:0 1 auto;min-height:0;max-height:30%;overflow:auto}
 /* clarity idea 4 (Tim 13 Dec): the big step = a small title, the math big, then one plain sentence */
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-st{text-transform:uppercase;letter-spacing:.06em;font-size:.6em}
 .ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-bm,.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm > .ps-c.ps-bm{display:block;font-size:1.3em;font-weight:800;line-height:1.2;color:#111}
