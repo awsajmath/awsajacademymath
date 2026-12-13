@@ -1,0 +1,30 @@
+{
+ "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+ "scripts": {
+  "3545298d9a": "6 × 8 is 5 eights / and *1 more eight*. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "4dbf461d0d": "*Perimeter* is the distance / all the way around. | 6 + 4 = [10]. / 10 + 10 = [20] cm.",
+  "4003187537": "4,682 is between / 4,000 and 5,000. / It is *past halfway*, 4,500. | 4,682 rounds to [5,000].",
+  "003e454597": "Quarter to 9 is / *15 minutes before* 9. | 60 − 15 = [45]. / It is [8:45].",
+  "7e495ca5a3": "I *count in 5s*. / Each jump is 5 more. | 15, 20, [25], [30].",
+  "6db226af97": "47 needs 3 / to *make 50*. / 6 is 3 and 3. | 47 + 3 = 50. / 50 + 3 = [53].",
+  "b463fc0cbe": "10 − 8 = 2. / So 60 − 8 is / *5 tens and 2*. | 60 − 8 = [52].",
+  "44d1ce137b": "A *rule* is what I do / each time. / The jump is the same. | 4, 7, 10, 13, 16. / The rule is [add 3].",
+  "51d8b2140f": "I start at 6. / I do the *rule* each time: / add 2. | 6, 8, 10, [12], / [14], [16].",
+  "21dd2b1026": "Subtract makes it *less*. / The rule is subtract 4. | 71, 67, [63], / [59], [55].",
+  "64e77c26b3": "A rule can be *× 2*. / Multiply by 2 is double. | 3, 6, 12, / [24], [48].",
+  "c35eb7ede6": "The rule is *add 8*. / I add 8 each time. | 18, [26], [34], / [42], [50], [58].",
+  "7e80f65c6e": "*Subtract 10*: / only the tens change. | 60, 50, 40, / [30], [20].",
+  "c430da6d52": "I find the *rule* / from 2 numbers. / Then I check each jump. | The rule is [subtract 2]. / 21, [19], [17].",
+  "e079a9ff83": "I check *every jump*. / The rule is add 5. | 15 to 21 is [+ 6]. / The 4th number is [20].",
+  "30752009d8": "The rule is *add 5*. / I add 5 each time. | 5, 10, [15], / [20], [25].",
+  "b0aed33b31": "The rule is *subtract 2*. / I count the numbers. | 40, 38, [36], [34]. / I circle [a) 34].",
+  "a611975ff4": "The rule is *add 2*. / I hop, then write. | 12, [14], [16], / [18], [20].",
+  "12e8a88171": "The rule is *subtract 7*. / 77 − 7 = 70. | 70 − 7 = [63]. / 63 − 7 = [56]. / 56 − 7 = [49].",
+  "55f6144395": "I find the *rule*. / I check each jump. | The rule is [add 3]. / 12, [15], [18].",
+  "041e690448": "I check *every jump*. / 1 wrong jump makes it false. | 5, 10, 15, 20: [true]. / 27 to 23 is − 4: [false]. / 2, 4, 8, 16: [true].",
+  "17604fbe83": "48 to 45 is subtract 3. / 39 to 33 is *2 jumps*. | The rule is [subtract 3]. / The missing numbers / are [42] and [36].",
+  "5e4e5d5394": "I *extend* the pattern / and look for 30. | 23 + 4 = 27. / 27 + 4 = [31]. / So 30 is [not] in it.",
+  "58ecdc82e3": "The rule is *add 6*. / I add 6 each time. | 9, [15], [21], / [27], [33].",
+  "b25e22d4db": "I find the *rule* / from each jump. | The rule is [subtract 4]. / 38 − 4 = [34]."
+ }
+}

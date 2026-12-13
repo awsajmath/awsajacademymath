@@ -1,0 +1,30 @@
+{
+ "slug": "g4-short-division",
+ "scripts": {
+  "032809b7ae": "7 groups of 8 / is *5 groups* and 2 groups. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "7fe780d3e2": "The digit's *place* / gives its value. | The 6 is in the hundreds. / It is worth [600].",
+  "c426d2cefe": "40 is *4 tens*. / 6 × 4 tens = 24 tens. | 6 × 40 = [240].",
+  "5190cfb887": "Two 0.25s make *0.50*. / Two 0.50s make QR 1. | 0.50 + 0.50 = 1. / The total is QR [1.10].",
+  "af3e3fc0b1": "*Divide* undoes multiply. / 3 × 8 = 24. | 24 ÷ 3 = [8].",
+  "4250291e2f": "I *exchange* 1 hundred / for 10 tens. | 1 hundred = [10] tens.",
+  "a469766714": "I *divide* each place. / 9 tens ÷ 3, / then 3 ones ÷ 3. | 90 ÷ 3 = [30]. / 3 ÷ 3 = [1]. / 93 ÷ 3 = [31].",
+  "b4c49a3c83": "I divide *one place* at a time. / I start at the greatest place. / I *exchange* what is left. | 1 ten left makes / [10] ones / in the next place.",
+  "5795e6dcb5": "I *divide* the tens, / then the ones. | 6 tens ÷ 3 = [2] tens. / 9 ones ÷ 3 = [3] ones. / 69 ÷ 3 = [23].",
+  "8b08aa7069": "7 ÷ 2 = 3 r 1. / I *exchange* 1 hundred / for 10 tens. | 14 ÷ 2 = [7]. / 2 ÷ 2 = [1]. / 742 ÷ 2 = [371].",
+  "247ad6e673": "No 6s in 2, / so I *write 0* / and exchange. | 24 ÷ 6 = [4]. / 624 ÷ 6 = [104].",
+  "cf69bd8118": "I *divide* each place / by 3. | [3] hundreds, [2] tens, / [1] one. / 963 ÷ 3 = [321].",
+  "9270a05c1d": "7 ÷ 6 = 1 r 1. / I *exchange*: 15 ÷ 6. / It is 2 r 3. | I exchange again. / 36 ÷ 6 = [6]. / 756 ÷ 6 = [126].",
+  "3a5b955ea8": "No 4s in 2, / so I *exchange* / 2 hundreds for 20 tens. | 29 ÷ 4 = [7] r 1. / 16 ÷ 4 = [4]. / 296 ÷ 4 = [74].",
+  "ebac20e544": "Tiny did not *exchange* / the remainders. / I exchange each remainder. | 952 ÷ 4 = [238], / not 210.",
+  "8cf946f7cd": "I *divide* each place / by 2. | [3] hundreds, [2] tens, / [4] ones. / 648 ÷ 2 = [324].",
+  "c52b1ca6e9": "7 ÷ 3 = 2 r 1. / I *exchange* 1 ten / for 10 ones. | 18 ÷ 3 = [6]. / 78 ÷ 3 = [26].",
+  "95c44ede81": "I *divide* each place / by 4. / No exchange. | [1] hundred, [2] tens, / [1] one. / 484 ÷ 4 = [121].",
+  "523a5b4898": "6 ÷ 4 = 1 r 2. / I *exchange*: 27 ÷ 4. / It is 6 r 3. | I exchange again. / 32 ÷ 4 = [8]. / 672 ÷ 4 = [168].",
+  "b58d802c7f": "No 3s in 1, / so I *write 0* / in the tens. | 18 ÷ 3 = 6. / 618 ÷ 3 = [206], not 26.",
+  "8963a4a4db": "Ali and 3 friends / is *4 people*. / Divide is sharing equally. | 236 ÷ 4 = [59]. / Each person gets [59] marbles.",
+  "51bbba2809": "No 9s in 2, / so I *write 0* / and exchange. | 27 ÷ 9 = [3]. / 927 ÷ 9 = [103].",
+  "1f402a0d98": "I *divide* each one. / Is it 104? | 525 ÷ 5 = 105. / I circle [312 ÷ 3], / [624 ÷ 6] and [832 ÷ 8].",
+  "5368f8ad70": "Noor and 4 friends / is *5 people*. / Divide is sharing equally. | 14 ÷ 5 = 2 r 4. / 45 ÷ 5 = 9. / 145 ÷ 5 = [29] stickers each.",
+  "9e523123dc": "No 6s in 5, / so I write *0* / and exchange for 50 tens. | Hundreds: [0]. / 55 ÷ 6 = 9 r 1. / 552 ÷ 6 = [92]."
+ }
+}

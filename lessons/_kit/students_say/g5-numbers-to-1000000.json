@@ -1,0 +1,32 @@
+{
+ "slug": "g5-numbers-to-1000000",
+ "scripts": {
+  "5f5ad147a3": "36 is *30 and 6*. / I multiply each part. | 30 × 4 = [120]. / 6 × 4 = [24]. / 36 × 4 = [144].",
+  "f8432a9519": "The parts are the *same size*. / The denominator stays. | 2 fifths + 1 fifth / = [3 fifths].",
+  "172b2862ff": "A *right angle* / is a square corner. | A right angle is [90] degrees.",
+  "f40687ec12": "The 1st place after the point / is *tenths*. | 0.7 = [7] tenths.",
+  "ebb7f0a967": "I count *each place*. / An empty place gets a 0. | The number is [31,043].",
+  "608737e57d": "The digit's place / gives its *value*. / The 2 is in the thousands. | 42,305 = 40,000 + [2,000] / + 300 + 5.",
+  "06069aec32": "The digit's place / gives its *value*. / The 3 is in the hundreds. | The 3 is worth [300].",
+  "c979ed523a": "Each place is / *10 times* the place / to its right. | The 0 in 308,105 / holds the [ten thousands] place.",
+  "1c060000bc": "I read the *thousands group*, / then the ones group. | Thousands group: 512. / Ones group: 407. / The number is [512,407].",
+  "c3961892ea": "The digit's place / gives its *value*. / The 3 is in the thousands. | 503,962 = 500,000 + [3,000] / + 900 + 60 + 2.",
+  "cec6885dac": "I read the *thousands group*, / then the ones group. / A comma goes between. | The number is [326,158].",
+  "00696c5167": "An empty place / still needs a *0*. | No ten thousands: / the number is [308,105]. / Tiny is [false].",
+  "d88b31b814": "I add *2 thousands*. / Only the thousands digit changes. | 5 thousands + 2 = 7 thousands. / The number is [247,130].",
+  "c55952094a": "I put each part / in its *place*. / An empty place gets a 0. | The total is [762,508].",
+  "314da2dfcc": "The digit's place / gives its *value*. / The 6 is in the ten thousands. | The 6 is worth [60,000]. / I circle [c].",
+  "4c72fb959b": "I read the *thousands group*, / then the ones group. | Thousands group: [430]. / Ones group: [562]. / The number is [430,562].",
+  "0d1b2e13f9": "I read the *thousands group*, / then the ones group. / An empty place gets a 0. | The number is [274,031].",
+  "936c72e66a": "I read the *thousands group*, / then the ones group. / An empty place gets a 0. | The number is [605,280].",
+  "1746d5e211": "The digit's place / gives its *value*. / The 4 is in the hundred thousands. | The 4 is worth [400,000].",
+  "61949afc25": "I *partition*: / each digit times its place. | 604,821 = 600,000 + [4,000] / + [800] + 20 + 1.",
+  "f386b0386d": "The digit's place / gives its *value*. / The 9 is in the ten thousands. | The 9 is worth [90,000].",
+  "e0da5b320c": "I *partition*: / each digit times its place. / No ones, so no ones part. | [300,000] + [50,000] + [2,000] / + [100] + [40].",
+  "e75b9734da": "40,000 means a 4 / in the *ten thousands*. / That is 5th from the right. | [142,300] and [41,230].",
+  "f20771eefc": "I compare from / the *greatest place*. / 0 ten thousands < 1. | 409,999 [<] 410,000.",
+  "5ac034f891": "1,000,000 is / *10 hundred thousands*. / 900,000 is 9 of them. | 9 + 1 = 10. / 1,000,000 = 900,000 + [100,000].",
+  "f7bf17ee66": "I put each part / in its *place*. / An empty place gets a 0. | 300,000 + 5,000 + 40 + 7 / = 305,047. / It is [true].",
+  "ef016f56ed": "The digit's place / gives its *value*. / The 7 is in a different place. | In 274,815 it is worth [70,000]. / In 27,481 it is worth [7,000]."
+ }
+}

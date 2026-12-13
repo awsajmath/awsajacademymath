@@ -1,0 +1,26 @@
+{
+ "slug": "pk-represent-0-to-5",
+ "scripts": {
+  "59ebcb3554": "Counting goes up / *1 more* each time. | 2, 3, 4, / [5].",
+  "735f40fd65": "A *square* has / 4 sides, all the same. | I circle / the [square].",
+  "33e11ee3b1": "The *heavier* side / goes down. | I circle / the [brick].",
+  "29bd2ea685": "I *see* it / at once. / I do not count. | [5] dots.",
+  "dab3d26563": "The last number / is *how many*. | 1, 2, 3. / [3] ducks.",
+  "7f3bc68a27": "*0* means none. | I circle / the [0].",
+  "d46f33d019": "1 number, / many *ways* / to show it. | There are 3. / I counted [3].",
+  "ea813a877f": "Fingers, counters, a number. / They all show / the *same*. | [4] fingers. / [4] counters. / The number [4].",
+  "3060ed8333": "*0* means none. / It is empty. | No counters. / That is [0].",
+  "ceb9a715e0": "3 fingers, 3 counters. / The *same* number. | 1, 2, 3. / I circle the [3].",
+  "ba653bcf3c": "The last number / is *how many*. | 1, 2. / There are [2] cubes.",
+  "a1b6245476": "The number / tells *how many*. | 1, 2, 3. / [3] shells.",
+  "eafa9f9ca7": "Full is *5*. / Empty is *0*. | [5], then [2], / then [0].",
+  "d45a347cef": "The last number / is *how many*. | 1, 2, 3, 4. / I circle [4].",
+  "ec55e02901": "The last number / is *how many*. | 1, 2. / I circle [2].",
+  "4ec5974022": "The last number / is *how many*. | 1, 2, 3, 4, 5. / I circle [5].",
+  "22287c1b7f": "The last number / is *how many*. | 1, 2, 3. / I circle [3].",
+  "9201deb9d6": "1 counter / in each box. / I *count* as I go. | 1, 2, 3. / [3] counters.",
+  "7e36b0523d": "I count / the counters, / not the *boxes*. | 2 counters / go to [2]. / 5 fingers go to [5].",
+  "6986a1444a": "*0* means none. | I circle / the [empty] five frame.",
+  "dd4baca69f": "I *count* / as I draw. / I stop at 4. | 1, 2, 3, 4. / [4] things."
+ }
+}

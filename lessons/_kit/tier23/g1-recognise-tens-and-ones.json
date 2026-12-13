@@ -1,0 +1,31 @@
+{
+ "slug": "g1-recognise-tens-and-ones",
+ "lines": {
+  "154cd40371": "Prerequisite first: 5 and 5 make 10, 9 and 1 make 10. Then 7 and 3.",
+  "6b6fbff4e1": "Point: trace each line with a finger from the start to the end. Ask, which goes further?",
+  "dcd0ecd410": "Pattern first: after 19 comes 20, after 29 comes 30. Then after 49.",
+  "f0057a1403": "Smaller: count 5, 10 first. Then 5, 10, 15, and the next.",
+  "3b34241d3c": "Smaller: count a frame with 5 first, then the full frame. Say: full is 10.",
+  "3834fc6a0b": "Say it first: chant 10, 20, 30 together. Student says the next 2.",
+  "acd52c9339": "Choice of 2: show only 1 rod and 1 cube. Ask, which is 10?",
+  "fb6a1571f9": "Prerequisite first: count 10 cubes and match them to 1 rod. Then 3 tens and 2 ones.",
+  "4b981cbbd7": "Smaller: 1 ten and 2 ones first (12), then 3 tens and 2 ones.",
+  "1bc3ae155e": "Smaller: 2 tens and 7 ones first (27), then 4 tens and 7 ones.",
+  "e0091845bd": "Partly done: 10, 20 is said. Student counts on the ones: 21 to 26.",
+  "19b62151ab": "Give the first step: 10, 20, 30 is said. Student counts on the 7 ones.",
+  "0b97b8ecda": "Smaller: 2 tens and 8 ones first (28), then 4 tens and 8 ones.",
+  "4d5e7a0df5": "Prerequisite first: count 10 straws and tie them as 1 bundle. Then 3 bundles and 6 straws.",
+  "873bb40cb4": "Give the first step: 10, 20, 30, 40, 50 is said. Student counts on the 2 ones.",
+  "f89b62756d": "Smaller: 2 tens and 2 ones first (22), then 7 tens and 2 ones.",
+  "c4ba0c6e77": "Give the first step: the rods are 30. Student counts on 31 to 34.",
+  "aa88a6b044": "Smaller: 3 tens and 6 ones first (36), then 5 tens and 6 ones.",
+  "5b3db4daac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "aaf241ce78": "Prerequisite first: 1 ten and 0 ones is 10. Then 6 tens and 0 ones.",
+  "68872ed418": "Give the first step: the rods are 80, written. Student counts on 81, 82, 83.",
+  "54e1d9fd2d": "Give the first step: the bundles are 90, written. Student counts on to 94.",
+  "56a037ce1a": "Smaller: draw 12 first (1 rod, 2 cubes), then 42.",
+  "694a3e1bf3": "Prerequisite first: 1 bundle is worth 10. Count 10, 20, then 21 to 25. Then ask, is it 70?",
+  "10deb29200": "Smaller: need 18, have 1 box of 10. Then need 68, have 4 boxes.",
+  "7bbc5cae4b": "Choice of 2: 14 or 86? Count the rods in tens first: 10 to 80."
+ }
+}

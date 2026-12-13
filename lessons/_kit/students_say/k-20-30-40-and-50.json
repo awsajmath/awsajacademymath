@@ -1,0 +1,32 @@
+{
+ "slug": "k-20-30-40-and-50",
+ "scripts": {
+  "b38b5f3849": "4 corners and 1 / in the middle / is *5*. | There are [5] dots.",
+  "4f7b0ddfc0": "The ends line up. / The *longer* one / goes further. | The [bottom] ribbon / is longer.",
+  "d206b3e4c9": "*Counting back*, / each number is 1 less. | 10, 9, 8, [7].",
+  "ee1dd37531": "Each tick / is *1 more*. | 10, 11, 12, / up to [17].",
+  "d16e008880": "A *full ten frame* / is 10. | The full frame / is [10].",
+  "29a650164f": "10 ones make / *1 ten*. | 12 is [1] ten / and [2] ones.",
+  "cf63d97b59": "A rod is *1 ten*. / I count in tens. | 10, 20. / 2 tens is [20].",
+  "0b87c71769": "10 ones make / *1 ten*. / I count 10, 20, 30. | 3 tens / is [30].",
+  "05c7796d95": "Groups of 10 / are *quicker* to count. | 10, 20, 30. / I have made [30].",
+  "df79c88eb8": "A bundle is *10*. / I count in tens. | 10, 20, 30, 40, 50. / [50] straws / is [5] tens.",
+  "493b346383": "Each full frame / is *1 ten*. | 10, 20, 30, 40, 50. / There are [5] tens / in 50.",
+  "fbc6e38807": "30 is exactly / 3 *full tens*. | [A] and [C] / show 30.",
+  "79ba25e402": "A rod is *1 ten*. / I count in tens. | 20 is [2] tens. / 3 tens is [30]. / [5] tens is [50].",
+  "f1091dab2d": "Each bean bag / is *10* points. | 10, 20, 30, 40, 50. / That is [5] bean bags.",
+  "1c3af407fe": "More tens / is *greater*. | 20 is [greater] / than 19. / I circle [No].",
+  "9392ea5556": "Each full frame / is *1 ten*. | 10, 20. / There are [2] tens / in [20].",
+  "d5f3cc1fc5": "Each full frame / is *1 ten*. | 10, 20, 30, 40. / There are [4] tens / in [40].",
+  "a71c01da7e": "Each full frame / is *1 ten*. | 10, 20, 30. / There are [3] tens / in [30].",
+  "3efbd6c77c": "A rod is *1 ten*. / I count in tens. | 10, 20, 30, 40, 50. / There are [5] tens / in [50].",
+  "a83d2f7628": "A bundle is *10*. / I count in tens. | 10, 20, 30. / There are [30] straws.",
+  "cfdbbb3d2a": "10 ones make / *1 ten*. | 20 is [20] ones. / 20 is [2] tens.",
+  "98ae38d3b2": "*1 more ten* / is the next ten. | 2 tens and 1 more / is [3] tens. / 10, 20, [30].",
+  "19e301710d": "I *count in tens*. | 10, [20], 30, [40], 50.",
+  "47c96bc670": "40 is exactly / 4 *full tens*. | [A] and [C] / show 40.",
+  "c12bacf9db": "Each bag is *10*. / I count in tens. | 10, 20, 30, 40, 50. / There are [50] dates.",
+  "ab526e4e07": "*1 more ten* / is the next ten. | 4 tens and 1 more / is 5 tens. / Khalid has [50].",
+  "df3b9be6ee": "Each full frame / is *1 ten*. | 5 tens is [50], / not 5. / I circle [No]."
+ }
+}

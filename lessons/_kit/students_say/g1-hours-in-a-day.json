@@ -1,0 +1,29 @@
+{
+ "slug": "g1-hours-in-a-day",
+ "scripts": {
+  "4cfb8647e5": "12 + 12 is *double 12*. / Tens, then ones. | 10 + 10 = 20. / 2 + 2 = 4. / 12 + 12 = [24].",
+  "78e1e808e9": "The minute hand / goes *all the way round*. / Count in 5s. | 1 hour is [60] minutes.",
+  "bff002e55a": "Count in 2s: / *2 more* each time. | 18, 20, 22, [24].",
+  "71cd29bab2": "*10 less*: / the tens digit / goes down 1. | 24 − 10 = [14].",
+  "ed40c79302": "Minute hand on 12 / is *o'clock*. / The hour hand is on 8. | It is [8] o'clock.",
+  "c3441f5d6c": "The minute hand / goes *all the way round*. | 1 hour is [60] minutes.",
+  "c1e8326ae8": "The *moon* is up / at night. | It is night / when the [moon is up].",
+  "213fbf676c": "The hour hand / goes round *2 times* / in 1 day. | 12 + 12 = [24]. / There are [24] hours / in a day.",
+  "45d098f428": "1 turn of the hour hand / is *12 hours*. | 12 + 12 = [24]. / 2 turns is [24] hours.",
+  "147c6a0588": "Each time happens / *2 times* a day. | [8 in the morning] / and [8 at night].",
+  "09241c297f": "12 at night / is *midnight*. / 12 in the day is *noon*. | 12 at night is [midnight]. / 12 in the day is [noon].",
+  "7542fa34bd": "A new day / starts at *midnight*. | I circle [b], / [midnight].",
+  "a1722ce5a7": "A day is *24 hours*. / Add, then subtract. | 10 + 7 = [17]. / 24 − 17 = [7]. / [7] hours are left.",
+  "84254a48de": "Sleep is *long*. / Long times are hours. | I circle [hours].",
+  "791c955c62": "12 hours is *one turn*. / The hour hand turns / 2 times a day. | 12 + 12 = [24]. / It is [false].",
+  "6fb01b2e5f": "The hour hand / goes round *2 times*. | 12 + 12 = 24. / 1 day is [24] hours.",
+  "e726d72fcc": "12 + 12 is *double 12*. | 10 + 10 = 20. / 2 + 2 = 4. / 12 + 12 = [24].",
+  "a1e7ca8a10": "A day is *24 hours*. / Add, then subtract. | 11 + 6 = [17]. / 24 − 17 = [7]. / [7] hours are left.",
+  "c3de6d649c": "A new day / starts at *midnight*. | I circle [b], / [midnight].",
+  "a8d7be60c9": "*Noon* is / 12 in the day. | I circle [a], / [12 in the day].",
+  "5eeea50544": "A clap is / *very short*. / Short times are seconds. | I circle [seconds].",
+  "12785427c1": "We sleep / *at night*. | I circle [a], 2 at night, / and [c], half past 10 at night.",
+  "7bef72e2f0": "A school day / is *long*. / Long times are hours. | I circle [hours].",
+  "d98e931449": "The hour hand / goes round *2 times*. | It goes round [2] times. / 12 + 12 = [24]."
+ }
+}

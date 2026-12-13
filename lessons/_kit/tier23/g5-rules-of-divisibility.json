@@ -1,0 +1,30 @@
+{
+ "slug": "g5-rules-of-divisibility",
+ "lines": {
+  "2bc54320de": "Pattern first: 8 × 8 = 64, 8 × 9 = 72. Then ask, 72 ÷ 8?",
+  "eedefae105": "Smaller: 1 week is 7 days, 2 weeks is 14. Then 3 weeks.",
+  "9b137e0bd9": "Choice of 2: 4.6 or 4.7? Count the steps from 4.68 to each end.",
+  "8d4bce304e": "Give the first step: 8 + 3 = 11 is written. Student doubles it.",
+  "099baf3950": "Give the fact: 4 × 24 = 96 is written. Student says yes or no.",
+  "a539ac1e46": "Point: point to the last digit of 62, then of 5,462.",
+  "f86e232a5a": "Smaller: the digit sum of 81 first (9). Then 801.",
+  "67b0bd59f3": "Fewer: learn the ones digit rule for 10 only. Then 5, then 2.",
+  "b75b5b630e": "Fewer: do multiples of 10 only. Then multiples of 5.",
+  "ddce8dca60": "Give the first step: 5 + 1 + 3 = 9 is written. Student checks 3, then 9.",
+  "fd0f13d513": "Fewer: test 84 for 2 only. Then for 3. Then say both yes means 6.",
+  "668a8237d7": "Fewer: test 63 only. Then 57.",
+  "40a93cb4ee": "Smaller: halve 12 (6, even) and 10 (5, odd) first. Then 92 and 74.",
+  "55448ef7b2": "Choice of 2: test 8 and 6 only. Ask, are both divisible by 4?",
+  "3fd5986d0e": "Fewer: do 36 only. Fill 3 and 4 first, then 12.",
+  "1b7659a993": "Smaller: circle 10, 15, 22 first. Then the 5 numbers.",
+  "68d3a04b82": "Prerequisite first: say the even digits 0, 2, 4, 6, 8. Then look at each ones digit.",
+  "c3429e9f40": "Give the first step: the digit sum 18 is written. Student checks 3, 9, then 5.",
+  "38fec649a0": "Choice of 2: test 20 and 15. Ask, which is not divisible by 10?",
+  "ea5aee16c8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "eea70ffedc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a22b29816b": "Give the first step: 2 + 6 + 1 = 9 is written. Student circles.",
+  "f6373c6128": "Fewer: do 84 only. Fill 3 and 4 first, then 12.",
+  "79fb33734b": "Fewer: test 78 and 94 only. Ask, even? Digit sum divisible by 3?",
+  "7d68c48aff": "Fewer: test 2, 5 and 10 only (the ones digit). Then 3 and 9."
+ }
+}

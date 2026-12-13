@@ -1,0 +1,32 @@
+{
+ "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+ "lines": {
+  "a9bf839a14": "Give the fact: 5 × 9 = 45 is written. Student adds 1 more 9.",
+  "293ac58786": "Give the split: 84 is 80 and 4 is written. Student does 80 ÷ 4 and 4 ÷ 4.",
+  "5b0351f9a1": "Choice of 2: show only 2 fourths and 1 third. Ask, which is half?",
+  "3843fe0166": "Smaller: 30 + ? = 90 first. Then 35 + ? = 90.",
+  "9fa0dcdd90": "Point: student points to the 4 and says its place, hundreds. Then says the value, 400.",
+  "5412ec1b37": "Prerequisite first: 3 × 10 = 30. Then say 3 tens × 10 = 30 tens = 300.",
+  "5a04cdef40": "Prerequisite first: 50 ÷ 10 = 5. Then 500 ÷ 10.",
+  "58aa20cad6": "Prerequisite first: 10 ones make 1 ten. Then say 3 tens is 10 times 3 ones.",
+  "6ca1eda34c": "Say it first: student says the value of each 3, 30 and 3. Then 30 is 10 times 3.",
+  "2f44bc747b": "Prerequisite first: compare the two 4s in 44 (40 and 4). Then 0.44.",
+  "69eb867faf": "Smaller: compare the two 5s in 55 first (50 and 5). Then 550.",
+  "474361fbba": "Smaller: compare the 2 tens and 2 ones first (20 and 2). Then 200 and 20.",
+  "c793ba5bcc": "Choice of 2: is 0.6 more or less than 6? Then say 0.6 is 1 tenth of 6.",
+  "fcbb67601b": "Prerequisite first: 10 × 7 = 70, 10 × 0.7 = 7. Ask, what moves? Then 10 × 0.07.",
+  "aea3a67d7a": "Fewer: find only the value of the 7 in A first. Then B, then compare.",
+  "2ed4d507c0": "Smaller: the 5 in 50 first, then the 5 in 5. Then 55.",
+  "1dc374df3e": "Prerequisite first: 10 × 4 = 40. Then 10 × 40 = 400.",
+  "71b70f22ff": "Give the first step: the 5 in 345.29 is worth 5, so we need 50 is written. Student finds a 5 in the tens.",
+  "01721eb934": "Give the first step: the 3 in 527.31 is worth 0.3, so we need 3 is written. Student finds a 3 in the ones.",
+  "78e2dcdca1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0e28cb3792": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9201491055": "Choice of 2: is 800 more or less than 80? Then circle 10 times 80.",
+  "fb32aab5a1": "Prerequisite first: the two 3s in 33 (30 and 3). Then 0.3 and 0.03.",
+  "fd436f9482": "Prerequisite first: 60 ÷ 10 = 6. Then 1 tenth of 600.",
+  "d228ab4f26": "Prerequisite first: 1 tenth of 5 is 0.5. Then 1 tenth of 0.5 is 1 more place right.",
+  "1757262e26": "Give the first step: the 6 in 236.45 is worth 6, so we need 0.6 is written. Student finds a 6 in the tenths.",
+  "4149c80dda": "Choice of 2: which is worth more, 7 or 0.7? Then say if Sami is right."
+ }
+}

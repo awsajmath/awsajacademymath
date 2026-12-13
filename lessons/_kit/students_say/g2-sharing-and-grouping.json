@@ -1,0 +1,29 @@
+{
+ "slug": "g2-sharing-and-grouping",
+ "scripts": {
+  "8e08c1ad7c": "*Multiply* is equal groups. / 3 groups of 10. | 10, 20, 30. / 10 × 3 = [30].",
+  "53eb1717dd": "Counting in 5s / *adds 5* each time. | 15, [20], 25.",
+  "1e09d706d0": "*Equal groups* / have the same number / in each group. | [4] groups, / [3] in each.",
+  "15158aa67b": "13 ones is / *1 ten* and 3 ones. | 30 + 20 = [50]. / 6 + 7 = [13]. / 36 + 27 = [63].",
+  "26cb69643d": "Counting in 2s / *adds 2* each time. | 4, 6, [8], [10].",
+  "4edab30f0f": "*Equal groups* / have the same number / in each group. | 3, 3, 2. / The groups are [not equal].",
+  "d909eb9e6f": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "b25a1c45e3": "*Divide* is sharing equally. / Share: I know the groups. / Group: I know the size. | 10 ÷ 2 = 5. / 10 in groups of 5 / is [2] groups.",
+  "bf94d2933f": "*Share*: / I know there are 5 groups. / I deal 1 at a time. | [3] in each group. / 15 ÷ 5 = [3].",
+  "daf2429f78": "*Group*: / I know each group has 5. / I take 5 at a time. | [3] groups of 5. / 15 ÷ 5 = [3].",
+  "c1f5fb4948": "*Share*: / I deal 1 at a time / into 3 rings. | [4] in each. / 12 ÷ 3 = [4].",
+  "ed8faf7c05": "*Group*: / I circle 2 at a time. | There are [7] groups. / 14 ÷ 2 = [7].",
+  "31cc9d15c0": "The whole is 30. / *5 equal parts*. / Divide undoes multiply. | [6] × 5 = 30, / so 30 ÷ 5 = [6]. / [6] in each part.",
+  "d01446307e": "Teams of 5: / I know the *size*. | 5, 10, 15, 20. / 20 ÷ 5 = [4] teams. / It is [grouping].",
+  "013dfcde43": "*Share*: / I deal 1 at a time / into 2 rings. | [5] in each. / 10 ÷ 2 = [5].",
+  "81d2c47bc7": "*Group*: / I circle 6 at a time. | There are [5] groups.",
+  "2c01d34393": "*Group*: / I count in 5s to 35. | 5, 10, 15, 20, 25, 30, 35. / 35 ÷ 5 = [7] groups.",
+  "3b107d24b7": "Dana and 1 friend / is *2 people*. / I share 16 into 2. | 16 ÷ 2 = [8]. / [8] stickers each.",
+  "4696ad91dc": "*Group*: / I circle 4 at a time. | 20 ÷ 4 = [5]. / There are [5] groups.",
+  "0a9b48fef1": "*Share*: / I deal 15 / into 3 bags. | 15 ÷ 3 = [5]. / [5] candies in each bag.",
+  "5d249cc0ba": "The whole is 18. / *2 equal parts* / is half. | [9] + [9] = 18. / 18 ÷ 2 = [9].",
+  "ff9d7322b6": "*Group*: / boxes of 10. / I count in 10s. | 10, 20, 30, 40. / 40 ÷ 10 = [4]. / I circle [4].",
+  "6a58c73bdc": "*Share*: / I deal 12 / into 4 groups. | 12 ÷ 4 = [3]. / It is [true].",
+  "d10489c851": "12 makes / *equal groups* / in many ways. | 12 ÷ 2 = [6]. / 12 ÷ 3 = [4]. / 12 ÷ 4 = [3]."
+ }
+}

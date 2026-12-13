@@ -1,0 +1,29 @@
+{
+ "slug": "g2-make-decisions",
+ "scripts": {
+  "e5e64a48ac": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15]. / 7 + 8 = [15].",
+  "7f3bed330b": "*Half* means / 2 equal parts. | 9 + 9 = 18. / Half of 18 is [9].",
+  "8358910c3b": "The hundreds are the same. / The *tens* decide. | 9 tens is *greater* / than 0 tens. / [490] is greater.",
+  "64d90d2181": "5 *groups* of 4. / Multiply is equal groups. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "0abc5fec22": "Altogether means / *put together*. / The ? is the whole. | I [add].",
+  "7b51cf4291": "The *difference* / is the gap. / The ? is a part. | I [subtract].",
+  "a965f9e47f": "52 needs 8 / to *make 60*. | 52 + [8] = 60.",
+  "34b4d89580": "? on the *whole*: add. / ? on a *part*: subtract. | 45 is a part / and 32 is a part, / so I [add].",
+  "56a9b59aeb": "67 is a part / and 28 is a part, / so I *add*. | 67 + 30 = 97. / 97 − 2 = [95]. / 67 + 28 = [95].",
+  "c546b066f0": "64 is the *whole*. / 26 is a part, / so I *subtract*. | 64 − 20 = 44. / 44 − 6 = [38]. / 64 − 26 = [38].",
+  "feff9f9e90": "56 is the *whole*. / 18 is a part, / so I *subtract*. | 56 − 18 = [38]. / Nijah has [38] dirhams.",
+  "d579c997ea": "? on the *whole*: add. / ? on a *part*: subtract. | A is [add]. / B is [subtract]. / C is [subtract].",
+  "d9e32489ca": "37, 28 and 16 / are parts, / so I *add*. | 30 + 20 + 10 = [60]. / 7 + 8 + 6 = [21]. / 60 + 21 = [81].",
+  "277509ee02": "29 is nearly 30. / Add 30, / then *take 1 back*. | 62 + 30 = [92]. / 92 − 1 = [91]. / 62 + 29 = [91].",
+  "16fa288470": "45 is a part / and 32 is a part, / so I *add*. | 45 + 32 = [77].",
+  "4278e1b5ec": "80 is the *whole*. / 35 is a part, / so I *subtract*. | 80 − 35 = [45].",
+  "8fcd604342": "Car B's bar is *longer*. / The ? is the whole, / so I *add*. | 45 + 26 = [71]. / Car B goes [71] miles.",
+  "49990ed0e2": "*Two steps*, / in order. / Add first, then subtract. | 24 + 50 = [74]. / 74 − 15 = [59].",
+  "8c1e325b0e": "46 is a part / and 37 is a part, / so I *add*. | 46 + 37 = [83].",
+  "8a0daf2b9d": "*How much more* / is the gap. / The gap means subtract. | I circle [52 − 24]. / Sara has [28] more.",
+  "6190fc1965": "92 is the *whole*. / 39 is nearly 40. / Take 40, *add 1 back*. | 92 − 40 = [52]. / 52 + 1 = [53]. / Mia has [53] dirhams.",
+  "4bbfbb23b1": "*Put together*, / then *compare*. | 31 + 46 = [77]. / 77 − 20 = [57]. / [57] yellow marbles.",
+  "d276596878": "19 is nearly 20. / Take 20, / then *add 1 back*. | 65 − 20 = [45]. / 45 + 1 = [46]. / 65 − 19 = [46].",
+  "1e79c1fd9a": "19 is nearly 20. / Add 20, / then *take 1 back*. | 58 + 20 = [78]. / 78 − 1 = [77]. / 58 + 19 = [77]."
+ }
+}

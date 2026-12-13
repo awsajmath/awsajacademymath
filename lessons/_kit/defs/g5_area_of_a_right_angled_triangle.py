@@ -25,7 +25,7 @@ def ongrid(cols, rows, x, y, b, h, fill="o", rect_too=True):
     """a right triangle on squared paper, with its rectangle drawn in white behind it."""
     t = [(x, y + h), (x + b, y + h), (x, y)]
     polys = ([([(x, y), (x + b, y), (x + b, y + h), (x, y + h)], "#ffffff")] if rect_too else []) + [(t, fill)]
-    return grid_shape(cols, rows, polys, cell=36)
+    return grid_shape(cols, rows, polys, cell=36, on_top=True)
 
 
 WARM4 = [
@@ -73,7 +73,7 @@ L = dict(
         dict(wide=True, prompt="A right-angled triangle has sides of 6 cm, 8 cm and 10 cm. The right angle is between 6 cm and 8 cm. Which calculation finds the area? Circle one.",
              work=mc(["6 × 8 ÷ 2", "6 × 10 ÷ 2", "6 + 8 + 10"]), a="a) 6 × 8 ÷ 2 = 24 square cm", notes="Use the 2 sides at the right angle. c) is the perimeter."),
         dict(wide=True, prompt="Circle True or False.", work=tf_rows("10 cm by 4 cm triangle: 40 square cm.", "10 cm by 4 cm triangle: 20 square cm."),
-             a="False · True", notes="40 is the rectangle. The triangle is half: 20."),
+             a="False; True", notes="40 is the rectangle. The triangle is half: 20."),
     ],
     youdo=[
         dict(stars=1, prompt="Find the area of the triangle.", svg=ongrid(6, 4, 1, 1, 4, 2, "p"), work=fr("Rectangle: {B} square&nbsp;cm") + SQ(), a="8. 4 square cm."),

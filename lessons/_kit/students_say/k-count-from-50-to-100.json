@@ -1,0 +1,31 @@
+{
+ "slug": "k-count-from-50-to-100",
+ "scripts": {
+  "bc4fadc408": "The last number / tells *how many*. / 5 and 2 more. | There are [7] counters.",
+  "e762f4aeab": "A square has / 4 sides, *all the same*. | The [square] / is in the middle.",
+  "38d676cb52": "Both have *1 ten*. / The ones tell. / 9 is more than 4. | [19] is bigger / than 14.",
+  "30c4db8a10": "In *10s*, / each number is 1 more ten. | 10, 20, 30, [40].",
+  "e7f0a93381": "*After* is 1 more. | 43, 44, 45, / [46].",
+  "d4ffe57f2f": "*Before* is 1 less. | The number before 40 / is [39].",
+  "47b32bfb63": "*Sixty* is 6 tens. / Six-ty, not six-teen. | I circle [60].",
+  "69f3aa44f4": "50 to 100 / has the *same pattern* / as 0 to 50. | After means / [1 more].",
+  "be7d8dce09": "After 49, / 5 tens: / a *new ten*. | After 49 is [50]. / [51], [52], [53], [54].",
+  "ab0b847b17": "1 more than 99 / is *10 tens*. / 10 tens is 100. | [96], [97], [98], [99]. / After 99 is [100].",
+  "0001e729f0": "*Before* is 1 less. / After is 1 more. | [68], [69], 70, 71, / [72], [73], [74].",
+  "58eb7003da": "*1 more* each time. / After 59 is 60. | 60, 61, / [62], [63], [64].",
+  "20f7e07be3": "After 69, / a *new ten*. / Seven-ty, not seven-teen. | After 69 is [70].",
+  "016a32f5f9": "*After* 71 means / bigger than 71. | I circle [76], [80], / [85] and [99].",
+  "dc4f0a3e65": "1 more than 89 / makes a *new ten*. | 87, 88, 89, / [90], 91.",
+  "5faf6ee044": "*Backwards* is / 1 less each time. | 75, 74, 73, / [72], [71], [70].",
+  "a2e1853d62": "*After* is 1 more. | 50, 51, 52, / [53], [54], [55].",
+  "ece7f1dd49": "*1 more* each time. / A new ten starts. | 57, 58, [59], / [60], [61], [62], [63].",
+  "fb3c674367": "*Backwards* is / 1 less each time. | 85, 84, 83, / [82], [81], [80].",
+  "89fc645e48": "*After* is 1 more. | 65, 66, / [67], [68], 69.",
+  "e5ba5c070d": "*After* is 1 more. | 80, [81], [82], [83], / 84, [85], 86.",
+  "40500c439d": "*Backwards* is / 1 less each time. | 95, 94, 93, / [92], [91], [90].",
+  "f628ec567c": "*After* 57 means / bigger than 57. | I circle [59], [60], / [84] and [100].",
+  "e68b3aa0a7": "Along a row, / each box is *1 more*. / Then the next row. | [67], [70], / [76], [79], / [88].",
+  "b7c92ea67e": "*After* is 1 more. / I start at 78. | 78, [79], [80], / [81], [82], [83].",
+  "6e2bf0a259": "1 more than 79 / makes a *new ten*. | Noor is [false]. / After 79 comes [80]."
+ }
+}

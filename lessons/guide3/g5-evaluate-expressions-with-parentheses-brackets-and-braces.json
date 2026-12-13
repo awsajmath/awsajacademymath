@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Last lesson we learned to use the order of operations, and today we work out expressions with ( ), [ ] and { }.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to use the order of operations.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3 + 4 × 2?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 − 6 ÷ 2?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Work from the inside out: ( ), then [ ], then { }.",
    "ask": "What is 3 + 1?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Rewrite the line after each step.",
    "ask": "What is 10 − 4?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Three layers: ( ), then [ ], then { }.",
    "ask": "What is the final answer?",
    "look_for": {
@@ -74,25 +83,25 @@
    }
   },
   {
-   "n": 9,
-   "say": "Write the value of each layer.",
-   "ask": "What is ( 6 + 4 )?",
-   "look_for": {
-    "right": "( ) = 10 · [ ] = 30 · Answer 25",
-    "mistake": "Writes 13: does 4 × 3 before 6 + 4."
-   }
-  },
-  {
    "n": 10,
-   "say": "Work from the inside out.",
-   "ask": "What is 2 × 5?",
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "( ) = 5 · [ ] = 10 · Answer 4",
-    "mistake": "Writes 100: does 40 ÷ 2 first, then × 5."
+    "right": "( ) = 10; [ ] = 30; Answer 25",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 11,
+   "say": "Let's finish this one together.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "( ) = 5; [ ] = 10; Answer 4",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 12,
    "say": "Work out each side, then compare.",
    "ask": "Are the two answers equal?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Work from the inside out, then check Tiny's answer.",
    "ask": "Is Tiny correct?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Turn to page 3, start at ★, and go as far as you can.",
    "ask": "Which layer do you work out first?",
    "look_for": {
@@ -119,52 +128,52 @@
    }
   },
   {
-   "n": 14,
-   "say": "Start in the middle with the blue layer.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "( ) = 5 · [ ] = 5 · Answer 20",
-    "mistake": "10 − 2 = 8 first, giving [8 + 3]."
-   }
-  },
-  {
    "n": 15,
-   "say": "The 2 × waits outside.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 9 · [ ] = 3 · Answer 6",
-    "mistake": "2 × 12 first."
+    "right": "( ) = 5; [ ] = 5; Answer 20",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "After the brackets, check for a sign outside.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 6 · [ ] = 30 · Answer 10",
-    "mistake": "Forgetting the ÷ 3 and writing 30."
+    "right": "( ) = 9; [ ] = 3; Answer 6",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
-   "say": "Three layers: blue, green, purple, then outside.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 5 · [ ] = 20 · { } = 30 · Answer 10",
-    "mistake": "Dropping a number when rewriting."
+    "right": "( ) = 6; [ ] = 30; Answer 10",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
-   "say": "The braces are the outside layer.",
+   "say": "Now try this one on your own.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "( ) = 8 · [ ] = 16 · { } = 10 · Answer 50",
-    "mistake": "Removing the braces before they hold one number."
+    "right": "( ) = 5; [ ] = 20; { } = 30; Answer 10",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "( ) = 8; [ ] = 16; { } = 10; Answer 50",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the value of each layer?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is ( 8 + 2 ) × 3?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work out both before you circle.",
    "ask": "Are they equal?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "In this problem we draw ( ) and [ ] to make it true.",
    "ask": "What is your answer?",
    "look_for": {

@@ -1,0 +1,27 @@
+{
+ "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+ "lines": {
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
+  "b73e06b312": "Smaller: 1 ten and 3 ones first. Then 5 tens and 3 ones.",
+  "a1077e24e4": "Smaller: compare 4 tens and 7 tens first (40 and 70). Then 47 and 74.",
+  "9eb7436f8b": "Give the split: 9 is 6 and 3 is written. Student does 16 − 6, then 10 − 3.",
+  "ba0a8515fd": "Smaller: 12 first (1 ten and 2 ones). Then 42.",
+  "c4279a9587": "Prerequisite first: 3 + 4 = 7. Then say it as tens: 3 tens + 4 tens.",
+  "ec9a77fbac": "Smaller: 42 + 10 first (1 ten). Then 42 + 30.",
+  "57dfe72dea": "Fewer: add the ones only (4 + 5). Then the tens.",
+  "19789eb2f4": "Fewer: add the ones only (4 + 5). Then the tens.",
+  "b0e5715ac9": "Choice of 2: 58 or 67? Then add the ones: 1 + 6.",
+  "806b257124": "Give the first step: 1 + 5 = 6 ones is written. Student adds the tens.",
+  "42f221b72a": "Fewer: count the packs only (6 tens). Then the single pencils.",
+  "2ecee8f23b": "Smaller: 1 + 3 and 3 + 1 first. Ask, same total? Then 11 + 36.",
+  "f4c16e475f": "Fewer: find Khalid only (12 + 13). Then altogether.",
+  "d510fbe81d": "Give the first step: 2 + 5 = 7 ones is written. Student adds the tens.",
+  "2e4203b4f2": "Choice of 2: 54 or 45? Then add the ones: 1 + 4.",
+  "59ecbff1ba": "Partly done: 12 + _3 = 65 is given. Student finds the missing tens digit.",
+  "bbb0132ad5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "15dcc974c7": "Fewer: do 21 + 13 only. Add the ones first.",
+  "3cc1690e5b": "Fewer: find Noor only (11 + 14). Then altogether.",
+  "774b3ead4c": "Fewer: find the missing ones only (4 and ? make 6). Then the tens.",
+  "f29e7003c2": "Fewer: count the packs only (6 tens). Then the single pencils."
+ }
+}

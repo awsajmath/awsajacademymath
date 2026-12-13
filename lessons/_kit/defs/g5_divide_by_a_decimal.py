@@ -6,6 +6,7 @@ chart where both numbers move one place (× 10) so the divisor is a whole number
 from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._g5_w09 import strip, hgrid, dpv, W
+from defs._g5_algebra import vstack as _vstack
 import re
 
 C1, C2 = "#7fb8e0", "#f5b26b"
@@ -63,7 +64,10 @@ L = dict(
              work=S("12 tenths ÷ 3 tenths = □", "1.2 ÷ 0.3 = □"), a="4. 1.2 ÷ 0.3 = 4.",
              notes="THINK ALOUD: “1.2 is 12 tenths. Groups of 3 tenths: 1, 2, 3, 4.” “12 tenths ÷ 3 tenths is the same as 12 ÷ 3 = 4.”"),
         dict(prompt="Make the divisor a whole number: 3.6 ÷ 0.4",
-             svg=W(dpv([3, 6, 0], cols=("Tens", "Ones", "Tenths"), cw=130, per_row=3, r=16, gap=34, labels="× 10: 3.6 → 36,  0.4 → 4")),
+             # picture fixes (G5): 3.6 first (3 ones, 6 tenths), then 36 after × 10 (the chart showed only 36)
+             svg=W(_vstack(dpv([0, 3, 6], cols=("Tens", "Ones", "Tenths"), cw=130, per_row=3, r=16, gap=34, labels="3.6"),
+                           dpv([3, 6, 0], cols=("Tens", "Ones", "Tenths"), cw=130, per_row=3, r=16, gap=34,
+                               labels="× 10: 3.6 → 36,  0.4 → 4"), gap=14)),
              work=S("3.6 ÷ 0.4 = 36 ÷ 4 = □"), a="9",
              notes="SAY: “Dividing by 0.4 is tricky. Multiply BOTH numbers by 10: the groups stay the same.” Show the digits of 3.6 moving one place left: 36. “0.4 becomes 4. 36 ÷ 4 = 9.” Check: 9 × 0.4 = 3.6."),
     ],

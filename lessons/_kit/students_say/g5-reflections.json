@@ -1,0 +1,30 @@
+{
+ "slug": "g5-reflections",
+ "scripts": {
+  "95067a7f81": "12 is *10 and 2*. | 10 × 6 = 60. / 2 × 6 = 12. / So 12 × 6 = [72].",
+  "cf568c0096": "I look at the *tens*. / 8 tens rounds up / to the next hundred. | 5,280 is nearer 5,300. / It rounds to [5,300].",
+  "1d97fa9f7b": "I find *1 fifth* first. / Then I take 3. | 25 ÷ 5 = [5]. / 3 × 5 = [15].",
+  "742ff9b00a": "No tens or hundreds, / so I *exchange* / from the thousands. | 6,005 − 2,348 / = [3,657].",
+  "02641fe86e": "*Negative* numbers are / left of 0. | [−3] is further left / than 2.",
+  "bb986d212c": "I count back / *past 0*. | 0 − 4 = [−4].",
+  "3d4ce0e142": "I go *across first*, / then up. | Left 2, up 1. / B is at [(−2, 1)].",
+  "5420477e9b": "A *reflection* keeps / the same distance / from the mirror. | In the y-axis, / [x] changes sign. / (4, 1) goes to [(−4, 1)].",
+  "edaa4c6d26": "*Same distance* / from the mirror, / on the other side. | A is 3 right. / B is 3 left. / B is at [(−3, 2)].",
+  "c52d05a657": "In the y-axis, / *x changes sign*. / y stays. | [(−1, 1)], [(−4, 1)] / and [(−3, 4)].",
+  "e358e1058d": "In the x-axis, *y changes sign*. / (−4, 1) goes / to [(−4, −1)]. | [(−1, −1)], / [(−1, −3)], / [(−4, −3)].",
+  "d25f933bff": "*Same distance* / from the mirror, / on the other side. | C is 4 up. / Its reflection is 4 down: / [(−2, −4)].",
+  "f13f37106f": "In the x-axis, / *y changes sign*. / x stays. | [(−3, −2)], [(1, −2)], / [(0, −4)], [(−2, −4)].",
+  "761c18ab82": "In the y-axis, / *only x* changes sign. | (4, −1) goes / to [(−4, −1)]. / Tiny is [not] right.",
+  "ad10dd1594": "In the y-axis, / *x changes sign*. / y stays. | [(−2, 1)], [(−5, 1)], / [(−5, 4)], [(−2, 4)].",
+  "cf3c450de7": "In the y-axis, / *x changes sign*. / y stays. | D is 4 from the mirror. / (4, 3) goes to [(−4, 3)].",
+  "6b58b65ef5": "In the x-axis, / *y changes sign*. / x stays. | E is 5 from the mirror. / (2, 5) goes to [(2, −5)].",
+  "4108471c51": "In the y-axis, / *x changes sign*. / y stays. | [(−1, 2)], [(−4, 2)] / and [(−1, 5)].",
+  "2adfd9ef65": "In the x-axis, / *y changes sign*. / x stays. | (−3, 5) goes / to (−3, −5). / I circle [b)].",
+  "35c3991f48": "The mirror tells me / *which sign* changes. | [True]. [True]. / (−6, 1) goes to (6, 1), / so the last is [false].",
+  "9243fc4c13": "In the x-axis, / *y changes sign*. / x stays. | [(1, −1)], [(3, −1)] / and [(1, −4)].",
+  "0b5edd36e3": "In the y-axis, / *only x* changes sign. | (−3, 2) goes to [(3, 2)].",
+  "1aa38c4f93": "In the x-axis, / *y changes sign*. | [(1, −1)], [(2, −1)], / [(2, −3)], [(4, −3)], / [(4, −4)], [(1, −4)].",
+  "07632c2dbf": "*1 reflection* changes / the sign of / only 1 number. | y-axis: [(−2, 3)]. / x-axis: [(2, −3)].",
+  "4d083fab33": "y-axis, then x-axis: / *both signs change*. / (1, 2) to [(−1, −2)]. | [(−4, −2)], / [(−4, −5)], / [(−1, −5)]."
+ }
+}

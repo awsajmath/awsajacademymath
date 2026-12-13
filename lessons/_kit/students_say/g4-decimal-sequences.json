@@ -1,0 +1,30 @@
+{
+ "slug": "g4-decimal-sequences",
+ "scripts": {
+  "5a2c7d4da8": "9 sevens is 10 sevens / *take away 1 seven*. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "00cdcae5f3": "A *multiple* of 6 / is in the 6s count. | 7 × 6 = [42]. / I circle [42].",
+  "e9c98eed62": "Same size parts: / *more parts* is greater. | 3 eighths is [less] / than 5 eighths.",
+  "b7e10b0fed": "*Divide undoes multiply*. / 8 × 9 = 72. | 72 ÷ 8 = [9].",
+  "94fe2325c0": "The *step* is + 4 / every time. | 11 + 4 = [15].",
+  "e29a40692c": "9 tenths + 4 tenths / is 13 tenths. / 10 tenths make *1 one*. | 8.9 + 0.4 = [9.3].",
+  "fc26de62a3": "1 tenth is / *10 hundredths*. | 7 tenths is / [70] hundredths.",
+  "fa2be95ccd": "The *rule* is the step. / It is the same / every time. | 2.9 + 0.2 = [3.1]. / 11 tenths is / 1 one and 1 tenth.",
+  "d4ae403539": "It is increasing. / 2.7 to 2.9 is + 0.2. / The *rule* is add 0.2. | The rule is [add 0.2]. / 3.1 + 0.2 = [3.3].",
+  "f76a3caa25": "8 tenths + 4 tenths / is 12 tenths. / 10 tenths make *1 one*. | 16.8 + 0.4 = [17.2], / not 16.12.",
+  "83af795172": "It is decreasing. / 13.74 to 13.72 is − 0.02. / The *rule* is subtract 0.02. | The rule is [subtract 0.02]. / 13.70 − 0.02 = [13.68].",
+  "09e3ca4ceb": "1.2 to 1.4 is + 0.2. / The *rule* is add 0.2. | 1.6 + 0.2 = [1.8]. / 1.8 + 0.2 = [2.0].",
+  "240e496bc7": "It is decreasing. / 2.4 to 2.1 is − 0.3. / The *rule* is subtract 0.3. | The rule is [subtract 0.3]. / 1.8 − 0.3 = [1.5].",
+  "5ef7edc621": "10.2 is 10.20. / 10.20 to 10.32 is + 0.12. / The *rule* is add 0.12. | The rule is [add 0.12]. / 10.44 + 0.12 = [10.56].",
+  "947ff9b662": "9 tenths + 1 tenth / is 10 tenths. / 10 tenths make *1 one*. | 4.9 + 0.1 = [5.0], / not 4.10. / I circle [No].",
+  "e1d9a71318": "0.3 to 0.5 is + 0.2. / The *rule* is add 0.2. | 0.7 + 0.2 = [0.9]. / 0.9 + 0.2 = [1.1].",
+  "b6c58fafd3": "The *rule* is subtract 0.1. / It is the same / every time. | 5.3 − 0.1 = [5.2].",
+  "c1517124d3": "The *rule* is add 0.2. / 9 tenths + 2 tenths / is 1 one and 1 tenth. | 4.9 + 0.2 = [5.1].",
+  "da670bf5db": "3.25 to 3.30 is + 0.05. / I *check* every step. | The rule is [add 0.05].",
+  "9b2073e3b3": "1.4 to 2.0 is 0.6. / 2 *equal jumps*: / 0.6 ÷ 2 = 0.3. | The rule is [add 0.3]. / 1.4 + 0.3 = [1.7]. / 2.0 + 0.3 = [2.3].",
+  "2557127442": "It is increasing. / 2.36 to 2.39 is + 0.03. / The *rule* is add 0.03. | The rule is [add 0.03]. / 2.42 + 0.03 = [2.45].",
+  "cae157fb55": "It is decreasing. / 19.0 to 18.4 is − 0.6. / The *rule* is subtract 0.6. | The rule is [subtract 0.6]. / 17.8 − 0.6 = [17.2].",
+  "8d737a780c": "It is decreasing. / 7.9 to 7.6 is − 0.3. / The *rule* is subtract 0.3. | The rule is [subtract 0.3]. / 7.3 − 0.3 = [7.0]. / 7.0 − 0.3 = [6.7].",
+  "ffbc15e7f7": "Each week adds QR 1.50. / The *rule* is add QR 1.50. | Week 3 is [QR 4.50]. / Week 4 is [QR 6.00].",
+  "0147328daf": "The *rule* is add 0.9. / I add it each time. | 2.7 + 0.9 = [3.6]. / 3.6 + 0.9 = [4.5]. / The 5th term is [4.5]."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-odd-and-even-numbers",
+ "scripts": {
+  "dfb66b2208": "3 × 5 is / *3 equal groups* of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "8e07178c54": "6 and 4 *make 10*, / so 6 tens and 4 tens / make 100. | 60 + [40] = 100.",
+  "5e8192dd39": "A *vertex* is a corner. / I touch each corner once. | A quadrilateral has [4] vertices.",
+  "4edc659a93": "15 ones: I *exchange* / 10 ones for 1 ten. | 7 + 8 = [15]. / 4 + 3 + 1 = [8]. / 47 + 38 = [85].",
+  "1cc27569cf": "Each step adds / *2*. | 2, 4, 6, [8].",
+  "944d64d6bd": "5 + 5 is / a *double*. | 5 + 5 = [10].",
+  "65ef390ddf": "*Equal* means / the same amount. | 3 and 3: / the groups are [equal]. / [Yes].",
+  "3681c79435": "I make *pairs*. / No one left over: *even*. / 1 left over: *odd*. | 7 is 3 pairs / and 1 left over. / 7 is [odd].",
+  "dbf889750f": "I make *pairs*. / Is one left over? | [4] pairs, [1] left over. / 9 is [odd].",
+  "0d1a04ef97": "A flat end is *even*. / 2 equal rows / make a double. | 12 is [even]. / 12 = [6] + [6].",
+  "21783b3d3c": "I circle *pairs*. / Is one left over? | [5] pairs, [1] left over. / 11 is [odd].",
+  "62bdc393a4": "Counting in 2s from 0 / gives the *even* numbers. | [6], [10], [14], [16], [20]. / They end in / [0, 2, 4, 6, 8].",
+  "4aa1af7a1d": "I share 14 / into *2 equal groups*. | [7] in each group. / 14 = [7] + [7]. / 14 is [even].",
+  "40c6ed9892": "A flat end is *even*. / One row is half. | 16 is [even]. / 16 = [8] + [8].",
+  "4798801988": "I circle *pairs*. / Is one left over? | [3] pairs, [1] left over. / 7 is [odd].",
+  "a11f18459f": "A flat end is *even*. / One row gives the double. | 8 is [even]. / 8 = [4] + [4].",
+  "249d7ffe3b": "An even number / is 2 *equal* parts. | 4 = [2] + [2]. / 6 = [3] + [3]. / 20 = [10] + [10].",
+  "5c1d1b4d9a": "The 2 parts / must be *equal*. / 6 and 7 are not equal. | 13 is [6] pairs, [1] left over. / 13 is [odd]. / Sam is wrong: [No].",
+  "2683f5caa9": "I circle *pairs*. / Is one left over? | [7] pairs, [1] left over. / 15 is [odd].",
+  "863cbe9a08": "I make *pairs*. / One left over is *odd*. | 4 is [even]. / 9 is [odd]. / 6 is [even].",
+  "38dc1c7654": "*Even* numbers end in / 0, 2, 4, 6 or 8. | [12], [20], [8], [14].",
+  "ea0a7fb0f7": "2 equal lines / is *2 equal groups*. | [5] in each line. / 10 = [5] + [5].",
+  "2d3c9e3a6b": "12, 13, 14 / are between 11 and 15. / *Even*, not 12. | I am [14]. / 14 = [7] + [7].",
+  "ba794f8c86": "18 is *even*: / 2 equal parts. | 18 = [9] + [9]."
+ }
+}

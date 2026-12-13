@@ -1,0 +1,29 @@
+{
+ "slug": "k-the-number-line-to-50",
+ "lines": {
+  "2be9d6d96e": "Smaller: count 4 cars first, then all 8. Say the last number.",
+  "c80b04e32b": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "ab048d065c": "Say it first: echo 10, 20, 30. Then ask, 31 or 40?",
+  "0e32d10bfc": "Choice of 2: point to the top of each tower. Ask, which goes higher?",
+  "9e07054a5f": "Smaller: 6, 7, 8, ? first. Then 36, 37, 38, ?",
+  "4268af011b": "Say it first: echo 0, 10, 20. Then ask, 21 or 30?",
+  "2185ba5ccc": "Pair it: 1 more than 7, then 1 more than 27. Ask, what is the same?",
+  "39a07e06f8": "Say it first: echo first number, last number while you point to 0 and 50.",
+  "00cf2eefda": "Point: touch a box on the track, then a mark on the line. Ask, where do numbers go?",
+  "3d40255120": "Fewer: write 33 only. Then say the first and last numbers.",
+  "1a6a91f80f": "Give the first step: 37 and 40 are written. Student says only after 42.",
+  "57c86afc56": "Smaller: circle the 1 number just left of 23 first. Then the rest.",
+  "d53c2dbe7f": "Smaller: circle 46 only first. Then keep going right.",
+  "38b110129f": "Smaller: a line 30 to 35 first. Count on to the arrow.",
+  "2c3ce28677": "Fewer: write 21 only. Count on from 20.",
+  "d62bce8420": "Fewer: write 41 only. Count on from 40.",
+  "ef74cf82f2": "Fewer: write 11 only. Count on from 10.",
+  "33c24ad666": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "380f2ce6f2": "Fewer: count on only: 31, 32. Then count back.",
+  "a44d139434": "Smaller: a line 20 to 25 first. Count on to the arrow.",
+  "e6881183a1": "Prerequisite first: count 0, 10, 20, 30, 40, 50 aloud. Then the first arrow.",
+  "f769b79c67": "Choice of 2: 44 or 48? Ask, which is between 43 and 46?",
+  "ed90f795cc": "Choice of 2: 1s or 10s? Read 0, then 10 on the next mark.",
+  "27cc8ca642": "Fewer: write 20 only. Count 0, 10, 20 aloud."
+ }
+}

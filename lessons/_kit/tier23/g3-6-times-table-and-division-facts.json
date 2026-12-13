@@ -1,0 +1,29 @@
+{
+ "slug": "g3-6-times-table-and-division-facts",
+ "lines": {
+  "22fedf8a8d": "Prerequisite first: double 3 is 6, double 4 is 8. Then double 8.",
+  "b74b842e23": "Smaller: 40 + 10 first, then 340 + 10. Ask, which digit changed?",
+  "61a187bb8d": "Smaller: 23 − 8 first (exchange 1 ten). Then 63 − 28.",
+  "8d8c6a9ec4": "Smaller: half of 10, then half of 20, then half of 30.",
+  "35778ecdd6": "Smaller: 2 × 3 and 3 × 3 first. Count on in 3s to 6 × 3.",
+  "aac907e8c8": "Give the split: 12 is 10 and 2 is written. Student doubles each part.",
+  "17924455c0": "Give the first step: 10 × 6 = 60 is written. Student finds half of 60.",
+  "78e6025652": "Say it first: count in 6s to 42 together. Then ask, how many 6s in 42?",
+  "bfcb822526": "Fewer: shade to 30 only (6, 12, 18, 24, 30). Ask, odd or even?",
+  "eeac01998e": "Prerequisite first: double 6 is 12, double 12 is 24. Then 4 × 3 and 4 × 6.",
+  "fef9290b24": "Smaller: count back in 6s from 18 first: 18, 12, 6. Then from 60.",
+  "ed7c7e57f9": "Fewer: write 42 ÷ 6 = 7 only. Point to the 6 rows.",
+  "99e76a7933": "Fewer: check 60 ÷ 6 = 10 only. Say 6 × 10 = 60.",
+  "abb70b1647": "Fewer: sort 6, 18 and 15 only. Count in 6s to 18.",
+  "9188b60c5d": "Pattern first: 6, 12, 18. Ask, what is added each time? Then finish.",
+  "f7b55f7bbf": "Fewer: do 3 × ? = 18 only. Count in 3s to 18 on fingers.",
+  "af38571d41": "Choice of 2: is 45 odd or even? Then say multiples of 6 are even.",
+  "de09479ca3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7d6ee87256": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3f439a7864": "Give the fact: 6 × 8 = 48 is written. Student writes 48 ÷ 6 only.",
+  "a80a77dcc4": "Give the fact: 4 × 3 = 12 is written. Student doubles 12.",
+  "931ad9d2f4": "Fewer: check 12, 15 and 24 only. Count in 6s to 24.",
+  "26c219baff": "Give the first step: 10 × 6 = 60 is written. Student adds 1 more 6.",
+  "52b498bd47": "Give the first step: 10 × 6 = 60 is written. Student finds 2 × 6 and adds."
+ }
+}

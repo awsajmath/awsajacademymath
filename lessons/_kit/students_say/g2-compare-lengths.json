@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-lengths",
+ "scripts": {
+  "4ecbf2c1ec": "I take away *tens*, / then ones. | 90 − 40 = 50. / 50 − 5 = [45]. / 90 − 45 = [45].",
+  "1cd4399489": "1 cm is *10 mm*. | 6 cm = [60] mm.",
+  "4af7f58a3c": "I compare the *greatest place* first. | 0 tens is less / than 5 tens. / 405 [<] 450.",
+  "ff32a0034c": "*Ones* from ones, / tens from tens. | 7 − 5 = [2] ones. / 4 − 2 = [2] tens. / 47 − 25 = [22].",
+  "2a3ed41825": "1 meter is / *100 centimeters*. | 1 m = [100] cm.",
+  "6c270ff29d": "1 cm has / *10 small marks*. | 1 cm = [10] mm.",
+  "9a257ff728": "Both bars start / at the *same line*. | Bar [B] goes further. / [B] is longer.",
+  "1365168678": "*Same unit* first. / Then compare the numbers. / 2 m is 200 cm. | 2 m = [200] cm. / 2 m is [longer] / than 120 cm.",
+  "59fea595b8": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / 120 < 200. / 2 m is [longer].",
+  "0d04e1a236": "*Same unit* first. / Then compare the numbers. | 100 mm = [10] cm. / 1 m = 100 cm. / 100 mm [<] 1 m.",
+  "eb6cfe981c": "*Same unit* first. / Then compare the numbers. / 1 m 12 cm is 112 cm. | [Sara] 98 cm, / [Omar] 109 cm, / [Ali] 112 cm.",
+  "4bff327840": "*Same unit* first. / Then compare the numbers. | 250 mm = [25] cm. / 25 > 20. / [250 mm] is longer.",
+  "3a9900d3ab": "*Same unit* first. / Then compare the numbers. | 3 m = 300 cm. / 3 m [=] 300 cm.",
+  "2dec9f56fe": "*Same unit* first. / Then compare the numbers. / 1 m is 100 cm. | [1 m 10 cm] and [150 cm] / are longer than 1 m.",
+  "eb5482054b": "I measure from *0*. / *Difference* is longer / take away shorter. | For example: / 28 − 21 = [7]. / The difference is [7] cm.",
+  "7c84868a74": "*Same unit* first. / Then compare the numbers. | 5 m = [500] cm. / 500 > 50. / [5 m] is longer.",
+  "b071f3de50": "*Same unit* first. / Then compare the numbers. | 100, 105, 130. / [1 m], [1 m 5 cm], / [130 cm].",
+  "9694fe05d0": "*Same unit* first. / Then compare the numbers. | 9 cm = [90] mm. / 90 > 85. / [9 cm] is longer.",
+  "a5219a9149": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / 170 cm [<] 2 m.",
+  "a3206a86aa": "*Same unit* first. / Then compare the numbers. | 8 cm is 80 mm. / 7 cm is 70 mm. / [8 cm], [7 cm], [60 mm].",
+  "6ecf94b132": "*Same unit* first. / Then compare the numbers. | 4 cm = 40 mm. / 40 mm [=] 4 cm.",
+  "760ab6febc": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / 200 > 150. / 2 m [>] 150 cm.",
+  "9e7cc5d4bb": "*Same unit* first. / Then compare the numbers. | 390 mm = [39] cm. / 1 m = 100 cm. / It is [false].",
+  "804bc02bce": "I measure from *0*. / *Difference* is longer / take away shorter. | Length − width / = the [difference] in cm.",
+  "3c2a4b5a28": "*Same unit* first. / Then compare the numbers. | 2 m = [200] cm. / 200 − 145 = [55]. / Red is [55] cm longer."
+ }
+}

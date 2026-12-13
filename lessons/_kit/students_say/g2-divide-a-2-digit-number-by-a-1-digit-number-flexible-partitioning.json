@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+ "scripts": {
+  "09955e5dc2": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 5 × 4 = [20].",
+  "aafd95954d": "*Half* means / 2 equal parts. | 18 is 9 and 9. / Half of 18 is [9].",
+  "218a372a66": "Tens with tens, / *ones with ones*. | 30 + 20 = [50]. / 4 + 5 = [9]. / 34 + 25 = [59].",
+  "28a61fd659": "*Subtract undoes add*. / 60 + 26 = 86. | 86 − [26] = 60.",
+  "4ef781d928": "*Multiples* of 3 / are in the 3 times table. | [12], [18] and [30] / are multiples of 3. / 20 is [not].",
+  "84b187f011": "*Divide* is sharing equally. / 12 into 3 groups. | 12 ÷ 3 = [4].",
+  "f1e3224b7c": "I divide the tens, / then the *ones*. | 60 ÷ 3 = [20]. / 3 ÷ 3 = [1]. / 63 ÷ 3 = [21].",
+  "bd6e2bb49b": "I *partition* 42 / into 30 and 12. / Both are multiples of 3. | 40 and 2 are [not] / multiples of 3.",
+  "de2e16da43": "4 tens do not share / into 3. / *Exchange* 1 ten for 10 ones. | 42 is 30 and [12]. / 10 + 4 = [14]. / 42 ÷ 3 = [14].",
+  "8a16ef38a4": "30 and 21 / are *multiples* of 3. | 30 ÷ 3 = [10]. / 21 ÷ 3 = [7]. / 51 ÷ 3 = [17].",
+  "4929a04d15": "80 and 16 / are *multiples* of 4. | 80 ÷ 4 = [20]. / 16 ÷ 4 = [4]. / 96 ÷ 4 = [24].",
+  "4b922cf131": "30 and 18 / are *multiples* of 3. | 30 ÷ 3 = [10]. / 18 ÷ 3 = [6]. / 48 ÷ 3 = [16].",
+  "b893d356ac": "72 is 40 / and *another multiple* of 4. | 72 − 40 = [32]. / 10 + 8 = [18]. / 72 ÷ 4 = [18].",
+  "5faadc2536": "*Both parts* must be / multiples of 3. | 30 and 24. / I circle [b]. / 10 + 8 = [18].",
+  "48859c63ed": "70 and 8 are *not* / multiples of 3. | Tiny is [false]. / 60 and 18. / 20 + 6 = [26].",
+  "05da38c670": "30 and 15 / are *multiples* of 3. | 30 ÷ 3 = [10]. / 15 ÷ 3 = [5]. / 45 ÷ 3 = [15].",
+  "b15ca0c0f5": "40 and 16 / are *multiples* of 4. | 40 ÷ 4 = [10]. / 16 ÷ 4 = [4]. / 56 ÷ 4 = [14].",
+  "716a6ed961": "*Both parts* must be / multiples of 4. | 40 and 24, [b]. / 32 and 32, [c]. / 64 ÷ 4 = [16].",
+  "60caf866a1": "Huda and 3 friends / are *4 girls*. / 92 is 80 and 12. | 80 ÷ 4 = [20]. / 12 ÷ 4 = [3]. / Each girl gets [23].",
+  "354a0bc063": "*Both parts* must be / multiples of 3. | 81 is [60] and [21]. / 20 + 7 = [27]. / 81 ÷ 3 = [27].",
+  "9cc0df892e": "20 and 18 / are *even*. | 38 is 20 and [18]. / 10 + 9 = [19]. / 38 ÷ 2 = [19].",
+  "3cc5cec061": "30 and 27 / are *multiples* of 3. | 30 ÷ 3 = [10]. / 27 ÷ 3 = [9]. / 57 ÷ 3 = [19].",
+  "a221ad8b6c": "*Divide* is sharing equally. / 75 is 50 and 25. | 50 ÷ 5 = [10]. / 25 ÷ 5 = [5]. / Each box holds [15].",
+  "bb343d16e6": "70 and 5 are *not* / multiples of 3. | Use [60] and [15]. / 20 + 5 = [25]. / 75 ÷ 3 = [25].",
+  "de43c5e3df": "*Both parts* must be / multiples of 3. | 60 and 27 / are multiples of 3. / I circle [a]."
+ }
+}

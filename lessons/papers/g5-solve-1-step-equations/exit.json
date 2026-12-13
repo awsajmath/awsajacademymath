@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve 1-step equations",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Solve_1_step_equations-exit-1",
+   "n": 1,
+   "prompt": "Solve y + 5 = 11.",
+   "kind": "number",
+   "answer_line": "y = ___",
+   "read_aloud": "Say: \"Solve y + 5 = 11.\"",
+   "ccss": "6.EE.B.7",
+   "source_lesson": {
+    "title": "Solve 1-step equations",
+    "url": "lessons/g5-solve-1-step-equations/",
+    "problem": "Exit 1"
+   },
+   "answer": "6",
+   "answer_full": "6",
+   "work": "<p class=\"frame\">y = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we solve an add equation.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Solve_1_step_equations-exit-2",
+   "n": 2,
+   "prompt": "Solve 3x = 21.",
+   "kind": "number",
+   "answer_line": "x = ___",
+   "read_aloud": "Say: \"Solve 3x = 21.\"",
+   "ccss": "6.EE.B.7",
+   "source_lesson": {
+    "title": "Solve 1-step equations",
+    "url": "lessons/g5-solve-1-step-equations/",
+    "problem": "Exit 2"
+   },
+   "answer": "7",
+   "answer_full": "7",
+   "work": "<p class=\"frame\">x = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we solve a multiply equation.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

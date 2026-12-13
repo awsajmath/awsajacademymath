@@ -1,0 +1,31 @@
+{
+ "slug": "g2-use-scales",
+ "scripts": {
+  "bec3e05282": "10 × 5 is / 5 *tens*. | 10, 20, 30, 40, [50]. / 10 × 5 = [50].",
+  "b172c45581": "The long hand / counts *minutes* in 5s. | The short hand is past [8]. / The long hand is on 4: [20]. / It is [8:20] a.m.",
+  "cae397bff8": "10 ones make / *1 new ten*. | 8 + 6 = [14]. / 5 + 2 + 1 = [8]. / 58 + 26 = [84].",
+  "865647c2f4": "1 fourth is / *4 equal parts*. / I divide by 4. | 12 ÷ 4 = [3]. / 1 fourth of 12 is [3].",
+  "161dc11449": "1 fourth is / *4 equal parts*. / I divide by 4. | 12 ÷ 4 = [3]. / 1 fourth of 12 is [3].",
+  "c51b5b58a9": "*10 tens* / make 100. | 100 ÷ 10 = [10].",
+  "11a52b7069": "Count in 20s: / *add 20* each time. | 20, 40, 60. / 60 + 20 = [80].",
+  "5e2ae4017a": "The scale counts / in *10s*. | After 60 / comes [70].",
+  "b0f62336bf": "An *interval* is / the gap between 2 marks. / The gaps are equal. | 10 gaps share 100. / 100 ÷ 10 = [10].",
+  "a56b52c585": "I count the *gaps*, / not the marks. | 10 gaps share 100. / 100 ÷ 10 = [10]. / Each interval is [10].",
+  "e10c8cf046": "I count the *gaps*, / not the marks. | 100 ÷ 5 = [20]. / 20, 40, [60]. / The arrow is at [60].",
+  "bcd189df3f": "I read the *end number*. / I count the gaps. | 200 ÷ 5 = [40]. / Each interval is [40].",
+  "f39444aa7f": "I count the *gaps*, / not the marks. | 100 ÷ 4 = [25]. / Each interval is [25].",
+  "401737109f": "Each *interval* is 10. / I count in 10s. | The arrows are at / [30] and [80].",
+  "422b97cf08": "The scale *starts* at 100. / Each interval is 10. | 110, 120, 130, 140, [150]. / The arrow is at [150].",
+  "3561bcc061": "I read the *end number*. / 200 ÷ 10 = 20. | It counts in [20]s. / Tiny is [false].",
+  "1dd785a840": "I count the *gaps*, / not the marks. | 100 ÷ 2 = [50]. / Each interval is [50].",
+  "46dadd0667": "I count the *gaps*, / not the marks. | 100 ÷ 4 = [25]. / 25, 50, [75]. / The arrow is at [75].",
+  "f1f2f75431": "I read the *end number*. / I count the gaps. | 200 ÷ 4 = [50]. / 50, 100, [150]. / The arrow is at [150].",
+  "e47799dc61": "I count the *gaps*, / not the marks. | 100 ÷ 5 = [20]. / Each interval is [20].",
+  "5f5d37c2be": "Each *interval* is 10. / I count in 10s. | 10, 20, 30, [40]. / The arrow is at [40].",
+  "3711ff4472": "I count the *gaps*, / not the marks. / 100 ÷ 5 = 20. | The marks are [20], [40], / [60] and [80].",
+  "5fbf50c61f": "I read the *end number*. / 200 ÷ 10 = 20. | 20, 40, 60, 80, 100, [120]. / The arrow is at [120].",
+  "423c9cbada": "I count the *gaps*, / not the marks. | 100 ÷ 5 = [20]. / It counts in 20s. / I circle [c].",
+  "07fafee48e": "Same place, / but *different scales*. | A counts in 10s: [50]. / B counts in 20s: [100].",
+  "0e2d323f15": "I read the *end number*. / I count the gaps. | 200 ÷ 5 = [40]. / 40, 80, [120]. / The arrow is at [120]."
+ }
+}

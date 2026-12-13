@@ -1,0 +1,31 @@
+{
+ "slug": "g3-round-to-the-nearest-10",
+ "lines": {
+  "f2849f2dac": "Prerequisite first: double 7 is 14. Then double 14.",
+  "72a7e2d3e4": "Smaller: count the sides of a square (4) first. Put a dot on the first side, then count this shape.",
+  "02f7081d39": "Smaller: compare 1 third and 2 thirds first. Ask, which has more parts?",
+  "86c3b5d8bb": "Smaller: 50 dh and 25 dh first: 75 dh. Then count on the 10s.",
+  "2fdc526040": "Choice of 2: 7 or 3. Write 73 in a tens | ones chart first.",
+  "089c701f9d": "Pattern first: count in tens: 50, 60, 70, 80. Ask, which ten comes after 73?",
+  "a53f91f846": "Choice of 2: 35 or 40 first. Ask, which ends in 0? Then 300 or 304.",
+  "f94911c99d": "Prerequisite first: count in tens to 100. Then find the 2 tens around 73 on a number line.",
+  "ddf03c9d0f": "Choice of 2: 70 or 80. Count the jumps: 3 back to 70, 7 on to 80.",
+  "696107fe66": "Say it first: a 5 rounds up to the next ten. Then point to 75 on the line.",
+  "55b20d7b19": "Smaller: round 44 first (40). Then put the hundred back: 144 rounds to 140.",
+  "301579cbdd": "Choice of 2: 80 or 90. Count the jumps: 6 back to 80, 4 on to 90.",
+  "a055e5ef3b": "Choice of 2: 70 or 80. Count the jumps: 8 back, 2 on.",
+  "d0e09dcb7c": "Prerequisite first: 300 is a multiple of 10. Then round 4 to the nearest 10 (0), so 304 rounds to 300.",
+  "c8bc96bf95": "Smaller: round 53 first (50). Then put the hundred back: 153.",
+  "e49c516f86": "Fewer: check 3 numbers only: 234, 235, 239. Ask, closer to 230 or 240?",
+  "c4beab1d61": "Choice of 2: 20 or 30. Count the jumps: 7 back, 3 on.",
+  "fd35ccb3e6": "Choice of 2: 20 or 30. Count the jumps: 3 back, 7 on.",
+  "3dbc0c7bee": "Say it first: a 5 rounds up to the next ten. Then 45.",
+  "7d681f601f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "36e588d41e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0bc3a428aa": "Fewer: do 41 and 79 only. Say the 2 tens first.",
+  "a9fa47e511": "Fewer: do 712 only. Give the 2 tens: 710 and 720.",
+  "e7c7300165": "Fewer: check 389, 379 and 381 only. Ask, closer to 380?",
+  "5531885926": "Choice of 2: 560 or 570. Count the jumps: 2 back to 560, 8 on to 570.",
+  "9c41094342": "Pattern first: round 50, 51, 52, 53, 54, 55 one at a time. Ask, where does it change?"
+ }
+}

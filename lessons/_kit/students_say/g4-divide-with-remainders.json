@@ -1,0 +1,30 @@
+{
+ "slug": "g4-divide-with-remainders",
+ "scripts": {
+  "5b1f9146db": "8 sevens is / *double* 4 sevens. / 4 × 7 = 28. | 28 + 28 = [56]. / 8 × 7 = [56].",
+  "bda446d0a7": "*Divide undoes multiply*. / 7 × 9 = 63. | 63 ÷ 7 = [9].",
+  "32065491d5": "785 is past 750. / I round up / to the *next hundred*. | 785 rounds / to [800].",
+  "d9d99f67cd": "I add the *greatest coins* first. / QR 0.50 and QR 0.25 / make QR 0.75. | QR 0.75 + QR 0.20 / = [QR 0.95].",
+  "ecd157b35a": "3 groups of 4 is 12. / 1 is *left over*. | 13 ÷ 4 = [3] r [1].",
+  "81aa5b8c23": "I *divide* each place, / hundreds first. | 848 ÷ 4 = 212. / It is [true].",
+  "9cf4ae6143": "The *divisor* is / the number I divide by. | The divisor is [5].",
+  "251a40fae4": "The *remainder* is / what is left over. | It must be [less] / than the divisor.",
+  "80444cf8f8": "I make *full groups* of 3. / The rest is the remainder. | 17 ÷ 3 = [5] r [2]. / [5] triangles, / [2] sticks left.",
+  "26e1814a2c": "I *exchange* in each place. / The *remainder* comes at the end. | 13 ÷ 4 = 3 r [1]. / 6,253 ÷ 4 = [1,563] r [1].",
+  "49c3247b54": "The *remainder* must be / less than the divisor. / 8 has another 5 in it. | 4,628 ÷ 5 = [925] r [3]. / Mo is [not right].",
+  "429e047ef9": "No groups of 3 / in 2 thousands. / I *exchange*. | 2,357 ÷ 3 = [785] r [2].",
+  "fb86a85c87": "I *exchange* in each place. / The remainder is / less than 6. | 9,743 ÷ 6 = [1,623] r [5].",
+  "60ac437540": "The *greatest remainder* / is 1 less / than the divisor. | ÷ 7: [6]. / ÷ 4: [3]. / ÷ 9: [8].",
+  "073f3a1cfc": "6 students are left. / They need *1 more* minibus. | 254 ÷ 8 = [31] r [6]. / [32] minibuses are needed.",
+  "55e9dd8e21": "I ring *groups of 4*. / The dots left / are the remainder. | 27 ÷ 4 = [6] r [3].",
+  "ef578bbec8": "I *divide* each place. / 4 ÷ 3 = 1 r 1. | 17 ÷ 3 = [5] r [2]. / 3,947 ÷ 3 = [1,315] r [2].",
+  "d92f33c1ec": "No groups of 8 / in 7 thousands. / I *exchange*. | 55 ÷ 8 = [6] r [7]. / 7,415 ÷ 8 = [926] r [7].",
+  "e6fabda93d": "The *remainder* is / the bottles not packed. | 6,485 ÷ 6 = [1,080] r [5]. / [1,080] full packs, / [5] bottles not packed.",
+  "a4b9992262": "0 tens has no groups. / I write a *0*. | 7 ÷ 4 = [1] r [3]. / 8,407 ÷ 4 = [2,101] r [3].",
+  "b257d50500": "The *remainder* must be / less than the divisor. | 9 has another 8 in it. / Sam is [not right]. / The greatest is [7].",
+  "8c2c00cf6b": "I *exchange* in each place. / The remainder is / less than 5. | 12 ÷ 5 = 2 r [2]. / 5,862 ÷ 5 = [1,172] r [2].",
+  "40ead499b3": "The *remainder* must be / less than the divisor. | 5 is too big for ÷ 3. / [B] is wrong.",
+  "fffcb07c74": "*Multiples of 5* end / in 0 or 5. / Ones of 1 or 6 leave 1. | [4,326], [6,781] / and [3,551].",
+  "71fd1da7f1": "I work *backwards*. / 7 × 43 = 301. / I add 2. | 301 + 2 = [303]. / 303 ÷ 7 = 43 r [2]."
+ }
+}

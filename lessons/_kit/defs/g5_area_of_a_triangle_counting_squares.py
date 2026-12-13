@@ -25,7 +25,10 @@ def peak(x, y, h):
     return [(x, y + h), (x + 2 * h, y + h), (x + h, y)]
 
 
-G = lambda cols, rows, pts, fill="o", **k: grid_shape(cols, rows, [(pts, fill)], cell=36, **k)
+G = lambda cols, rows, pts, fill="o", **k: grid_shape(cols, rows, [(pts, fill)], cell=36, on_top=True, **k)
+# picture fixes (G5): problem grids print large on the sheet (they were about 3 cm in a big card)
+from defs._yb56 import big_pic  # noqa: E402
+GB = lambda *a, **k: big_pic(G(*a, **k), 4.5)
 
 WARM4 = [
     calc("9 × 8 =", "72", "Multiplication", "fluency"),
@@ -54,45 +57,45 @@ L = dict(
         stem="There are ___ full squares and ___ half squares. The area is ___ square cm.",
     ),
     ido=[
-        dict(prompt="Count the squares. Find the area.", svg=G(6, 5, rt(1, 0, 4)), work=FH, a="6 full and 4 half squares. 6 + 2 = 8 square cm.",
+        dict(prompt="Count the squares. Find the area.", svg=GB(6, 5, rt(1, 0, 4)), work=FH, a="6 full and 4 half squares. 6 + 2 = 8 square cm.",
              notes="Mark each full square with a dot: 6. Mark each half square with a line: 4. 4 halves make 2 full. 6 + 2 = 8."),
-        dict(prompt="Count the squares. Find the area.", svg=G(8, 4, peak(1, 0, 3), "g"), work=FH, a="6 full and 6 half squares. 6 + 3 = 9 square cm.",
+        dict(prompt="Count the squares. Find the area.", svg=GB(8, 4, peak(1, 0, 3), "g"), work=FH, a="6 full and 6 half squares. 6 + 3 = 9 square cm.",
              notes="Both sloping sides cut squares exactly in half. 6 full; 6 halves make 3 full. 9 square cm."),
         dict(wide=True, prompt="The triangle is half of the square. Find the area of the square. Then find the area of the triangle.",
-             svg=grid_shape(6, 5, [([(1, 0), (5, 0), (5, 4), (1, 4)], "#ffffff"), (rt(1, 0, 4), "o")], cell=36),
+             svg=grid_shape(6, 5, [([(1, 0), (5, 0), (5, 4), (1, 4)], "#ffffff"), (rt(1, 0, 4), "o")], cell=36, on_top=True),
              work=fr("Square:") + big("4 × 4 = {B}") + fr("Triangle:") + big("16 ÷ 2 = {B}"), a="16 square cm. 8 square cm.",
              notes="The diagonal cuts the square into 2 equal triangles, so the triangle is half: 16 ÷ 2 = 8. Same answer as counting."),
     ],
     wedo=[
-        dict(prompt="Count the squares. Find the area.", svg=G(8, 7, rt(1, 0, 6, "br"), "p"), work=FH, a="15 full and 6 half squares. 15 + 3 = 18 square cm.",
+        dict(prompt="Count the squares. Find the area.", svg=GB(8, 7, rt(1, 0, 6, "br"), "p"), work=FH, a="15 full and 6 half squares. 15 + 3 = 18 square cm.",
              notes="Count full squares row by row: 0, 1, 2, 3, 4, 5. That is 15. 6 halves make 3. 18. Check: half of 6 × 6 = 18."),
-        dict(prompt="Count the squares. Find the area.", svg=G(6, 4, rt(2, 1, 2, "tl"), "y"), work=FH, a="1 full and 2 half squares. 1 + 1 = 2 square cm.",
+        dict(prompt="Count the squares. Find the area.", svg=GB(6, 4, rt(2, 1, 2, "tl"), "y"), work=FH, a="1 full and 2 half squares. 1 + 1 = 2 square cm.",
              notes="1 full, 2 halves make 1. 2 square cm. Half of the 2 by 2 square (4)."),
         dict(wide=True, prompt="The sides cut some squares unevenly. Estimate the area. Count a square if more than half is inside.",
-             svg=G(7, 5, [(0, 4), (5, 4), (2, 0)], "v"), work=fr("The area is about {B} square&nbsp;cm"), a="about 10 square cm (9 to 11)",
+             svg=GB(7, 5, [(0, 4), (5, 4), (2, 0)], "v"), work=fr("The area is about {B} square&nbsp;cm"), a="about 10 square cm (9 to 11)",
              notes="Count full squares. Then count parts more than half as 1. Leave parts less than half. We get about 10: an estimate."),
-        dict(wide=True, prompt="Eva says: “The area is about 15 square cm.” Is Eva right? Explain.", svg=G(8, 6, [(1, 5), (7, 5), (4, 0)], "b"),
+        dict(wide=True, prompt="Eva says: “The area is about 15 square cm.” Is Eva right? Explain.", svg=GB(8, 6, [(1, 5), (7, 5), (4, 0)], "b"),
              work=yes_no() + fr("I know because ___.") + lines(1), a="Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
              notes="Draw the rectangle around it: 6 by 5 = 30. The triangle is half of it: 15. Eva is right."),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the squares. Find the area.", svg=G(6, 5, rt(1, 0, 4, "tr"), "g"), work=FH, a="6 full and 4 half squares. 8 square cm."),
-        dict(stars=1, prompt="Count the squares. Find the area.", svg=G(6, 3, peak(1, 0, 2), "y"), work=FH, a="2 full and 4 half squares. 4 square cm."),
+        dict(stars=1, prompt="Count the squares. Find the area.", svg=GB(6, 5, rt(1, 0, 4, "tr"), "g"), work=FH, a="6 full and 4 half squares. 8 square cm."),
+        dict(stars=1, prompt="Count the squares. Find the area.", svg=GB(6, 3, peak(1, 0, 2), "y"), work=FH, a="2 full and 4 half squares. 4 square cm."),
         dict(stars=1, prompt="Complete.", work=fr("3 full squares and 4 half squares.") + SQ, a="3 + 2 = 5 square cm"),
-        dict(stars=2, prompt="Count the squares. Find the area.", svg=G(8, 7, rt(1, 0, 6, "tl"), "o"), work=FH, a="15 full and 6 half squares. 18 square cm."),
-        dict(stars=2, wide=True, prompt="Count the squares. Find the area.", svg=G(10, 5, peak(1, 0, 4), "p"), work=FH, a="12 full and 8 half squares. 16 square cm."),
+        dict(stars=2, prompt="Count the squares. Find the area.", svg=GB(8, 7, rt(1, 0, 6, "tl"), "o"), work=FH, a="15 full and 6 half squares. 18 square cm."),
+        dict(stars=2, wide=True, prompt="Count the squares. Find the area.", svg=GB(10, 5, peak(1, 0, 4), "p"), work=FH, a="12 full and 8 half squares. 16 square cm."),
         dict(stars=2, wide=True, prompt="Circle all the triangles with an area of 8 square cm.",
              svg=labeled([G(5, 5, rt(0, 0, 4), "o", key=False), G(9, 5, peak(0, 0, 4), "g", key=False), G(5, 5, rt(0, 0, 4, "tr"), "b", key=False)], gap=40),
              a="A and C (B is 16 square cm)"),
         dict(stars=3, wide=True, prompt="Draw a triangle with an area of 8 square cm.", svg=grid_shape(12, 6, [], cell=36, write=True),
              a="e.g. a right triangle with 2 sides of 4 cm, or a base of 8 cm and a height of 2 cm"),
-        dict(stars=3, wide=True, prompt="1. Estimate the area. 2. Explain why it is an estimate.", svg=G(8, 6, [(0, 5), (6, 5), (4, 0)], "v"),
+        dict(stars=3, wide=True, prompt="1. Estimate the area. 2. Explain why it is an estimate.", svg=GB(8, 6, [(0, 5), (6, 5), (4, 0)], "v"),
              work=fr("The area is about {B} square&nbsp;cm") + fr("It is an estimate because ___.") + lines(1),
              a="About 15 square cm. Some squares are cut into parts that are not halves."),
     ],
     exit=[
-        dict(wide=True, prompt="Count the squares. Find the area.", svg=G(6, 5, rt(1, 0, 4, "br"), "y"), work=FH, a="6 full and 4 half squares. 8 square cm."),
-        dict(wide=True, prompt="Count the squares. Find the area.", svg=G(8, 4, peak(1, 0, 3), "o"), work=FH, a="6 full and 6 half squares. 9 square cm."),
+        dict(wide=True, prompt="Count the squares. Find the area.", svg=GB(6, 5, rt(1, 0, 4, "br"), "y"), work=FH, a="6 full and 4 half squares. 8 square cm."),
+        dict(wide=True, prompt="Count the squares. Find the area.", svg=GB(8, 4, peak(1, 0, 3), "o"), work=FH, a="6 full and 6 half squares. 9 square cm."),
     ],
 )
 L["student_intro"] = "In this lesson we will find the area of triangles. We count full squares and half squares."

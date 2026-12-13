@@ -1,0 +1,30 @@
+{
+ "slug": "g4-problem-solving-with-coordinates",
+ "scripts": {
+  "0905ba1fb1": "9 × 6 is 10 sixes / *take away 1 six*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "fe4bdd6345": "Halfway is 4,850. / 4,862 is *past halfway*. | 4,862 rounds / to [4,900].",
+  "949797f708": "*Perimeter* is all the way around. / A square has 4 equal sides. | 4 × 5 = [20]. / The perimeter is [20] cm.",
+  "7fa4ef4632": "Ones under ones. / I *exchange* 10 ones for 1 ten, / 10 tens for 1 hundred. | 567 + 285 = [852].",
+  "c36f6ca687": "The *second* number is y: / how far up. | In (6, 8), y = [8].",
+  "4e148f28d0": "The *first* number is x. / Both start with 2. | They have / the same [x]-coordinate.",
+  "55fb003570": "I *subtract* to find / the distance between. | 12 − 4 = [8].",
+  "3d07c74641": "*Horizontal* side: / the y-coordinates are the same. / Vertical side: x is the same. | (2, 5) and (6, 5): / the [y]-coordinates / are the same.",
+  "6e60378500": "*Level* with (2, 5): y = 5. / Below (6, 8): x = 6. | D is [(6, 5)].",
+  "3813d3c718": "Each vertex *shares* / 1 coordinate / with each known vertex. | A is [(12, 6)]. / B is [(4, 10)].",
+  "208840ae97": "I *subtract* the coordinates / to find a side. | Length: 10 − 3 = [7]. / Width: 8 − 5 = [3].",
+  "874ee0da1b": "Each vertex *shares* / 1 coordinate / with each known vertex. | A is [(12, 10)]. / B is [(4, 2)].",
+  "43ee799b4a": "B is *below* (2, 8), / so x = 2. | Only one card has x = 2. / B is [(2, 1)].",
+  "fdcadcb728": "*Below* (2, 4): x = 2. / Level with (6, 1): y = 1. | M is [(2, 1)].",
+  "c3b59c7833": "x + y = 6: / across 1, *down 1*. | (0, 6), (1, 5), (2, 4). / It is a [diagonal] line. / [Omar] is right.",
+  "cc7e47911e": "Vertical side: *same x*. / Horizontal side: *same y*. | The other vertices / are [(2, 4)], [(2, 2)] / and [(9, 2)].",
+  "032e1019db": "Each vertex *shares* / 1 coordinate / with each known vertex. | The other vertices / are [(6, 7)] and [(2, 3)].",
+  "d9e193f88f": "Each vertex *shares* / 1 coordinate / with each known vertex. | P is [(12, 3)]. / Q is [(5, 5)].",
+  "6cd91fc6b6": "Vertical side: *same x*. / Horizontal side: *same y*. | A is [(2, 14)]. / B is [(12, 2)]. / C is [(7, 5)].",
+  "23f0e83cfd": "The 2 sides are *equal*. / 16 − 4 = 12. | 18 − 12 = [6]. / M is [(6, 4)].",
+  "6d7f17dd72": "Perimeter 20, / so length + width = *10*. / For example, 6 and 4. | The vertices are [(7, 1)], / [(7, 5)] and [(1, 5)].",
+  "c60b4db95d": "Vertical side: *same x*. / Horizontal side: *same y*. | The 4th vertex / is [(1, 5)].",
+  "aede27cc4c": "Width: 3 − 1 = 2. / *Area* 18 ÷ 2 = 9. | 3 + 9 = [12]. / X is [(12, 3)]. / Y is [(12, 1)].",
+  "e7dd698b85": "C is *level* with (2, 8), / so y = 8. | Only one card has y = 8. / C is [(8, 8)].",
+  "1f2217090a": "A square has 4 equal sides. / I add 4 *across* and 4 up. | 2 + 4 = 6. / The vertex is [(6, 6)]."
+ }
+}

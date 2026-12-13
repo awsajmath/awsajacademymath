@@ -1,0 +1,30 @@
+{
+ "slug": "g2-subtract-two-numbers-across-a-100",
+ "lines": {
+  "842a2751a3": "Prerequisite first: 9 − 4 = 5. Then say it as tens: 9 tens − 4 tens.",
+  "ee2e6a4b46": "Smaller: 2 groups of 10 first (20). Then count on in 10s to 6 groups.",
+  "0ee5a1c860": "Prerequisite first: 5 − 2 = 3. Then 50 dirhams − 20 dirhams.",
+  "4af703abff": "Act it out: hold a real cube. Student touches and counts each face.",
+  "d06ec1b817": "Prerequisite first: 13 − 5 = 8. Then say it as tens.",
+  "19d226af42": "Prerequisite first: 537 = 500 + 30 + 7. Then show 1 hundred as 10 tens.",
+  "366cfe8344": "Give the first step: the exchange is done, 4 tens and 11 ones. Student subtracts.",
+  "ba46a4d8bc": "Prerequisite first: show 1 hundred as 10 tens. Ask, is it the same amount?",
+  "32ced28376": "Prerequisite first: 12 − 3 = 9. Then 326 − 134, the ones first.",
+  "3edcba4b49": "Fewer: do 537 − 252 only. Check the ones, then the tens.",
+  "ebee19a37c": "Choice of 2: show 373 and 273. Ask, which one crossed out the 6?",
+  "b0ec73d1be": "Prerequisite first: 14 − 6 = 8. Then 444 − 262, the ones first.",
+  "8dd2a4702a": "Fewer: sort 2 cards only, 563 − 213 and 480 − 112. Check the ones first.",
+  "2c95579b92": "Give the first step: the ones, 14 − 7 = 7, are done. Student does the tens.",
+  "dc17a56c7f": "Prerequisite first: point to the bars. Ask, who has more? Then 528 − 163.",
+  "a7975dbfda": "Prerequisite first: 11 − 4 = 7. Then 514 − 241, the ones first.",
+  "0e26d2d52e": "Give the first step: the ones, 13 − 7 = 6, are done. Student does the tens.",
+  "c26278f3ba": "Give the first step: the tens digit 4 is written. Student finds the hundreds digit.",
+  "892ad31744": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "399f799c63": "Prerequisite first: 14 − 7 = 7. Then 745 − 372, the ones first.",
+  "1e6736f96b": "Give the first step: the ones, 6 − 6 = 0, are done. Student exchanges for the tens.",
+  "0529530b49": "Fewer: sort 2 cards only, 672 − 301 and 452 − 124. Check the ones first.",
+  "5eef8ff383": "Fewer: do the morning only, 852 − 167. Then the afternoon.",
+  "11ab3ad0a7": "Prerequisite first: check the ones only, 1 − 5. Ask, is it enough?",
+  "607df32bc8": "Choice of 2: show 94 and 194. Ask, how many hundreds are left?"
+ }
+}

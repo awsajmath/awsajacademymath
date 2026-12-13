@@ -1,0 +1,31 @@
+{
+ "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+ "scripts": {
+  "2b49e554bd": "*Multiply* is / equal groups. | 8 groups of 7. / 8 × 7 = [56].",
+  "a6bab0e666": "An *improper* fraction / is more than 1 whole. / The numerator is greater. | 5 is greater than 4. / [5 fourths] is improper.",
+  "c12f33cba9": "Ones under ones. / 10 ones make 1 ten. / I *exchange* in the ones. | 2,345 + 1,236 / = [3,581].",
+  "510c09b2a5": "I read the *hour*, / then the minutes. | The hour is [9]. / Count in 5s to [40]. / It is [9:40].",
+  "a919a251e0": "An *improper* fraction / is more than 1 whole. / The numerator is greater. | 5 is greater than 4. / [5 fourths] is improper.",
+  "498a8ed377": "I share the *tens* first, / then the ones. | 6 tens: [2] each. / 12 ones: [4] each. / 72 ÷ 3 = [24].",
+  "172c62060d": "10 ones make / *1 ten*. | 1 ten = [10] ones.",
+  "5b7ae34d28": "I *partition* into parts / that divide by 3. | 73 = 60 + [13].",
+  "f16e89e767": "The *remainder* is / what is left over. / It cannot make a group. | The remainder is [less] / than the divisor.",
+  "c172ab31cb": "What is left over / is the *remainder*. | [3] groups of 5. / [1] is left over. / 16 ÷ 5 = [3 r 1].",
+  "7512ee8c60": "I *exchange* the ten left. / 13 ones: 4 each. / 1 is the remainder. | 7 tens: [2] tens each. / [1] one left over. / 73 ÷ 3 = [24 r 1].",
+  "7d7cf0cf4b": "I *divide each part*. / 7 ÷ 4 leaves 3. | 80 ÷ 4 = [20]. / 7 ÷ 4 = [1 r 3]. / 87 ÷ 4 = [21 r 3].",
+  "bd71429649": "What is left over / is the *remainder*. | [5] groups of 4. / [3] are left over. / 23 ÷ 4 = [5 r 3].",
+  "bf776431b0": "2 tens are left. / I *exchange* them / for 20 ones. | 28 ones: [9] each. / [1] is left over. / 58 ÷ 3 = [19 r 1].",
+  "6285b59134": "I *exchange* the ten left. / 16 ones share / into 4 exactly. | 16 ÷ 4 = [4]. / 56 ÷ 4 = [14], no remainder. / I circle [Disagree].",
+  "47e0412f2a": "The remainder is / *less than* the divisor. / 4 makes another group. | The greatest remainder / is [3].",
+  "db2b6c81f9": "What is left over / is the *remainder*. | [3] groups of 5. / [2] are left over. / 17 ÷ 5 = [3 r 2].",
+  "5d090a8896": "I *divide each part*. / 14 ÷ 3 leaves 2. | 60 ÷ 3 = [20]. / 14 ÷ 3 = [4 r 2]. / 74 ÷ 3 = [24 r 2].",
+  "2b06383560": "What is left over / is the *remainder*. / Full boxes, then eggs left. | 75 ÷ 6 = [12 r 3]. / [12] full boxes, / [3] eggs left over.",
+  "1e77aeb28c": "What is left over / is the *remainder*. | 4 tens: [1] each. / 17 ones: [5] each, [2] left. / 47 ÷ 3 = [15 r 2].",
+  "c219be4610": "What is left over / is the *remainder*. / I count *full boxes*. | 50 ÷ 6 = [8 r 2]. / Sara fills [8] boxes.",
+  "43a1f095d4": "*One row* is the answer. / What is left over / is the *remainder*. | [2] tens and [6] ones. / [1] left over. / 79 ÷ 3 = [26 r 1].",
+  "669d82882f": "I share the *tens* first, / then the ones. | 6 tens ÷ 2 = [3] tens. / 5 ÷ 2 = [2 r 1]. / 65 ÷ 2 = [32 r 1].",
+  "90d673c0e0": "I share the *tens* first, / then the ones. | 8 tens ÷ 4 = [2] tens. / 9 ÷ 4 = [2 r 1]. / 89 ÷ 4 = [22 r 1].",
+  "30b48546fb": "The remainder is / *less than* the divisor. | 6 × 8 = 48. / 50 − 48 = [2]. / I circle [a], [8 r 2].",
+  "c3bacdf7a7": "The remainder is / *less than* the divisor. / 8 makes another 5. | The first is [true]. / 38 ÷ 5 = [7 r 3], / not 6 r 8."
+ }
+}

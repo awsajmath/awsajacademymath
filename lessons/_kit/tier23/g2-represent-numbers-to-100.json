@@ -1,0 +1,30 @@
+{
+ "slug": "g2-represent-numbers-to-100",
+ "lines": {
+  "7e36517044": "Prerequisite first: 5 and 5 make 10. Then 6 and 4.",
+  "e0647ec0ca": "Act it out: 3 pairs of students stand up, count 2, 4, 6. One more pair: 8.",
+  "f0d591e2f4": "Smaller: 5 − 5 first (0). Then 15 − 5: the ten stays.",
+  "8a643e680a": "Act it out: hold up hands, count 5, 10, 15. One more hand: 20.",
+  "cb0fda2167": "Pattern first: 4, 5, 6, 7. Then say it in tens: 40, 50, 60, 70.",
+  "b0347c16a5": "Say it first: 10 ones make 1 ten, echo 3 times. Then answer.",
+  "d47649ded5": "Smaller: 1 ten and 1 one first (11). Then 1 ten and 4 ones.",
+  "deb8b0364e": "Smaller: 1 ten and 2 ones first (12). Then 4 tens and 2 ones.",
+  "41a53d46f2": "Smaller: 1 ten and 3 ones first (13). Then 2 tens and 3 ones.",
+  "975eea47f7": "Smaller: 2 rods and 2 cubes first (22). Then 4 rods and 2 cubes.",
+  "e194aaa04f": "Partly done: 10, 20, 30 is said. Student counts on 31 to 35.",
+  "b3f58ef2af": "Fewer: check A only. Ask, how many tens? How many ones?",
+  "b24b0db153": "Smaller: exchange 1 ten in 11 first (0 tens and 11 ones). Then 41.",
+  "bb87369a4c": "Smaller: draw 13 first (1 line, 3 dots). Then 43.",
+  "0883f95b47": "Pair it: show 34 and 43 in lines and dots. Ask, which has 4 tens?",
+  "c2be111c21": "Smaller: 2 rods and 6 cubes first (26). Then 5 rods and 6 cubes.",
+  "1496c0baaa": "Smaller: 1 ten and 7 ones first (17). Then 3 tens and 7 ones.",
+  "2969fe9fce": "Smaller: 2 lines and 4 dots first (24). Then 6 lines and 4 dots.",
+  "3b0cc3ee61": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2d4292159b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bac11a59f4": "Pair it: draw 52, then 50. Ask, how many dots now?",
+  "c660e865b7": "Give the first step: 47 = 4 tens and 7 ones is written. Student exchanges 1 ten.",
+  "18b3112b7c": "Choice of 2: 58 or 85 only. Ask, which digit is in the tens place?",
+  "9e0f54fc06": "Smaller: count 5 tens first (50). Then on to 10 tens, 100.",
+  "726e9f116a": "Choice of 2: 20 or 02 only. Ask, which is a 2-digit number?"
+ }
+}

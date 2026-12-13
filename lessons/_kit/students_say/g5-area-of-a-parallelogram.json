@@ -1,0 +1,29 @@
+{
+ "slug": "g5-area-of-a-parallelogram",
+ "scripts": {
+  "9e147402ae": "8 × 7 is / *double* 4 × 7. | 28 + 28 = [56]. / 8 × 7 = [56].",
+  "eb79106c8d": "1 foot is *12 inches*. / 3 feet is 3 groups of 12. | 3 × 12 = [36]. / 3 feet = [36] inches.",
+  "fd9f2b3b32": "Ones under ones. / I *exchange* 10 ones / for 1 ten. | 5 + 8 = 13. / 2,645 + 1,378 / = [4,023].",
+  "649b94cb52": "I share 6 / into 3 *equal parts*. / 1 third of 6 is 2. | 2 thirds of 6 / is [4].",
+  "b27afb8d1d": "*Area* is rows / times squares in a row. | 6 × 4 = [24]. / The area is [24] cm².",
+  "569ac4d263": "9 fours is / 10 fours *take away* 1 four. | 40 − 4 = [36]. / 9 × 4 = [36].",
+  "12e12f08ca": "*Divide* undoes multiply. | 24 ÷ 6 = [4]. / 6 × [4] = 24.",
+  "16e2e08db1": "I move the triangle. / It makes a *rectangle*. / Same base, same height. | The height is / straight up from the base, / at a [right angle].",
+  "412f658cae": "I move the triangle. / The area *stays the same*. | It is a 5 by 3 rectangle. / 5 × 3 = [15] cm².",
+  "744fef9efc": "Area is base / times *perpendicular height*. / Not the slant side. | 6 × 5 = [30] cm², / not 6 × 7.",
+  "b56d6143b1": "Area is base / times *perpendicular height*. | 3 × [4] = 12. / The height is [4] cm.",
+  "5bc255dae2": "Area is base / times *perpendicular height*. | 4 × 3 = [12] cm².",
+  "ebc3da39b7": "Area is base / times *perpendicular height*. / Not the slant side. | 8 × 4 = [32] cm².",
+  "70721979bb": "The height is at / a *right angle* / to the base. | 6 cm is the slant. / 9 × 5 = [45] cm². / Tiny is [not right].",
+  "b3e8e67ec8": "Area is base / times *perpendicular height*. | 6 × 2 = [12] cm².",
+  "ea33e2d3c4": "Area is base / times *perpendicular height*. / Not the slant side. | 12 × 5 = [60] m².",
+  "949759316f": "Area is base / times *perpendicular height*. / Factor pairs of 12. | Base [4], height [3]. / Base [6], height [2].",
+  "92da358462": "Area is base / times *perpendicular height*. | 6 × 5 = [30] cm².",
+  "cdc15afd14": "Area is base / times *perpendicular height*. | 3 × [4] = 12. / The height is [4] cm.",
+  "0257b106bb": "Area is base / times *perpendicular height*. | 7 × 4 = [28] cm².",
+  "fb0c7f54da": "Area is base / times *perpendicular height*. / Not the slant side. | 10 × 6 = [60] cm². / I circle [b].",
+  "bd5dd096f0": "Area is base / times *perpendicular height*. | [8] × 6 = 48. / The base is [8] cm.",
+  "b4280adcea": "I use the *perpendicular height*, / not the slant side. | 5 × 4 = 20: [true]. / The slant side: [false]. / Same base and height: [true].",
+  "2af01dbe87": "Area is base / times *perpendicular height*. | 8 × 5 = [40] cm². / 6 × 6 = [36] cm². / 40 − 36 = [4] cm² greater."
+ }
+}

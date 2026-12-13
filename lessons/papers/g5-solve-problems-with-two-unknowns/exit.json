@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve problems with two unknowns",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Solve_problems_with_two_unknowns-exit-1",
+   "n": 1,
+   "prompt": "a + b = 13. a is 5 more than b. Find a and b.",
+   "kind": "text",
+   "answer_line": "b = ___\na = ___",
+   "read_aloud": "Say: \"a + b = 13. a is 5 more than b. Find a and b.\" Point to the picture.",
+   "ccss": "3.OA.D.8, 6.EE.B.7",
+   "source_lesson": {
+    "title": "Solve problems with two unknowns",
+    "url": "lessons/g5-solve-problems-with-two-unknowns/",
+    "problem": "Exit 1"
+   },
+   "answer": "b = 4; a = 9",
+   "answer_full": "b = 4; a = 9",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 411 152\" width=\"411\" height=\"152\"><text x=\"29.8\" y=\"46.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"end\">a</text><rect x=\"43.8\" y=\"4\" width=\"184.0\" height=\"62\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.8\" data-cell=\"0\"/><rect x=\"227.8\" y=\"4\" width=\"92.0\" height=\"62\" fill=\"#ffcf8a\" stroke=\"#222\" stroke-width=\"2.8\" stroke-dasharray=\"8 5\" data-cell=\"0\"/><text x=\"273.8\" y=\"46.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"29.8\" y=\"128.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#2f6fd1\" text-anchor=\"end\">b</text><rect x=\"43.8\" y=\"86\" width=\"184.0\" height=\"62\" fill=\"#cdeccb\" stroke=\"#222\" stroke-width=\"2.8\" data-cell=\"0\"/><path d=\"M333.84000000000003,4 C347.84000000000003,4 343.84000000000003,76.0 357.84000000000003,76.0 C343.84000000000003,76.0 347.84000000000003,148 333.84000000000003,148\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"365.8\" y=\"87.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">13</text></svg>",
+   "work": "<p class=\"frame\">b = <span class=\"box\"></span></p><p class=\"frame\">a = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use a sum and a difference.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Solve_problems_with_two_unknowns-exit-2",
+   "n": 2,
+   "prompt": "The sum of p and q is 30. q is double p. Find p and q.",
+   "kind": "text",
+   "answer_line": "p = ___\nq = ___",
+   "read_aloud": "Say: \"The sum of p and q is 30. q is double p. Find p and q.\"",
+   "ccss": "3.OA.D.8, 6.EE.B.7",
+   "source_lesson": {
+    "title": "Solve problems with two unknowns",
+    "url": "lessons/g5-solve-problems-with-two-unknowns/",
+    "problem": "Exit 2"
+   },
+   "answer": "p = 10; q = 20",
+   "answer_full": "p = 10; q = 20",
+   "work": "<p class=\"frame\">p = <span class=\"box\"></span></p><p class=\"frame\">q = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use a sum and a multiple.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

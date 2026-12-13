@@ -1,0 +1,29 @@
+{
+ "slug": "g1-quarter-past-and-quarter-to",
+ "scripts": {
+  "cceb14110b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "31516afbf3": "Minute hand on 6 / is *half past*. / The hour hand passed 5. | It is half past [5].",
+  "5d6ce3b41d": "*4 fourths* / make 1 whole. | [4] fourths / make 1 whole.",
+  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = 4. | 7 tens − 3 tens / = [4] tens / = [40].",
+  "e8c2cbdbb1": "Minute hand on 6 / is *half past*. / The hour hand passed 7. | It is half past [7].",
+  "bbc4d14765": "A *fourth* is 1 / of 4 equal parts. | 1 of 4 equal parts / is shaded. / I circle [yes].",
+  "86b6823cb1": "3 is on the *right side*, / a quarter turn from 12. | The number is [3].",
+  "d853303d43": "Minute hand on 3 / is *quarter past*. / On 9 is *quarter to*. | For quarter to, / it points to [9].",
+  "580c1664c5": "Minute hand on 3 / is *quarter past*. / The hour hand just passed 4. | It is quarter past [4].",
+  "629803062d": "Minute hand on 9 / is *quarter to*. / The hour hand is nearly at 5. | It is quarter to [5].",
+  "82a9b5906d": "*Quarter to*: / minute hand on 9. | I circle [A].",
+  "d1cc7e96d5": "Minute hand on 3 / is *quarter past*. / The hour hand just passed 8. | It is quarter past [8].",
+  "79eef8952d": "Minute hand on 3 / is *quarter past*. | Long hand to [3]. / Short hand just past [3].",
+  "e74fc81a82": "At *quarter to*, / the hour hand is / between 2 numbers. | The minute hand / points to [9]. / Hour hand: between [4] and [5].",
+  "fc8a3b79bf": "Minute hand on 3 / is *quarter past*. | It is quarter past [2].",
+  "0754807a31": "Minute hand on 9 / is *quarter to*. / The hour hand is nearly at 11. | It is quarter to [11].",
+  "ac18ee468e": "Minute hand on 9 / is *quarter to*. | Long hand to [9]. / Short hand nearly at [9], / between 8 and 9.",
+  "da9d2e7861": "*Quarter to 4* / comes before 4 o’clock. / Quarter past 4 comes after. | [quarter to 4], [4 o’clock], / [quarter past 4].",
+  "dafb88c867": "Minute hand on 3 / is *quarter past*. | Long hand to [3]. / Short hand just past [12].",
+  "6bf8d69974": "Minute hand on 9 / is *quarter to*. | It is [quarter to 7].",
+  "86b211c61e": "Minute hand on 3 / is *quarter past*. | It is [quarter past 11]. / I circle [a].",
+  "b345d25707": "*Quarter past* has / the minute hand on 3. | I circle [A] and [C].",
+  "cf79cb46c1": "The *long hand* / shows past or to. | It is [quarter to 4] / because the minute hand / points to [9].",
+  "a919b45ec0": "Minute hand on 9 / is *quarter to*. | It is [quarter to 2]."
+ }
+}

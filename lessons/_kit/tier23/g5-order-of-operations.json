@@ -1,0 +1,30 @@
+{
+ "slug": "g5-order-of-operations",
+ "lines": {
+  "0e8bdbda35": "Give the fact: 10 × 7 = 70 is written. Student takes away one 7.",
+  "1b27a91f0a": "Choice of 2: test 3 and 5 only. Ask, does it divide 12 with no remainder?",
+  "07ea157415": "Smaller: 300 − 125 first (exchange across 1 zero). Then 3,000 − 1,275.",
+  "49fbb1cad1": "Smaller: 1 km 80 m first (1,080 m). Then 2 km 80 m.",
+  "aaa42b24dc": "Smaller: 2 rows of 2 first. Say rows, then how many in each row.",
+  "693ea5e1f5": "Give the first step: 5 × 4 = 20 is written. Student adds 4.",
+  "8bd90baa27": "Smaller: 5 − 2 + 1 first, left to right. Then 8 − 3 + 2.",
+  "edf489fa7b": "Pair it: 2 × 3 + 1 = 7 beside 2 × (3 + 1) = 8. Ask, what made it change?",
+  "16803c2cf1": "Smaller: 2 bags of 5, add 1 to each: 2 × (5 + 1) = 12. Then 6 bags.",
+  "fc29a18f5c": "Point: ring 5 × 2 first. Student says 10, then adds 2.",
+  "40af1177ee": "Fewer: do only 8 − 2 × 3 first. Then the bracket one: (8 − 2) × 3.",
+  "77e8860bd2": "Give the first step: 2 + 1 = 3 is written. Student does 3 × 3.",
+  "ef6f30b802": "Give the first step: 12 ÷ 4 = 3 is written. Student does 20 − 3.",
+  "0546b80368": "Choice of 2: is 6 × 2 first or 10 + 6 first? Then work out 10 + 12.",
+  "e5955c30c8": "Smaller: 5 − 1 + 2 first, left to right. Then 10 − 3 + 4.",
+  "ac49e642fe": "Give the first step: 3 × 5 = 15 is written. Student does 4 + 15.",
+  "9ca7c3b588": "Choice of 2: brackets round 35 − 27, or round 27 ÷ 2? Do only the first one.",
+  "3b024b8a96": "Partly done: 3 × 7 = 21 is written. Student writes 35 − 21 and finds 14.",
+  "c7a013a2a8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4fe5c61838": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "41861cb0dc": "Give the first step: 17 − 8 = 9 is written. Student does 45 ÷ 9.",
+  "2254ce41c4": "Give the first step: 4 + 3 = 7 is written. Student does 7 × 5.",
+  "030364c94e": "Give the first step: 2 × 6 = 12 is written. Student does 18 − 12, then says true or false.",
+  "0a298ec25b": "Prerequisite first: say what is in 1 row (1 + 2 = 3). Then count the rows: 4.",
+  "2e121340db": "Smaller: QR 100 − 2 × 5 first. Then the full story with + 25."
+ }
+}

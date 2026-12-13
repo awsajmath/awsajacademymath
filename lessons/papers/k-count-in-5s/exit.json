@@ -34,12 +34,12 @@
    "answer": "20, 30",
    "answer_full": "20, 30",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 70\" width=\"358\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">15</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"249.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">25</text><rect x=\"284\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we fill a track.",
     "ell": "Read the problem aloud.",
     "tier2": "No prompting."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Count_in_5s-exit-2",

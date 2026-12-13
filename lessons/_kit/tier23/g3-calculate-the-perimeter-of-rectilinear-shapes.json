@@ -1,0 +1,30 @@
+{
+ "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
+ "lines": {
+  "6ca1f099cf": "Give the fact: 2 × 7 = 14 is written. Add 1 more 7 for 3 × 7, the same as 7 × 3.",
+  "75d5759816": "Smaller: read 10:20 first (count 5s to 20). Then count on 2 more minutes.",
+  "374a1b8000": "Smaller: 68 + 57 first (exchange 10 ones, then 10 tens). Then 468 + 357.",
+  "714d33dac3": "Pattern first: 100 more than 162, 262, 362. Ask, which digit changes? Then 562.",
+  "35d0cfaddf": "Give the first step: 8 + 5 = 13 is written twice. Student adds 13 + 13.",
+  "659c77807a": "Choice of 2: trace the edge or color the inside. Ask, which one is perimeter?",
+  "32054863b8": "Smaller: whole 5, part 3 first (5 − 3 = 2). Then whole 10, part 7.",
+  "7998b62b72": "Prerequisite first: walk a finger around a rectangle and count its 4 sides. Then count and add the 6 sides here.",
+  "4bcc9b57a4": "Give the first step: all 4 sides are labeled 8, 5, 8, 5. Student adds 8 + 5 twice.",
+  "f8554e485f": "Give the first step: the missing side 3 cm is written. Student adds the 6 sides.",
+  "10728153ed": "Point: student touches each side and counts 6 sides. Then points to the 2 sides Tiny left out.",
+  "38f11490f7": "Give the first step: the missing sides 4 cm and 5 cm are written. Student adds all 6 sides.",
+  "1e2cdddf73": "Smaller: a 5 cm by 2 cm rectangle first (5 + 2 = 7, 7 × 2 = 14). Then 15 by 12.",
+  "d3c64d7318": "Smaller: a 3 m by 2 m rectangle first (10 m). Then 9 m by 6 m.",
+  "43ec2b6064": "Choice of 2: point to the inside, then to the edge. Ask, which one is perimeter?",
+  "b3d93cf967": "Smaller: a 3 cm by 2 cm rectangle first (10 cm). Then 6 cm by 4 cm.",
+  "b60511f39b": "Give the fact: 5 + 5 = 10 is written. Student does 10 + 10.",
+  "3541861bc6": "Give the first step: the missing side 3 cm is written. Student adds the 6 sides.",
+  "8c5690895b": "Partly done: the missing side 4 cm is written. Student adds the 8 sides, ticking each one.",
+  "60c162131c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "79418e9c0a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6dc0df05ec": "Fewer: add 2 sides at a time: 4 + 3 = 7, 5 + 4 = 9, 9 + 7 = 16. Then 7 + 9 + 16.",
+  "c2c969dbae": "Give the first step: the 2 missing sides (6 cm and 6 cm) are written. Student adds all 6 sides.",
+  "f43a54f374": "Smaller: 5 feet by 2 feet first (14 feet). Then 10 feet by 4 feet.",
+  "5d6b0f3810": "Give the fact: 4 × 4 = 16 is written. Double it for 8 sides."
+ }
+}

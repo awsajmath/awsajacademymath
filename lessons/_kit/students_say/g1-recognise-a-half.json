@@ -1,0 +1,30 @@
+{
+ "slug": "g1-recognise-a-half",
+ "scripts": {
+  "7d1e691271": "Take away 4 / to *get to 10*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "38ae7f592c": "*Equal parts* / are the same size. | There are [3] / equal parts.",
+  "a3b197079b": "I compare the *tens* first. / 4 tens is greater / than 3 tens. | [43] is greater than 34.",
+  "d36ae02e04": "This line / counts in *10s*. | The arrow is on [70].",
+  "62100a885e": "*Equal parts* / are the same size. | The 2 parts / are [equal].",
+  "2b4957233f": "*Equal parts* / are the same size. | There are [2] / equal parts.",
+  "d9d611f81d": "*Sharing equally*: / 1 for this plate, / 1 for that plate. | 10 shared onto 2 plates / is [5] each.",
+  "63187e46d0": "A *half* is 1 / of 2 equal parts. | [No]. The parts / must be [equal].",
+  "fa798cc548": "A *half* is 1 / of 2 equal parts. | 1 of 2 equal parts / is shaded. / I circle [Yes].",
+  "9e88f31e50": "The bottom number / is the *equal parts*. / The top is the shaded parts. | It is [1 half]: / [1] over [2].",
+  "31e0afe282": "Halves must be / *equal* parts. | The 2 parts / are not equal. / I circle [No].",
+  "aaa8a7eff0": "A *half* is 1 / of 2 equal parts. | I circle [A] and [B]. / C has 3 parts.",
+  "042150f161": "A *half* is 1 / of 2 equal parts. | I color [1] / of the 2 parts.",
+  "561a1245df": "The other half / is the *same*, / flipped on the line. | I draw [a matching half] / on the other side.",
+  "0ce4fc6d5a": "Halves are always / *equal*. | There is no bigger half. / Tiny is [false].",
+  "ff8e1da872": "A *half* is 1 / of 2 equal parts. | 1 of 2 equal parts / is shaded. / I circle [Yes].",
+  "e8ff5d957c": "A *half* is 1 / of 2 equal parts. | It is [one half].",
+  "518302e977": "The other half / is the *same*, / flipped on the line. | I draw [a matching half] / on the other side.",
+  "dd1edadfc2": "A *half* is 1 / of 2 equal parts. | I shade 1 part. / It is [1 half]: [1] over [2].",
+  "9f21780565": "A *half* is 1 / of 2 equal parts. | I color [1] / of the 2 parts.",
+  "13d2526483": "The bottom number / is the *equal parts*. / The top is the shaded parts. | It is [1 half]: / [1] over [2].",
+  "5814f4077a": "A *half* is 1 / of 2 equal parts. | There are [3] parts, / not 2. / I circle [No].",
+  "4efdd36b25": "1 line through the *middle* / makes 2 equal parts. | I draw [1 line] / through the middle.",
+  "a7fa1751ce": "*One half* means / share into 2 equal groups. | 8 shared onto 2 plates / is 4 each. / One half of 8 is [4].",
+  "e2d63cf6e8": "Halves must be / *equal* parts. | The parts are [not equal]. / I circle [No]."
+ }
+}

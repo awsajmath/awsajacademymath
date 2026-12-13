@@ -1,0 +1,30 @@
+{
+ "slug": "g2-two-way-tables",
+ "scripts": {
+  "13ae265f67": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "d152548289": "A *hexagon* has / 6 straight sides. | A hexagon has [6] sides.",
+  "5057bf574e": "4 and 6 make 10, / so 40 and 60 *make 100*. | 100 − 40 = [60]. / There is [60] dh left.",
+  "17ace240f4": "I take away *tens*. / The 5 ones stay. | 55, 45, [35]. / 65 − 30 = [35].",
+  "58c463c427": "I find the *row*. / I read across. | Apple is [6].",
+  "8ff0e86f17": "I add the *ones*. / The ten stays. | 2 + 7 = [9]. / 12 + 7 = [19].",
+  "9033d2db40": "Whole take away part / is the *other part*. | 10 − 5 = [5].",
+  "56bafc8403": "A *row* goes across. / A *column* goes down. | A column goes [down].",
+  "7504fa5b0a": "Find the *row*. / Find the *column*. / Read where they meet. | Run and Girls / meet at [6].",
+  "406af006e5": "The *total* is / the whole row added. | 5 + 4 = [9]. / The Swim total is [9].",
+  "c29dc18eb2": "The *total* is the whole. / Whole take away part. | 10 − 5 = [5].",
+  "ae647571d6": "Find the *row*. / Find the *column*. / Read where they meet. | Football and Boys / is [12].",
+  "c17b8c6af4": "The *total* is / the whole row added. | 12 + 8 = [20]. / 5 + 9 = [14].",
+  "09b8284c47": "42 is *only* the adults. / Add the whole row. | 42 + 13 = [55]. / Tiny is [false].",
+  "5cb8c3797b": "How many more: / I find the *difference*. | 20 − 14 = [6]. / [6] more chose Football.",
+  "25922c22b6": "Find the *row*. / Find the *column*. / Read where they meet. | Blue and Girls / is [6].",
+  "fa302a8bf1": "*Total* is the whole. / Whole take away part. | Walk: 6 + 4 = [10]. / Bus: 8 − 5 = [3].",
+  "b1bfa1a91b": "*Total* is the whole. / Whole take away part. | 9 − 4 = [5]. / 7 − 4 = [3]. / 5 + 4 = [9].",
+  "8b90e72de8": "How many more: / I find the *difference*. | 40 − 20 = [20]. / [20] more chose Football.",
+  "514031d853": "The *total* is the whole. / Whole take away part. | 12 − 7 = [5].",
+  "2a20d26362": "Find the *row*. / Find the *column*. / Read where they meet. | Banana and Class 2 / is [8].",
+  "61ca45b6f3": "The *total* is / the whole row added. | 7 + 5 = [12].",
+  "d8742af038": "The *total* is the whole. / Whole take away part. | 7 − 3 = [4].",
+  "08aa11af0f": "I add each row. / Then I find / the *difference*. | 8 + 7 = [15]. / 3 + 6 = 9. / 15 − 9 = [6].",
+  "343fd524fe": "A *column* goes down. / I add down the column. | 3 + 6 = [9]. / It is [true]."
+ }
+}

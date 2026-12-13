@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-two-numbers-no-exchange",
+ "lines": {
+  "dd24f2eecf": "Smaller: 6 + 1, then 6 + 2, then 6 + 3. Start at 6 each time.",
+  "bd5e2e2bab": "Fewer: count the two 10s first (10, 20). Then add the 5 and the 1.",
+  "63e6e18f1f": "Smaller: 4 tens and 3 ones first (43). Then put 2 hundreds in front.",
+  "e88492de0d": "Prerequisite first: 4 + 2 = 6. Then 4 tens + 2 tens = 6 tens. Then 340 + 20.",
+  "97cef4c8cc": "Smaller: 45 first, tens and ones. Then 345.",
+  "eebf8f9747": "Smaller: 4 and ? make 5, then 4 and ? make 9.",
+  "7001fc7f69": "Fewer: add the ones only, 3 + 3. Then the tens, 4 + 2.",
+  "29e516c964": "Point: student points to the ones column, then tens, then hundreds, before any adding.",
+  "e8dbb7bc00": "Fewer: do the ones only (2 + 7). Then the tens (1 + 4) when ready.",
+  "cb96fed2c1": "Smaller: 51 + 13 first (ones, then tens). Then 351 + 213.",
+  "68f562142d": "Prerequisite first: say 32 is 3 tens and 2 ones. Then ask, where does the 2 go?",
+  "d122a126de": "Prerequisite first: 0 + 0 = 0. Then 206 + 503, ones first.",
+  "44257148c2": "Partly done: 314 + 121 = 435 is filled in. Student does 121 + 420.",
+  "ef6fe4f7e8": "Give the fact: 2 + 3 = 5 is written. Student finds the hundreds digit: ? + 3 = 9.",
+  "4f9021d14f": "Fewer: do 34 + 53 only.",
+  "60eded00c1": "Fewer: do 405 + 361 only. Give the first step: digits already lined up.",
+  "c7b1dae3f0": "Give the first step: 5 + ? = 9 is solved (4). Student finds ? + 2 = 8.",
+  "6a0bb7381e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "02c0cca73a": "Give the first step: 230 + 169 is written in columns. Student adds each column.",
+  "60bf29ea3b": "Smaller: 62 + 5 first. Then 362 + 205.",
+  "c2f42ad878": "Partly done: 121 + 203 = 324 is filled in. Student does 203 + 42.",
+  "052c28d2d9": "Prerequisite first: 0 + 9 = 9 and 8 + 0 = 8. Then 480 + 309.",
+  "fe2fcec502": "Smaller: 3 + 2 and 2 + 3 first. Ask, same total? Then 432 + 215.",
+  "342a15a109": "Choice of 2: show 524 + 373 and 524 + 376. Ask, which needs an exchange?"
+ }
+}

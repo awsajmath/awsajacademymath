@@ -1,0 +1,30 @@
+{
+ "slug": "g2-non-unit-fractions-of-a-set-of-objects",
+ "scripts": {
+  "d0f9ac47e1": "4 × 5 is / *4 equal groups* of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "1c3f3badb9": "*Half past* 7 / is 30 minutes past 7. | It is [7:30].",
+  "de22191491": "I add the *ones*, / then the *tens*. | 5 + 2 = [7]. / 4 + 3 = [7]. / 45 + 32 = [77].",
+  "5ecc66d7da": "I start with / the *greatest* coin, / then count on. | 50, 75, 85, 90. / There are [90] dirhams.",
+  "ef6cf66616": "*Divide* is sharing equally. | 12 shared into 4 groups / is [3] in each. / 12 ÷ 4 = [3].",
+  "63eed089c8": "1 third means / 3 *equal parts*. | 15 ÷ 3 = [5]. / 1 third of 15 is [5].",
+  "bf63275063": "The *denominator* / is the bottom number. / It says how many equal parts. | In 3 fourths, / the denominator is [4].",
+  "15f6ef522f": "The denominator says / how many *equal parts*. / The numerator says how many I take. | I divide by / [the denominator] first.",
+  "94e593a761": "4 *equal parts*. / I take 3 parts. | 12 ÷ 4 = [3]. / 3 × 3 = [9]. / 3 fourths of 12 = [9].",
+  "5877a9a60e": "3 *equal parts*. / I take 2 parts. | 15 ÷ 3 = [5]. / 2 × 5 = [10]. / 2 thirds of 15 = [10].",
+  "9a34e9bdf2": "5 *equal parts*. / I take 3 parts. | 40 ÷ 5 = [8]. / 3 × 8 = [24]. / 3 fifths of 40 = [24].",
+  "6d5d93b827": "3 *equal parts*. / I take 2 parts. | 9 ÷ 3 = [3]. / 2 × 3 = [6]. / 2 thirds of 9 = [6].",
+  "7a28483311": "5 *equal parts*. / I take 3 parts. | 15 ÷ 5 = [3]. / 3 × 3 = [9]. / 3 fifths of 15 = [9].",
+  "32cc8e86ed": "I *divide* by the denominator, 4. / I *multiply* by the numerator, 3. | 12 ÷ 4 = [3]. / 3 × 3 = [9]. / I circle [Disagree].",
+  "98d5f1fc2c": "8 *equal parts*. / I take 5 parts. | 16 ÷ 8 = [2]. / 5 × 2 = [10]. / 5 eighths of 16 = [10].",
+  "f2dcbe3ba5": "3 *equal parts*. / I take 2 parts. | 12 ÷ 3 = [4]. / 2 × 4 = [8]. / 2 thirds of 12 = [8].",
+  "93ad7a99e7": "4 *equal parts*. / I take 3 parts. | 20 ÷ 4 = [5]. / 3 × 5 = [15]. / 3 fourths of 20 = [15].",
+  "2692a0be22": "I work out *each one*. / More than one can be right. | [2 thirds of 9], / [3 fourths of 8], / and [3 fifths of 10] = 6.",
+  "ba3dcd1197": "4 *equal parts*. / I take 3 parts. | 16 ÷ 4 = [4]. / 3 × 4 = [12]. / 3 fourths of 16 = [12].",
+  "577d061afa": "4 *equal parts*. / I take 3 parts. | 8 ÷ 4 = [2]. / 3 × 2 = [6]. / 3 fourths of 8 = [6].",
+  "73dab90120": "One part is 4. / I take *2 parts*. | 2 × 4 = [8]. / 2 fifths of 20 = [8].",
+  "b7d9f0c9ec": "5 *equal parts*. / I take 3 parts. | 10 ÷ 5 = [2]. / 3 × 2 = [6]. / I circle [b] 6.",
+  "bd1b8e1d13": "8 *equal parts*. / Sara takes 3 parts. | 24 ÷ 8 = [3]. / 3 × 3 = [9]. / Sara eats [9] dates.",
+  "3ead1e6f48": "I work out *each one*. | 2 thirds of 12 = 8: [True]. / 3 fourths of 12 = [9], / not 4: [False].",
+  "6b97270496": "5 *equal parts*. / I take 2 parts. | 25 ÷ 5 = [5]. / 2 × 5 = [10]. / 2 fifths of 25 = [10]."
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Numbers to 20",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Numbers_to_20-exit-1",
+   "n": 1,
+   "prompt": "Count. Use the full ten frame first.",
+   "kind": "text",
+   "answer_line": "10 + ___ = ___",
+   "read_aloud": "Say: \"Count. Use the full ten frame first.\" Point to the picture.",
+   "ccss": "1.NBT.B.2",
+   "source_lesson": {
+    "title": "Numbers to 20",
+    "url": "lessons/g1-numbers-to-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "10 + 1 = 11",
+   "answer_full": "10 + 1 = 11",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 408 342\" width=\"408\" height=\"342\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"44.0\" cy=\"44.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"84\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"124.0\" cy=\"44.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"164\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"204.0\" cy=\"44.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"244\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"284.0\" cy=\"44.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"324\" y=\"4\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"364.0\" cy=\"44.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"44.0\" cy=\"124.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"84\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"124.0\" cy=\"124.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"164\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"204.0\" cy=\"124.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"244\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"284.0\" cy=\"124.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"324\" y=\"84\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"364.0\" cy=\"124.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"4\" y=\"178\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle data-cell=\"0\" cx=\"44.0\" cy=\"218.0\" r=\"29.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"84\" y=\"178\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"164\" y=\"178\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"244\" y=\"178\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"324\" y=\"178\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"4\" y=\"258\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"84\" y=\"258\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"164\" y=\"258\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"244\" y=\"258\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"324\" y=\"258\" width=\"80\" height=\"80\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"big\">10 + <span class=\"box sm\"></span> = <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we show a teen as 1 ten and ones.",
+    "say": "“Read it yourself. Start at 10.”",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting.",
+    "if_stuck": "Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters, count them once, then say “10” and count on."
+   }
+  },
+  {
+   "id": "G1_Numbers_to_20-exit-2",
+   "n": 2,
+   "prompt": "Write the numbers in numerals.",
+   "kind": "text",
+   "answer_line": "fifteen = ___\neighteen = ___",
+   "read_aloud": "Say: \"Write the numbers in numerals.\"",
+   "ccss": "1.NBT.B.2",
+   "source_lesson": {
+    "title": "Numbers to 20",
+    "url": "lessons/g1-numbers-to-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "15; 18",
+   "answer_full": "15; 18",
+   "work": "<p class=\"frame\">fifteen = <span class=\"box\"></span></p><p class=\"frame\">eighteen = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write numerals.",
+    "say": "“Read it yourself. Write the ten first.”",
+    "ell": "Read the words aloud.",
+    "tier2": "Read aloud.",
+    "if_stuck": "Reteach the prerequisite: teen words. Build 15 and say “fifteen”: 1 ten and 5 ones."
+   }
+  }
+ ]
+}

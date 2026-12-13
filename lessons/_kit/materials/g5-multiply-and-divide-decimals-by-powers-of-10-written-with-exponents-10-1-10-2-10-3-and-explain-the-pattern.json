@@ -28,7 +28,7 @@
    "example": "Make 9 rows of 6 counters.",
    "sources": [
     "Warm-up 1",
-    "I Do (slide 7)"
+    "I Do (slide 8)"
    ]
   },
   {
@@ -44,8 +44,8 @@
    "example": "Take 10 hundred flats: 1,000.",
    "sources": [
     "Check 5",
-    "We Do (slide 10)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
     "1 · ★"
    ]
   },
@@ -61,8 +61,8 @@
    "used_in": "lesson",
    "example": "Make 100 with 10 rods of 10: 10 × 10 = 10².",
    "sources": [
-    "We Do (slide 10)",
-    "You Do (slide 14)",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
     "1 · ★"
    ]
   },
@@ -78,7 +78,7 @@
    "used_in": "lesson",
    "example": "Make 10 × 10 × 10 with base 10: 1 cube, 1 rod (10), 1 flat (100), 1 big cube (1,000).",
    "sources": [
-    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★"
    ]
   },
@@ -96,11 +96,11 @@
    "sources": [
     "Check 6",
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "Exit 1",
     "... 6 more"
    ]
@@ -119,12 +119,12 @@
    "sources": [
     "Check 6",
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "You Do (slide 15)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
     "... 9 more"
    ]
   },

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-understand-negative-numbers",
+ "lines": {
+  "b798bf3edc": "Give the fact: 8 × 10 = 80 is written. Student takes away 8.",
+  "8ebda46d24": "Choice of 2: 6 or 7? Show 6.5 halfway on a line first.",
+  "5f57aa6487": "Smaller: 50 − 25 first (one exchange). Then 500 − 125.",
+  "e70e732f70": "Fewer: add the 2 long sides first, 6 + 6 = 12. Then the 2 short sides.",
+  "417a862a61": "Smaller: count back from 2 first: 2, 1, 0. Then from 3.",
+  "b7ea027966": "Prerequisite first: ask, what is 1 mark worth? Then count up from 0.",
+  "dd1d64b5c1": "Smaller: 3 − 3 first. Then 23 − 23.",
+  "fef81612a9": "Act it out: stand on 0 on a floor line, step back 3, say negative 3. Then −10.",
+  "9454ba9711": "Smaller: 1 mark below 0 first (−1). Then count down to the red.",
+  "08b0084962": "Prerequisite first: say 1 less than 0 is −1. Then count back to −5.",
+  "35b787c070": "Choice of 2: which is further below 0, −2 or −5? Then say which is colder.",
+  "faa6e2e097": "Smaller: −3 first on the same thermometer. Then count down to −7.",
+  "4b0fd54ba1": "Prerequisite first: count back in 2s from 6 to 0. Then go on past 0.",
+  "d3f6553d9c": "Prerequisite first: count back from 3 to −1 on a line. Then check Tiny.",
+  "6c42f81de7": "Choice of 2: show only −1 °C and −8 °C. Ask, which is further below 0?",
+  "4ec4a10834": "Smaller: 1 mark below 0 first (−1). Then count down to the red.",
+  "caae8b8236": "Smaller: the point 1 left of 0 first (−1). Then A.",
+  "e393ac536c": "Give the first step: −1 is written after 0. Student writes 1 less.",
+  "5943ad8fb1": "Fewer: check a) and b) only. Ask, is there a − sign?",
+  "681f07636a": "Give the first step: −3 to 0 = 3 is written. Student counts 0 to 4, then adds.",
+  "83f69612fd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "091a500447": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1b1fcc8e2a": "Fewer: order −5 and 3 only. Then place −1.",
+  "53c12fe826": "Give the first step: 4 back to 0 is 4 jumps, written. Student does 2 more.",
+  "7785771d78": "Pair it: mark −1 and −10 on a line. Ask, which is further right?"
+ }
+}

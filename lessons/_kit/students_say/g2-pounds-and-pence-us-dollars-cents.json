@@ -1,0 +1,30 @@
+{
+ "slug": "g2-pounds-and-pence-us-dollars-cents",
+ "scripts": {
+  "6fa400ba62": "× 2 is *double*. / 8 groups of 2. | 2, 4, 6, 8, / 10, 12, 14, 16. / 8 × 2 = [16].",
+  "2f222c5b00": "I add *1 ten*. / 5 tens and 1 ten / is 6 tens. | 50 + 10 = [60].",
+  "16dae79103": "I *make the next ten* first. / 25 is 5 and 20. | 75 + 5 = 80. / 80 + 20 = [100]. / 75 + 25 = [100].",
+  "ff35c1ec7c": "100 is *10 tens*. / I take away 3 tens. | 10 tens − 3 tens / = [7] tens. / 100 − 30 = [70].",
+  "e9880738d0": "The label shows / the *value*. | The coin is / [25] dirhams.",
+  "411dd38df1": "I start with the *greatest* coin / and count on. | 10, 20, 30, [35]. / There are [35] dirhams.",
+  "495577ddca": "The *value* is / how much it is worth. | 50 is greater than 5. / I circle [50 dh].",
+  "618b82a8d1": "1 riyal is / *100 dirhams*. | Riyals have / a [greater] value.",
+  "5b5e4f15fb": "I read the *units*. / 1 riyal is 100 dirhams. | QR 5 is [500] dirhams. / I circle [QR 5].",
+  "9b0f9c4783": "I start with the *greatest* coin / and count on. | 50, 75, 85, 90, / [91]. / There are [91] dirhams.",
+  "34749dc69c": "I count *riyals*, / then *dirhams*. | 5, [6] riyals. / 50, 60, 65, [66] dirhams.",
+  "36fd4dc5e2": "I start with the *greatest* coin / and count on. | 25, 50, 60, 70, / [75]. / There are [75] dirhams.",
+  "a63d7a5a17": "I count *riyals*, / then *dirhams*. | 1, [2] riyals. / 25, 50, 60, 65, [66]. / [2] riyals and [66] dirhams.",
+  "e0f57027b5": "More coins is not / always *more money*. | Mo has [150] dirhams. / Jo has [45] dirhams. / I circle [Mo].",
+  "7e948aba83": "I start with the *greatest* coin. / 50 and 25 make 75. | 75 − 50 = [25]. / I circle [50 dh] / and [25 dh].",
+  "b499b4c8ec": "I start with the *greatest* coin / and count on. | 10, 20, 25, 26, / [27]. / There are [27] dirhams.",
+  "04e6aabe4c": "I read the *units*. / 1 riyal is 100 dirhams. | QR 1 is [100] dirhams. / I circle [QR 1].",
+  "038f4c9680": "I count *riyals*, / then *dirhams*. | 10, [15] riyals. / 25, 35, [36] dirhams.",
+  "a2706604a8": "100 dirhams is / *1 riyal*. | 50, 75, 100, [110]. / [110] dirhams is / [1] riyal and [10] dirhams.",
+  "9d26ba5994": "I count *riyals*, / then *dirhams*. | 5, 6, [7] riyals. / 50, 60, [65] dirhams.",
+  "703b112195": "I start with the *greatest* note / and count on. | 5, 6, [7]. / There are [7] riyals.",
+  "9d32d7f696": "I start with the *greatest* coin. / 50 and 10 make 60. | 60 − 50 = [10]. / I circle [50 dh] / and [10 dh].",
+  "a07c1cee33": "I count *riyals*, / then *dirhams*. | A is 2 riyals / and 25 + 10 = 35. / I circle [A].",
+  "4488c3bad0": "More coins is not / always *more money*. | 6 coins is [6] dirhams. / 3 coins is [75] dirhams. / Tiny is [not right].",
+  "7080e84708": "100 dirhams is / *1 riyal*. | 25, 50, 75, [100]. / It is [true]."
+ }
+}

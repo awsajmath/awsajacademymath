@@ -1,0 +1,28 @@
+{
+ "slug": "k-sort-3-d-shapes",
+ "lines": {
+  "66b759bffd": "Pattern first: show 1 hand, then 2 hands: 5, 10. Then say the next.",
+  "2872e849b6": "Act it out: 5 fingers, then 5 more. Then say 5 + 5.",
+  "065ff43508": "Choice of 2: the cube and a sphere. Ask, which has square faces?",
+  "b60400dea3": "Prerequisite first: say 15 is 1 ten, 51 is 5 tens. Then ask, which is greater?",
+  "57a1a1a1c7": "Act it out: hold a real ball. Then find the shape that looks like it.",
+  "5e72895666": "Prerequisite first: show a real can and name it cylinder. Then find it.",
+  "ddf4c1d406": "Act it out: roll a ball and a box. Ask, which rolls? Then circle.",
+  "057ce6c28e": "Fewer: sort 2 objects, a ball and a box, first. Then name the rule.",
+  "140692983b": "Fewer: sort the ball and the box only. Then the can and the dice.",
+  "c9bc6cf324": "Choice of 2: show 1 cube and the sphere. Ask, which is different?",
+  "36b8c74d79": "Act it out: stack 2 real boxes, then try 2 balls. Then circle.",
+  "9a7ff42d09": "Choice of 2: show only by color and by name. Ask, is each hoop one color?",
+  "f9e61e3149": "Act it out: turn a real can on its side. Ask, is it still a cylinder?",
+  "79457b3986": "Choice of 2: show 1 cylinder and the cuboid. Ask, which is different?",
+  "da7a74f3ba": "Act it out: roll a can and a box. Ask, which rolls? Then circle.",
+  "2ba94c9f78": "Choice of 2: a sphere and the cube. Ask, which is round all over?",
+  "b754f6fd26": "Fewer: sort A and B only. Then C and D.",
+  "27c835a41b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f193bb0261": "Choice of 2: show the hat and one other object. Ask, which has a point?",
+  "3b602d9147": "Fewer: color A and B only. Ask, flat or solid?",
+  "fdcd400936": "Choice of 2: show only by color and flat or curved. Ask, same color in a hoop?",
+  "9f72fc5076": "Choice of 2: a ball and one other object. Ask, which is round all over?",
+  "2b1b545072": "Act it out: roll a ball and a box first. Ask, which rolls? Then circle."
+ }
+}

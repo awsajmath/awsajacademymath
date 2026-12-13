@@ -1,0 +1,29 @@
+{
+ "slug": "k-unitising",
+ "lines": {
+  "7fdc1bfcdc": "Smaller: count 4 apples first, then all 7. Say the last number.",
+  "9fcd82d0e8": "Choice of 2: show only the square and a triangle. Ask, which has 4 sides?",
+  "551f37e5f9": "Pattern first: 8, 9, 10. Then 17, 18, 19, what next?",
+  "947636dcbd": "Smaller: 3 + 1 first, then 3 + 2. Count on from 3.",
+  "c4fa071359": "Smaller: count 2 dots first, then all 4. Say the last number.",
+  "60f498e5f8": "Say it first: count 1 to 8, whisper 1, 3, 5, 7, say 2, 4, 6 loud. Then what next?",
+  "b1a55cc953": "Say it first: echo 10, 20, 30. Then ask, what comes next?",
+  "6c5c1bda9f": "Act it out: put 5 cubes on the counter, then take them off. Say, 1 counter, value 5.",
+  "604afbbd0c": "Smaller: a counter with 2 dots first. Then 5 dots.",
+  "84d41c161e": "Fewer: 2 counters first: 5, 10. Then all 4.",
+  "21d61e9e23": "Choice of 2: show only the 10 dh and 1 dh coins. Count the dots first.",
+  "205d0464a4": "Fewer: 2 counters first: 2, 4. Then 3.",
+  "7cd281fd08": "Fewer: 2 counters first: 10, 20. Then 3.",
+  "7a835ad1ce": "Fewer: 2 counters first: 2, 4. Then ask, is the total 4?",
+  "ce82b6ece0": "Point: touch each dot and count. Say, the value is the dots.",
+  "062179ed37": "Give the first step: the top row is 5 is said. Student counts on to 10.",
+  "5b58bcb873": "Point: touch each counter and count 1, 2, 3.",
+  "6c05985a32": "Fewer: 2 counters first: 2, 4. Then all 4 counters.",
+  "047723f872": "Fewer: 2 counters first: 5, 10. Then 3.",
+  "3f47ec33e5": "Choice of 2: show only the 5 dh and 10 dh coins. Count the dots first.",
+  "0e18428606": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "28925d1fd4": "Fewer: 2 coins first: 10, 20. Then all 4.",
+  "c3b80e863d": "Fewer: count A only: 5, 10. Ask, is it 10?",
+  "f82defadff": "Choice of 2: show only the 1 dh and 5 dh coins. Count the dot first."
+ }
+}

@@ -31,10 +31,10 @@
     "Warm-up 3",
     "Check 6",
     "Check 7",
-    "We Do (slide 13)",
+    "We Do (slide 14)",
     "You Do (slide 17)",
-    "You Do (slide 18)",
-    "... 1 more"
+    "You Do (slide 19)",
+    "... 3 more"
    ]
   },
   {
@@ -50,14 +50,14 @@
    "example": "Build 60 and 75 with rods.",
    "sources": [
     "Check 5",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "3 · ★★",
-    "Exit 1",
-    "... 2 more"
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
+    "You Do (slide 20)",
+    "... 5 more"
    ]
   },
   {
@@ -73,14 +73,14 @@
    "example": "Exchange 1 rod for 10 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "3 · ★★",
-    "Exit 1",
-    "... 2 more"
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 18)",
+    "You Do (slide 20)",
+    "... 5 more"
    ]
   },
   {
@@ -96,14 +96,14 @@
    "example": "Take 50 cubes.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "1 · ★",
-    "2 · ★",
-    "... 2 more"
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 6 more"
    ]
   },
   {
@@ -133,7 +133,8 @@
    "used_in": "lesson",
    "example": "Show 350 on a place value chart: 3 hundreds, 5 tens.",
    "sources": [
-    "You Do (slide 18)"
+    "You Do (slide 19)",
+    "5 · ★★"
    ]
   },
   {
@@ -198,5 +199,5 @@
   }
  ],
  "support_line": "A times table square on the table. Students may write the calculation under each machine.",
- "problems_scanned": 35
+ "problems_scanned": 38
 }

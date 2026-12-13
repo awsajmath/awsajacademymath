@@ -1,0 +1,30 @@
+{
+ "slug": "g4-estimate-volume",
+ "scripts": {
+  "3545298d9a": "6 × 8 is / 5 *groups of 8* / and 1 more 8. | 40 + 8 = [48]. / 6 × 8 = [48].",
+  "d8de7e6109": "*Up* changes only / the second number. | 2 + 3 = [5]. / The new point is [(4, 5)].",
+  "6c66ba9d0b": "463 is between / 460 and 470. / It is before *465*. | 463 rounds / to [460].",
+  "71b00c1551": "I *count up* / from 248 to 605. | 2 + 350 + 5 = [357]. / 605 − 248 = [357].",
+  "8587755efe": "1 *layer*: / 2 rows of 3 cubes. | 2 × 3 = [6]. / There are [6] cubes.",
+  "8d30a450f3": "6 cubes in a layer, / 4 *layers*. | 6 × 4 = [24].",
+  "74aa8d5106": "An *estimate* is / a sensible guess. | A class has / about [25] students.",
+  "d78ecd0f45": "*Volume* is the space / a solid takes up. / I count cubes in 1 layer. | 1 layer × [the layers] / = the volume.",
+  "1dc3c3314e": "Every *layer* is the same. / 1 layer is 4 × 3. | 4 × 3 = [12]. / 12 × 2 = [24]. / The volume is [24] cm³.",
+  "7fd9ced873": "The cubes only / *roughly* fit, / so I say about. | 8 × 7 = [56]. / The volume is about [56] cm³.",
+  "0d5aa910a6": "Cubes fit / *flat faces* / with no gaps. | I circle [C], / the rectangular prism.",
+  "fd46f5bbae": "1 *layer* × / the number of layers. | 14 × 8 = [112]. / The volume is about [112] cm³.",
+  "c7e02c9113": "The cubes leave *gaps* / in the curved part. | The real volume / is [greater] than 15 cm³.",
+  "8ad4d3f2d2": "1 cube is small. / A lunch box holds / *a lot* of cubes. | It is about [2,000] cm³. / I circle [c].",
+  "77182e1b4f": "Cubes cannot fill / a *curved* shape exactly. | Exactly 30 is [false]. / It is about [30] cm³.",
+  "188dbdad30": "Every *layer* is the same. / 1 layer is 5 × 2. | 5 × 2 = [10]. / 10 × 3 = [30]. / The volume is [30] cm³.",
+  "2701a42166": "1 *layer* × / the number of layers. | 6 × 5 = [30]. / The volume is about [30] cm³.",
+  "64b87da7a6": "Cubes cannot fill / *curved* sides exactly. | I circle [C], the can. / I can only [estimate] it.",
+  "408a961d11": "1 *layer* × / the number of layers. | 12 × 9 = [108]. / The volume is about [108] cm³.",
+  "e2989eb714": "1 jug is 4 cups. / 1 bucket is *3 jugs*. | 250 × 4 = [1,000]. / 1,000 × 3 = [3,000]. / The bucket is about [3,000] cm³.",
+  "7625a9e852": "1 *layer* × / the number of layers. | 6 × 4 = [24]. / The volume is about [24] cm³.",
+  "798fae36a2": "The cubes leave *gaps* / in the curved can. | The real volume / is [greater] than 25 cm³.",
+  "1523e0be21": "1 cube is small. / A pencil case holds / *hundreds* of cubes. | It is about [500] cm³. / I circle [b].",
+  "88de4f1929": "I find *both* volumes, / then compare. | A = 9 × 2 = [18]. / B = 8 × 2 = [16]. / [A] has the greater volume.",
+  "69ea75d0a0": "Square cubes / cannot fill a *round* can. | The cubes leave [gaps]. / The volume is [about] 40 cm³, / a little more."
+ }
+}

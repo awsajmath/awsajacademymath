@@ -1,0 +1,30 @@
+{
+ "slug": "g5-miles-and-kilometres",
+ "lines": {
+  "145b21793d": "Give the split: 8 × 5 = 40 is written. Student adds 2 more 8s.",
+  "b3cc62022b": "Smaller: 1 km = 1,000 m first, then 2 km.",
+  "027f72de65": "Prerequisite first: write 0.6 as 0.60. Then compare 46 and 60 hundredths.",
+  "4940b59ea4": "Smaller: 1 foot = 12 inches, then 2 feet = 24 inches. Then 3 feet.",
+  "0b0f1426f7": "Say it first: count in 5s, 4 times: 5, 10, 15, 20.",
+  "0e1fd37330": "Give the first step: double 8 = 16 is written. Student doubles 16.",
+  "4402700f54": "Choice of 2: show the = and ≈ cards. Ask, which one means about?",
+  "1ad61f4aad": "Prerequisite first: double 5 and double 8. Then say, 10 miles is about 16 km.",
+  "e20bec4a07": "Pattern first: 2 long sticks match 4 short sticks. Ask, which stick is longer? Then the bars.",
+  "46ec925f83": "Give the first step: 5 × 3 = 15 is written. Student does 8 × 3.",
+  "56f52e07ca": "Give the first step: 8 × 5 = 40 is written. Student does 5 × 5.",
+  "007662b0ba": "Prerequisite first: double 5 is 10. Then double 8.",
+  "2f0e29fa26": "Smaller: 16 km first (16 = 8 × 2, so about 10 miles). Then × 10.",
+  "dde5b9e5d8": "Give the first step: 10 = 5 × 2 is written. Ask, what do we do to 8?",
+  "1f4162b28b": "Give the first step: 30 miles ≈ 48 km is written. Student compares 48 and 50.",
+  "ee9fc79334": "Say it first: the class says 5 miles is about 8 km, 3 times. Then the student writes 8.",
+  "82241bf220": "Smaller: 64 km first (64 = 8 × 8, so about 40 miles). Then 640 km.",
+  "536ab6590b": "Give the first step: 15 miles ≈ 24 km is written. Student adds 24 + 32.",
+  "8397300dd3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ac940f4e43": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cfc41a4835": "Partly done: the line already shows 15 miles and 24 km. Student adds one more step: 5 miles and 8 km.",
+  "f087212941": "Choice of 2: show only a and b. Ask, which bar is longer, the mile or the km?",
+  "dff6ad2d43": "Give the first step: 45 ÷ 5 = 9 is written. Student does 8 × 9.",
+  "0b907c4d6f": "Prerequisite first: half of 10 is 5 and half of 8 is 4. Then half of 5 and half of 8.",
+  "d314b5c56d": "Give the first step: 50 miles ≈ 80 km is written. Student compares 80 and 75."
+ }
+}

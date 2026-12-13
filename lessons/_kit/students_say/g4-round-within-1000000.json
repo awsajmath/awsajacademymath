@@ -1,0 +1,32 @@
+{
+ "slug": "g4-round-within-1000000",
+ "scripts": {
+  "1a19135f58": "1 kg is *1,000 g*. / 3 kg is 3 × 1,000. | 3 kg = [3,000] g.",
+  "d593918b47": "13 ones: I *exchange* / 10 ones for 1 ten. / 11 tens: I exchange again. | 245 + 368 = [613].",
+  "885fc6b64a": "I compare from the *left*. / Hundred thousands: 4 and 4. / Ten thousands: 0 and 7. | [470,980] is greater / than 407,980.",
+  "dfd3ce0f28": "7 groups of 8 / is *5 groups* and 2 groups. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "311821343b": "23,000 is between / 20,000 and 30,000. / *Halfway* is 25,000. | 23,000 is before halfway. / It rounds to [20,000].",
+  "d39c96e7d0": "I count in *100,000s*. | 300,000, 400,000, / [500,000].",
+  "db2159e41d": "*Halfway* is the middle. / 5,000 each way. | Halfway is [25,000].",
+  "ab9c5a5141": "*Round* means find / the nearest multiple. / Halfway is the middle. | 704,872 is before 750,000. / It rounds to [700,000].",
+  "e1c847ac26": "370,000 is between / 300,000 and 400,000. / *Halfway* is 350,000. | 370,000 is past halfway. / It rounds to [400,000].",
+  "6e3eec5d3f": "Nearest 100,000: / I check the *ten thousands*. / 5 is 5 or more. | 350,931 rounds to [400,000].",
+  "18e0809ff0": "620,000 is between / 600,000 and 700,000. / *Halfway* is 650,000. | 620,000 is before halfway. / It rounds to [600,000].",
+  "62913b7065": "704,872 is between / 700,000 and 800,000. / *Halfway* is 750,000. | 704,872 is before halfway. / It rounds to [700,000].",
+  "a239716bcc": "I check the digit / *to the right* / of the rounding place. | [547,600], [548,000], / [550,000], [500,000].",
+  "2fbc01ed72": "Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 82,519 rounds to [83,000]. / I circle [b].",
+  "aaf1c8b78d": "8 boxes is only 80 tiles. / 80 is *not enough*. / I round up. | Amir needs [9] boxes. / Tiny is [false].",
+  "202c9f63f3": "230,000 is between / 200,000 and 300,000. / *Halfway* is 250,000. | 230,000 is before halfway. / It rounds to [200,000].",
+  "7f9dfd0e2e": "480,000 is between / 400,000 and 500,000. / *Halfway* is 450,000. | 480,000 is past halfway. / It rounds to [500,000].",
+  "38eea2ac5c": "815,000 is between / 800,000 and 900,000. / *Halfway* is 850,000. | 815,000 is before halfway. / It rounds to [800,000].",
+  "9d3c9e1eee": "100,000: check *ten thousands*. / 10,000: check *thousands*. | Nearest 100,000: [400,000]. / Nearest 10,000: [360,000].",
+  "cc832e5887": "Nearest 1,000: / I check the *hundreds*. / 2 is less than 5. | 765,210 rounds to [765,000].",
+  "fdbfdab0e4": "Nearest 10,000: / I check the *thousands*. / A 5 rounds up. | 64,500 rounds to [60,000]. / 185,000 rounds to [190,000].",
+  "72e558bcd2": "Nearest 100,000: / I check the *ten thousands*. / A 5 rounds up. | 612,000 rounds to [600,000]. / 450,000 rounds to [500,000].",
+  "72c51fc869": "I check the digit / *to the right* / of the rounding place. | [432,400], [432,000], / [430,000], [400,000].",
+  "eb42b6c58f": "250,000 up to 349,999 / round to *300,000*. | 275,600 rounds to 300,000. / I circle [c].",
+  "8daeecf8e1": "I check the digit / *to the right*. / 6 rounds up, 4 does not. | 96,000 to 100,000 is [true]. / 849,999 rounds to [800,000]. / So it is [false].",
+  "b4375146b1": "550,000 is *halfway*: / it rounds up. / 650,000 rounds up to 700,000. | The least is [550,000]. / The greatest is [649,999].",
+  "c844907b0e": "8 boxes is not enough. / I *round up* / to the next box. | 8 × 12 = [96]. / 9 × 12 = [108]. / The cafe needs [9] boxes."
+ }
+}

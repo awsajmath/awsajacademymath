@@ -1,0 +1,30 @@
+{
+ "slug": "k-order-objects-and-numbers",
+ "scripts": {
+  "c7cb4406cd": "The *last number* / tells how many. | There are [6] stars.",
+  "c10d066f83": "7 comes *after* 4. / So 7 is greater. | [7] is greater / than 4.",
+  "bf76d1fc83": "Counting on, / each number is *1 more*. | After 9 / comes [10].",
+  "0a71230d13": "A full row is *5*. / I count on. | 6, 7, 8. / There are [8] counters.",
+  "b388f079e9": "6 comes *after* 4. / So 6 is greater. | [6] is greater / than 4.",
+  "77d89f48a2": "*Fewer* cubes / make a shorter tower. | The tower of [3] / is shorter. / It is [the 2nd tower].",
+  "55e6e1e2e4": "I touch each apple *once*. | There are [7] apples.",
+  "2f126ff8be": "The shortest train / is the *smallest*. / The longest is the greatest. | Smallest means / [the least].",
+  "d0f6647b41": "I count each group. / The *most* is the greatest. | B has [5]. / The greatest is [B].",
+  "856af6f263": "The longest train / is the *greatest*. / The shortest is the smallest. | [9], [5], [3].",
+  "614f6a0f08": "A has 3. B has 6. / I count C. / The *most* is the greatest. | C has [4]. / The greatest is [B].",
+  "2a28b50b10": "I count each group. / The *fewest* is the smallest. | B has [1]. / The smallest is [B].",
+  "8ec8edb858": "*Smallest first*. / Greatest last. | In order: / [3], [6], [9].",
+  "ba74bf2916": "9 is the *greatest*. / It goes last, / not first. | [1], [4], [9]. / It is [false].",
+  "06aa35b9a5": "I count each group. / The *most* is the greatest. | C has [6]. / The greatest is [C].",
+  "0318f0877b": "I count each group. / The *most* is the greatest. | C has [5]. / The greatest is [C].",
+  "6363ae0de3": "I count each group. / The *most* is the greatest. | A has [6]. / The greatest is [A].",
+  "6d677650ee": "*Smallest first*. / Greatest last. | In order: / [2], [5], [8].",
+  "0e457c4e02": "The shortest train / is the *smallest*. | In order: / [2], [4], [7].",
+  "842a6cb0bb": "8 comes *last* / when we count. | [8] is the greatest.",
+  "01fedff35a": "*Smallest first*. / Greatest last. | In order: / [1], [4], [9].",
+  "74480b9cf1": "*Greatest first*. / 0 is the smallest. | In order: / [6], [5], [0].",
+  "66043417e1": "The number is *between* / 2 and 8. | [5] and [7] fit. / 1 and 9 do not.",
+  "a90edf6be0": "The train is *between* / 3 and 6 cubes. | It has [4] or [5] cubes.",
+  "32e03782b3": "The *smallest* / comes first / when we count. | [4] is the smallest."
+ }
+}

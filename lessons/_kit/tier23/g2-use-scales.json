@@ -1,0 +1,31 @@
+{
+ "slug": "g2-use-scales",
+ "lines": {
+  "bec3e05282": "Smaller: 2 × 10 first (2 tens is 20), then 5 tens.",
+  "b172c45581": "Smaller: read 8 o'clock first. Then move the long hand to 4 and count in 5s to 20.",
+  "cae397bff8": "Give the first step: 8 + 6 = 14 is written as 1 ten and 4 ones. Student adds the tens.",
+  "865647c2f4": "Smaller: 1 fourth of 8 first (2 on each plate). Then 12.",
+  "161dc11449": "Smaller: 1 fourth of 8 first (2 on each plate). Then 12.",
+  "c51b5b58a9": "Prerequisite first: count 10 rods in 10s to 100. Ask, how many tens?",
+  "11a52b7069": "Pattern first: count in 2s to 8, then in 20s: 20, 40, 60, 80.",
+  "5e2ae4017a": "Pattern first: count in 10s to 100 together, then read the scale.",
+  "b0f62336bf": "Smaller: a scale from 0 to 10 with 10 gaps first (1 each). Then 0 to 100.",
+  "a56b52c585": "Point: student sweeps a finger through each gap and counts the gaps: 10. Then 100 ÷ 10.",
+  "e10c8cf046": "Give the first step: each interval is 20 is written. Student counts 20, 40, 60.",
+  "bcd189df3f": "Smaller: 0 to 100 in 5 gaps first (20 each). Then 0 to 200.",
+  "f39444aa7f": "Smaller: 0 to 100 in 2 gaps first (50 each). Then 4 gaps.",
+  "401737109f": "Fewer: read the first arrow only. Count in 10s to it.",
+  "422b97cf08": "Give the first step: the marks 110 and 120 are written. Student counts on to the arrow.",
+  "3561bcc061": "Prerequisite first: count in 10s along the scale. Ask, do you reach 200 at the end?",
+  "1dd785a840": "Act it out: fold a 100 strip in half. Ask, how much is each half?",
+  "46dadd0667": "Give the first step: each interval is 25 is written. Student counts 25, 50, 75.",
+  "f1f2f75431": "Give the first step: each interval is 50 is written. Student counts 50, 100, 150.",
+  "e47799dc61": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5f5d37c2be": "Point: student puts a finger on each mark and counts in 10s to the arrow.",
+  "3711ff4472": "Partly done: 20 is written on the first mark. Student counts on in 20s.",
+  "5fbf50c61f": "Give the first step: each interval is 20 is written. Student counts in 20s to the arrow.",
+  "423c9cbada": "Choice of 2: show only in 10s and in 20s. Count the gaps first: 5.",
+  "07fafee48e": "Fewer: read scale A only (10s). Then cover A and read B.",
+  "0e2d323f15": "Give the first step: each interval is 40 is written. Student counts 40, 80, 120."
+ }
+}

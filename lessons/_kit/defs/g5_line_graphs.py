@@ -11,8 +11,11 @@ from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices
 H6 = ["0", "1", "2", "3", "4", "5"]
 BIKE = lambda hl=None: lgraph(H6, [([0, 4, 8, 8, 12, 16], RED)], 20, 4, "Time (hours)", "Distance (km)", title="A bike ride", hl=hl, ph=170, fs=30, cw=80)
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
-TEMP = lgraph(MON, [([18, 19, 22, 27, 32, 34], RED), ([5, 6, 8, 11, 14, 17], BLU)], 40, 10, "Month", "Temperature (°C)", minor=5, key=["Doha", "London"], ph=170, fs=30, cw=80)
-PLANT = lambda hl=None: lgraph(H6, [([2, 4, 7, 9, 12, 14], "#3f9b3a")], 16, 4, "Time (weeks)", "Height (cm)", title="A bean plant", minor=1, hl=hl, ph=200, fs=30, cw=80)
+# picture fixes (G5): every value read in a problem sits on a labeled line (TEMP: data on the 5s, labels every 5;
+# PLANT: a label on every line). The old answers (27°C, 11°C, 22 − 8, 9 cm) sat between labeled lines.
+from defs._yb56 import big_pic  # noqa: E402  picture fixes (G5): the graphs print large on paper
+TEMP = big_pic(lgraph(MON, [([20, 20, 25, 30, 35, 35], RED), ([5, 5, 10, 15, 20, 20], BLU)], 40, 5, "Month", "Temperature (°C)", minor=5, key=["Doha", "London"], ph=270, fs=28, cw=80), 5.5)
+PLANT = lambda hl=None: big_pic(lgraph(H6, [([2, 4, 7, 9, 12, 14], "#3f9b3a")], 16, 1, "Time (weeks)", "Height (cm)", title="A bean plant", minor=1, hl=hl, ph=380, fs=22, cw=80), 6)
 TANK = lgraph(H6, [([50, 40, 30, 30, 20, 10], BLU)], 50, 10, "Time (minutes)", "Water (liters)", title="A water tank", minor=5, ph=170, fs=30, cw=80)
 RUN_T = ttable(["Day", "Distance (km)"], [["1", 8], ["2", 6], ["3", 7], ["4", 9], ["5", 5]], cw=[90, 220], rh=56, fs=36)
 RUN_G = lgraph(["1", "2", "3", "4", "5"], [([8, 6, 7, 9, 5], RED)], 10, 2, minor=1, blank=True, title_boxes=True, cw=90, ph=260)
@@ -62,11 +65,11 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Find how far the bike has gone after 1 hour.", svg=BIKE(), work=fr("{B} km"), a="4"),
         dict(stars=1, prompt="Find the height of the plant after 5 weeks.", svg=PLANT(), work=fr("{B} cm"), a="14"),
-        dict(stars=1, prompt="Find the temperature in Doha in April.", svg=TEMP, work=fr("{B}°C"), a="27"),
+        dict(stars=1, prompt="Find the temperature in Doha in April.", svg=TEMP, work=fr("{B}°C"), a="30"),
         dict(stars=2, prompt="Find how much the plant grew from week 1 to week 4.", svg=PLANT(), work=fr("{B} − {B} = {B} cm"), a="9 − 4 = 5"),
         dict(stars=2, prompt="Circle when the tank stops losing water.", svg=TANK, work=mc(["from 0 to 1 minute", "from 2 to 3 minutes", "from 4 to 5 minutes"]),
              a="b) from 2 to 3 minutes"),
-        dict(stars=2, prompt="Circle the month when London is 11°C.", svg=TEMP, work=mc(["February", "April", "June"]), a="b) April"),
+        dict(stars=2, prompt="Circle the month when London is 15°C.", svg=TEMP, work=mc(["February", "April", "June"]), a="b) April"),
         dict(stars=3, prompt="Draw a line graph of the data on the grid. Draw the axes. Write the axis titles.", svg=HOT_T, work=True, multistep=True,
              a="Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C)."),
         dict(stars=3, prompt="Mo says: “After 4 hours the bike has gone 3 km.” Explain why Mo is wrong.", svg=BIKE(),
@@ -74,7 +77,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find how far the bike has gone after 5 hours.", svg=BIKE(), work=fr("{B} km"), a="16"),
-        dict(wide=True, prompt="Find how much colder London is than Doha in March.", svg=TEMP, work=fr("{B} − {B} = {B}°C"), a="22 − 8 = 14"),
+        dict(wide=True, prompt="Find how much colder London is than Doha in March.", svg=TEMP, work=fr("{B} − {B} = {B}°C"), a="25 − 10 = 15"),
     ],
 )
 L["student_intro"] = "In this lesson we will read line graphs. We will draw a line graph from a table and write the axis titles."
@@ -104,7 +107,7 @@ L["guide"] = guide(
     stuck="Give a ruler or a strip of paper; use the coordinate grid tool to plot the table points first.",
     indep="Check every student's first ★ problem within 2 minutes. Rulers out. Read each question aloud.",
     skip="Protect: reading single points and the flat line. Leave the second graph to draw and the explaining ★★★ until reading is secure.",
-    exits=["16 km: reads a point at the end.", "22 − 8 = 14: reads 2 lines and finds the difference."],
+    exits=["16 km: reads a point at the end.", "25 − 10 = 15: reads 2 lines and finds the difference."],
     show="“A student wrote 18 for Doha in March. What did they do?” (Read January, or each square as 1.)",
     stems="“After ___ hours, the distance is ___ km.” “One square is worth ___.” “The line is flat, so ___ does not change.”",
     support="Rulers, the coordinate grid tool, squared paper, a key card in 2 colors.",
@@ -150,14 +153,14 @@ attach(L, {
           "Writing 1. Response: “What is one square worth?”", tell="“Find the interval first.”", tools=[CG([[1, 4, ""]])]),
         N("In this problem we read a point.", "At 5 weeks: 14 cm.", ["Find 5 weeks.", "Read 14."], "Frame: “The plant is 14 cm.”", "Ruler.",
           "Writing 12. Response: “Check with the ruler.”", tell="“Use a ruler.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[5, 14, ""]]}]),
-        N("In this problem we read a 2-line graph.", "Red is Doha; April: 27°C.", ["Check the key.", "Find April.", "Read 27."], "Frame: “Doha is 27°C in April.”", "Cover London's line.",
-          "Reading 11. Response: “Which line is Doha?”", tell="“Check the key.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 27, ""]]}]),
+        N("In this problem we read a 2-line graph.", "Red is Doha; April: 30°C.", ["Check the key.", "Find April.", "Read 30."], "Frame: “Doha is 30°C in April.”", "Cover London's line.",
+          "Reading 15. Response: “Which line is Doha?”", tell="“Check the key.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 30, ""]]}]),
         N("In this problem we find growth.", "Week 4: 9 cm, week 1: 4 cm; 9 − 4 = 5 cm.", ["Read week 1: 4.", "Read week 4: 9.", "9 − 4 = 5."], "Frame: “It grew 5 cm.”",
           "Write both values on the graph.", "Writing 9. Response: “How much did it grow?”", tell="“Read 2 points, then subtract.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[1, 4, ""], [4, 9, ""]]}]),
         N("In this problem we find a flat part.", "The line is flat from 2 to 3 minutes: no water is lost.", ["Find the flat part.", "2 to 3.", "Circle b."], "Frame: “The line is flat from 2 to 3 minutes.”",
           "Trace the line with a finger.", "Circling a. Response: “Does the line go down there?”", tell="“Flat means no change.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}]),
-        N("In this problem we read backwards.", "Find 11 on the y axis, across to the blue line, down: April.", ["Find 11.", "Across to blue.", "Down: April."], "Frame: “London is 11°C in April.”",
-          "Ruler across from 11.", "Circling June. Response: “Which line is London?”", tell="“Start on the y axis.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 11, ""]]}]),
+        N("In this problem we read backwards.", "Find 15 on the y axis, across to the blue line, down: April.", ["Find 15.", "Across to blue.", "Down: April."], "Frame: “London is 15°C in April.”",
+          "Ruler across from 15.", "Circling June. Response: “Which line is London?”", tell="“Start on the y axis.”", tools=[{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 15, ""]]}]),
         N("In this problem we draw a line graph.", "Each time and temperature is a point; titles tell the reader what the axes show.", ["Write the axis titles.", "Plot each point.", "Join in order."],
           "Frame: “At 8:00 it is 20°C: I plot it.”", "Plot with the tool first.", "Missing the axis titles. Response: “What does each axis show?”",
           tell="“Write both axis titles.”", reveals="Graphs table data (CCSS 5.G.A.2). Skip if overloaded.",
@@ -169,7 +172,7 @@ attach(L, {
     "exit": [
         N("In this problem we read a point.", "At 5 hours: 16 km.", ["Across, up."], "Read the question aloud.", "Read aloud; no prompting.", "Writing 5. Note it.",
           reveals="Reads with the interval."),
-        N("In this problem we compare 2 lines.", "March: Doha 22, London 8; 14.", ["Key, read, subtract."], "Read the question aloud.", "Read aloud.", "Wrong line. Note it.",
+        N("In this problem we compare 2 lines.", "March: Doha 25, London 10; 15.", ["Key, read, subtract."], "Read the question aloud.", "Read aloud.", "Wrong line. Note it.",
           reveals="Reads a 2-line graph."),
     ],
 })
@@ -222,7 +225,7 @@ _add_support(L, {
            "“Flat line: the distance does not change. The bike stops.”", [BIKE_G([[2, 8, ""], [3, 8, ""]])]),
     ],
     "wedo": [
-        RD(3, "3 weeks", 9, "cm", 1, PLANT_G([[3, 9, ""]]), "“The labels go up in 4s, but each line is 1 cm. Up from 3 weeks: 9 cm.”"),
+        RD(3, "3 weeks", 9, "cm", 1, PLANT_G([[3, 9, ""]]), "“Every line is 1 cm. Up from 3 weeks: 9 cm.”"),
         RD(1, "1 minute", 40, "liters", 5, TANK_G([[1, 40, ""]]), "“Each line is 5 liters. After 1 minute: 40.”"),
         RD(3, "3 minutes", 30, "liters", 5, TANK_G([[3, 30, ""]]), "“At 3 minutes the line is at 30. Tiny is right.”"),
         _S(["Copy the table onto 5 cards: (1, 8), (2, 6), (3, 7), (4, 9), (5, 5).", "Put a counter on each point of a grid board.", "Join the counters in order with string."],
@@ -232,13 +235,13 @@ _add_support(L, {
     "youdo": [
         RD(1, "1 hour", 4, "km", 4, BIKE_G([[1, 4, ""]])),
         RD(5, "5 weeks", 14, "cm", 1, PLANT_G([[5, 14, ""]])),
-        RD(4, "April", 27, "°C", 5, TEMP_G([[4, 27, ""]]), "“Check the key: red is Doha. Up from April: 27°C.”"),
+        RD(4, "April", 30, "°C", 5, TEMP_G([[4, 30, ""]]), "“Check the key: red is Doha. Up from April: 30°C.”"),
         _S(["Ruler up from week 1: 4 cm. Ruler up from week 4: 9 cm.", "Make towers of 4 and 9 cubes. Compare: 5 more."], ["Number line 4 to 9: one jump of 5."],
            "“Read 2 points, then find the difference.”", [PLANT_G([[1, 4, ""], [4, 9, ""]]), {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 9, "+ 5"]]}]),
         _S(["Lay a pencil on each part of the line.", "Find where the pencil lies flat: 2 to 3 minutes."], ["Color the flat part of the line."], "“Flat line: the water stays the same.”",
            [TANK_G([[2, 30, ""], [3, 30, ""]])]),
         _S(["Put the ruler flat across from 11 on the side axis.", "Slide along to the blue line, then down to the month."], ["Draw a dashed line across from 11 to the blue line and down: April."],
-           "“Start on the y axis. Blue is London.”", [TEMP_G([[4, 11, ""]])]),
+           "“Start on the y axis. Blue is London.”", [TEMP_G([[4, 15, ""]])]),
         _S(["Make 5 cards: (1, 20), (2, 24), (3, 30), (4, 32), (5, 28).", "Put a counter on each point on a grid board.", "Join them in order with string."],
            ["Draw the axes: Time across, Temperature (°C) up in 5s.", "Plot each point, join with a ruler."], "“Each time and temperature is one point.”",
            [{"k": "coordgrid", "xmax": 5, "ymax": 35, "points": [[1, 20, ""], [2, 24, ""], [3, 30, ""], [4, 32, ""], [5, 28, ""]], "plot": True},
@@ -248,8 +251,8 @@ _add_support(L, {
     ],
     "exit": [
         RD(5, "5 hours", 16, "km", 4, BIKE_G([[5, 16, ""]])),
-        _S(["Ruler up from March to the red line: 22. To the blue line: 8.", "Towers of 22 and 8 cubes: compare."], ["Number line 8 to 22: jumps of 2, then 12."],
-           "“Read both lines at March, then subtract.”", [TEMP_G([[3, 22, ""], [3, 8, ""]]), {"k": "numberline", "from": 5, "to": 25, "jumps": [[8, 10, "+ 2"], [10, 22, "+ 12"]]}]),
+        _S(["Ruler up from March to the red line: 25. To the blue line: 10.", "Towers of 25 and 10 cubes: compare."], ["Number line 10 to 25: a jump of 10, then 5."],
+           "“Read both lines at March, then subtract.”", [TEMP_G([[3, 25, ""], [3, 10, ""]]), {"k": "numberline", "from": 5, "to": 30, "jumps": [[10, 20, "+ 10"], [20, 25, "+ 5"]]}]),
     ],
 })
 
@@ -306,7 +309,7 @@ _sb(L, {
     "youdo": [
         [{"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[1, 4, ""]]}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "marks": [4]}],
         [{"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[5, 14, ""]]}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [14]}],
-        [{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 27, ""]]}, {"k": "numberline", "from": 0, "to": 32, "step": 5, "marks": [27]}],
+        [{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 30, ""]]}, {"k": "numberline", "from": 0, "to": 32, "step": 5, "marks": [30]}],
         [{"k": "linegraph", "xs": [1, 4], "ys": [4, 9]}, {"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[1, 4, ""], [4, 9, ""]]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 9, "+ 5"]]}],
         [{"k": "linegraph", "xs": [2, 3], "ys": [30, 30]}, {"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[2, 3], [30, 30]]}],
         [{"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 11, ""]]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "marks": [11]}],
@@ -315,7 +318,7 @@ _sb(L, {
     ],
     "exit": [
         [{"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[5, 16, ""]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [16]}],
-        [{"k": "linegraph", "xs": [3, 3], "ys": [8, 22]}, {"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[3, 22, ""], [3, 8, ""]]}, {"k": "numberline", "from": 5, "to": 25, "jumps": [[8, 10, "+ 2"], [10, 22, "+ 12"]]}],
+        [{"k": "linegraph", "xs": [3, 3], "ys": [10, 25]}, {"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[3, 25, ""], [3, 10, ""]]}, {"k": "numberline", "from": 5, "to": 30, "jumps": [[10, 20, "+ 10"], [20, 25, "+ 5"]]}],
     ],
 })
 _sst(L, {
@@ -343,7 +346,7 @@ _sst(L, {
     "youdo": [
         ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[1, 4, ""]]}, {"k": "numberline", "from": 0, "to": 16, "step": 4, "marks": [4]}),
         ({"k": "coordgrid", "xmax": 6, "ymax": 16, "points": [[5, 14, ""]]}, {"k": "numberline", "from": 0, "to": 15, "step": 1, "marks": [14]}),
-        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 27, ""]]}, {"k": "numberline", "from": 0, "to": 32, "step": 5, "marks": [27]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 30, ""]]}, {"k": "numberline", "from": 0, "to": 32, "step": 5, "marks": [30]}),
         ({"k": "convert", "pair": "m-cm", "rows": [1, 2, 3, 4]}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[4, 9, "+ 5"]]}),
         ({"k": "coordgrid", "xmax": 6, "ymax": 50, "points": [[2, 30, ""], [3, 30, ""]]}, {"k": "datatable", "cols": ["1", "2"], "rows": ["x", "y"], "data": [[2, 3], [30, 30]]}),
         ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[4, 11, ""]]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all", "marks": [11]}),
@@ -352,6 +355,6 @@ _sst(L, {
     ],
     "exit": [
         ({"k": "coordgrid", "xmax": 6, "ymax": 20, "points": [[5, 16, ""]]}, {"k": "numberline", "from": 0, "to": 20, "step": 4, "marks": [16]}),
-        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[3, 22, ""], [3, 8, ""]]}, {"k": "numberline", "from": 5, "to": 25, "jumps": [[8, 10, "+ 2"], [10, 22, "+ 12"]]}),
+        ({"k": "coordgrid", "xmax": 6, "ymax": 40, "points": [[3, 25, ""], [3, 10, ""]]}, {"k": "numberline", "from": 5, "to": 30, "jumps": [[10, 20, "+ 10"], [20, 25, "+ 5"]]}),
     ],
 })

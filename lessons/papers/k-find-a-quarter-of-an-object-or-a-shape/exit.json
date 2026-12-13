@@ -34,12 +34,12 @@
    "answer": "4 equal parts, 1 colored",
    "answer_full": "4 equal parts, 1 colored",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 188.0 108\" width=\"188.0\" height=\"108\"><rect x=\"4\" y=\"4\" width=\"180\" height=\"100\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.8\" data-cell=\"0\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we split a rectangle and color a quarter.",
     "ell": "Read it aloud.",
     "tier2": "Read aloud; allow a paper rectangle to fold."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Find_a_quarter_of_an_object_or_a_shape-exit-2",

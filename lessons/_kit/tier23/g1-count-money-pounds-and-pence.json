@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-money-pounds-and-pence",
+ "lines": {
+  "301d62ea51": "Prerequisite first: doubles 4 + 4 = 8 and 8 + 8 = 16. Then 16 − 8.",
+  "3dde5079e2": "Smaller: 10 dh and 5 dh first (15 dh). Then 10, 20, 25.",
+  "c298e0d682": "Pattern first: say 5, 10, 15 and point to the ones: 5, 0, 5. Then 45, 50, 55.",
+  "191ef75b0f": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 3 + 7.",
+  "a2c100aca3": "Give the first step: 25, 35 is said together. Student counts on 5 and 1.",
+  "7aa0b225e4": "Say it first: say 10, 15 with the teacher. Then student counts on 1.",
+  "97ba11abcd": "Prerequisite first: say notes are riyals. Point to the note.",
+  "9144552567": "Fewer: count the riyals only (QR 6). Then count the dirhams.",
+  "dc9402b6c1": "Partly done: the notes and coins are sorted into 2 rows. Student counts each row.",
+  "c872b98b08": "Fewer: count the riyals only (QR 6). Then the dirhams: 50, 75, 80.",
+  "5559606aab": "Fewer: count the riyals only (QR 11). Then the dirhams.",
+  "ef912637c3": "Partly done: the QR words are underlined. Student counts the riyals, then the dirhams.",
+  "84254da5b5": "Prerequisite first: 10 + 5 = 15. Then ask, which note is missing?",
+  "4e79768b86": "Act it out: hold a note in one hand, a coin in the other. Ask, are they the same?",
+  "00c4cca239": "Fewer: count the riyals only (QR 6). Then the dirhams.",
+  "7f206d1429": "Fewer: count the riyals only (QR 20). Then the dirhams.",
+  "dd8645bc2f": "Choice of 2: show only QR 5 and 50 dh, and 55 dh. Count the riyals first.",
+  "bd660b61f1": "Partly done: the notes and coins are sorted into 2 rows. Student counts each row.",
+  "a9a4bbea49": "Fewer: count the riyals only (QR 2). Then 25 + 25 = 50 and count on.",
+  "cf831a1375": "Give the fact: Huda has QR 5, Ali has QR 3. Student compares 5 and 3.",
+  "ab13f738dd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "beeb375cbf": "Prerequisite first: 10 + 1 = 11. Then ask, which note is missing?",
+  "f06a0bc385": "Fewer: add the riyals only: QR 5 + QR 1. Then the dirhams.",
+  "65e0e53a8f": "Smaller: QR 10 + ? = QR 15 first. Then QR 10 + ? + QR 1 = QR 16."
+ }
+}

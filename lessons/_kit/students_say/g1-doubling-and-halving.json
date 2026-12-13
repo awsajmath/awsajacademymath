@@ -1,0 +1,29 @@
+{
+ "slug": "g1-doubling-and-halving",
+ "scripts": {
+  "54fb15c097": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
+  "56d7cbea74": "Count *tens*, then ones. | 4 tens and 3 ones / is [43].",
+  "7a0a6ab45a": "A rod is *1 ten*. / Count the ten first. | 1 ten and 7 ones / is [17].",
+  "4c5eeb124c": "Minute hand on 12 / means *o'clock*. | It is [4] o'clock.",
+  "780312b888": "*Add* makes it more. | 5 + 5 = [10].",
+  "6d0cd04560": "4 × 2 is / 4 *groups of* 2. | 2, 4, 6, 8. / 4 × 2 = [8].",
+  "ec9ac2cfba": "*Equal parts* have / the same number. | 4 and 2 / are not equal. / I circle [No].",
+  "c3d446e5ea": "*Double* is the same again. / *Half* is 2 equal parts. | Double 5 is [10]. / Half of 10 is [5].",
+  "e0e0c61702": "*Double* is / the same amount again. | 3 + 3 = [6]. / 3 × 2 = [6]. / Double 3 is [6].",
+  "c1dc8216d7": "*Half* means / 2 equal parts. | 10 ÷ 2 = [5]. / Half of 10 is [5].",
+  "b35978bca6": "*Double* adds / the same amount again. | 4 and 4 more. / I circle [B].",
+  "43d1c3bd6f": "*Double* 5 is / 5 and 5 more. | 5 + 5 = [10]. / 5 × 2 = [10].",
+  "3a87b4f40e": "*Half* means / 2 equal parts. | 4 and 4 are equal. / I circle [A].",
+  "338f9806a9": "Double *tens* / like ones. | 2 + 2 = 4. / So 20 + 20 = [40].",
+  "59dce66c5a": "*Double* is / the same amount again. | 4 + 4 = [8]. / Double 4 is [8].",
+  "81c912ea5b": "*Half* is 2 equal parts, / not take away 2. | 12 ÷ 2 = [6]. / Max is wrong. / I circle [No].",
+  "e227fabf54": "*Double* undoes half. / Double 6 is 12. | Kim's number is [12]. / I circle [No].",
+  "75e66aaed8": "*Double* is / the same amount again. | 9 + 9 = [18]. / Double 9 is [18].",
+  "129256c62e": "*Double* is / the same amount again. | 6 + 6 = [12]. / Double 6 is [12].",
+  "62a1d578f4": "*Half* means / 2 equal parts. | 4 and 4. / 8 ÷ 2 = [4].",
+  "023de1cc31": "÷ 2 means / *2 equal parts*. | 16 ÷ 2 = [8]. / Half of 16 is [8].",
+  "65b85e1855": "Double *tens* / like ones. | 3 + 3 = [6]. / So 30 + 30 = [60].",
+  "82f1cbaa62": "*Half* undoes double. / *Double* undoes half. | Double [7] is 14. / Half of [10] is 5.",
+  "49d3974111": "*Half* means / 2 equal parts. | 7 and 7. / Half of 14 is [7]."
+ }
+}

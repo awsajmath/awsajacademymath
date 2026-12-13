@@ -1,0 +1,25 @@
+{
+ "slug": "k-make-arrays",
+ "lines": {
+  "4df0867c88": "Smaller: count the row of 5 first. Then count on 6, 7.",
+  "f46c626aa1": "Choice of 2: show only the square and a triangle. Ask, which has 4 equal sides?",
+  "a5055e1731": "Smaller: 9 or 5 first. Then 19 or 15. Ask, which ones decide?",
+  "c4797b2b9c": "Pattern first: say 10, 20, 30 together. Then 50, 60, and the next ten.",
+  "e0e5d4917e": "Say it first: count 1 to 8, whisper 1, 3, 5, 7. Then say only 2, 4, 6, 8.",
+  "8a209d8494": "Smaller: 5, 10 first, one hand each. Then 5, 10, 15, 20.",
+  "1a58588090": "Smaller: count 3 counters first, then all 6.",
+  "7f2b23f263": "Act it out: 6 students stand in 2 rows of 3. Sweep across: row. Sweep down: column.",
+  "9c00182a77": "Smaller: 2 rows of 5 first. Count in 5s: 5, 10. Then 3 rows.",
+  "53ab6f0c8d": "Smaller: 2 columns of 3 first: 3, 6. Then 5 columns.",
+  "5db41031df": "Smaller: 2 columns of 3 first. Loop each one top to bottom, then all 4.",
+  "ca9fc772e4": "Choice of 2: show 5 above 5, and 5 above 4. Ask, which rows are equal?",
+  "3315ae671a": "Smaller: 2 trees with 2 birds first: 2, 4. Then 5 trees.",
+  "fd7b59e1a9": "Smaller: cover all but 2 rows. Loop each one across, then show all 3.",
+  "b9c924cc62": "Smaller: 1 row of 5 first. Then add the same row again: 5, 10.",
+  "1fcd15181e": "Say it first: count each row on the right: 3, 3, 3. Then the left. Ask, which rows are all the same?",
+  "f328b63a49": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5410bb2d25": "Smaller: 2 rows of 10 first: 10, 20. Then 4 rows.",
+  "5c9f2df008": "Smaller: 3 columns of 2 first. Then all 6.",
+  "ea615c4312": "Partly done: 1 row of 2 dots is drawn. Student draws 2 more rows the same."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "k-estimate-on-a-number-line-to-20",
+ "scripts": {
+  "bc3d3ff760": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [the shape on the right].",
+  "b1b04b375e": "A full row is *5*. / 5 and 2 more. | There are [7] counters.",
+  "9869238ae6": "*1 more* is the next number. | 1 more than 6 / is [7].",
+  "3e7c538bc6": "*Add* makes it more. / I count on from 5. | 5 and 3 make [8]. / 5 + 3 = [8].",
+  "934918ea67": "The marks go up / by *1*. | After 6 / comes [7].",
+  "8795d8c6fa": "*Halfway* is the middle. / 5 steps from each end. | Halfway from 0 to 10 / is [5].",
+  "cee70fee1e": "2 is 2 steps from 0, / 8 steps from 10. / Fewer steps is *closer*. | 2 is closer to [0].",
+  "de2d13f0c0": "An *estimate* / is a good guess. / I find *halfway* first. | 15 is [halfway]. / 13 is closer to [10].",
+  "f3b7cf77ba": "*Halfway* is the middle. / The ends are 10 and 20. | Halfway is [15], / not 5.",
+  "5196111a01": "13 sits under 3. / 19 sits under 9. / The lines are the *same*. | 13 goes under [3]. / 19 goes under [9].",
+  "dbca3fae46": "17 is more than 15. / It goes *after halfway*. | 17 goes / [just after 15].",
+  "926056bcb3": "15 is *halfway*. / 13 is less than 15. | 13 goes / [between 10 and 15].",
+  "148b27f815": "12 is less than 15. / It is *before halfway*. | 12 is close to 10. / I circle [B].",
+  "b31a9483d8": "*Between* means / after 10, before 15. | [11], [12], [13] / or [14].",
+  "cc89513b18": "15 is *halfway*. / The arrow is before halfway. | It is about [13]. / Tiny is [false].",
+  "02c942c63c": "The arrow is *near 20*. / A little less than 20. | It is about [19].",
+  "3533c69ded": "19 is *after halfway*. / 1 step from 20. | 19 is closer to [20].",
+  "8219a69c60": "14 is less than 15. / It is *just before* halfway. | I circle [A].",
+  "20a1756e92": "12 is *before halfway*. | 12 is closer to [10].",
+  "8a41a7efe5": "17 is *after halfway*. | 17 is closer to [20].",
+  "4ceddda535": "*Between* means / after 15, before 20. | [16], [17], [18] / or [19].",
+  "2b83112e51": "16 is *1 more* than 15. / It goes just after halfway. | 16 goes / [just after 15].",
+  "67eb928ae8": "18 is *after halfway*, / close to 20. | I circle [C].",
+  "c792a2194d": "The paint is / *after halfway*, near 20. | It could be [16], / [17], [18] or [19].",
+  "7d4499ba54": "18 is *after halfway*, / close to 20. | 18 goes / [after 15, near 20].",
+  "ac0d3df673": "*Halfway* depends on the ends. / The ends are 0 and 20. | Halfway is [10], / not 15.",
+  "668292356f": "The arrow is *just after* 10. | It is about [11]."
+ }
+}

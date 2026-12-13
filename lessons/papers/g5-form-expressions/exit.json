@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Form expressions",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Form_expressions-exit-1",
+   "n": 1,
+   "prompt": "Write each one as an expression.",
+   "kind": "text",
+   "answer_line": "5 more than y = ___\ndouble y = ___",
+   "read_aloud": "Say: \"Write each one as an expression.\"",
+   "ccss": "6.EE.A.2.A",
+   "source_lesson": {
+    "title": "Form expressions",
+    "url": "lessons/g5-form-expressions/",
+    "problem": "Exit 1"
+   },
+   "answer": "y + 5; 2y",
+   "answer_full": "y + 5; 2y",
+   "work": "<p class=\"frame\">5 more than y = <span class=\"box\" style=\"width:27mm\"></span></p><p class=\"frame\">double y = <span class=\"box\" style=\"width:27mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we turn words into expressions.",
+    "ell": "Remind once: underline the key word (more, double).",
+    "tier2": "Cubes on the table to build each one first."
+   }
+  },
+  {
+   "id": "G5_Form_expressions-exit-2",
+   "n": 2,
+   "prompt": "Simplify.",
+   "kind": "text",
+   "answer_line": "3a + 2 + a + a = ___",
+   "read_aloud": "Say: \"Simplify.\"",
+   "ccss": "6.EE.A.2.A",
+   "source_lesson": {
+    "title": "Form expressions",
+    "url": "lessons/g5-form-expressions/",
+    "problem": "Exit 2"
+   },
+   "answer": "5a + 2",
+   "answer_full": "5a + 2",
+   "work": "<p class=\"frame\">3a + 2 + a + a = <span class=\"box\" style=\"width:27mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we simplify.",
+    "ell": "Remind the stem once: “cubes with cubes, ones with ones”.",
+    "tier2": "Allow cubes: build 3a, 2 ones, a, a, then collect."
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "pk-my-day-and-night",
+ "scripts": {
+  "c8b3ed91da": "Touch each dot / *once*. | 1, 2, 3, 4. / [4] dots.",
+  "2567b195fc": "A *square* has / 4 sides, / all the same. | I circle / the [square].",
+  "be7bc187d0": "*In* means inside. | I circle / the cat [in] the box.",
+  "7b8330e8d9": "*Full* means / up to the top. | I circle / the [full] bottle.",
+  "cfba516525": "At *night* / it is dark. / We see the moon. | I circle / the [dark] sky.",
+  "b1b659d292": "*Awake* means / eyes open. | I circle / the child [sitting up].",
+  "edbc819658": "Some things in the *day*. / Some at *night*. | In the day, / I go to [school].",
+  "8c587c6de3": "*Morning* is / the start of the day. | In the morning, / I [wake up].",
+  "8075b72297": "We sleep at *night*. / It is dark. | At night, / I go to [sleep].",
+  "234308f33d": "*Day* is light. / *Night* is dark. | Day: [school], [breakfast], [playing]. / Night: [pajamas], [bed], [story].",
+  "9d6466d0af": "*First* comes / before *then*. | First I [wake up]. / Then I go to [school].",
+  "df0962f70a": "Each sleep / is *1 night*. | 1, 2, 3. / [3] sleeps.",
+  "5ae7763301": "Pajamas are / for *night*. | I circle / the [pajamas].",
+  "ea70c9c4fe": "Light is *day*. / Dark is *night*. | The bed goes to [night]. / The school goes to [day].",
+  "7f6ab8962b": "At *night* / it is dark. | I circle / the [pajamas] / and the [bed].",
+  "c028f096d6": "Breakfast is / in the *morning*. | I circle / the [breakfast] bowl.",
+  "66d7e42444": "*Night* is / when it is dark. | I draw [sleeping], / [pajamas] or [a story]."
+ }
+}

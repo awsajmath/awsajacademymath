@@ -1,0 +1,23 @@
+{
+ "slug": "pk-identify-and-name-shapes-with-4-sides",
+ "scripts": {
+  "c8b3ed91da": "Touch each dot / *once*. | 1, 2, 3, [4]. / [4] dots.",
+  "761dfe2da1": "Touch each apple / *once*. | 1, 2, [3]. / [3] apples.",
+  "7764c4054b": "*Big* means / it takes more space. | The [right] teddy / is big.",
+  "c9a51c6a40": "*Under* means / below. | The ball is under / in picture [2].",
+  "a36a4ffc34": "Touch each cube / *once*. | 1, 2, 3, [4]. / [4] cubes.",
+  "810ae9a244": "A *straight* line / does not bend. | The [first] line / is straight.",
+  "d1324d3254": "Squares and rectangles / have *4 sides*. | A rectangle has / 2 [long] sides / and 2 [short] sides.",
+  "02c2491d3c": "A *square* has 4 sides, / all the same. | 1, 2, 3, [4] sides. / It is a [square].",
+  "6f88cd5f47": "A *rectangle* / has 2 long sides, / 2 short sides. | 1, 2, 3, [4] sides. / It is a [rectangle].",
+  "d10240e84c": "*Count* the sides. | The [square] / and the 2 [rectangles] / have 4 sides.",
+  "1b0c8ddc18": "*Count* the sides. / Then pick the hoop. | The [rectangle] / and the [square] / have 4 sides.",
+  "cebf93febd": "*Turning* does not / change the shape. | 1, 2, 3, 4. / [Yes], it is / still a [square].",
+  "52a27734dc": "4 sticks / make *4 sides*. | 1, 2, 3, [4]. / I make a [square].",
+  "f4c6d1465a": "A *square* has 4 sides, / all the same. | I circle / the [middle] shape.",
+  "345d32c85d": "*Count* the sides. | The [rectangle] / and the [square] / have 4 sides.",
+  "a9c5e873ae": "A *rectangle* / has 2 long sides, / 2 short sides. | The [tall] shape / is a rectangle.",
+  "ad54546118": "*Count* the sides. | The [square] / and the [rectangle] / have 4 sides.",
+  "960de875db": "4 *straight* sides / join at 4 corners. | 1, 2, 3, [4] sides. / A [square] or a [rectangle]."
+ }
+}

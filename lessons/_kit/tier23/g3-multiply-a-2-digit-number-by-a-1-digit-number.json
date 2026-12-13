@@ -1,0 +1,30 @@
+{
+ "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+ "lines": {
+  "57fc567332": "Give the fact: 10 × 6 = 60. Student takes away 1 group of 6.",
+  "686e19044a": "Prerequisite first: say the hundreds before and after 462 (400 and 500). Then ask, is it past 450?",
+  "b63a1ed27f": "Prerequisite first: 4 fourths make 1 whole. Then 5 fourths, then 7 fourths.",
+  "b2f4bd9ce3": "Fewer: add 50 dh + 25 dh + 25 dh only (100 dh = QR 1). Then add 10 dh.",
+  "6557d8b4a5": "Prerequisite first: 3 × 2 = 6. Then say 3 × 2 tens = 6 tens.",
+  "472203b47b": "Act it out: build 34 with 3 rods and 4 cubes. Say the tens, then the ones.",
+  "854a5fc00c": "Smaller: 2 × 6 first (12). Then double it for 4 × 6.",
+  "10dd5af5ab": "Say it first: ones, then tens, then add. Class repeats with 21 × 4.",
+  "ff07784724": "Fewer: do the ones only (1 × 4). Then the tens (20 × 4).",
+  "8d8be7bffb": "Give the first step: 2 × 4 = 8 is written. Student does 30 × 4.",
+  "be76bc92d1": "Prerequisite first: 16 ones is 1 ten and 6 ones. Then 24 × 4.",
+  "bc58210266": "Prerequisite first: exchange 10 ones for 1 ten with cubes. Then 5 × 32.",
+  "4118490fc9": "Give the first step: 8 × 6 = 48 is written. Student does 20 × 6, then adds.",
+  "c673f874f3": "Give the first step: 2 × 8 = 16, 1 ten exchanged is written. Student does 4 tens × 8.",
+  "b73b829055": "Smaller: 6 tickets first (6 × 5 = 30). Then 56 tickets.",
+  "b25c2b07c1": "Smaller: 4 × 21 first (no exchange). Then 4 × 23.",
+  "a70a140d4d": "Give the first step: 8 × 6 = 48, write 8, exchange 4 is written. Student does the tens.",
+  "fbde6cdc8e": "Fewer: step 1 only, 8 × 17. Then ask, she gives 20 away, how many now?",
+  "35ecfa2807": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e02cdf70c9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b7d44b7fec": "Give the first step: 7 × 3 = 21 is written. Student does 20 × 3, then adds.",
+  "dd36c66128": "Give the first step: 2 × 5 = 10, write 0, exchange 1 is written. Student does the tens.",
+  "8f1c3bb473": "Give the first step: 5 × 9 = 45, write 5, exchange 4 is written. Student does the tens.",
+  "3de443dd71": "Choice of 2: show only a) 232 and d) 37. Ask, is 29 × 8 more or less than 29?",
+  "1ec515092d": "Fewer: check 4 × 25 only (4 groups of 25). Then 3 × 46."
+ }
+}

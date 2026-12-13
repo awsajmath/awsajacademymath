@@ -1,0 +1,29 @@
+{
+ "slug": "g4-understand-percentages",
+ "lines": {
+  "b850bbeba5": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "097cc347c6": "Smaller: 1 tenth first (0.1). Then 7 tenths.",
+  "57f77ecbc2": "Smaller: 1 fourth of 8 first. Then 1 fourth of 32.",
+  "fc85b03832": "Give the first step: the ones, 5 + 8 = 13, are done with the 1 ten written. Student goes on.",
+  "410ef544d6": "Smaller: count 1 column first (10). Then 2 columns and 3 squares.",
+  "f5bad1a6ac": "Give the fact: 10 × 10 = 100 is written. Student says 100 ÷ 10.",
+  "6520fe2ef4": "Smaller: 1 column first, 10 out of 100. Then 3 columns.",
+  "8a2430b215": "Smaller: 1 column first: 10 out of 100 is 10%. Then 37 squares.",
+  "f51980e93e": "Fewer: count the 4 full columns only (40%). Then count on the squares.",
+  "47e6269eaa": "Prerequisite first: 100 ÷ 10 = 10. Then count 6 parts in tens.",
+  "28f6c36435": "Fewer: shade 70% only (7 columns). Then 4 squares.",
+  "6452d7d316": "Prerequisite first: each part is 100 ÷ 10 = 10%. Then count 6 parts in tens.",
+  "cb55493938": "Smaller: 100 − 60 first. Then 100 − 65.",
+  "20295fc8f9": "Choice of 2: show the top bar and the middle bar. Ask, is half shaded?",
+  "0f533052cd": "Fewer: count the 2 full columns only (20%). Then count on 8 squares.",
+  "a76bc0e085": "Fewer: shade 40% only (4 columns). Then 5 squares.",
+  "e543772176": "Smaller: 10 seats, 1 empty first. Then 100 seats, 15 empty.",
+  "0bd9908749": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "01f7640371": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d29d891b56": "Smaller: 1 column is 10% first. Then count 9 columns in tens.",
+  "a6831f8a7a": "Prerequisite first: each part is 100 ÷ 10 = 10%. Then count 3 parts.",
+  "a529fdf80e": "Fewer: the first 2 lines only. Then line 3 with a 10-part bar.",
+  "16db5960f3": "Fewer: check the top picture only, 1 of 4 parts. Then the middle.",
+  "6c4ae1092c": "Prerequisite first: each part is 100 ÷ 10 = 10%. Then count 7 parts in tens."
+ }
+}

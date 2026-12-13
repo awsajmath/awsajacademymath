@@ -1,0 +1,30 @@
+{
+ "slug": "g5-angles-in-a-triangle-special-cases",
+ "lines": {
+  "0905c64c1f": "Give the first step: 10 × 8 = 80 is written. Student does 2 × 8, then adds.",
+  "713800ca94": "Smaller: 1 kg = 1,000 g, 2 kg = ? first. Then 4 kg.",
+  "76ac5ed7a9": "Give the first step: 4 + 6 + 8 = 18 is written. Student shares 18 into 3.",
+  "2382368cf0": "Smaller: 306 − 80 first (one exchange). Then 4,306 − 1,580.",
+  "021b827ba5": "Act it out: tear the 3 corners of a paper triangle and line them up on a straight line.",
+  "79e042660f": "Give the fact: 18 − 4 = 14 is written. Student says it in tens.",
+  "303d6e5995": "Smaller: half of 14 first (7). Then half of 140.",
+  "721ebb2d6d": "Give the first step: 180 − 40 = 140 is written. Student halves it.",
+  "02071ddd88": "Prerequisite first: 60 + 60 + 60 = 180. Then 180 ÷ 3.",
+  "5d8c22c228": "Give the first step: 180 − 40 = 140 is written. Student halves it.",
+  "10654728a8": "Point: student points to both base angles and says 65 for each. Then 65 + 65.",
+  "88e0b027cc": "Give the first step: 180 − 100 = 80 is written. Student halves it.",
+  "d43d507386": "Give the first step: 75 + 75 = 150 is written. Student finds 180 − 150.",
+  "8bee590150": "Point: student points to both base angles and says 50 for each. Then checks Tiny.",
+  "50e0d61e73": "Give the first step: 180 − 90 = 90 is written. Student halves it.",
+  "357d0de3ab": "Choice of 2: show only 60° and 90°. Ask, 3 of which make 180?",
+  "985dbd0d17": "Give the first step: 180 − 20 = 160 is written. Student halves it.",
+  "1f85642085": "Give the first step: 180 − 56 = 124 is written. Student halves it.",
+  "a42c0468d6": "Fewer: find 1 answer only, 80° as the top angle (50° and 50°).",
+  "78e8cbbc04": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4531122499": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "eb81201ba7": "Give the first step: 35 + 35 = 70 is written. Student finds 180 − 70.",
+  "637ec005c3": "Fewer: find a only (it matches 72°). Then b.",
+  "bbf6c24617": "Give the first step: 180 − 90 = 90 is written. Student halves it.",
+  "682d061ab3": "Give the first step: 70 + 70 = 140 is written. Student adds 50 and compares with 180."
+ }
+}

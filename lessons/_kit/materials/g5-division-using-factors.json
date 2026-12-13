@@ -27,14 +27,14 @@
    "example": "Show 840 with place value counters.",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 13)",
-    "1 · ★",
-    "2 · ★★",
-    "Exit 1",
-    "... 3 more"
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "... 8 more"
    ]
   },
   {
@@ -51,7 +51,7 @@
    "sources": [
     "Warm-up 1",
     "Check 5",
-    "I Do (slide 7)",
+    "I Do (slide 8)",
     "Support line (Student sheet note)"
    ]
   },
@@ -68,6 +68,7 @@
    "example": "Build 6 × 6, 18 × 18, 9 × 4 and 30 × 6 on the multiplication chart.",
    "sources": [
     "You Do (slide 20)",
+    "6 · ★★",
     "Support line (Student sheet note)"
    ]
   },
@@ -83,7 +84,8 @@
    "used_in": "lesson",
    "example": "Share 72 QR 100 notes into 18 groups: 2 groups first (36 each), then each into 9 (4 each).",
    "sources": [
-    "3 · ★★★"
+    "You Do (slide 21)",
+    "7 · ★★★"
    ]
   },
   {
@@ -179,5 +181,5 @@
   }
  ],
  "support_line": "Counters for arrays, a multiplication chart, the column method tool, grid paper.",
- "problems_scanned": 34
+ "problems_scanned": 38
 }

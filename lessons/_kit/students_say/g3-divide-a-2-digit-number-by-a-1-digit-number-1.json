@@ -1,0 +1,30 @@
+{
+ "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+ "scripts": {
+  "42e6c89360": "I add the *tens*, / then the ones. | 40 + 30 = 70. / 6 + 8 = 14. / 70 + 14 = [84].",
+  "652afba96e": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, 2 ones / is [342].",
+  "517e5f59d5": "The parts are / the *same size*. / The denominator stays. | 1 fifth + 2 fifths / = [3 fifths].",
+  "f840e74d59": "I count the *greatest* coin first, / then count on. | 50, 75, 85, 95. / The total is [95] dh.",
+  "dddd647c57": "84 is *8 tens* / and 4 ones. | 84 = 80 + [4].",
+  "55ecfe7a4c": "80 is *8 tens*. / I know 8 ÷ 4 = 2. | 8 tens ÷ 4 / = [2] tens. / 80 ÷ 4 = [20].",
+  "3cf391a2c0": "10 ones make / *1 ten*. | 1 ten = [10] ones.",
+  "5caba39e6a": "*Divide* is sharing equally. / Share the tens first, / then the ones. | A ten is left? / I [exchange] it / for [10 ones] and share.",
+  "8bc43c275a": "I share the *tens* first, / then the ones. / One row is the answer. | 8 tens ÷ 4 = [2] tens. / 4 ones ÷ 4 = [1] one. / 84 ÷ 4 = [21].",
+  "5ed99820b1": "1 ten is left. / I *exchange* it / for 10 ones. | 9 tens: [2] tens each. / 16 ones: [4] each. / 96 ÷ 4 = [24].",
+  "12e212c183": "2 tens are left. / I *exchange* them / for 20 ones. | 5 tens: [1] ten each. / 21 ones: [7] each. / 51 ÷ 3 = [17].",
+  "258eac27d4": "I share the *tens* first, / then the ones. / One row is the answer. | [2] tens and [2] ones / in each row. / 66 ÷ 3 = [22].",
+  "3f7fcc0359": "A ten left over / is not the end. / I *exchange* it, then share. | 12 ones: [3] each. / 52 ÷ 4 = [13]. / I circle [Disagree].",
+  "b64335df43": "I *partition* into parts / that divide by 3. | 30 ÷ 3 = [10]. / 27 ÷ 3 = [9]. / 57 ÷ 3 = [19].",
+  "215bd2f13e": "I *divide each part*, / then add. | 60 ÷ 4 = [15]. / 8 ÷ 4 = [2]. / 68 ÷ 4 = [17].",
+  "695c69e344": "I *divide each part*, / then add. | 80 ÷ 2 = [40]. / 6 ÷ 2 = [3]. / 86 ÷ 2 = [43].",
+  "3ce1f093ce": "*One row* is one group. / One row is the answer. | [1] ten and [2] ones. / 48 ÷ 4 = [12].",
+  "3345650926": "Tens and ones / *both divide* by 3. | 69 is [60] and [9]. / 20 + 3 = [23]. / 69 ÷ 3 = [23].",
+  "eaec025bc0": "70 does not share / into 3 equally. / So I use *60 and 12*. | 60 ÷ 3 = [20]. / 12 ÷ 3 = [4]. / 72 ÷ 3 = [24].",
+  "056f4bfbb8": "1 ten is left. / I *exchange* it / for 10 ones. | 9 tens: [2] tens each. / 12 ones: [3] each. / 92 ÷ 4 = [23].",
+  "c271ce439d": "I work out / *each side*, / then compare. | 90 ÷ 6 = [15]. / 64 ÷ 4 = [16]. / 15 is [less] than 16.",
+  "ac19aa223b": "Tens and ones / *both divide* by 3. | 63 is [60] and [3]. / 20 + 1 = [21]. / 63 ÷ 3 = [21].",
+  "c2e0a0b500": "*Share equally* / means divide. / I use parts in the 6s. | 60 ÷ 6 = [10]. / 24 ÷ 6 = [4]. / Each gets [14] beads.",
+  "077cdc974d": "The best parts / are in the *6 times table*. | I circle [60 and 18]. / 10 + 3 = [13]. / 78 ÷ 6 = [13].",
+  "d970244e4e": "I *divide each part*, / then add. | 30 ÷ 3 = [10]. / 24 ÷ 3 = [8]. / 54 ÷ 3 = [18]."
+ }
+}

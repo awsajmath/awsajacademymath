@@ -1,0 +1,32 @@
+{
+ "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+ "scripts": {
+  "b87d644dec": "*Divide undoes* multiply. | 8 × [7] = 56. / So 56 ÷ 8 = [7].",
+  "6af1db6d6c": "I compare from / the *greatest place*. / Hundreds: 0 is less than 9. | 45,099 is [less] than 45,909. / 45,099 [<] 45,909.",
+  "ca9db932c1": "No tens, so I *exchange* / 1 hundred for 10 tens, / then 1 ten for 10 ones. | Ones [6], tens [2], / hundreds [3]. / 604 − 278 = [326].",
+  "9cd2ef45ea": "The parts are *eighths*. / The denominator stays 8. | 3 eighths + 4 eighths / = [7] eighths.",
+  "58459ea933": "6 × 7 is / *6 groups* of 7. | 6 × 7 = [42].",
+  "be3b985fea": "× 10: each digit moves / *1 place left*. | 10 × 45 = [450].",
+  "1dbf8b585d": "*Divide undoes* multiply. | 4 × [9] = 36. / So 36 ÷ 4 = [9].",
+  "95018339f7": "I find the *basic fact*, / then I say the *place*. | 3 × 4 = [12]. / 3 × 4 tens = [12] tens. / That is [120].",
+  "c940c34716": "Each counter is *1 ten*. / 3 groups of 4 tens. | 3 × 4 = [12]. / 3 × 4 tens = [12] tens. / 3 × 40 = [120].",
+  "b476bd3f0c": "9 tens × 5 tens. / *Tens × tens* = hundreds. | 9 × 5 = [45]. / [45] hundreds / = [4,500].",
+  "a20109a978": "300 is *30 tens*. / 30 is *3 tens*. | 30 ÷ 3 = [10]. / So 300 ÷ 30 = [10].",
+  "9e187a020b": "3 × 5 = 15. / 3 × 5 tens = *15 tens*. | 15 tens = [150]. / 3 × 50 = [150].",
+  "a7d22c968a": "I say the *fact*, / then the *place*. | 4 × 6 = [24]. / 4 × 6 tens = [24] tens. / 4 × 60 = [240].",
+  "4d1ed07105": "7 tens × 8 tens. / *Tens × tens* = hundreds. | 7 × 8 = [56]. / [56] hundreds / = [5,600].",
+  "44ee4a9e73": "2,400 is *24 hundreds*. | 24 ÷ 6 = [4]. / 24 hundreds ÷ 6 = [4] hundreds. / 2,400 ÷ 6 = [400].",
+  "0e0bb29040": "5 tens × 4 tens. / *Tens × tens* = hundreds. | 5 × 4 = [20]. / 20 hundreds = [2,000]. / Tiny is wrong: I circle [No].",
+  "24ec57d045": "Each counter is *1 ten*. | 3 × 2 tens = [6] tens. / 3 × 20 = [60].",
+  "b44d289b91": "I say the *fact*, / then the *place*. | 6 × 4 = [24]. / 6 tens × 4 = [24] tens. / 60 × 4 = [240].",
+  "6196c7c74d": "I say the *fact*, / then the *place*. | 4 × 7 = [28]. / 4 × 7 tens = [28] tens. / 4 × 70 = [280].",
+  "3efb0480c7": "7 tens × 6 tens. / *Tens × tens* = hundreds. | 7 × 6 = [42]. / [42] hundreds / = [4,200].",
+  "e94c268150": "80 is *8 tens*. | 8 ÷ 4 = [2]. / 8 tens ÷ 4 = [2] tens. / 80 ÷ 4 = [20].",
+  "5a3ae1d515": "4 tens × 3 tens. / *Tens × tens* = hundreds. | 4 × 3 = [12]. / [12] hundreds / = [1,200].",
+  "e32e5876e5": "3,500 is *35 hundreds*. | 35 ÷ 7 = [5]. / 35 hundreds ÷ 7 = [5] hundreds. / 3,500 ÷ 7 = [500].",
+  "166dd40a90": "5 tens × 6 tens. / *Tens × tens* = hundreds. | 5 × 6 = [30]. / [30] hundreds / = [3,000].",
+  "1029a37132": "4,800 is *480 tens*. / 80 is *8 tens*. | 48 ÷ 8 = [6]. / 480 ÷ 8 = [60]. / 4,800 ÷ 80 = [60].",
+  "aa97ec8813": "*Each* box has 40 pens, / so I multiply. | 3 × 4 = [12]. / 30 × 40 = [1,200] pens.",
+  "c9465dcd12": "5,400 is *540 tens*. / 90 is *9 tens*. | 54 ÷ 9 = [6]. / 540 ÷ 9 = [60]. / 5,400 ÷ 90 = [60]."
+ }
+}

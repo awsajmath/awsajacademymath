@@ -34,14 +34,14 @@
    "answer": "3, 4, 5, 6",
    "answer_full": "3, 4, 5, 6",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 74\" width=\"358\" height=\"74\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"49.24\" font-family=\"Andika, sans-serif\" font-size=\"34\" text-anchor=\"middle\">2</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"144\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"284\" y=\"4\" width=\"70\" height=\"66\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we complete a track.",
     "say": "“Read it yourself. Start at 2.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting.",
     "if_stuck": "Reteach the prerequisite: say 0 to 10 in order on a number track, finger on each box."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Count_on_from_any_number-exit-2",

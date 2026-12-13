@@ -111,12 +111,11 @@
     { id: 'guide', g: 'Lesson', label: 'Guide', ic: 'notebook-text', el: () => $('#guideBtn'), title: 'Guide D teaching notes (G)', active: () => document.body.classList.contains('guideopen') },
     { id: 'xp', g: 'Lesson', label: 'Extra Practice', ic: 'plus', el: pick('#apHdrXp', '#xpBtn'), title: 'Extra Practice (X)' },
     { id: 'np', g: 'Lesson', label: 'No writing access', ic: 'hand', el: pick('#apNp', '#npBtn'), title: 'No writing access: answer this problem on the board (W)' },
-    { id: 'cards', g: 'Lesson', label: 'Answer cards', ic: 'printer', el: () => $('#npCardsBtn'), title: 'No writing access cards to print' },
     { id: 'lesson', g: 'Lesson', label: 'Lesson menu', ic: 'menu', el: () => AP() ? $('#apLesson') : null, title: 'Lesson menu: this slide, the side deck, tools, print' },
     { id: 'tools', g: 'Lesson', label: 'Tools', ic: 'toolbox', el: pick('#apAll', '#moreBtn'), avail: () => !!pick('#apAll', '#moreBtn')(), title: 'Math tools for this problem and the tool library' },
     { id: 'tidy', g: 'Lesson', label: 'Tidy tools', ic: 'shrink', el: () => AP() ? $('#apbar [data-tidy]') : null, title: 'Bring every tool back into its tab' },
     // Other
-    { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, the guide, the checklist' },
+    { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $('#navPrint') || $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, Extra Practice, cards, the teacher wording' },
     { id: 'settings', g: 'Other', label: 'Settings', ic: 'settings', el: pick('#apSetB', '#dockCfg'), title: 'Settings' },
     // layout C (Tim, 6 Dec): Magic answer leaves the A+ row for More (the pens, the eraser and Magic color are on the rail)
     { id: 'mgans', g: 'Writing', label: 'Magic answer', ic: 'scan-eye', el: () => AP() ? $('#apTeach [data-ink="answer"]') : null, title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
@@ -158,7 +157,7 @@
     const dk = AP() && $('#apdeck');
     if (dk && bar.parentElement !== dk) dk.appendChild(bar);
     root.classList.toggle('sb-foot', !!dk);
-    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec)
+    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs', 'view'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec); Slides | PDF just above it (Tim, 13 Dec)
     let h = '<div class="sb-in">';
     const hasPdf = !!(window.LESSON || {}).sheet;
     CORE.filter(it => !(dk && RAILED.includes(it.id))).forEach(it => {

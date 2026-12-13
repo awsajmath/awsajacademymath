@@ -41,7 +41,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="Find how many thirds are in 2.", svg=whole_bars(2, 3), work=frame(f'2 ÷ 1/3 = {BOX}'), a="6"),
-        dict(prompt="Find how many quarters are in 3. Then check.", svg=whole_bars(3, 4), work=frame(f'3 ÷ 1/4 = {BOX}') + frame(f'{BOX} × 1/4 = 3'), a="12 · 12 × 1/4 = 3"),
+        dict(prompt="Find how many quarters are in 3. Then check.", svg=whole_bars(3, 4), work=frame(f'3 ÷ 1/4 = {BOX}') + frame(f'{BOX} × 1/4 = 3'), a="12; 12 × 1/4 = 3"),
         dict(prompt="Count the hops of 1/5 from 0 to 2.", svg=num_line_frac(2, 5), work=frame(f'2 ÷ 1/5 = {BOX}'), a="10"),
     ],
     wedo=[
@@ -49,13 +49,13 @@ L = dict(
         dict(prompt="Find how many thirds are in 3.", svg=whole_bars(3, 3), work=frame(f'3 ÷ 1/3 = {BOX}'), a="9"),
         dict(prompt="There are 2 cups of rice. Each person eats 1/4 cup. Find the number of people.", svg=whole_bars(2, 4, W=560, h=80),
              work=frame(f'{BOX} people'), a="8 people (2 ÷ 1/4 = 8)"),
-        dict(prompt="Complete. Then check.", work=frame(f'5 ÷ 1/2 = {BOX}') + frame(f'{BOX} × 1/2 = 5'), a="10 · 10 × 1/2 = 5"),
+        dict(prompt="Complete. Then check.", work=frame(f'5 ÷ 1/2 = {BOX}') + frame(f'{BOX} × 1/2 = 5'), a="10; 10 × 1/2 = 5"),
     ],
     youdo=[
         dict(stars=1, prompt="Find how many fifths are in 1.", svg=whole_bars(1, 5), work=frame(f'1 ÷ 1/5 = {BOX}'), a="5"),
         dict(stars=1, prompt="Find how many quarters are in 2.", svg=whole_bars(2, 4), work=frame(f'2 ÷ 1/4 = {BOX}'), a="8"),
         dict(stars=1, prompt="Find how many halves are in 3.", svg=whole_bars(3, 2), work=frame(f'3 ÷ 1/2 = {BOX}'), a="6"),
-        dict(stars=2, prompt="Count the hops of 1/3 from 0 to 4.", svg=num_line_frac(4, 3), work=frame(f'4 ÷ 1/3 = {BOX}'), a="12"),
+        dict(stars=2, wide=True, prompt="Count the hops of 1/3 from 0 to 4.", svg=num_line_frac(4, 3, W=720), work=frame(f'4 ÷ 1/3 = {BOX}'), a="12"),
         dict(stars=2, prompt="Complete.", work=f'<p class="big">6 ÷ 1/2 = {BOX}</p>', a="12"),
         dict(stars=2, prompt="A ribbon is 3 m long. Each piece is 1/5 m long. Find the number of pieces.", work=frame(f'{BOX} pieces'),
              a="15 pieces (3 ÷ 1/5 = 15)"),
@@ -63,7 +63,7 @@ L = dict(
              a="24 cups (4 ÷ 1/6 = 24)"),
         dict(stars=3, prompt="1. Complete. 2. Circle the greater answer.", work=frame(f'5 ÷ 1/2 = {BOX}') + frame(f'5 ÷ 1/3 = {BOX}') + choices(["5 ÷ 1/2", "5 ÷ 1/3"]),
              a="5 ÷ 1/3 (15 is greater than 10: thirds are smaller, so more fit)"),
-        dict(stars=2, wide=True, prompt="Count the hops of 1/8 from 0 to 2.", svg=num_line_frac(2, 8), work=frame(f'2 ÷ 1/8 = {BOX}'), a="16"),
+        dict(stars=2, wide=True, prompt="Count the hops of 1/8 from 0 to 2.", svg=num_line_frac(2, 8, W=720), work=frame(f'2 ÷ 1/8 = {BOX}'), a="16"),
         dict(stars=3, wide=True, prompt="There are 6 cups of rice. Each bowl gets 1/3 cup. Find the number of bowls.", work=frame(f'{BOX} bowls'),
              a="18 bowls (6 ÷ 1/3 = 18)"),
     ],

@@ -7,6 +7,7 @@ from lessons import BOX, SBOX, choices, yes_no, lines, _gd
 from defs._g4_problems import S
 from defs._w09_g3g4 import chain
 from defs._w07_g5 import pv_shift, gattegno
+from defs._yb56 import big_pic
 import svg
 
 L = dict(
@@ -42,7 +43,7 @@ L = dict(
     ),
     ido=[
         dict(wide=True, prompt="Use the Gattegno chart. Find 0.3 × 10 and 0.5 × 100.",
-             svg=gattegno(ring=["0.3", "3", "0.5", "50"], arrows=[("0.3", "3", "× 10"), ("0.5", "50", "× 100")]),
+             svg=big_pic(gattegno(ring=["0.3", "3", "0.5", "50"], arrows=[("0.3", "3", "× 10"), ("0.5", "50", "× 100")], cw=80, rh=56, fs=26), 6),  # picture fixes (G5): bigger chart and numbers
              work=S("0.3 × 10 = □", "0.5 × 100 = □"), a="3 and 50",
              notes="DO: Point to 0.3. SAY: “× 10 jumps up 1 row: 3.” “3 is 10 times the size of 0.3.” Then 0.5: “× 100 is × 10, then × 10 again: up 2 rows. 50.” ASK: “Bigger or smaller?” Bigger."),
         dict(prompt="Work out 3.12 × 100. Watch the digits move.",
@@ -91,7 +92,7 @@ L = dict(
         dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Circle Yes or No. Explain.",
              svg=svg.speech("Kim", "14.3 × 200 = 28.600", 230),
              work=yes_no() + f'<p class="frame">14.3 × 200 = {SBOX}</p>' + lines(1),
-             a="Kim is not correct. 14.3 × 2 = 28.6. Then × 100 moves the digits 2 places left: 2,860. Zeros after the point do not change 28.6."),
+             a="Kim is not correct. 14.3 × 2 = 28.6. Zeros after the point do not change 28.6. Then × 100 moves the digits 2 places left: 14.3 × 200 = 2,860."),
         dict(stars=3, prompt="Use 3 cards: × 1, × 10, × 100 or × 1,000. You can use a card more than once. Find 2 ways.",
              work=S("0.002 × □ × □ × □ = 2,000", "0.002 × □ × □ × □ = 2,000"),
              a="Any 2 of: × 10 × 100 × 1,000; × 100 × 100 × 100; × 1 × 1,000 × 1,000 (in any order)."),
@@ -259,9 +260,10 @@ L["youdo"][7]["guide"] = _gd(point="★★★ Test each equation: count the plac
     reveals="Checks a product with the place value rule, not by the look of the zeros.")
 
 L["student_intro"] = "In this lesson we will multiply decimals by 10, 100 and 1,000. The digits move to the left."
+from defs._g5_pics import timeline as _tl  # noqa: E402  picture fixes (G5): a labeled time line
 L["warm4"] = [
     dict(q=calc("7 × 8 ="), a="56", slide="7 × 8 = ___", strand="Multiply", when="fluency", calc=True),
-    dict(q=f'Find how long it is from 7:45 to 8:30.<p class="frame">{SBOX} minutes</p>', a="45", slide="How long is it from 7:45 to 8:30? ___ minutes",
+    dict(q=f'Find how long it is from 7:45 to 8:30.<div class="vis">{_tl("7:45", "8:30", ["8:00"])}</div><p class="frame">{SBOX} minutes</p>', a="45", slide="How long is it from 7:45 to 8:30? ___ minutes",
          strand="Time", when="last week", calc=False),
     dict(q=calc("6,203 − 2,875 ="), a="3,328", slide="6,203 − 2,875 = ___", strand="Subtract", when="last month", calc=True),
     dict(q=f'A rectangle is 9 cm long and 4 cm wide. Find the perimeter.<p class="frame">{SBOX} cm</p>', a="26 cm",

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Substitution",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Substitution-exit-1",
+   "n": 1,
+   "prompt": "a = 4. Find the value of 3a + 1. Show the substitution.",
+   "kind": "text",
+   "answer_line": "3 × 4 = ___\n3a + 1 = ___",
+   "read_aloud": "Say: \"a = 4. Find the value of 3a + 1. Show the substitution.\"",
+   "ccss": "5.OA.A.2, 6.EE.A.2.C",
+   "source_lesson": {
+    "title": "Substitution",
+    "url": "lessons/g5-substitution/",
+    "problem": "Exit 1"
+   },
+   "answer": "12; 13",
+   "answer_full": "12; 13",
+   "work": "<p class=\"frame\">3 × 4 = <span class=\"box\"></span></p><p class=\"frame\">3a + 1 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we substitute 1 letter.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Substitution-exit-2",
+   "n": 2,
+   "prompt": "a = 5 and b = 12. Find the value of 2b − a.",
+   "kind": "text",
+   "answer_line": "2b = ___\n2b − a = ___",
+   "read_aloud": "Say: \"a = 5 and b = 12. Find the value of 2b − a.\"",
+   "ccss": "5.OA.A.2, 6.EE.A.2.C",
+   "source_lesson": {
+    "title": "Substitution",
+    "url": "lessons/g5-substitution/",
+    "problem": "Exit 2"
+   },
+   "answer": "24; 19",
+   "answer_full": "24; 19",
+   "work": "<p class=\"frame\">2b = <span class=\"box\"></span></p><p class=\"frame\">2b − a = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we substitute 2 letters.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

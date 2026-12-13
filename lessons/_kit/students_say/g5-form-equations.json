@@ -1,0 +1,30 @@
+{
+ "slug": "g5-form-equations",
+ "scripts": {
+  "8cc073e9fd": "12 is 10 and 2. / I *split* the 12. | 10 × 6 = 60. / 2 × 6 = 12. / 12 × 6 = [72].",
+  "bd062225e5": "The tens digit is 6. / *6 rounds up* / to the next hundred. | 4,862 rounds / to [4,900].",
+  "868acf076a": "1 meter is / *100 centimeters*. | 3 × 100 = [300]. / 3 m is [300] cm.",
+  "910cb06697": "1 fifth means / 1 of 5 *equal parts*. / I divide by 5. | 35 ÷ 5 = [7]. / 1 fifth of 35 / is [7].",
+  "d92a94d9ef": "Each cube is *x*. / Each counter is 1. | 2 cubes are [2x]. / 3 counters are [3]. / The expression is [2x + 3].",
+  "f51011cc69": "x + x + x / is *3 lots of x*. | x + x + x / = [3x].",
+  "166fc763b9": "I *multiply* / before I add. | 3 × 7 = [21]. / 21 + 2 = [23].",
+  "5200daed69": "An *equation* / has an = sign. / Both sides are equal. | 2 cubes and 3 counters / equal 11. / So [2x + 3 = 11].",
+  "19c0c84f8f": "Each cube is *x*. / Each counter is 1. | 2 cubes and 3 counters / equal 11. / So [2x + 3 = 11].",
+  "ee28ea57bb": "a + a + a / is *3a*. | 3 equal parts make 21. / So [3a = 21].",
+  "aab2ec9186": "I follow the steps / *in order*. | n × 2 is [2n]. / Add 5: [2n + 5]. / So [2n + 5 = 19].",
+  "58f2fb48ac": "Each cube is *x*. / 3 cubes are 3x. | 3 cubes equal 18. / So [3x = 18].",
+  "36ef891335": "The parts / make the *whole*. | 2 y parts and 4 / make 20. / So [2y + 4 = 20].",
+  "7a2e554f24": "*x + 3* means / x add 3. / 3 lots of x is 3x. | x + 3 is [not] 3x. / Tiny is [false].",
+  "a12d982582": "An *equation* / has an = sign. | [2b + 9 = 15] / is the equation. / I circle [b].",
+  "96013dd6ca": "Each cube is *c*. / 4 cubes are 4c. | 4 cubes equal 12. / So [4c = 12].",
+  "d755332c6a": "Each cube is *x*. / Each counter is 1. | 1 cube and 5 counters / equal 9. / So [x + 5 = 9].",
+  "d56c0f3b22": "The parts / make the *whole*. | 4 p parts make 32. / So [4p = 32].",
+  "d9b438a6ac": "An *equation* / has an = sign. | [3a = 15] is an equation. / [20 = b − 4] is too. / I circle [a] and [c].",
+  "eebe72f839": "I follow the steps / *in order*. | n × 3 is [3n]. / Subtract 4: [3n − 4]. / So [3n − 4 = 11].",
+  "1968ebc023": "The parts / make the *whole*. | [2x + 6 = 30]. / [30 − 6 = 2x].",
+  "127bda2a4f": "The parts / make the *whole*. | 5 b parts make 35. / So [5b = 35].",
+  "3ca22dd8ff": "I follow the steps / *in order*. | m × 4 is [4m]. / Add 3: [4m + 3]. / So [4m + 3 = 23].",
+  "01151b61af": "Each pen costs *p*. / 5 pens cost 5p. | 5 pens and a ruler / cost 18 in all. / So [5p + 3 = 18].",
+  "e7caf5fb84": "The parts change places. / The *whole stays* the same. | 2n + 3 / = [3] + 2n. / Tiny is [true]."
+ }
+}

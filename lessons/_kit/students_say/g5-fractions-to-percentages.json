@@ -1,0 +1,29 @@
+{
+ "slug": "g5-fractions-to-percentages",
+ "scripts": {
+  "59be32b644": "4 groups of 25. / 2 groups of 25 / *make 50*. | 25 + 25 = 50. / 50 + 50 = [100]. / 25 × 4 = [100].",
+  "27000aa010": "1 m is *100 cm*. / 3 m is 3 groups of 100. | 3 × 100 = [300]. / 3 m = [300] cm.",
+  "7e960591c7": "3b means *3 groups of b*. / 3 times what is 21? | 3 × 7 = 21. / b = [7].",
+  "82a53414b2": "*Ones under ones*, / tens under tens. / 13 tens is 1 hundred, 3 tens. | 1,250 + 3,680 / = [4,930].",
+  "987f56c8d3": "I count in 20s / to *100*. / 20, 40, 60, 80, 100. | That is 5 jumps. / 5 × [20] = 100.",
+  "35e2347a77": "A *percent* is / out of 100. | 17 hundredths / = [17]%.",
+  "534c11259f": "4 × 2 = 8. / I do the *same to the top*. | 3 × 2 = [6]. / 3 fourths = [6] eighths.",
+  "9adb2cbed6": "A *percent* is out of 100. / I make the denominator 100. | 4 tenths = 40 hundredths. / 4 tenths = [40]%.",
+  "c2694b9ddf": "10 × 10 = 100. / I multiply *top and bottom* / by 10. | 4 × 10 = [40]. / 40 hundredths = [40]%.",
+  "7bf23bcfd6": "5 × 20 = 100. / I multiply *top and bottom* / by 20. | 3 × 20 = [60]. / 60 hundredths = [60]%.",
+  "8f6ad0403d": "4 × 25 = 100. / I multiply *top and bottom* / by 25. | 1 × 25 = [25]. / 1 fourth = [25]%.",
+  "b2748924e0": "3 tenths is / *30 hundredths*. / 3% is only 3 squares. | 3 tenths = [30]%. / Tiny is [not] right.",
+  "25effabc5f": "20 × 5 = 100. / I multiply *top and bottom* / by 5. | 17 × 5 = [85]. / 17 twentieths = [85]%. / I circle [c].",
+  "0563cabdba": "I make each fraction / *out of 100*. | 1 half = 50%: [true]. / 7 tenths = 7%: [false]. / 2 fifths = 40%: [true].",
+  "e2e6ebaa7a": "10 × 10 = 100. / I multiply *top and bottom* / by 10. | 7 × 10 = [70]. / 70 hundredths = [70]%.",
+  "3845ff734d": "5 × 20 = 100. / I multiply *top and bottom* / by 20. | 4 × 20 = [80]. / 4 fifths = [80]%.",
+  "5bbdc28ace": "50 × 2 = 100. / I multiply *top and bottom* / by 2. | 18 × 2 = [36]. / 18 fiftieths = [36]%. / [Dora] is right.",
+  "57de49ab3c": "10 × 10 = 100. / I multiply *top and bottom* / by 10. | 70 hundredths = [70]%.",
+  "5a6cc105fd": "1 tenth is / *1 column* of 10. | 9 columns is [90] squares. / 9 tenths = [90]%.",
+  "b4e2c91979": "A *percent* is / out of 100. | 43 hundredths / = [43]%.",
+  "82a0ddbcb3": "4 × 25 = 100. / I multiply *top and bottom* / by 25. | 3 × 25 = [75]. / 3 fourths = [75]%.",
+  "7f5a9411b2": "20% is *20 out of 100*. / I make each one / out of 100. | [1 fifth], [2 tenths] / and [20 hundredths]. / Not 2 hundredths: that is 2%.",
+  "ef15f10fec": "All of it is *100%*. / I change 2 fifths / to a percent. | 2 fifths = [40]%. / 40% + 37% = [77]%. / 100% − 77% = [23]%.",
+  "6008149f3d": "5 × 20 = 100. / I multiply *top and bottom* / by 20. | 3 × 20 = [60]. / 3 fifths = [60]%."
+ }
+}

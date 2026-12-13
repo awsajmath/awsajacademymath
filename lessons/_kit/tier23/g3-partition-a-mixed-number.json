@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-a-mixed-number",
+ "lines": {
+  "9f627eacee": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "04030b21bc": "Fewer: count the coins only (50, 75, 85 dh). Then add the QR 1 note.",
+  "a90ad49b96": "Give the first step: 6 + 8 = 14 is written. Student exchanges 10 ones and adds the tens.",
+  "28b2046700": "Give the first step: the hour is 7 is written. Student counts the minutes in 5s.",
+  "e1a9ae8299": "Smaller: 12 = 10 + ? first. Then 52 = 50 + ?",
+  "7c46517b8b": "Prerequisite first: count in thirds from 0 to 1 together. Then go past 1.",
+  "0973f2555a": "Smaller: a shape with 2 parts, 1 shaded first (1 half). Then 5 parts.",
+  "e4c90ab20f": "Smaller: 1 3/4 = 1 + 3/4 first. Then 2 3/4.",
+  "c9f4e321f1": "Fewer: count the full bars only (2 wholes). Then name the last bar.",
+  "bf0ce98c11": "Choice of 2: point to the whole, then the fraction. Ask, which is 3?",
+  "3a35cbb469": "Fewer: do the first way only (4 + 2/5). Then give 3 + ? for the second.",
+  "ecf4f8d3e3": "Fewer: count the full bars only (1 whole). Then name the last bar.",
+  "cf90492330": "Choice of 2: point to the whole, then the fraction. Ask, which is 5?",
+  "3fba01da2e": "Fewer: do 6 5/8 = 6 + ? only. Ask, what is left after the wholes?",
+  "a75d30fa63": "Smaller: 3 − 1 = 2 first. Then 3 2/5 take away 1 whole.",
+  "5d7ceaeb44": "Fewer: count the full bars only (3 wholes). Then name the last bar.",
+  "db4b2eddab": "Fewer: do 3 1/2 = 3 + ? only. Ask, what is left after the wholes?",
+  "ce5caa2a91": "Fewer: do 7 1/5 = ? + 1/5 only. Ask, how many wholes?",
+  "b02ff2f409": "Prerequisite first: 5 − 3 = 2. Then keep the 7 ninths.",
+  "d24a64f190": "Fewer: check Jack only. Then ask, does 2 + 4 make 6 for Sam?",
+  "b7ddeb3632": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5298cdfa91": "Fewer: do 4 3/4 = 3 + ? only. Give 4 − 3 = 1 first.",
+  "6842e3277d": "Fewer: check 3 + 5/8 and 1 + 3 5/8 only. Add the wholes first.",
+  "a4fd87993a": "Fewer: find 2 ways only. Give the first: 2 + 5/8.",
+  "0374ee81ac": "Prerequisite first: 2 − 1 = 1. Then keep the 4 fifths."
+ }
+}

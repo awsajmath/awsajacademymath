@@ -1,0 +1,30 @@
+{
+ "slug": "g5-common-factors",
+ "scripts": {
+  "c8eddafa22": "8 × 6 is 5 eights / and *1 more* eight. | 40 + 8 = [48]. / 8 × 6 = [48].",
+  "73b1516d56": "7.46 is between / 7.4 and 7.5. / It is *closer* to 7.5. | 7.46 rounds / to [7.5].",
+  "75f624a63d": "6,000 has 0 hundreds, 0 tens. / I *exchange* 1 thousand / for 10 hundreds. | 6,000 − 2,450 / = [3,550].",
+  "ff2dc028f0": "A *line of symmetry* / folds the shape / onto itself. | 2 across, 2 corner to corner. / A square has [4]. / I circle [c].",
+  "e6df774942": "*Factors* come in pairs: / 1 × 16, 2 × 8, / 4 × 4. | The factors are [2], [4] and [8].",
+  "7d884a48bf": "A *factor* divides / with no remainder. | 7 × 3 = 21. / 7 [is] a factor of 21.",
+  "e71783c752": "Some numbers have / only *1 and themselves*. | 1 × 11 = 11. / The factors of 11 / are [1] and [11].",
+  "a16a9dcb59": "A *common factor* / is a factor / of both numbers. | The *overlap* shows / the [common factors].",
+  "c1c02e943c": "A *common factor* / is a factor / of both numbers. | 10: 1, 2, 5, 10. / The common factors / are [1, 2, 5] and [10].",
+  "7a486a0192": "The *middle* holds / factors of both. | The common factors / of 12 and 8 / are [1, 2] and [4].",
+  "b0b7aaebc3": "15 is a common factor, / so I try *multiples of 15*. | 30 shares 2, 6, 10: no. / Tommy's number is [45].",
+  "e2869c1dd2": "The *middle* holds / factors of both. | Both: [1] and [3]. / 15 only: [5] and [15]. / The other [6] are 24 only.",
+  "4ffefbfbda": "A *common factor* / is a factor / of both numbers. | The common factors / of 12 and 20 / are [1, 2] and [4].",
+  "78f14eb748": "Equal bags use / a *common factor* / of 35 and 25. | 5 bags. / Each has [7] candies / and [5] balloons.",
+  "bd352b012a": "1 is a *factor* / of every number. / 1 × n = n. | 1 is always / a common factor: [yes].",
+  "ebd94d09fc": "A *common factor* / is a factor / of both numbers. | The common factors / of 6 and 9 / are [1] and [3].",
+  "5b3632eb26": "The *middle* holds / factors of both. | Both: [1] and [2]. / 8 only: [4] and [8]. / 10 only: [5] and [10].",
+  "f003e7eb16": "A *common factor* / is a factor / of both numbers. | The common factors / of 20 and 50 / are [1, 2, 5] and [10].",
+  "7b290a20af": "The *greatest common factor* / is the greatest / that divides both. | Common: 1, 2, 3, 4, 6, 12. / The greatest is [12].",
+  "0392e13eac": "*Factors* come in pairs. / 1 × 24, 2 × 12, / 3 × 8, 4 × 6. | The factors of 24 / are [1, 2, 3, 4], / [6, 8, 12] and [24].",
+  "733feabf5e": "A *common factor* / is a factor / of both numbers. | The common factors / of 24 and 30 / are [1, 2, 3] and [6].",
+  "7319932c2d": "A *common factor* / is a factor / of both numbers. | 32 ÷ 4 = [8]. / 44 ÷ 4 = [11]. / 4 [is] a common factor.",
+  "89ce79dc98": "A *common factor* / is a factor / of both numbers. | 5 for 15 and 20: [true]. / 4 for 12 and 18: [false]. / 1 for 7 and 9: [true].",
+  "361b67ed74": "The *greatest common factor* / is the greatest / that divides both. | The greatest is [6]. / [6] bags, each with / [4] pencils and [3] erasers.",
+  "1f99651974": "A *common factor* / is a factor / of both numbers. | 6 is a factor of 60, / not of 20. / I circle [c]."
+ }
+}

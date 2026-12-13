@@ -57,12 +57,12 @@
    "answer": "a triangle in the 4th square",
    "answer_full": "a triangle in the 4th square",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 106\" width=\"392\" height=\"106\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"324\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><polygon points=\"100.0,18.144 119.84,51.872 80.16,51.872\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"4.0\" y=\"96.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">← left</text><text x=\"388.0\" y=\"96.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">right →</text></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we move the triangle.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

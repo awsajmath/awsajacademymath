@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Fractions to percentages",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Fractions_to_percentages-exit-1",
+   "n": 1,
+   "prompt": "Change 7 tenths to a percentage.",
+   "kind": "text",
+   "answer_line": "7/10 = ___ /100 = ___ %",
+   "read_aloud": "Say: \"Change 7 tenths to a percentage.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Fractions to percentages",
+    "url": "lessons/g5-fractions-to-percentages/",
+    "problem": "Exit 1"
+   },
+   "answer": "70 hundredths = 70%.",
+   "answer_full": "70 hundredths = 70%.",
+   "work": "<p class=\"frame\">7/10 = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> = <span class=\"box\"></span>%</p>",
+   "teacher": {
+    "introduce": "In this problem we change 7 tenths.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a hundred square."
+   }
+  },
+  {
+   "id": "G5_Fractions_to_percentages-exit-2",
+   "n": 2,
+   "prompt": "Change 3 fifths to a percentage. Show the × number.",
+   "kind": "text",
+   "answer_line": "3/5 = ___ /100 = ___ %\nI multiplied by ___ .",
+   "read_aloud": "Say: \"Change 3 fifths to a percentage. Show the × number.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Fractions to percentages",
+    "url": "lessons/g5-fractions-to-percentages/",
+    "problem": "Exit 2"
+   },
+   "answer": "× 20: 60 hundredths = 60%.",
+   "answer_full": "× 20: 60 hundredths = 60%.",
+   "work": "<p class=\"frame\">3/5 = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> = <span class=\"box\"></span>%</p><p class=\"frame\">I multiplied by <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we change 3 fifths.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a multiplication chart."
+   }
+  }
+ ]
+}

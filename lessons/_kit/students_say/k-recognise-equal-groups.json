@@ -1,0 +1,29 @@
+{
+ "slug": "k-recognise-equal-groups",
+ "scripts": {
+  "d48dbaeb7c": "Count in 5s: / *add 5* each time. | 5, 10, 15, [20].",
+  "e057ecd2bf": "*Double* 4 is / 4 and 4 again. | 4 + 4 = [8].",
+  "567c30ac6e": "A circle is *round*. / It has no corners. | The circle is / [in the middle].",
+  "14932bc343": "I look at the *tens*. / 1 ten is less / than 2 tens. | [12] is less / than 21.",
+  "49728814ec": "I touch each counter *once*. | There are [4] counters.",
+  "ec32bc1af4": "5 is *more* than 3. | A has [5], B has [3]. / Plate [A] has more.",
+  "61c826dd94": "Same number / means *equal*. | 3 is the same as 3. / I say [Yes].",
+  "4275050993": "*Equal groups* have / the same number / in each group. | There are [3] / equal groups of [3].",
+  "58c089deea": "*Equal* means the same / number in each group. | 4, 4, 4, 3. / One plate has [3]. / They are [not equal].",
+  "cf122b2167": "I *count* each group. / Not how they look. | Each plate has [6]. / [3] equal groups of [6].",
+  "205092f37a": "*Equal groups* have / the same number / in each group. | [4] equal groups / of [2].",
+  "77e84f0685": "*Equal* means the same / number in each group. | 3, 4, 3. / The middle has [4]. / They are [not equal].",
+  "4bd9dba0eb": "I *count* each group. / Not how they look. | 4, 4, 4. / They are [equal]. / It is [false].",
+  "91633c98f0": "*Equal* means the same / number in each group. | 3, 3, 2. / I draw [1] more. / [3] equal groups of [3].",
+  "11396bc2ca": "*Equal* means the same / number in each group. | Every plate has [5]. / They are equal. / I circle [Yes].",
+  "b749012317": "*Equal groups* have / the same number / in each group. | [3] equal groups / of [3].",
+  "c0641c9440": "*Equal* means the same / number in each group. | 2, 2, 3. / One ring has [3]. / I circle [No].",
+  "a44934d624": "*Equal groups* have / the same number / in each group. | [5] equal groups / of [4].",
+  "d3dd2806bc": "*Equal* means the same / number in each group. | b) has 3 and 3. / I circle [b)].",
+  "d35621a2ae": "*Equal* means the same / number in each group. | 5, 4, 5. / The middle has [4]. / I circle [No].",
+  "992bfab825": "*Equal groups* have / the same number / in each group. | [2] on each plate. / [3] equal groups of [2].",
+  "0c3addebd4": "I *count* each group. / Not how they look. | 5, 5, 5. / Each has [5]. / I circle [Yes].",
+  "185c500a13": "*Equal groups* have / the same number / in each group. | Each hand has [5]. / [2] equal groups of 5. / It is [true].",
+  "28c35a642d": "*Equal groups* have / the same number / in each group. | [2] equal groups / of [4]."
+ }
+}

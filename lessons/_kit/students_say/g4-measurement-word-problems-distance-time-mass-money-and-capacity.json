@@ -1,0 +1,30 @@
+{
+ "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+ "scripts": {
+  "09523eb466": "6 sevens is 5 sevens / and *1 more seven*. | 35 + 7 = [42]. / 6 × 7 = [42].",
+  "294784a392": "467 is between 460 and 470. / 7 ones: I *round up*. | 467 rounds to [470].",
+  "9204dc9974": "There are no tens or ones. / I *exchange* from the hundreds first. | 10 − 5 = [5]. / 500 − 365 = [135].",
+  "5364891026": "*Area* counts the squares inside. / 4 rows of 7. | 7 × 4 = [28]. / The area is [28] m².",
+  "2f4e395ad1": "*Kilo* means 1,000. | 1 kg = [1,000] g.",
+  "cf3f5d12b2": "The minute hand goes / *once around* in 1 hour. | 1 hour = [60] minutes.",
+  "5659ddc7df": "10 tens make 1 hundred. / I *exchange* when a place / has 10 or more. | 350 + 475 = [825].",
+  "e59ce95eeb": "I read it, / draw a *bar*, / then choose the operation. | I choose [+, −, × or ÷]. / I write [the unit].",
+  "94e7c02e75": "The bar shows 2 parts. / The whole is *unknown*, / so I add. | 650 + 650 = [1,300]. / Omar walks [1,300] m.",
+  "6737ef9f2e": "Time *passing*: / jump 1 hour, / then 30 minutes. | 1 hour: [5:15]. / 30 minutes more: [5:45] p.m.",
+  "fc695b1240": "*Total* means both together, / so I add. | Riyals: 4 + 2 = [6]. / Dirhams: 50 + 25 = [75]. / Total: QR [6.75].",
+  "7676ae25df": "I make the units *the same*. / 2 kg is 2,000 g. | 2,000 − 750 = [1,250]. / [1,250] g is left.",
+  "9581885844": "How many 250s / fit in 2,000? / That is *divide*. | 2,000 ÷ 250 = [8]. / I can fill [8] cups.",
+  "691662e3be": "*Change* is money back. / I take the cost / from QR 10. | 10.00 − 3.75 = [6.25]. / The change is QR [6.25].",
+  "a0599db841": "*4 equal parts* of 45, / so I multiply. | 45 × 4 = [180]. / [180] minutes is [3] hours.",
+  "18b0fbad95": "2 parts, / the whole is *unknown*, / so I add. | 25 + 25 = [50]. / The bus goes [50] km.",
+  "31fe2157c0": "*4 equal parts* of 150, / so I multiply. | 150 × 4 = [600]. / 4 apples are [600] g.",
+  "08fb48e2dc": "I jump to a *friendly time*, / 12:00, first. | 11:40 to 12:00 is [20]. / 12:00 to 12:15 is [15]. / 20 + 15 = [35] minutes.",
+  "1be68575be": "12 pounds shared / by 6 books. / 1 pound is *16 ounces*. | 12 ÷ 6 = [2] pounds. / 2 × 16 = [32] ounces.",
+  "519e7f6d40": "3 *equal cups* of 200 mL. / Then I take them / from 1,000 mL. | 3 × 200 = [600]. / 1,000 − 600 = [400] mL.",
+  "ce374f5443": "*Early* means / an earlier time. / I jump back to 7:00 first. | Back 15 minutes: [7:00]. / Back 5 more: [6:55] a.m.",
+  "2b3f64cf73": "I make the units *the same*. / 1 L is 1,000 mL. | 1,000 − 400 = [600]. / [600] mL is left.",
+  "dadf7693ae": "3 notebooks, same price: / *3 equal groups*. | 2.50 × 3 = [7.50]. / 3 notebooks cost QR [7.50].",
+  "996c120e36": "*2 equal parts* / of 3 fourths km. | 3 fourths + 3 fourths / = [6 fourths] km, / that is [1 and 2 fourths] km.",
+  "0f723e75eb": "First the *total cost*. / Then the change. | 6.50 × 2 = [13]. / The cost is QR [13]. / 20 − 13: change QR [7]."
+ }
+}

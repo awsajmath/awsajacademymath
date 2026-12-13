@@ -1,0 +1,31 @@
+{
+ "slug": "g5-similar-shapes",
+ "scripts": {
+  "9ce99c74f8": "7 × 12 is / 7 tens and *7 twos*. | 7 × 10 = 70. / 7 × 2 = 14. / 70 + 14 = [84].",
+  "a26813570c": "4,650 is *halfway*. / A 5 rounds up / to the next hundred. | 4,650 rounds to / [4,700].",
+  "98d82c2db4": "Angles in a quadrilateral / add to *360°*. | 90 + 90 + 100 = 280. / 360 − 280 = [80]°.",
+  "1d85ba3841": "Both are *fourths*. / I add the fourths. | 1 fourth + 2 fourths / = [3] fourths.",
+  "9eb24fc8d7": "Both are *fourths*. / I add the fourths. | 1 fourth + 2 fourths / = [3] fourths.",
+  "ce5111afee": "The *scale factor* is 2. / Every side × 2. | 5 × 2 = [10] cm.",
+  "b44a8013e5": "The *scale factor* is / the number I multiply by. | 3 × [2] = 6. / The scale factor is [2].",
+  "2600a5aa60": "*Divide* is sharing equally. / How many 4s in 12? | 12 ÷ 4 = [3].",
+  "8b28348690": "*Similar* means the same shape, / a different size. / Every side × the same number. | 3 × 2 = [6]. / 2 × 2 = [4]. / A and B are [similar].",
+  "88ec7e031f": "I match the / *corresponding* sides. / Every side × the same number. | 6 ÷ 3 = 2. / 4 ÷ 2 = 2. / [Similar], scale factor [2].",
+  "2fb266e0e1": "I find the *scale factor* / from a known pair. | 4 to 8 is × 2. / 5 × 2 = [10]. / x = [10] cm.",
+  "706b3fb235": "To the smaller shape, / I *divide* by the scale factor. | 10 to 5 is ÷ 2. / 6 ÷ 2 = [3] cm.",
+  "a1a53e16c2": "*Similar* means every side / × the same number. | A is 2 by 1. / B is 4 by 2. / I circle [B].",
+  "ba08b6b4eb": "*Turning* does not change / the shape. / Short with short, long with long. | 3 × 2 = 6. / 2 × 2 = 4. / Tiny is [false].",
+  "9741156cbd": "*Similar* needs multiply, / not add. | 4 × 2 = 8, not 6. / I circle [No].",
+  "ab40c6201a": "Every side × 2. / *Similar* means the same number. | 2, 3, 4 × 2 / = [4], [6], [8]. / I circle [a].",
+  "46de18551a": "The *scale factor* is / the number I multiply by. | 8 ÷ 4 = 2. / 2 ÷ 1 = 2. / The scale factor is [2].",
+  "a74cb01f4f": "*Similar* means every side / × the same number. | 9 ÷ 3 = 3. / 3 ÷ 1 = 3. / They are [similar].",
+  "84f9d28955": "*Similar* means every side / × the same number. | 5 × 2 = 10. / 2 × 2 = 4, not 3. / They are [not similar].",
+  "cdddf99e1c": "The *scale factor* is 3. / Every side × 3. | 4 × 3 = [12] cm. / 2 × 3 = [6] cm.",
+  "a030da6668": "*Similar* needs multiply, / not add. | [4 by 6], [6 by 9] / and [10 by 15]. / 3 by 4 is + 1.",
+  "1ee1e9f2ad": "Every side × 4. / *Perimeter* is the distance around. | B is [12] by [8]. / 12 + 8 + 12 + 8 / = [40] cm.",
+  "070db6e60b": "*Similar* means every side / × the same number. | 8 × 2 = 16. / 10 × 2 = 20. / [Yes], every side × [2].",
+  "86467471c5": "I find the *scale factor* / from a known pair. | 4 to 12 is × 3. / 6 × 3 = [18] cm.",
+  "d544e8bb31": "To the smaller shape, / I *divide* by the scale factor. | 6 to 3 is ÷ 2. / y = 8 ÷ 2 = [4]. / z = 10 ÷ 2 = [5].",
+  "cba88df71c": "A square has / *all sides equal*. / Every side × the same number. | All squares are [similar]. / I circle [Yes]."
+ }
+}

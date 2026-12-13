@@ -1,0 +1,29 @@
+{
+ "slug": "g4-understand-percentages",
+ "scripts": {
+  "b850bbeba5": "9 × 6 is / 9 *groups* of 6. / 10 sixes are 60. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "097cc347c6": "*Tenths* is the first place / after the point. | 7 tenths / = [0.7].",
+  "57f77ecbc2": "1 *fourth* is 1 of / 4 equal parts. | 32 ÷ 4 = [8]. / 1 fourth of 32 is [8].",
+  "fc85b03832": "10 ones make 1 ten. / 10 tens make 1 hundred. / I *exchange* twice. | 465 + 378 = [843].",
+  "410ef544d6": "A full *column* is 10. / Then I count on. | 10, 20, 21, 22, 23. / [23] out of 100 are shaded.",
+  "f5bad1a6ac": "*Divide* is sharing equally. / 10 groups of 10 / make 100. | 100 ÷ 10 = [10].",
+  "6520fe2ef4": "3 columns are / *30 out of 100*. | It is [30 hundredths], / or [3 tenths].",
+  "8a2430b215": "*Percent* means / out of 100. / 1 square is 1%. | 37 out of 100 / is [37]%.",
+  "f51980e93e": "*Percent* means / out of 100. / 4 columns are 40%. | 40 + 9 = [49]. / [49] out of 100 is [49]%.",
+  "47e6269eaa": "The whole is *100%*. / 10 equal parts, / so each part is 10%. | 100 ÷ 10 = [10]%. / 6 parts are [60]%.",
+  "28f6c36435": "74% is / 70% and 4%. / A full *column* is 10%. | I shade [7] columns / and [4] squares.",
+  "6452d7d316": "10 equal parts, / so each part is *10%*. | 6 parts are [60]%, not 6%. / Tiny is not right: [No].",
+  "cb55493938": "The *whole* is 100%. / I take away the shaded part. | Shaded is [65]%. / 100 − 65 = [35]. / [35]% is not shaded.",
+  "20295fc8f9": "*50%* is half. | 5 of 10 parts is half. / 1 of 2 parts is half. / I circle [d].",
+  "0f533052cd": "A full *column* is 10%. / Then I count on. | 20 + 8 = [28]. / [28]% is shaded.",
+  "a76bc0e085": "45% is / 40% and 5%. / A full *column* is 10%. | I shade [4] columns / and [5] squares.",
+  "e543772176": "The *whole* is 100 seats. / 100% take away / 15% empty. | 100 − 15 = [85]. / [85] seats are full.",
+  "0bd9908749": "*Percent* means / out of 100. | 24 out of 100 / is [24]%.",
+  "01f7640371": "10 equal parts, / so each part is *10%*. | 10, 20, 30. / 3 parts are [30]%.",
+  "d29d891b56": "A full *column* is 10%. / I count in tens. | 9 columns are / [90] out of 100. / It is [90]%.",
+  "a6831f8a7a": "10 equal parts, / so each part is *10%*. | 10, 20, 30. / 3 parts are [30]%.",
+  "a529fdf80e": "The *whole* is 100%. / 50% is half. / 1 tenth is 10%. | 100% is the whole: [True]. / 50% is half: [True]. / 3 tenths is 3%: [False].",
+  "16db5960f3": "25% is / *25 out of 100*. / 1 of 4 equal parts is 25%. | I circle [top] and [middle]. / 2 of 10 parts / is [20]%.",
+  "6c4ae1092c": "10 equal parts, / so each part is *10%*. | 7 parts are [70]%, not 7%. / Huan is not right: [No]."
+ }
+}

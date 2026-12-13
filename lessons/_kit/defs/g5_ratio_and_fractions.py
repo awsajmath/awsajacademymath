@@ -77,7 +77,7 @@ L = dict(
              a="a), c) and d)"),
         dict(stars=3, wide=True, prompt="Circle True or False.",
              work=tf_rows(f"In 2 : 3, the first part is 2/5.", f"1 : 1 means each part is 1/2.", f"In 1 : 2 : 3, the last part is 3/5."),
-             a="True · True · False (3/6)"),
+             a="True; True; False (3/6)"),
         dict(stars=3, wide=True, work=True, multistep=True,
              prompt=f"A drink is juice and water in the ratio 1 : 3. Find the fraction that is juice. The drink is 400 ml. Find how much juice there is.",
              a="1/4 is juice. 400 ÷ 4 = 100 ml of juice."),

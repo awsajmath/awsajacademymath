@@ -1,0 +1,30 @@
+{
+ "slug": "g1-write-numbers-to-100-in-expanded-form",
+ "scripts": {
+  "c19120c83a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "719945efbf": "Take away *to 10* first. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "d8da0ffbb3": "A rod is *1 ten*. / Count tens, then ones. | 6 tens and 2 ones / is [62].",
+  "388db13647": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, 30. / 3 tens and 5 ones / is [35].",
+  "819cc81212": "A rod is *1 ten*. / A cube is 1 one. | [5] tens / and [3] ones.",
+  "1903e0b772": "50 is *5 tens*. / 3 is 3 ones. | 50 + 3 = [53].",
+  "35950a0e1f": "I *count in 10s* / 4 times. | 10, 20, 30, 40. / 4 tens = [40].",
+  "6ac7c10aee": "5 tens / is *worth* 50. / 53 is 5 tens, 3 ones. | 53 is equal to / [50] plus 3.",
+  "e1693a9859": "53 is 5 tens, 3 ones. / 5 tens is *worth* 50. | 53 = [5] tens + [3] ones. / 53 = [50] + 3.",
+  "a951f363f7": "The digit's *place* / gives its value. / 7 tens is 70. | 76 = [70] + [6].",
+  "512266823c": "6 tens / is *worth* 60. | 64 is equal to / [60] plus 4.",
+  "b729be0853": "A rod is *1 ten*. / 8 tens is 80. | [8] tens and [1] one. / 80 + 1 = [81].",
+  "b8473e450e": "The *parts* / are 40 and 4. | 44 = [40] + 4.",
+  "9aeabc57e8": "80 is *8 tens*. / 4 is 4 ones. | 4 + 80 = [84], / not 48. / It is [false].",
+  "fc922c9eea": "3 tens / is *worth* 30. | 36 = [30] + 6.",
+  "8a88c624f5": "4 tens / is *worth* 40. | 42 = [40] + [2].",
+  "bdf3835dde": "The *parts* / are 20 and 9. | 29 = [20] + 9.",
+  "a2368c1fbc": "6 tens / is *worth* 60. | 68 = [60] + [8].",
+  "5908700845": "60 is *6 tens*. / 7 is 7 ones. | 7 + 60 = [67], / not 76. / It is [false].",
+  "c323112886": "60 is *6 tens*. / 7 is 7 ones. | 60 + 7 = [67].",
+  "7d8afaf1e3": "5 tens / is *worth* 50. | 52 = [50] + [2].",
+  "480af75665": "47 is / 4 *tens* and 7 *ones*. | I draw [4] tens / and [7] ones. / 47 = [40] + [7].",
+  "485ce59dc2": "The parts change places. / The *whole stays* the same. | [50 + 8] = 58. / [8 + 50] = 58.",
+  "f0e03f6f06": "4 tens / is *worth* 40. | 45 has [4] tens / and [5] ones. / So 45 = [40] + 5.",
+  "f096d43e59": "93 is 9 tens, 3 ones. / 9 tens is *worth* 90. | 93 = [90] + 3. / I circle [b)]."
+ }
+}

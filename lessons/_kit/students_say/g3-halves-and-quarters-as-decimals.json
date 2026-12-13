@@ -1,0 +1,29 @@
+{
+ "slug": "g3-halves-and-quarters-as-decimals",
+ "scripts": {
+  "9fd2d15532": "7 × 6 is / 7 *groups of* 6. | 5 × 6 = 30. / 30 + 12 = [42]. / So 7 × 6 = [42].",
+  "2eeca88ed7": "*Hundredths* means / 100 equal parts / in the whole. | 36 hundredths / is [36/100].",
+  "17ccf792cf": "Not enough ones: / I *exchange* across the 0. / 4 hundreds, 9 tens, 13 ones. | 13 − 7 = [6]. / 503 − 247 = [256].",
+  "d79fb0d4e2": "*Divide undoes* multiply. | 8 × 6 = 48, / so 48 ÷ 6 = [8].",
+  "642010e0dd": "*1 fourth* is / 1 of 4 equal parts. | 1 fourth / is [1/4].",
+  "02e955e1c2": "50 hundredths / fill 5 columns. / 5 columns is *5 tenths*. | 50 hundredths / is [0.5].",
+  "1d68c9a5e7": "*Half* of 10 equal parts / is 5 parts. | 1 half / is [5] tenths.",
+  "f826339709": "*1 fourth* is / 1 of 4 equal parts. | 1 fourth / is [1/4].",
+  "47960ab205": "A hundred square / is *1 whole*. / Half is 50 squares. | 1 half is [0.5]. / 1 fourth is 25 squares: [0.25]. / 3 fourths is [0.75].",
+  "ce54521b64": "Half the square / is *50* of 100 squares. / A fourth is 25 squares. | 1 half = [0.5]. / 1 fourth = [0.25].",
+  "0a2c1e3323": "3 fourths is / 1 half / and *1 fourth*. | 50 + 25 = [75] hundredths. / 3 fourths = [0.75].",
+  "7e09038323": "Half way is 0.5. / Then *half way* again. | A is [0.25]. / B is [0.5]. / C is [0.75].",
+  "d83f3ffd0e": "1 fourth is / *25* of 100 squares. | 1 fourth is [0.25], / not 0.4. / Tiny is [not right].",
+  "3fd70a6440": "3 fourths is / *75* hundredths. / Not the same digits. | 3 fourths = [0.75]. / I circle [b].",
+  "930fb68d2a": "A fourth / of 100 squares / is *25*. | I shade [25] squares. / 1 fourth = [0.25].",
+  "21ec053c1c": "I think / in *hundredths*. | 1 half = 50 hundredths = [0.5]. / 3 fourths = 75 hundredths = [0.75].",
+  "92110191ea": "*Hundredths* have 2 digits / after the point. | 52 hundredths = [0.52]. / 0.39 = [39/100].",
+  "e4afe21444": "25 squares / is *1 fourth* / of the hundred square. | 25 hundredths = [1/4]. / 75 hundredths = [3/4].",
+  "8c9ebaa68a": "3 fourths is / 1 half / and *1 fourth*. | 50 + 25 = [75] hundredths. / 3 fourths = [0.75].",
+  "97769b880d": "I think / in *hundredths*. | 1 half = [0.5]. / 1 fourth = [0.25]. / 3 fourths = [0.75].",
+  "431dd7b62c": "0.25 is / *25 hundredths*. | 0.25 = [1 fourth].",
+  "11e995d58b": "*Half* the square / is 50 hundredths. | [0.5], [50/100] and [5/10] / are 1 half. / 0.2 and 0.12 are not.",
+  "d353f87c22": "I think / in *hundredths*. | 1 fourth = 0.4: [false]. / 3 fourths = 0.75: [true]. / 0.5 = 1 half: [true].",
+  "6877024136": "QR 1 is / *4 fourths*. / 1 fourth is QR 0.25. | He spends QR [0.25]. / 1 − 0.25 = [0.75]. / QR [0.75] is left."
+ }
+}

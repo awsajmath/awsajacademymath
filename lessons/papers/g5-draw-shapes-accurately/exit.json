@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Draw shapes accurately",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Draw_shapes_accurately-exit-1",
+   "n": 1,
+   "prompt": "Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.",
+   "kind": "number",
+   "answer_line": "The 3rd angle is ___ °.",
+   "read_aloud": "Say: \"Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.\"",
+   "ccss": "4.G.A.1, 4.MD.C.6",
+   "source_lesson": {
+    "title": "Draw shapes accurately",
+    "url": "lessons/g5-draw-shapes-accurately/",
+    "problem": "Exit 1"
+   },
+   "answer": "65",
+   "answer_full": "65",
+   "work": "<div class=\"drawbox\"></div><p class=\"frame\">The 3rd angle is <span class=\"box\"></span>°.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we draw a triangle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Draw_shapes_accurately-exit-2",
+   "n": 2,
+   "prompt": "Which tool do you use to draw a 45° angle? Circle.",
+   "kind": "text",
+   "answer_line": "a) a ruler b) a protractor c) squared paper",
+   "read_aloud": "Say: \"Which tool do you use to draw a 45° angle? Circle.\"",
+   "ccss": "4.G.A.1, 4.MD.C.6",
+   "source_lesson": {
+    "title": "Draw shapes accurately",
+    "url": "lessons/g5-draw-shapes-accurately/",
+    "problem": "Exit 2"
+   },
+   "answer": "b) a protractor",
+   "answer_full": "b) a protractor",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) a ruler</span><span class=\"ch\">b) a protractor</span><span class=\"ch\">c) squared paper</span></p>",
+   "teacher": {
+    "introduce": "In this problem we choose a tool.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

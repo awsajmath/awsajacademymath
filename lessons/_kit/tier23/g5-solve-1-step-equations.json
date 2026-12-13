@@ -1,0 +1,30 @@
+{
+ "slug": "g5-solve-1-step-equations",
+ "lines": {
+  "1ac0514ddb": "Give the fact: 8 × 7 = 56 is written. Student says 56 ÷ 8.",
+  "eb660ddfe4": "Smaller: 6 × 2 first (12). Then double it for 6 × 4.",
+  "361fdf740d": "Give the first step: 9 pens is 3 times 3 pens is written. Student does 6 × 3.",
+  "9f6e4793cd": "Partly done: the ones (11 − 4 = 7) are written. Student does the tens, exchanging from the thousands first.",
+  "6c96739d36": "Choice of 2: × 3 or ÷ 3. Ask, which undoes × 3?",
+  "7fdd629853": "Give the fact: 7 + 5 = 12 is written. Ask, what is the missing number?",
+  "017dfe60be": "Point: student counts the parts (3) and says each part is a. Then 3a.",
+  "6ce7562627": "Act it out: put x and 3 counters on one pan, 8 on the other. Take 3 off each pan.",
+  "da7ff80837": "Smaller: x + 1 = 4 first (take 1 off both sides). Then x + 3 = 8.",
+  "681f07f724": "Give the fact: 3 × 3 = 9 is written. Ask, what is 1 cube?",
+  "97b3537176": "Point: student touches the 4 parts of 5 and counts in 5s: 5, 10, 15, 20.",
+  "41d5bb73b6": "Give the first step: the inverse is − 6 is written. Student does 13 − 6.",
+  "9578220620": "Give the fact: 4 × 5 = 20 is written. Student says a.",
+  "d96cd27e4a": "Choice of 2: + 3 or − 3, which undoes + 3? Then check 8: is 8 + 3 equal to 5?",
+  "83b0449b09": "Smaller: input + 2 gives 5 first (5 − 2 = 3). Then + 9 gives 20.",
+  "3a4f2e0bf2": "Give the first step: the inverse is − 7 is written. Student does 15 − 7.",
+  "2ac6b73f93": "Give the fact: 5 × 7 = 35 is written. Student says b.",
+  "b39f2cd5d2": "Point: student touches the parts 10 and 4 on the bar, then says the whole.",
+  "619ff1e47c": "Choice of 2: × 6 or ÷ 6, which undoes × 6? Then 42 ÷ 6.",
+  "a5fd694dad": "Prerequisite first: p − 2 = 3 (p is the whole: 3 + 2 = 5). Then 12 = p − 6.",
+  "a4ff4a943b": "Give the first step: the inverse is × 3 is written. Student does 9 × 3.",
+  "24a21b2b47": "Choice of 2: + 8 or − 8, which undoes − 8? Then check 12: is 12 − 8 equal to 20?",
+  "7220b46645": "Give the first step: 3b = 12 is written. Student does 12 ÷ 3.",
+  "19034d69d3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7f074905d2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

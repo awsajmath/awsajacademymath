@@ -1,0 +1,23 @@
+{
+ "slug": "pk-create-own-pattern-rules",
+ "scripts": {
+  "330ce0d1e0": "I touch each star / *once*. | 1, 2, 3, 4, 5, 6. / [6] stars.",
+  "03b4dee3b4": "A *double* is the same / on each side. | 3 and 3. / [The first ladybug].",
+  "c4b1e6de66": "*Under* means below. | The ball is under. / [The second picture].",
+  "554c4fa823": "The *heavier* side / goes down. | [The melon] / is heavier.",
+  "1479e9188d": "The *repeat* goes / again and again. | Red, red, blue. / [The red, red, blue card].",
+  "ddbbea8a79": "Stone, stick, / stone, stick. / After stone comes *stick*. | [The stick] / comes next.",
+  "ca8aac1a02": "I choose a *rule*. / I do it / again and again. | My rule repeats. / It is [a pattern].",
+  "ddb17abc73": "The *rule* is the part / that goes again. | The rule is / [green, blue, red].",
+  "e1fad3d6ed": "I choose a *rule*. / I do it again. | Stick, stone, stone. / [Again and again].",
+  "8f2a38166f": "The *rule* tells / what comes next. | Red, red, blue. / I need [red, red, blue].",
+  "05710b59e8": "A pattern goes / *again and again*. / 1 go is not a pattern. | [Not yet]. / Do the rule again: / cup, cup, spoon.",
+  "d92d8a2a50": "Round and round. / It can *start anywhere*. | The rule is / [red, yellow].",
+  "8c73b788e5": "I find the part / that goes *again*. | Palm, palm, camel. / The rule is / [palm, palm, camel].",
+  "8f7f77ca21": "I follow the *rule* / all the way around. | [Blue, yellow, blue, yellow], / around the plate.",
+  "c07ff26b58": "My *rule* is the same / every time. | My 2 colors / go [the same] / in all 3 boxes.",
+  "22ef5fad9a": "I choose a *rule*. / I do it / again and again. | I say my rule. / It goes [again and again].",
+  "91e2f659b2": "The rule is / star, flower. / It goes *again and again*. | Star, flower, star, flower. / [The top line].",
+  "a2a0cd2890": "A rule can have / *3 parts*. / Same order every time. | My 3 colors / go [the same] / in both boxes."
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Compare_digit_values-exit-1",
+   "n": 1,
+   "prompt": "Which number has an 8 worth 1/10 of the 8 in 157.82? Circle it.",
+   "kind": "text",
+   "answer_line": "a) 82.4 b) 3.08 c) 618.5 d) 0.8",
+   "read_aloud": "Say: \"Which number has an 8 worth 1/10 of the 8 in 157.82? Circle it.\"",
+   "ccss": "5.NBT.A.1",
+   "source_lesson": {
+    "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+    "url": "lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+    "problem": "Exit 1"
+   },
+   "answer": "b) 3.08 (0.08 is 1/10 of 0.8)",
+   "answer_full": "b) 3.08 (0.08 is 1/10 of 0.8)",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 82.4</span><span class=\"ch\">b) 3.08</span><span class=\"ch\">c) 618.5</span><span class=\"ch\">d) 0.8</span></p>",
+   "teacher": {
+    "introduce": "In this problem we find an 8 worth one tenth of the 8 in 157.82.",
+    "ell": "Read “one tenth of” aloud.",
+    "tier2": "Read aloud; give a place value chart with decimals."
+   }
+  },
+  {
+   "id": "G5_Compare_digit_values-exit-2",
+   "n": 2,
+   "prompt": "Compare the 4 in the ones place and the 4 in the tenths place.",
+   "kind": "number",
+   "answer_line": "4 = ___ × 0.4",
+   "read_aloud": "Say: \"Compare the 4 in the ones place and the 4 in the tenths place.\" Point to the picture.",
+   "ccss": "5.NBT.A.1",
+   "source_lesson": {
+    "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+    "url": "lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+    "problem": "Exit 2"
+   },
+   "answer": "10 (4 is 10 times 0.4)",
+   "answer_full": "10 (4 is 10 times 0.4)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 216 112\" width=\"216\" height=\"112\"><rect x=\"4\" y=\"6\" width=\"104\" height=\"38\" fill=\"#fff3c4\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"56.0\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"44\" width=\"104\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"56.0\" y=\"87.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"108\" y=\"6\" width=\"104\" height=\"38\" fill=\"#fde0c8\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"160.0\" y=\"31.0\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tenths</text><rect x=\"108\" y=\"44\" width=\"104\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"160.0\" y=\"87.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><circle cx=\"108\" cy=\"94\" r=\"6\" fill=\"#222\"/></svg>",
+   "work": "<p class=\"frame\">4 = <span class=\"box\"></span> × 0.4</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We compare the 4 in the ones place and the tenths place.",
+    "ell": "Remind once: read the place first.",
+    "tier2": "Let students point to the chart columns."
+   }
+  }
+ ]
+}

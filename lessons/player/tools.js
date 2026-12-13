@@ -630,6 +630,7 @@
       const r = Math.floor(dh / 100), d = dh % 100;
       if (G() >= 4) return 'QR ' + r.toLocaleString('en-US') + (d ? '.' + String(d).padStart(2, '0') : '');
       if (G() === 3) return r && d ? 'QR ' + r.toLocaleString('en-US') + ' and ' + d + ' dh' : r ? 'QR ' + r.toLocaleString('en-US') : d + ' dh';
+      if (items.length && items.every(it => it.note) && !d) return qr(r);   // only notes: riyals (QR 30), not 3,000 dirhams
       return dh.toLocaleString('en-US') + (dh === 1 ? ' dirham' : ' dirhams');
     };
     const setup = () => {
@@ -1202,7 +1203,7 @@
   // which stay selectable with ⚙ "New tools (beta)" off)
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;
-    if (me) ['tk/tk.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/tk.js', 'tk/hop.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
     if (me) ['tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel.js', 'tk/column.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 1 part B: multiplication chart, array, equal groups, 2D shapes
@@ -1210,7 +1211,7 @@
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
     if (me) ['tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/hands.js', 'tk/fingers.js', 'tk/calendar.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // the first planned tools, built (tk/p1.js: shared helpers and styles for base10, fractionstrips, countmat)
-    if (me) ['tk/p1.js', 'tk/base10.js', 'tk/fractionstrips.js', 'tk/countmat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
+    if (me) ['tk/p1.js', 'tk/base10.js', 'tk/fractionstrips.js', 'tk/countmat.js', 'tk/storymat.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 4: the data, rule and classroom tools (tk/w4.js: shared helpers and styles for these tools)
     if (me) ['tk/w4.js', 'tk/dice.js', 'tk/position.js', 'tk/tally.js', 'tk/lineplot.js', 'tk/ruletable.js', 'tk/functionmachine.js', 'tk/factorpairs.js', 'tk/sorter.js', 'tk/barchart.js', 'tk/turns.js', 'tk/volume.js', 'tk/timer.js'].forEach(f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>'));
     // wave 3: the measures, shapes and fractions tools (tk/w3.js: shared helpers and styles for these tools)

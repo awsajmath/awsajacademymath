@@ -1,0 +1,30 @@
+{
+ "slug": "g3-describe-position-using-coordinates",
+ "lines": {
+  "3cc3c2141d": "Give the fact: 10 × 3 = 30 is written. Student takes away 1 group of 3.",
+  "6dff736e66": "Prerequisite first: 12 − 8 alone. Then 62 − 28 with the exchange.",
+  "85db6b030f": "Choice of 2: show 1 half and 1 fourth first. Ask, which part is greater? Then 1 third and 1 fifth.",
+  "844d19e7e1": "Smaller: a 2 by 1 rectangle first, 2 + 1 + 2 + 1. Then 6 by 4.",
+  "2a2b78c6da": "Choice of 2: show only line A and line B. Ask, which goes across like the floor?",
+  "949bd6663e": "Choice of 2: show only line A and line B. Ask, which goes up like a wall?",
+  "54dcaa49bb": "Smaller: arrow at 2 first. Count the jumps from 0, then find 5.",
+  "c06fc876cd": "Act it out: walk 4 steps across the floor, then 1 step forward for up. Say (4, 1). Then walk (1, 4).",
+  "9d44c1da13": "Give the first step: the across number 4 is written. Student counts up only.",
+  "20c35664ba": "Fewer: show only the star and the hexagon. Ask, how far up is each?",
+  "055cca0f9c": "Prerequisite first: 0 means none. Ask, how many steps up? Then write (2, 0).",
+  "f1b957760d": "Give the first step: 2 across is written. Student counts up, then picks Sara or Omar.",
+  "479b36a6d1": "Fewer: do A only. Then B. Do C last and say 0 up.",
+  "f703a465ee": "Fewer: do the cross only. Give the across number 2 first.",
+  "0782c683e5": "Fewer: do A and C only. Ask, what is the same?",
+  "5b07cbf3f0": "Give the first step: the across number 3 is written. Student counts up.",
+  "9e9229be89": "Fewer: do 2 points, A and B. Say across, then up.",
+  "1aaa0688f1": "Prerequisite first: ask, how many steps across to the y-axis? (0). Then read the up number.",
+  "d4b2355ca8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f0166f420a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c03ac2f7d1": "Fewer: do A only. Say across, then up.",
+  "634fd36ef3": "Choice of 2: across or up? Point to the 5 in (5, 2).",
+  "90e871b027": "Fewer: do H only, on the x-axis: 4 across, 0 up. Then G.",
+  "91ecdb1fbe": "Fewer: do the triangle only (3, 4). Then the square.",
+  "5e03f41c88": "Partly done: (1, 6) is written. Student finds the other 2 vertices."
+ }
+}

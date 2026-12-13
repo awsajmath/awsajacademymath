@@ -1,0 +1,30 @@
+{
+ "slug": "g3-tenths-as-decimals",
+ "scripts": {
+  "9b4bdf707e": "7 × 4 means / 7 equal *groups* of 4. | 7 × 4 = [28].",
+  "6b22d78725": "*Ones under ones*. / 14 ones: I exchange / 10 ones for 1 ten. | Ones [4], tens [7], / hundreds [8], thousands [3]. / 2,346 + 1,528 = [3,874].",
+  "dd7993d5af": "Same numerator. / *More equal parts* / means smaller parts. | 4 sevenths is [greater] / than 4 ninths.",
+  "67b196279c": "1 hour is *60 minutes*. / Half an hour is half of 60. | Half of 60 is [30]. / [30] minutes.",
+  "97343c4ad2": "10 equal parts / are *tenths*. | [3] parts are shaded. / That is [3 tenths].",
+  "a72d70b05a": "10 of one place / make *1 of the next* place. | [10] ones make 1 ten.",
+  "b765ba4b38": "0 to 1 in *10 equal steps*. / Each step is 1 tenth. | Each interval / is [1 tenth].",
+  "bb05d39a57": "The digit after / the *decimal point* / shows the tenths. | 3 tenths = 3/10 = [0.3]. / They are the same amount.",
+  "42b4a7a527": "0.1 means 0 ones / and *1 tenth*. | 1 tenth = 1/10 = [0.1]. / I say: zero point one.",
+  "5feb1f76ec": "One amount, / *three names*. | [8 tenths], [8/10], / and [0.8].",
+  "5c4d8ea2d8": "The line goes / from 0 to 1. / Each step is *0.1*. | 0.1, 0.2, 0.3. / The arrow is at [0.3].",
+  "3843bf401b": "Each counter / is *1 tenth*. | 0.1, 0.2, 0.3, 0.4. / 4 tenths is [0.4].",
+  "3d3a700539": "I shade 6 / of the *10 parts*. | 6 tenths is [0.6].",
+  "d3f8d9d457": "*10 tenths* make 1 whole. / I exchange 10 tenths for 1 one. | 10 tenths = [1], not 0.10. / It is [false].",
+  "816f399c35": "0.5 is *halfway*. / I count on or back. | 0.7 is at the [7th] mark. / 0.2 is at the [2nd] mark.",
+  "0c6148a4d5": "5 of *10 parts*. | 5 tenths is [0.5].",
+  "9008531d75": "The tenths digit / and the *numerator* / are the same. | 2/10 = [0.2]. / 0.9 = [9/10].",
+  "81778a9224": "Each counter / is *1 tenth*. | 7 counters: [0.7]. / That is [7 tenths].",
+  "10db867c93": "I *count in tenths* / from 0. | 4 marks: [0.4]. / 9 marks: [0.9].",
+  "24b64c6afe": "Same amount, / *two names*. | 7 tenths = [7/10] = [0.7].",
+  "7d18712506": "10 intervals: / *tenths*. / I count from 0. | 6 steps. / The arrow is at [0.6].",
+  "56e77e32ed": "3 tenths is / 0 ones and *3 tenths*. | 0, point, 3. / I circle [0.3].",
+  "addf63847f": "Is it 5 tenths? / *Same amount*, / different names. | I circle [5/10] / and [0.5].",
+  "f711e80a42": "All are tenths. / I *compare* the tenths digits. | 2, 4, 7, 9. / [0.2], [0.4], [0.7], [0.9].",
+  "0902da6581": "*10 tenths* / make 1 whole. | 10 tenths = [1]. / I circle [1]."
+ }
+}

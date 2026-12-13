@@ -1,0 +1,29 @@
+{
+ "slug": "g4-decimals-up-to-2-decimal-places",
+ "scripts": {
+  "61a89a3ba6": "8 sevens is / *double* 4 sevens. / 4 × 7 = 28. | 28 + 28 = [56]. / 8 × 7 = [56].",
+  "732482f70c": "More equal parts / means *smaller parts*. | 1 third is [greater] / than 1 fifth.",
+  "69c8dea503": "35 is *30 and 5*. / I multiply each part. | 30 × 4 = [120]. / 5 × 4 = [20]. / 35 × 4 = [140].",
+  "30c6f11785": "No tens, so I *exchange* / 1 hundred for 10 tens. / Then 1 ten for 10 ones. | 16 − 8 = [8]. / 406 − 258 = [148].",
+  "548fd3670f": "10 *equal parts*. / 3 parts are shaded. | [3 tenths] / are shaded.",
+  "3e2e37b877": "10 tenths fill / *1 whole*. | 10 tenths = [1] whole.",
+  "6f0884f2f7": "The 7 goes in the *tenths*, / after the point. | 7 tenths = [0.7].",
+  "ff0d394553": "1 whole is 10 tenths. / 1 tenth is / *10 hundredths*. | 1 tenth = [10] hundredths.",
+  "ea27062274": "1 column is *1 tenth*. / 1 square is *1 hundredth*. | [3] tenths and [5] hundredths / is [0.35].",
+  "7ed447a6b2": "An empty column / needs a *0*. | 4 ones, 0 tenths, / 6 hundredths / is [4.06].",
+  "5fd6a8e2ce": "0.83 is *8 tenths* / and 3 hundredths. | 83 hundredths = 80 + [3] hundredths. / 0.83 = [8] tenths / and [3] hundredths.",
+  "ff5c5f195a": "I *exchange* 1 tenth / for 10 hundredths. | 0.83 = 7 tenths / and [13] hundredths.",
+  "331944ebf3": "There are *0 tenths*. / The 0 holds the place. | 7 ones and 2 hundredths / is [7.02]. / I circle [No].",
+  "9b598f5bc5": "The *tenths* are / first after the point. | [0.53] has 5 tenths. / I circle [c].",
+  "76c41e3fc1": "0 ones, *2 tenths*, / 3 hundredths. | The number is [0.23].",
+  "892a324b41": "Each mark is *1 tenth*. / Hundredths are / between the marks. | A [on 0.4]. B [past 0.5]. / C [after 0]. D [before 0.9].",
+  "e49766f054": "The *ones* place / has the most value. | The greatest is [5.20]. / The least is [0.25].",
+  "7b77858807": "0 ones, *5 tenths*, / 6 hundredths. | The number is [0.56].",
+  "0406b8e350": "The digit's *place* / gives its value. / The 7 is in the hundredths. | The value is [0.07], / [7 hundredths].",
+  "895e4380a9": "0 full columns: 0 tenths. / 8 squares: *8 hundredths*. | The shaded part / is [0.08].",
+  "b1b357782d": "I put each digit / in its *column*. | 3 tenths, 5 hundredths is [0.35]. / 8 tenths, 6 hundredths is [0.86].",
+  "87a012c6cf": "The digit's *place* / gives its value. | In 14.8: [4 ones]. / In 8.04: [4 hundredths]. / In 42.03: [4 tens].",
+  "f0d3220b31": "5 tenths is / *50 hundredths*. / 3 tenths is 0.3. | 0.5 = 0.50 is [true]. / 3 tenths = 0.03 is [false]. / 1.07 is [true].",
+  "9ec2a7d754": "The digit's *place* / gives its value. / The 8 is in the hundredths. | 5.08 has [0] tenths. / Huan is [not right]."
+ }
+}

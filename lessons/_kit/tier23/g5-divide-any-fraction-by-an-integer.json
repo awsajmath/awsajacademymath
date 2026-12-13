@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-any-fraction-by-an-integer",
+ "lines": {
+  "ca34cd291e": "Give the fact: 8 × 5 = 40 is written. Student adds 1 more 8.",
+  "a6ed88328b": "Smaller: 3 × 1 fifth first, then 3 × 2 fifths.",
+  "24ab5a1400": "Smaller: plot (1, 2) first. Say across first, then up.",
+  "d74238f952": "Smaller: write 27 hundredths as 0.27 first. Then put 4 in the ones.",
+  "f2b2232f52": "Prerequisite first: 8 ÷ 4 = 2. Then 8 ninths ÷ 4.",
+  "10fca84504": "Smaller: 1 fifth = ? tenths first (2). Then 2 fifths.",
+  "5304e25048": "Prerequisite first: fold 1 strip in 2 and 1 in 4. Ask, which part is smaller?",
+  "ab16fdd164": "Say it first: student says split every part. Then fold fourths in 2 and count 8.",
+  "226c6c5e00": "Prerequisite first: 1 half ÷ 2 = 1 fourth. Then 1 fourth ÷ 2.",
+  "1caa62cc3b": "Smaller: 1 fifth ÷ 2 = 1 tenth first. Then 3 fifths ÷ 2.",
+  "a105157c2c": "Give the first step: 2 thirds = 8 twelfths is written. Student shares 8 twelfths into 4.",
+  "7a309e529b": "Smaller: 1 third ÷ 2 first (1 sixth). Then 1 third ÷ 4.",
+  "e241c7ddeb": "Smaller: 1 fifth ÷ 3 first (1 fifteenth). Then 4 fifths ÷ 3.",
+  "406169eedf": "Prerequisite first: which is greater, 3 fourths or 3 eighths? Then ask, can dividing make it greater?",
+  "ec42b0d9c1": "Smaller: 1 fifth ÷ 4 first (1 twentieth). Then 3 fifths ÷ 4.",
+  "6718981f89": "Prerequisite first: 1 half ÷ 2 = 1 fourth. Then 1 half ÷ 3.",
+  "c5d68d3f92": "Fewer: do 4 ninths ÷ 2 by sharing the numerator only. Then ask, is 4 eighteenths the same?",
+  "f4aaac300c": "Give the first step: 2 thirds of a liter is written. Student does 2 thirds ÷ 4.",
+  "74caf37ca9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "76be2b0034": "Smaller: 1 seventh ÷ 3 first (1 twenty-first). Then 2 sevenths ÷ 3.",
+  "4b4e7e63a4": "Fewer: do 1 sixth ÷ 2 only. Give the fact: 6 × 2 = 12.",
+  "6a76037a6a": "Fewer: check 1 sixth ÷ 2 = 1 third only. Ask, is 1 third less than 1 sixth?",
+  "695e8cf483": "Fewer: do line 2 only. Give the fact: 5 × 3 = 15.",
+  "396aab54fe": "Prerequisite first: which is smaller, 1 seventh or 1 fourteenth? Then 3 sevenths ÷ 2.",
+  "4d8f3d93be": "Smaller: 1 third ÷ 3 first (1 ninth). Then 2 thirds ÷ 3."
+ }
+}

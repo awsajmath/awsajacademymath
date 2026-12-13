@@ -1,0 +1,31 @@
+{
+ "slug": "g1-flexibly-partition-numbers-to-100",
+ "scripts": {
+  "3713bcd991": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "f395c23320": "*Double* means / the same again. / 8 needs 2 to make 10. | 8 + 2 = 10. / 10 + 6 = [16]. / Double 8 is [16].",
+  "b4fe497238": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, / then 21, 22, 23, 24, 25. / There are [25].",
+  "14a19cf234": "*Half past*: / the long hand / points to 6. | The short hand is past 9. / It is half past [9].",
+  "62665d5a47": "A rod is *1 ten*. / A cube is *1 one*. | [4] tens / and [5] ones.",
+  "fbe9d58977": "45 is 4 tens, 5 ones. / *Tens and ones*. | 45 = 40 + [5].",
+  "5669d13e7f": "3 tens is 30. / *Tens and ones* together. | 30 and 2 / is [32].",
+  "b01fe50257": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 35 = 20 + [15]. / 2 tens and 15 ones / is still [35].",
+  "7020e56aca": "35 is 3 tens, 5 ones. / *Tens and ones*. | 35 = 30 + [5].",
+  "d2bb195a55": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 35 = 20 + [15].",
+  "b082aeab9e": "46 has 4 tens. / I use 3 tens. / 1 ten joins *the ones*. | 10 + 6 = 16. / 46 = 30 + [16].",
+  "3063ad11e4": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 3 tens and [17] ones. / 47 = 30 + [17].",
+  "aa8f9d2e42": "3 tens and 12 ones. / *Tens and ones* together. | 42 = 30 + [12].",
+  "081bdc09f2": "64 has 6 tens. / I use 5 tens. / 1 ten joins *the ones*. | 10 + 4 = 14. / 64 = 50 + [14].",
+  "5eb0c00f12": "40 + 6 is 46, / not 56. / *Check* the ones. | It is [false]. / 56 = 40 + [16].",
+  "1bd1880db5": "1 ten and 17 ones. / *Tens and ones* together. | 27 = 10 + [17].",
+  "f6d31a8a75": "2 tens and 16 ones. / *Tens and ones* together. | 36 = 20 + [16].",
+  "c468a62e4a": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 53 = 50 + [3]. / 53 = 40 + [13].",
+  "b55cad56ea": "3 tens and 4 tens / is *7 tens*. | 30 + 40 = [70], / not 74. / It is [false].",
+  "932ad1d499": "38 has 3 tens. / I use 2 tens. / 1 ten joins *the ones*. | 10 + 8 = 18. / 38 = 20 + [18].",
+  "09adc4b683": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 45 = 40 + [5]. / 45 = 30 + [15].",
+  "db27282bda": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 63 = 50 + [13]. / 63 = 40 + [23].",
+  "dbd5a3ebe3": "Each way / must *make 52*. | I circle [40 + 12], / [30 + 22] and [20 + 32]. / 50 + 20 is [70].",
+  "edf491c7e4": "2 tens and 15 ones. / *Tens and ones* together. | 20 + 15 = [35]. / I circle [b].",
+  "bd646dad2a": "81 is 8 tens. / 21 uses 2 tens. / *6 tens* are left. | 81 = [60] + 21.",
+  "e7fd8d6ec4": "2 tens and 13 ones. / *Tens and ones* together. | 20 + 13 = [33], / not 213. / It is [false]."
+ }
+}

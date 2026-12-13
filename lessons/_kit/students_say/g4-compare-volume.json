@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-volume",
+ "scripts": {
+  "65415cc9b3": "6 × 4 is / *6 groups* of 4. | 4, 8, 12, 16, 20, 24. / 6 × 4 = [24].",
+  "5084e8a15d": "Further right / on the number line / is *greater*. | −3 is further right. / [−3] is greater than −7.",
+  "80c8154b37": "10 ones make 1 ten. / I *exchange* 10 ones for 1 ten. | 8 + 5 = 13. / 438 + 275 = [713].",
+  "7a64f883a9": "*Area* counts the squares inside. / 4 rows of 6. | 6 × 4 = [24]. / The area is [24] cm².",
+  "4ba51f7b5a": "8 is *less than* 12. | 8 [<] 12.",
+  "65cae9f11c": "I touch each cube *once*. | There are [4] cubes.",
+  "a2bba51655": "4 × 3 is / *3 groups* of 4. | 4, 8, 12. / 4 × 3 = [12].",
+  "faa480747f": "*Volume* is the space / a shape takes up. / Each cube is 1 cm³. | A is [5] cm³. / B is [7] cm³. / [B] has the greater volume.",
+  "05e658a790": "Each cube is 1 cm³. / I count the *cubes*. | A = [5] cm³. / B = [7] cm³. / [B] has the greater volume.",
+  "00d9e3d0a3": "*Taller* does not mean / greater volume. / I count the cubes. | A is [6] cm³. / B is [8] cm³. / Amir is [false].",
+  "b37f763d4c": "Every *layer* is the same. / 1 layer is 6 cubes. / There are 2 layers. | 6 × 2 = [12]. / The volume is [12] cm³.",
+  "1a5d2585fb": "Different shapes can have / the *same volume*. | A is [6] cm³. / B is [6] cm³. / A [=] B.",
+  "b7cfacc25a": "A is 1 layer of 8. / B is 3 *layers* of 4. | A is [8] cm³. / B: 4 × 3 = [12] cm³. / A [<] B.",
+  "60dd19348d": "More cubes of the same size / means a *greater volume*. | A is [4], B is [7], / C is [6] cm³. / I circle [b].",
+  "03f9a6232d": "I count only when / the cubes are the *same size*. | Jo's cubes are [bigger]. / Jo is [false].",
+  "6c91c57577": "I count each cube *once*. | 3 on the bottom, / 3 on top. / The volume is [6] cm³.",
+  "f2abd4135b": "*Taller* is not / always greater. | A is [5] cm³. / B is [6] cm³. / A [<] B.",
+  "26f29a3f18": "More cubes of the same size / means a *greater volume*. | A is [7] cm³. / B is [9] cm³. / I circle [B].",
+  "c3a5d7a9b5": "Every *layer* is the same. / 1 layer is 4 by 2. / There are 2 layers. | 1 layer is [8] cubes. / 8 × 2 = [16]. / The volume is [16] cm³.",
+  "4cddebabb1": "Greater than 12 / and *less than* 18. | It could be [13], [14], [15], / [16] or [17] cm³.",
+  "085fbc710e": "The cubes are the same size. / More cubes is a *greater volume*. | A is [5] cm³. / B is [6] cm³. / A [<] B.",
+  "d528d2dd6e": "Every *layer* is the same. / 3 layers of 4 cubes. | 4 × 3 = [12]. / The volume is [12] cm³.",
+  "27660371ba": "Some cubes are hidden. / I count by *layers*. | 1 layer: 4 × 3 = [12]. / 12 × 2 = [24]. / The volume is [24] cubic inches.",
+  "0a7eeebfa8": "I find each volume / by *layers*. | A: 6 × 2 = [12] cm³. / B: 4 × 2 = [8] cm³. / A [>] B.",
+  "fa7f0df167": "Length × width × height / is the *volume*. | 4 × 3 = [12]. / 12 × 2 = [24]. / 4 cm, 3 cm, [2] cm works."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+ "lines": {
+  "69cc8f9b5f": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "baeafddf1c": "Give the fact: 6 × 9 = 54 is written. Student says 54 ÷ 6.",
+  "60bd295e0e": "Choice of 2: is 462 closer to 400 or 500? Point on a line from 400 to 500.",
+  "6f4a4aea7d": "Fewer: add the 2 QR 0.50 coins only (QR 1). Then add QR 0.30.",
+  "a4abbebc40": "Give the fact: 48 ÷ 4 = 12 is written. Ask, 48 tens ÷ 4 is how many tens?",
+  "f1ec39332a": "Smaller: 84 ÷ 3 first (2 r 2, then 24 ÷ 3). Then 846 ÷ 3.",
+  "026fff3fcd": "Choice of 2: 1 thousand = 10 hundreds or 100 hundreds?",
+  "d7bc99c8c9": "Prerequisite first: 246 ÷ 2 with no exchange. Then 2,468 ÷ 2, thousands first.",
+  "30838106e0": "Smaller: 396 ÷ 3 first. Then put the thousands in front: 6,396 ÷ 3.",
+  "53c47100e4": "Smaller: 816 ÷ 4 first (204). Ask, why a 0? Then 8,416 ÷ 4.",
+  "20bf5f897c": "Smaller: 52 ÷ 4 first (1 r 1, then 12 ÷ 4). Then 5,372 ÷ 4.",
+  "e46a3d7b6e": "Smaller: 862 ÷ 2 first. Then 4,862 ÷ 2.",
+  "0d7a384338": "Smaller: 318 ÷ 3 first (106). Then 6,318 ÷ 3.",
+  "1eed52b9a5": "Give the first step: 7 ÷ 6 = 1 r 1 and 12 ÷ 6 = 2 are written. Student does the tens and ones.",
+  "2724123a5a": "Smaller: 31 ÷ 7 first (exchange 3 tens). Then ask, is Tiny right about 3,150 ÷ 7?",
+  "0469b83c5a": "Fewer: do thousands and hundreds only (4 ÷ 2, 6 ÷ 2). Then tens and ones.",
+  "1e72abe66c": "Smaller: 36 ÷ 3 first. Then 3,696 ÷ 3.",
+  "f251d04ddc": "Prerequisite first: 0 ÷ 4 = 0. Then check 8,048 ÷ 4 place by place.",
+  "586eaba060": "Give the first step: 9 ÷ 5 = 1 r 4 is written. Student does 43 ÷ 5.",
+  "8b2b6a33a4": "Fewer: do step 1 only, 8,532 ÷ 9 = 948. Then give 948 ÷ 4.",
+  "be296c0780": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fcd89bbd9b": "Smaller: 49 ÷ 7 first. Then 4,914 ÷ 7, starting with 49 hundreds.",
+  "915892dec1": "Smaller: 365 ÷ 5 first (73). Then 7,365 ÷ 5.",
+  "86b6eddbb6": "Prerequisite first: ? ÷ 2 = 5 is 5 × 2 = 10. Then 1,045 × 6.",
+  "0db4e985d3": "Smaller: 306 ÷ 3 first (102). Then 9,306 ÷ 3."
+ }
+}

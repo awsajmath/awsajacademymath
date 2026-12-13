@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Common multiples",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Common_multiples-exit-1",
+   "n": 1,
+   "prompt": "Find the first three common multiples of 4 and 8.",
+   "kind": "text",
+   "answer_line": "4:\n8:\nCommon: ___ ___ ___",
+   "read_aloud": "Say: \"Find the first three common multiples of 4 and 8.\"",
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "source_lesson": {
+    "title": "Common multiples",
+    "url": "lessons/g5-common-multiples/",
+    "problem": "Exit 1"
+   },
+   "answer": "8, 16, 24",
+   "answer_full": "8, 16, 24",
+   "work": "<p class=\"frame\" style=\"line-height:11mm\">4: <span class=\"wl\" style=\"display:inline-block;width:10em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p><p class=\"frame\" style=\"line-height:11mm\">8: <span class=\"wl\" style=\"display:inline-block;width:10em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p><p class=\"frame\">Common: <span class=\"box\"></span> <span class=\"box\"></span> <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 3 common multiples of 4 and 8.",
+    "ell": "Read it aloud. Point to “common”.",
+    "tier2": "Times table square allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Common_multiples-exit-2",
+   "n": 2,
+   "prompt": "Nia plays every 4 days. Kim plays every 6 days. They both play today. In how many days will they next play on the same day?",
+   "kind": "number",
+   "answer_line": "___ days",
+   "read_aloud": "Say: \"Nia plays every 4 days. Kim plays every 6 days. They both play today. In how many days will they next play on the same day?\"",
+   "ccss": "4.OA.B.4, 6.NS.B.4",
+   "source_lesson": {
+    "title": "Common multiples",
+    "url": "lessons/g5-common-multiples/",
+    "problem": "Exit 2"
+   },
+   "answer": "12 days",
+   "answer_full": "12 days",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> days</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find when Nia and Kim next play on the same day.",
+    "ell": "Read it aloud. Teach “every 4 days”.",
+    "tier2": "Allow a calendar strip to mark."
+   }
+  }
+ ]
+}

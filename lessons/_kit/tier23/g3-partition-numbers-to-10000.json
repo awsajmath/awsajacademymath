@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-numbers-to-10000",
+ "lines": {
+  "87fb369b13": "Give the split: 8 is 5 and 3 is written. Student says 5 × 6 and 3 × 6, then adds.",
+  "da39d08b17": "Prerequisite first: find 1 square corner in the room. Then count the square's corners.",
+  "c489d60995": "Pattern first: count in 5s to 60 with the class. Then say 1 hour = 60 minutes.",
+  "0e0555cd02": "Smaller: a square with 2 cm sides first (2 + 2 + 2 + 2). Then the 6 cm by 3 cm rectangle.",
+  "f4b050391a": "Smaller: 42 = 40 + ? first. Then 342 = 300 + ? + 2.",
+  "a66ec779d6": "Prerequisite first: label the columns of 2,401 (Th, H, T, O). Then say the 2's column.",
+  "76db0f6e77": "Partly done: a chart with 4 in thousands written. Student writes 3, 1 and 5.",
+  "f3f5ff00a0": "Prerequisite first: 144 = 100 + 40 + 4. Then add the 2 thousands.",
+  "59cfc7f2f6": "Give the first step: 2,000 is written. Student counts the flats, rods and cubes.",
+  "7ba9730a49": "Prerequisite first: say the columns of 6,238. Then find which 2 parts are missing.",
+  "378870d16e": "Pair it: 6,238, then 6,038. Ask, which column is empty?",
+  "4466d65b1f": "Smaller: 516 = 500 + 10 + 6 first. Then 4,516.",
+  "e185dedcd7": "Pair it: 3,456, then 3,050. Ask, which columns give no part?",
+  "12bc10a014": "Fewer: expanded form only. Say the words aloud with the teacher; no writing of words.",
+  "658d7e2c42": "Smaller: 200 + 60 + 3 first. Then 8,000 + 200 + 60 + 3.",
+  "47522cd3c0": "Give the first step: 2,000 + 100 is written. Student counts the rods and cubes.",
+  "3509b21f65": "Prerequisite first: write 2,348 in a place value chart. Then read each column.",
+  "876cb495b8": "Pair it: 6,254, then 6,054. Ask, which column gives no part? Expanded form only.",
+  "7fae155062": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "817287df0d": "Smaller: 421 = 400 + 20 + 1 first. Then 3,421.",
+  "343541fea4": "Pair it: 7,139, then 7,039. Ask, which column gives no part?",
+  "b6d223bc3b": "Prerequisite first: name each column's value (1,000, 100, 10, 1). Then count the counters.",
+  "f767ce44f8": "Choice of 2: 4,000 + 200 + 80 + 5 or 4 + 2 + 8 + 5. Ask, which makes 4,285?",
+  "6b0b5e990b": "Partly done: a chart with 7 in thousands. Student puts 700, 20 and 3 in their columns.",
+  "de509d0e52": "Choice of 2: show only a) and b). Say the columns of 9,108 first."
+ }
+}

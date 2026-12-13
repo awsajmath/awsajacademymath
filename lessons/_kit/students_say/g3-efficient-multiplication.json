@@ -1,0 +1,30 @@
+{
+ "slug": "g3-efficient-multiplication",
+ "scripts": {
+  "1b179282db": "10 ones make *1 ten*. / I exchange in the ones. | 8 + 4 = [12]. / 38 + 54 = [92].",
+  "e2f62ab0d2": "The digit's *place* / gives its value. | The 6 is in / the hundreds. / It is worth [600].",
+  "cd1f0d30b0": "I count the *notes* first, / then the coins. | The notes: [QR 6]. / The coins: [50] dh. / [QR 6 and 50 dh].",
+  "8243e1db1f": "The minute hand on 2: / I count in *5s*. | 5, 10. / It is [3:10].",
+  "55b254a67f": "× 10: every digit / moves *1 place left*. | 8 tens is 80. / 8 × 10 = [80].",
+  "8aba503160": "*Double* means / 2 groups. | 16 + 16 = [32]. / Double 16 is [32].",
+  "64b3bd5e15": "*Multiply* is equal groups. / 2 groups of what / make 8? | 2 × [4] = 8.",
+  "5155919982": "Same counters, / *different ways*. / I choose the fewest steps. | The total / [never changes].",
+  "eafe074174": "I *partition* 6 / into 5 and 1. | 5 × 8 = [40]. / 1 × 8 = [8]. / 40 + 8 = [48].",
+  "7fcedf46fa": "8 is 4 and 4. / So I *double* 6 × 4. | 6 × 4 = [24]. / Double 24 = [48].",
+  "a48cda48e2": "6 × 10 has / 2 *extra* columns. / I take them away. | 6 × 10 = [60]. / 6 × 2 = [12]. / 60 − 12 = [48].",
+  "2ab5dcd10d": "I *partition* 7 / into 5 and 2. | 5 × 6 = [30]. / 2 × 6 = [12]. / 30 + 12 = [42].",
+  "d90571fed1": "4 × 10 has / 1 *extra* column. / I take it away. | 4 × 10 = [40]. / 40 − 4 = [36]. / So 4 × 9 = [36].",
+  "12288d6730": "Two ways, / the *same answer*. | Omar: 50 + 20 = [70]. / Esther: half of 140 / is [70].",
+  "a8759a978d": "I *halve* 12, / I *double* 5. / The total stays the same. | 6 × 10 = [60]. / So 12 × 5 = [60].",
+  "45878be400": "I *partition* 18 / into 10 and 8. | 10 × 4 = [40]. / 8 × 4 = [32]. / 40 + 32 = [72].",
+  "d885c3d372": "7 × 10 has / 1 *extra* column. / I take it away. | 7 × 10 = [70]. / 70 − 7 = [63]. / So 7 × 9 = [63].",
+  "bc51cea8d9": "Two ways, / the *same answer*. / I choose fewer steps. | 15 × 6 = [90]. / [Amir] has fewer steps.",
+  "f972819069": "15 × 10 has / 1 *extra* 15. / I take it away. | 15 × 10 = [150]. / 150 − 15 = [135]. / So 15 × 9 = [135].",
+  "7e2eac3b6d": "I *partition* 17 / into 10 and 7. | 10 × 4 = [40]. / 7 × 4 = [28]. / 40 + 28 = [68].",
+  "e118093486": "× 5 is *half* / of × 10. | 26 × 10 = [260]. / Half of 260 / is [130].",
+  "c220891088": "8 is 2 × 2 × 2. / I *double* 3 times. | [14], [28], [56]. / So 7 × 8 = [56].",
+  "7aa7bf2587": "21 × 3 is / 1 *more* group of 3. / So I add 3. | 60 + 3 = [63]. / 21 × 3 = [63], / not 57.",
+  "7db8a1455d": "× 5 is *half* / of × 10. | 18 × 10 = [180]. / Half of 180 / is [90].",
+  "fc69035ee9": "Two ways, / the *same answer*. / I choose fewer steps. | 50 + 30 = [80]. / 8 × 10 = [80]."
+ }
+}

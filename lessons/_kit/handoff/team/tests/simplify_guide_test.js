@@ -1,14 +1,15 @@
-// Guide: SAY, ASK, LOOK FOR first, the rest folded under "More help", pins remembered (Tim, 4 Dec, handoff/SPED_ELL_DECISIONS.md
-// "Simplify" 2; lessons/player/guide3.js). Checks, in classic and A+:
+// Guide: SAY, ASK, LOOK FOR first, then the Guide part and More help, both always open; an "Always show" switch on every
+// section moves it up and back, remembered (Tim, 4 Dec, handoff/SPED_ELL_DECISIONS.md "Simplify" 2; Tim, 11 Dec, M5 V1;
+// lessons/player/guide3.js). Checks, in classic and A+:
 //   - the best tool buttons at the very top, then the three lines, on a PK4 slide (pk-compare-mass, slide 9) and a G3 slide
 //     (g3-add-and-subtract-1s-10s-100s-and-1000s, slide 11)
-//   - More help is folded: the rest of the guide (Point, steps, Whole guide, part notes) is hidden until it is opened
-//   - a pin (Options menu) shows its section under the lines, and it is still pinned after a reload (localStorage)
+//   - the Guide part and More help are both always open (no More help button, no pin menu): Point, steps, Whole guide show
+//   - a section's "Always show" switch moves it up into the Guide part and back, and it is still up after a reload
+//     (localStorage awsajPlayer:guideShow:<key>); the old settings (guidePins, npSwitch, cvGuide) are moved into it
 //   - on a slide with several problems, picking another problem changes the lines
-//   - supports (option C, Tim 4 Dec): no support pills, no A+ "Additional supports" tab; the No writing access switch
-//     (PK4: on view); "Your groups" with (change) writing awsaj_class.groups (other fields kept, "awsaj-class" event,
-//     a Class setup link); one line per group;
-//     the switch off hides it with a note and is remembered; Settings brings it back
+//   - supports: no support pills, no A+ "Additional supports" tab; "Your groups" with (change) writing awsaj_class.groups
+//     (other fields kept, "awsaj-class" event, a Class setup link); ELL access and Tier 2-3 access up by default;
+//     No writing access in More help by default, Settings and its switch move it
 //   - a hand-made lessons/guide3/<slug>.json (served by the test, nothing is written there) wins for its slide
 //   node lessons/_kit/handoff/team/tests/simplify_guide_test.js [PORT]
 // Serves the repo root itself when no PORT is given.
@@ -46,18 +47,17 @@ const STATE = `(() => {
   const gb = document.getElementById('guideBody'), card = gb.querySelector(':scope > .g3'), top = gb.querySelector(':scope > .gbest-top');
   return { say: t('#guide .g3-say p'), ask: t('#guide .g3-ask p'), ok: t('#guide .g3ok'), no: t('#guide .g3no'),
     sayVis: vis(document.querySelector('#guide .g3-say')), askVis: vis(document.querySelector('#guide .g3-ask')), lookVis: vis(document.querySelector('#guide .g3-look')),
-    moreVis: vis(document.querySelector('#guide .g3more')), moreOpen: document.querySelector('#guide .g3more') ? document.querySelector('#guide .g3more').getAttribute('aria-expanded') : null,
+    parts: vis(document.querySelector('#guide .g3ph-guide')) && vis(document.querySelector('#guide .g3ph-more')), moreBtn: !!document.querySelector('#guide .g3more, #guide .g3opt, #guide .g3menu'),
     pointVis: [...document.querySelectorAll('#guideBody .tws-pt')].some(vis), stepVis: [...document.querySelectorAll('#guideBody .tws-step')].some(vis),
     watchVis: [...document.querySelectorAll('#guideBody .tws-wl')].some(vis),
+    upKeys: [...document.querySelectorAll('#guideBody .g3up .g3sec')].filter(vis).map(e => e.dataset.sec), moreKeys: [...document.querySelectorAll('#guideBody .g3mh .g3sec')].filter(vis).map(e => e.dataset.sec),
     wholeVis: vis(document.getElementById('gWhole')), partVis: [...document.querySelectorAll('#guideBody .gpart')].some(vis),
-    bestVis: !!top && vis(top) && !!top.querySelector('.gbb'), order: !!card && (top ? gb.firstElementChild === top && top.nextElementSibling === card : gb.firstElementChild === card),
+    bestVis: !!top && vis(top) && !!top.querySelector('.gbb'), order: !!card && (top ? top.nextElementSibling === card && !!top.previousElementSibling && top.previousElementSibling.matches('.g3besth') : true),
     pills: [...document.querySelectorAll('#guide .gsupstrip, #guide .gss-c, #guide .gbnp')].some(vis),
     supTab: vis(document.querySelector('.ap-tab[data-id="support"]')),
-    np: vis(document.querySelector('#guide .g3np .g3sw[aria-checked="true"]')), note: t('#guide .g3npnote'),
-    groups: t('#guide .g3grp'), ell: vis(document.querySelector('#guide .g3gl-ell')) || vis(document.querySelector('#guide .g3-ss')),
-    // D0-2: the ELL line is the Class echo card when the strip is off
-    tier: vis(document.querySelector('#guide .g3gl-tier23')),
-    supAfterCard: !!card && !!card.nextElementSibling && card.nextElementSibling.matches('.g3sup') };
+    np: vis(document.querySelector('#guide .g3up .g3sec-np')), npMore: vis(document.querySelector('#guide .g3mh .g3sec-np')),
+    groups: t('#guide .g3grp'), ell: vis(document.querySelector('#guide .g3up .g3sec-ell')) || vis(document.querySelector('#guide .g3-ss')),  /* D0-2: the ELL line is the Class echo card when the strip is off */ tier: vis(document.querySelector('#guide .g3up .g3sec-tier2')),
+    supAfterCard: !!card && !!card.nextElementSibling && card.nextElementSibling.matches('.g3up') };
 })()`;
 
 async function run(b, base, ap) {
@@ -70,7 +70,7 @@ async function run(b, base, ap) {
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
   try {
     await pg.goto(`${base}/lessons/pk-compare-mass/index.html`);
-    await pg.evaluate(() => { ['awsajPlayer:guidePins', 'awsajPlayer:npSwitch'].forEach(k => localStorage.removeItem(k)); localStorage.setItem('awsaj_class', JSON.stringify({ grade: 'PK4', pace: 3 })); });
+    await pg.evaluate(() => { Object.keys(localStorage).filter(k => /^awsajPlayer:(guideShow|guidePins|npSwitch|cvGuide)/.test(k)).forEach(k => localStorage.removeItem(k)); localStorage.setItem('awsaj_class', JSON.stringify({ grade: 'PK4', pace: 3 })); });
     for (const [slug, slide] of CASES) {
       const tag = `${L} ${slug} slide ${slide}`;
       await load(pg, base, slug, slide, ap);
@@ -80,47 +80,55 @@ async function run(b, base, ap) {
       ok(s.ok && s.no && s.lookVis, `${tag}: LOOK FOR shows the right answer and the mistake (${s.ok} | ${s.no})`);
       ok(!WORDS.test(s.say + s.ask + s.ok + s.no), `${tag}: wording (no em dash, "test", "TA")`);
       if (/^g3-/.test(slug)) ok(/add tens to 6,058/.test(s.say) && /5 tens \+ 5 tens/.test(s.ask), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`);
-      ok(s.bestVis && s.order, `${tag}: the best tool buttons at the very top, then the three lines`);
-      ok(s.supAfterCard && /ELL/.test(s.groups) && /Tier 2-3/.test(s.groups) && s.ell && s.tier, `${tag}: supports under LOOK FOR: Your groups ELL and Tier 2-3, one line each (${s.groups})`);
+      ok(s.bestVis && s.order, `${tag}: Best tools (its heading and switch) at the very top, then the three lines`);
+      ok(s.supAfterCard && /ELL/.test(s.groups) && /Tier 2-3/.test(s.groups) && s.ell && s.tier, `${tag}: the Guide part under LOOK FOR: Your groups ELL and Tier 2-3, ELL access and Tier 2-3 access (${s.groups})`);
       ok(!s.pills && !s.supTab, `${tag}: no support pills and no Additional supports tab`);
-      if (/^pk-/.test(slug)) ok(!s.np, `${tag}: No writing access is under More help by default (PK4)`);
-      ok(s.moreVis && s.moreOpen === 'false', `${tag}: More help is there and closed`);
-      ok(!s.pointVis && !s.stepVis && !s.wholeVis && !s.partVis, `${tag}: the rest is folded (${JSON.stringify(s)})`);
-      await pg.click('#guide .g3more'); await pg.waitForTimeout(250);
-      const o = await pg.evaluate(STATE);
-      ok(o.moreOpen === 'true' && o.pointVis && o.wholeVis && o.stepVis, `${tag}: More help opens the whole note (Point, steps, Whole guide)`);
+      if (/^pk-/.test(slug)) ok(!s.np && s.npMore, `${tag}: No writing access is in More help by default (PK4)`);
+      ok(s.parts && !s.moreBtn, `${tag}: the Guide part and More help are both open, with no More help button and no pin menu`);
+      ok(JSON.stringify(s.upKeys) === '["ell","tier2"]' || JSON.stringify(s.upKeys) === '["ell","tier2","cv"]', `${tag}: by default the Guide part holds ELL access and Tier 2-3 access (PK4 to G2 also Concrete/visual) (${s.upKeys})`);
+      const o = s;
+      ok(o.pointVis && o.wholeVis && o.stepVis && !o.partVis, `${tag}: More help shows the whole note (Point, steps, Whole guide); the old boxes are hidden`);
+      ok(!o.moreKeys.some(k => o.upKeys.includes(k)) && o.moreKeys.includes('point') && o.moreKeys.includes('watch'), `${tag}: each section is in one part only (${o.upKeys} | ${o.moreKeys})`);
       // More help holds all of the original Guide D wording of the slide, as the guide showed it (nothing changed)
       const all = await pg.evaluate(() => { const vis = e => e.getBoundingClientRect().height > 0, al = x => (x || '').toLowerCase().replace(/[^a-z0-9]/g, '');
         const th = document.querySelector('#guideBody .gthis'), host = th.querySelector('.gq.gpick') || th;
-        const want = [...host.querySelectorAll('.tws-pt, .tws-say, .tws-st, .tws-step, .tws-wt, .tws-stu, .gsi-ell .gsit, .gsi-tier2 .gsit, .gtools')].filter(e => !e.closest('.gsupport'));
-        return { n: want.length, hidden: want.filter(e => !vis(e)).map(e => e.className + ': ' + al(e.textContent).slice(0, 30)), split: [...host.querySelectorAll('details.gsplit')].every(d => d.open && vis(d)) }; });
-      ok(all.n >= 5 && !all.hidden.length && all.split, `${tag}: More help shows all the original wording (Point, Say, Students say, Steps, Watch for, For the class, Tools, ELL, Tier 2-3) (${all.n} parts, hidden: ${all.hidden})`);
-      await pg.click('#guide .g3more'); await pg.waitForTimeout(200);
-      ok(!(await pg.evaluate(STATE)).pointVis, `${tag}: More help closes again`);
+        const want = [...document.querySelectorAll('#guideBody .g3sec .tws-pt, #guideBody .g3sec .tws-say, #guideBody .g3sec .tws-st, #guideBody .g3sec .tws-step, #guideBody .g3sec .tws-wt, #guideBody .g3sec .tws-stu, #guideBody .g3sec .gsit, #guideBody .g3sec .gtools')].filter(e => !e.closest('.g3hid'));
+        const left = [...document.querySelectorAll('#guideBody .gthis .tws-pt, #guideBody .gthis .tws-step, #guideBody .gthis .tws-wt, #guideBody .gthis .gsit')].length;
+        return { n: want.length, left, hidden: want.filter(e => !vis(e)).map(e => e.className + ': ' + al(e.textContent).slice(0, 30)) }; });
+      ok(all.n >= 5 && !all.hidden.length && !all.left, `${tag}: the two parts show all the original wording (Point, Say, Students say, Steps, Watch for, For the class, Tools, ELL, Tier 2-3) (${all.n} parts, hidden: ${all.hidden}, left in the old box: ${all.left})`);
+      const dup = await pg.evaluate(() => { const best = [...document.querySelectorAll('#guide .gbest-top .gbb')].map(b => b.textContent.toLowerCase().replace(/[^a-z]/g, ''));
+        return [...document.querySelectorAll('#guideBody .g3sec-tools .gtb')].filter(b => b.getBoundingClientRect().height > 0).map(b => b.textContent.toLowerCase().replace(/[^a-z]/g, '')).filter(t => best.includes(t)); });
+      ok(!dup.length, `${tag}: Tools lists no tool that is in Best tools (${dup})`);
     }
     const [slug, slide] = CASES[0];
-    // pin: Options -> Point and Watch for; still pinned after a reload
+    // Always show: Point and Watch for move up with their switches; still up after a reload; back down from the Guide part
     await load(pg, base, slug, slide, ap);
-    await pg.click('#guide .g3opt'); await pg.waitForTimeout(200);
-    ok(await pg.evaluate(shown('#guide .g3menu')), `${L}: the options menu opens`);
-    await pg.click('#guide .g3menu input[data-pin="point"]'); await pg.waitForTimeout(150);
-    await pg.click('#guide .g3menu input[data-pin="watch"]'); await pg.waitForTimeout(150);
-    await pg.click('#guide .g3mdone'); await pg.waitForTimeout(150);
+    await pg.click('#guide .g3mh .g3sec-point .g3as'); await pg.waitForTimeout(200);
+    await pg.click('#guide .g3mh .g3sec-watch .g3as'); await pg.waitForTimeout(200);
     let p = await pg.evaluate(STATE);
-    ok(p.pointVis && p.watchVis && !p.stepVis && p.moreOpen === 'false', `${L}: pinned Point and Watch for show, the rest stays folded`);
-    ok(JSON.stringify(await pg.evaluate(() => JSON.parse(localStorage.getItem('awsajPlayer:guidePins')))) === '["point","watch"]', `${L}: pins saved in awsajPlayer:guidePins`);
+    ok(p.upKeys.includes('point') && p.upKeys.includes('watch') && !p.moreKeys.includes('point') && !p.moreKeys.includes('watch') && p.moreKeys.includes('steps'), `${L}: switched on, Point and Watch for move up into the Guide part (${p.upKeys} | ${p.moreKeys})`);
+    ok(await pg.evaluate(() => [...document.querySelectorAll('#guide .g3up .g3sec-point .g3as, #guide .g3up .g3sec-watch .g3as')].every(b => b.getAttribute('aria-checked') === 'true' && /Always show/.test(b.textContent))), `${L}: their switches show (on) in the Guide part`);
+    ok(await pg.evaluate(() => /Point/.test((document.querySelector('#guide .g3mh .g3c-teach .g3above') || {}).textContent || '') && /Watch for/.test((document.querySelector('#guide .g3mh .g3c-check .g3above') || {}).textContent || '')), `${L}: their groups say "In Guide above: ..."`);
+    ok(await pg.evaluate(() => localStorage.getItem('awsajPlayer:guideShow:point') === 'on' && localStorage.getItem('awsajPlayer:guideShow:watch') === 'on'), `${L}: saved in awsajPlayer:guideShow:point / :watch`);
     await pg.reload(); await load(pg, base, slug, slide, ap);
     p = await pg.evaluate(STATE);
-    ok(p.pointVis && p.watchVis && !p.stepVis, `${L}: pins kept after a reload (${JSON.stringify(p)})`);
+    ok(p.upKeys.includes('point') && p.upKeys.includes('watch') && p.moreKeys.includes('steps'), `${L}: still up after a reload (${p.upKeys})`);
     ok(await pg.evaluate(() => { const c = document.querySelector('#guide .g3'), pt = [...document.querySelectorAll('#guideBody .tws-pt')].find(x => x.getBoundingClientRect().height > 0);
-      return !!(c && pt && (c.compareDocumentPosition(pt) & Node.DOCUMENT_POSITION_FOLLOWING)); }), `${L}: pinned sections sit under the lines`);
-    // pin ELL and Tier 2-3 access: the original items show under the lines, folded
-    await pg.evaluate(() => { localStorage.setItem('awsajPlayer:guidePins', JSON.stringify(['ell', 'tier2', 'students'])); window.AwsajGuide3.render(); }); await pg.waitForTimeout(200);
-    const acc = await pg.evaluate(() => { const vis = e => !!e && e.getBoundingClientRect().height > 0;
-      return { ell: [...document.querySelectorAll('#guideBody .gsi-ell')].some(vis), tier: [...document.querySelectorAll('#guideBody .gsi-tier2')].some(vis),
-        st: [...document.querySelectorAll('#guideBody .tws-st')].some(vis), step: [...document.querySelectorAll('#guideBody .tws-step')].some(vis) }; });
-    ok(acc.ell && acc.tier && acc.st && !acc.step, `${L}: pinned ELL access, Tier 2-3 access and Students say show (original wording), steps stay folded (${JSON.stringify(acc)})`);
-    await pg.evaluate(() => localStorage.removeItem('awsajPlayer:guidePins'));
+      return !!(c && pt && (c.compareDocumentPosition(pt) & Node.DOCUMENT_POSITION_FOLLOWING)); }), `${L}: sections switched on sit under the lines`);
+    await pg.click('#guide .g3up .g3sec-point .g3as'); await pg.waitForTimeout(200);
+    p = await pg.evaluate(STATE);
+    ok(!p.upKeys.includes('point') && p.moreKeys.includes('point') && await pg.evaluate(() => localStorage.getItem('awsajPlayer:guideShow:point') === 'off'), `${L}: switched off in the Guide part, Point goes back to More help (saved)`);
+    ok(await pg.evaluate(() => document.activeElement && document.activeElement.matches('.g3as[data-sec="point"]')), `${L}: the switch keeps the keyboard focus after the move`);
+    // the old settings move into the new ones, once (guidePins, npSwitch, cvGuide)
+    await pg.evaluate(() => { Object.keys(localStorage).filter(k => /^awsajPlayer:guideShow/.test(k)).forEach(k => localStorage.removeItem(k));
+      localStorage.setItem('awsajPlayer:guidePins', JSON.stringify(['students', 'steps'])); localStorage.setItem('awsajPlayer:npSwitch', 'on'); localStorage.setItem('awsajPlayer:cvGuide', 'off'); });
+    await pg.reload(); await load(pg, base, slug, slide, ap);
+    const mg = await pg.evaluate(() => ({ st: localStorage.getItem('awsajPlayer:guideShow:students'), sp: localStorage.getItem('awsajPlayer:guideShow:steps'), np: localStorage.getItem('awsajPlayer:guideShow:np'), cv: localStorage.getItem('awsajPlayer:guideShow:cv'),
+      old: ['awsajPlayer:guidePins', 'awsajPlayer:npSwitch', 'awsajPlayer:cvGuide'].filter(k => localStorage.getItem(k) != null) }));
+    p = await pg.evaluate(STATE);
+    ok(mg.st === 'on' && mg.sp === 'on' && mg.np === 'on' && mg.cv === 'off' && !mg.old.length, `${L}: the old settings are moved into the new ones (${JSON.stringify(mg)})`);
+    ok(p.upKeys.includes('students') && p.upKeys.includes('steps') && p.upKeys.includes('np') && !p.upKeys.includes('cv'), `${L}: and the Guide part follows them (${p.upKeys})`);
+    await pg.evaluate(() => Object.keys(localStorage).filter(k => /^awsajPlayer:guideShow:/.test(k)).forEach(k => localStorage.removeItem(k)));
     // groups: (change) -> only ELL; awsaj_class keeps its other fields; only the ELL line shows
     await load(pg, base, slug, slide, ap);
     await pg.evaluate(() => { window.__clsEv = 0; window.addEventListener('awsaj-class', () => window.__clsEv++); });
@@ -135,24 +143,26 @@ async function run(b, base, ap) {
     await pg.reload(); await load(pg, base, slug, slide, ap);
     g = await pg.evaluate(STATE);
     ok(g.ell && g.tier, `${L}: empty groups show both lines`);
-    // No writing access (Tim, 5 Dec night): under More help by default; Settings turns it on as the default; the switch turns it off
-    ok(!(await pg.evaluate(STATE)).np, `${L}: No writing access is not on view by default (under More help)`);
+    // No writing access: in More help by default; Settings moves it up; its switch moves it back
+    ok(!(await pg.evaluate(STATE)).np, `${L}: No writing access is not in the Guide part by default (in More help)`);
     if (ap) { await pg.click('#apSetB'); await pg.waitForTimeout(300); }
     else { await pg.click('#dockCfg'); await pg.waitForTimeout(300); }
     const set = ap ? '#apSet [data-g3np]' : '#dockMenu [data-g3np]';
-    ok(await pg.evaluate(shown(set)), `${L}: Settings has "No writing access in the Guide"`);
+    ok(await pg.evaluate(shown(set)), `${L}: Settings has an "Always show" row for No writing access`);
+    ok(await pg.evaluate(ap => document.querySelectorAll(ap ? '#apSet [data-g3sec]' : '#dockMenu [data-g3sec]').length, ap) === 13, `${L}: Settings has one "Always show" row per section (13)`);
     await pg.click(set); await pg.waitForTimeout(250);
     if (ap) await pg.click('#apSet [data-x]').catch(() => { }); else await pg.mouse.click(400, 400);
     await pg.waitForTimeout(200);
-    ok((await pg.evaluate(STATE)).np && await pg.evaluate(() => localStorage.getItem('awsajPlayer:npSwitch')) === 'on', `${L}: Settings turns it on as the default (saved)`);
+    ok((await pg.evaluate(STATE)).np && await pg.evaluate(() => localStorage.getItem('awsajPlayer:guideShow:np')) === 'on', `${L}: Settings moves it up into the Guide part (saved)`);
     await pg.reload(); await load(pg, base, slug, slide, ap);
     ok((await pg.evaluate(STATE)).np, `${L}: still on after a reload`);
-    await pg.click('#guide .g3sw'); await pg.waitForTimeout(250);
+    await pg.click('#guide .g3up .g3sec-np .g3as'); await pg.waitForTimeout(250);
     g = await pg.evaluate(STATE);
-    ok(!g.np && /No writing access is off\. It is still under More help; Settings brings it back\./.test(g.note), `${L}: switch off: it goes back under More help with a note (${g.note})`);
-    ok(await pg.evaluate(() => localStorage.getItem('awsajPlayer:npSwitch')) === null, `${L}: switch off is saved (awsajPlayer:npSwitch cleared)`);
-    await pg.waitForTimeout(5600);
-    ok(!(await pg.evaluate(STATE)).note, `${L}: the note goes after about 5 s`);
+    ok(!g.np && g.npMore, `${L}: its switch off: it goes back to More help`);
+    ok(await pg.evaluate(() => localStorage.getItem('awsajPlayer:guideShow:np')) === 'off', `${L}: switch off is saved`);
+    if (ap) { await pg.click('#apSetB'); await pg.waitForTimeout(300); }
+    ok(await pg.evaluate(ap => { const b = document.querySelector(ap ? '#apSet [data-g3np]' : '#dockMenu [data-g3np]'); return b && (b.type === 'checkbox' ? !b.checked : b.getAttribute('aria-checked') === 'false'); }, ap), `${L}: Settings follows the switch`);
+    if (ap) { await pg.click('#apSet [data-x]').catch(() => { }); await pg.waitForTimeout(200); }
     // hand-made lines (lessons/guide3/pk-compare-mass.json, slide 5) win over the made ones
     await pg.evaluate(() => window.AwsajPlayer.nav.go(4)); await pg.waitForTimeout(400);
     g = await pg.evaluate(STATE);
@@ -165,7 +175,7 @@ async function run(b, base, ap) {
     const c = await pg.evaluate(STATE), lc = await pg.evaluate(() => (document.querySelector('#guide .g3lab') || {}).textContent);
     ok(a.say && c.say && (a.say !== c.say || a.ask !== c.ask) && la !== lc, `${L}: picking problem 3 changes the lines (${la}: ${a.ask} -> ${lc}: ${c.ask})`);
     ok(/3/.test(lc || ''), `${L}: the card names the picked problem (${lc})`);
-    ok(c.moreOpen === 'false' && !c.stepVis, `${L}: still folded after the pick`);
+    ok(!c.upKeys.includes('steps') && c.parts, `${L}: the parts stay as set after the pick (${c.upKeys})`);
     ok(!pg.errs.length, `${L}: no console errors ${pg.errs.slice(0, 2)}`);
   } catch (e) { ok(false, `${L}: crashed ${String(e.message).split('\n')[0]}`); }
   finally { await ctx.close(); }

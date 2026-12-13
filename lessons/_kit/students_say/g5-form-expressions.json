@@ -1,0 +1,30 @@
+{
+ "slug": "g5-form-expressions",
+ "scripts": {
+  "e2faf771fb": "12 is 10 and 2. / I *split* the 12. | 6 × 10 = 60. / 6 × 2 = 12. / 6 × 12 = [72].",
+  "fc803fdacf": "The tens digit is 7. / *7 rounds up* / to the next hundred. | 4,678 rounds / to [4,700].",
+  "c972eb4d5a": "1 fourth of 20 / is *5*. / 3 fourths is 3 lots of 5. | 3 × 5 = [15]. / 3 fourths of 20 / is [15].",
+  "9741fdbb17": "A *straight angle* / is 180°. | 180 − 110 = [70]. / The angle is [70]°.",
+  "43c41f631d": "1 fourth of 20 / is *5*. / 3 fourths is 3 lots of 5. | 3 × 5 = [15]. / 3 fourths of 20 / is [15].",
+  "afb4b36ef0": "A machine does / the steps *in order*. | 5 × 3 = [15]. / 15 + 2 = [17].",
+  "9d1586e52e": "*More than* / means add. | 10 + 3 = [13]. / 3 more than 10 / is [13].",
+  "ee65791773": "Adding equal groups / is *multiply*. | 4 + 4 + 4 / is 3 groups of [4]. / 3 × [4].",
+  "c2d09486be": "A *letter* stands for / a number we do not know. | 2 cubes and 3 ones / is [2x + 3].",
+  "9c92c0b4d9": "*More than* / means add. | h and 3 more / is [h + 3].",
+  "1696a95fa9": "I count the *cubes*, / then the ones. | [2] cubes and [3] ones / is [2x + 3].",
+  "be7b9ed7d6": "Some frogs / is a *letter*, f. | f and 2 more / is [f + 2].",
+  "fe4a58efed": "I count the *cubes*, / then the ones. | [3] cubes and [3] ones / is [3x + 3].",
+  "97925d43d9": "x × 2 is *2x*. / x + 2 is different. | × 2 gives [2x]. / + 2 gives [x + 2]. / They are [not the same].",
+  "1a64d4163c": "I *simplify*. / Cubes with cubes, / ones with ones. | 3y and 2y / make [5y]. / So it is [5y + 4].",
+  "176c3b9d3e": "I count the *cubes*, / then the ones. | 3 cubes and 5 ones / is [3x + 5].",
+  "6d940e80d1": "1 cube is *x*, / not 1x. | 1 cube and 3 ones / is [x + 3].",
+  "decafb87dc": "Some stickers / is a *letter*, s. | s and 5 more / is [s + 5].",
+  "fb59f31c2e": "*More than* means add. / Double means × 2. | [n + 4], [2n] / and [3n].",
+  "103c3e68e0": "I *simplify*: / cubes with cubes. / The 1 stays. | 4b and 2b / make [6b]. / So it is [6b + 1].",
+  "276b3c9701": "A machine does / the steps *in order*. | x × 3 is [3x]. / Then add 2. / The output is [3x + 2].",
+  "3a03bb34e3": "*More than* means add. / Double means × 2. | 5 more than y / is [y + 5]. / Double y is [2y].",
+  "7aa9ebb71e": "I *simplify*. / Cubes with cubes, / ones with ones. | 3a, a and a / make [5a]. / So it is [5a + 2].",
+  "e0c6613a7a": "*n + 3* is 1 cube / and 3 ones. / 3n is 3 cubes. | n + 3 is [not] 3n. / Tiny is [wrong]. I circle [No].",
+  "ef59b0a9b3": "*Perimeter* adds / all 4 sides. / Then I simplify. | a + b + a + b / = [2a] + [2b]."
+ }
+}

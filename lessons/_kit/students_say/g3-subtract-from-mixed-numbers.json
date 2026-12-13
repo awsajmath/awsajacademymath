@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-from-mixed-numbers",
+ "scripts": {
+  "2aa97ac486": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 12 − 5 = [7]. / 6 − 3 = [3]. / 72 − 35 = [37].",
+  "ef30f41502": "4 rows of 5 means / 4 equal *groups* of 5. | 4 × 5 = [20].",
+  "18c4fb1648": "I count the *note* first, / then the coins. | QR 1, then 50, 60 dh. / QR [1] and [60] dh.",
+  "4c89a0a79a": "I read the *hour*, / then the minutes past. | The hour is 8. / 15 minutes past. / It is [8:15].",
+  "33a15b0e3d": "A *mixed number* is / wholes and a fraction. | The wholes: [3]. / The fraction: [2 sixths].",
+  "5042eaf9ee": "1 whole is *3 thirds*. / 2 wholes is 6 thirds. | 6 thirds + 2 thirds / = [8] thirds.",
+  "560b838d15": "Same *denominator*: sixths. / I subtract the numerators. | 5 sixths − 4 sixths / = [1] sixth.",
+  "063984e126": "Taking wholes: / the *fraction stays*. / Taking a fraction: the *whole stays*. | 3 and 2 sixths − 2 / = [1 and 2 sixths]. / Not enough parts? [Break a whole].",
+  "40ddbaed8e": "I take *wholes*, / so the *fraction stays*. | 3 − 2 = [1]. / 3 and 3 fourths − 2 / = [1 and 3 fourths].",
+  "0b6a319d48": "I take a *fraction*, / so the *whole stays*. | 9 − 3 = [6]. / 1 and 9 tenths − 3 tenths / = [1 and 6 tenths].",
+  "4d95ac004f": "Not enough fourths? / I *break a whole* / into 4 fourths. | 1 and 1 fourth is [5] fourths. / 5 fourths − 3 fourths / = [2 fourths].",
+  "b4de86bae1": "I take a *whole*, / so the *fraction stays*. | 2 − 1 = [1]. / 2 and 2 fifths − 1 / = [1 and 2 fifths].",
+  "848b5b0774": "I take a *fraction*, / so the *whole stays*. | 5 − 3 = [2]. / 1 and 5 sevenths − 3 sevenths / = [1 and 2 sevenths].",
+  "885fc0703a": "4 eighths is not enough. / I *break a whole*: / 1 whole is 8 eighths. | 4 + 8 = [12] eighths. / 12 − 7 = [5] eighths. / I write [1 and 5 eighths].",
+  "4aae119870": "I *partition* 5 sixths / into 2 sixths and 3 sixths. | Jump back 2 sixths to [4]. / Then back 3 sixths / to [3 and 3 sixths].",
+  "a4892fbc44": "I take *wholes*, / so the *fraction stays*. | 4 − 2 = [2]. / 4 and 1 third − 2 / = [2 and 1 third].",
+  "9c895704e0": "I take *all the wholes*. / Only the fraction is left. | 2 − 2 = [0] wholes. / 2 and 5 eighths − 2 / = [5 eighths].",
+  "36bf3c5a61": "Whole or fraction? / I *decide first*. / Then I know what stays. | Take 2 sevenths: [3 and 3 sevenths]. / Take 5 wholes: [4 and 4 ninths].",
+  "65f10f8143": "I *partition* 7 ninths / into 2 ninths and 5 ninths. | Take 2 ninths: [2]. / Take 5 ninths: / [1 and 4 ninths].",
+  "7c202ea46c": "Take wholes: / the *fraction stays*. / Take a fraction: the *whole stays*. | Take 3: [1 and 5 sixths]. / Take 3 sixths: [4 and 2 sixths].",
+  "f462b29315": "I take a *fraction*, / so the *whole stays*. | 7 − 4 = [3]. / 2 and 7 eighths − 4 eighths / = [2 and 3 eighths].",
+  "7f0c506307": "3 eighths is not enough. / I *break a whole*. | 3 eighths, then 3 more. / 2 and 3 eighths − 6 eighths / = [1 and 5 eighths].",
+  "95a0212b5e": "Cuts off means *subtract*. / I partition 4 fifths / into 2 fifths and 2 fifths. | Take 2 fifths: [4]. / Take 2 more fifths. / It is [3 and 3 fifths] m.",
+  "5f754209cc": "The missing part / is the *difference*. / I count up across 3. | Up to 3: [1] sixteenth. / Then [8] sixteenths more. / The missing part is [9 sixteenths].",
+  "08497f80bc": "I *partition* 4 fifths / into 3 fifths and 1 fifth. | Take 3 fifths: [2]. / Take 1 fifth: / [1 and 4 fifths]."
+ }
+}

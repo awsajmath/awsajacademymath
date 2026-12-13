@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Ratio problems",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Ratio_problems-exit-1",
+   "n": 1,
+   "prompt": "For every 1 apple there are 4 oranges. There are 10 apples. Find the oranges.",
+   "kind": "number",
+   "answer_line": "___ oranges",
+   "read_aloud": "Say: \"For every 1 apple there are 4 oranges. There are 10 apples. Find the oranges.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Ratio problems",
+    "url": "lessons/g5-ratio-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "40",
+   "answer_full": "40",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> oranges</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we scale a ratio.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Ratio_problems-exit-2",
+   "n": 2,
+   "prompt": "Cows : sheep = 2 : 5. There are 35 animals. Find the cows.",
+   "kind": "number",
+   "answer_line": "___ cows",
+   "read_aloud": "Say: \"Cows : sheep = 2 : 5. There are 35 animals. Find the cows.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Ratio problems",
+    "url": "lessons/g5-ratio-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cows</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we know the total.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

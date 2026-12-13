@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+ "scripts": {
+  "c166c048dc": "I count *each side* once. | A hexagon has [6] sides.",
+  "137ee2b449": "*Multiply* is equal groups. / I count in 5s. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "a03d7b69f4": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, 6 ones. / 300 + 40 + 6 = [346].",
+  "a397a4fd9d": "10 ones make / *1 new ten*. | 6 + 7 = 13 ones. / 46 + 27 = [73].",
+  "8af50ba380": "I start at *0*. / I read the end. | The crayon is [4] cm.",
+  "5068dee218": "I start at *0*. / I read the end. | The pencil is [5] inches.",
+  "e182243c75": "A foot ruler / is *12 inches*. | 12 inches is / [1 foot].",
+  "61e814144a": "A *smaller unit* / gives a greater number. | [4] inches. / About [10] cm. / Centimeters give the [greater] number.",
+  "aa8564965e": "A *bigger unit*: / I need fewer. | [8] small cubes. / [4] big cubes.",
+  "62dd33cd60": "I start at *0*. / A smaller unit / gives a greater number. | [4] inches. / About [10] cm.",
+  "3c2eb60111": "From the *shortest* unit / to the longest. | [centimeter], [inch], / [foot], [yard].",
+  "9cd42a0fc5": "A *bigger unit*: / I need fewer. / 1 big cube is 2 small cubes. | [10] small cubes. / [5] big cubes.",
+  "7d76599438": "I start at *0*. / A smaller unit / gives a greater number. | [6] inches. / About [15] cm.",
+  "c15d0c7a3e": "3 foot rulers / make *1 yard*. | 1 yard = [3] feet.",
+  "8bdbc12da9": "A centimeter is / *smaller* than an inch. / Smaller unit, more units. | Sara's number is [bigger].",
+  "02b440a14f": "I start at *0*. / A smaller unit / gives a greater number. | [2] inches. / About [5] cm.",
+  "dc90d71123": "A *bigger unit*: / I need fewer. / 1 big cube is 2 small cubes. | [6] small cubes. / [3] big cubes.",
+  "b62020db69": "I start at *0*. / A smaller unit / gives a greater number. | [3] inches. / About [8] cm.",
+  "296626dc32": "12 inches is *1 foot*. | The ribbon is [1] foot.",
+  "6eb9448884": "I start at *0*. / A smaller unit / gives a greater number. | [5] inches. / About [13] cm.",
+  "2e46b56984": "A foot ruler / is *12 inches*. | 1 foot = [12] inches.",
+  "2e99afeffb": "1 foot is *12 inches*. | 12 + 12 = [24]. / 2 feet = [24] inches.",
+  "5fe98e4a76": "A foot is *smaller* / than a yard. / Smaller unit, more units. | 2 yards = 6 feet. / The number is [bigger].",
+  "316379cf1c": "3 feet / is *1 yard*. | 3 feet and 1 yard / are [the same].",
+  "505be11fd5": "A *smaller unit* / gives a greater number. | [Centimeters] give / the greater number."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+ "scripts": {
+  "cc879b0756": "× 4 is *double*, / then double again. | Double 8 is [16]. / Double 16 is [32]. / 8 × 4 = [32].",
+  "9dff7011b1": "The digit's *place* / gives its value. | The 4 is in the tens. / It is worth [40].",
+  "f277620927": "14 ones: / I *exchange* 10 ones for 1 ten. | 5 + 3 + 1 = [9]. / 58 + 36 = [94].",
+  "6fcfc8341e": "*Perimeter* is the distance / all the way round. | 4 sides of 5 cm. / 5, 10, 15, [20]. / The perimeter is [20] cm.",
+  "2bf521dc17": "2 − 8? Not enough. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 3 − 1 = [2]. / 42 − 18 = [24].",
+  "beaf2a02b8": "An *exchange* / keeps the value. | 1 hundred = [10] tens.",
+  "88dcebc062": "I start with the *ones*, / so I know if I exchange. | I circle [ones].",
+  "4600dc6cf2": "An *exchange* keeps the value. / 1 ten is 10 ones. / I exchange only if not enough. | After an exchange, / the column has [1 less].",
+  "b42c579d7f": "*2 exchanges*: / in the ones / and in the tens. | 15 − 8 = [7]. / 12 − 6 = [6]. / 435 − 268 = [167].",
+  "55dc2eaa7e": "*No tens*? / I exchange 1 hundred for 10 tens, / then 1 ten for 10 ones. | 12 − 9 = [3]. / 9 − 1 = [8]. / 402 − 119 = [283].",
+  "66a16fc146": "*No ones, no tens*. / I exchange step by step / from the hundreds. | 10 − 4 = [6]. / 9 − 7 = [2]. / 500 − 174 = [326].",
+  "d0dd105a8f": "*2 exchanges*: / in the ones / and in the tens. | 11 − 8 = [3]. / 15 − 7 = [8]. / 461 − 278 = [183].",
+  "16fc0949f8": "Is the top digit *smaller*? / Then I exchange. / I count those columns. | b) needs [2] exchanges. / I circle [435 − 136].",
+  "f6c117f9b6": "The top number / is the *whole*. / 3 − 4? I exchange. | I circle [No]. / 413 − 234 = [179].",
+  "a6fa2f0c10": "I work *column by column*. / Ones and tens are done. | [8] − 4 = 4. / 832 − 417 = 415. / The missing digit is [8].",
+  "ef12996434": "*2 exchanges*: / in the ones / and in the tens. | 15 − 6 = [9]. / 11 − 3 = [8]. / 725 − 436 = [289].",
+  "5a092ba750": "*Ones under ones*. / 2 exchanges in a row. | 12 − 8 = [4]. / 10 − 9 = [1]. / 712 − 398 = [314].",
+  "26c67033f3": "*2 exchanges*: / 1 ten, then 1 hundred. | 14 − 8 = [6]. / 14 − 7 = [7]. / 654 − 178 = [476].",
+  "ab01c61fce": "*No tens*? / I exchange 1 hundred for 10 tens, / then 1 ten for 10 ones. | 12 − 3 = [9]. / 9 − 6 = [3]. / 502 − 263 = [239].",
+  "2007ab6068": "*Two steps*: / add the 2 glasses, / then subtract from 900. | 258 + 258 = [516]. / 900 − 516 = [384]. / [384] ml is left.",
+  "000f381d43": "*2 exchanges*: / in the ones / and in the tens. | 14 − 5 = [9]. / 12 − 7 = [5]. / 634 − 275 = [359].",
+  "d24414550f": "*No tens*? / I exchange 1 hundred for 10 tens, / then 1 ten for 10 ones. | 12 − 8 = [4]. / 9 − 2 = [7]. / 702 − 128 = [574].",
+  "9098b29b10": "*2 exchanges*: / in the ones / and in the tens. | 10 − 6 = [4]. / 10 − 5 = [5]. / 910 − 456 = [454].",
+  "581b87e757": "*No tens*? / I exchange 1 hundred, / then 1 ten. | Ones [6], tens [5], hundreds [3]. / 803 − 447 = [356]. / I circle [b].",
+  "2793018685": "I work out each one, / or *check by adding*. | 803 − 456 = 347: [true]. / 401 − 276 = [125]: [false]. / 600 − 358 = 242: [true]."
+ }
+}

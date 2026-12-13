@@ -1,0 +1,30 @@
+{
+ "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
+ "scripts": {
+  "6ca1f099cf": "7 × 3 is / 7 *groups* of 3. | 3, 6, 9, 12, 15, 18, [21]. / 7 × 3 = [21].",
+  "75d5759816": "The *short hand* is the hour. / The long hand is minutes. | 5, 10, 15, 20, / then 21, 22. / It is [10:22].",
+  "374a1b8000": "I *exchange* 10 ones for 1 ten / and 10 tens for 1 hundred. | 8 + 7 = [15]. / 6 + 5 + 1 = [12]. / 468 + 357 = [825].",
+  "714d33dac3": "100 more changes / the *hundreds* digit. / Tens and ones stay. | 100 more than 562 / is [662].",
+  "35d0cfaddf": "I add in *pairs*. / 8 + 5 = 13. | 13 + 13 = [26].",
+  "659c77807a": "*Perimeter* is a length. | Perimeter is / [the distance all the way around].",
+  "32054863b8": "The bottom 10 is the *whole*. / The top 7 is a part. | 10 − 7 = [3]. / The side is [3] cm.",
+  "7998b62b72": "*Perimeter* is the distance / all the way around. / I add every side once. | There are [6] sides. / The perimeter is [38] cm.",
+  "4bcc9b57a4": "*Opposite sides* are equal. / 8, 5, 8 and 5. | 8 + 5 = [13]. / 13 + 13 = [26]. / The perimeter is [26] cm.",
+  "f8554e485f": "I find the *missing side* first. / Then I add every side once. | 10 − 7 = [3]. / The perimeter is [38] cm.",
+  "10728153ed": "*Every side* counts, / once each. | Tiny forgot [2] sides. / The perimeter is [28] cm.",
+  "38f11490f7": "I find the 2 *missing sides*. / Then I add every side. | 10 − 6 = [4]. / 8 − 3 = [5]. / The perimeter is [36] cm.",
+  "1e2cdddf73": "*Opposite sides* are equal, / so I double / length + width. | 15 + 12 = [27]. / 27 × 2 = [54]. / The perimeter is [54] cm.",
+  "d3c64d7318": "A rectangle has / 2 pairs of *equal sides*: / 9, 6, 9 and 6. | 9 + 6 = [15]. / 15 + 15 = [30]. / The perimeter is [30] m.",
+  "43ec2b6064": "Squares inside is *area*. / *Perimeter* is the distance around. | It is [False].",
+  "b3d93cf967": "*Opposite sides* are equal: / 6, 4, 6 and 4. | 6 + 4 = [10]. / 10 + 10 = [20]. / The perimeter is [20] cm.",
+  "b60511f39b": "All 4 sides are *equal*: / 4 sides of 5 cm. | 4 × 5 = [20]. / The perimeter is [20] cm.",
+  "3541861bc6": "I find the *missing side* first. / Then I add every side. | 8 − 5 = [3]. / The perimeter is [40] cm.",
+  "8c5690895b": "The missing inner side / *matches* the other one. / I add all 8 sides. | The missing side is [4] cm. / The perimeter is [40] cm.",
+  "60c162131c": "The bottom 11 is the *whole*. / The top 7 is a part. / Every side counts once. | 11 − 7 = [4]. / The perimeter is [38] cm.",
+  "79418e9c0a": "A rectangle has / 2 pairs of *equal sides*: / 7, 5, 7 and 5. | 7 + 5 = [12]. / 12 + 12 = [24]. / The perimeter is [24] cm.",
+  "6dc0df05ec": "I add *every side* once, / in order. | The perimeter is [32] cm.",
+  "c2c969dbae": "I find the 2 *missing sides*. / Then I add every side. | 11 − 5 = [6]. / 10 − 4 = [6]. / The perimeter is [42] cm.",
+  "f43a54f374": "*Opposite sides* are equal: / 10, 4, 10 and 4. | 10 + 4 = [14]. / 14 + 14 = [28]. / The perimeter is [28] feet.",
+  "5d6b0f3810": "8 *equal sides* / of 4 inches. | 8 × 4 = [32]. / The perimeter is [32] inches."
+ }
+}

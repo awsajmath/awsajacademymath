@@ -1,0 +1,24 @@
+{
+ "slug": "pk-subitise-0-to-5",
+ "scripts": {
+  "039f6b56ea": "Each number / is *1 more*. | 1, 2, 3, 4, / [5].",
+  "935210c2f0": "At *night* / the sky is dark. | I circle / [the picture on the right].",
+  "18803e7331": "I touch / each duck *once*. | 1, 2, 3, 4. / [4] ducks.",
+  "cae918b496": "A *pattern* / goes again. | Apple, pear, / apple, pear, / [apple].",
+  "417b4658cd": "I *see* 2 / without counting. | [2] dots. / [2] fingers.",
+  "237842ce46": "Each number / tells *how many*. | This is / [3].",
+  "3388bb9a70": "*Subitize* means / I just know / how many. | *Zero* is / [none].",
+  "29505a41eb": "I *see* 3 / without counting. | [3] candles. / I can subitize [3].",
+  "1c8ec19cbb": "No candles / is *zero*. | [Zero] candles. / A closed hand.",
+  "1a9ad28f90": "I *see* 4 / without counting. | [4] candles. / I can subitize [4].",
+  "ccc29402ee": "5 is / *4 and 1*. | [5] candles. / I can subitize [5].",
+  "a9a462da87": "The dots move. / The amount / *stays the same*. | [4] and [4]. / The [same].",
+  "049ceb4046": "I match / *how many*, / not the color. | 3 and [3]. / 0 and [0].",
+  "09c61c8117": "I *see* 2 / without counting. | I circle / [2].",
+  "e0d86d29fc": "I *see* 3 / without counting. | I circle / [3].",
+  "5057791e91": "No dots / is *zero*. | I circle / [0].",
+  "dc114ef384": "I *see* / how many. / No dots is *zero*. | I circle [5]. / I circle [0].",
+  "e442f8b5d5": "4 dots / make a *square*. | 4 dots to [4]. / 1 dot to [1].",
+  "5b1136a205": "*2 and 2* / make 4. | I draw / [4] dots."
+ }
+}

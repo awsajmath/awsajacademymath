@@ -1,0 +1,26 @@
+{
+ "slug": "pk-conceptual-subitising-to-10",
+ "scripts": {
+  "5d5395eb2a": "The next number / is *1 more*. | 7, 8, 9, / [10].",
+  "d60113d734": "A *triangle* / has 3 sides. | I circle / [the triangle].",
+  "069a3d886a": "At *night* / I see the moon. | The night picture / is [on the right].",
+  "a168c0e0e3": "Line up the ends. / The one that stops first / is *shorter*. | The [yellow] ribbon / is shorter.",
+  "7d0471f258": "I *see* it / without counting. | A square / of [4] dots.",
+  "bf4803662a": "The red dots / are one *part*. | [3] red dots.",
+  "0e9b6d3ef5": "I see the *parts*. / Then I say / the whole. | The whole is / [all of them] together.",
+  "9be518f5c5": "I see the *parts*, / then the whole. | I see [4] and [2]. / There are [6] in all.",
+  "353ea52738": "I see the *parts*, / then the whole. | I see [4] and [4]. / There are [8] in all.",
+  "2cfc17f1e3": "I see 5 and 3. / I put them *together*. | There are [8] in all.",
+  "aa18adbac4": "I see the *parts*, / then the whole. | I see [6] and [3]. / There are [9] in all.",
+  "52698bf1e1": "New parts, / the *same whole*. | I see [5] and [2], / or [4] and [3]. / There are [7] in all.",
+  "fbc0cf4717": "9 and *1 more* / is 10. | I see [9] and [1]. / There are [10] in all.",
+  "c53a3c9ef8": "I *remember* / the parts. | I see [5] and [3]. / There are [8] in all.",
+  "f4d94d55c1": "I see the *parts*, / then the whole. | 3 and 3. / There are [6] in all.",
+  "1680127f71": "The top row / is *5*. | 5 and 2. / There are [7] in all.",
+  "6341fe8176": "I see the *parts*, / then the whole. | I see [6] and [2]. / There are [8] in all.",
+  "ac956b45db": "Each *color* / is a part. | I see [9] and [1]. / There are 10 in all.",
+  "ec5f19546e": "I see the *parts*, / then the whole. | 4 and 5. / There are [9] in all.",
+  "1cac66b97c": "New parts, / the *same whole*. | [4] and [4] make 8. / [5] and [3] make 8.",
+  "3790bf6587": "2 groups / make the *whole*. | I see [5] and [5]. / There are 10 in all."
+ }
+}

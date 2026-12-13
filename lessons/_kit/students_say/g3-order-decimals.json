@@ -1,0 +1,28 @@
+{
+ "slug": "g3-order-decimals",
+ "scripts": {
+  "616634d882": "*Divide undoes multiply*. / How many 6s make 54? | 9 × 6 = 54, / so 54 ÷ 6 = [9].",
+  "0124683ebd": "The first place / after the point / is *tenths*. | 0.7 = [7] tenths.",
+  "05132cc508": "*Perimeter* is the distance / all the way round. | 6, 3, 6 and 3. / The total is [18]. / The perimeter is [18] cm.",
+  "a422500621": "*Ones under ones*. / Not enough? / I exchange from the next place. | Ones: 12 − 5 = [7]. / Tens: 9 − 4 = [5]. / 602 − 245 = [357].",
+  "ed55655111": "The *ones* column / is worth the most. / It decides first. | 6 ones > 4 ones. / 6.19 [>] 4.76.",
+  "61ac3636cf": "Same ones, same tenths, / so the *hundredths* decide. | 8 hundredths > 1 hundredth. / [2.38] is greater.",
+  "afdaa1c9ef": "I compare from the *greatest place*. / Hundreds, then tens. | 3 numbers have 2 hundreds. / 0 tens is the least. / [207] is the least.",
+  "09d4802a2a": "To *order*, I compare / again and again. / The left column decides first. | Ascending is / [least to greatest]. / Descending is [greatest to least].",
+  "b4cf2571ea": "All have 1 one, / so the *tenths* decide. / Same tenths? Hundredths. | Greatest first: / [1.68], [1.35], / [1.32], [1.18].",
+  "842d57b708": "The *ones* decide first. / 3.36 and 3.53 both have 3 ones, / so the tenths decide. | Least first: / [3.36], [3.53], / [4.23], [5.21].",
+  "4538530b20": "On a *number line*, / further right is greater. | A [0.3], C [0.8], / D [1.1], B [1.4].",
+  "fd5f530c5a": "I compare the *ones* first. / Only 1.56 has 1 one, / so it is greatest. | Tiny is [not] right. / [0.07], [0.36], / [0.98], [1.56].",
+  "151d788a9d": "The *ones* decide first. / Same ones? / Then the tenths. | Greatest first: / [4.12], [2.41], / [1.42], [1.24].",
+  "4b03919761": "The *ones* decide first. / Same ones? / Then the tenths. | Least first: / [0.97], [1.45], / [1.81], [2.38].",
+  "036536d9ff": "Same ones, / so the *tenths* decide. / Getting greater is ascending. | 3.2 [<] 3.8. / 3.8 [<] 3.9. / The order is [ascending].",
+  "761023f28c": "All have 0 ones, / so the *tenths* decide. | Greatest first: / [0.71], [0.64], / [0.46], [0.09].",
+  "5b3ac44d58": "*Ascending* is / least to greatest. / The tenths decide: 0, 1, 2. | 4.08, 4.17, 4.2. / I circle [b].",
+  "8bd317d426": "*Between* 1.5 and 2: / 1 one / and more than 5 tenths. | I circle [1.62] / and [1.9].",
+  "dbf4384fb5": "The *least* time is the fastest. / All have 12 ones, / so the tenths decide. | 12.70 < 12.71. / [Amir], [Omar], / [Huda], [Sara].",
+  "c7d738a597": "The *ones* decide first. / Same ones? / Then the tenths. | Least first: / [3.56], [3.65], / [5.63], [6.53].",
+  "c9a8314ee5": "The *tenths* decide first. / Same tenths? / Then the hundredths. | Greatest first: / [0.82], [0.8], [0.28].",
+  "c3aa90ec02": "*Descending* is / greatest to least. / 9, 4, 3 tenths. | They get less. / It is [True].",
+  "6b3cc72f27": "The number must be / *greater* than 1.25 / and *less* than 1.4. | 1.25 < [1.3] < 1.4."
+ }
+}

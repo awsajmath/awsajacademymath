@@ -1,0 +1,30 @@
+{
+ "slug": "g5-draw-shapes-accurately",
+ "scripts": {
+  "f53ae7d8dc": "9 sixes is 10 sixes / *take away* 1 six. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "e5d2bebfbf": "*Perimeter* is the distance / all the way around. | 8 + 5 + 8 + 5 / = [26] cm.",
+  "e4a1dbf576": "6,482 is past halfway, / 6,450. / It is *closer* to 6,500. | 6,482 rounds to [6,500].",
+  "1321697f08": "I share into *5 equal parts*, / then take 2. | 30 ÷ 5 = [6]. / 2 × 6 = [12]. / 2 fifths of 30 = [12].",
+  "7b98be4d74": "I start at *0*. / I read the end. | The pencil is [7] cm.",
+  "dcfa08e0fb": "I find *0* on the arm. / I follow that scale. | The angle is [50] degrees.",
+  "575e000b4a": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 = 150. / 150 − 80 = [70].",
+  "271aaebccc": "I draw the *base* first. / Each angle needs a line / to measure from. | The protractor goes / [on the end of the base].",
+  "4a4461a2a3": "Grid lines meet / at *right angles*. | [6] squares along, / [4] squares up. / All corners are [right angles].",
+  "5f72a94615": "I draw the *base* first. / Then an angle at each end. | Base [8] cm. / [30] degrees at one end, / [80] degrees at the other.",
+  "b7efc504a6": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 − 80 = [70]. / The top angle is [70] degrees.",
+  "fc71aced61": "The grid corner / makes a *right angle*. | [5] along, [3] up / from the same corner. / I join the ends.",
+  "0c4c8ba670": "Both angles sit / on the *base*. / So the base comes first. | I circle [b], / [the 6 cm base].",
+  "a0e08b70a5": "The angles in a triangle / *sum to 180* degrees. | 180 − 50 − 60 = [70]. / The 3rd angle is [70] degrees.",
+  "18c5dbfc62": "The angles in a triangle / *sum to 180* degrees. | 100 + 90 = [190]. / 190 is more than 180. / Tiny is [false].",
+  "cf6af8fdc3": "A *square* has 4 equal sides / and right angles. | [5] squares on each side.",
+  "de3728ea9e": "The angles in a triangle / *sum to 180* degrees. | 180 − 40 − 60 = [80]. / The 3rd angle is [80] degrees.",
+  "7237abe8f7": "*Isosceles*: both base angles / are 65 degrees. | 65 + 65 = 130. / 180 − 130 = [50]. / The top angle is [50] degrees.",
+  "723a090e3e": "The angles in a triangle / *sum to 180* degrees. | 180 − 45 − 70 = [65]. / The 3rd angle is [65] degrees.",
+  "ac4fe0a061": "A *protractor* / draws angles. | I circle [b], / [a protractor].",
+  "3a2fb298d7": "The grid corner / makes a *right angle*. | [4] along, [6] up / from the same corner. / I join the ends.",
+  "7e5e2e4e88": "Ruler from *0*. / Protractor center on the end. / 0 on the line. | A [7] cm line / with a [70] degree angle.",
+  "9bb8690adf": "The angles in a triangle / *sum to 180* degrees. / 2 angles must be less than 180. | 60 + 60 = [120]. / I circle [b].",
+  "5194b10f72": "*Area* is the squares inside. / *Perimeter* is all around. | 4 × 3 = [12] squares. / The perimeter is [14]. / It is a [4 by 3] rectangle.",
+  "486b2f34d4": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 − 80 = [70]. / The 3rd angle should be [70], / not 80."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "slug": "k-write-number-sentences",
+ "lines": {
+  "987d5d8e5a": "Smaller: count 3 apples first, then all 6. Say the last number.",
+  "4302cf296c": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "e8f658f059": "Say it first: echo 10, 20, 30, 40. Then ask, what comes next?",
+  "f5f792179f": "Smaller: 2 rods first: 10, 20. Then 6 rods.",
+  "b71a803f22": "Smaller: whole 3, part 2 first. Then whole 5, part 2.",
+  "5928a73629": "Smaller: 1 red and 2 yellow first. Then 3 and 2.",
+  "6177118322": "Pair it: 2 counters and the card 2 first. Then 4 and 4. Say, the same.",
+  "956389a390": "Say it first: echo plus, is equal to, whole while you point to +, = and the whole.",
+  "cd85398160": "Say it first: 2 plus 1 is equal to 3 aloud. Then write it.",
+  "50386cedd7": "Prerequisite first: write 5 + 4 = 9. Then flip it: 9 = 5 + 4.",
+  "a005c1750b": "Give the first step: the whole is 5 is written. Student writes 2 + 3 = 5.",
+  "c606a07066": "Choice of 2: is the whole 1 or 7? Then write 7 first.",
+  "05f0b8f651": "Fewer: find 1 way only. Give 3 + 1 = 4 as a start.",
+  "dc5b7b9f33": "Smaller: parts 2 and 1 first. Then 4 and 1.",
+  "4b58844862": "Give the first step: the whole is 9 is said. Student writes 9 = 6 + 3.",
+  "1542007b65": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4ea9078623": "Give the first step: the whole is 6 is written. Student writes 2 + 4 = 6.",
+  "4fa2ad3512": "Pattern first: 3 + 0 = 3, 5 + 0 = 5. Then 9 + 0.",
+  "008ba89b53": "Give the first step: 2 + 5 = 7 is said. Ask, is it 8?",
+  "6301243689": "Smaller: whole 3, part 2 first. Then whole 9, part 2."
+ }
+}

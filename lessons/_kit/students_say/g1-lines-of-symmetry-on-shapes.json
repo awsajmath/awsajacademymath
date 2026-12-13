@@ -1,0 +1,29 @@
+{
+ "slug": "g1-lines-of-symmetry-on-shapes",
+ "scripts": {
+  "a5ef282ca7": "5 and 5 is a *double*. | 5 + 5 = [10].",
+  "2d823b1d1e": "*10 less* / is 1 ten less. | 4 tens − 1 ten / = [3] tens. / 10 less than 40 is [30].",
+  "ae75eacc95": "Subtract *tens* like ones. / 6 − 2 = 4. | 6 tens − 2 tens / = [4] tens. / 60 − 20 = [40].",
+  "caa3fc71df": "Each step adds *1 ten*. / The ones stay 3. | 43, 53, / then [63].",
+  "a343aa2fd7": "*Vertical* means / straight up and down. | The line is [vertical].",
+  "810e6a9a08": "The halves *match* / like a mirror. | The two halves / are the same: [Yes].",
+  "c636b26e15": "A *rectangle* has 4 sides, / 2 long and 2 short. | The shape is / a [rectangle].",
+  "3ecf888b02": "*Symmetrical* means / both sides are the same. / I fold on the line. | Both sides are [the same]. / It is [symmetrical].",
+  "141343dc3a": "I *fold* on the line. / Do the halves match? | [Yes]. It is symmetrical. / Both sides are the same.",
+  "d9c1786b89": "I *fold* / on a vertical line. / Do the halves match? | [B] and [C] / have a line of symmetry. / A has [no] line.",
+  "ada50385c3": "A line in the middle / is *not always* / a line of symmetry. | [No]. The two sides / are not the same.",
+  "f98a4e13ba": "A *vertical* line / goes straight down the middle. | I draw the line / [from the top vertex] / [straight down].",
+  "dac479815c": "I *count the squares* / on each side. | [Yes]. Both lines are vertical. / Both sides are equal.",
+  "d1b4f1f328": "The *dots* / must match too. | [No]. The shape matches. / The dots do [not] match.",
+  "a4bc951395": "I *fold* / on a vertical line. / Do the halves match? | [A], [B], [D] / and [E]. / C and F have [no] line.",
+  "a54238c451": "A *vertical* line / goes straight down the middle. | I draw [a line] / [down the middle] / of each shape.",
+  "9d0b4bc09b": "A *vertical* line / goes straight down the middle. | I draw [a line] / [down the middle] / of each shape.",
+  "cf70be369d": "The line is *vertical*. / It is in the middle. / The halves match. | [A], [B] and [E] / are right.",
+  "11c4888301": "I draw the *same* / on the other side. | It is a [T] shape / with [8] sides / and [8] vertices.",
+  "74c0ca8ea3": "A *vertical* line / goes straight down the middle. | I draw [a line] / [down the middle]. / Both sides are the same.",
+  "00efc2837b": "I draw the *same* / on the other side. | It is a [triangle] / with [3] sides / and [3] vertices.",
+  "ec21570f3f": "I draw the *same* / on the other side. | It is a [pentagon] / with [5] sides / and [5] vertices.",
+  "a6119614f1": "I draw *half*, / then the same / on the other side. | My shape has [6] sides. / Both sides are [the same].",
+  "698bdbbc07": "I *fold* on the line. / Do the halves match? | [No]. The two sides / do not match."
+ }
+}

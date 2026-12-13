@@ -1,0 +1,30 @@
+{
+ "slug": "g4-area-of-rectangles",
+ "scripts": {
+  "82f811f326": "8 is 2 fours. / 7 × 8 is / *double* 7 × 4. | 28 + 28 = [56]. / 7 × 8 = [56].",
+  "b286105de6": "*Obtuse* is more than / a right angle, 90°. | 95° is more than 90°. / It is [obtuse].",
+  "45c510f94a": "The first place / after the point / is *tenths*. | 0.7 is / [7] tenths.",
+  "be0ccae100": "36 is 30 and 6. / I *multiply each part*. | 30 × 4 = [120]. / 6 × 4 = [24]. / 36 × 4 = [144].",
+  "63e69f2fad": "*Area* is the squares / inside the shape. | 2 rows of 4 / is [8] squares.",
+  "42ed8f7d41": "6 × 4 is / 4 *groups* of 6. | 6 × 4 = [24].",
+  "52e242eb9c": "3 rows of 5 / is 3 *groups* of 5. | 5, 10, 15. / 3 × 5 = [15].",
+  "522c35bc1e": "Each row has / the same squares. / *Area* = length × width. | 3 × 6 = [18]. / The area is [18] square cm.",
+  "c4afbe571e": "Each row / has *6 squares*. / 3 rows is 3 × 6. | 3 × 6 = [18]. / The area is [18] square cm.",
+  "f6f7a035cb": "*Area* = / length × width. | 6 × 4 = [24]. / The area is [24] square cm.",
+  "7ba09eb07a": "The rule is the same / for *any unit*. | 12 × 4 = [48]. / The area is [48] square mm.",
+  "36855e2b4e": "2 rows of 7 / is 2 *groups* of 7. | 2 × 7 = [14]. / The area is [14] square cm.",
+  "f393e4c3fa": "*Area* = / length × width. | 8 × 5 = [40]. / The area is [40] square cm.",
+  "e7fdb47c74": "*Area* is inside: multiply. / *Perimeter* is around: add. | 9 × 3 = [27] square cm. / 9 + 3 + 9 + 3 / = [24] cm.",
+  "2c411fb440": "4 + 3 is / *not area*. / Area is rows times squares. | 4 × 3 = [12] square cm. / It is [false].",
+  "4c2cd8f7f4": "3 rows of 4 / is 3 *groups* of 4. | 3 × 4 = [12]. / The area is [12] square cm.",
+  "20cd104db3": "*Area* = / length × width. | 9 × 4 = [36]. / The area is [36] square m.",
+  "f071e7960e": "*Same area* means / the same squares. / Divide undoes multiply. | 6 × 6 = [36]. / 9 × [4] = 36. / The width is [4] cm.",
+  "76ac431127": "*Area* = / length × width. | 7 × 6 = [42]. / The area is [42] square cm.",
+  "c062eade63": "*Area* = / length × width. | 10 × 3 = [30]. / The area is [30] square m.",
+  "1a8bcf3e2f": "*Area* = / length × width. | 5 × 2 = [10]. / The area is [10] square cm.",
+  "13d62ed9bf": "3 rows of 6 / is 3 *groups* of 6. | 3 × 6 = [18]. / There are [18] squares.",
+  "4e6242c7c7": "*Area* is inside: multiply. / *Perimeter* is around: add. | 7 × 5 = [35] square cm. / 7 + 5 + 7 + 5 / = [24] cm.",
+  "e983b90e89": "I *multiply* each one. / 5 × 5 = 25. | I circle [a], [b] / and [d].",
+  "653f7aff26": "A rug is / a *rectangle*. / Area = length × width. | 9 × 8 = [72]. / The area is [72] square feet."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-2-digit-and-3-digit-numbers",
+ "scripts": {
+  "e38bb2ce89": "Adding *tens* is like / adding ones. / 4 + 5 = 9. | 4 tens + 5 tens / = [9]. / 40 + 50 = [90].",
+  "e877ff1937": "*Multiply* is equal groups. / 5 groups of 4. | 5 × 4 = [20].",
+  "d13d478793": "I compare the *greatest place* first. / The hundreds are the same. | 7 tens is greater / than 6 tens. / So 476 [>] 467.",
+  "1318f5ef04": "Half means / 2 *equal parts*. | Half of 18 / is [9].",
+  "ed54a427b9": "*The digit's place* / gives its value. / The 5 is in the tens. | 5 tens / is [50].",
+  "d6dcb7220a": "I add the *tens*. / 4 tens + 2 tens / = 6 tens. | 45 + 20 = [65].",
+  "d7880dfe82": "*Ones under ones*, / tens under tens. / 11 tens: I exchange. | 156 + 263 = [419].",
+  "14737e4278": "*Ones under ones*, / tens under tens. / A 2-digit number has no hundreds. | The tens digit goes / in the [tens] column.",
+  "88e450a2d0": "*Ones under ones*, / tens under tens. / The 2 in 23 is 20. | Ones: 2 + 3 = [5]. / Tens: 5 + 2 = [7]. / 252 + 23 = [275].",
+  "700156c27e": "5 + 7 = 12. / I *exchange* 10 ones / for 1 ten. | 0 + 8 + 1 = [9]. / QR 105 + QR 87 / = QR [192].",
+  "1cf686e453": "52 is 5 tens, 2 ones. / *Ones under ones*, / tens under tens. | 341 + 52 = [393], / not 861. / I circle [No].",
+  "57f0ebb435": "8 + 6 = 14. / I *exchange* 10 ones / for 1 ten. | 2 + 3 + 1 = [6]. / 328 + 36 = [364].",
+  "1fe01ee774": "4 + 6 = 10: I *exchange*. / 5 + 6 + 1 = 12: / I exchange again. | 754 + 66 = [820]. / I made [2] exchanges.",
+  "415c47e031": "I add the *tens*, / then the ones. / 57 is 50 and 7. | 234 + 50 = [284]. / 284 + 7 = [291].",
+  "f11b093f58": "8 + 2 = 10: I *exchange*. / 6 + 4 + 1 = 11: / I exchange again. | 168 + 42 = [210]. / The shop has [210] dates.",
+  "57c3aa43f9": "*Ones under ones*, / tens under tens. / I exchange 10 tens for 1 hundred. | Ones: 2 + 5 = [7]. / Tens: 7 + 4 = [11]. / 572 + 45 = [617].",
+  "89e4777779": "6 + 5 = 11: I *exchange*. / 3 + 8 + 1 = 12: / I exchange again. | 436 + 85 = [521]. / I made [2] exchanges.",
+  "6775be3e2d": "The tens must make / *10 or more*. / The ones must not. | 241 + 83 = [324] / or 241 + 85 = [326].",
+  "e90f3ff17f": "6 + 3 = 9 ones. / 5 + 6 = 11 tens. / I *exchange* 10 tens for 1 hundred. | 156 + 63 = [219].",
+  "a892a0e571": "7 + 8 = 15 ones. / I *exchange* 10 ones / for 1 ten. | 4 + 3 + 1 = [8]. / 147 + 38 = [185].",
+  "8fc7756ec8": "4 + 7 = 11 tens. / I *exchange* 10 tens / for 1 hundred. | Ones: 5 + 2 = [7]. / Hundreds: 8 + 1 = [9]. / 845 + 72 = [917].",
+  "15ff873f10": "9 + 8 = 17: I *exchange*. / 3 + 6 + 1 = 10: / I exchange again. | QR 739 + QR 68 / = QR [807].",
+  "79a552d896": "6 + 9 = 15: I *exchange*. / 8 + 6 + 1 = 15: / I exchange again. | 286 + 69 = [355]. / Mona has [355] beads.",
+  "9e96b5ce0c": "The ones make 16, / so I *exchange*. / The tens make 10. | [7] + 9 = 16. / 5 + [4] + 1 = 10.",
+  "2f3a961298": "*The digit's place* / gives its value. / The 8 in 84 is 80. | The 8 goes in / the [tens] column. / 307 + 84 = [391]."
+ }
+}

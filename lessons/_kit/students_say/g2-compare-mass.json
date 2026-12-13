@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-mass",
+ "scripts": {
+  "88463f172f": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "c13971e55e": "*Tens* from tens, / ones from ones. | 70 − 30 = [40]. / 5 − 2 = [3]. / 75 − 32 = [43].",
+  "7e7bb4b1c6": "I count in *3s*. / I add 3 each time. | 3, 6, 9, [12].",
+  "93c498c77b": "3 one-foot rulers / fit along *1 yard*. | 1 yard = [3] feet.",
+  "04ee52c08a": "The side that goes *down* / is heavier. | The [melon] is heavier.",
+  "b6588a88db": "1 kg is *1,000 g*. | [1 kg] is heavier / than 100 g.",
+  "8e5c43ef11": "I compare the *hundreds*. / 3 hundreds is more / than 1 hundred. | 300 [>] 100.",
+  "d8337b8a59": "*Mass* is how heavy. / 1 kg is 1,000 g. | 5 kg is [heavier] / than 5 g.",
+  "cb9bdf112b": "The side that goes *down* / is heavier. | The book is [heavier] / than the can.",
+  "20fd973cbc": "*Same unit*, / so I compare the numbers. | 3 is less than 6. / 3 kg [<] 6 kg.",
+  "699f51a2ce": "Same number. / Look at the *unit*. / kg is heavier than g. | 100 g [<] 100 kg.",
+  "26502c59d5": "Each long mark / is *100 g*. | 100, 200, 300, 400. / The mass is [400] g.",
+  "22529f5558": "Look at the *unit* first. / 1 kg is 1,000 g. | 50 kg is heavier. / 750 g [<] 50 kg.",
+  "73c0203e4d": "The kilograms are *the same*, / so I compare the grams. | 750 g > 600 g. / 12 kg 750 g [>] / 12 kg 600 g.",
+  "929d31ee6f": "Look at the *unit* first. / 1 kg is 1,000 g. | 1,000 g > 900 g. / Tiny's idea is [false].",
+  "23e241e9c7": "The side that goes *up* / is lighter. | The [apple] is lighter.",
+  "6ccd9ea8e2": "*Same unit*, / so I compare the numbers. | 5 is greater than 2. / 5 kg [>] 2 kg.",
+  "91a434df89": "Look at the *unit* first. / 1 kg is 1,000 g. | 3 kg is heavier. / 300 g [<] 3 kg.",
+  "32ebc58960": "Look at the *unit* first. / 1 kg is 1,000 g. | [400 g], [1 kg], [3 kg].",
+  "f026fb9fd6": "Look at the *unit* first. / 1 kg is 1,000 g. | 900 g < 1,000 g. / 900 g [<] 1 kg.",
+  "374c2c8cc6": "The grams are *the same*, / so I compare the kilograms. | 1 kg < 3 kg. / 1 kg 300 g [<] / 3 kg 300 g.",
+  "6ba5b4ec0b": "Each long mark / is *100 g*. | The mass is [600] g.",
+  "2e066b3001": "I read each *dial*. | A is [300] g. / B is [700] g. / [B] is heavier.",
+  "73b9b67b12": "The kilograms are *the same*, / so I compare the grams. | 400 g < 900 g. / 2 kg 400 g [<] / 2 kg 900 g.",
+  "7dfbc8a101": "Look at the *unit* first. / 1 kg is 1,000 g. | Kilograms are [heavier] / than grams. / 50 kg is [heavier] than 750 g."
+ }
+}

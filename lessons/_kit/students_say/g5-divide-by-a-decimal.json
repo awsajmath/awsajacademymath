@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-by-a-decimal",
+ "scripts": {
+  "91afe7b25e": "9 eights is 10 eights / *take away* 1 eight. | 80 − 8 = [72]. / 9 × 8 = [72].",
+  "ba350e031e": "I compare the *tenths* first. / 4 tenths is greater / than 3 tenths. | [0.4] is greater than 0.38. / I circle [b].",
+  "00566db8c3": "I multiply by the *ones*, / then by the *tens*. | 138 + 920 = [1,058]. / 46 × 23 = [1,058].",
+  "b17c700842": "1 layer is 4 × 3. / *Volume* is layers of cubes. | 4 × 3 = 12. / 12 × 2 = [24] cubic cm.",
+  "157d1f64d9": "*Divide* asks / how many groups fit. | 10 ÷ 2 = [5]. / There are [5] 2s in 10.",
+  "da9febab87": "× 10: digits move / 1 place *left*. | 0.6 × 10 = [6].",
+  "6380075f54": "1 one is *10 tenths*. | 2.4 = [24] tenths.",
+  "46c6db180c": "Divide by 0.2 asks / *how many* 0.2s fit. | 1 ÷ 0.2 = [5]. / There are [5] groups / of 0.2 in 1.",
+  "b604f3b908": "1 is 10 tenths. / *How many* 2 tenths fit? | 10 ÷ 2 = 5. / 1 ÷ 0.2 = [5].",
+  "005ae3acbd": "1.2 is 12 tenths. / *How many* 3 tenths fit? | 12 ÷ 3 = 4. / 1.2 ÷ 0.3 = [4].",
+  "3e0411c128": "I multiply *both* by 10. / The divisor is whole. | 36 ÷ 4 = [9]. / 3.6 ÷ 0.4 = [9].",
+  "310d2e578c": "Each group is 12 hundredths. / *How many* groups fit? | 48 ÷ 12 = 4. / 0.48 ÷ 0.12 = [4].",
+  "b745f7373c": "2 halves make 1. / *How many* 0.5s fit in 2? | 2 + 2 = 4. / 2 ÷ 0.5 = [4].",
+  "68214afe32": "I multiply *both* by 10. / The divisor is whole. | 4.8 × 10 = [48]. / 0.6 × 10 = [6]. / 48 ÷ 6 = [8].",
+  "608e2a65a9": "4 coins of QR 0.25 / make *QR 1*. | 3 × 4 = 12. / 3 ÷ 0.25 = [12]. / [12] coins.",
+  "749bd0b027": "2 halves make 1. / *How many* 0.5s fit? | 1 ÷ 0.5 = [2].",
+  "78a65e6e57": "0.8 is 8 tenths. / *How many* 2 tenths fit? | 8 ÷ 2 = 4. / 0.8 ÷ 0.2 = [4].",
+  "a9ca69319b": "I multiply *both* by 10. / The divisor is whole. | 27 ÷ 9 = [3]. / 2.7 ÷ 0.9 = [3].",
+  "16779924de": "Divide by less than 1 / gives a *greater* answer. / 2 halves in each 1. | 3 × 2 = 6. / 3 ÷ 0.5 = [6]. / Ben is [not correct].",
+  "16c432fea3": "I multiply *both* by 10. | 24 ÷ 3 = [8]. / 2.4 ÷ 0.3 = [8].",
+  "d654188384": "0.6 is 6 tenths. / *How many* 2 tenths fit? | 6 ÷ 2 = 3. / 0.6 ÷ 0.2 = [3].",
+  "76a1835e8d": "Each group is 12 hundredths. / *How many* groups fit? | 36 ÷ 12 = 3. / 0.36 ÷ 0.12 = [3].",
+  "1c32820228": "I multiply *both* by 10, / then check. | [True], [false], [true]. / 1.5 ÷ 0.5 = [3].",
+  "1ec33203da": "I multiply *both* by 10. / 5 groups of 0.2 / in each 1. | 60 ÷ 2 = 30. / 6 ÷ 0.2 = [30]. / I circle [b].",
+  "803a30095b": "First I subtract. / Then I multiply *both* by 100. | 5 − 2.20 = [2.80]. / 280 ÷ 35 = [8]. / Sara buys [8] stickers."
+ }
+}

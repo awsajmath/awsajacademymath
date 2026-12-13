@@ -1,0 +1,30 @@
+{
+ "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+ "scripts": {
+  "626dd84ec2": "8 is 5 and 3. / I *split* the 8. | 5 × 6 = 30. / 3 × 6 = 18. / 8 × 6 = [48].",
+  "d5ce2d672a": "The parts are / the *same size*. / I take away parts. | 5 sixths − 2 sixths / = [3 sixths].",
+  "6dd3f3afc3": "Not enough in a place? / I *exchange* 1 / from the next place. | 4,206 − 1,358 / = [2,848].",
+  "4e537bc46f": "*Parentheses* first. | 5 + 3 = [8]. / 8 × 2 = [16].",
+  "c5a5dec01e": "*Area* is / length × width. | 4 × 3 = [12]. / The area is [12] cm².",
+  "d824d3216f": "I multiply the *numerators*, / then the denominators. | 1 half × 1 third / = [1 sixth].",
+  "e7915cf180": "I multiply the *numerators*, / then the denominators. | 3 fourths × 2 fifths / = [6 twentieths].",
+  "a8462e8269": "*Area* is / length × width. / I count parts of 1 unit square. | 4 × 3 = [12] parts / in 1 unit square.",
+  "4afbb69e22": "*Area* is / length × width. / 1 unit square has 6 parts. | 1 half × 1 third / = [1 sixth] square unit.",
+  "b7434f4c9a": "1 unit square / has 4 × 3 = *12 parts*. | 3 × 2 = [6] are shaded. / 3 fourths × 2 thirds / = [6 twelfths].",
+  "292930be54": "1 unit square / has 2 × 3 = *6 parts*. | [6] parts are shaded. / 6 sixths = [1] square unit.",
+  "a7c2000334": "1 unit square / has 3 × 2 = *6 parts*. | [2] are shaded. / 2 thirds × 1 half / = [2 sixths].",
+  "e232bcb345": "1 unit square / has 5 × 2 = *10 parts*. | [3] are shaded. / 3 fifths × 1 half / = [3 tenths].",
+  "0ee195c553": "*Area* is / length × width. | 3 fourths × 1 half / = [3 eighths] square meter.",
+  "832cd1bf70": "1 unit square / has 4 × 2 = *8 parts*. | [5] parts are shaded. / The area is / [5 eighths] square unit.",
+  "50f035f62e": "1 unit square / has 2 × 4 = *8 parts*. | [1] is shaded. / 1 half × 1 fourth / = [1 eighth].",
+  "1b1ff144f7": "1 unit square / has 3 × 3 = *9 parts*. | [2] are shaded. / 2 thirds × 1 third / = [2 ninths].",
+  "10ba218d6b": "I multiply the *numerators*, / then the denominators. | 2 fifths × 1 half / = [2 tenths] square meter.",
+  "73ee9524c2": "1 and 1 half / is *3 halves*. | 3 halves × 1 half / = [3 fourths]. / The area is [3 fourths] square meter.",
+  "66f443a5f5": "1 unit square / has 3 × 4 = *12 parts*. | [6] are shaded. / 2 thirds × 3 fourths / = [6 twelfths].",
+  "b8439cd26c": "1 unit square / has 4 × 2 = *8 parts*. | [3] are shaded. / 3 fourths × 1 half / = [3 eighths].",
+  "81864d7490": "I multiply the *numerators*, / then the denominators. | 3 fourths × 3 fourths / = [9 sixteenths] square foot.",
+  "6ac4b77f83": "1 unit square / has 5 × 3 = *15 parts*. | 4 × 2 = [8] are shaded. / 4 fifths × 2 thirds / = [8 fifteenths].",
+  "74bf7e472b": "*Area* is length × width. / A is 1 half × 1 half. / B is 1 fourth × 1. | A is [1 fourth]. / B is [1 fourth]. / The areas are [the same].",
+  "7fd44d9ade": "*Area* is / length × width. | 3 fifths × 1 half / = [3 tenths] square meter."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-shapes-into-equal-areas",
+ "lines": {
+  "2da72f5a45": "Prerequisite first: double 9 = 18. Then double 18 = 36.",
+  "8e9a6364fa": "Pair it: 513 − 10 first, then 503 − 10. Ask, where does the ten come from?",
+  "4bff206422": "Fewer: count QR 1 and 50 dh only. Then add 25 dh and 10 dh.",
+  "7eb5db3225": "Pattern first: count in 5s around the clock to 40. Then read the hour hand.",
+  "f20ceb06a6": "Smaller: a rectangle of 4 squares first. Then the rectangle of 8.",
+  "0050b099de": "Prerequisite first: fold a paper strip into 2 equal parts. Then choose A or B.",
+  "bf1d3f72ac": "Pattern first: 1 of 2 equal parts is 1 half. Then 1 of 4 equal parts is 1 fourth.",
+  "dd0653bc99": "Smaller: 2 equal parts first (each is 1 half). Then 4 equal parts.",
+  "3364c2b86a": "Smaller: a rectangle in 2 equal parts first (1 half). Then 4 equal parts.",
+  "1a225a19b8": "Fewer: count the squares in 2 parts only. Ask, same or not?",
+  "f4ec9ce372": "Choice of 2: a shape in 4 equal parts and this one. Ask, which shows fourths?",
+  "4aa0a8138f": "Smaller: 6 squares into 3 equal parts first (2 each). Then 18 squares.",
+  "d1d9ab36b2": "Pattern first: 2 equal parts are halves, 4 are fourths. Then 6 equal parts are sixths.",
+  "76747be777": "Give the first step: 4 is written in each part. Student says equal and names 1 fourth.",
+  "9591560d6a": "Choice of 2: a circle in 4 equal parts and this circle. Ask, which shows fourths?",
+  "37347840f4": "Smaller: a rectangle in 3 equal parts first (1 third). Then 6 equal parts.",
+  "7df711291c": "Pattern first: 4 equal parts are fourths. Then 8 equal parts are eighths.",
+  "c820097c39": "Give the first step: 4, 4, 4 is written. Student says equal and names 1 third.",
+  "6bac183ea2": "Act it out: cut 2 same paper squares into fourths, two ways. Lay one part on the other to compare.",
+  "666705f718": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "78e07bca56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8f8ef48db4": "Fewer: look at A and B only. Ask, are the parts the same size?",
+  "78dd0c55af": "Smaller: 8 squares into 4 equal parts first (2 each). Then 16 squares.",
+  "26c37d38a6": "Give the first step: 2, 2, 4 is written. Student says if the parts are equal.",
+  "2ec6c9f2a9": "Partly done: one 2 by 2 square is drawn. Student makes 2 more parts of 4 squares."
+ }
+}

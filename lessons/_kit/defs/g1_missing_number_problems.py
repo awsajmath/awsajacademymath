@@ -71,8 +71,8 @@ L = dict(
         dict(stars=3, prompt="Tiny says the missing number is 20. Circle Yes or No. Then find the missing number.",
              svg=say("Tiny", "35 is 3 more than 32,|so I add 3 more: 20.", fs=20),
              work=yes_no() + eq("32 + 17 = 35 + {B}"), a="No. 14 (35 is 3 more than 32, so add 3 less than 17)"),
-        dict(stars=3, multistep=True, prompt="An apple (28 dh) and a pineapple (43 dh) cost the same as an orange (41 dh) and a banana. Find the cost of the banana.",
-             work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} dirhams."), a="30 dirhams"),
+        dict(stars=3, multistep=True, prompt="An apple (QR 28) and a pineapple (QR 43) cost the same as an orange (QR 41) and a banana. Find the cost of the banana.",
+             work=eq("28 + 43 = 41 + {B}") + eq("The banana costs {B} riyals."), a="30 riyals"),
     ],
     exit=[
         dict(wide=True, prompt="Find the missing number.", work=eq("20 + 9 = 25 + {B}"), a="4"),
@@ -287,8 +287,8 @@ _sup(L["youdo"][2], **_bal(56, 9, 50, 0, "−") | dict(concrete=["Build 56 with 
      say="“50 is 6 less than 56, so we take away 6 less than 9: 3.”"))
 _settools(L["youdo"][2], [{"k": "partwhole", "whole": 9, "parts": [6, "?"]}, NL(45, 57, marks=[47, 50, 56], jumps=[[56, 47, "−9"], [50, 47, "−3"]])])
 _sup(L["youdo"][3], **_bal(32, 17, 35) | dict(say="“35 is 3 more than 32, so the other part is 3 less than 17: 14, not 20.”"))
-_sup(L["youdo"][4], **_bal(28, 43, 41) | dict(concrete=["Build 28 dh and 43 dh with 10 dh and 1 dh coins: 71 dh.", "Build 41 dh.", "Add coins to 41 dh until it is 71 dh: 30 dh."],
-     say="“Both pairs cost 71 dh. 41 dh and 30 dh make 71 dh.”"))
+_sup(L["youdo"][4], **_bal(28, 43, 41) | dict(concrete=["Build QR 28 and QR 43 with QR 10 and QR 1 notes: QR 71.", "Build QR 41.", "Add notes to QR 41 until it is QR 71: QR 30."],
+     say="“Both pairs cost QR 71. QR 41 and QR 30 make QR 71.”"))
 _settools(L["exit"][0], [{"k": "partwhole", "whole": 9, "parts": [5, "?"]}, {"k": "bundles", "tens": 2, "ones": 9}])
 _sup(L["exit"][0], **_bal(20, 9, 25) | dict(concrete=["Take 9 cubes. Split them into 5 and 4.", "Put 5 with 20: 25.", "4 is left."]))
 _settools(L["exit"][1], [{"k": "partwhole", "whole": 9, "parts": [3, "?"]}, NL(40, 55, marks=[44, 50, 53], jumps=[[53, 44, "−9"], [50, 44, "−6"]])])
@@ -423,7 +423,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'tenframe', 'count': 17}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'partwhole', 'whole': 9, 'parts': [6, '?']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 14 (35 is 3 more than 32, so add 3 less than 17)', tool={'k': 'partwhole', 'whole': 49, 'parts': [35, '?']}),
-        dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['20 dh', '30 dh', '40 dh'], answer='30 dh', correct_when='Points to or taps 30 dh: 30 dirhams', tool={'k': 'partwhole', 'whole': 71, 'parts': [41, '?']}),
+        dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 20', 'QR 30', 'QR 40'], answer='QR 30', correct_when='Points to or taps QR 30: 30 riyals', tool={'k': 'partwhole', 'whole': 71, 'parts': [41, '?']}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'partwhole', 'whole': 9, 'parts': [5, '?']}),

@@ -1,0 +1,32 @@
+{
+ "slug": "g5-numbers-to-1000000",
+ "lines": {
+  "5f5ad147a3": "Give the first step: 30 × 4 = 120 is written. Student does 6 × 4, then adds.",
+  "f8432a9519": "Act it out: 2 fifth strips and 1 more fifth strip. Count the fifths.",
+  "172b2862ff": "Point: student finds a square corner in the room and says 90 degrees.",
+  "f40687ec12": "Point: student points to the tenths column of 0.7 and says the digit.",
+  "ebb7f0a967": "Fewer: count the ten thousands and thousands first (31). Then the rest.",
+  "608737e57d": "Point: student points to each digit of 42,305 and says its place.",
+  "06069aec32": "Point: student points to each column of 42,305 from the ones up to the 3.",
+  "c979ed523a": "Pattern first: 7, 70, 700, 7,000. Ask, what happens each time?",
+  "1c060000bc": "Give the first step: the thousands group 512 is written. Student reads the ones group.",
+  "c3961892ea": "Point: student points to the 3 in the chart and reads the value under it.",
+  "cec6885dac": "Give the first step: 326 is written before the comma. Student writes the ones group.",
+  "00696c5167": "Prerequisite first: count the counters in each column, saying 0 for the empty one.",
+  "d88b31b814": "Prerequisite first: 5 + 2 = 7. Then say 245,130 + 2,000.",
+  "c55952094a": "Fewer: place 700,000, 60,000 and 2,000 first. Then the 500 and 8.",
+  "314da2dfcc": "Choice of 2: show only b) 6,000 and c) 60,000. Point to the place of the 6.",
+  "4c72fb959b": "Fewer: write the thousands group only first. Then the ones group.",
+  "0d1b2e13f9": "Give the first step: 274 is written. Student counts the ones group, with 0 for the hundreds.",
+  "936c72e66a": "Give the first step: 605 is written. Student counts the ones group.",
+  "1746d5e211": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "61949afc25": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f386b0386d": "Point: student points to each column of 591,036 from the ones up to the 9.",
+  "e0da5b320c": "Give the first step: 300,000 + 50,000 is written. Student finds the rest.",
+  "e75b9734da": "Fewer: check 142,300 and 400,123 only. Count 5 places from the right.",
+  "f20771eefc": "Pair it: 409 and 410 first. Ask, which is greater? Then 409,999 and 410,000.",
+  "5ac034f891": "Prerequisite first: 10 = 9 + 1. Then 1,000,000 = 900,000 + ?",
+  "f7bf17ee66": "Fewer: place 300,000 and 5,000 first. Then the 40 and 7.",
+  "ef016f56ed": "Fewer: do 27,481 only first. Point to the 7 and name the place."
+ }
+}

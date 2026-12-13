@@ -1,0 +1,30 @@
+{
+ "slug": "g1-measure-in-kilograms",
+ "scripts": {
+  "7d1e691271": "6 is 4 and 2. / Take 4 / to *get to 10*. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "58822ce691": "I read / the *pointer*. / Then I say the unit. | The mass is [30] g.",
+  "ac56fc6c64": "I count in *10s*. / 1 more ten each time. | 20, 30, 40, / [50].",
+  "1bbd945c5d": "I subtract the *ones*, / then the *tens*. | Ones: 7 − 5 = 2. / Tens: 4 − 2 = 2. / 47 − 25 = [22].",
+  "e67dccc739": "I read / the *pointer*. | It points to 60. / The mass is [60] g.",
+  "4b46580703": "I start / with the *greater* number. / I count on 5. | 10 + 5 = [15].",
+  "dd0d60e2da": "I count in *2s*. / Each jump is 2. | 12, 14, 16, / [18].",
+  "ea559c2a35": "A *kilogram* is / a big unit. / We write kg. | 1 kg is [heavier] / than 1 g.",
+  "3d9d53f8c3": "*Level* means / the same mass. / I add the weights. | 10 + 5 = 15. / 15 + 2 + 1 = [18]. / The bag is [18] kg.",
+  "6868b10446": "The numbers go up in 2. / 1 mark between, / so each mark is *1 kg*. | The mass is [12] kg.",
+  "c9cd5e6b62": "*Halfway* between / 14 and 16 / is 15. | The mass is [15] kg.",
+  "cc33ac8441": "*Level* means / the same mass. / I add the weights. | 5 + 2 = 7. / 7 + 1 = [8]. / The mass is [8] kg.",
+  "633baeaacd": "I count in *10s*. / Each jump is 10. | 20, 30, [40], / 50, [60].",
+  "894f1b8fae": "The scale counts / in *10s*. | 10, 20, 30. / The mass is [30] kg.",
+  "52ec87aa65": "A *kilogram* is / much heavier / than a gram. | 1 kg is heavier. / It is [False].",
+  "1c25a0498b": "*Add* the weights. | 10 + 2 = [12]. / The mass is [12] kg.",
+  "7ed33ce21a": "Each mark / is *1 kg*. / I start at 16. | 16, then 1 mark more. / The mass is [17] kg.",
+  "70fa4e5748": "Different weights / can make / the *same mass*. | 5 + 2 + 2 = [9]. / 5 + 2 + 1 + 1 / = [9].",
+  "0ce0a11d92": "I read / the *pointer*. | The mass is [6] kg.",
+  "aadb7d070b": "I read / the *pointer*. | It points to 8. / The mass is [8] kg.",
+  "08a8a97455": "*Heavy* things / are measured in kilograms. | A child is heavy. / I circle [c].",
+  "03a1a86a39": "I count in *2s*. / Each jump is 2. | 10, 12, [14], / 16, [18].",
+  "a199560d61": "The scale counts / in *10s*. | 10, 20, 30, 40. / The mass is [40] kg. / I circle [b].",
+  "e4e32d9092": "A *kilogram* is / a big unit. | A dog is very [heavy]. / We need too many / [gram] weights.",
+  "2ed6eee55c": "*Add* the weights. | 2 + 1 = [3]. / The mass is [3] kg."
+ }
+}

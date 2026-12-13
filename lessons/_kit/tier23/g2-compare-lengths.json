@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-lengths",
+ "lines": {
+  "4ecbf2c1ec": "Give the first step: 90 − 40 = 50 is written. Student takes away 5.",
+  "1cd4399489": "Pattern first: 1 cm = 10 mm, 2 cm = 20 mm, 3 cm = 30 mm. Then 6 cm.",
+  "4af7f58a3c": "Smaller: compare 5 and 50 first. Then 405 and 450, tens place.",
+  "ff32a0034c": "Fewer: ones only, 7 − 5. Then tens, 4 − 2.",
+  "2a3ed41825": "Point: student points to the end of a meter stick and reads 100.",
+  "6c270ff29d": "Point: student points to each small mark from 0 to 1 cm as the class counts.",
+  "9a257ff728": "Point: student traces each bar from the start line to the end. Ask, which goes further?",
+  "1365168678": "Give the fact: 1 m = 100 cm. Then 2 m = 200 cm. Then compare 200 and 120.",
+  "59fea595b8": "Give the first step: 2 m = 200 cm is written. Student compares 120 and 200.",
+  "0d04e1a236": "Give the first step: 100 mm = 10 cm and 1 m = 100 cm. Student compares 10 and 100.",
+  "eb6cfe981c": "Give the first step: Ali is 112 cm is written. Student orders 98, 109, 112.",
+  "4bff327840": "Give the first step: 250 mm = 25 cm is written. Student compares 25 and 20.",
+  "3a9900d3ab": "Prerequisite first: 1 m = 100 cm. Then 3 m = ? cm.",
+  "2dec9f56fe": "Fewer: check 85 cm and 150 cm only. Give the fact: 1 m = 100 cm.",
+  "eb5482054b": "Partly done: length and width are given (28 cm, 21 cm). Student finds 28 − 21.",
+  "7c84868a74": "Give the first step: 5 m = 500 cm is written. Student compares 500 and 50.",
+  "b071f3de50": "Give the first step: all in cm (105, 130, 100). Student orders them.",
+  "9694fe05d0": "Give the first step: 9 cm = 90 mm is written. Student compares 90 and 85.",
+  "a5219a9149": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a3206a86aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6ecf94b132": "Prerequisite first: 1 cm = 10 mm. Then 4 cm = ? mm.",
+  "760ab6febc": "Give the first step: 2 m = 200 cm is written. Student compares 200 and 150.",
+  "9e7cc5d4bb": "Give the first step: 390 mm = 39 cm and 1 m = 100 cm. Student compares.",
+  "804bc02bce": "Partly done: adult measures, student reads both lengths, then subtracts.",
+  "3c2a4b5a28": "Give the first step: 2 m = 200 cm is written. Student finds 200 − 145."
+ }
+}

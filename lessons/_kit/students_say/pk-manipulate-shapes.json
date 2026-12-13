@@ -1,0 +1,23 @@
+{
+ "slug": "pk-manipulate-shapes",
+ "scripts": {
+  "605283004a": "Touch each dot / *once*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "2c4c19b820": "*Take away* / makes it less. | 6 take away 2 / is [4]. / [4] cookies left.",
+  "a049565e68": "A full ten frame / is *10*. | 10, 11, 12. / [12] counters.",
+  "7b2ee03a61": "Red, blue / *repeats*. | After red / comes [blue].",
+  "478877d96e": "A *triangle* / has 3 sides. | The triangle / is [C].",
+  "d0f6ad8b55": "A turned triangle / is *still* / a triangle. | I circle / the [2] triangles.",
+  "2cae87b06f": "Slide, turn, flip. / The shape / stays the *same*. | [Yes]. / It is still / the same shape.",
+  "75a7a23e04": "I *slide* it along. / I *turn* it around. | I [turn] the triangle. / Then I [slide] it / onto the roof.",
+  "204a297690": "I *flip* it over. / It is / the same shape. | I [flip] it. / Now it fits.",
+  "2ecf1c9023": "I *turn* it / until it fits. | I [turned] it.",
+  "f300ebacef": "The space / has *3 sides*. | The [triangle] fits. / I turn it.",
+  "e395a930dd": "I *turn* it / until the sides / line up. | The [middle] slot. / I [turned] it.",
+  "23db49cb91": "I say / how it *moved*. / Slide, turn or flip. | I [turned] it. / I [slid] it. / I [flipped] it.",
+  "2a6b656ca7": "The space / has *3 sides*. | The [triangle] fits. / I [turn] it.",
+  "12d9e4dec8": "A *square* / has 4 sides. | The square slot / is on the [right].",
+  "b35a4c9e0d": "The bottom / has *4 sides*. / The roof has *3*. | A [square] / and a [triangle].",
+  "b1f3ccd660": "I *turn* it / to make it fit. | The [triangle]. / I [turned] it.",
+  "9fcb73f393": "A flipped shape / is the *same* shape. | The [blue-green] piece. / I [flip] it."
+ }
+}

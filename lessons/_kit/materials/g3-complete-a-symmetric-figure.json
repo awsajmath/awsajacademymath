@@ -29,12 +29,12 @@
    "sources": [
     "Warm-up 1",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 15 more"
    ]
   },
@@ -51,10 +51,10 @@
    "example": "Make a square with 4 equal straws.",
    "sources": [
     "Check 7",
-    "We Do (slide 11)",
-    "You Do (slide 19)",
+    "We Do (slide 12)",
     "You Do (slide 20)",
-    "You Do (slide 24)"
+    "You Do (slide 21)",
+    "You Do (slide 25)"
    ]
   },
   {
@@ -70,7 +70,7 @@
    "example": "Cut out a paper rectangle.",
    "sources": [
     "Check 5",
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★★"
    ]
   },
@@ -86,7 +86,7 @@
    "used_in": "lesson",
    "example": "Put a ruler on the desk as the mirror line.",
    "sources": [
-    "You Do (slide 23)"
+    "You Do (slide 24)"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "used_in": "lesson",
    "example": "Fold the grid paper on the diagonal line.",
    "sources": [
-    "You Do (slide 16)",
+    "You Do (slide 17)",
     "3 · ★★★",
     "Support line (Student sheet note)"
    ]
@@ -118,9 +118,9 @@
    "used_in": "lesson",
    "example": "Put a mirror on the line.",
    "sources": [
-    "We Do (slide 12)",
-    "You Do (slide 22)",
+    "We Do (slide 13)",
     "You Do (slide 23)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },

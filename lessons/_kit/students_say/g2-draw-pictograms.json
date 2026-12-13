@@ -1,0 +1,29 @@
+{
+ "slug": "g2-draw-pictograms",
+ "scripts": {
+  "d678125dd4": "2 × 7 is *double* 7. / 7 and 7 more. | 2 × 7 = [14].",
+  "eaa31aca3d": "30 minutes / is *half an hour*. / The long hand goes half way. | 30 minutes after 4:00 / is [4:30].",
+  "1f45ae2d03": "63 is 6 tens, 3 ones. / I take away 2 *tens*. / The ones stay. | 6 − 2 = [4]. / So 63 − 20 = [43].",
+  "c86894cec0": "I add the *values*, / not the coins. | 50 dh + 25 dh / = [75] dh.",
+  "5b8ab2266f": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "d5daf485b2": "*Half* is 2 equal parts. | Half of 2 / is [1].",
+  "3ac305c4fc": "I *count in 10s*. / Each step is 10 more. | 50, 60, [70].",
+  "bfb06f7705": "The *key* says / what 1 circle is worth. / I skip count by the key. | 1 circle = 2. / To show 6, / I draw [3] circles.",
+  "d7e1c6cdef": "The *key* is 1. / 1 circle for each piece. | Apple [6], orange [8], / banana [3], pear [5].",
+  "98d49aa777": "1 circle is *2*. / I count in 2s. / A leftover 1 is *half*. | Apple [3], orange [4], / banana [1 and a half], / pear [2 and a half].",
+  "64c99cbaea": "8 *shared* into 4 triangles. | 8 ÷ 4 = [2]. / 1 triangle = [2] children.",
+  "d6d3e03cf2": "1 circle is *2*. / A leftover 1 / is half a circle. | [4], [7], / [4 and a half], / [2 and a half] circles.",
+  "e026fd202d": "The *key* is 1. / 1 circle is 1 vote. | Blue [6], yellow [7], / green [5], red [2].",
+  "3205b93f44": "*In all* means add. / *How many more* / means compare. | 6 + 7 + 5 + 2 / = [20] children. / 7 − 2 = [5] more.",
+  "c886fed8a2": "1 circle is *10*. / I count in 10s. | 10, 20, 30. / 30 is [3] circles.",
+  "84351a626d": "1 circle is *5*. / I count in 5s. | 5, 10, 15. / 15 is [3] circles.",
+  "494e8da034": "1 circle is *2*. / I count in 2s. | 2, 4, 6, 8, 10, 12. / 12 is [6] circles.",
+  "9b538ac689": "1 circle is *10*. / I count in 10s. | [6], [2], [5], / [5] and [8] circles.",
+  "77e8b538a5": "*In all* means add. / *How many more* / means compare. | 8 + 4 + 6 + 3 / = [21] children. / 8 − 3 = [5] more.",
+  "41a13b2ab8": "1 circle is *2*. / A leftover 1 / is half a circle. | Cats [2], dogs [5], / fish [3 and a half].",
+  "b54a5fad6f": "50 *shared* into 5 squares. | 50 ÷ 5 = [10]. / 1 square = [10] children.",
+  "25920695e6": "The best *key* / makes few circles / with easy counting. | 1 circle = [5]. / That is [2], [4] / and [9] circles.",
+  "62b9873299": "The *key* is 1. / 1 square is 1 vote. | Apple [8], banana [4], / grapes [6], melon [3].",
+  "978434b16a": "*Twice as many* is double. / *Half as many* is half. | Red 10: [2] circles. / Blue [20]: [4] circles. / Green [5]: [1] circle."
+ }
+}

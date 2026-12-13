@@ -32,11 +32,11 @@
     "Warm-up 1",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 17 more"
    ]
   },
@@ -52,13 +52,13 @@
    "used_in": "lesson",
    "example": "Slide a ruler across each row: 5 + 5 + 5 = 15.",
    "sources": [
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 11)",
-    "You Do (slide 13)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "... 6 more"
    ]

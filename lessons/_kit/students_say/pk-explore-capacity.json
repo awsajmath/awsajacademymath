@@ -1,0 +1,22 @@
+{
+ "slug": "pk-explore-capacity",
+ "scripts": {
+  "144ba10ed7": "I touch each / dot *once*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "a6c74e3d17": "*0* means none. | The plate / on the [right]. / It has 0 cookies.",
+  "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
+  "61ced9a3ef": "A *square* has / 4 sides. | 1, 2, 3, 4 sides. / It is [the square].",
+  "cfa12bc6c9": "*Full* means / right to the top. | The glass / on the [right] is full.",
+  "8e7377f56c": "I touch each / stone *once*. | 1, 2, 3, 4. / [4] stones.",
+  "3d7c5a5ca7": "Fill it *to the top*. / Count what fits. | Capacity is / [how much it holds].",
+  "25e64c6789": "Fill it *to the top*. / Count what fits. | 1, 2, 3. / The jug holds [3] stones.",
+  "6398d64f10": "Smaller things: / *more* fit. | 1, 2, 3, 4, 5. / The jug holds [5] pine cones.",
+  "778190e74c": "Big things: / only a *few* fit. | 1, 2, 3. / The jug holds [3] bricks.",
+  "7180bb438c": "*Full* means / no room at the top. | Is it full? [No]. / There is room.",
+  "1dc32a9c2f": "I *pour* to compare. / The bucket is not full. | The [bucket] / holds more.",
+  "0bd37d6d29": "*Full* means / right to the top. | I color / [to the top].",
+  "94565cf892": "I add stones / until it is *full*. | I draw stones / [to the top].",
+  "a243c61b49": "Fill it *to the top*. / Count what fits. | The cup holds / [3 or 4] stones. / The [bowl] holds more.",
+  "9a94899112": "I touch each / shell *once*. | 1, 2, 3, 4. / The jug holds [4] shells.",
+  "3589f10a73": "More things fit, / it *holds more*. | 2 stones. 6 stones. / The [big jug] holds more."
+ }
+}

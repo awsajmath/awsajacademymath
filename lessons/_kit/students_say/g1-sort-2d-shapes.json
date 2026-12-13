@@ -1,0 +1,29 @@
+{
+ "slug": "g1-sort-2d-shapes",
+ "scripts": {
+  "18ab57ee69": "4 and 6 *make 10*. | 4 + 6 = [10].",
+  "642c33a80e": "A rod is *1 ten*. / I count in tens. | 7 tens / is [70].",
+  "c055dadf4d": "15 is 1 ten, 5 ones. / Take away the ones. / The *ten stays*. | 15 − 5 = [10].",
+  "e3858b8f3b": "More cubes / makes it *taller*. / 10 is the greatest. | The tallest tower / has [10] cubes.",
+  "40b7d48565": "I count the *sides*. / 5 sides is a pentagon. | It is a / [pentagon].",
+  "d94cfced31": "I touch / each *side* once. | It has / [4] sides.",
+  "9df6aac1b4": "A *vertex* is / a corner. / I count each one once. | It has / [5] vertices.",
+  "eda9851499": "Pick a *rule*. / Count the sides. / Put each shape where it fits. | Shapes with 3 sides / go in the [triangles] group.",
+  "48abc20454": "I count the *sides*, / then I sort. | Triangles: [A] and [C]. / Squares: [B] and [D].",
+  "50c0c707b8": "The *rule* is / what is the same / in each group. | Group 1: [3] sides. / Group 2: [4] sides.",
+  "996e63ade1": "I count / *every* shape / to check the sort. | The [rectangle] is not a square. / The [hexagon] is not a pentagon.",
+  "93ef7585a4": "A triangle has *3 sides*. / I count, I do not guess. | Triangle: [A], [C], [E]. / Not a triangle: [B], [D].",
+  "eff71cc2c9": "I count the *sides*. / Fewest to most. | [B], [D], / [C], [A].",
+  "6a8e2c34eb": "I trace each edge. / *Straight* or *curved*? | Straight: [B] and [D]. / Curved: [A], [C] and [E].",
+  "79b9167a68": "Triangles have 3 sides. / *Pentagons* have 5 sides. | Triangles: [A], [D], [F]. / Pentagons: [B], [C], [E].",
+  "9d25f86f3c": "I count / *every* shape / to check the sort. | The kite has [4] sides. / I circle [No].",
+  "5001785ac8": "A rectangle has 4 sides / and 4 *square corners*. / A square is a rectangle. | I circle / [A], [B] and [E].",
+  "c437818c59": "*3 straight sides* / make a triangle. | I circle [a], / [triangle].",
+  "b48589d827": "I count the *sides*, / then I sort. | 4 sides: [A], [C], [E]. / Not 4 sides: [B], [D], [F].",
+  "017d264cc7": "The *rule* is / what is the same / in each group. | [Squares] / and [circles].",
+  "89c260025b": "A circle has / *0 straight sides*. / Fewest to most. | [E], [D], [B], / [A], [C].",
+  "147e43602a": "*Different shapes* / can both have 4 sides. | I draw a [square] / and a [rectangle]. / Each has [4] vertices.",
+  "b5f4de1b54": "I pick a *rule*. / Then I sort. | 3 sides: [A], [C], [E]. / 4 sides: [B], [D], [F].",
+  "eaf5092955": "Triangles have 3 sides. / *Hexagons* have 6 sides. | Kay is right. / I circle [Yes]."
+ }
+}

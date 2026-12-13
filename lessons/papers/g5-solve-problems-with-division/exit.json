@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve problems with division",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Solve_problems_with_division-exit-1",
+   "n": 1,
+   "prompt": "Use a part-whole model: 868 ÷ 4.",
+   "kind": "text",
+   "answer_line": "800 ÷ 4 = ___\n68 ÷ 4 = ___\n868 ÷ 4 = ___",
+   "read_aloud": "Say: \"Use a part-whole model: 868 ÷ 4.\" Point to the picture.",
+   "ccss": "5.NBT.B.6, 4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve problems with division",
+    "url": "lessons/g5-solve-problems-with-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "200; 17; 217",
+   "answer_full": "200; 17; 217",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 254\" width=\"256\" height=\"254\"><line x1=\"128.0\" y1=\"102.8\" x2=\"56\" y2=\"149.6\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"128.0\" y1=\"102.8\" x2=\"200\" y2=\"149.6\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"128.0\" cy=\"56\" r=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"128.0\" y=\"68.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">868</text><circle cx=\"56\" cy=\"196.4\" r=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"56.0\" y=\"208.6\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">800</text><circle cx=\"200\" cy=\"196.4\" r=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"200.0\" y=\"208.6\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">68</text></svg>",
+   "work": "<p class=\"frame\">800 ÷ 4 = <span class=\"box\"></span></p><p class=\"frame\">68 ÷ 4 = <span class=\"box\"></span></p><p class=\"frame\">868 ÷ 4 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use a part-whole model.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Solve_problems_with_division-exit-2",
+   "n": 2,
+   "prompt": "A coach seats 24 people. 768 people travel. How many coaches are needed?",
+   "kind": "text",
+   "answer_line": "768 ÷ 24 = ___\n___ coaches are needed.",
+   "read_aloud": "Say: \"A coach seats 24 people. 768 people travel. How many coaches are needed?\"",
+   "ccss": "5.NBT.B.6, 4.OA.A.3",
+   "source_lesson": {
+    "title": "Solve problems with division",
+    "url": "lessons/g5-solve-problems-with-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "32 coaches",
+   "answer_full": "32 coaches",
+   "work": "<p class=\"frame\">768 ÷ 24 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> coaches are needed.</p>",
+   "teacher": {
+    "introduce": "In this problem we find how many coaches.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

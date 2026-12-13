@@ -1,0 +1,31 @@
+{
+ "slug": "k-represent-objects",
+ "lines": {
+  "56a6fcc744": "Smaller: count 4 stars first, then 7.",
+  "de372bd9a6": "Choice of 2: a square and a circle. Ask, which has corners? Then count them.",
+  "b2dd817b1a": "Smaller: 4, 5, 6, what comes next? Then 14, 15, 16.",
+  "b6456eaf6c": "Give the first step: say 3 for the first group. Student counts on 4, 5.",
+  "bc71caef93": "Smaller: 1, 2, what comes next? Then 5, 6, 7.",
+  "109887a527": "Smaller: count 3 counters first, then the top row of 5.",
+  "361bb18a4a": "Smaller: draw 2 counters first, then 4.",
+  "194090c360": "Smaller: 2 sheep, 2 counters first. Then 5 sheep.",
+  "20261a1d06": "Smaller: 2 birds first, then 4.",
+  "733351ce1a": "Smaller: 3 cars and 3 counters first. Then 7.",
+  "32abb31eee": "Partly done: 5 counters are drawn. Student draws 2 more and says 7.",
+  "9270b0d726": "Give the first step: the top row of 5 is drawn. Student draws 1 more.",
+  "e5bed99d4a": "Give the first step: say 4 for the left half. Student counts on 5, 6, 7, 8, 9.",
+  "544de08dc0": "Smaller: find the frame that shows 5 first. Then 9.",
+  "26eba4a00a": "Smaller: 2 counters first, then 3.",
+  "aa2e2ec3bf": "Give the first step: say 5 for the full top row. Student counts on 6, 7.",
+  "cf195206ed": "Prerequisite first: a full top row is 5. Then ask, what is 1 less than 5?",
+  "59fdb4fa45": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3bb2f8ca4b": "Smaller: 2 stars first, then 5.",
+  "b7091f182a": "Prerequisite first: a full top row is 5. Ask, what is 1 more? Then find 6.",
+  "7182af9c53": "Give the first step: say 6 for the left half. Student counts on 7, 8, 9.",
+  "6414ba12a5": "Give the first step: the top row of 5 is drawn. Student draws 3 more.",
+  "8e9ac3c14f": "Smaller: 5 and 2 first, then 5 and 6.",
+  "f2a953b312": "Smaller: 3 counters first, then 5.",
+  "2aee2aeb7e": "Prerequisite first: count a full ten frame aloud to 10. Then count the cookies.",
+  "e59a8b1edd": "Give the first step: say 5 for the top row. Student counts on 6, 7, 8."
+ }
+}

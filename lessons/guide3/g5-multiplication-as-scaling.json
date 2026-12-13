@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Today we tell if a product is greater or less than a factor without multiplying.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to multiply a fraction by a fraction.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/2 × 6?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 5/4 greater than 1?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Greater than 1 makes it greater; less than 1 makes it less.",
    "ask": "Is 1/2 × 6 greater or less than 6?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "2 is greater than 1.",
    "ask": "Is 2 × 6 greater or less than 6?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "1/2 is less than 1.",
    "ask": "Is 1/2 × 6 greater or less than 6?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "3/4 is less than 1.",
    "ask": "Is 3/4 × 8 more or less than 8?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Compare the fraction with 1 first.",
    "ask": "Is 5/4 × 10 more or less than 10?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Compare the fraction with 1 first.",
    "ask": "Is 2/3 × 9 more or less than 9?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Compare the fraction with 1 first.",
    "ask": "Is 4/4 × 12 more, less or equal to 12?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "The blue rope is 3 times as long.",
    "ask": "How long is the blue rope?",
    "look_for": {
@@ -119,16 +128,61 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "n": 15,
+   "say": "Now try this one on your own.",
    "ask": "Is 3 × 4 greater or less than 4?",
    "look_for": {
-    "right": "1: greater · 2: less · 3: < · 4: > · 5: 5/3 × 15 · 6: A, because 1/2 is greater than 1/3.",
-    "mistake": "Says less: compares 3 with 4, not 3 with 1."
+    "right": "greater",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 15,
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "Is 1 2 × 10 greater or less than 10?",
+   "look_for": {
+    "right": "less",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "5/3 × 15",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "Which product is greater?",
+   "look_for": {
+    "right": "A. Both start with 3/8 . 1/2 is greater than 1/3 , so 3/8 × 1/2 is greater (half of 3/8 is",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which product is greater than 15?",
    "look_for": {
@@ -137,16 +191,16 @@
    }
   },
   {
-   "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "Is 3/5 × 40 more or less than 40?",
+   "n": 22,
+   "say": "Work on your own now.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: < ( 3/5 is less than 1) · 2: > ( 9/4 is greater than 1)",
-    "mistake": "Chooses >: thinks multiplying always makes more, but 3/5 is less than 1."
+    "right": "< ( 3/5 is less than 1)",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 17,
+   "n": 23,
    "say": "Both products start with 4/5, so compare the other fractions.",
    "ask": "Which product is greater?",
    "look_for": {
@@ -155,7 +209,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 24,
    "say": "Compare 2/3 with 1 before you find the height.",
    "ask": "Is Omar's plant taller or shorter?",
    "look_for": {
@@ -164,12 +218,21 @@
    }
   },
   {
-   "n": 19,
+   "n": 25,
    "say": "Let's try Khalid's idea with a fraction.",
    "ask": "Is Khalid right?",
    "look_for": {
     "right": "Khalid is wrong. For example 8 × 1/2 = 4, and 4 is less than 8.",
     "mistake": "Circles right: only thinks of whole numbers, like 2 × 8 = 16."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "> ( 9/4 is greater than 1)",
+    "mistake": "Guesses without looking at the picture."
    }
   }
  ]

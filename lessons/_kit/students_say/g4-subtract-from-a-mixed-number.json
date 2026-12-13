@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-from-a-mixed-number",
+ "scripts": {
+  "7b28504136": "9 groups of 6 / is 10 groups *take away 1 group*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "38cc89db99": "A *factor* divides / with nothing left over. / 6 × 7 = 42. | 7 is a factor of 42: [yes].",
+  "909093c0ad": "*Perimeter* is the distance around. / A square has 4 equal sides. | 4 × 5 = [20]. / The perimeter is [20] cm.",
+  "b9065db5f8": "Not enough? I *exchange* / 1 from the next place / for 10. | 13 − 8 = 5. / 11 − 5 = 6. / 723 − 458 = [265].",
+  "f51669031c": "A *mixed number* is / wholes and a fraction. | 3 and 4 fifths / = [3] + [4 fifths].",
+  "4288f6aaf4": "Same denominator: / I subtract the *numerators*. / The denominator stays. | 4 fifths − 1 fifth / = [3 fifths].",
+  "ec78d509a4": "4 × 2 = 8. / I multiply *top and bottom* by 2. | 1 fourth = [2] eighths.",
+  "acd8608a76": "4 × 2 = 8. / I multiply *top and bottom* by 2. | 1 fourth = [2] eighths.",
+  "3fea68623d": "I take a *whole*, / so the *fraction stays*. | 2 and 1 third − 1 / = [1 and 1 third].",
+  "72951e9482": "I take a *fraction*, / so the *whole stays*. / 1 third = 4 twelfths. | 4 twelfths − 1 twelfth / = [3 twelfths]. / The answer is [2 and 3 twelfths].",
+  "d80efbb9e0": "I take a *whole*, / so the *fraction stays*. | 2 − 1 = [1]. / 2 and 1 third − 1 / = [1 and 1 third].",
+  "9e5c68751c": "I take a *fraction*, / so the *whole stays*. / 3 fourths = 6 eighths. | 6 eighths − 5 eighths / = [1 eighth]. / The answer is [1 and 1 eighth].",
+  "c8027a4296": "I take *wholes*, / so the *fraction stays*. | 3 − 2 = [1]. / 3 and 4 fifths − 2 / = [1 and 4 fifths].",
+  "aa00401684": "I take a *fraction*, / so the *whole stays*. | 4 fifths − 1 fifth / = [3 fifths]. / The answer is [2 and 3 fifths].",
+  "fbe334d203": "I take a *fraction*, / so the *whole stays*. / 1 half = 5 tenths. | 5 tenths − 3 tenths / = [2 tenths]. / The answer is [3 and 2 tenths].",
+  "fa41ca85f6": "I take a *fraction*, / so the *whole stays*. | 5 fourteenths − 4 fourteenths / = [1 fourteenth]. / [2 and 1 fourteenth]. I circle [No].",
+  "496a0b3c6e": "I take a *whole*, / so the *fraction stays*. | 3 − 1 = [2]. / 3 and 2 fifths − 1 / = [2 and 2 fifths].",
+  "fcbb15f75e": "I take a *fraction*, / so the *whole stays*. / 2 fifths = 4 tenths. | 7 tenths − 4 tenths / = [3 tenths]. / The answer is [3 and 3 tenths].",
+  "0f4132e51a": "*Two steps*: / first the whole, / then the fraction. | Take 1 whole: [3 and 5 eighths]. / Take 3 eighths: / [3 and 2 eighths] m.",
+  "39ca4a41a3": "I take a *fraction*, / so the *whole stays*. / 2 thirds = 4 sixths. | 4 sixths − 1 sixth / = [3 sixths]. / The answer is [2 and 3 sixths].",
+  "9b6b09dc84": "I take a *fraction*, / so the *whole stays*. | 3 fourths − 1 fourth / = [2 fourths]. / The answer is [2 and 2 fourths].",
+  "c1dd18dc76": "I take *wholes*, / so the *fraction stays*. | 4 − 2 = [2]. / 4 and 5 sixths − 2 / = [2 and 5 sixths].",
+  "639403daa1": "I take a *fraction*, / so the *whole stays*. / 1 third = 2 sixths. | 5 sixths − 2 sixths / = [3 sixths]. / The answer is [3 and 3 sixths].",
+  "639f1d8b57": "I take a *fraction*, / so the *whole stays*. / 3 fourths = 6 eighths. | 6 eighths − 1 eighth / = [5 eighths]. / [5 and 5 eighths] kg is left.",
+  "4f0deebca7": "I *count on* / in eighths to 8. / 6 eighths, 7 eighths, 8 eighths. | That is 3 jumps. / The difference is [3 eighths]."
+ }
+}

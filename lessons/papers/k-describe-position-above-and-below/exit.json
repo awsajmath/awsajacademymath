@@ -57,12 +57,12 @@
    "answer": "a square under the triangle",
    "answer_full": "a square under the triangle",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 268\" width=\"308\" height=\"268\"><rect x=\"4\" y=\"4\" width=\"300\" height=\"260\" rx=\"10\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"1\"/><polygon points=\"154.0,19.5 209.0,113.0 99.0,113.0\" fill=\"#3f9b3a\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we draw below.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

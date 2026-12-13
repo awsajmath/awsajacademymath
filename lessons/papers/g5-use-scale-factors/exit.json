@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Use scale factors",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Use_scale_factors-exit-1",
+   "n": 1,
+   "prompt": "A rectangle is 5 cm by 3 cm. Enlarge it by scale factor 4. Find the new sides.",
+   "kind": "text",
+   "answer_line": "___ cm by ___ cm",
+   "read_aloud": "Say: \"A rectangle is 5 cm by 3 cm. Enlarge it by scale factor 4. Find the new sides.\"",
+   "ccss": "5.NF.B.5, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Use scale factors",
+    "url": "lessons/g5-use-scale-factors/",
+    "problem": "Exit 1"
+   },
+   "answer": "20 cm by 12 cm",
+   "answer_full": "20 cm by 12 cm",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm by <span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we enlarge a rectangle.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a multiplication chart."
+   }
+  },
+  {
+   "id": "G5_Use_scale_factors-exit-2",
+   "n": 2,
+   "prompt": "Shape J was enlarged by scale factor 3. One side of J is 9 cm. How long was the original side?",
+   "kind": "number",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"Shape J was enlarged by scale factor 3. One side of J is 9 cm. How long was the original side?\"",
+   "ccss": "5.NF.B.5, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Use scale factors",
+    "url": "lessons/g5-use-scale-factors/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 cm (9 ÷ 3)",
+   "answer_full": "3 cm (9 ÷ 3)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find the original side.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow cubes."
+   }
+  }
+ ]
+}

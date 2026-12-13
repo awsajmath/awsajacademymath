@@ -1,0 +1,30 @@
+{
+ "slug": "g3-translate-on-a-grid",
+ "lines": {
+  "303dfcd655": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "4df7e61bdd": "Give the fact: 8 × 9 = 72 is written. Student says 72 ÷ 8.",
+  "a3bb49002a": "Smaller: a square with sides of 2 cm first, 2 + 2 + 2 + 2. Then 5 + 3 + 5 + 3.",
+  "462f42e67d": "Prerequisite first: 3 tens + 5 tens = 8 tens. Then 35 + 50.",
+  "21b2cbcfc5": "Give the first step: across 4 is written. Student counts up and says the point.",
+  "b3acfa175f": "Smaller: a point 2 squares from A first. Then A to B.",
+  "15589e37f9": "Act it out: slide, turn and flip a book. Ask, which one is translate?",
+  "d2fe3573fd": "Act it out: slide a paper shape 4 squares right on a grid. Ask, did it turn? Did it change size?",
+  "8284b4dc26": "Smaller: move (2, 4) 1 square right first. Then 4 squares right.",
+  "b3521c96d0": "Smaller: move (2, 4) 1 square down first. Then 3 squares down.",
+  "bbde62f677": "Fewer: move 1 vertex only, 2 right and 3 up. Then the other 3.",
+  "c213f7c570": "Fewer: do the 2 right only and say the point. Then do the 3 down.",
+  "d0937f26fa": "Fewer: move 1 vertex only, 4 right. Then the other 2.",
+  "d6ae7ed58f": "Fewer: count across only and say 5 right. Then count up.",
+  "4c33ba5d25": "Prerequisite first: put the 2 shapes side by side. Ask, same size? Then say true or false.",
+  "d774108a75": "Smaller: move (1, 3) 1 square right first. Then 3 squares right.",
+  "7d682c4dd4": "Fewer: do the 5 right only and say the point. Then do the 2 up.",
+  "86ebff8c51": "Choice of 2: try only 3 right, 3 up and 5 right, 4 up. Ask, which lands on (5, 4)?",
+  "8a6468ac19": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7e2f8118ec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f267992007": "Smaller: move (3, 1) 1 square up first. Then 2 squares up.",
+  "65a1c61409": "Choice of 2: show only a) (7, 1) and b) (3, 1). Ask, which is left?",
+  "5f15a30030": "Fewer: move 1 vertex only, 3 right and 1 down. Then the other 3.",
+  "41b162763c": "Fewer: count across only and say 4 left. Then count down.",
+  "f1b502b1a1": "Partly done: (1, 2) moves to (4, 4) is written. Student moves the other 3."
+ }
+}

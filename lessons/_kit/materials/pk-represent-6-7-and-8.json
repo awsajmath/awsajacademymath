@@ -25,11 +25,11 @@
     "Warm-up 1",
     "Check 5",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 12 more"
    ]
   },
@@ -46,13 +46,13 @@
    "example": "Fill one row of a ten frame with 5 counters.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
+    "We Do (slide 14)",
     "... 8 more"
    ]
   },
@@ -70,7 +70,7 @@
    "sources": [
     "Warm-up 2",
     "Warm-up 3",
-    "You Do (slide 20)"
+    "You Do (slide 21)"
    ]
   },
   {

@@ -1,0 +1,31 @@
+{
+ "slug": "g5-ratio-and-fractions",
+ "lines": {
+  "2dc2ea4033": "Prerequisite first: count in 7s to 56. Count the jumps.",
+  "66a239c31c": "Pattern first: 1 m = 100 cm, 2 m = 200 cm. Then 6 m.",
+  "465f7b71d7": "Smaller: 605 + 798 first. Then add the thousands.",
+  "298a7896b6": "Fewer: count the 4 edges on the top face only. Then the bottom, then the sides.",
+  "d88c106ee5": "Smaller: a bar in 2 parts with 1 shaded first (1 half). Then 4 parts.",
+  "e62a28ec55": "Smaller: 1 red and 2 blue first (1 : 2). Then 2 red and 5 blue.",
+  "ccd6933ee0": "Smaller: 1 : 1 first (2 parts). Then 2 : 3.",
+  "bad94c3e54": "Smaller: a bar in 2 parts with 1 shaded first (1 half). Then 4 parts.",
+  "78601d83a3": "Smaller: 1 red, 2 yellow first (1 third red). Then 3 and 4.",
+  "baa7e1b430": "Fewer: write the ratio 3 : 4 only. Then ask, how many altogether?",
+  "39d3db1f16": "Act it out: 1 blue and 2 green counters. Ask, how many altogether? Is blue 1 of 2?",
+  "ddc12bfd53": "Give the first step: pears = 9 − 4 = 5 is written. Student writes the ratio.",
+  "a3b0fc8ec9": "Smaller: 1 green, 1 blue first (1 half). Then 2 and 3.",
+  "211a8358ee": "Give the first step: 1 + 2 + 4 = 7 is written. Student writes A only, then B and C.",
+  "e2a7107e45": "Act it out: 1 red and 2 blue counters. Ask, how many altogether?",
+  "a7cbf52b2c": "Choice of 2: show only 1 : 3 and 1 : 4. Count blue, then white.",
+  "7bab9ca8f1": "Fewer: write the ratio 1 : 3 only. Then count all the parts.",
+  "ff7e39b56c": "Give the first step: 3 + 2 = 5 is written. Student writes the fraction for blue.",
+  "00e1240a2b": "Smaller: boys : girls = 1 : 2 first (2 thirds girls). Then 4 : 5.",
+  "b54a428abb": "Fewer: do the first 2 sentences only. Add the parts first.",
+  "d6e322a014": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a2e81d6b5b": "Smaller: 1 : 2 first (3 parts). Then 2 : 5.",
+  "688dfd1f62": "Give the first step: white = 7 − 2 = 5 is written. Student writes the ratio.",
+  "3164557212": "Give the fact: 3 + 5 = 8 parts is written. Student checks a) and c) first.",
+  "c0b3bfce48": "Give the first step: juice is 1 fourth is written. Student does 400 ÷ 4.",
+  "cac807d5b2": "Act it out: 1 red and 2 blue counters. Ask, how many parts altogether?"
+ }
+}

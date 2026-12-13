@@ -1,0 +1,29 @@
+{
+ "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+ "scripts": {
+  "3173cae55c": "9 groups of 7 / is 10 groups *take away 1 group*. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "6f1d7538de": "1 kg is *1,000 g*. / 3 kg is 3 × 1,000. | 3 kg = [3,000] g.",
+  "8be214c0f7": "3.47 is between 3 and 4. / I check the *tenths*: 4. / 4 is less than 5. | 3.47 rounds to [3].",
+  "7f704ecc10": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 15 − 8 = 7. / 11 − 6 = 5. / 425 − 168 = [257].",
+  "c6c55057ac": "1 whole is / *10 equal tenths*. | 1 one = [10] tenths.",
+  "b9644ce646": "1 tenth is / *10 equal hundredths*. | 1 tenth = [10] hundredths.",
+  "d4f7e0b070": "*Points under points*. / Tenths, then ones. | 4 − 1 = 3 tenths. / 6 − 3 = 3 ones. / 6.4 − 3.1 = [3.3].",
+  "be2f8f2556": "*Points under points*. / Too small? I *exchange* / 1 of the next place for 10. | 2 − 7: I exchange 1 tenth. / 12 − 7 = [5].",
+  "6bf6fc10bd": "*Points under points*. / Each column has enough. / No exchange. | [3] hundredths, [2] tenths, / [2] ones. / 4.68 − 2.45 = [2.23].",
+  "701f079bff": "2 − 7: not enough. / I *exchange* 1 tenth / for 10 hundredths. | 12 − 7 = [5]. / 3.42 − 1.27 = [2.15].",
+  "9bca1441c0": "5 − 8: not enough. / I *exchange* 1 one / for 10 tenths. | 15 − 8 = [7]. / 7.5 − 2.8 = [4.7].",
+  "e7b6789587": "The *points line up*, / so ones are under ones. | 15.76 − 6.49 = [9.27]. / Tiny is [right].",
+  "80e651d517": "5.00 has no tenths. / I *exchange* 1 one, / then 1 tenth. | 5.00 − 2.36 = [2.64]. / QR [2.64] is left.",
+  "2241fd50fa": "3 − 5: not enough. / I *exchange* 1 one / for 10 tenths. | 13 − 5 = [8]. / 6.3 − 2.5 = [3.8]. / I circle [a].",
+  "ca846f7e81": "*Points under points*. / Each column has enough. / No exchange. | [4] hundredths, [4] tenths, / [2] ones. / 5.86 − 3.42 = [2.44].",
+  "049826e3d7": "*Points under points*. / Tenths, then ones. | 7 − 3 = 4. / 9 − 4 = 5. / 9.7 − 4.3 = [5.4].",
+  "662faa6d87": "8 *tenths* − 5 tenths / = 3 tenths. | 0.8 − 0.5 = [0.3].",
+  "59862fa1ec": "Not enough? I *exchange*. / 1 tenth for 10 hundredths, / 1 one for 10 tenths. | 12 − 5 = 7. / 12 − 7 = 5. / 6.32 − 2.75 = [3.57].",
+  "5a5dff114f": "0 tenths: I *exchange* / 1 one first, / then 1 tenth. | 12.04 − 3.65 = [8.39].",
+  "ceb221e770": "*Further* means subtract. / *Total* means add. | 5.62 − 3.25 = [2.37] km. / 5.62 + 3.25 = [8.87] km.",
+  "7c44c29c72": "3 − 8: not enough. / I *exchange* 1 tenth / for 10 hundredths. | 13 − 8 = [5]. / 7.43 − 2.18 = [5.25].",
+  "54ae65e51d": "*Points under points*. / I exchange when I need to. | 4.50 − 1.75 = [2.75]. / QR [2.75] is left.",
+  "8f05158ea5": "1 tenth is *10 hundredths*. / 6 − 9: I exchange. | 1 tenth = 10 hundredths: [true]. / 4.6 − 1.9 = 2.7: [false]. / 5.0 − 2.4 = 2.6: [true].",
+  "f456752eb9": "4 − 7: not enough. / I *exchange* 1 one / for 10 tenths. | 14 − 7 = 7. / 6.4 − 2.7 = [3.7]. / Tiny is [wrong]."
+ }
+}

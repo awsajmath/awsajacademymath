@@ -1,0 +1,32 @@
+{
+ "slug": "g4-round-to-the-nearest-10-100-or-1000",
+ "scripts": {
+  "dfd3ce0f28": "7 groups of 8 / is *5 groups* and 2 groups. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "196eddbaae": "The digit's *place* / gives its value. | The 6 is in the thousands. / It is worth [6,000].",
+  "304181dee0": "I compare from the *left*. / Ten thousands: 7 and 7. / Thousands: 2 and 1. | 72,160 is [greater than] / 71,980.",
+  "1ebd232e6f": "14 ones: I *exchange* / 10 ones for 1 ten. / 12 tens: I exchange again. | 346 + 278 = [624].",
+  "02024af89d": "728 is between / 720 and 730. / *Halfway* is 725. | 728 is past halfway. / 728 rounds to [730].",
+  "0342fa47e9": "I count in *100s*. / 100 more than 700. | 600, 700, [800].",
+  "b85bb98eae": "*Halfway* is the same / distance each way. / Half of 100 is 50. | 700 + 50 = 750. / Halfway is [750].",
+  "c6ae43761b": "*Round* means find / the closest multiple. / Halfway is the middle. | 728 is before 750. / 728 is closer to [700].",
+  "f6caa0a30d": "Nearest 10: *halfway* is 65. / Nearest 100: *halfway* is 50. | 62 is before 65: [60]. / 62 is after 50: [100].",
+  "8cba3fc67f": "2,755 ends in 5. / A 5 rounds up / to the *next ten*. | Nearest 10: [2,760]. / Nearest 100: [2,800]. / Nearest 1,000: [3,000].",
+  "a91befcfe9": "3,500 is *exactly halfway*. / Halfway rounds up / to the next thousand. | 3,500 rounds to [4,000].",
+  "f9d91772d0": "Nearest 100: / *halfway* is 50. / 86 is after 50. | Nearest 10: 90. / Nearest 100: [100].",
+  "b76f70805c": "6,143 is between / 6,100 and 6,200. / *Halfway* is 6,150. | 6,143 is before halfway. / It rounds to [6,100].",
+  "393b09d75b": "645 up to 654 / round to *650*. / 655 rounds up to 660. | I circle [653], [645] / and [648].",
+  "e623182964": "A multiple of 1,000 / *ends in 000*. / 5,025 is not one. | 4,725 is past 4,500. / It rounds to [5,000]. / Tiny is [false].",
+  "2abcd393cf": "I check the digit / *to the right*. / The rest become zeros. | Nearest 10: [547,640]. / Nearest 100: [547,600]. / Nearest 1,000: [548,000].",
+  "1f7acc122a": "74 is between 70 and 80. / *Halfway* is 75. | 74 is before halfway. / 74 rounds to [70].",
+  "80bf0dcf4a": "1,552 is between / 1,500 and 1,600. / *Halfway* is 1,550. | 1,552 is past halfway. / It rounds to [1,600].",
+  "3f3acadb59": "4,630 is between / 4,000 and 5,000. / *Halfway* is 4,500. | 4,630 is past halfway. / It rounds to [5,000].",
+  "b8399a5ece": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | [4,370], [4,400], / [4,000].",
+  "1fb0b5cb4f": "Nearest 1,000: / 9,867 is past 9,500. / The next thousand is *10,000*. | Nearest 10: [9,870]. / Nearest 100: [9,900]. / Nearest 1,000: [10,000].",
+  "2df7556e16": "5,350 up to 5,449 / round to *5,400*. / 5,450 rounds up to 5,500. | I circle [5,430], [5,380] / and [5,425].",
+  "326268c2e5": "21,075 is between / 21,000 and 22,000. / *Halfway* is 21,500. | It is before halfway. / It rounds to [21,000]. / I circle [b].",
+  "f9e6dcfdd7": "36,482 is between / 36,000 and 37,000. / *Halfway* is 36,500. | 36,482 is before halfway. / About [36,000] people.",
+  "b91b949a76": "37 is between 0 and 100. / *Halfway* is 50. | 37 is before 50. / 37 rounds to [0]. / Omar is [right].",
+  "a63fc45a06": "365 is *halfway*: / it rounds up to 370. / 375 rounds up to 380. | The least is [365]. / The greatest is [374].",
+  "40c5794737": "8,500 is *exactly halfway*. / Halfway rounds up / to the next thousand. | 8,500 rounds to [9,000]. / I circle [c]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-understand-negative-numbers",
+ "scripts": {
+  "b798bf3edc": "8 × 9 is / 8 × 10 *take away* 8. | 80 − 8 = [72]. / 8 × 9 = [72].",
+  "8ebda46d24": "The tenths digit is 4. / *Less than 5* / rounds down. | 6.47 rounds / to [6].",
+  "5f57aa6487": "Not enough, / so I *exchange*. | 10 − 5 = [5]. / 11 − 2 = [9]. / 500 − 125 = [375].",
+  "e70e732f70": "*Perimeter* is the distance around. / I add all 4 sides. | 6 + 4 = 10. / 10 + 10 = [20]. / The perimeter is [20] cm.",
+  "417a862a61": "I count back / *1 each time*. | 3, 2, 1, [0]. / 1 less than 1 is [0].",
+  "b7ea027966": "Each mark is / *1 degree*. | The temperature is [6] °C.",
+  "dd1d64b5c1": "I *take away* all 23. / Nothing is left. | 23 − 23 = [0].",
+  "fef81612a9": "Numbers below 0 / are *negative*. / Further below 0 is less. | −10 °C is [colder] / than −1 °C.",
+  "9454ba9711": "Below 0 is *negative*. / I count down from 0. | −1, −2, [−3]. / It is [−3] °C.",
+  "08b0084962": "Left of 0 / is *negative*. / 1 less than 0 is −1. | The missing numbers / are [−1], [−3] / and [−5].",
+  "35b787c070": "Further below 0 / is *colder*. | −5 °C is colder / than −2 °C. / [B] is colder.",
+  "faa6e2e097": "Below 0 is *negative*. / I count every mark. | 7 marks below 0. / It is [−7] °C.",
+  "4b0fd54ba1": "The line counts in *2s*. / 2 less than 0 / is −2. | The missing numbers / are [−2] and [−6].",
+  "d3f6553d9c": "1 less than 0 / is *−1*. | After 0 comes [−1]. / Tiny is [False].",
+  "6c42f81de7": "The *coldest* is / the furthest below 0. | −8 °C is the coldest. / I circle [c].",
+  "4ec4a10834": "Below 0 is *negative*. / I count down 4 marks. | It is [−4] °C.",
+  "caae8b8236": "Left of 0 / is *negative*. / A is 3 left of 0. | A is [−3].",
+  "e393ac536c": "1 less than 0 / is *−1*. | 2, 1, 0, / [−1], [−2].",
+  "5943ad8fb1": "*Negative* numbers / are less than 0. / 0 is not negative. | I circle [−6] and [−12].",
+  "681f07636a": "I jump *to 0*, / then on. | −3 to 0 is [3]. / 0 to 4 is [4]. / 3 + 4 = [7] degrees.",
+  "83f69612fd": "Below 0 is *negative*. / I count down from 0. | 5 marks below 0. / It is [−5] °C.",
+  "091a500447": "Further below 0 / is *colder*. | [−6] °C is colder. / −6 is further below 0.",
+  "1b1fcc8e2a": "The *coldest* is / the furthest below 0. | [−5] °C, [−1] °C, / [3] °C.",
+  "53c12fe826": "I count back / *to 0*, then on. | 4 back to 0 is 4. / 2 more is [−2]. / It is [−2] °C.",
+  "7785771d78": "−10 is further / below 0. / Further below 0 is *less*. | −1 is [greater]. / Sam is [False]."
+ }
+}

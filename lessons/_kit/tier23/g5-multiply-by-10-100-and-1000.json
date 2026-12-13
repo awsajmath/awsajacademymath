@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-by-10-100-and-1000",
+ "lines": {
+  "590b188c86": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "79b4d6ec07": "Give the first step: 7:45 to 8:00 is 15 minutes is written. Student adds 8:00 to 8:30.",
+  "c3810d57f2": "Smaller: 603 − 275 first (exchange twice). Then 6,203 − 2,875.",
+  "0b9c8fc326": "Give the first step: 9 + 4 = 13 is written. Student doubles it.",
+  "2a9c23a2b0": "Smaller: 32 × 10 = 320 first, then × 10 again.",
+  "a2bd0cd102": "Point: student points to each column of 2.41 and says ones, tenths, hundredths.",
+  "22cd0064f0": "Pair it: 3 and 30 first (10 times the size). Then 0.3 and 3.",
+  "b7cb7dba27": "Pattern first: 4 × 10 = 40, 4 × 100 = 400. Ask, how many places did the 4 move?",
+  "ded5070bec": "Fewer: do 0.3 × 10 only. Point to 0.3, then up 1 row.",
+  "9f25bebae1": "Smaller: 3.12 × 10 = 31.2 first, then × 10 again.",
+  "e873af8fd3": "Prerequisite first: 3.12 × 100 = 312. Then move 1 more place and fill the ones with 0.",
+  "7f0ebc26e4": "Give the first step: the arrow from the 2 is drawn. Student draws the 3.",
+  "76e0919a56": "Fewer: do 4.4 × 10 and 4.4 × 100 only. Ask, what do you notice?",
+  "a7656a2275": "Give the first step: 4.2 × 2 = 8.4 is written. Student does × 100.",
+  "d96516ca58": "Fewer: do 7.2 × 10 × 10 only first. Then 7.2 × 1,000. Ask, which is greater?",
+  "6af653f3e6": "Prerequisite first: 5 × 10 = 50. Then 5.7 × 10.",
+  "45a070f653": "Choice of 2: show only 360 and 3.600. Ask, how many places for × 100?",
+  "94415ebf7f": "Give the first step: the arrow from the 8 is drawn. Student draws the 6.",
+  "db3fa30af1": "Fewer: do 26.53 × 10 only, then 6.07 × 100. Say the number of places first.",
+  "ed343475c3": "Give the first step: 14.3 × 2 = 28.6 is written. Student does × 100, then says yes or no.",
+  "5d65c6f6d4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "961ca37886": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ead9052f0d": "Fewer: do 1.03 × 100 only. Say the number of places first.",
+  "2c4fd99f3c": "Fewer: do the first 2 steps only: 6.058 × 10, then × 10.",
+  "3267b90203": "Fewer: check 2.5 × 10 = 25 only. Say the number of places first."
+ }
+}

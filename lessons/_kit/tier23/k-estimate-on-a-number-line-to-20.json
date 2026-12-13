@@ -1,0 +1,32 @@
+{
+ "slug": "k-estimate-on-a-number-line-to-20",
+ "lines": {
+  "bc3d3ff760": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "b1b04b375e": "Give the first step: say \"5\" for the full row. Student counts on 6, 7.",
+  "9869238ae6": "Smaller: 1 more than 2 first, then 1 more than 6.",
+  "3e7c538bc6": "Smaller: 5 + 1 first, then 5 + 3. Count on from 5.",
+  "934918ea67": "Smaller: show only 0 to 5 and hide 3. Then the real line.",
+  "8795d8c6fa": "Prerequisite first: halfway from 0 to 4 is 2. Then 0 to 10.",
+  "cee70fee1e": "Smaller: 1 on a 0 to 4 line first. Ask, closer to 0 or 4?",
+  "de2d13f0c0": "Say it first: echo \"halfway is the middle\" with 2 hands meeting. Then 13 is closer to 10.",
+  "f3b7cf77ba": "Prerequisite first: halfway on 0 to 10 is 5. Then lay that line on 10 to 20.",
+  "5196111a01": "Smaller: place 13 only. Find 3, then go straight down.",
+  "dbca3fae46": "Choice of 2: before or after 15? Then draw the arrow.",
+  "926056bcb3": "Give the first step: 15 is marked. Ask, is 13 before or after 15? Then draw.",
+  "148b27f815": "Choice of 2: cover the third arrow. Near 10 or near 20?",
+  "b31a9483d8": "Fewer: write 1 number between 10 and 15. Count on from 10 to find it.",
+  "cc89513b18": "Give the first step: 15 is marked. Ask, is the arrow on 15?",
+  "02c942c63c": "Smaller: count back from 20: 19, 18. Then point at the arrow.",
+  "3533c69ded": "Smaller: 9 on a 0 to 10 line first. Then 19.",
+  "8219a69c60": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "20a1756e92": "Smaller: 2 on a 0 to 10 line first. Then 12.",
+  "8a41a7efe5": "Smaller: 7 on a 0 to 10 line first. Then 17.",
+  "4ceddda535": "Fewer: write 1 number between 15 and 20. Count on from 15.",
+  "2b83112e51": "Choice of 2: before or after 15? Then draw the arrow.",
+  "67eb928ae8": "Choice of 2: cover the arrows before 15. Pick from the 2 left.",
+  "c792a2194d": "Give the first step: 15 is marked. Student says 1 number after 15.",
+  "7d4499ba54": "Give the first step: 15 is marked. Ask, is 18 before or after 15? Then draw near 20.",
+  "ac0d3df673": "Prerequisite first: halfway on 0 to 10 is 5. Then fold 0 to 20 to find 10.",
+  "668292356f": "Smaller: count on from 10: 11, 12. Then point at the arrow."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-mental-strategies",
+ "lines": {
+  "ad2439357b": "Give the first step: 10 × 8 = 80 is written. Student takes away 1 eight.",
+  "f9b2c287ad": "Smaller: the 7 in 72 first (70), then in 7,215 (7,000). Then 47,215.",
+  "bf8374600b": "Choice of 2: 100 or 1,000? Say first: kilo means 1,000.",
+  "29c80dfa30": "Smaller: count 1 row first (6). Then 2 rows (12), then 3 rows.",
+  "894adf6725": "Give the split: 7 is 1 and 6 is written. Student does 9 + 1, then 10 + 6.",
+  "45b0642b16": "Pattern first: 1 less than 10 (9), 1 less than 100 (99). Then 1 less than 1,000.",
+  "307f2dff70": "Smaller: 830 = 800 + 30 first. Then 8,030.",
+  "f2ad2ae3df": "Smaller: 25 + 9 first: 25 + 10 = 35, then − 1 = 34. Then + 99.",
+  "05577ba8e6": "Say it first: 8 ones + 4 ones = 12 ones, 8 tens + 4 tens = 12 tens. Then write each one.",
+  "73d2e63791": "Give the first step: 502 = 500 + 2 and 305 = 300 + 5 are written. Student adds the parts.",
+  "574d496564": "Smaller: 25 + 9 first (25 + 10 = 35, then 35 − 1 = 34). Then 4,368 + 99.",
+  "34a5b2a892": "Say it first: 7 tens − 3 tens = 4 tens. Then 7 hundreds − 3 hundreds.",
+  "e304db9365": "Give the first step: 9,070 = 9,000 + 70 and 3,060 = 3,000 + 60 are written. Student subtracts the parts.",
+  "8796d72d91": "Smaller: 25 − 9 first: 25 − 10 = 15, then + 1 = 16. Then 3,241 − 999.",
+  "9fcfb74ff0": "Fewer: decide for 5,020 + 9,060 only. Ask, are there exchanges? Then the second one.",
+  "6777a60704": "Partly done: the ones are done (5 + 6 = 11, exchange 1 ten). Student adds the tens, hundreds and thousands.",
+  "0a888eab64": "Say it first: 6 tens + 3 tens = 9 tens. Then the hundreds and thousands.",
+  "e24d3bb725": "Give the first step: 2,360 + 100 = 2,460 is written. Student takes 1 back and circles.",
+  "79724c9b4d": "Fewer: do step 1 only (5,300 − 1,999). Give: − 2,000, then + 1. Then step 2.",
+  "b5244dba80": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4edebaf9a1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "596daed703": "Point: circle the hundreds digit, 1, first. Ask, what is 1 more? 1 less?",
+  "2241502879": "Fewer: check the first row only (5,000 − 1,000 + 1). Then the second row: add 3 hundreds.",
+  "f96f35cdb6": "Partly done: the ones are done (exchange, 14 − 8 = 6). Student does the tens, hundreds and thousands.",
+  "c4a3fe41a4": "Smaller: 15 − 9 first. Try Tiny's way (15 − 10 − 1 = 4), then check: 15 − 9 = 6. Ask, which is right?"
+ }
+}

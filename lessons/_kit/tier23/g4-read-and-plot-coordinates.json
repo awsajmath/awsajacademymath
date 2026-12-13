@@ -1,0 +1,30 @@
+{
+ "slug": "g4-read-and-plot-coordinates",
+ "lines": {
+  "4687a1b73d": "Give the fact: 5 × 7 = 35 is written. Student adds 3 × 7.",
+  "33e686ae26": "Smaller: halves first (2 halves make 1 whole), then fourths, then eighths.",
+  "305b592a0d": "Smaller: 2 tens + 5 tens = 7 tens first. Then add 5 ones.",
+  "54d06adcf7": "Give the first step: 500, 550 (halfway) and 600 are written. Student says which is closer.",
+  "df3197599e": "Point: student points to where the 2 axes meet. Choice of 2: (0, 0) or (1, 1).",
+  "1cf8f535fb": "Pair it: in (3, 4), y = 4. Then in (5, 7), y = ?",
+  "a85c499f4c": "Give the first step: ( 6 , _ ) is written. Student writes the up number.",
+  "37b711da77": "Say it first: across first, then up. Act it out: finger walks 2 across, 4 up.",
+  "71a47019e7": "Give the first step: 2 across is shown. Student counts up to A.",
+  "ada5d24be5": "Fewer: find A (4, 9) only. Then ask, is (9, 4) the same point?",
+  "68680db47c": "Fewer: plot (2, 4) and (0, 6) only. Ask, where is 0 across?",
+  "c64e94fbaa": "Give the first step: y = 4 for A and B is written. Student picks one more x.",
+  "2bca2692a1": "Fewer: read A only. Then ask, what is the same for B?",
+  "4d8a18b351": "Give the first step: x = 2 is written. Student finds y from C.",
+  "a44be0c418": "Give the first step: P is 5 across is written. Student counts up, then compares with (4, 5).",
+  "4335b4ea67": "Fewer: do A only. Across first, then up.",
+  "353c3c1e3f": "Fewer: plot D only. Then F (0 across).",
+  "765787bd4e": "Give the first step: 7 across is marked. Student goes up 2.",
+  "b035bf5792": "Give the first step: y = 5 is written. Student picks one more x.",
+  "c2306c4f92": "Partly done: the 3 points are plotted and joined. Student adds 2 to x and 2 to y.",
+  "5cb78a1fa9": "Give the first step: x = 1 is written. Student finds y from C.",
+  "7ea547bf39": "Give the first step: x = 2 is written. Student finds y from (9, 6).",
+  "ba0f5bd00a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0aa91638fe": "Fewer: plot (1, 1) and (2, 2) only. Ask, what do you notice?",
+  "35bec7ef85": "Pair it: (0, 3) is on the y-axis at 3. Then (0, 7)."
+ }
+}

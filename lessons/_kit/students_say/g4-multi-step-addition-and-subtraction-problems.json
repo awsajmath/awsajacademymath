@@ -1,0 +1,31 @@
+{
+ "slug": "g4-multi-step-addition-and-subtraction-problems",
+ "scripts": {
+  "66f9f508a2": "9 × 6 is / 9 *groups of 6*. / 10 groups is 60. | 60 − 6 = 54. / 9 × 6 = [54].",
+  "361d2a169c": "I split each third / into 2 *equal parts*. / The amount stays the same. | 2 thirds is / [4] sixths.",
+  "5b2856fe21": "Each jump is / the *same*: + 25. | 75 + 25 = 100. / The next number is [100].",
+  "366426e42d": "Each jump is / the *same*: + 25. | 75 + 25 = 100. / The next number is [100].",
+  "c6b9e5c831": "*Perimeter* is the distance / all the way around. / I add all 4 sides. | 6 + 4 = 10. / 10 + 10 = 20. / The perimeter is [20] cm.",
+  "0edb3d1eda": "Ones under ones. / Too few ones, / I *exchange* 1 ten. | 14 − 9 = 5. / 7,114 − 2,009 = [5,105].",
+  "cf2a9074bb": "*How many more* / is the difference. / I subtract. | 45 − 30 = [15]. / Dora has [15] more.",
+  "7bc2ef5297": "Two parts / make the *whole*. / I add the parts. | 150 + 130 = [280]. / The whole is [280].",
+  "95b31763b6": "A *bar model* shows / what we know / and what is hidden. | First I find [the hidden step]. / Then I answer [the question].",
+  "cf789151aa": "Tuesday is hidden. / *First* I find Tuesday. / Then I find the total. | 38 + 6 = [44]. / 38 + 44 = [82] pages / altogether.",
+  "21d04e672a": "304 *fewer* means / Tuesday is less. / First I find Tuesday. | 652 − 304 = [348]. / 652 + 348 = [1,000]. / [1,000] people on both days.",
+  "07e761bb4d": "2,009 *fewer* children. / First I find the children. / Then I add. | 7,114 − 2,009 = [5,105]. / 7,114 + 5,105 = [12,219]. / Tiny is [not correct].",
+  "674af25071": "The other number / is *hidden*. / Whole take away part. | 2,900 − 800 = [2,100]. / 2,100 − 800 = [1,300]. / The difference is [1,300].",
+  "d18a9707dd": "I add what is *spent*. / Then I find / what is left. | 349 + 199 = [548]. / 1,000 − 548 = [452]. / 452 is less than 479: [No].",
+  "773a802202": "The children are *hidden*. / First I find the children. / Then I compare. | 15,600 − 9,050 = [6,550]. / 9,050 − 6,550 = [2,500]. / [2,500] more adults.",
+  "7b70c26594": "600 + 640 is 1,240, / not 1,200. / I *take off* the extra 40. | 1,200 − 40 = 1,160. / 1,160 ÷ 2 = [580] boys. / [620] girls. It is [false].",
+  "5f4d393c77": "Pages read are *hidden*. / First I add / the pages read. | 38 + 44 = [82]. / 123 − 82 = [41]. / [41] pages are left.",
+  "4194458975": "I find what / each family *spends*. / Then what is left. | A has QR [795] left. / B has QR [735] left. / Family [A] has QR [60] more.",
+  "e89c46c9c1": "Jack is 2 bars. / Amir is 100 *short*. / I add the 100. | 900 + 100 = 1,000. / 1,000 ÷ 4 = [250]. / Whitney [250], Jack [500], Amir [150].",
+  "ca6b8689a0": "Tuesday is hidden. / *First* I find Tuesday. / Then I find the total. | 45 + 8 = [53]. / 45 + 53 = [98] laps.",
+  "e1ecb9764f": "The other number / is *hidden*. / Whole take away part. | 3,500 − 900 = [2,600]. / 2,600 − 900 = [1,700]. / The difference is [1,700].",
+  "2447547da5": "Ben is *hidden*. / First I find Ben. / Then I find the total. | 250 + 75 = [325]. / 250 + 325 = [575].",
+  "59bfb2cfdf": "Whole take away part / gives the *missing part*. / Then I compare. | 900 − 350 = [550]. / 550 − 350 = [200].",
+  "dab7478d99": "The boys are *hidden*. / First I find the boys. / Then I compare. | 1,450 − 638 = [812]. / 812 − 638 = [174]. / [174] more boys.",
+  "7d23b90745": "The other number / is *hidden*. / Whole take away part. | 4,600 − 1,900 = [2,700]. / 2,700 − 1,900 = [800]. / The difference is [800].",
+  "bdea382bda": "I *take off* the difference. / Then I split / into 2 equal parts. | 6,484 − 1,200 = 5,284. / 5,284 ÷ 2 = [2,642]. / [2,642] and [3,842]."
+ }
+}

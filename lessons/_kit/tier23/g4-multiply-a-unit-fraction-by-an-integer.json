@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+ "lines": {
+  "5de27cd8cf": "Give the fact: 5 × 9 = 45. Student adds 1 more 9.",
+  "ab187b139a": "Give the first step: 3:25 to 4:00 is 35 minutes is written. Student adds 4:00 to 4:10.",
+  "b6debcb0ed": "Smaller: a 2 cm by 1 cm rectangle first: 2 + 1 + 2 + 1 = 6. Then 6 cm by 4 cm.",
+  "786cf11e4b": "Choice of 2: 3,600 or 3,700? Give the halfway point, 3,650, first.",
+  "d01fdfbb2f": "Smaller: 1 fifth + 1 fifth first (2 fifths). Then add 1 more fifth.",
+  "434d12df92": "Prerequisite first: 4 fourths = 1 whole. Then 7 fourths: 4 fourths and 3 more fourths.",
+  "f524260b02": "Smaller: 3 + 3 = 2 × 3 first. Then 3 + 3 + 3 + 3.",
+  "a073006e83": "Prerequisite first: 4 fourths = 1 whole. Then 7 fourths: 4 fourths and 3 more fourths.",
+  "285c55011f": "Smaller: 2 × 1 fifth first: 1 fifth + 1 fifth = 2 fifths. Then 3 × 1 fifth.",
+  "2230a9d43c": "Smaller: 2 × 1 eighth first (2 eighths). Then 3 × 1 eighth.",
+  "29b0aa2d5f": "Prerequisite first: 2 halves = 1 whole. Then 7 halves: count 2, 4, 6 halves and 1 more.",
+  "55e8d13de1": "Smaller: 2 × 1 tenth first, then 4 × 1 tenth.",
+  "145ea288ca": "Smaller: 2 × 1 seventh first, then 6 × 1 seventh. Ask, what stays the same?",
+  "c09eff3423": "Give the first step: 3 × 5 = 15, so 15 eighths, is written. Student makes a mixed number.",
+  "12ad5a4adb": "Prerequisite first: 2 × 1 tenth = 2 tenths. Ask, do the parts change size?",
+  "75cf2e1f3e": "Prerequisite first: 1 fifth + 1 fifth = 2 fifths. Then write it as 2 × 1 fifth.",
+  "07db2bbbe6": "Smaller: count 2 shaded sevenths first: 2 × 1 seventh. Then all 4.",
+  "b7bdd3fae4": "Fewer: 4 hops first: 4 fourths = 1. Then 2 more hops.",
+  "085d59ab40": "Give the first step: 3 × 2 = 6, so 6 fifths, is written. Student makes a mixed number.",
+  "98a43fb972": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b0dd501242": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0aaaeea90d": "Smaller: 1 ninth + 1 ninth = 2 × 1 ninth first. Then the 4 ninths.",
+  "962c120da1": "Choice of 2: show only a) and b). Ask, is the denominator still 3?",
+  "8a26bf6bf2": "Prerequisite first: 8 halves = 4 wholes. Then 9 halves is 4 and 1 more half.",
+  "5459189762": "Give the first step: 9 − 5 = 4 pieces is written. Student does 4 × 1 fourth."
+ }
+}

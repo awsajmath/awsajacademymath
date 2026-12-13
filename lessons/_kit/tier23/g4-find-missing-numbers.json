@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-missing-numbers",
+ "lines": {
+  "39d0017ac5": "Give the first step: 5 × 8 = 40 is written. Student adds 2 more eights (16).",
+  "f5f86f8747": "Smaller: 2 times as many as 4 first (4 + 4 = 8). Then 3 times as many.",
+  "89fb7fcbf8": "Smaller: a 3 cm by 2 cm rectangle first (3 + 3 + 2 + 2 = 10). Then 13 cm by 6 cm.",
+  "e1c149aa84": "Prerequisite first: count in 4s to 36 and count the jumps. Then say 36 ÷ 4.",
+  "324ef7fb79": "Smaller: 8 + 4 = 12, so 12 − 8 = 4 first. Then 120 − 80.",
+  "cdce84a5d1": "Smaller: whole 5, part 3 first (5 − 3 = 2). Then whole 50, part 30.",
+  "db60595477": "Smaller: 100 − 73 first (73 to 80 is 7, 80 to 100 is 20). Then 1,000 − 473.",
+  "22957eee1a": "Smaller: 5 + 5 = 4 + ? (6) and 8 − 5 = 7 − ? (4) first. Then say the rule.",
+  "5f35c43cd9": "Smaller: 2 + 3 = 5 first. Find its 3 facts. Then use 2,431 + 3,156 = 5,587.",
+  "6a104042a7": "Smaller: 5 + 5 = 4 + ? first (6). Then 47 + 74 = 46 + ?.",
+  "bd71fae807": "Smaller: 8 − 5 = 7 − ? first (4). Then 68 − 54 = 67 − ?.",
+  "97557ef764": "Give the first step: 47 to 42 is − 5 is written. Student does 74 + 5.",
+  "6390f92107": "Choice of 2: 72 + 2 or 72 − 2? Then work it out.",
+  "8bcc5362dd": "Smaller: 13 − 9 = ? − 10 first (14). Then 563 − 99.",
+  "742f7394db": "Give the first step: 47 + 74 = 121 is written. Student finds 46 + 73 and compares.",
+  "b077089157": "Smaller: 6 + 5 = 5 + ? first (6). Then 36 + 45 = 35 + ?.",
+  "9949cc6e58": "Give the first step: 105 to 100 is − 5 is written. Student does 783 + 5.",
+  "c0aa2f895e": "Smaller: 8 − 2 and 7 − 3 first. Work both out (6 and 4). Ask, the same? Then the big numbers.",
+  "9d76c77066": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e9122ef532": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3f968295e2": "Give the first step: 53 to 50 is − 3 is written. Student does 28 + 3.",
+  "b5677a60f9": "Smaller: 5 − 3 = 6 − ? first (4). Then 75 − 39 = 76 − ?.",
+  "7b9ba50654": "Give the first step: 2,342 to 2,542 is + 200 is written. Student does 676 + 200.",
+  "380672df6d": "Prerequisite first: count on from 9,996 to 10,000 (4 jumps). Then 5,016 + 4.",
+  "3894af4da7": "Give the first step: 23 to 25 is + 2 is written. Student does 48 − 2."
+ }
+}

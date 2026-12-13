@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-and-order-numbers-to-1000000",
+ "scripts": {
+  "4150f474af": "*Hex* means 6. | A hexagon has / [6] sides.",
+  "e883b4e4ce": "8 × 7 is 8 × 5 / and *8 × 2*. | 8 × 5 = [40]. / 8 × 2 = [16]. / 8 × 7 = [56].",
+  "ce1edbeef2": "*Perimeter* is the distance / all the way around. | 5 + 5 + 5 + 5 / = [20] cm.",
+  "fe43932f75": "I *exchange* 1 ten for 10 ones, / and 1 hundred for 10 tens. | Ones: 12 − 8 = [4]. / 612 − 348 = [264].",
+  "dceeab4fa2": "More *digits* means / a greater number. | 1,003 has 4 digits. / 1,003 is [greater than] 978.",
+  "85ed70591c": "The digit's *place* / gives its value. | The 4 is in / the ten thousands place. / It is worth [40,000].",
+  "1899b1867c": "Each part goes / in its own *place*. | 10,000 + 5,000 + 120 / = [15,120].",
+  "f8f6af986f": "*Ascending* is least to greatest. / *Descending* is greatest to least. | I compare from the left. / The [first different] column / decides.",
+  "2305a329f4": "I *compare from the left*. / Hundred thousands are the same. | Ten thousands: 1 > 0. / So 110,010 is / [greater than] 102,320.",
+  "43bd235eb1": "More *digits* / means greater here. | 100,001 has 6 digits. / 64,032 has 5. / 100,001 is [greater than] 64,032.",
+  "6521afb4a3": "The first 2 columns / are the *same*. / The thousands decide. | 2 thousands is less than 6. / 382,145 is [less than] 386,145.",
+  "8f69e2984d": "I compare *from the left*. / The tens decide. | 8 tens is greater than 0 tens. / 477,380 is [greater than] 477,308.",
+  "a78b461f5f": "The *first different* column / decides. / 6 > 5, and 1 < 2. | 726,189 is [greater than] 725,189. / 96,121 is [less than] 96,211.",
+  "a8d39411d7": "*Descending* is greatest to least. / Count the digits first. | [45,985], [45,590], / [45,006], [4,923].",
+  "21f0d79dae": "More *digits* means / a greater number. / 7,489 has only 4 digits. | 7,489 is [less than] 74,890. / Tiny is [false].",
+  "b74998d71a": "The *ten thousands* decide. / 6 > 5. | 365,008 is [greater than] 356,008.",
+  "b5d22a29fb": "Hundreds: 4 > 0. / 8,999 has *fewer digits*. | 52,400 is [greater than] 52,040. / 8,999 is [less than] 10,000.",
+  "731e1bc95a": "Hundred thousands: 6 > 5. / 40,000 + 6 is *40,006*. | 600,000 is [greater than] 599,999. / 40,000 + 6 is [equal to] 40,006.",
+  "d2e95fff1f": "The *first different* column decides. / Hundreds: 2 < 4. / Hundreds: 6 > 5. | 538,204 is [less than] 538,402. / 87,650 is [greater than] 87,560.",
+  "68d0451ae5": "*Ascending* is least to greatest. / Fewer digits is less. | [5,550], [50,500], [55,000].",
+  "0e1c1f1a3d": "All have 7 thousands. / Compare *hundreds*, then tens. | [7,069], [7,096], / [7,906], [7,960].",
+  "8f1fb33bc1": "6 digits is *greatest*. / Then tens: 1 > 0. | [100,010] is the greatest. / I circle [b].",
+  "113368cc85": "Count the *digits*, / then compare from the left. | [True], [false], [true].",
+  "8c7c4bf89f": "I find the column / that *decides*. | The digit is [9]: / 439,500 > 438,500. / The digit is [0]: 905,000 < 915,000.",
+  "e46384c0d2": "Line up the columns. / The *first different* column decides. | The [hundreds]: 2 < 4. / 318,240 is less than 318,420. / Mariam is [right]."
+ }
+}

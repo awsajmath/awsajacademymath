@@ -1,0 +1,29 @@
+{
+ "slug": "g5-metric-measures",
+ "scripts": {
+  "5b9e46a64c": "9 groups of 8 / is *1 group less* / than 10 groups of 8. | 10 × 8 = 80. / 80 − 8 = [72]. / 8 × 9 = [72].",
+  "76cf6e8bc1": "*1 half* of 8 / is 8 in 2 equal parts. | 8 ÷ 2 = [4]. / 1 half of 8 is [4].",
+  "3694a6cfad": "I divide by 100. / Each digit moves / *2 places* right. | 4,500 ÷ 100 = [45].",
+  "c9202e80ee": "26 is 20 and 6. / I multiply *each part*. | 34 × 6 = [204]. / 34 × 20 = [680]. / 204 + 680 = [884].",
+  "6de6b40d5a": "*Mass* is how heavy. / g and kg measure mass. | [kg] is a unit of mass.",
+  "4b56d82ed1": "1 *kilometer* is / 1,000 meters. | [1 km] is longer / than 1 m.",
+  "03577382f5": "The bar starts at *0*. / I read the end. | The bar is [7] cm long.",
+  "fd715999ea": "Length, mass, capacity / need *3 sets of units*. / Small things, small units. | A glass of water / is in [mL].",
+  "a2a44412b5": "Each unit measures / *one thing*. | Length: [mm, cm, m, km]. / Mass: [g, kg, t]. / Capacity: [mL, L].",
+  "e66a8c8b8d": "Heavy things need / *big units*. | Car: [t]. Rice: [kg]. / Apple: [g].",
+  "21d325418b": "A glass holds / a *small amount*. | The best unit is [mL], / about 200 mL.",
+  "48e38d2870": "A door is a bit taller / than a *grown-up*. | It is about [2 m]. / I circle [c].",
+  "f12f9eab02": "1 km is *1,000 m*. / That is far too long / for a desk. | Tiny is [not right]. / I use [cm] or [m], / about 120 cm.",
+  "5051121c80": "*Capacity* is the most / it can hold. / The water now is the volume. | 300 mL is the capacity: [True]. / 150 mL is the capacity: [False].",
+  "2761b71e3a": "*Length* is how long, / end to end. | [cm], [km], [mm] / and [m].",
+  "3dafa3e0b7": "A pencil is short, / so a *small unit*. | The best unit is [cm], / about 15 cm.",
+  "a0c5b7b2aa": "A bucket holds / *a lot*. | The best unit is [L].",
+  "478cb93a58": "An apple is *light*. / Light things, small units. | It is about [150 g]. / I circle [a].",
+  "846909303a": "100 km is / a *long drive*. / A field is not that long. | Eva is [not right]. / It is about [100 m] long.",
+  "fe8b67b35a": "A glass holds / a *small amount*. | The best unit is [mL].",
+  "e9f9d2834b": "1 km is 1,000 m. / That is *too long*. | The best unit is [m], / about 100 m.",
+  "3dd0338494": "I *picture* each thing. | Spoon 5 mL: [True]. / Door 2 km: [False], about 2 m. / Car 1 t: [True].",
+  "f93d73a017": "I say what I measure, / then *small or big*. | Road [km]. Child [kg]. / Bath [L]. / Classroom [m].",
+  "a42b358010": "A gram is *very light*. / A car is very heavy. | Huan is [not right]. / I use [t] or [kg]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-rules-of-divisibility",
+ "scripts": {
+  "2bc54320de": "*Divide* undoes multiply. / 8 times what / is 72? | 8 × 9 = 72. / So 72 ÷ 8 = [9].",
+  "eedefae105": "1 week is *7 days*. / 3 weeks is 3 groups of 7. | 3 × 7 = [21]. / 3 weeks is [21] days.",
+  "9b137e0bd9": "*Halfway* is 4.65. / 4.68 is past it. | 4.68 rounds / to [4.7].",
+  "8d4bce304e": "*Perimeter* is the distance / all around: / 2 lengths and 2 widths. | 8 + 3 = 11. / 11 × 2 = [22] cm.",
+  "099baf3950": "A *multiple of 4* / is in the 4s count. | 4 × 24 = 96. / 96 is a multiple of 4: / [yes].",
+  "a539ac1e46": "The *ones digit* / is the last digit. | The ones digit / of 5,462 is [2].",
+  "f86e232a5a": "The *digit sum* / adds all the digits. | 8 + 0 + 1 = [9].",
+  "67b0bd59f3": "I do not divide. / I use the *ones digit* / or the *digit sum*. | For 3 and 9, / I [add the digits].",
+  "b75b5b630e": "For 10 and 5, / I look at / the *ones digit*. | Divisible by 10: it ends in [0]. / Divisible by 5: / it ends in [0 or 5].",
+  "ddce8dca60": "For 3 and 9, / I use the *digit sum*. | 5 + 1 + 3 = [9]. / 513 is divisible / by [3] and by [9].",
+  "fd0f13d513": "6 is 2 × 3. / For 6, it must pass / *both* rules. | 84 is [even]. / 8 + 4 = [12]. / So 84 is divisible by 6: [yes].",
+  "668a8237d7": "For 9, / I use the *digit sum*. | 6 + 3 = 9: [yes]. / 5 + 7 = 12: / 57 is [not] divisible by 9.",
+  "40a93cb4ee": "For 4, / I *halve* it. / Is the half even? | Half of 92 is [46]: [yes]. / Half of 74 is [37]: [no].",
+  "55448ef7b2": "*1 example* that breaks it / shows not always. | 6 is even. / 6 ÷ 4 = 1 r 2. / It is [false].",
+  "3fd5986d0e": "For 12, / it must pass / *both* 3 and 4. | 36: [yes], [yes], [yes]. / 93: [yes], [no], [no].",
+  "1b7659a993": "For 5, the *ones digit* / is 0 or 5. | I circle [35], / [70] and [125].",
+  "68d3a04b82": "*Even* ones digit / means divisible by 2. | I circle [46], / [108] and [990].",
+  "c3429e9f40": "For 3 and 9, / the *digit sum*. / For 5, the *ones digit*. | The digit sum is [18]. / Divisible by 3 and 9: [yes]. / Ends in 5: [yes].",
+  "38fec649a0": "*1 example* that breaks it / shows not always. | 15 ends in 5. / 15 is not divisible by 10. / Dora is [not] right.",
+  "ea5aee16c8": "For 6, it must pass / *both* 2 and 3. | 7 + 0 + 2 = [9]: / 3 [yes], 9 [yes]. / Even and 3, so 6 [yes].",
+  "eea70ffedc": "*1 example* that breaks it / shows not always. | 14 ends in 4. / 14 ÷ 4 = 3 r 2. / It is [false].",
+  "a22b29816b": "For 9, / I use the *digit sum*. | 2 + 6 + 1 = [9]. / I circle [a) yes].",
+  "f6373c6128": "For 12, / it must pass / *both* 3 and 4. | 84: [yes], [yes], [yes]. / 156: [yes], [yes], [yes]. / 448: [no], [yes], [no].",
+  "79fb33734b": "For 6, it must be / *even* and pass / the rule for 3. | I circle [78] / and [126].",
+  "7d68c48aff": "I use a *rule* / for each box size. | Digit sum 9: [3] and [9]. / Ends in 5: [5]. / Not 2, not 10."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-common-multiples",
+ "scripts": {
+  "55f9c48eb0": "7 × 9 is 7 tens / *take away* 7. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "b599d70835": "0.6 is 60 hundredths. / I compare the *tenths*: / 6 tenths and 4 tenths. | 0.6 is [greater] than 0.45. / I circle [0.6].",
+  "cee2376247": "Tens under tens. / I *exchange* 10 tens / for 1 hundred. | 5 + 7 = 12 tens. / 4,350 + 2,775 / = [7,125].",
+  "5fbc189364": "A fraction is *1 half* / when the top number / is half the bottom number. | 3 is half of 6. / I circle [3 sixths].",
+  "5ffd92e2c9": "I *count on* in 7s. | 7, 14, [21], 28, 35.",
+  "600fdefc61": "A *multiple* is in / the times table. | 6 × 4 = 24. / 24 [is] a multiple of 6.",
+  "affda53ae1": "A factor *goes into* a number. / A multiple *comes out of* / the times table. | 3 × 4 = 12. / 12 is a [multiple] of 3.",
+  "c15e69ffe3": "A *common multiple* / is in both / times tables. | 4s and 6s / both have 12 and 24. / The first is [12].",
+  "841f5cb2d9": "*Shaded and ringed* / is a common multiple. | The common multiples / of 5 and 6 / are [30] and [60].",
+  "15ce374e86": "The *first common multiple* / is the least number / in both lists. | 4s and 6s meet / at [12] and [24]. / The first is [12].",
+  "874b5003a3": "The *same height* / is a common multiple / of 5 and 8. | The towers could be / [40] cm tall.",
+  "91574e4993": "The *middle* holds / multiples of both. | Both: [28] and [56]. / 4 only: [12] and [20]. / 7 only: [35] and [70].",
+  "6672845c7f": "A *common multiple* / is in both / times tables. | 5 × 7 = 35. / The common multiple is [35]. / The next is 70.",
+  "c5bf977804": "Adding on the product / can *miss* common multiples. | 12 and 36 are / common multiples too. / [Rosie] is right.",
+  "9a2e8c6ec0": "The *first common multiple* / is the least number / in both lists. | 6s and 8s / meet first at [24]. / Not 48.",
+  "ceb07881b7": "A *common multiple* / is in both / times tables. | The common multiples / of 2 and 3 / are [6] and [12].",
+  "15089720d1": "A *common multiple* / is in both / times tables. | 4 × [9] = 36. / 9 × [4] = 36. / 36 is a common multiple: [yes].",
+  "6090d8ae7f": "Every multiple of 12 / is a *multiple of 3*. | [12], [24], [36], / [48] and [60].",
+  "70ac5f6567": "A *common multiple* / is in both / times tables. | 3s and 8s meet / at 24, 48, 72, 96. / The towers are [72] or [96] cm.",
+  "4f31bca82a": "A *common multiple* / is in both / times tables. | The first 3 / are [8], [16] and [24].",
+  "0ce5f95fe5": "The *first common multiple* / is the least number / in both lists. | 4s and 6s / meet first at 12. / They play again in [12] days.",
+  "5c60f2b936": "The *first common multiple* / is the least number / in both lists. | 3 × 4 = 12. / The first is [12]. / I circle [b].",
+  "90d690b8a9": "The *middle* holds / multiples of both. | Both: [20, 40] and [60]. / 5 only: [25, 30] and [75]. / 4 only: [16] and [24].",
+  "88de4295b4": "A *common multiple* / is in both / times tables. | [18], [36] and [54] are in both. / 27 and 45 are 9s only.",
+  "44297e2820": "The *first common multiple* / is the least number / in both lists. | 10s and 8s meet / first at [40]. / [4] hot dog packs, [5] bun packs."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-metres-centimetres-and-millimetres",
+ "scripts": {
+  "fb8752abc6": "I take away *to 10* first, / then the rest. / 9 is 6 and 3. | 16 − 6 = [10]. / 10 − 3 = [7]. / So 16 − 9 = [7].",
+  "904293608a": "I count the *biggest coins* first, / then count on. | 25, 50, 60. / It is [60] dirhams.",
+  "dda6a42909": "*Odd* means 1 is left over / when I make pairs. | [17] is odd.",
+  "98cb90b5ef": "5 × 7 is / 7 *groups of 5*. | 5, 10, 15, 20, 25, 30, 35. / 5 × 7 = [35].",
+  "98d1cbc222": "1 cm has / 10 *small intervals*. | 1 cm = [10] mm.",
+  "248231adf2": "*100 cm* make 1 m. | 1 m = [100] cm.",
+  "76c69fb7f1": "mm is the *smallest* unit. / m is the *longest* unit. | [1 m] is longer.",
+  "05474322a7": "10 mm make 1 cm. / 100 cm make 1 m. / Long things need a *long unit*. | mm is the [smallest]. / m is the [longest].",
+  "7a263d87b2": "A crayon is / *a few cm* long. | I circle [cm].",
+  "4e1be9dd20": "1 m is *100 cm*. / 100 is greater than 1. | 1 m [>] 1 cm.",
+  "e0dd9552ec": "I change to the *same unit*. / 7 cm is 70 mm. | 70 is greater than 65. / [7 cm] is longer.",
+  "dd29b48283": "A field is / *very long*. | I circle [m].",
+  "49c410dc28": "An ant is *tiny*, / shorter than 1 cm. | I circle [mm].",
+  "cea7bdc13f": "*10 mm* make 1 cm. | 10 mm = [1] cm.",
+  "e691065e9f": "I change to the *same unit*. / 4 cm is 40 mm. | 40 is greater than 6. / The [worm] is longer.",
+  "fc8689b95c": "A door is / *taller* than a meter stick. | I circle [m].",
+  "b3b68735f0": "An eraser is / *a few cm* long. | I circle [cm].",
+  "0fa07a4659": "1 cm is *10 mm*. / 10 is greater than 1. | 1 cm [>] 1 mm.",
+  "8b54d4a15f": "*100 cm* make 1 m. | [100] cm = 1 m.",
+  "749900a736": "I change to the *same unit*. / 1 m is 100 cm. | 131 is greater than 100. / [Omar] is taller.",
+  "6d755e1010": "I change to the *same unit*. / 1 m is 100 cm. | 50 is less than 100. / 50 cm [<] 1 m.",
+  "1b7be3c507": "I change to the *same unit*. / 8 cm is [80] mm. | 94 is greater than 80. / [94 mm] is longer.",
+  "4ae31cdd63": "m is the *longest* unit. / Then I compare the cm. | [2 cm], [98 cm], [3 m].",
+  "93146712a1": "I change to the *same unit*. / 6 cm is 60 mm. | 60 is greater than 50. / [6 cm] is longer.",
+  "bee99f911d": "mm can measure a door, / but the *number is very big*. | Tiny is [not right]. / The best unit is [m]."
+ }
+}

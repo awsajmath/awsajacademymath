@@ -1,0 +1,31 @@
+{
+ "slug": "g4-points-lines-line-segments-and-rays",
+ "scripts": {
+  "0905ba1fb1": "9 sixes is 10 sixes / take away *1 six*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "d8b8ef2952": "Each column is / *1 tenth* of the grid. | 3 columns is / 3 tenths / = [0.3].",
+  "eaba95ad90": "0 tens, so I *exchange* / 1 hundred for 10 tens. / Then 1 ten for 10 ones. | 702 − 358 = [344].",
+  "c0182a70a4": "1 fourth means / 1 of *4 equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 / is [5].",
+  "da4e49eb57": "1 fourth means / 1 of *4 equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 / is [5].",
+  "bfc8001c56": "A *vertex* is / a corner. / I count each one once. | A hexagon has / [6] vertices.",
+  "4439fba93e": "*Penta* means 5. / I count each side once. | A pentagon has / [5] sides.",
+  "e1486a275d": "*Straight* means / it does not bend. | A bends. / B is straight. / I circle [B].",
+  "065ce4a166": "I look / at the *ends*. | A line segment has [2] endpoints / and [no] arrows.",
+  "560e64b1c7": "A *line segment* / has 2 endpoints. / No arrows. | It is / [line segment CD].",
+  "8502dcb1bd": "A *ray* has / 1 endpoint and 1 arrow. / I name it from the endpoint. | It is [ray PQ].",
+  "4913d52246": "A *line* has / 2 arrows. / It goes on forever both ways. | I draw through A and B / and add [2] arrows.",
+  "ef4a73c276": "A *ray* has / 1 endpoint and 1 arrow. | B has 1 endpoint / and 1 arrow. / I circle [B].",
+  "6a0b76929d": "A *ray* has / 1 endpoint and 1 arrow. / It starts at C. | I draw from C / past D / and add [1] arrow.",
+  "b8849ba273": "A *line segment* / has 2 endpoints. / I count each one once. | 4 sides and 1 inside. / There are [5] line segments.",
+  "d8fa20ad6f": "A *ray* has / 1 endpoint and 1 arrow. | It has an arrow. / It is a [ray]. / I circle [No].",
+  "6d21987cb2": "A *line* has / 2 arrows. / It goes on forever both ways. | B has 2 arrows. / I circle [B].",
+  "f07425c755": "A *line* has / 2 arrows. / It goes on forever both ways. | It has 2 arrows. / It is a [line].",
+  "bca71ba51e": "A *line segment* / has 2 endpoints. / No arrows. | I draw from E to F / and stop. / It is [line segment EF].",
+  "985a030e23": "A *line segment* / has 2 endpoints. / I name it from the endpoints. | It is [line segment GH].",
+  "de8b361607": "A *line* has / 2 arrows. / It goes on forever both ways. | I draw through J and K / and add [2] arrows.",
+  "3659c801ad": "A *ray* has / 1 endpoint and 1 arrow. / Each ray starts at O. | There are [3] rays.",
+  "3a656b63ec": "A *ray* has / 1 endpoint and 1 arrow. | C has 1 endpoint / and 1 arrow. / I circle [C].",
+  "22a8a2b207": "A *line segment* / has 2 endpoints. / No arrows. | I draw from R to S / and stop. / It is [line segment RS].",
+  "056866d54e": "A *line segment* / has 2 endpoints. / I count each one once. | 4 in the square, / 2 in the roof. / There are [6] line segments.",
+  "4e821b03a2": "A *ray* has 1 arrow. / A line segment / has no arrows. | Ray MN has [1] arrow, past N. / Line segment NP / has [no] arrows."
+ }
+}
