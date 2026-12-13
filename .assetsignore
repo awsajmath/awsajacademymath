@@ -6,6 +6,7 @@ node_modules/
 .github
 lessons/tests/*/img/
 lessons/tests/*/paper/
+lessons/tests/quiz-*/
 *.bundle
 *.lock
 README.md
