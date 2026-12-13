@@ -5267,6 +5267,17 @@
    "ccss": "4.NBT.A.1"
   },
   {
+   "id": "G4_Divide_with_an_area_model",
+   "grade": "G4",
+   "title": "Divide with an area model",
+   "path": "lessons/g4-divide-with-an-area-model/",
+   "sheet": "lessons/g4-divide-with-an-area-model/sheet.pdf",
+   "extra": "lessons/g4-divide-with-an-area-model/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · area model division",
+   "ccss": "4.NBT.B.6"
+  },
+  {
    "id": "G4_Divide_with_remainders",
    "grade": "G4",
    "title": "Divide with remainders",
@@ -6817,6 +6828,17 @@
    "slides": 18,
    "wrm": "WRM Year 6 · Spring Block 3 · Step 6",
    "ccss": "5.NBT.A.2, 5.NBT.B.7"
+  },
+  {
+   "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
+   "grade": "G5",
+   "title": "Divide by a 2-digit number with an area model",
+   "path": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+   "sheet": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/sheet.pdf",
+   "extra": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · area model division",
+   "ccss": "5.NBT.B.6"
   },
   {
    "id": "G5_Divide_by_a_decimal",
