@@ -348,20 +348,21 @@
         "1.OA.C.5",
         "1.NBT.C.4"
        ],
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 76 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 76 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "76",
+       "answer": "52; 75",
        "accept": [
-        "76"
+        "52; 75",
+        "52, 75"
        ],
-       "paper_answer": "76",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "75",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 76 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-A-1.png",
        "step": "g1-add-and-subtract-1s",
        "step_title": "Add and subtract 1s",
@@ -371,7 +372,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "problem": "You Do 4"
+        "problem": "You Do 3"
        }
       },
       {
@@ -979,20 +980,21 @@
         "1.OA.C.5",
         "1.NBT.C.4"
        ],
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 61 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "86",
+       "answer": "62; 95",
        "accept": [
-        "86"
+        "62; 95",
+        "62, 95"
        ],
-       "paper_answer": "86",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "95",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"61 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/strand-addition-subtraction/img/STRAND_addition-subtraction_G1-rung-B-1.png",
        "step": "g1-add-and-subtract-1s",
        "step_title": "Add and subtract 1s",
@@ -1002,7 +1004,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "problem": "You Do 4"
+        "problem": "You Do 3"
        }
       },
       {

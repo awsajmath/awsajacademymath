@@ -73,7 +73,7 @@
     "level": "WARN",
     "where": "STRAND.multiplication-division-operations.K Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+    "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
    },
    {
     "level": "WARN",
@@ -85,13 +85,13 @@
     "level": "WARN",
     "where": "STRAND.multiplication-division-operations.K Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+    "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.multiplication-division-operations.K Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
+    "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
    },
    {
     "level": "WARN",
@@ -309,19 +309,19 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form": "as on paper",
-       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "How many apples?",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "2; 20",
        "accept": [
-        "Yes",
-        "yes"
+        "2; 20",
+        "2, 20"
        ],
-       "paper_answer": "Yes",
-       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "20 in all",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-A-2.png",
@@ -333,7 +333,7 @@
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 2"
        }
       },
       {
@@ -445,19 +445,19 @@
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Find double 7.",
-       "form_prompt": "Find double 7. 7 + 7 = (a) ___ Double 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find double 8.",
+       "form_prompt": "Find double 8. 8 + 8 = (a) ___ Double 8 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "help": "Say: \"Find double 7.\" Point to the picture. Read the answer line: \"7 + 7 = blank Double 7 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find double 8.\" Point to the picture. Read the answer line: \"8 + 8 = blank Double 8 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "14; 14",
+       "answer": "16; 16",
        "accept": [
-        "14; 14",
-        "14, 14"
+        "16; 16",
+        "16, 16"
        ],
-       "paper_answer": "7 + 7 = 14, double 7 = 14",
-       "read_aloud": "Say: \"Find double 7.\" Point to the picture. Read the answer line: \"7 + 7 = blank Double 7 = blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "8 + 8 = 16, double 8 = 16",
+       "read_aloud": "Say: \"Find double 8.\" Point to the picture. Read the answer line: \"8 + 8 = blank Double 8 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-A-3.png",
@@ -1006,19 +1006,19 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form": "as on paper",
-       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "prompt": "How many apples?",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "2; 20",
        "accept": [
-        "Yes",
-        "yes"
+        "2; 20",
+        "2, 20"
        ],
-       "paper_answer": "Yes",
-       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "20 in all",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-B-1.png",
@@ -1030,7 +1030,7 @@
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
-        "problem": "Exit ticket 2"
+        "problem": "You Do 2"
        }
       },
       {
@@ -1039,19 +1039,18 @@
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "How many counters?",
-       "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 20",
+       "answer": "1",
        "accept": [
-        "2; 20",
-        "2, 20"
+        "1"
        ],
-       "paper_answer": "20 in total",
-       "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "paper_answer": "30, 40, 50",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-B-2.png",
@@ -1063,7 +1062,7 @@
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
-        "problem": "You Do 3"
+        "problem": "You Do 4"
        }
       },
       {

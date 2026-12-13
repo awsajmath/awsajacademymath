@@ -9877,7 +9877,7 @@
    "addition-subtraction": {
     "pages": 7,
     "fail": [],
-    "warn": 5
+    "warn": 4
    },
    "multiplication-division-operations": {
     "pages": 8,
@@ -9885,19 +9885,19 @@
     "warn": 11
    },
    "fractions-decimals-percentages": {
-    "pages": 6,
+    "pages": 7,
     "fail": [],
-    "warn": 1
+    "warn": 3
    },
    "geometry": {
     "pages": 6,
     "fail": [],
-    "warn": 3
+    "warn": 4
    },
    "statistics-data": {
-    "pages": 6,
+    "pages": 5,
     "fail": [],
-    "warn": 2
+    "warn": 1
    },
    "operations-algebra": {
     "pages": 6,
@@ -10216,13 +10216,13 @@
      "A_key": "strand-fractions-decimals-percentages/A-key.pdf",
      "A_html": "strand-fractions-decimals-percentages/A.html",
      "A_key_html": "strand-fractions-decimals-percentages/A-key.html",
-     "B_pages": 6,
+     "B_pages": 7,
      "B": "strand-fractions-decimals-percentages/B.pdf",
      "B_key": "strand-fractions-decimals-percentages/B-key.pdf",
      "B_html": "strand-fractions-decimals-percentages/B.html",
      "B_key_html": "strand-fractions-decimals-percentages/B-key.html",
      "images": "strand-fractions-decimals-percentages/img/",
-     "image_count": 35,
+     "image_count": 36,
      "items": "strand-fractions-decimals-percentages/items.json"
     },
     "grades": [
@@ -10277,7 +10277,7 @@
      "B_html": "strand-geometry/B.html",
      "B_key_html": "strand-geometry/B-key.html",
      "images": "strand-geometry/img/",
-     "image_count": 40,
+     "image_count": 38,
      "items": "strand-geometry/items.json"
     },
     "grades": [
@@ -10299,7 +10299,7 @@
      "A_key": "strand-statistics-data/A-key.pdf",
      "A_html": "strand-statistics-data/A.html",
      "A_key_html": "strand-statistics-data/A-key.html",
-     "B_pages": 6,
+     "B_pages": 5,
      "B": "strand-statistics-data/B.pdf",
      "B_key": "strand-statistics-data/B-key.pdf",
      "B_html": "strand-statistics-data/B.html",

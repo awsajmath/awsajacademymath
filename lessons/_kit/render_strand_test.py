@@ -66,8 +66,12 @@ def plan_grade(s, r, drop=()):
     if picks and len(picks) < PER_GRADE:          # a thin rung: more problems of the steps it has
         for st, _first in list(picks):
             good, _ = RR.step_lessons(R['uid'], st, g, drop)
-            for x in RR.slots(R['uid'], good, 1 + PER_GRADE - len(picks), 2)[1:]:
+            for k in range(1 + PER_GRADE - len(picks), 4 + PER_GRADE):     # 13 Dec audit: never the same question twice
+                xs = [x for x in RR.slots(R['uid'], good, k, 2)[1:] if not any(_same(x, y) for _s, y in picks)]
+                if len(xs) >= PER_GRADE - len(picks): break
+            for x in xs:
                 if len(picks) >= PER_GRADE: break
+                if any(_same(x, y) for _s, y in picks): continue
                 picks.append((st, x)); roles.append('another problem')
     order = {st['step']: i for i, st in enumerate(steps)}
     pr = sorted(zip(picks, roles), key=lambda t: order[t[0][0]['step']])
@@ -79,6 +83,48 @@ def plan_grade(s, r, drop=()):
             forms[f].append(it)
     ls = list({it['lesson']: l for (st, (l, vs)), _ in pr for it in [dict(lesson=l.L['id'])]}.values())
     return dict(R=R, grade=g, forms=forms, by={TR: ls}, lessons=ls)
+
+
+def _sig(d):
+    return repr([d.get(k) for k in ('prompt', 'work', 'svg', 'a')])
+
+
+def _same(x, y):
+    """Two picks print the same question on a form (same lesson problem, same words and picture)."""
+    (lx, vx), (ly, vy) = x, y
+    return lx.L['id'] == ly.L['id'] and any(_sig(a[0]) == _sig(b[0]) for a, b in zip(vx, vy))
+
+
+# 13 Dec audit: problems of a lesson that test a later grade than the rung they sit on. Placement only: they are
+# dropped before the plan, so the check asks what the grade asks. None = every problem of the lesson.
+OFF_GRADE = {
+    'K_Count_in_10s': {'Exit ticket 2'},                        # counts in 10s from 6 (1.NBT.C.5)
+    'G1_Unit_fractions': None,                                  # thirds, fifths and notation (3.NF.A.1)
+    'G1_Find_the_whole': None,                                  # "1/3 of ? = 5" (3.NF)
+    'G1_Find_a_half': {'You Do 1', 'You Do 7', 'You Do 8', 'Exit ticket 1', 'Exit ticket 2'},     # half of a number (2.OA, 3.NF)
+    'G1_Find_a_quarter': {'You Do 1', 'You Do 2', 'You Do 3', 'You Do 4', 'You Do 5', 'You Do 7', 'You Do 8',
+                          'Exit ticket 1', 'Exit ticket 2'},    # a quarter of a number
+    'G1_Recognise_a_half': {'You Do 3', 'Exit ticket 1'},       # writes 1/2 (notation is 3.NF.A.1)
+    'G1_Recognise_three_quarters': {'You Do 6', 'Exit ticket 1'},   # writes 3/4
+    'G1_Add_and_subtract_1s': {'You Do 4'},                     # column subtraction (2.NBT.B.5)
+    'G2_Interpret_pictograms': {'Exit ticket 1', 'You Do 2', 'You Do 3', 'You Do 4', 'You Do 5'},  # scaled keys (3.MD.B.3)
+    'G4_Subtract_fractions': None,                              # unlike denominators (5.NF.A.1)
+    'G5_The_mean': None,                                        # mean (6.SP.B.5)
+    'G5_Calculate_angles': None,                                # 4.MD.C.7, not a Grade 5 standard
+    'G5_Measure_and_classify_angles': None,                     # 4.MD.C.5 and 4.MD.C.6, not a Grade 5 standard
+    'G5_Decimal_and_fraction_equivalents': None,                # 0.23 = 23/100 (4.NF.C.6)
+    'G5_Draw_shapes_accurately': None,                          # 4.G.A.1 and 4.MD.C.6, not a Grade 5 standard
+    'G5_Mixed_questions_with_fractions': {'You Do 2'},          # fraction divided by a whole number (5.NF.B.7, not this step)
+}
+
+
+class _Drop(set):
+    """The (lesson id, problem label) pairs to leave out, with whole lessons from OFF_GRADE."""
+    def __contains__(self, k):
+        if isinstance(k, tuple) and len(k) == 2 and k[0] in OFF_GRADE:
+            labs = OFF_GRADE[k[0]]
+            if labs is None or k[1] in labs: return True
+        return set.__contains__(self, k)
 
 
 def choose(ok, n, g):
@@ -97,7 +143,7 @@ def choose(ok, n, g):
 def plan_strand(s):
     out, F = [], []
     for r in s['rungs']:
-        drop = set()
+        drop = _Drop()
         for _try in range(4):
             G = plan_grade(s, r, drop)
             if not G['forms']['A']: break

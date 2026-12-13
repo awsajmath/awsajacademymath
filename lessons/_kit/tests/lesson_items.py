@@ -1043,6 +1043,60 @@ KEEP_AS_LESSON = {
 }
 
 
+def _cubes_example(d):
+    """G4 Cubic centimetres "Draw a solid with a volume of N unit cubes": the key's example is built from 4 by 2 layers of
+    the new N (the number changer kept "a 4 by 2 layer and 3 cubes on top", which is 11, for 21 and 31: audit 13 Dec)."""
+    m = re.search(r'volume of (\d+) unit cubes', str(d.get('prompt', '')))
+    if not m: return d
+    n = int(m.group(1)); q, r = divmod(n, 8)
+    lay = 'a 4 by 2 layer' if q == 1 else f'{q} layers of 4 by 2'
+    ex = lay + (f' and {r} cube{"s" if r != 1 else ""} on top' if r else '')
+    return dict(d, a=f'Any solid of {n} cubes, e.g. {ex}.')
+
+
+def _plates_for_groups(d):
+    """G1 Make equal groups "Draw 2 equal groups of 6": the empty plates are drawn from a list, so the number changer
+    made "Draw 3 equal groups of 7" over 2 plates (audit 13 Dec, G2 OA Q3). The plates and the key follow the new numbers."""
+    m = re.search(r'Draw (\d+) equal groups of (\d+)', str(d.get('prompt', '')))
+    if not m: return d
+    g, n = int(m.group(1)), int(m.group(2))
+    plates = getattr(sys.modules.get('defs.g1_make_equal_groups'), 'plates', None)
+    if plates is None: return d
+    return dict(d, svg=plates([0] * g, empty=True), a=f'{g} plates with {n} counters on each')
+
+
+def _tens_ones_words(d):
+    """G1 Compare objects exit 1: base ten blocks of 53 and 47 over the words "5 tens 3 ones _ 4 tens 7 ones". The number
+    changer redrew the blocks (33, 27) but kept the words (audit 13 Dec, placement and step check G1 Q1): the words
+    follow the numbers of the key."""
+    nums = re.findall(r'\d+', str(d.get('a', '')))
+    it = iter(nums)
+    def one(m):
+        v = next(it, None)
+        if v is None: return m.group(0)
+        t, o = int(v) // 10, int(v) % 10
+        return f'{t} ten{"s" if t != 1 else ""} {o} one{"s" if o != 1 else ""}'
+    return dict(d, work=re.sub(r'\d+ tens \d+ ones', one, str(d.get('work', ''))))
+
+
+# the key (or picture) of a problem that the number changer cannot follow: rebuilt from the new numbers
+ANSWER_FIX = {
+    ('G4_Cubic_centimetres', 'Exit ticket 2'): _cubes_example,
+    ('G1_Make_equal_groups', 'Exit ticket 2'): _plates_for_groups,
+    ('G1_Compare_objects', 'Exit ticket 1'): _tens_ones_words,
+}
+
+
+def _item_fix(P, d):
+    """the fixes every test item of a lesson problem gets: ANSWER_FIX, and a bare calculation with no words a prompt
+    of its own (G1 Add three 1-digit numbers exit 1 printed "8 + 5 + 2 =" under an empty prompt: audit 13 Dec)."""
+    fx = ANSWER_FIX.get((P.L.get('id'), P.label))
+    if fx: d = fx(d)
+    if d.get('calc') and not re.sub(r'<[^>]+>|\s', '', str(d.get('prompt') or '')):
+        d = dict(d, prompt='Work it out.')
+    return d
+
+
 def variant(P, grade, strand, title, form_seed, avoid=()):
     """(item dict, info) for one form of a problem, or (None, reason). info['how'] is 'numbers' (new numbers) or
     'as the lesson' (no number could be changed safely: the lesson problem as it is; info['why'] says why)."""
@@ -1060,6 +1114,7 @@ def variant(P, grade, strand, title, form_seed, avoid=()):
             break
         d, why2 = _checked(P, orig, apply_map(P.node, mapping), mapping)
         if d is not None:
+            d = _item_fix(P, d)
             info.update(mapping=mapping, equations=len(equations(filled_text(d))))
             return d, info
         why = why2; tried.append(mapping)
@@ -1068,6 +1123,7 @@ def variant(P, grade, strand, title, form_seed, avoid=()):
     else: node, moved = reorder_choices(P.node, form_seed)
     d, why2 = _checked(P, orig, node, {})
     if d is None: return None, why2
+    d = _item_fix(P, d)
     info.update(how='as the lesson' + (' (choices in a new order)' if moved else ''), mapping={}, why=keep or why,
                 equations=len(equations(filled_text(d))))
     return d, info

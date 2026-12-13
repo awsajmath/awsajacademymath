@@ -52,17 +52,11 @@
     "level": "WARN",
     "where": "STRAND.statistics-data.G2 Step A 1",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G2_Interpret_pictograms as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.statistics-data.G2 Step A 2",
-    "rule": "numbers",
     "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
    },
    {
     "level": "WARN",
-    "where": "STRAND.statistics-data.G2 Step A 3",
+    "where": "STRAND.statistics-data.G2 Step A 2",
     "rule": "numbers",
     "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
    },
@@ -70,17 +64,11 @@
     "level": "WARN",
     "where": "STRAND.statistics-data.G2 Step B 1",
     "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.statistics-data.G2 Step B 2",
-    "rule": "numbers",
     "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
    },
    {
     "level": "WARN",
-    "where": "STRAND.statistics-data.G2 Step B 3",
+    "where": "STRAND.statistics-data.G2 Step B 2",
     "rule": "numbers",
     "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
    },
@@ -158,9 +146,15 @@
    },
    {
     "level": "WARN",
-    "where": "STRAND.statistics-data.G5 Step A 3",
+    "where": "STRAND.statistics-data.G5 Step A 2",
     "rule": "numbers",
     "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.statistics-data.G5 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
    },
    {
     "level": "WARN",
@@ -176,9 +170,15 @@
    },
    {
     "level": "WARN",
-    "where": "STRAND.statistics-data.G5 Step B 3",
+    "where": "STRAND.statistics-data.G5 Step B 2",
     "rule": "numbers",
     "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.statistics-data.G5 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
    }
   ]
  },
@@ -302,38 +302,6 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many ice creams were sold on Friday.",
-       "form_prompt": "Find how many ice creams were sold on Friday.",
-       "form": "as on paper",
-       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "25 ice creams",
-       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-A-1.png",
-       "step": "g2-interpret-pictograms",
-       "step_title": "Interpret pictograms",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_statistics-data_G2-rung-A-2",
-       "n": 5,
-       "ccss": [
-        "2.MD.D.10"
-       ],
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -348,7 +316,7 @@
        "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-A-2.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-A-1.png",
        "step": "g2-interpret-bar-charts",
        "step_title": "Interpret bar charts",
        "role": "critical step",
@@ -361,8 +329,8 @@
        }
       },
       {
-       "id": "STRAND_statistics-data_G2-rung-A-3",
-       "n": 6,
+       "id": "STRAND_statistics-data_G2-rung-A-2",
+       "n": 5,
        "ccss": [
         "2.MD.D.10"
        ],
@@ -380,7 +348,7 @@
        "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-A-3.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-A-2.png",
        "step": "g2-draw-bar-charts",
        "step_title": "Draw bar charts",
        "role": "critical step",
@@ -390,6 +358,39 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_statistics-data_G2-rung-A-3",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
+       "form": "as on paper",
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 8",
+       "accept": [
+        "5; 8",
+        "5, 8"
+       ],
+       "paper_answer": "5; 8",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-A-3.png",
+       "step": "g2-collect-and-represent-data",
+       "step_title": "Collect and represent data",
+       "role": "core step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "problem": "You Do 2"
        }
       }
      ]
@@ -639,38 +640,6 @@
        "id": "STRAND_statistics-data_G5-rung-A-2",
        "n": 14,
        "ccss": [
-        "5.MD.B.2"
-       ],
-       "prompt": "The mean of 3 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 3 numbers is 21. What is their total? Total = ___",
-       "form": "as on paper",
-       "help": "Say: \"The mean of 3 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "63",
-       "accept": [
-        "63"
-       ],
-       "paper_answer": "63",
-       "read_aloud": "Say: \"The mean of 3 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-2.png",
-       "step": "g5-the-mean",
-       "step_title": "The mean",
-       "role": "core step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "problem": "Exit ticket 2"
-       }
-      },
-      {
-       "id": "STRAND_statistics-data_G5-rung-A-3",
-       "n": 15,
-       "ccss": [
         "5.G.A.2"
        ],
        "prompt": "Find how far the bike has gone after 5 hours.",
@@ -687,7 +656,7 @@
        "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-3.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-2.png",
        "step": "g5-line-graphs",
        "step_title": "Line graphs",
        "role": "critical step",
@@ -697,6 +666,39 @@
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
         "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_statistics-data_G5-rung-A-3",
+       "n": 15,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "25; 10; 15",
+       "accept": [
+        "25; 10; 15",
+        "25, 10, 15"
+       ],
+       "paper_answer": "25 − 10 = 15",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-A-3.png",
+       "step": "g5-line-graphs",
+       "step_title": "Line graphs",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "problem": "Exit ticket 2"
        }
       }
      ]
@@ -818,38 +820,6 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Find how many more white cars than red cars.",
-       "form_prompt": "Find how many more white cars than red cars. ___ more",
-       "form": "as on paper",
-       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "12 − 10 = 2",
-       "accept": [
-        "12 − 10 = 2"
-       ],
-       "paper_answer": "12 − 10 = 2 more",
-       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-B-1.png",
-       "step": "g2-interpret-pictograms",
-       "step_title": "Interpret pictograms",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Interpret_pictograms",
-        "title": "Interpret pictograms",
-        "url": "/lessons/g2-interpret-pictograms/",
-        "problem": "You Do 2"
-       }
-      },
-      {
-       "id": "STRAND_statistics-data_G2-rung-B-2",
-       "n": 5,
-       "ccss": [
-        "2.MD.D.10"
-       ],
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -865,7 +835,7 @@
        "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-B-2.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-B-1.png",
        "step": "g2-interpret-bar-charts",
        "step_title": "Interpret bar charts",
        "role": "critical step",
@@ -878,8 +848,8 @@
        }
       },
       {
-       "id": "STRAND_statistics-data_G2-rung-B-3",
-       "n": 6,
+       "id": "STRAND_statistics-data_G2-rung-B-2",
+       "n": 5,
        "ccss": [
         "2.MD.D.10"
        ],
@@ -897,7 +867,7 @@
        "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-B-3.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-B-2.png",
        "step": "g2-draw-bar-charts",
        "step_title": "Draw bar charts",
        "role": "critical step",
@@ -907,6 +877,39 @@
         "title": "Draw bar charts",
         "url": "/lessons/g2-draw-bar-charts/",
         "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_statistics-data_G2-rung-B-3",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
+       "form": "as on paper",
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 7",
+       "accept": [
+        "5; 7",
+        "5, 7"
+       ],
+       "paper_answer": "5; 7",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G2-rung-B-3.png",
+       "step": "g2-collect-and-represent-data",
+       "step_title": "Collect and represent data",
+       "role": "core step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "problem": "You Do 2"
        }
       }
      ]
@@ -1163,38 +1166,6 @@
        "id": "STRAND_statistics-data_G5-rung-B-2",
        "n": 14,
        "ccss": [
-        "5.MD.B.2"
-       ],
-       "prompt": "The mean of 2 numbers is 21. What is their total?",
-       "form_prompt": "The mean of 2 numbers is 21. What is their total? Total = ___",
-       "form": "as on paper",
-       "help": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "42",
-       "accept": [
-        "42"
-       ],
-       "paper_answer": "42",
-       "read_aloud": "Say: \"The mean of 2 numbers is 21. What is their total?\" Read the answer line: \"Total = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-2.png",
-       "step": "g5-the-mean",
-       "step_title": "The mean",
-       "role": "core step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_The_mean",
-        "title": "The mean",
-        "url": "/lessons/g5-the-mean/",
-        "problem": "Exit ticket 2"
-       }
-      },
-      {
-       "id": "STRAND_statistics-data_G5-rung-B-3",
-       "n": 15,
-       "ccss": [
         "5.G.A.2"
        ],
        "prompt": "Find how much colder London is than Doha in March.",
@@ -1212,7 +1183,7 @@
        "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-3.png",
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-2.png",
        "step": "g5-line-graphs",
        "step_title": "Line graphs",
        "role": "critical step",
@@ -1222,6 +1193,38 @@
         "title": "Line graphs",
         "url": "/lessons/g5-line-graphs/",
         "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_statistics-data_G5-rung-B-3",
+       "n": 15,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find the height of the plant after 5 weeks.",
+       "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
+       "form": "as on paper",
+       "help": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "read_aloud": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-statistics-data/img/STRAND_statistics-data_G5-rung-B-3.png",
+       "step": "g5-line-graphs",
+       "step_title": "Line graphs",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "problem": "You Do 2"
        }
       }
      ]

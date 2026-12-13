@@ -274,9 +274,9 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 5 tens 3 ones ___ 4 tens 7 ones",
+       "form_prompt": "Write <, > or =. 3 tens 3 ones ___ 2 tens 7 ones",
        "form": "as on paper",
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"3 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
        "answer": "33 > 27",
@@ -284,7 +284,7 @@
         "33 > 27"
        ],
        "paper_answer": "33 > 27",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"3 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-A-1.png",
@@ -1006,9 +1006,9 @@
         "1.NBT.B.3"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 5 tens 3 ones ___ 4 tens 7 ones",
+       "form_prompt": "Write <, > or =. 4 tens 3 ones ___ 1 ten 7 ones",
        "form": "as on paper",
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
        "answer": "43 > 17",
@@ -1016,7 +1016,7 @@
         "43 > 17"
        ],
        "paper_answer": "43 > 17",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"5 tens 3 ones blank 4 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"4 tens 3 ones blank 1 ten 7 ones\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-counting-place-value/img/STRAND_counting-place-value_G1-rung-B-1.png",

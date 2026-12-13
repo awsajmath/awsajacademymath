@@ -216,7 +216,7 @@ def slots(uid, good, k, nf):
                     cnt[x[1].label] = cnt.get(x[1].label, 0) + 1
                     v = as_lesson(uid, l, x, cnt[x[1].label] - 1)
                     if x[2][1]['how'] == 'numbers':     # a numbered problem used again: new numbers each time (13 Dec)
-                        seen_ = [(LI.visible_numbers(d), LI.svg_numbers(d)) for d, _, _ in vs]
+                        seen_ = [(LI.visible_numbers(d), LI.svg_numbers(d)) for d, _, _ in vs + [w[i] for _l, w in out if len(w) > i]]
                         for t in range(1, 40):
                             if (LI.visible_numbers(v[0]), LI.svg_numbers(v[0])) not in seen_: break
                             v = as_lesson(uid, l, x, cnt[x[1].label] - 1 + 1000 * t)

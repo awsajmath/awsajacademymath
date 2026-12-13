@@ -156,6 +156,9 @@ def _chrome_borders(s):
 PAINT_ORDER_RE = re.compile(r'<text\b([^>]*?)\s*(?:paint-order="stroke(?: fill)?(?: markers)?"|style="paint-order:\s*stroke[^"]*")([^>]*)>(.*?)</text>', re.S)
 
 
+PAINT_ORDER_G_RE = re.compile(r'<g\b([^>]*?)\s*paint-order="stroke(?: fill)?(?: markers)?"([^>]*)>((?:(?!<g\b|</g>).)*)</g>', re.S)
+
+
 def _paint_order(s):
     """WeasyPrint ignores paint-order, so a label drawn with a white outline under it (paint-order="stroke") gets its
     letters painted over by the outline. Draw it as two texts: the outline first, then the letters without a stroke."""
@@ -163,6 +166,11 @@ def _paint_order(s):
         attrs = m.group(1) + m.group(2)
         plain = re.sub(r'\s(?:stroke|stroke-width|stroke-linejoin|stroke-linecap|stroke-opacity)="[^"]*"', '', attrs)
         return f'<text{attrs}>{m.group(3)}</text><text{plain}>{m.group(3)}</text>'
+    def two_g(m):                                   # a group of labels with the outline on the group (protractor numbers,
+        attrs = m.group(1) + m.group(2)             # defs/_yb56.py: they printed as white blobs, audit 13 Dec)
+        plain = re.sub(r'\s(?:stroke|stroke-width|stroke-linejoin|stroke-linecap|stroke-opacity)="[^"]*"', '', attrs)
+        return f'<g{attrs}>{m.group(3)}</g><g{plain}>{m.group(3)}</g>'
+    s = PAINT_ORDER_G_RE.sub(two_g, s)
     return PAINT_ORDER_RE.sub(two, s)
 
 

@@ -115,6 +115,8 @@ p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
 .title .frm { display: inline-block; font: 700 9pt Lexend, sans-serif; color: #111; border: 1.2px solid #111; border-radius: 3mm;
   padding: 0.2mm 2.4mm; margin-left: 2mm; vertical-align: middle; }
 
+/* the big blue number (about 9 mm) is wider than the lesson's: the command and a multi-calculation header start after it (audit 13 Dec) */
+.cell.calcA .cband:not(.chead) > .cpr { margin-left: 5mm; } .cell.calcA .cband.chead { padding-left: 13mm; }
 .cband .ccss { font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.7px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; }
 .knote { position: absolute; right: 1.5mm; bottom: 1mm; max-width: 70%; font: 700 10pt Andika, sans-serif; color: #c62828; text-align: right;
   background: rgba(255,255,255,.92); border: 0.8px solid #c62828; border-radius: 1.5mm; padding: 0.4mm 1.5mm; z-index: 4; }
@@ -284,7 +286,16 @@ def lesson_candidates(l, uid):
 # itself still teaches "exactly 2 equal sides" (its sort problem and guide), so the lesson file is not changed here.
 # Picture fixes G3 (4 Dec): the lesson now draws D as a right triangle with no equal sides, so the lesson's key (A and C)
 # is right under either definition and this entry is no longer needed.
+# G3 Equivalent fractions on a number line You Do 1, 3 and 4 label every mark on both lines, so "Complete the equivalent
+# fractions" had nothing to write (audit 13 Dec, G3 NF pre 7-8, post 7): on a test the matching marks on the bottom line
+# are write-in boxes, as on the old Grade 3 fractions paper.
 TEST_FIX = {
+    ('G3_Equivalent_fractions_on_a_number_line', 'You Do 1'): dict(module='g3_equivalent_fractions_on_a_number_line',
+        svg='eval:dnl(3, 6, 0, 1, top="improper", bot="improper", box_bot=(2, 4), w=380, fs=30)'),
+    ('G3_Equivalent_fractions_on_a_number_line', 'You Do 3'): dict(module='g3_equivalent_fractions_on_a_number_line',
+        svg='eval:dnl(5, 10, 0, 1, top="improper", bot="improper", box_bot=(4, 8), w=480, fs=26)'),
+    ('G3_Equivalent_fractions_on_a_number_line', 'You Do 4'): dict(module='g3_equivalent_fractions_on_a_number_line',
+        svg='eval:dnl(6, 3, 1, 2, w=380, fs=26, only_top={2, 4}, box_bot=(1, 2))'),
 }
 
 
@@ -377,11 +388,14 @@ def build_items(uid, tr, by, tw):
                 else: sibP, (dB, iB) = P, x[2]
             used.add(sibP.label)
             for form, d, info, PP in (('pre', dA, iA, P), ('post', dB, iB, sibP)):
-                for dd in CF.split(l.L['id'], PP.label, d, PP.mod):     # audit 05: one question per item
-                    dd = CF.prepare(l.L['id'], PP.label, dd)
+                # a PARALLEL_POST item keeps P but is another lesson problem: its choice fix is the one of that problem
+                # (audit 13 Dec: G5 Shape post 8, a parallelogram, was keyed with the rhombus problem's answer)
+                lab = (info.get('source_label') if form == 'post' else None) or PP.label
+                for dd in CF.split(l.L['id'], lab, d, PP.mod):     # audit 05: one question per item
+                    dd = CF.prepare(l.L['id'], lab, dd)
                     it = make_item(uid, tr, form, len(forms[form]) + 1, l, PP, dd, info, g, tw[tr])
                     if dd.get('_split'): it['split'] = dd['_split']
-                    forms[form].append(fix_words(CF.apply(l.L['id'], PP.label, it)))
+                    forms[form].append(fix_words(CF.apply(l.L['id'], lab, it)))
     return forms, untested
 
 
@@ -545,7 +559,8 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
         ccss=item_codes(l, g, uid), review=[c for c in item_codes(l, g, uid) if code_g(c) < gnum(g)], grade=g, lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
         lesson_codes=l.codes, source=info.get('source_label') or P.label, source_kind=P.kind, helper=_helper(P), how=how, mapping=mp,
         equations=info.get('equations', 0), derived=info.get('derived', 0),
-        prompt=d.get('prompt', ''), svg=d.get('svg'), work=d.get('work', ''), a=d.get('a', ''), wide=d.get('wide'),
+        prompt=d.get('prompt', ''), svg=d.get('svg'), work=d.get('work', ''), a=d.get('a', ''),
+        wide=None if d.get('calc') else d.get('wide'),   # a wide calculation printed with no grid to write on (audit 13 Dec)
         calc=d.get('calc'), h=d.get('h'), img=d.get('img'),
         answer=ans, answer_full=a_full, kind=kind, choices=ch, accept=accept_of(ans, kind), read_aloud=read_aloud(d, g, ch), scoring=scoring)
 
@@ -966,7 +981,9 @@ def cell(it, n, idx, key=False):
     tag = f'<div class="ccssl"><span class="ccss">{code}</span></div>'
     wmm = 1.55 * len(code) + 4
     m = re.match(r'(<div data-q="[^"]*" class="[^"]*"[^>]*>)', c)
-    if 'class="cband"' in c[:400]:
+    if 'class="cband chead"' in c[:600]:   # several calculations: the chip on the header line, not over the first one (audit 13 Dec)
+        c = c.replace('<div class="cband chead">', f'<div class="cband chead"><span class="ccss" style="float:right;margin:0 0 0 2mm">{code}</span>', 1)
+    elif 'class="cband"' in c[:400]:
         c = c.replace('<div class="cband">', f'<div class="cband"><span class="ccss" style="float:right;margin:0 0 0 2mm">{code}</span>', 1)
     elif m and '<div class="qh">' in c and not key:   # on the prompt's line, top right (Tim, 5 Dec night)
         c = c.replace('<div class="qh">', f'<div class="qh"><span class="ccss qc">{code}</span>', 1)
