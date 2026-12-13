@@ -279,6 +279,8 @@
     if (p.meta && p.meta.wp) return 'wp';
     var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(String(p.picture || '')), w = m ? +m[1] : 0, h = m ? +m[2] : 0;
     if (p.choices && p.choices.style === 'rows') return 'big';
+    // match the clocks, choose (clock_match A/B/C): the digital card on top, 3 clocks in one row: always half a page
+    if (p.type === 'clock_match' && p.choices) return 'tall';
     if (w > 420) return w / Math.max(1, h) >= 2.4 ? 'wide' : 'big';
     if (String(p.frame || '').replace(/\[\]/g, '').length > 46 || String(p.prompt || '').length + String(p.story || '').length > 140) return 'big';
     if (p.choices && p.choices.style === 'list' && p.choices.items.join('').length > 60) return 'big';
@@ -306,18 +308,32 @@
       if (HALF[k] && q && HALF[kindOf(q)]) { rows.push({ k: k === 'half' || kindOf(q) === 'half' ? 'half' : 'small', ps: [p, q] }); i++; }
       else rows.push({ k: k === 'half' ? 'one' : k, ps: [p] });
     }
-    // a page takes rows while they fit at 82 % of their height or more (one page fewer, a little less room each)
+    // a page takes rows while they fit at 82 % of their height or more (one page fewer, a little less room each); a
+    // match-the-clocks row is never squeezed (its clocks stay at least 4.5 cm across)
     var pages = [[]], used = 0;
     rows.forEach(function (r) {
-      var h = ROWH[r.k];
-      if (pages[pages.length - 1].length && (used + h) * SQUEEZE + 4 * pages[pages.length - 1].length > BODY + 1) { pages.push([]); used = 0; }
+      var h = fixedRow(r) ? rowH(r) : ROWH[r.k] * SQUEEZE;
+      if (pages[pages.length - 1].length && used + h + 4 * pages[pages.length - 1].length > BODY + 1) { pages.push([]); used = 0; }
       pages[pages.length - 1].push(r); used += h;
     });
     return pages;
   }
+  // a row with a match-the-clocks problem (clock_match: choose, write, draw) keeps its own height on every page, never
+  // squeezed and never stretched, so its clocks are the same size wherever it falls (Tim's clock rule: big clocks)
+  // (a choose problem: half the page, 116 mm, so two share a page)
+  function fixedRow(r) { return r.ps.some(function (p) { return p.type === 'clock_match'; }); }
+  function rowH(r) { return fixedRow(r) && r.k === 'tall' ? (BODY - 4) / 2 : ROWH[r.k]; }
+  function paperClocks(p) {
+    return Object.assign({}, p, { picture: p.meta.paperPicture, choices: Object.assign({}, p.choices, { style: 'picture' }),
+      meta: Object.assign({}, p.meta, { keyPicture: p.meta.paperKeyPicture }) });
+  }
   function cellHTML(p, key, full) {
     var V = window.AwsajRegenView, wp = p.meta && p.meta.wp;
     var stars = '<span class="xps-st" aria-label="' + p.stars + ' star' + (p.stars > 1 ? 's' : '') + '">' + '★'.repeat(p.stars) + '</span>';
+    // match the clocks, choose: on paper the digital card on top and the 3 clocks in one row (meta.paperPicture); the
+    // child circles the clock itself (its big letter is under it), so there is no second A B C row; the key loops the
+    // right clock in red (meta.paperKeyPicture)
+    if (p.type === 'clock_match' && p.choices && p.meta && p.meta.paperPicture) p = paperClocks(p);
     var body = wp ? V.problemHTML(p, { key: key, paper: true, scale: 0.9, number: p.number })
       : V.problemHTML(Object.assign({}, p, { title: '' }), { key: key, paper: true, scale: 1, avail: (full ? 640 : 290) * (p.boxes && p.boxes.length >= 5 ? 1.8 : 1) });
     // (an answer of 5 or more parts would get boxes too small to write in: drawn bigger, its line wraps after layout)
@@ -327,14 +343,15 @@
   function pagesHTML(layout, meta, key) {
     var n = layout.length;
     return layout.map(function (rows, i) {
-      var used = rows.reduce(function (a, r) { return a + ROWH[r.k]; }, 0), grow = (BODY - 4 * (rows.length - 1)) / Math.max(used, 1);
+      var fixed = rows.reduce(function (a, r) { return a + (fixedRow(r) ? rowH(r) : 0); }, 0);
+      var used = rows.reduce(function (a, r) { return a + (fixedRow(r) ? 0 : ROWH[r.k]); }, 0), grow = (BODY - 4 * (rows.length - 1) - fixed) / Math.max(used, 1);
       return '<div class="page xps-page' + (key ? ' xps-key' : '') + '" data-page="' + (i + 1) + '">' +
         '<div class="xps-top"><span>Name</span><span class="xps-l"></span><span>Date</span><span class="xps-d"></span></div>' +
         '<div class="bar xps-bar">' + esc(key ? TITLE + ': answer key' : TITLE) + '</div>' +
         '<div class="xps-sub"><b>' + esc(meta.lesson) + '</b>' + (meta.grade ? ' · ' + esc(meta.grade) : '') + (n > 1 ? ' · page ' + (i + 1) + ' of ' + n : '') + '</div>' +
         '<div class="xps-body">' + rows.map(function (r) {
           // a short last page keeps the problems' own size; a fuller page shares out its space
-          var h = ROWH[r.k] * Math.max(SQUEEZE, Math.min(grow, 1.3));
+          var h = fixedRow(r) ? rowH(r) : ROWH[r.k] * Math.max(SQUEEZE, Math.min(grow, 1.3));
           return '<div class="xps-row xps-' + r.k + '" style="height:' + h.toFixed(1) + 'mm">' + r.ps.map(function (p) { return cellHTML(p, key, r.ps.length === 1); }).join('') + '</div>';
         }).join('') + '</div>' +
         '<div class="xps-foot"><span>' + (key ? 'Answer key · ' : '') + esc(meta.levelName) + ' · ' + meta.count + ' problems, easy to hard · version ' + esc(meta.code) + '</span><span>Awsaj Academy</span></div></div>';

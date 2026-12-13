@@ -38,7 +38,7 @@ const SET = ['pk-composition-of-1-5', 'pk-add-more', 'pk-continue-patterns-beyon
   'g2-add-10s-across-a-100', 'g2-add-money-us-dollars-cents', 'g2-draw-bar-charts', 'g2-measure-and-estimate-in-inches-and-feet', 'g2-tell-the-time-to-5-minutes', 'g2-multiplication-equal-groups', 'g2-understand-the-whole', 'g2-compare-numbers-to-1000',
   'g3-convert-from-the-24-hour-clock', 'g3-compare-decimals', 'g3-perimeter-of-polygons', 'g3-7-times-table-and-division-facts', 'g3-calculate-with-money-us-dollars-cents', 'g3-interpret-charts', 'g3-fractions-on-a-number-line', 'g3-round-to-the-nearest-10', 'g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l',
   'g4-multiply-a-2-digit-number-by-a-2-digit-number', 'g4-short-division', 'g4-add-two-mixed-numbers', 'g4-convert-units-of-time', 'g4-prime-numbers', 'g4-partition-numbers-to-1000000', 'g4-subtract-whole-numbers-with-more-than-four-digits',
-  'g5-fraction-of-an-amount', 'g5-the-mean', 'g5-round-any-integer', 'g5-multiply-fractions-by-fractions', 'g5-imperial-measures', 'g5-solve-problems-with-division', 'g5-number-line-to-10000000'];
+  'g5-fraction-of-an-amount', 'g5-the-mean', 'g5-round-any-integer', 'g5-multiply-fractions-by-fractions', 'g5-convert-customary-units-of-length-inches-feet-yards-miles', 'g5-solve-problems-with-division', 'g5-number-line-to-10000000'];
 const TITLE = 'Extra practice (for homework or independent work)';
 
 // 3. the lesson's skill, every lesson (node): returns the node sheets of the lesson set, to compare with the browser's
@@ -120,7 +120,8 @@ function drawAndCheck(B, title) {
     // True or False on each line: the circled one on each line, in order
     if (k.querySelector('.rg-tf')) { const got = [...k.querySelectorAll('.rg-tf .rg-ci.key')].map((e, j) => (j + 1) + ' ' + e.textContent.trim()).join(', ');
       if (got !== String(p.answer)) bad(`key ${i + 1} (${p.type}): circled ${got}, the answer is ${p.answer}`); return; }
-    if (want && have.indexOf(want.slice(0, 12)) < 0 && filled(k).replace(/[^0-9A-Za-z<>=]/g, '') === '') bad(`key ${i + 1} (${p.type}): the answer ${p.answer} is not shown`);
+    const drawn = /Teacher check: the drawing matches/.test(k.textContent) && !!k.querySelector('svg');   // a Draw problem: the key is the drawing
+    if (!drawn && want && have.indexOf(want.slice(0, 12)) < 0 && filled(k).replace(/[^0-9A-Za-z<>=]/g, '') === '') bad(`key ${i + 1} (${p.type}): the answer ${p.answer} is not shown`);
     if (k.querySelectorAll('.rg-dc').length && !filled(k)) bad(`key ${i + 1} (${p.type}): the answer boxes are empty`);
   });
   return out;

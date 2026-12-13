@@ -510,22 +510,31 @@
       var keyText = txt + (h24 ? ' (' + h + ':' + two0(m) + ' p.m.)' : '') + ': minute hand on ' + under + '; hour hand ' + where;
       var core = { meta: { h: h, m: m, H: H, look: v.look } };
       if (af === 'abc') {
-        // 2 by 2, so the clocks stay big on a card: the digital card, clock A / clocks B and C (their letters under them)
-        var cd = card(v.look, txt, sky), cw = 230, chh = Math.round(cw * cd.h / cd.w), body = '';
-        body += '<svg x="5" y="' + Math.round(115 - chh / 2) + '" width="' + cw + '" height="' + chh + '" viewBox="0 0 ' + cd.w + ' ' + cd.h + '">' + cd.b + '</svg>';
+        // on a card: 2 by 2, so the clocks stay big on a narrow card: the digital card, clock A / clocks B and C (their
+        // letters under them). On paper (meta.paperPicture, xpsheet.js): a half-page box, the digital card centered on top,
+        // then the SAME 3 clocks in ONE row, the same size, each with its big letter under it; the child circles the clock,
+        // and the paper key (meta.paperKeyPicture) loops the right one in red
         var faces = [{ s: clockLib().clockSVG(h, m, { size: 200, label: 'a clock' }), why: '' }].concat(v.wrong.map(function (k) {
           var c = wrongClock(k, w);
           return { s: handsAt(c.ha, c.m), why: c.why };
         }));
+        var cd = card(v.look, txt, sky), cw = 230, chh = Math.round(cw * cd.h / cd.w), body = '';
+        body += '<svg x="5" y="' + Math.round(115 - chh / 2) + '" width="' + cw + '" height="' + chh + '" viewBox="0 0 ' + cd.w + ' ' + cd.h + '">' + cd.b + '</svg>';
+        var ph = 92, pw = Math.round(ph * cd.w / cd.h), W = 720, CY = ph + 14, CS = 220, PH = CY + CS + 48;
+        var pbody = '<svg x="' + Math.round((W - pw) / 2) + '" y="0" width="' + pw + '" height="' + ph + '" viewBox="0 0 ' + cd.w + ' ' + cd.h + '">' + cd.b + '</svg>';
+        var letter = function (L, cx, y, fs) { return '<text x="' + cx + '" y="' + y + '" text-anchor="middle" font-family="Andika, Lexend, Arial, sans-serif" font-weight="700" font-size="' + fs + '">' + L + '</text>'; };
         var items = [], why = [], right = -1;
         v.order.forEach(function (fi, i) {
-          var L = 'ABC'[i], x = i === 1 ? 10 : 260, y = i === 0 ? 0 : 270;
-          body += '<g data-part="clock' + L + '">' + nest(faces[fi].s, x, y, 220, 220) + '</g>' +
-            '<text x="' + (x + 110) + '" y="' + (y + 252) + '" text-anchor="middle" font-family="Andika, Lexend, Arial, sans-serif" font-weight="700" font-size="30">' + L + '</text>';
+          var L = 'ABC'[i], x = i === 1 ? 10 : 260, y = i === 0 ? 0 : 270, px = 10 + i * (CS + 20);
+          body += '<g data-part="clock' + L + '">' + nest(faces[fi].s, x, y, 220, 220) + '</g>' + letter(L, x + 110, y + 252, 30);
+          pbody += '<g data-part="clock' + L + '">' + nest(faces[fi].s, px, CY, CS, CS) + '</g>' + letter(L, px + CS / 2, CY + CS + 36, 34);
           items.push(L); why.push(faces[fi].why);
           if (fi === 0) right = i;
         });
         core.picture = wrap(490, 530, body);
+        core.meta.paperPicture = wrap(W, PH, pbody);
+        core.meta.paperKeyPicture = wrap(W, PH, pbody + '<ellipse data-key="1" cx="' + (10 + right * (CS + 20) + CS / 2) + '" cy="' + (CY + 131) +
+          '" rx="116" ry="132" fill="none" stroke="#c62828" stroke-width="6"/>');
         core.prompt = 'Circle the clock that shows ' + txt + '.';
         core.choices = { style: 'circle', items: items, right: right, why: why };
         core.ans = [items[right]];
