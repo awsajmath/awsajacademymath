@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve ratio problems with a ratio table",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Solve_ratio_problems_with_a_ratio_table-exit-1",
+   "n": 1,
+   "prompt": "For every 3 red, there are 4 yellow. How many yellow for 15 red?",
+   "kind": "number",
+   "answer_line": "___ yellow",
+   "read_aloud": "Say: \"For every 3 red, there are 4 yellow. How many yellow for 15 red?\" Point to the picture.",
+   "ccss": "6.RP.A.3a",
+   "source_lesson": {
+    "title": "Solve ratio problems with a ratio table",
+    "url": "lessons/g5-solve-ratio-problems-with-a-ratio-table/",
+    "problem": "Exit 1"
+   },
+   "answer": "20 yellow (× 5)",
+   "answer_full": "20 yellow (× 5)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464 290\" width=\"464\" height=\"290\"><rect x=\"4\" y=\"66\" width=\"210\" height=\"82\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><rect x=\"18.0\" y=\"92.0\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#1f5fa8\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"60.0\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">red</text><rect x=\"220\" y=\"66\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"279.0\" y=\"121.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"338\" y=\"66\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"397.0\" y=\"121.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">15</text><rect x=\"4\" y=\"148\" width=\"210\" height=\"82\" fill=\"#fbd9b0\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><rect x=\"18.0\" y=\"174.0\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#b26a00\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"60.0\" y=\"199.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">yellow</text><rect x=\"220\" y=\"148\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"279.0\" y=\"203.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"338\" y=\"148\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"397.0\" y=\"203.4\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">?</text><path d=\"M279.0,60.0 Q338.0,16.0 397.0,60.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><path d=\"M385.0,50.0 L397.0,60.0 L401.0,46.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><text x=\"316.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">×</text><line x1=\"332.0\" y1=\"26.0\" x2=\"372.0\" y2=\"26.0\" stroke=\"#e07b00\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M279.0,236.0 Q338.0,280.0 397.0,236.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><path d=\"M385.0,246.0 L397.0,236.0 L401.0,250.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><text x=\"316.0\" y=\"284.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">×</text><line x1=\"332.0\" y1=\"286.0\" x2=\"372.0\" y2=\"286.0\" stroke=\"#e07b00\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> yellow</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We solve a ratio problem with a ratio table: 3 to 4.",
+    "ell": "Frame: “For every 3 red, there are 4 yellow. Times 5: 20.”",
+    "tier2": "Make 5 groups of 3 and 4 cubes with the teacher. Then fill the table one column at a time."
+   }
+  },
+  {
+   "id": "G5_Solve_ratio_problems_with_a_ratio_table-exit-2",
+   "n": 2,
+   "prompt": "For every 5 stickers, there are 2 stars. How many stickers for 8 stars?",
+   "kind": "number",
+   "answer_line": "___ stickers",
+   "read_aloud": "Say: \"For every 5 stickers, there are 2 stars. How many stickers for 8 stars?\" Point to the picture.",
+   "ccss": "6.RP.A.3a",
+   "source_lesson": {
+    "title": "Solve ratio problems with a ratio table",
+    "url": "lessons/g5-solve-ratio-problems-with-a-ratio-table/",
+    "problem": "Exit 2"
+   },
+   "answer": "20 stickers (× 4)",
+   "answer_full": "20 stickers (× 4)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464 290\" width=\"464\" height=\"290\"><rect x=\"4\" y=\"66\" width=\"210\" height=\"82\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><rect x=\"18.0\" y=\"92.0\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#1f5fa8\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"60.0\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">stickers</text><rect x=\"220\" y=\"66\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"279.0\" y=\"121.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"338\" y=\"66\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"397.0\" y=\"121.4\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">?</text><rect x=\"4\" y=\"148\" width=\"210\" height=\"82\" fill=\"#fbd9b0\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><rect x=\"18.0\" y=\"174.0\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#b26a00\" stroke=\"#222\" stroke-width=\"2.5\" data-cell=\"0\"/><text x=\"60.0\" y=\"199.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">stars</text><rect x=\"220\" y=\"148\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"279.0\" y=\"203.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"338\" y=\"148\" width=\"118\" height=\"82\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"4\" data-cell=\"0\"/><text x=\"397.0\" y=\"203.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><path d=\"M279.0,60.0 Q338.0,16.0 397.0,60.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><path d=\"M385.0,50.0 L397.0,60.0 L401.0,46.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><text x=\"316.0\" y=\"24.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">×</text><line x1=\"332.0\" y1=\"26.0\" x2=\"372.0\" y2=\"26.0\" stroke=\"#e07b00\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M279.0,236.0 Q338.0,280.0 397.0,236.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><path d=\"M385.0,246.0 L397.0,236.0 L401.0,250.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"4\"/><text x=\"316.0\" y=\"284.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#e07b00\" text-anchor=\"middle\">×</text><line x1=\"332.0\" y1=\"286.0\" x2=\"372.0\" y2=\"286.0\" stroke=\"#e07b00\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> stickers</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We solve a ratio problem with a ratio table: 5 to 2.",
+    "ell": "Frame: “For every 5 stickers, there are 2 stars. Times 4: 20.”",
+    "tier2": "Make 4 groups of 5 and 2 cubes with the teacher. Then fill the table one column at a time."
+   }
+  }
+ ]
+}
