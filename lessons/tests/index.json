@@ -7981,9 +7981,11 @@
     "grade": "K",
     "items": "rung-multiplication-division-operations-k/items.json",
     "key_skills": [
-     "k-count-in-10s"
+     "pk-grouping",
+     "k-count-in-10s",
+     "k-make-doubles"
     ],
-    "questions": 2,
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-k/rung-pre.pdf",
@@ -7999,9 +8001,43 @@
      }
     },
     "pages": {
-     "pre": 1,
-     "post": 1,
-     "postb": 1
+     "pre": 2,
+     "post": 3,
+     "postb": 2
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
+    "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
+    "grade": "G1",
+    "items": "rung-multiplication-division-operations-g1/items.json",
+    "key_skills": [
+     "k-make-doubles",
+     "pk-play-with-and-build-doubles",
+     "g1-doubling-and-halving"
+    ],
+    "questions": 6,
+    "files": {
+     "pre": {
+      "paper": "rung-multiplication-division-operations-g1/rung-pre.pdf",
+      "key": "rung-multiplication-division-operations-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-g1/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-g1/rung-postb-key.pdf"
+     },
+     "post": {
+      "paper": "rung-multiplication-division-operations-g1/rung-post.pdf",
+      "key": "rung-multiplication-division-operations-g1/rung-post-key.pdf"
+     }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 2
     }
    },
    {
@@ -8230,10 +8266,11 @@
     "grade": "G2",
     "items": "rung-fractions-decimals-percentages-g2/items.json",
     "key_skills": [
+     "g1-compose-and-recompose-shapes",
      "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
      "g2-understand-the-whole"
     ],
-    "questions": 4,
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-fractions-decimals-percentages-g2/rung-pre.pdf",
@@ -8553,7 +8590,7 @@
      "g2-metres-centimetres-and-millimetres",
      "g2-add-lengths",
      "g2-pounds-and-pence-us-dollars-cents",
-     "g2-convert-pounds-and-pence-us-dollars-cents"
+     "g2-add-money-us-dollars-cents"
     ],
     "questions": 12,
     "files": {
@@ -9083,10 +9120,11 @@
     "grade": "G5",
     "items": "rung-statistics-data-g5/items.json",
     "key_skills": [
+     "g5-dual-bar-charts",
      "g5-the-mean",
      "g5-line-graphs"
     ],
-    "questions": 4,
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-statistics-data-g5/rung-pre.pdf",
@@ -9103,7 +9141,40 @@
     },
     "pages": {
      "pre": 2,
-     "post": 1,
+     "post": 2,
+     "postb": 2
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "operations-algebra",
+    "strand_slug": "operations-algebra",
+    "strand_name": "Operations and Algebra",
+    "part": "Operations and Algebra",
+    "grade": "PK",
+    "items": "rung-operations-algebra-pk/items.json",
+    "key_skills": [
+     "pk-deepen-understanding",
+     "pk-patterns-and-relationships"
+    ],
+    "questions": 4,
+    "files": {
+     "pre": {
+      "paper": "rung-operations-algebra-pk/rung-pre.pdf",
+      "key": "rung-operations-algebra-pk/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-operations-algebra-pk/rung-postb.pdf",
+      "key": "rung-operations-algebra-pk/rung-postb-key.pdf"
+     },
+     "post": {
+      "paper": "rung-operations-algebra-pk/rung-post.pdf",
+      "key": "rung-operations-algebra-pk/rung-post-key.pdf"
+     }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
      "postb": 1
     }
    },
@@ -9116,10 +9187,11 @@
     "grade": "G2",
     "items": "rung-operations-algebra-g2/items.json",
     "key_skills": [
+     "g1-solve-one-step-word-problems-within-20-using-bar-models",
      "g2-solve-one-step-word-problems-using-bar-models",
      "g2-solve-two-step-word-problems-identifying-both-operations"
     ],
-    "questions": 4,
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-operations-algebra-g2/rung-pre.pdf",
@@ -9135,9 +9207,9 @@
      }
     },
     "pages": {
-     "pre": 2,
-     "post": 2,
-     "postb": 2
+     "pre": 3,
+     "post": 3,
+     "postb": 3
     }
    },
    {
@@ -9247,10 +9319,7 @@
     }
    }
   ],
-  "no_test": [
-   "Multiplication and Division G1",
-   "Operations and Algebra PK"
-  ]
+  "no_test": []
  },
  "strand_tests": {
   "layout_by_strand": {
@@ -9270,7 +9339,7 @@
     "warn": 5
    },
    "multiplication-division-operations": {
-    "pages": 7,
+    "pages": 8,
     "fail": [],
     "warn": 11
    },
@@ -9290,9 +9359,9 @@
     "warn": 2
    },
    "operations-algebra": {
-    "pages": 5,
+    "pages": 6,
     "fail": [],
-    "warn": 5
+    "warn": 6
    }
   },
   "about": "Placement checks (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, 3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each strand by grade (units.json), for the unit assessment links on the pathway pages.",
@@ -9573,23 +9642,24 @@
     "slug": "multiplication-division-operations",
     "strand": "Multiplication and Division",
     "files": {
-     "A_pages": 7,
+     "A_pages": 8,
      "A": "strand-multiplication-division-operations/A.pdf",
      "A_key": "strand-multiplication-division-operations/A-key.pdf",
      "A_html": "strand-multiplication-division-operations/A.html",
      "A_key_html": "strand-multiplication-division-operations/A-key.html",
-     "B_pages": 7,
+     "B_pages": 8,
      "B": "strand-multiplication-division-operations/B.pdf",
      "B_key": "strand-multiplication-division-operations/B-key.pdf",
      "B_html": "strand-multiplication-division-operations/B.html",
      "B_key_html": "strand-multiplication-division-operations/B-key.html",
      "images": "strand-multiplication-division-operations/img/",
-     "image_count": 36,
+     "image_count": 42,
      "items": "strand-multiplication-division-operations/items.json"
     },
     "grades": [
      "PK",
      "K",
+     "G1",
      "G2",
      "G3",
      "G4",
@@ -9709,21 +9779,22 @@
     "slug": "operations-algebra",
     "strand": "Operations and Algebra",
     "files": {
-     "A_pages": 5,
+     "A_pages": 6,
      "A": "strand-operations-algebra/A.pdf",
      "A_key": "strand-operations-algebra/A-key.pdf",
      "A_html": "strand-operations-algebra/A.html",
      "A_key_html": "strand-operations-algebra/A-key.html",
-     "B_pages": 5,
+     "B_pages": 6,
      "B": "strand-operations-algebra/B.pdf",
      "B_key": "strand-operations-algebra/B-key.pdf",
      "B_html": "strand-operations-algebra/B.html",
      "B_key_html": "strand-operations-algebra/B-key.html",
      "images": "strand-operations-algebra/img/",
-     "image_count": 22,
+     "image_count": 28,
      "items": "strand-operations-algebra/items.json"
     },
     "grades": [
+     "PK",
      "G2",
      "G3",
      "G4",

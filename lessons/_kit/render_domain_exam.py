@@ -244,10 +244,16 @@ def plan(E, drop=()):
         forms, untested = RU.build_items(E['uid'], TR, by, tw)
     finally:
         RU.choose = orig
+    import render_rung_test as RR   # here, not at the top: render_rung_test imports this module
     for f in forms.values():
         for it in f:
             fix_words(it)
             it['pacings'] = [p for p in 'SPE' if p in info[it['lesson']]]
+            # 13 Dec, known gaps: a one-fraction answer not in simplest form gets its simplest form on the key (as step checks)
+            ka = None if it.get('key_answer') else RR.simplest(it.get('answer_full') or it.get('answer'))
+            if ka and not re.search(r'equivalent|same as|=\s*$', RU.plain(it.get('prompt')), re.I):
+                it['key_answer'] = ka
+                if isinstance(it.get('accept'), list): it['accept'] = it['accept'] + [ka.split(' = ')[-1]]
     return dict(by=by, tw=E['post_week'], twall=tw, lessons=ls, forms=forms, untested=untested, left=left, taught=taught, info=info)
 
 

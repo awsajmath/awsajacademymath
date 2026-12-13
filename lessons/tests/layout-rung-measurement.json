@@ -56,15 +56,9 @@
     "key skill"
    ],
    "items": 12,
-   "warn": 30,
+   "warn": 31,
    "dropped": {},
-   "not_used": [
-    {
-     "step": "g2-find-change-us-dollars-cents",
-     "role": "key skill",
-     "why": "G2_Find_change: no problem makes a parallel item"
-    }
-   ]
+   "not_used": []
   },
   {
    "rung": "RUNG.measurement.G3",
@@ -167,17 +161,17 @@
   "RUNG.measurement.G2 rung-pre": {
    "pages": 4,
    "fail": [],
-   "warn": 5
+   "warn": 3
   },
   "RUNG.measurement.G2 rung-post": {
    "pages": 4,
    "fail": [],
-   "warn": 5
+   "warn": 6
   },
   "RUNG.measurement.G2 rung-postb": {
    "pages": 4,
    "fail": [],
-   "warn": 8
+   "warn": 9
   },
   "RUNG.measurement.G3 rung-pre": {
    "pages": 5,

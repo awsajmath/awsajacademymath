@@ -34,14 +34,15 @@
    "rung": "RUNG.fractions-decimals-percentages.G2",
    "test": true,
    "fail": 0,
-   "skills": 2,
+   "skills": 3,
    "n_crit": 2,
    "n_crit_all": 2,
    "roles": [
+    "earlier step",
     "key skill"
    ],
-   "items": 4,
-   "warn": 12,
+   "items": 6,
+   "warn": 27,
    "dropped": {},
    "not_used": []
   },
@@ -199,17 +200,17 @@
   "RUNG.fractions-decimals-percentages.G2 rung-pre": {
    "pages": 2,
    "fail": [],
-   "warn": 5
+   "warn": 1
   },
   "RUNG.fractions-decimals-percentages.G2 rung-post": {
    "pages": 2,
    "fail": [],
-   "warn": 3
+   "warn": 0
   },
   "RUNG.fractions-decimals-percentages.G2 rung-postb": {
    "pages": 2,
    "fail": [],
-   "warn": 4
+   "warn": 3
   },
   "RUNG.fractions-decimals-percentages.G3 rung-pre": {
    "pages": 2,

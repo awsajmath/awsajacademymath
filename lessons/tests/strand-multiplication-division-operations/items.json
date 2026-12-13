@@ -8,6 +8,7 @@
  "grades": [
   "PK",
   "K",
+  "G1",
   "G2",
   "G3",
   "G4",
@@ -370,12 +371,116 @@
      ]
     },
     {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STRAND_multiplication-division-operations_G1-rung-A-1",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find double 7.",
+       "form_prompt": "Find double 7. 7 + 7 = (a) ___ Double 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find double 7.\" Point to the picture. Read the answer line: \"7 + 7 = blank Double 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 14",
+       "accept": [
+        "14; 14",
+        "14, 14"
+       ],
+       "paper_answer": "7 + 7 = 14, double 7 = 14",
+       "read_aloud": "Say: \"Find double 7.\" Point to the picture. Read the answer line: \"7 + 7 = blank Double 7 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-A-1.png",
+       "step": "g1-doubling-and-halving",
+       "step_title": "Doubling and halving",
+       "role": "core step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G1-rung-A-2",
+       "n": 8,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Draw the double. Complete.",
+       "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "Draw 2 more cubes",
+       "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-A-2.png",
+       "step": "g1-doubling-and-halving",
+       "step_title": "Doubling and halving",
+       "role": "another problem",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G1-rung-A-3",
+       "n": 9,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find double 7.",
+       "form_prompt": "Find double 7. 7 + 7 = (a) ___ Double 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find double 7.\" Point to the picture. Read the answer line: \"7 + 7 = blank Double 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 14",
+       "accept": [
+        "14; 14",
+        "14, 14"
+       ],
+       "paper_answer": "7 + 7 = 14, double 7 = 14",
+       "read_aloud": "Say: \"Find double 7.\" Point to the picture. Read the answer line: \"7 + 7 = blank Double 7 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-A-3.png",
+       "step": "g1-doubling-and-halving",
+       "step_title": "Doubling and halving",
+       "role": "another problem",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "problem": "Exit ticket 1"
+       }
+      }
+     ]
+    },
+    {
      "grade": "G2",
      "title": "Grade 2",
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G2-rung-A-1",
-       "n": 7,
+       "n": 10,
        "ccss": [
         "2.OA.C.4"
        ],
@@ -407,7 +512,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G2-rung-A-2",
-       "n": 8,
+       "n": 11,
        "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
@@ -440,7 +545,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G2-rung-A-3",
-       "n": 9,
+       "n": 12,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -479,7 +584,7 @@
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G3-rung-A-1",
-       "n": 10,
+       "n": 13,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -512,7 +617,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G3-rung-A-2",
-       "n": 11,
+       "n": 14,
        "ccss": [
         "3.OA.C.7",
         "3.OA.D.9"
@@ -545,7 +650,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G3-rung-A-3",
-       "n": 12,
+       "n": 15,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -583,7 +688,7 @@
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G4-rung-A-1",
-       "n": 13,
+       "n": 16,
        "ccss": [
         "4.NBT.A.1"
        ],
@@ -615,7 +720,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G4-rung-A-2",
-       "n": 14,
+       "n": 17,
        "ccss": [
         "4.NBT.B.5"
        ],
@@ -647,7 +752,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G4-rung-A-3",
-       "n": 15,
+       "n": 18,
        "ccss": [
         "4.OA.A.3"
        ],
@@ -687,7 +792,7 @@
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G5-rung-A-1",
-       "n": 16,
+       "n": 19,
        "ccss": [
         "5.NBT.B.5"
        ],
@@ -720,7 +825,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G5-rung-A-2",
-       "n": 17,
+       "n": 20,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -752,7 +857,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G5-rung-A-3",
-       "n": 18,
+       "n": 21,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -997,12 +1102,115 @@
      ]
     },
     {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STRAND_multiplication-division-operations_G1-rung-B-1",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find double 8.",
+       "form_prompt": "Find double 8. 8 + 8 = (a) ___ Double 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find double 8.\" Point to the picture. Read the answer line: \"8 + 8 = blank Double 8 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "16; 16",
+       "accept": [
+        "16; 16",
+        "16, 16"
+       ],
+       "paper_answer": "8 + 8 = 16, double 8 = 16",
+       "read_aloud": "Say: \"Find double 8.\" Point to the picture. Read the answer line: \"8 + 8 = blank Double 8 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-B-1.png",
+       "step": "g1-doubling-and-halving",
+       "step_title": "Doubling and halving",
+       "role": "core step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G1-rung-B-2",
+       "n": 8,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Draw the double. Complete.",
+       "form_prompt": "Draw the double. Complete. 3 + 3 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"3 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "Draw 3 more cubes",
+       "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"3 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-B-2.png",
+       "step": "g1-doubling-and-halving",
+       "step_title": "Doubling and halving",
+       "role": "another problem",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G1-rung-B-3",
+       "n": 9,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Draw the double. Complete.",
+       "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "Draw 2 more cubes",
+       "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G1-rung-B-3.png",
+       "step": "g1-doubling-and-halving",
+       "step_title": "Doubling and halving",
+       "role": "another problem",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "problem": "You Do 1"
+       }
+      }
+     ]
+    },
+    {
      "grade": "G2",
      "title": "Grade 2",
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G2-rung-B-1",
-       "n": 7,
+       "n": 10,
        "ccss": [
         "2.OA.C.4"
        ],
@@ -1034,7 +1242,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G2-rung-B-2",
-       "n": 8,
+       "n": 11,
        "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
@@ -1067,7 +1275,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G2-rung-B-3",
-       "n": 9,
+       "n": 12,
        "ccss": [
         "2.OA.C.3"
        ],
@@ -1106,7 +1314,7 @@
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G3-rung-B-1",
-       "n": 10,
+       "n": 13,
        "ccss": [
         "3.OA.B.5",
         "3.OA.C.7"
@@ -1139,7 +1347,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G3-rung-B-2",
-       "n": 11,
+       "n": 14,
        "ccss": [
         "3.OA.C.7",
         "3.OA.D.9"
@@ -1173,7 +1381,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G3-rung-B-3",
-       "n": 12,
+       "n": 15,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1211,7 +1419,7 @@
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G4-rung-B-1",
-       "n": 13,
+       "n": 16,
        "ccss": [
         "4.NBT.A.1"
        ],
@@ -1243,7 +1451,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G4-rung-B-2",
-       "n": 14,
+       "n": 17,
        "ccss": [
         "4.NBT.B.5"
        ],
@@ -1275,7 +1483,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G4-rung-B-3",
-       "n": 15,
+       "n": 18,
        "ccss": [
         "4.OA.A.3"
        ],
@@ -1315,7 +1523,7 @@
      "items": [
       {
        "id": "STRAND_multiplication-division-operations_G5-rung-B-1",
-       "n": 16,
+       "n": 19,
        "ccss": [
         "5.NBT.B.5"
        ],
@@ -1348,7 +1556,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G5-rung-B-2",
-       "n": 17,
+       "n": 20,
        "ccss": [
         "5.NBT.B.6"
        ],
@@ -1380,7 +1588,7 @@
       },
       {
        "id": "STRAND_multiplication-division-operations_G5-rung-B-3",
-       "n": 18,
+       "n": 21,
        "ccss": [
         "5.NBT.A.2"
        ],

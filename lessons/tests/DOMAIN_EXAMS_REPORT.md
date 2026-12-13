@@ -2,7 +2,7 @@
 
 Built by `lessons/_kit/render_domain_exam.py` from `lessons/_kit/assess/sequence.json`. For each exam: the on-grade standards its block lessons teach, those with no question, and why. Lessons left out of an exam are listed too (off-grade, unpublished, no code).
 
-Totals: 28 exams, 316 questions per form, 167 of 169 taught standards tested.
+Totals: 28 exams, 316 questions per form, 169 of 169 taught standards tested.
 
 ## K CC (Counting and Cardinality): 10 questions, 7 of 7 standards
 
@@ -105,12 +105,11 @@ Pre W10, post W18; blocks W10-W18.
 
 - Every standard taught in the block has a question.
 
-## G3 MD (Measurement and Data): 16 questions, 8 of 10 standards
+## G3 MD (Measurement and Data): 16 questions, 10 of 10 standards
 
 Pre W18, post W27; blocks W18-W27.
 
-- **3.NBT.A.1** not tested: g3-estimate-with-money-us-dollars-cents: the item builder reads no You Do or exit ticket problem from its def file
-- **3.OA.D.8** not tested: g3-calculate-with-money-us-dollars-cents: the item builder reads no You Do or exit ticket problem from its def file
+- Every standard taught in the block has a question.
 
 ## G3 G (Geometry): 8 questions, 2 of 2 standards
 

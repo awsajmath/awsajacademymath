@@ -300,7 +300,7 @@
      "codes": [
       "3.MD.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P"
@@ -314,7 +314,7 @@
       "3.NBT.A.1",
       "4.MD.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S"
      ]
@@ -327,7 +327,7 @@
       "3.OA.D.8",
       "4.MD.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -383,7 +383,7 @@
      "codes": [
       "3.MD.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -513,7 +513,7 @@
      "codes": [
       "3.MD.B.3"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -541,7 +541,7 @@
      "codes": [
       "3.MD.B.4"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -591,33 +591,21 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 10",
-      "rule": "alignment",
-      "msg": "G1_Four_operations_with_volume_and_capacity is a G1 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 14",
+      "where": "DOMAIN.G3.MD Domain pre 11",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Estimate_with_money as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 16",
+      "where": "DOMAIN.G3.MD Domain pre 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Calculate_with_money as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain",
-      "rule": "coverage",
-      "msg": "3.NBT.A.1: its lessons have no problem that makes an assessment item (not tested)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain",
-      "rule": "coverage",
-      "msg": "3.OA.D.8: its lessons have no problem that makes an assessment item (not tested)"
+      "where": "DOMAIN.G3.MD Domain pre 13",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Calculate_with_money as the lesson has it"
      },
      {
       "level": "WARN",
@@ -657,21 +645,21 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 10",
-      "rule": "alignment",
-      "msg": "G1_Four_operations_with_volume_and_capacity is a G1 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+      "where": "DOMAIN.G3.MD Domain post 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Estimate_with_money as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 14",
+      "where": "DOMAIN.G3.MD Domain post 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Calculate_with_money as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 16",
+      "where": "DOMAIN.G3.MD Domain post 13",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Calculate_with_money as the lesson has it"
      },
      {
       "level": "WARN",
@@ -743,13 +731,7 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Estimate with money (US: dollars & cents)\" (G3_Estimate_with_money, W22) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain",
-      "rule": "sampled",
-      "msg": "\"Calculate with money (US: dollars & cents)\" (G3_Calculate_with_money, W22) has no problem that makes an assessment item"
+      "msg": "\"Four operations with volume and capacity\" (G1_Four_operations_with_volume_and_capacity, W22) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -768,6 +750,12 @@
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
       "msg": "\"Tell the time to the minute\" (G2_Tell_the_time_to_the_minute, W23) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert between analogue and digital times\" (G3_Convert_between_analogue_and_digital_times, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -810,6 +798,18 @@
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
       "msg": "\"Interpret pictograms\" (G2_Interpret_pictograms, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Comparison, sum and difference\" (G3_Comparison_sum_and_difference, W26) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W27) has no item: the exam samples the lessons"
      }
     ]
    },
@@ -1291,48 +1291,48 @@
        "id": "DOMAIN_G3_MD-domain-pre-10",
        "n": 10,
        "ccss": [
-        "3.MD.A.2"
+        "3.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.2",
-       "prompt": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
-       "form_prompt": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round 346 dh to the nearest 10 dirhams.",
+       "form_prompt": "Round 346 dh to the nearest 10 dirhams. about ___ dh",
        "form": "as on paper",
-       "kind": "measure",
+       "kind": "number",
        "choices": [],
-       "answer": "97 mL",
+       "answer": "350",
        "accept": [
-        "97 mL",
-        "97"
+        "350"
        ],
-       "paper_answer": "97 mL",
-       "answer_full": "97 mL",
+       "paper_answer": "350 dh",
+       "answer_full": "350 dh",
        "points": 1,
-       "help": "Say: \"A jug has 75 mL. Ali adds 22 mL. Add in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A jug has 75 mL. Ali adds 22 mL. Add in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 346 dh to the nearest 10 dirhams.\" Point to the picture. Read the answer line: \"about blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 346 dh to the nearest 10 dirhams.\" Point to the picture. Read the answer line: \"about blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "about ___ dh",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-10.png",
        "source_lesson": {
-        "id": "G1_Four_operations_with_volume_and_capacity",
-        "title": "Four operations with volume and capacity",
-        "url": "/lessons/g1-four-operations-with-volume-and-capacity/",
+        "id": "G3_Estimate_with_money",
+        "title": "Estimate with money (US: dollars & cents)",
+        "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
         "week": "W22",
-        "problem": "You Do 4",
-        "helper": "col_sum",
-        "slug": "g1-four-operations-with-volume-and-capacity"
+        "problem": "You Do 3",
+        "helper": "rline",
+        "slug": "g3-estimate-with-money-us-dollars-cents"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "32": "22",
-        "45": "75",
-        "77": "97"
+        "146": "346",
+        "0.6": "0.5",
+        "140": "340",
+        "150": "350",
+        "145": "345"
        },
        "pacings": [
-        "S",
-        "P"
+        "S"
        ],
        "blocks": [
         {
@@ -1345,43 +1345,89 @@
        "id": "DOMAIN_G3_MD-domain-pre-11",
        "n": 11,
        "ccss": [
-        "3.MD.A.1"
+        "3.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write the digital time.",
-       "form_prompt": "Write the digital time.",
-       "form": "as on paper",
-       "kind": "time",
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round QR 5 and 20 dh to the nearest riyal.",
+       "form_prompt": "Round QR 5 and 20 dh to the nearest riyal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2:40",
+       "answer": "1",
        "accept": [
-        "2:40"
+        "1"
        ],
-       "paper_answer": "2:40",
-       "answer_full": "2:40",
+       "paper_answer": "QR 5",
+       "answer_full": "QR 5",
        "points": 1,
-       "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round QR 5 and 20 dh to the nearest riyal.\" Point to the picture. Read the answer line: \"about QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round QR 5 and 20 dh to the nearest riyal.\" Point to the picture. Read the answer line: \"about QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "about QR ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-11.png",
        "source_lesson": {
-        "id": "G3_Convert_between_analogue_and_digital_times",
-        "title": "Convert between analogue and digital times",
-        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W23",
+        "id": "G3_Estimate_with_money",
+        "title": "Estimate with money (US: dollars & cents)",
+        "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
+        "week": "W22",
         "problem": "You Do 1",
-        "helper": "clock",
-        "slug": "g3-convert-between-analogue-and-digital-times"
+        "helper": "rline",
+        "slug": "g3-estimate-with-money-us-dollars-cents"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "20": "40"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W27"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
+       "prompt": "Add. QR 2 and 36 dh + QR 1 and 42 dh",
+       "form_prompt": "Add. QR 2 and 36 dh + QR 1 and 42 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 78",
+       "accept": [
+        "3; 78",
+        "3, 78"
+       ],
+       "paper_answer": "QR 3 and 78 dh",
+       "answer_full": "QR 3 and 78 dh",
+       "points": 1,
+       "help": "Say: \"Add. QR 2 and 36 dh + QR 1 and 42 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. QR 2 and 36 dh + QR 1 and 42 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G3_Calculate_with_money",
+        "title": "Calculate with money (US: dollars & cents)",
+        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g3-calculate-with-money-us-dollars-cents"
        },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1395,8 +1441,59 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G3_MD-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
+       "prompt": "Subtract. QR 6 − QR 3 and 45 dh",
+       "form_prompt": "Subtract. QR 6 − QR 3 and 45 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 55",
+       "accept": [
+        "2; 55",
+        "2, 55"
+       ],
+       "paper_answer": "QR 2 and 55 dh",
+       "answer_full": "QR 2 and 55 dh",
+       "points": 1,
+       "help": "Say: \"Subtract. QR 6 − QR 3 and 45 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. QR 6 − QR 3 and 45 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G3_Calculate_with_money",
+        "title": "Calculate with money (US: dollars & cents)",
+        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g3-calculate-with-money-us-dollars-cents"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W27"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-14",
+       "n": 14,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1447,8 +1544,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-13",
-       "n": 13,
+       "id": "DOMAIN_G3_MD-domain-pre-15",
+       "n": 15,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1472,7 +1569,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-13.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-15.png",
        "source_lesson": {
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
@@ -1501,58 +1598,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-14",
-       "n": 14,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.3",
-       "prompt": "How many more hours of sun on Wednesday than on Friday?",
-       "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ more hours",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-14.png",
-       "source_lesson": {
-        "id": "G3_Comparison_sum_and_difference",
-        "title": "Comparison, sum and difference",
-        "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
-        "helper": "SUN",
-        "slug": "g3-comparison-sum-and-difference"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W18-W27"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_MD-domain-pre-15",
-       "n": 15,
+       "id": "DOMAIN_G3_MD-domain-pre-16",
+       "n": 16,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -1576,7 +1623,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-15.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-16.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1591,56 +1638,6 @@
         "5.5": "7.5",
         "5": "7"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W18-W27"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_MD-domain-pre-16",
-       "n": 16,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Find how many sticks are 1 3/4 inches long.",
-       "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2 sticks",
-       "answer_full": "2 sticks",
-       "points": 1,
-       "help": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many sticks are 1 3/4 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ sticks",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-16.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "lplot",
-        "slug": "g3-build-a-line-plot-from-inch-measurements"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -2133,48 +2130,48 @@
        "id": "DOMAIN_G3_MD-domain-post-10",
        "n": 10,
        "ccss": [
-        "3.MD.A.2"
+        "3.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.2",
-       "prompt": "A jug has 65 mL. Ali adds 22 mL. Add in columns.",
-       "form_prompt": "A jug has 65 mL. Ali adds 22 mL. Add in columns.",
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round 136 dh to the nearest 10 dirhams.",
+       "form_prompt": "Round 136 dh to the nearest 10 dirhams. about ___ dh",
        "form": "as on paper",
-       "kind": "measure",
+       "kind": "number",
        "choices": [],
-       "answer": "87 mL",
+       "answer": "140",
        "accept": [
-        "87 mL",
-        "87"
+        "140"
        ],
-       "paper_answer": "87 mL",
-       "answer_full": "87 mL",
+       "paper_answer": "140 dh",
+       "answer_full": "140 dh",
        "points": 1,
-       "help": "Say: \"A jug has 65 mL. Ali adds 22 mL. Add in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A jug has 65 mL. Ali adds 22 mL. Add in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 136 dh to the nearest 10 dirhams.\" Point to the picture. Read the answer line: \"about blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 136 dh to the nearest 10 dirhams.\" Point to the picture. Read the answer line: \"about blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "about ___ dh",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-10.png",
        "source_lesson": {
-        "id": "G1_Four_operations_with_volume_and_capacity",
-        "title": "Four operations with volume and capacity",
-        "url": "/lessons/g1-four-operations-with-volume-and-capacity/",
+        "id": "G3_Estimate_with_money",
+        "title": "Estimate with money (US: dollars & cents)",
+        "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
         "week": "W22",
-        "problem": "You Do 4",
-        "helper": "col_sum",
-        "slug": "g1-four-operations-with-volume-and-capacity"
+        "problem": "You Do 3",
+        "helper": "rline",
+        "slug": "g3-estimate-with-money-us-dollars-cents"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "32": "22",
-        "45": "65",
-        "77": "87"
+        "146": "136",
+        "0.6": "0.5",
+        "140": "130",
+        "150": "140",
+        "145": "135"
        },
        "pacings": [
-        "S",
-        "P"
+        "S"
        ],
        "blocks": [
         {
@@ -2187,43 +2184,89 @@
        "id": "DOMAIN_G3_MD-domain-post-11",
        "n": 11,
        "ccss": [
-        "3.MD.A.1"
+        "3.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "3.MD.A.1",
-       "prompt": "Write the digital time.",
-       "form_prompt": "Write the digital time.",
+       "ccss_label": "3.NBT.A.1",
+       "prompt": "Round QR 7 and 80 dh to the nearest riyal.",
+       "form_prompt": "Round QR 7 and 80 dh to the nearest riyal. about QR ___",
        "form": "as on paper",
-       "kind": "time",
+       "kind": "number",
        "choices": [],
-       "answer": "2:50",
+       "answer": "8",
        "accept": [
-        "2:50"
+        "8"
        ],
-       "paper_answer": "2:50",
-       "answer_full": "2:50",
+       "paper_answer": "QR 8",
+       "answer_full": "QR 8",
        "points": 1,
-       "help": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the digital time.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round QR 7 and 80 dh to the nearest riyal.\" Point to the picture. Read the answer line: \"about QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round QR 7 and 80 dh to the nearest riyal.\" Point to the picture. Read the answer line: \"about QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "about QR ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-11.png",
        "source_lesson": {
-        "id": "G3_Convert_between_analogue_and_digital_times",
-        "title": "Convert between analogue and digital times",
-        "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W23",
+        "id": "G3_Estimate_with_money",
+        "title": "Estimate with money (US: dollars & cents)",
+        "url": "/lessons/g3-estimate-with-money-us-dollars-cents/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "rline",
+        "slug": "g3-estimate-with-money-us-dollars-cents"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W27"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
+       "prompt": "Add. QR 2 and 30 dh + QR 4 and 50 dh",
+       "form_prompt": "Add. QR 2 and 30 dh + QR 4 and 50 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 80",
+       "accept": [
+        "6; 80",
+        "6, 80"
+       ],
+       "paper_answer": "QR 6 and 80 dh",
+       "answer_full": "QR 6 and 80 dh",
+       "points": 1,
+       "help": "Say: \"Add. QR 2 and 30 dh + QR 4 and 50 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. QR 2 and 30 dh + QR 4 and 50 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-12.png",
+       "source_lesson": {
+        "id": "G3_Calculate_with_money",
+        "title": "Calculate with money (US: dollars & cents)",
+        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "week": "W22",
         "problem": "You Do 1",
-        "helper": "clock",
-        "slug": "g3-convert-between-analogue-and-digital-times"
+        "helper": "",
+        "slug": "g3-calculate-with-money-us-dollars-cents"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "20": "50"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -2237,8 +2280,59 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G3_MD-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.D.8",
+       "prompt": "Subtract. QR 7 and 60 dh − QR 3 and 20 dh",
+       "form_prompt": "Subtract. QR 7 and 60 dh − QR 3 and 20 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 40",
+       "accept": [
+        "4; 40",
+        "4, 40"
+       ],
+       "paper_answer": "QR 4 and 40 dh",
+       "answer_full": "QR 4 and 40 dh",
+       "points": 1,
+       "help": "Say: \"Subtract. QR 7 and 60 dh − QR 3 and 20 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. QR 7 and 60 dh − QR 3 and 20 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-13.png",
+       "source_lesson": {
+        "id": "G3_Calculate_with_money",
+        "title": "Calculate with money (US: dollars & cents)",
+        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "",
+        "slug": "g3-calculate-with-money-us-dollars-cents"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W18-W27"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-14",
+       "n": 14,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -2289,8 +2383,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-13",
-       "n": 13,
+       "id": "DOMAIN_G3_MD-domain-post-15",
+       "n": 15,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -2314,7 +2408,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-13.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-15.png",
        "source_lesson": {
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
@@ -2343,58 +2437,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-14",
-       "n": 14,
-       "ccss": [
-        "3.MD.B.3"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.3",
-       "prompt": "How many hours of sun on Monday and Tuesday in all?",
-       "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "11",
-       "accept": [
-        "11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11",
-       "points": 1,
-       "help": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ hours",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-14.png",
-       "source_lesson": {
-        "id": "G3_Comparison_sum_and_difference",
-        "title": "Comparison, sum and difference",
-        "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "SUN",
-        "slug": "g3-comparison-sum-and-difference"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W18-W27"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_MD-domain-post-15",
-       "n": 15,
+       "id": "DOMAIN_G3_MD-domain-post-16",
+       "n": 16,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -2418,7 +2462,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-15.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-16.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -2433,56 +2477,6 @@
         "5.5": "8.5",
         "5": "8"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W18-W27"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_MD-domain-post-16",
-       "n": 16,
-       "ccss": [
-        "3.MD.B.4"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.B.4",
-       "prompt": "Find how many crayons are 3 inches long.",
-       "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 crayons",
-       "answer_full": "4 crayons",
-       "points": 1,
-       "help": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many crayons are 3 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ crayons",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-16.png",
-       "source_lesson": {
-        "id": "G3_Build_a_line_plot_from_inch_measurements",
-        "title": "Build a line plot from inch measurements",
-        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "lplot",
-        "slug": "g3-build-a-line-plot-from-inch-measurements"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -2532,12 +2526,11 @@
   "3.MD.C.5",
   "3.MD.C.6",
   "3.MD.C.7",
-  "3.MD.D.8"
+  "3.MD.D.8",
+  "3.NBT.A.1",
+  "3.OA.D.8"
  ],
- "standards_uncovered": {
-  "3.NBT.A.1": "g3-estimate-with-money-us-dollars-cents: the item builder reads no You Do or exit ticket problem from its def file",
-  "3.OA.D.8": "g3-calculate-with-money-us-dollars-cents: the item builder reads no You Do or exit ticket problem from its def file"
- },
+ "standards_uncovered": {},
  "left_out": {},
  "dropped": {}
 }

@@ -97,7 +97,9 @@ class Prob:
         except Exception:
             return
         pubs = L.get(kind) or []
-        key = lambda d: (re.sub(r'\s+', ' ', str(d.get('prompt', ''))).strip(), str(d.get('a', '')).strip())
+        # &nbsp; (the money amounts of _yb19 are kept on one line in the published lesson) reads as a space
+        nb = lambda t: re.sub(r'\s+', ' ', str(t).replace('&nbsp;', ' ').replace('\u00a0', ' ')).strip()
+        key = lambda d: (nb(d.get('prompt', '')), nb(d.get('a', '')))
         for j, d in enumerate(pubs):                       # the problem as the published lesson has it
             if isinstance(d, dict) and key(d) == key(self.orig): self.pos = j; break
 
@@ -1027,6 +1029,11 @@ KEEP_AS_LESSON = {
     ('G4_Numbers_to_1000000', 'You Do 6'): 'the chart and the key no longer agree (304,521 + 200,000 keyed 204,521)',
     ('G5_Round_decimals', 'You Do 2'): 'the number line ends became 3.6 and 5.7',
     ('G4_Estimate_capacity', 'Exit ticket 1'): "the key's working said 1,400 mL (1 L)",
+    # 13 Dec: rounding riyals and dirhams is not a relation the number changer keeps (QR 5 and 90 dh keyed QR 9)
+    ('G3_Estimate_with_money', 'You Do 1'): 'rounding QR and dh to the nearest riyal: new numbers broke the key',
+    ('G3_Estimate_with_money', 'You Do 2'): 'rounding QR and dh to the nearest riyal: QR 5 and 90 dh keyed QR 9',
+    ('G3_Estimate_with_money', 'You Do 5'): "'QR 4 and 70 dh is halfway' (only 50 dh is halfway)",
+    ('G3_Estimate_with_money', 'Exit ticket 1'): 'rounding QR and dh to the nearest riyal: new numbers broke the key',
 }
 
 

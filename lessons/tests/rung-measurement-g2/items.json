@@ -78,8 +78,8 @@
      "tested": true
     },
     {
-     "id": "G2_Convert_pounds_and_pence",
-     "title": "Convert riyals and dirhams",
+     "id": "G2_Add_money",
+     "title": "Add money (riyals and dirhams)",
      "week": "W00",
      "codes": [
       "2.MD.C.8"
@@ -89,7 +89,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 30,
+    "warn": 31,
     "findings": [
      {
       "level": "WARN",
@@ -143,13 +143,13 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step pre 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Convert_pounds_and_pence as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Add_money as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step pre 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Convert_pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Add_money as the lesson has it"
      },
      {
       "level": "WARN",
@@ -179,13 +179,19 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Add_lengths as the lesson has it"
+      "msg": "no number to change: You Do 6 of G2_Add_lengths as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.measurement.G2 Step post 8",
+      "rule": "language",
+      "msg": "prompt has 20 words (the lesson's own wording)"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Add_lengths as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Add_lengths as the lesson has it"
      },
      {
       "level": "WARN",
@@ -203,13 +209,13 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step post 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Convert_pounds_and_pence as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Add_money as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step post 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G2_Convert_pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Add_money as the lesson has it"
      },
      {
       "level": "WARN",
@@ -263,13 +269,13 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step postb 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G2_Convert_pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Add_money as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.G2 Step postb 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G2_Convert_pounds_and_pence as the lesson has it"
+      "msg": "no number to change: You Do 5 of G2_Add_money as the lesson has it"
      }
     ]
    },
@@ -708,38 +714,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "How much money? Write it 2 ways.",
-       "form_prompt": "How much money? Write it 2 ways. (a) ___ dh QR (b) ___ and (c) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "How much money?",
+       "form_prompt": "How much money? QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "160; 1; 60",
+       "answer": "5; 85",
        "accept": [
-        "160; 1; 60",
-        "160, 1, 60"
+        "5; 85",
+        "5, 85"
        ],
-       "paper_answer": "160 dh = QR 1 and 60 dh",
-       "answer_full": "160 dh = QR 1 and 60 dh",
+       "paper_answer": "QR 5 and 85 dh",
+       "answer_full": "QR 5 and 85 dh",
        "points": 1,
-       "help": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money?\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ dh QR ___ and ___ dh",
+       "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-11.png",
        "source_lesson": {
-        "id": "G2_Convert_pounds_and_pence",
-        "title": "Convert riyals and dirhams",
-        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "C"
+        "problem": "Exit ticket 2",
+        "helper": "M"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 6,
-       "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+       "step": "g2-add-money-us-dollars-cents"
       },
       {
        "id": "RUNG_measurement_G2-rung-pre-12",
@@ -749,37 +755,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Convert to dirhams.",
-       "form_prompt": "Convert to dirhams. QR 3 and 52 dh = ___ dh",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the total cost.",
+       "form_prompt": "Find the total cost. QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "352",
+       "answer": "5; 60",
        "accept": [
-        "352"
+        "5; 60",
+        "5, 60"
        ],
-       "paper_answer": "352 dh",
-       "answer_full": "352 dh",
+       "paper_answer": "QR 5 and 60 dh",
+       "answer_full": "QR 5 and 60 dh",
        "points": 1,
-       "help": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert to dirhams.\" Read the answer line: \"QR 3 and 52 dh = blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total cost.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 3 and 52 dh = ___ dh",
+       "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-pre-12.png",
        "source_lesson": {
-        "id": "G2_Convert_pounds_and_pence",
-        "title": "Convert riyals and dirhams",
-        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "shop"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 6,
-       "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+       "step": "g2-add-money-us-dollars-cents"
       }
      ]
     },
@@ -1049,22 +1056,29 @@
        ],
        "review": false,
        "ccss_label": "2.MD.B.5",
-       "prompt": "Find the total. Convert first.",
-       "form_prompt": "Find the total. Convert first. 50 mm + 8 cm = ___ cm",
+       "prompt": "Find the total of 60 cm and 50 cm. Circle it.",
+       "form_prompt": "Find the total of 60 cm and 50 cm. Circle it.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
+       "kind": "choice",
+       "choices": [
+        "a) 1 m 10 cm",
+        "b) 110 m",
+        "c) 1 m 1 cm",
+        "d) 11 cm"
        ],
-       "paper_answer": "13 cm",
-       "answer_full": "13 cm (50 mm = 5 cm)",
+       "answer": "a) 1 m 10 cm",
+       "accept": [
+        "a) 1 m 10 cm",
+        "a",
+        "1 m 10 cm"
+       ],
+       "paper_answer": "a) 1 m 10 cm",
+       "answer_full": "a) 1 m 10 cm (60 + 50 = 110 cm)",
        "points": 1,
-       "help": "Say: \"Find the total. Convert first.\" Read the answer line: \"50 mm + 8 cm = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total. Convert first.\" Read the answer line: \"50 mm + 8 cm = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 60 cm and 50 cm. Circle it.\" Read the choices: \"a) 1 m 10 cm\", \"b) 110 m\", \"c) 1 m 1 cm\", \"d) 11 cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 60 cm and 50 cm. Circle it.\" Read the choices: \"a) 1 m 10 cm\", \"b) 110 m\", \"c) 1 m 1 cm\", \"d) 11 cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "50 mm + 8 cm = ___ cm",
+       "answer_line": "a) 1 m 10 cm b) 110 m c) 1 m 1 cm d) 11 cm",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-7.png",
@@ -1073,7 +1087,7 @@
         "title": "Add lengths",
         "url": "/lessons/g2-add-lengths/",
         "week": "W00",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1089,23 +1103,22 @@
        ],
        "review": false,
        "ccss_label": "2.MD.B.5",
-       "prompt": "Find the total. Convert first.",
-       "form_prompt": "Find the total. Convert first. 40 mm = (a) ___ cm 40 mm + 5 cm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
+       "form_prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = (a) ___ cm (b) ___ cm = (c) ___ m and (d) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "126 cm = 1 m and 26 cm",
        "accept": [
-        "4; 9",
-        "4, 9"
+        "126 cm = 1 m and 26 cm"
        ],
-       "paper_answer": "9 cm",
-       "answer_full": "4 cm. 9 cm.",
+       "paper_answer": "126 cm = 1 m and 26 cm",
+       "answer_full": "126 cm = 1 m and 26 cm",
        "points": 1,
-       "help": "Say: \"Find the total. Convert first.\" Read the answer line: \"40 mm = blank cm 40 mm + 5 cm = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total. Convert first.\" Read the answer line: \"40 mm = blank cm 40 mm + 5 cm = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.\" Read the answer line: \"54 cm + 72 cm = blank cm blank cm = blank m and blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.\" Read the answer line: \"54 cm + 72 cm = blank cm blank cm = blank m and blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "40 mm = ___ cm 40 mm + 5 cm = ___ cm",
+       "answer_line": "54 cm + 72 cm = ___ cm ___ cm = ___ m and ___ cm",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-8.png",
@@ -1114,7 +1127,7 @@
         "title": "Add lengths",
         "url": "/lessons/g2-add-lengths/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1214,38 +1227,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Convert to riyals and dirhams.",
-       "form_prompt": "Convert to riyals and dirhams. 718 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Add the money.",
+       "form_prompt": "Add the money. QR 4 and 25 dh + QR 2 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 18",
+       "answer": "6; 55",
        "accept": [
-        "7; 18",
-        "7, 18"
+        "6; 55",
+        "6, 55"
        ],
-       "paper_answer": "QR 7 and 18 dh",
-       "answer_full": "QR 7 and 18 dh",
+       "paper_answer": "QR 6 and 55 dh",
+       "answer_full": "QR 6 and 55 dh",
        "points": 1,
-       "help": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"718 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add the money.\" Read the answer line: \"QR 4 and 25 dh + QR 2 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the money.\" Read the answer line: \"QR 4 and 25 dh + QR 2 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "718 dh = QR ___ and ___ dh",
+       "answer_line": "QR 4 and 25 dh + QR 2 and 30 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-11.png",
        "source_lesson": {
-        "id": "G2_Convert_pounds_and_pence",
-        "title": "Convert riyals and dirhams",
-        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 6,
-       "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+       "step": "g2-add-money-us-dollars-cents"
       },
       {
        "id": "RUNG_measurement_G2-rung-post-12",
@@ -1255,38 +1268,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "How much money? Write it 2 ways.",
-       "form_prompt": "How much money? Write it 2 ways. QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR (a) ___ and (b) ___ dh That is (c) ___ dh. Type the answers in order, with a ; between them.",
+       "prompt": "How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh",
+       "form_prompt": "How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 86; 686",
+       "answer": "2; 66",
        "accept": [
-        "6; 86; 686",
-        "6, 86, 686"
+        "2; 66",
+        "2, 66"
        ],
-       "paper_answer": "QR 6 and 86 dh = 686 dh",
-       "answer_full": "QR 6 and 86 dh = 686 dh",
+       "paper_answer": "QR 2 and 66 dh",
+       "answer_full": "QR 2 and 66 dh",
        "points": 1,
-       "help": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How much money? Write it 2 ways.\" Read the answer line: \"QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR blank and blank dh That is blank dh.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How much money? QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh, 1 dh\" Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 5, QR 1, 50 dh, 25 dh, 10 dh, 1 dh QR ___ and ___ dh That is ___ dh.",
+       "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-post-12.png",
        "source_lesson": {
-        "id": "G2_Convert_pounds_and_pence",
-        "title": "Convert riyals and dirhams",
-        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 6,
-       "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+       "step": "g2-add-money-us-dollars-cents"
       }
      ]
     },
@@ -1715,38 +1728,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Convert to riyals and dirhams.",
-       "form_prompt": "Convert to riyals and dirhams. 409 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Add the money.",
+       "form_prompt": "Add the money. QR 5 and 10 dh + QR 3 and 45 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "8; 55",
        "accept": [
-        "4; 9",
-        "4, 9"
+        "8; 55",
+        "8, 55"
        ],
-       "paper_answer": "QR 4 and 9 dh",
-       "answer_full": "QR 4 and 9 dh",
+       "paper_answer": "QR 8 and 55 dh",
+       "answer_full": "QR 8 and 55 dh",
        "points": 1,
-       "help": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"409 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert to riyals and dirhams.\" Read the answer line: \"409 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add the money.\" Read the answer line: \"QR 5 and 10 dh + QR 3 and 45 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the money.\" Read the answer line: \"QR 5 and 10 dh + QR 3 and 45 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "409 dh = QR ___ and ___ dh",
+       "answer_line": "QR 5 and 10 dh + QR 3 and 45 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-11.png",
        "source_lesson": {
-        "id": "G2_Convert_pounds_and_pence",
-        "title": "Convert riyals and dirhams",
-        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 6,
-       "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+       "step": "g2-add-money-us-dollars-cents"
       },
       {
        "id": "RUNG_measurement_G2-rung-postb-12",
@@ -1756,38 +1769,42 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "How much money? Write it 2 ways.",
-       "form_prompt": "How much money? Write it 2 ways. (a) ___ dh QR (b) ___ and (c) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "160; 1; 60",
-       "accept": [
-        "160; 1; 60",
-        "160, 1, 60"
+       "prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form_prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "QR 3",
+        "QR 2 and 50 dh",
+        "QR 2"
        ],
-       "paper_answer": "160 dh = QR 1 and 60 dh",
-       "answer_full": "160 dh = QR 1 and 60 dh",
+       "answer": "QR 3",
+       "accept": [
+        "QR 3",
+        "qr 3"
+       ],
+       "paper_answer": "QR 3",
+       "answer_full": "QR 3",
        "points": 1,
-       "help": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How much money? Write it 2 ways.\" Point to the picture. Read the answer line: \"blank dh QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.\" Read the choices: \"QR 3\", \"QR 2 and 50 dh\", \"QR 2\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.\" Read the choices: \"QR 3\", \"QR 2 and 50 dh\", \"QR 2\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ dh QR ___ and ___ dh",
+       "answer_line": "QR 3 QR 2 and 50 dh QR 2",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/img/RUNG_measurement_G2-rung-postb-12.png",
        "source_lesson": {
-        "id": "G2_Convert_pounds_and_pence",
-        "title": "Convert riyals and dirhams",
-        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "C"
+        "problem": "You Do 5",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "skill": 6,
-       "step": "g2-convert-pounds-and-pence-us-dollars-cents"
+       "step": "g2-add-money-us-dollars-cents"
       }
      ]
     }
@@ -1855,21 +1872,15 @@
   },
   {
    "skill": 6,
-   "step": "g2-convert-pounds-and-pence-us-dollars-cents",
-   "title": "Convert riyals and dirhams",
+   "step": "g2-add-money-us-dollars-cents",
+   "title": "Add money (riyals and dirhams)",
    "ccss": "2.MD.C.8",
    "role": "key skill",
    "lessons": [
-    "G2_Convert_pounds_and_pence"
+    "G2_Add_money"
    ]
   }
  ],
- "not_used": [
-  {
-   "step": "g2-find-change-us-dollars-cents",
-   "role": "key skill",
-   "why": "G2_Find_change: no problem makes a parallel item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

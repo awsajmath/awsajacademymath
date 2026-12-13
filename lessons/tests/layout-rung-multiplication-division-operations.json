@@ -20,27 +20,32 @@
    "rung": "RUNG.multiplication-division-operations.K",
    "test": true,
    "fail": 0,
-   "skills": 1,
+   "skills": 3,
    "n_crit": 1,
    "n_crit_all": 1,
    "roles": [
-    "key skill"
+    "earlier step",
+    "key skill",
+    "step on this rung"
    ],
-   "items": 2,
-   "warn": 6,
+   "items": 6,
+   "warn": 24,
    "dropped": {},
    "not_used": []
   },
   {
    "rung": "RUNG.multiplication-division-operations.G1",
-   "test": false,
+   "test": true,
    "fail": 0,
-   "skills": 0,
+   "skills": 3,
    "n_crit": 0,
    "n_crit_all": 0,
-   "roles": [],
-   "items": 0,
-   "warn": 0,
+   "roles": [
+    "earlier step",
+    "step on this rung"
+   ],
+   "items": 6,
+   "warn": 30,
    "dropped": {},
    "not_used": []
   },
@@ -123,19 +128,34 @@
    "warn": 0
   },
   "RUNG.multiplication-division-operations.K rung-pre": {
-   "pages": 1,
-   "fail": [],
-   "warn": 2
-  },
-  "RUNG.multiplication-division-operations.K rung-post": {
-   "pages": 1,
+   "pages": 2,
    "fail": [],
    "warn": 0
   },
+  "RUNG.multiplication-division-operations.K rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
   "RUNG.multiplication-division-operations.K rung-postb": {
-   "pages": 1,
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.multiplication-division-operations.G1 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.multiplication-division-operations.G1 rung-post": {
+   "pages": 2,
    "fail": [],
    "warn": 2
+  },
+  "RUNG.multiplication-division-operations.G1 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
   },
   "RUNG.multiplication-division-operations.G2 rung-pre": {
    "pages": 2,

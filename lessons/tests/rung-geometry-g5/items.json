@@ -1051,12 +1051,6 @@
    ]
   }
  ],
- "not_used": [
-  {
-   "step": "g5-calculate-angles",
-   "role": "core step",
-   "why": "only one problem makes an item"
-  }
- ],
+ "not_used": [],
  "dropped": {}
 }

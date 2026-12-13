@@ -65,13 +65,7 @@
    "items": 12,
    "warn": 18,
    "dropped": {},
-   "not_used": [
-    {
-     "step": "g2-inverse-operations",
-     "role": "key skill",
-     "why": "only one problem makes an item"
-    }
-   ]
+   "not_used": []
   },
   {
    "rung": "RUNG.addition-subtraction.G3",
