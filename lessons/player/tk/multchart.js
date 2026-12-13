@@ -94,6 +94,36 @@
       }
       return out;
     },
+    // Show me (M18, the Part A demo look): a × b, r ÷ b or a × ? = r with the problem's own numbers. Find the column, read
+    // down it (counting in b), stop at the row, and the row and column meet at the answer (blue)
+    demo(ctx, P) {
+      const ex = P && P.ex; if (!ex || !ctx.start) return null;
+      const S0 = JSON.parse(ctx.start), N = S0.N || 12, SP = (k, x) => `<span class="dm-${k}">${x}</span>`, E = TK.EQ, eqOp = '<span class="eq-op">=</span>';
+      let rows, col, kind;
+      if (ex.op === '*' && ex.miss !== 'b' && ex.b != null) { rows = ex.a; col = ex.b; kind = 'x'; }
+      else if (ex.op === '*' && Number.isInteger(ex.r) && ex.a) { col = ex.a; rows = ex.r / ex.a; kind = 'm'; }
+      else if (ex.op === '/' && ex.b && Number.isInteger(ex.a)) { col = ex.b; rows = ex.a / ex.b; kind = 'd'; }
+      else return null;
+      if (![rows, col].every(v => Number.isInteger(v) && v >= 1 && v <= N)) return null;
+      const prod = rows * col, seq = Array.from({ length: rows }, (_, i) => col * (i + 1));
+      const read = rows <= 6 ? seq.join(', ') : `${seq.slice(0, 3).join(', ')} … ${seq[rows - 1]}`;
+      const steps = [{ say: `Find ${SP('y', col)} at the top. That is the ${col} column.`, run: S => { S.hit = null; S.hr = 0; S.hc = col; S.rev.p = false; } }];
+      if (kind === 'x') {
+        steps.push({ say: `Read down the column, ${SP('y', rows)} rows: ${read}.`, run: S => { S.hc = 0; S.hit = [rows, col]; S.rev.p = false; } });
+        steps.push({ say: `Row ${rows} and column ${col} meet at ${SP('a', prod)}.<br>So ${rows} × ${col} = ${SP('a', prod)}.`, run: S => { S.rev.p = true; } });
+        return { eq: done => `${E.g(ex.a)}${E.op('*')}${E.g(ex.b)}${eqOp}${E.a(prod, done)}`, steps };
+      }
+      steps.push({ say: `Read down the column to ${SP('y', prod)}: ${read}.`, run: S => { S.hc = 0; S.hit = [rows, col]; S.rev.p = true; } });
+      steps.push({ say: `${prod} is in row ${SP('a', rows)}: ${rows} × ${col} = ${prod}.<br>So ${kind === 'd' ? `${prod} ÷ ${col} = ${SP('a', rows)}` : `${col} × ${SP('a', rows)} = ${prod}`}.`, run: S => { S.hr = 0; } });
+      const eq = kind === 'd' ? done => `${E.g(ex.a)}${E.op('/')}${E.g(ex.b)}${eqOp}${E.a(rows, done)}` : done => `${E.g(ex.a)}${E.op('*')}${E.a(rows, done)}${eqOp}${E.g(ex.r)}`;
+      return { eq, steps };
+    },
+    // the chart is big enough for the sum's numbers (7 × 11 on a 10 chart: up to 12)
+    fromSum(c, ex) {
+      const big = ex.op === '*' ? Math.max(ex.a || 0, ex.b || 0) : ex.op === '/' ? Math.max(ex.b || 0, (ex.a && ex.b) ? ex.a / ex.b : 0) : 0;
+      if (!Number.isInteger(big) || big <= int(c.upTo, 12) || big > 20) return null;
+      return Object.assign({}, c, { upTo: big <= 12 ? 12 : big });
+    },
     note(ctx) {
       const s = ctx.s, c = curCol(s); if (!c) return s.hr ? `Row ${s.hr}: ${Array.from({ length: Math.min(5, s.N) }, (_, i) => s.hr * (i + 1)).join(', ')} …` : 'Tap a top number to read down its column.';
       const r = s.hit ? s.hit[0] : Math.min(5, s.N), seq = Array.from({ length: r }, (_, i) => c * (i + 1));
