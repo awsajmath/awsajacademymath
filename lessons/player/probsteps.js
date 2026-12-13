@@ -2910,6 +2910,14 @@
   // the steps the lesson guide gives for this problem ("How to do it"); fr: read with its fractions as shown; card: the
   // problem ({el, tpl, ans}), to check they fit it. The reading chosen for a problem (S.reading) is kept, so the shown
   // re-read (fr) gives the same steps.
+  // the problem's Class echo (its ELL access line, lessons/_kit/students_say) for the last step of Steps: the answers are
+  // reached by then, so they show filled in (stems.js reads and draws the script)
+  function stepSay(q) {
+    const SS = window.AwsajStems; if (!SS || !SS.sayOf || !SS.sayHtml) return '';
+    const m = /<h4>ELL access<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec((GP[q] || {}).html || ''); if (!m) return '';
+    const t = document.createElement('textarea'); t.innerHTML = m[1].replace(/<[^>]+>/g, '');
+    const say = SS.sayOf(t.value); return say ? `<span class="ps-sayt">Class echo</span> ${SS.sayHtml(say, true)}` : '';
+  }
   function guideSteps(q, fr, card) {
     const cl = x => fr ? clean(unfrac(x)) : cleanRaw(x);
     const h = (GP[q] || {}).html || '', m = /<h4>How to do it<\/h4>\s*<ol>([\s\S]*?)<\/ol>/.exec(h);
@@ -3868,7 +3876,7 @@
     goal = goal.replace(/\?$/, '').trim(); if (circ && goal) goal += ', then circle it';
     if (goal && !/^(find the answer|work( it)? out|solve( it)?|answer)$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
     box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
-    box.insertAdjacentHTML('beforeend', '<div class="ps-say" hidden></div>');
+    box.insertAdjacentHTML('beforeend', `<div class="ps-say" hidden>${stepSay(st.it.q)}</div>`);
     st.view = 'step'; st.fromAll = false;
     box.querySelector('.ps-allbtn').onclick = () => allSteps();
     box.querySelector('.ps-notes').addEventListener('click', e => { const n = e.target.closest('.ps-note'); if (n && st.view === 'all') { st.view = 'step'; st.fromAll = true; show(st, +n.dataset.step); } });
