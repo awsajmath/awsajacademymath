@@ -244,6 +244,8 @@
         (menu && ok && rowOpen[k] ? `<div class="pm-sub">${body()}</div>` : ''); };
     const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
     let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
+    // the Short lesson (short.js): when it is on, its set comes first (teaching slides, assistant pages, student sheets)
+    const SH = window.AwsajShort; if (SH && SH.on() && SH.printRows) h += SH.printRows();
     h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
     if (ddOpen.stu) {
       h += row('lesson', 'file-text', 'Student sheet', 'Warm-up, lesson and exit ticket', 'Parts',
@@ -274,6 +276,7 @@
   }
   printBox.addEventListener('change', e => {
     /* student pages switches (printSt) */
+    const shc = e.target.closest('input[data-shortk]'); if (shc) { window.AwsajShort.setPrint(shc.dataset.shortk, shc.checked); return renderPrint(); }
     const sc = e.target.closest('input[data-st]'); if (sc) { st[sc.dataset.st] = sc.checked; lsSet('printSt', JSON.stringify(st)); return; }
     /* teacher wording switches */ const tc = e.target.closest('input[data-tw]'); if (tc) { twOpt[tc.dataset.tw] = tc.checked; saveTw(); return; }
     const c = e.target.closest('input[data-k]'); if (!c) return;
@@ -283,6 +286,8 @@
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
     if (b.dataset.x) return closeAll();
+    if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(); }
+    if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
     if (b.dataset.dd) { ddOpen[b.dataset.dd] = !ddOpen[b.dataset.dd]; return renderPrint(); }
     if (b.dataset.ro) { rowOpen[b.dataset.ro] = !rowOpen[b.dataset.ro]; return renderPrint(); }
@@ -893,5 +898,5 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
       return { css: '<style>.xpold .imgpage{width:210mm;height:297mm;break-after:page}.xpold .imgpage img{width:100%;height:100%;object-fit:contain}</style>', html: `<div class="xpold">${imgs.map(src => `<div class="imgpage"><img src="${src}" alt=""></div>`).join('')}</div>` }; }
     return null;
   }
-  Object.assign(window.AwsajNav, { extraPages, extraUrl, toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
+  Object.assign(window.AwsajNav, { loadSheetPages, pdfPages, render: () => { if (printBox.classList.contains('open')) renderPrint(); }, extraPages, extraUrl, toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
 })();

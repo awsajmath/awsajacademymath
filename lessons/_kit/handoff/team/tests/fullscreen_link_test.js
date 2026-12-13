@@ -18,9 +18,9 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
 (async () => {
   const b = await chromium.launch();
   // the home's Today panels are empty on the school weekend (Friday, Saturday) and outside the pacing weeks, so every
-  // context sees a fixed school day (Thursday 10 Dec 2026, 9:00); timers still run
+  // context sees a fixed school day (Tuesday 8 Dec 2026, 9:00); timers still run
   const nc = b.newContext.bind(b);
-  b.newContext = async (...o) => { const c = await nc(...o); await c.clock.setSystemTime(new Date('2026-12-10T09:00:00')); return c; };
+  b.newContext = async (...o) => { const c = await nc(...o); await c.clock.setSystemTime(new Date('2026-12-08T09:00:00')); return c; };
   for (const [lay, bar] of [['aplus', 'simple'], ['classic', 'simple'], ['classic', 'full']]) {
     const tag = `${lay} bar=${bar}`;
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
@@ -225,15 +225,13 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(s3.t === 'tool' && s3.st === 'all' && s3.q === 'ruler', `feedback: the new tab keeps the filters (${JSON.stringify(s3)})`);
     await f3.c.close(); await ctx.close();
   }
-  // a lesson's Group page: Long
+  // a lesson's Group page: retired (Tim, 12 Dec), group.html opens the lesson's Short lesson (index.html#short)
   {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
-    await p.goto(`${B}/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/group.html`); await p.waitForTimeout(500);
-    await p.click('[data-len=long]'); await icon(p, 'group page');
-    const u = await clickLink(p);
-    const f = await fresh(u); await f.n.waitForTimeout(500);
-    ok(await f.n.evaluate(() => document.body.classList.contains('long')), 'group page: the new tab shows Long');
-    await f.c.close(); await ctx.close();
+    await p.goto(`${B}/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/group.html`);
+    await p.waitForFunction(() => /index\.html#short$/.test(location.href) && window.AwsajShort && document.querySelector('#shBox.open'), null, { timeout: 20000 }).catch(() => { });
+    ok(await p.evaluate(() => /index\.html#short$/.test(location.href) && !!document.querySelector('#shBox.open')), 'group page: it opens the lesson with the Short lesson panel open');
+    await ctx.close();
   }
   // a tool page (the Regenerate demo): the type, example, version code and view
   {
