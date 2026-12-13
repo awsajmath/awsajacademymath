@@ -857,6 +857,8 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.AwsajNav.closeAll = closeAll;
   // Resources (M20, Tim 11 Dec): a button next to Print with this lesson's paperclip items (resbtn.js)
   if (!window.AwsajRes) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'resbtn.js'; document.body.appendChild(sc); }
+  // the class Progress store (progress_store.js, Tim 13 Dec): a Taught button beside Resources; it asks once at the last slide
+  if (!(window.AwsajProgress && window.AwsajProgress.real)) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'progress_store.js'; document.body.appendChild(sc); }
   // the Board (M21, Tim 11 Dec): a blank whiteboard on the pen rail (board.js)
   if (!window.AwsajBoard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'board.js'; document.body.appendChild(sc); }
   const outside = e => { if (!tocBox.contains(e.target) && !printBox.contains(e.target) && !e.target.closest('#navbar')) closeAll(); };

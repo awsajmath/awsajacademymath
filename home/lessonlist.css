@@ -313,3 +313,6 @@
 /* the pop-up's own targets: 50 px (45 px at the site's 0.9 zoom) */
 .gl-pop .pwl-x{width:50px;height:50px}
 .gl-pop .as-b{min-height:50px}
+/* a test ticked "given" for the open class (class Progress page store): strand panel + Progress page */
+.gb-as.given{background:#1A1614;color:#FBF7EF}.gb-as.k-post.given::before{display:none}
+.gb-mark[data-give-box]:not(:empty){margin:10px 0 2px}
