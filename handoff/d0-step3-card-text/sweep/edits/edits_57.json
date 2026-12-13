@@ -1,0 +1,2484 @@
+[
+ {
+  "id": 8270,
+  "set": {
+   "concrete": [
+    "Put a counter on 462 on your desk number line, 400 to 500.",
+    "Find halfway: 450. The counter is past 450.",
+    "Slide it to the nearer hundred: 500."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the question inside a step."
+ },
+ {
+  "id": 8272,
+  "set": {
+   "concrete": [
+    "Put down play coins: 50 dh, 25 dh, 25 dh, 10 dh.",
+    "Count on: 50, 75, 100, 110.",
+    "Exchange 100 dh for a QR 1 bill."
+   ],
+   "visual": [
+    "Point to the 4 coins.",
+    "Circle the coins that make 100 dh.",
+    "Write QR 1 and 10 dh."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the 4 coins, so point to them; changed to Circle; bill not note."
+ },
+ {
+  "id": 8276,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 21 with place value counters: 2 tens and 1 one in each row.",
+    "Count the ones: 4.",
+    "Count the tens: 8 tens = 80.",
+    "Add the parts: 4 + 80 = 84."
+   ],
+   "visual": [
+    "Point to the 4 rows of 21 on the chart.",
+    "Point to the red ones counters: 1 × 4 = 4.",
+    "Point to the yellow tens counters: 20 × 4 = 80.",
+    "Add: 4 + 80 = 84."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Slide already shows the counter chart, so point to it."
+ },
+ {
+  "id": 8277,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 32 with place value counters: 3 tens and 2 ones in each row.",
+    "Count the ones: 8.",
+    "Count the tens: 12 tens = 120.",
+    "Add the parts: 8 + 120 = 128."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters."
+ },
+ {
+  "id": 8278,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 24 with place value counters: 2 tens and 4 ones in each row.",
+    "Count the ones: 16.",
+    "Count the tens: 8 tens = 80.",
+    "Add the parts: 16 + 80 = 96."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters."
+ },
+ {
+  "id": 8279,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 32 with place value counters: 3 tens and 2 ones in each row.",
+    "Count the ones: 10.",
+    "Count the tens: 15 tens = 150.",
+    "Add the parts: 10 + 150 = 160."
+   ],
+   "visual": [
+    "Point to the 5 rows of 32 on the chart.",
+    "Point to the red ones counters: 2 × 5 = 10.",
+    "Point to the yellow tens counters: 30 × 5 = 150.",
+    "Add: 10 + 150 = 160."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Slide already shows the counter chart, so point to it."
+ },
+ {
+  "id": 8280,
+  "set": {
+   "concrete": [
+    "Build 6 rows of 28 with place value counters: 2 tens and 8 ones in each row.",
+    "Count the ones: 48.",
+    "Count the tens: 12 tens = 120.",
+    "Add the parts: 48 + 120 = 168."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters."
+ },
+ {
+  "id": 8281,
+  "set": {
+   "concrete": [
+    "Build 8 rows of 42 with place value counters: 4 tens and 2 ones in each row.",
+    "Count the ones: 16.",
+    "Count the tens: 32 tens = 320.",
+    "Add the parts: 16 + 320 = 336."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters."
+ },
+ {
+  "id": 8283,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 23 with place value counters: 2 tens and 3 ones in each row.",
+    "Count the ones: 12.",
+    "Count the tens: 8 tens = 80.",
+    "Add the parts: 12 + 80 = 92."
+   ],
+   "visual": [
+    "Point to the 4 rows of 23 on the chart.",
+    "Point to the red ones counters: 3 × 4 = 12.",
+    "Point to the yellow tens counters: 20 × 4 = 80.",
+    "Add: 12 + 80 = 92."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Slide already shows the counter chart, so point to it."
+ },
+ {
+  "id": 8284,
+  "set": {
+   "concrete": [
+    "Build 6 rows of 38 with place value counters: 3 tens and 8 ones in each row.",
+    "Count the ones: 48.",
+    "Count the tens: 18 tens = 180.",
+    "Add the parts: 48 + 180 = 228."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters."
+ },
+ {
+  "id": 8286,
+  "set": {
+   "concrete": [
+    "Build 6 rows of 34 with place value counters: 3 tens and 4 ones in each row.",
+    "Count the ones: 24.",
+    "Count the tens: 18 tens = 180.",
+    "Add the parts."
+   ],
+   "visual": [
+    "Draw an H T O chart with 6 rows of 34.",
+    "Write the partial products: 4 × 6 = 24 and 30 × 6 = 180.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8287,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 71 with place value counters: 7 tens and 1 one in each row.",
+    "Count the ones: 3.",
+    "Count the tens: 21 tens = 210.",
+    "Add the parts."
+   ],
+   "visual": [
+    "Draw an H T O chart with 3 rows of 71.",
+    "Write the partial products: 1 × 3 = 3 and 70 × 3 = 210.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8288,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 27 with place value counters: 2 tens and 7 ones in each row.",
+    "Count the ones: 21.",
+    "Count the tens: 6 tens = 60.",
+    "Add the parts."
+   ],
+   "visual": [
+    "Draw an H T O chart with 3 rows of 27.",
+    "Write the partial products: 7 × 3 = 21 and 20 × 3 = 60.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8289,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 52 with place value counters: 5 tens and 2 ones in each row.",
+    "Count the ones: 10.",
+    "Count the tens: 25 tens = 250.",
+    "Add the parts."
+   ],
+   "visual": [
+    "Draw an H T O chart with 5 rows of 52.",
+    "Write the partial products: 2 × 5 = 10 and 50 × 5 = 250.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8290,
+  "set": {
+   "concrete": [
+    "Build 9 rows of 45 with place value counters: 4 tens and 5 ones in each row.",
+    "Count the ones: 45.",
+    "Count the tens: 36 tens = 360.",
+    "Add the parts."
+   ],
+   "visual": [
+    "Draw an H T O chart with 9 rows of 45.",
+    "Write the partial products: 5 × 9 = 45 and 40 × 9 = 360.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8291,
+  "set": {
+   "concrete": [
+    "Build 8 rows of 29 with place value counters: 2 tens and 9 ones in each row.",
+    "Count the ones: 72.",
+    "Count the tens: 16 tens = 160.",
+    "Add the parts."
+   ],
+   "visual": [
+    "Draw an H T O chart with 8 rows of 29.",
+    "Write the partial products: 9 × 8 = 72 and 20 × 8 = 160.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8292,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 46 with place value counters: 4 tens and 6 ones in each row.",
+    "Count the ones: 18.",
+    "Count the tens: 12 tens = 120.",
+    "Add the parts. Compare with 128."
+   ],
+   "visual": [
+    "Draw an H T O chart with 3 rows of 46.",
+    "Write the partial products: 6 × 3 = 18 and 40 × 3 = 120.",
+    "Add the parts. Compare with 128."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "Concrete had 5 lines; cut to 4 and named the place value counters. Question slide: the answer is no longer given."
+ },
+ {
+  "id": 8285,
+  "set": {
+   "concrete": [
+    "Make 8 bunches of 17 straws: 1 bundle of 10 and 7 straws in each.",
+    "Count all the straws: 136.",
+    "Give away 2 bundles of 10: 20 straws.",
+    "Count what is left: 116."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Straws now in bundles of 10 so the pieces stay countable; one action per line."
+ },
+ {
+  "id": 8293,
+  "set": {
+   "concrete": [
+    "Make 305 with base 10 blocks: 3 flats and 5 cubes.",
+    "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+    "Take away 1 hundred, 2 tens, 8 ones: 177."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Named the base 10 material."
+ },
+ {
+  "id": 8296,
+  "set": {
+   "visual": [
+    "Draw a rectangle.",
+    "Draw a small square in each corner.",
+    "Count the squares: 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual now draws the rectangle before the corners."
+ },
+ {
+  "id": 8297,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 34 with base 10 rods and cubes.",
+    "Exchange 10 of the 12 ones for 1 ten.",
+    "Exchange 10 tens for 1 hundred.",
+    "Read the total: 102."
+   ],
+   "visual": [
+    "Draw a bar split into 30 and 4.",
+    "Multiply each part by 3: 90 and 12.",
+    "Add: 90 + 12 = 102."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Named the material and made the visual a bar picture."
+ },
+ {
+  "id": 8298,
+  "set": {
+   "visual": [
+    "Draw 7 rows of 6 dots.",
+    "Circle 5 rows: 30.",
+    "Circle the other 2 rows: 12.",
+    "Add: 30 + 12 = 42."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "changed to Circle; one action per line."
+ },
+ {
+  "id": 8300,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 243 with place value counters.",
+    "Exchange 10 of the 12 ones for 1 ten.",
+    "Exchange 10 of the 17 tens for 1 hundred.",
+    "Count: 9 hundreds, 7 tens, 2 ones = 972."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Named the place value counters shown on the slide and removed the question."
+ },
+ {
+  "id": 8301,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 251 with place value counters.",
+    "Count the ones: 3.",
+    "Exchange 10 of the 15 tens for 1 hundred.",
+    "Count: 7 hundreds, 5 tens, 3 ones = 753."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Named the place value counters and removed the question."
+ },
+ {
+  "id": 8302,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 150 with place value counters.",
+    "Exchange 10 of the 15 tens for 1 hundred.",
+    "Count: 4 hundreds and 5 tens = 450."
+   ],
+   "visual": [
+    "Draw a bar split into 100 and 50.",
+    "Multiply each part by 3: 300 and 150.",
+    "Add: 300 + 150 = 450."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Named the material; visual is now a bar picture."
+ },
+ {
+  "id": 8303,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 213 with place value counters.",
+    "Count the ones: 9. No exchange.",
+    "Count the tens: 3.",
+    "Count the hundreds: 6. The total is 639."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "No exchange here, so the exchange question is gone; named the material."
+ },
+ {
+  "id": 8304,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 216 with base 10 flats, rods and cubes.",
+    "Exchange 20 of the 24 ones for 2 tens.",
+    "Count the tens: 4 + 2 = 6.",
+    "Count the hundreds: 8. The total is 864."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Named base 10 blocks and removed the question."
+ },
+ {
+  "id": 8305,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 152 with base 10 flats, rods and cubes.",
+    "Exchange the 10 ones for 1 ten.",
+    "Exchange 20 of the 26 tens for 2 hundreds.",
+    "Count: 7 hundreds, 6 tens = 760."
+   ],
+   "visual": [
+    "Draw a bar split into 100, 50 and 2.",
+    "Multiply each part by 5: 500, 250 and 10.",
+    "Add: 760."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Named the material, one exchange per line, bar picture for the visual."
+ },
+ {
+  "id": 8306,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 250 with place value counters: 1,000.",
+    "Take 3 ones away from each row: 12 in all.",
+    "Count what is left: 988."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete steps are now hands-on actions."
+ },
+ {
+  "id": 8307,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 312 with place value counters.",
+    "Count the ones: 6.",
+    "Count the tens: 3.",
+    "Count the hundreds: 9. The total is 936."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Named the place value counters and removed the question."
+ },
+ {
+  "id": 8308,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 163 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 15 ones for 1 ten.",
+    "Exchange 30 of the 31 tens for 3 hundreds.",
+    "Count: 8 hundreds, 1 ten, 5 ones = 815."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Named base 10 blocks and removed the question."
+ },
+ {
+  "id": 8309,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 156 with base 10 flats, rods and cubes: 1 row for each day.",
+    "Exchange 10 of the 18 ones for 1 ten.",
+    "Exchange 10 of the 16 tens for 1 hundred.",
+    "Count: 4 hundreds, 6 tens, 8 ones = 468 km."
+   ],
+   "visual": [
+    "Draw 3 bars of 156 km.",
+    "Split each bar into 100, 50 and 6.",
+    "Multiply each part by 3: 300, 150 and 18.",
+    "Add: 468 km."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Named base 10 blocks; one action per line."
+ },
+ {
+  "id": 8310,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 214 with base 10 flats, rods and cubes.",
+    "Exchange 10 of the 16 ones for 1 ten.",
+    "Count the tens, then the hundreds.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw a bar split into 200, 10 and 4.",
+    "Multiply each part by 4: 800, 40 and 16.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Exit question: answer removed; named base 10 blocks."
+ },
+ {
+  "id": 8311,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 2 hundred flats: that is the estimate.",
+    "Put 2 cubes by each row: each 198 is 2 less than 200.",
+    "Count the cubes: 6.",
+    "Take 6 away from the estimate."
+   ],
+   "visual": [
+    "Draw a number line with 200, 400 and 600.",
+    "Draw 3 jumps of 200 to find the estimate.",
+    "Draw 1 jump back of 6 from the estimate."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit question: estimate and answer no longer given."
+ },
+ {
+  "id": 8312,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 122 with base 10 flats, rods and cubes.",
+    "Count the ones.",
+    "Count the tens.",
+    "Count the hundreds. Read the total."
+   ],
+   "visual": [
+    "Draw a bar split into 100, 20 and 2.",
+    "Multiply each part by 4: 400, 80 and 8.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: answer removed; named base 10 blocks."
+ },
+ {
+  "id": 8313,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 106 with base 10 flats and cubes.",
+    "Exchange the 30 ones for 3 tens.",
+    "Count the hundreds: 5.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw a bar split into 100 and 6.",
+    "Multiply each part by 5: 500 and 30.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: answer removed; no part of 0 in the bar."
+ },
+ {
+  "id": 8314,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 301 with base 10 flats and cubes.",
+    "Look at the tens: there are no rods.",
+    "Count the hundreds, then the ones.",
+    "Compare your total with 933."
+   ],
+   "visual": [
+    "Draw a bar split into 300 and 1.",
+    "Multiply each part by 3.",
+    "Add the parts. Compare with 933."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: answer removed; bar picture for the visual."
+ },
+ {
+  "id": 8315,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 245 with place value counters.",
+    "Exchange 20 of the 25 ones for 2 tens.",
+    "Exchange 20 of the 22 tens for 2 hundreds.",
+    "Exchange 10 hundreds for 1 thousand. Read the total."
+   ],
+   "visual": [
+    "Draw a bar split into 200, 40 and 5.",
+    "Multiply each part by 5: 1,000, 200 and 25.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: answer removed; bar picture for the visual."
+ },
+ {
+  "id": 8316,
+  "set": {
+   "concrete": [
+    "Make 7 rows of 112 with base 10 flats, rods and cubes: 1 row for each grade.",
+    "Exchange 10 of the 14 ones for 1 ten.",
+    "Count the tens, then the hundreds.",
+    "Read the total."
+   ],
+   "visual": [
+    "Draw 7 bars of 112.",
+    "Split each bar into 100, 10 and 2.",
+    "Multiply each part by 7: 700, 70 and 14.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: answer removed; named base 10 blocks."
+ },
+ {
+  "id": 8318,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "arrowcards",
+     "n": 345,
+     "split": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete uses arrow cards, so the tool opens arrow cards."
+ },
+ {
+  "id": 8320,
+  "set": {
+   "concrete": [
+    "Make 50 with 5 ten rods.",
+    "Make 45 with 4 rods and 5 cubes.",
+    "Compare: 50 is more than 45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 45,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 40 to 50.",
+    "Mark 45 and 50."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 50,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      45,
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now shows both numbers; number line matches the text; no question."
+ },
+ {
+  "id": 8322,
+  "set": {
+   "visual": [
+    "Draw 8 rows of 3 dots.",
+    "Circle 4 rows: 12.",
+    "Circle the other 4 rows: 12.",
+    "Double 12: 24."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "changed to Circle."
+ },
+ {
+  "id": 8323,
+  "set": {
+   "visual": [
+    "Point to the 12 red counters.",
+    "Circle groups of 3 on the picture.",
+    "Count the circles: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "each": 3,
+     "mode": "group"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "changed to Circle; visual tool groups the counters in circles."
+ },
+ {
+  "id": 8324,
+  "set": {
+   "concrete": [
+    "Put 4 cups on the table. They are the egg boxes.",
+    "Put 6 counters in each cup.",
+    "Count in 6s: 6, 12, 18, 24."
+   ],
+   "visual": [
+    "Point to the 4 egg boxes.",
+    "Count the 6 eggs in 1 box.",
+    "Count on in 6s: 6, 12, 18, 24."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 6,
+     "total": 24,
+     "item": "eggs"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the 4 egg boxes, so point to them; no bracket aside; tool shows groups."
+ },
+ {
+  "id": 8325,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 3 red cubes: 27.",
+    "Put 9 cube sticks of 3 yellow cubes beside them.",
+    "Count all: 54."
+   ],
+   "visual": [
+    "Point to the 9 rows of 6 dots.",
+    "Point to the dashed line down the middle.",
+    "Each half is 9 × 3 = 27. Double it: 54."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": 6,
+     "split": 3,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "54 loose counters is too many, so cube sticks; slide shows the array, so point to it."
+ },
+ {
+  "id": 8326,
+  "set": {
+   "concrete": [
+    "Put 6 plates on the table.",
+    "Take 24 counters. They are the strawberries.",
+    "Give 1 counter to each plate until all are gone.",
+    "Count 1 plate: 4."
+   ],
+   "visual": [
+    "Point to the 6 circles.",
+    "Draw 1 dot in each circle, again and again, to 24.",
+    "Count the dots in 1 circle: 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Slide shows the 6 circles, so point to them; story objects are counters; no brackets."
+ },
+ {
+  "id": 8327,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 7 cubes.",
+    "Lay them in rows: 6 rows of 7.",
+    "Turn the tray: 7 rows of 6."
+   ],
+   "visual": [
+    "Point to the array.",
+    "Point to the 6 rows of 7.",
+    "Point to the 7 columns of 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "steps"
+  ],
+  "why": "Slide shows the array, so point to it; changed to Circle; cube sticks for 42."
+ },
+ {
+  "id": 8328,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 6 counters.",
+    "Turn it: 6 rows of 3. Same counters, so true.",
+    "Take a printed array of 42 dots in 6 rows: 7 in each.",
+    "Try to share 6 counters into 42 groups: you cannot. False."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 6,
+     "showTotal": true
+    },
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action per line; first tool now matches the rows of counters."
+ },
+ {
+  "id": 8329,
+  "set": {
+   "concrete": [
+    "Take 5 dice.",
+    "Turn each die to 6.",
+    "Count in 6s: 6, 12, 18, 24, 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 6,
+     "total": 30,
+     "item": "dots"
+    }
+   ],
+   "visual": [
+    "Point to the 5 dice.",
+    "Count the 6 dots on 1 die.",
+    "Count in 6s: 6, 12, 18, 24, 30."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide shows 5 dice, so point to them; no bracket aside; tool shows dots."
+ },
+ {
+  "id": 8330,
+  "set": {
+   "concrete": [
+    "Take 30 counters. They are the apples.",
+    "Put 6 counters in each cup. The cups are the bags.",
+    "Count the cups: 5."
+   ],
+   "visual": [
+    "Point to the 30 red dots.",
+    "Circle groups of 6 on the picture.",
+    "Count the circles: 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "changed to Circle; no bracket aside."
+ },
+ {
+  "id": 8331,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 3 red cubes: 21.",
+    "Put 7 cube sticks of 3 yellow cubes beside them.",
+    "Count all: 42."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "42 loose counters is too many, so cube sticks."
+ },
+ {
+  "id": 8332,
+  "set": {
+   "visual": [
+    "Point to the array.",
+    "Point to the 4 rows of 6.",
+    "Point to the 6 columns of 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows the array, so point to it; changed to Circle."
+ },
+ {
+  "id": 8333,
+  "set": {
+   "concrete": [
+    "Cut 8 paper strips, each 6 cm long.",
+    "Put 1 strip for the red ribbon.",
+    "Put 7 strips in a line for the blue ribbon: 42 cm.",
+    "Count on 6 more for the red: 48 cm."
+   ],
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "total": 42,
+     "groups": 7,
+     "each": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete is paper strips, so no equal groups tool; blue bar tool uses equal parts."
+ },
+ {
+  "id": 8334,
+  "set": {
+   "concrete": [
+    "Make 6 rows of 3 counters.",
+    "Count them: that is 6 × 3.",
+    "Make 6 more rows of 3 beside them.",
+    "Count all: that is 6 × 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 6,
+     "split": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 6,
+     "split": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question: products no longer given; tool shows the 3 and 3 split."
+ },
+ {
+  "id": 8335,
+  "set": {
+   "concrete": [
+    "Take 6 ten rods: 60.",
+    "Share them into 6 cups.",
+    "Count what is in 1 cup."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": "?",
+     "total": 60,
+     "answer": 10
+    }
+   ],
+   "visual": [
+    "Draw a bar of 60 in 6 equal parts.",
+    "Find the size of 1 part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 60,
+     "groups": 6,
+     "each": "?",
+     "answer": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit question: answer no longer given in the steps or tools."
+ },
+ {
+  "id": 8336,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 3: 24.",
+    "Put 8 more cube sticks of 3 beside them.",
+    "Count all the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 6,
+     "split": 3
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 6,
+     "split": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: answer removed; cube sticks for 48; tool shows the split."
+ },
+ {
+  "id": 8337,
+  "set": {
+   "concrete": [
+    "Take a printed array of 66 dots in rows of 6.",
+    "Each row is 6 children.",
+    "Count the rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 11,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answer removed; printed array for 66; tool matches; no brackets."
+ },
+ {
+  "id": 8338,
+  "set": {
+   "concrete": [
+    "Take 25 counters and 6 plates.",
+    "Share 1 counter at a time.",
+    "Count each plate and the counters left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 25,
+     "groups": 6,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 30.",
+    "Jump in 6s from 0.",
+    "Mark 25. Check if a jump lands on 25."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 30,
+     "step": 1,
+     "labels": "ends",
+     "marks": [
+      25
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: steps no longer give the facts; tools match sharing and the number line."
+ },
+ {
+  "id": 8339,
+  "set": {
+   "concrete": [
+    "Make 6 cups of 5 counters.",
+    "Count in 5s: 5, 10 ... 30."
+   ],
+   "visual": [
+    "Draw 6 rows of 5 dots.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Text now names cups and rows of dots to match the tools."
+ },
+ {
+  "id": 8340,
+  "set": {
+   "concrete": [
+    "Set a clock to 6:30.",
+    "Move the minute hand 3 jumps of 5 minutes.",
+    "Read the time: 6:45."
+   ],
+   "visual": [
+    "Draw a time line: 30, 35, 40, 45 minutes past 6.",
+    "Draw 3 jumps of 5 minutes from 6:30.",
+    "Land on 6:45."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 45,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       30,
+       35,
+       "+5"
+      ],
+      [
+       35,
+       40,
+       "+5"
+      ],
+      [
+       40,
+       45,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete split into one action per line; time line tool matches the text."
+ },
+ {
+  "id": 8343,
+  "set": {
+   "concrete": [
+    "Make 4 cups of 5 counters.",
+    "Count in 5s: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Draw 4 rows of 5 dots.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Text now names cups and rows of dots to match the tools."
+ },
+ {
+  "id": 8345,
+  "set": {
+   "concrete": [
+    "Make 3 cups of 5 counters.",
+    "Count the cups: 3."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Text now names cups to match the equal groups tool."
+ },
+ {
+  "id": 8346,
+  "set": {
+   "visual": [
+    "Point to the 4 rows of 7 dots.",
+    "Count 1 row: 7.",
+    "Add: 7 + 7 + 7 + 7 = 28."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 4 rows of 7, so point to them."
+ },
+ {
+  "id": 8347,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 7: 5 red and 2 blue cubes in each.",
+    "Count the red: 6 × 5 = 30.",
+    "Count the blue: 6 × 2 = 12.",
+    "Add: 30 + 12 = 42."
+   ],
+   "visual": [
+    "Point to the 5 red columns: 5 × 6 = 30.",
+    "Point to the 2 blue columns: 2 × 6 = 12.",
+    "Add: 30 + 12 = 42."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Cube sticks for 42; slide shows the split array, so point to it."
+ },
+ {
+  "id": 8349,
+  "set": {
+   "visual": [
+    "Point to the 5 red columns: 5 × 3 = 15.",
+    "Point to the 2 blue columns: 2 × 3 = 6.",
+    "Add: 15 + 6 = 21."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the split array, so point to it."
+ },
+ {
+  "id": 8350,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 7: 35.",
+    "Add 1 more stick of 7: 42.",
+    "Count the sticks: 6."
+   ],
+   "visual": [
+    "Point to the array.",
+    "Circle 5 rows: 35.",
+    "Point to the last row: 7 more makes 42.",
+    "Count the rows: 6."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "wording"
+  ],
+  "why": "Cube sticks for 42; point to the slide array; changed to Circle."
+ },
+ {
+  "id": 8352,
+  "set": {
+   "visual": [
+    "Point to the 5 rows of 7.",
+    "Count the rows in 7s: 7, 14, 21, 28, 35."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the array, so point to it."
+ },
+ {
+  "id": 8353,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 7: 5 red and 2 blue cubes in each.",
+    "Count the red: 8 × 5 = 40.",
+    "Count the blue: 8 × 2 = 16.",
+    "Add: 40 + 16 = 56."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "56 loose counters is too many, so cube sticks."
+ },
+ {
+  "id": 8354,
+  "set": {
+   "concrete": [
+    "Take a printed array: 6 rows of 7 dots. They are the players.",
+    "Cover 10 dots.",
+    "Count the dots left: 32."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "42 loose counters is too many, so a printed array; tool matches."
+ },
+ {
+  "id": 8355,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 7: 5 red and 2 blue cubes in each.",
+    "Count the red cubes: 5 × 7.",
+    "Count the blue cubes: 2 × 7.",
+    "Add the two parts."
+   ],
+   "visual": [
+    "Draw 7 rows of 7 dots.",
+    "Draw a line after 5 dots in each row.",
+    "Find each part, then add."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 7,
+     "split": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit question: answers removed; 2 to 4 steps; visual tool matches the split."
+ },
+ {
+  "id": 8356,
+  "set": {
+   "concrete": [
+    "Share 21 counters into 7 rows.",
+    "Count 1 row.",
+    "Take a printed array of 56 dots in 7 rows.",
+    "Count 1 row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 7,
+     "each": "?",
+     "total": 21,
+     "answer": 3
+    },
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 8
+    }
+   ],
+   "visual": [
+    "Point to the 7 column on a times table chart.",
+    "Go down to 21. Read the row number.",
+    "Go down to 56. Read the row number."
+   ],
+   "visual_tool": [
+    {
+     "k": "multchart",
+     "col": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit question: answers removed; chart step is a picture step."
+ },
+ {
+  "id": 8357,
+  "set": {
+   "concrete": [
+    "Put 2 plates with 7 counters on each.",
+    "Count all the counters.",
+    "Take a printed array: 10 rows of 7 dots.",
+    "Count the rows in 7s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 7,
+     "total": "?",
+     "answer": 14
+    },
+    {
+     "k": "array",
+     "rows": 10,
+     "cols": 7
+    }
+   ],
+   "visual": [
+    "Draw 2 rows of 7 dots.",
+    "Draw 7 ten rods for 10 × 7.",
+    "Count the rods in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 2,
+     "cols": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; printed array for 70."
+ },
+ {
+  "id": 8358,
+  "set": {
+   "concrete": [
+    "Hold a counting stick.",
+    "Count in 7s along the stick: 7, 14 ...",
+    "Stop at 42."
+   ],
+   "concrete_tool": [
+    {
+     "k": "countingstick",
+     "step": 7,
+     "ask": [
+      3,
+      5
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 42,
+     "step": 7,
+     "labels": [
+      0,
+      7,
+      14,
+      28,
+      42
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Counting stick matches its tool; tools hide the missing numbers."
+ },
+ {
+  "id": 8359,
+  "set": {
+   "concrete": [
+    "Share 14 counters into 7 rows.",
+    "Count 1 row.",
+    "Take a printed array of 63 dots in 7 rows.",
+    "Count 1 row."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 7,
+     "each": "?",
+     "total": 14,
+     "answer": 2
+    },
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 9
+    }
+   ],
+   "visual": [
+    "Draw a bar of 63 in 7 equal parts.",
+    "Find the size of 1 part with a 7s fact."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "share",
+     "total": 63,
+     "groups": 7,
+     "each": "?",
+     "answer": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed from steps and tools."
+ },
+ {
+  "id": 8360,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 7: 5 red and 2 blue cubes in each.",
+    "Count the red cubes: 5 × 9.",
+    "Count the blue cubes: 2 × 9.",
+    "Find the choice that matches."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: totals removed; cube sticks for 63."
+ },
+ {
+  "id": 8361,
+  "set": {
+   "concrete": [
+    "Shade 4 weeks on a calendar.",
+    "Count the shaded days.",
+    "Compare with 30 days."
+   ],
+   "visual": [
+    "Draw 4 bars of 7 days.",
+    "Find the total.",
+    "Compare it with 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "group",
+     "total": "?",
+     "groups": 4,
+     "each": 7,
+     "answer": 28
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: total of 28 days no longer given."
+ },
+ {
+  "id": 8364,
+  "set": {
+   "concrete": [
+    "Make 75 and 18 with base 10 rods and cubes.",
+    "Put the ones together: 13.",
+    "Exchange 10 ones for 1 ten.",
+    "Count: 9 tens and 3 ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 75,
+     "b": 18,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Named base 10 blocks; tool now opens them."
+ },
+ {
+  "id": 8365,
+  "set": {
+   "visual": [
+    "Draw a time line: 15 to 45 minutes past 4.",
+    "Jump 30 minutes from 15.",
+    "Land on 45: 4:45."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 45,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       15,
+       45,
+       "+30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Time line tool now matches the text and uses only built keys."
+ },
+ {
+  "id": 8366,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual draws 4 rods, so the tool opens 4 rods."
+ },
+ {
+  "id": 8369,
+  "set": {
+   "visual": [
+    "Point to the 4 ten frames.",
+    "Point to the 1 empty box in each frame.",
+    "Count the counters in 9s: 9, 18, 27, 36."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 9,
+     "total": 36
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the 4 ten frames, so point to them; tool shows groups of 9."
+ },
+ {
+  "id": 8370,
+  "set": {
+   "concrete": [
+    "Make 6 cube sticks of 10: 60.",
+    "Break 1 cube off each stick: 6 off.",
+    "Count what is left: 54."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Point to the 6 rows of dots.",
+    "Point to the dashed circle at the end of each row: 6 taken away.",
+    "60 − 6 = 54."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Cube sticks for 60; slide shows the array, so point to it; removed unbuilt label key."
+ },
+ {
+  "id": 8371,
+  "set": {
+   "visual": [
+    "Point to the 9 circles. They are the tanks.",
+    "Draw 1 dot in each circle, then again, until 27.",
+    "Count the dots in 1 circle: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 9 circles, so point to them."
+ },
+ {
+  "id": 8372,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 9,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Point to the array.",
+    "Point to the 3 rows of 9.",
+    "Point to the 9 columns of 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide shows the array, so point to it; changed to Circle; tool matches rows."
+ },
+ {
+  "id": 8373,
+  "set": {
+   "concrete": [
+    "Make 9 rows of 3 counters.",
+    "Turn the array: 3 rows of 9. Same total.",
+    "Make 4 rows of 9 counters.",
+    "Count them: 36, not 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action per line; visual tool matches 4 rows of 10."
+ },
+ {
+  "id": 8374,
+  "set": {
+   "visual": [
+    "Point to the 2 ten frames.",
+    "Point to the empty box in each frame.",
+    "Count: 9 + 9 = 18."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 9,
+     "total": 18
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the 2 ten frames, so point to them; tool shows groups of 9."
+ },
+ {
+  "id": 8375,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 9, 1 for each team.",
+    "Count in 9s: 9, 18 ... 63."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Cube sticks for 63; removed unbuilt label key."
+ },
+ {
+  "id": 8377,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 9: 1 stick for each prism.",
+    "Count in 9s: 9, 18, 27, 36, 45."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Cube sticks for 45; removed unbuilt label key."
+ },
+ {
+  "id": 8379,
+  "set": {
+   "concrete": [
+    "Take 11 cube sticks of 10: 110.",
+    "Break 1 cube off each stick: 11 off.",
+    "Count what is left: 99."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 11,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 11,
+     "cols": 10,
+     "split": 9,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Cube sticks for 110; tool shows 11 rows of 10 with 1 taken."
+ },
+ {
+  "id": 8381,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 10.",
+    "Break 1 cube off each stick.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 10,
+     "split": 9
+    }
+   ],
+   "visual": [
+    "Draw 8 rows of 10 dots.",
+    "Cross out 1 dot in each row.",
+    "Count what is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 10,
+     "split": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit question: answer removed; cube sticks; tools show 8 rows of 10."
+ },
+ {
+  "id": 8382,
+  "set": {
+   "concrete": [
+    "Take a printed array: 5 rows of 9 dots.",
+    "Count all the dots.",
+    "Count the rows, then the columns."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 9
+    }
+   ],
+   "visual": [
+    "Draw the array: 5 rows of 9 dots.",
+    "Circle each row.",
+    "Circle each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit question: total removed; printed array for 45; changed to Circle."
+ },
+ {
+  "id": 8383,
+  "set": {
+   "concrete": [
+    "Take 7 cube sticks of 10: 70.",
+    "Break 1 cube off each stick: 7 off.",
+    "Count what is left. Compare it with 7 × 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 10,
+     "split": 9
+    }
+   ],
+   "visual": [
+    "Draw 7 rows of 10 dots.",
+    "Cross out the 10th dot in each row.",
+    "Count what is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 10,
+     "split": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: answer removed; cube sticks for 70; removed unbuilt label key."
+ },
+ {
+  "id": 8385,
+  "set": {
+   "concrete": [
+    "Make 56 and 27 with base 10 rods and cubes.",
+    "Put the ones together: 13. Exchange 10 ones for 1 ten.",
+    "Count: 83."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "b": 27,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Named base 10 blocks; tool now opens them."
+ },
+ {
+  "id": 8390,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      12,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete uses cubes, so the tool opens cubes."
+ },
+ {
+  "id": 8391,
+  "set": {
+   "concrete": [
+    "Put out 4 paper plates.",
+    "Put 1 counter on each plate. It is a strawberry.",
+    "Count all the counters: 4."
+   ],
+   "visual": [
+    "Point to the 4 plates.",
+    "Point to the 1 strawberry on each plate.",
+    "Count the strawberries: 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide shows the plates, so point to them; story objects are counters; spelling."
+ },
+ {
+  "id": 8392,
+  "set": {
+   "visual": [
+    "Point to the 4 empty plates.",
+    "Count the strawberries: 0."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the 4 empty plates, so point to them."
+ },
+ {
+  "id": 8393,
+  "set": {
+   "visual": [
+    "Draw 5 dots. Circle them as 1 group of 5.",
+    "Draw 3 groups of 5.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "changed to Circle."
+ },
+ {
+  "id": 8394,
+  "set": {
+   "concrete": [
+    "Put out 6 paper plates.",
+    "Put 1 counter on each plate. It is a strawberry.",
+    "Count all the counters: 6."
+   ],
+   "visual": [
+    "Point to the 6 plates.",
+    "Point to the 1 strawberry on each plate.",
+    "Count the strawberries: 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide shows the plates, so point to them; story objects are counters; spelling."
+ },
+ {
+  "id": 8395,
+  "set": {
+   "concrete": [
+    "Put out 8 cups. They are the vases.",
+    "Put nothing in them.",
+    "Count the counters: 0."
+   ],
+   "visual": [
+    "Point to the 8 vases.",
+    "Count the flowers: 0."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide shows 8 empty vases, so point to them; cups stand for vases."
+ },
+ {
+  "id": 8397,
+  "set": {
+   "concrete": [
+    "Put 0 cubes down for 379 × 0.",
+    "Put 1 plate with 7 cubes for 1 × 7.",
+    "Compare: 7 cubes is more than 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 7,
+     "total": 7
+    }
+   ],
+   "visual": [
+    "Draw 1 circle with 7 dots for 1 × 7.",
+    "379 × 0 has no dots: 0.",
+    "Compare 7 and 0."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 7,
+     "total": 7
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "No question in the steps; visual is a picture; tools show 1 group of 7."
+ },
+ {
+  "id": 8398,
+  "set": {
+   "concrete": [
+    "Put out 5 paper plates.",
+    "Put 1 counter on each plate. It is a strawberry.",
+    "Count all the counters: 5."
+   ],
+   "visual": [
+    "Point to the 5 plates.",
+    "Point to the 1 strawberry on each plate.",
+    "Count the strawberries: 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide shows the plates, so point to them; story objects are counters; spelling."
+ },
+ {
+  "id": 8399,
+  "set": {
+   "concrete": [
+    "Put out 3 plates with 1 cube on each.",
+    "Put out 1 plate with 9 cubes.",
+    "Put out 7 empty plates.",
+    "Count the cubes in each set."
+   ],
+   "visual": [
+    "Draw 3 circles with 1 dot in each.",
+    "Draw 1 circle with 9 dots.",
+    "Draw 7 empty circles."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line; visual names each picture."
+ },
+ {
+  "id": 8400,
+  "set": {
+   "concrete": [
+    "Put 14 cubes on 1 plate: 1 × 14 = 14.",
+    "Put out 12 empty plates: 12 × 0 = 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 14,
+     "total": 14
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No questions in the steps; tool matches 1 plate of 14."
+ },
+ {
+  "id": 8401,
+  "set": {
+   "concrete": [
+    "Put out empty plates for 95 × 0: 0 cubes.",
+    "Put out 0 plates for 0 × 16: 0 cubes.",
+    "Put 39 cubes on 1 plate for 39 × 1: not 0."
+   ],
+   "visual": [
+    "Point to each card with a 0 in it.",
+    "Circle b and c.",
+    "Write 0 under b and c."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete is now real actions without questions; visual tool did not match."
+ },
+ {
+  "id": 8402,
+  "set": {
+   "concrete": [
+    "Put out a few plates with 0 cubes on each: 0 in all.",
+    "So 37 plates with 0 on each make 0: b = 0.",
+    "Put 1 cube on each plate: the cubes match the plates.",
+    "So 25 plates with 1 on each make 25: b = 1."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a few empty circles: 0 dots in all.",
+    "Draw a few circles with 1 dot in each.",
+    "Write b = 0 and b = 1."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "No questions in the steps; picture step; tools did not match."
+ },
+ {
+  "id": 8404,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Perimeter and array tools do not fit matching factor cards."
+ },
+ {
+  "id": 8405,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Equal groups and array tools did not match the 6 cards."
+ },
+ {
+  "id": 8406,
+  "set": {
+   "concrete": [
+    "Put out 11 plates with 1 cube on each.",
+    "Count the cubes for 11 × 1.",
+    "Take the cubes off the plates.",
+    "Count the cubes for 11 × 0."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 11,
+     "each": 1,
+     "total": "?",
+     "answer": 11
+    }
+   ],
+   "visual": [
+    "Draw 11 circles with 1 dot in each.",
+    "Draw 11 empty circles.",
+    "Count the dots in each picture."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 11,
+     "each": 1,
+     "total": "?",
+     "answer": 11
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit question: real steps with no answers; tool hides the total."
+ },
+ {
+  "id": 8407,
+  "set": {
+   "concrete": [
+    "Put out 15 empty plates.",
+    "Count the cubes on them.",
+    "Compare with 15."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 15,
+     "each": 0,
+     "total": "?",
+     "answer": 0
+    }
+   ],
+   "visual": [
+    "Draw 15 empty circles.",
+    "Count the dots.",
+    "Compare with 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 15,
+     "each": 0,
+     "total": "?",
+     "answer": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit question: real steps with no answer; tool hides the total."
+ }
+]

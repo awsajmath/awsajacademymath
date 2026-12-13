@@ -1,0 +1,3081 @@
+[
+ {
+  "id": 8975,
+  "set": {
+   "visual": [
+    "Draw an array: 7 rows of 6.",
+    "Circle 5 rows."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the British word."
+ },
+ {
+  "id": 8976,
+  "set": {
+   "concrete": [
+    "Put a counter on 49 on your desk number line, 20 to 60.",
+    "49 is closer to 50.",
+    "Put a counter on 32. 32 is closer to 30.",
+    "Add the tens: 50 + 30 = 80."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps now reach the estimate 80."
+ },
+ {
+  "id": 8977,
+  "set": {
+   "visual": [
+    "Draw 4 rows of 6 squares.",
+    "Put a dot in each square as you count."
+   ],
+   "visual_tool": [
+    {
+     "k": "areatiles",
+     "cols": 6,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows no squares, so students draw them; tool now shows squares."
+ },
+ {
+  "id": 8978,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 345,
+     "b": 428,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 345,
+     "to": 773,
+     "open": true,
+     "jumps": [
+      [
+       345,
+       745,
+       "+400"
+      ],
+      [
+       745,
+       765,
+       "+20"
+      ],
+      [
+       765,
+       773,
+       "+8"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now match base 10 and number line jumps."
+ },
+ {
+  "id": 8979,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now show 4 ten rods."
+ },
+ {
+  "id": 8981,
+  "set": {
+   "visual": [
+    "Draw 15 rods.",
+    "Circle 10 of them: 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 15
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Uses Circle, not the British word; tool shows 15 rods."
+ },
+ {
+  "id": 8982,
+  "set": {
+   "visual": [
+    "Point to the 3 arrays.",
+    "Point to the red 1 counters: 15 ones = 15.",
+    "Point to the yellow 10 counters: 15 tens = 150.",
+    "Point to the green 100 counters: 15 hundreds = 1,500."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 arrays; point to them."
+ },
+ {
+  "id": 8983,
+  "set": {
+   "visual": [
+    "Point to the 3 circled rows.",
+    "Count the 10 counters in 1 row: 6 tens.",
+    "6 tens = 60."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 circled rows of tens."
+ },
+ {
+  "id": 8985,
+  "set": {
+   "visual": [
+    "Draw 4 rows of 9 dots. Each dot is a ten.",
+    "Count 1 row: 9 tens = 90.",
+    "Now each dot is a hundred: 9 hundreds = 900."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 4,
+     "cols": 9,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was only writing; now a drawn array."
+ },
+ {
+  "id": 8986,
+  "set": {
+   "concrete": [
+    "Take 12 ten counters. They make 120.",
+    "Share them into 3 equal groups.",
+    "Each group has 4 tens = 40.",
+    "So 120 ÷ 3 = 40, not 12 ÷ 30."
+   ],
+   "visual": [
+    "Draw 12 ten counters in 3 rows.",
+    "Count 1 row: 4 tens = 40.",
+    "Write 120 ÷ 3 = 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 4,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Clear hands-on and drawn steps for 120 ÷ 3."
+ },
+ {
+  "id": 8987,
+  "set": {
+   "concrete": [
+    "Make 7 rows of 3 ten counters.",
+    "Each row is 1 ticket: QR 30.",
+    "Count: 21 tens = 210."
+   ],
+   "visual": [
+    "Draw 7 tickets.",
+    "Write QR 30 on each ticket.",
+    "Count in 30s: 30, 60, 90 ... 210."
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 30,
+     "ask": [
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Removed bracket aside and notes; visual is a drawing with a matching tool."
+ },
+ {
+  "id": 8989,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 3,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 7 rows of 3."
+ },
+ {
+  "id": 8990,
+  "set": {
+   "concrete": [
+    "Make 6 rows of 4 counters: 24.",
+    "Say: each counter is a ten. 24 tens.",
+    "Say: each counter is a hundred. 24 hundreds.",
+    "Check each card against these."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 4,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Draw an array: 6 rows of 4.",
+    "Write 24 tens and 24 hundreds under it.",
+    "Match each card to one of them."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Clear hands-on and drawn steps with an array tool."
+ },
+ {
+  "id": 8992,
+  "set": {
+   "concrete": [
+    "Take a printed 8 by 6 array: 48 dots.",
+    "Each dot is a ten. Say: 48 tens.",
+    "Each dot is a hundred. Say: 48 hundreds.",
+    "Write each as a number."
+   ],
+   "visual": [
+    "Draw 8 rows of 6 dots.",
+    "Write 48 tens under it.",
+    "Write 48 hundreds under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 6,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit slide: removed the answers; visual is a drawing."
+ },
+ {
+  "id": 8993,
+  "set": {
+   "concrete": [
+    "Share 42 ten counters into 6 equal rows.",
+    "Count the tens in 1 row.",
+    "Write that many tens as a number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 42,
+     "groups": 6,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Draw 6 rows.",
+    "Deal 42 tens into the rows, one at a time.",
+    "Count the tens in 1 row."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 42,
+     "groups": 6,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit slide: removed the answer 70 from steps and tools."
+ },
+ {
+  "id": 8994,
+  "set": {
+   "concrete": [
+    "Take a printed 5 by 7 array: 35 dots.",
+    "Each dot is a hundred. Say: 35 hundreds.",
+    "Build 35 hundreds with place value counters.",
+    "Exchange 10 hundreds for 1 thousand each time you can."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: removed the answer 3,500 from steps and tool."
+ },
+ {
+  "id": 8995,
+  "set": {
+   "concrete": [
+    "Take a printed 6 by 8 array. Each dot is a hundred.",
+    "Turn it to show 8 rows of 6.",
+    "Do the same with a printed 4 by 9 array."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 8,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Draw a 6 by 8 array of dots.",
+    "Turn the page: it shows 8 rows of 6.",
+    "Write the unit under each side."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: removed the answers; visual is a drawing."
+ },
+ {
+  "id": 8996,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 4 hundred counters.",
+    "Put them together. Count the hundreds.",
+    "Share them into 6 boxes.",
+    "Count the hundreds in 1 box."
+   ],
+   "visual": [
+    "Draw a bar of 3 parts of 400.",
+    "Draw the total as a bar split into 6 equal parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: removed the answers 1,200 and 200."
+ },
+ {
+  "id": 8997,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": 3,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 9 rows of 3."
+ },
+ {
+  "id": 8998,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 48,
+     "b": 35,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows tens and ones."
+ },
+ {
+  "id": 8999,
+  "set": {
+   "concrete": [
+    "Put a counter on 35 on a hundred chart.",
+    "Move it 5 on to 40, then to 45.",
+    "Move it 5 more: 50."
+   ],
+   "concrete_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "shade": [
+      35,
+      40,
+      45,
+      50
+     ]
+    }
+   ],
+   "visual": [
+    "Shade the 5s on a hundred chart.",
+    "Find 45. The next shaded number is 50."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Real hands-on step on a hundred chart; US wording."
+ },
+ {
+  "id": 9000,
+  "set": {
+   "visual": [
+    "Point to the long hand on the 6.",
+    "Point to the short hand between 6 and 7."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the clock; point to it."
+ },
+ {
+  "id": 9001,
+  "set": {
+   "concrete": [
+    "Put a 1 kg mass on one pan of a balance.",
+    "Put 800 g of masses on the other pan.",
+    "The 1 kg pan goes down: 1 kg = 1,000 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Hands-on balance step with known masses, no question."
+ },
+ {
+  "id": 9002,
+  "set": {
+   "visual": [
+    "Point to the green flat.",
+    "Count its 10 rods: 10, 20 ... 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the flat; point to it; tool shows a flat."
+ },
+ {
+  "id": 9003,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 400,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool now shows 4 flats."
+ },
+ {
+  "id": 9004,
+  "set": {
+   "visual": [
+    "Point to the 3 yellow 10 counters.",
+    "Point to the 5 red 1 counters."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the counters; point to them."
+ },
+ {
+  "id": 9005,
+  "set": {
+   "concrete": [
+    "Build 364 with base 10 on an H T O mat: a flat for each jar of 100.",
+    "Put 3 flats, 6 rods and 4 cubes in their columns.",
+    "Count: hundreds first, then tens, then ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 364,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 3 jars of 100.",
+    "Point to the 6 jars of 10.",
+    "Point to the 4 loose candies."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 364,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9006,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 258,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 flats.",
+    "Point to the 5 rods.",
+    "Point to the 8 small cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 258,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9007,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 204,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 flats.",
+    "Point to the 4 small cubes.",
+    "There are no rods: 0 tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 204,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9008,
+  "set": {
+   "concrete": [
+    "Build 425 with base 10 on an H T O mat: a flat for each jar of 100.",
+    "Put 4 flats, 2 rods and 5 cubes in their columns.",
+    "Count: hundreds first, then tens, then ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 425,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 jars of 100.",
+    "Point to the 2 jars of 10.",
+    "Point to the 5 loose candies."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 425,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9009,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 347,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 3 flats.",
+    "Point to the 4 rods.",
+    "Point to the 7 small cubes."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 347,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9010,
+  "set": {
+   "concrete": [
+    "Build 650 with base 10 on an H T O mat: a flat for each jar of 100.",
+    "Put 6 flats, 5 rods and 0 cubes in their columns.",
+    "Count: hundreds first, then tens, then ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 650,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 6 jars of 100.",
+    "Point to the 5 jars of 10.",
+    "There are no loose candies: 0 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 650,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9011,
+  "set": {
+   "visual": [
+    "Point to the 5 green 100 counters.",
+    "Point to the 2 yellow 10 counters.",
+    "Point to the 3 red 1 counters."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the slide counters."
+ },
+ {
+  "id": 9012,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 340,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the Hundreds, Tens and Ones chart.",
+    "Draw 3 flats as squares in Hundreds.",
+    "Draw 4 rods as lines in Tens.",
+    "Leave Ones empty."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 340,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now draws base 10 in the slide's chart; tools show base 10."
+ },
+ {
+  "id": 9013,
+  "set": {
+   "concrete": [
+    "Copy the picture with base 10 on an H T O mat.",
+    "Put a flat for each jar of 100 and a rod for each jar of 10.",
+    "Put a cube for each loose candy.",
+    "Count: hundreds first, then tens, then ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 243,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each jar of 100 as you count in 100s.",
+    "Point to each jar of 10 as you count on in 10s.",
+    "Point to each loose candy as you count on in 1s."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 243,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9014,
+  "set": {
+   "concrete": [
+    "Copy the picture with base 10 on an H T O mat.",
+    "Put a flat for each jar of 100 and a rod for each jar of 10.",
+    "Put a cube for each loose candy.",
+    "Count: hundreds first, then tens, then ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 152,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each jar of 100 as you count in 100s.",
+    "Point to each jar of 10 as you count on in 10s.",
+    "Point to each loose candy as you count on in 1s."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 152,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9015,
+  "set": {
+   "concrete": [
+    "Copy the picture with base 10 on an H T O mat.",
+    "Put a flat for each jar of 100 and a rod for each jar of 10.",
+    "Put a cube for each loose candy.",
+    "Count: hundreds first, then tens, then ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 327,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each jar of 100 as you count in 100s.",
+    "Point to each jar of 10 as you count on in 10s.",
+    "Point to each loose candy as you count on in 1s."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 327,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the slide picture; tools show base 10."
+ },
+ {
+  "id": 9016,
+  "set": {
+   "concrete": [
+    "Put 3 hundred counters in the hundreds column.",
+    "Put 0 ten counters in the tens column.",
+    "Put 6 one counters in the ones column.",
+    "Write the digit for each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "306",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Draw 3 circles with 100 in Hundreds.",
+    "Draw 6 circles with 1 in Ones.",
+    "Leave Tens empty."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "306",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Exit slide: steps no longer give 306; visual is a drawing."
+ },
+ {
+  "id": 9017,
+  "set": {
+   "visual": [
+    "Draw 634 as counters in an H T O chart.",
+    "Cross out 3 hundreds, 1 ten and 3 ones.",
+    "Count the counters left in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "634"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual is now a drawing; tool shows 634."
+ },
+ {
+  "id": 9018,
+  "set": {
+   "concrete": [
+    "Copy the picture with base 10 on an H T O mat.",
+    "Count the flats, then the rods, then the cubes.",
+    "Write the digit for each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 236,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each flat as you count in 100s.",
+    "Point to each rod as you count on in 10s.",
+    "Point to each small cube as you count on in 1s."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 236,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: steps no longer give the number; visual points to the picture."
+ },
+ {
+  "id": 9019,
+  "set": {
+   "concrete": [
+    "Copy the picture with place value counters on an H T O mat.",
+    "Count the 100 counters, then the 10 counters, then the 1 counters.",
+    "Write the digit for each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "417",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to each green 100 counter as you count in 100s.",
+    "Point to the yellow 10 counter.",
+    "Point to each red 1 counter as you count on in 1s."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "417",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: steps no longer give the number; visual points to the picture."
+ },
+ {
+  "id": 9020,
+  "set": {
+   "concrete": [
+    "Copy the picture with base 10 on an H T O mat.",
+    "Count the flats, then the rods, then the cubes.",
+    "Write the digit for each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 310,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each flat as you count in 100s.",
+    "Point to the rod.",
+    "There are no small cubes: 0 ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 310,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Question slide: steps no longer give the number; visual points to the picture."
+ },
+ {
+  "id": 9021,
+  "set": {
+   "concrete": [
+    "Copy the picture with place value counters on an H T O mat.",
+    "Count the 100 counters, then the 10 counters, then the 1 counters.",
+    "Write the digit for each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "508",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to each green 100 counter as you count in 100s.",
+    "Point to each red 1 counter as you count on in 1s.",
+    "There are no 10 counters: 0 tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "508",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: steps no longer give the number; visual points to the picture."
+ },
+ {
+  "id": 9022,
+  "set": {
+   "concrete": [
+    "Read the digits of 606: hundreds, tens, ones.",
+    "Put that many counters in each column of an H T O mat.",
+    "Check each column against the digits."
+   ],
+   "visual": [
+    "Point to the Hundreds, Tens and Ones chart.",
+    "Draw your counters in the chart.",
+    "Write 100, 10 or 1 on each counter."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: steps no longer draw the answer; visual uses the slide chart."
+ },
+ {
+  "id": 9023,
+  "set": {
+   "concrete": [
+    "Build 64, 406 and 460 on 3 H T O mats.",
+    "Put each mat next to the picture.",
+    "Find the mat that matches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "406",
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Point to the 4 green 100 counters.",
+    "Point to the 6 red 1 counters.",
+    "There are no 10 counters: 0 tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "406",
+     "show": "hidden"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: no answer given; visual points to the picture."
+ },
+ {
+  "id": 9024,
+  "set": {
+   "visual": [
+    "Point to the 2 green 100 counters, 5 yellow 10 counters and 1 red 1 counter.",
+    "Draw 452 as counters in an H T O chart.",
+    "Cross out the counters Aisha has.",
+    "Count the counters left in each column."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "452"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Visual now points to the picture and draws the missing counters."
+ },
+ {
+  "id": 9028,
+  "set": {
+   "concrete": [
+    "Put out 2 QR 1 bills.",
+    "Exchange 1 bill for 100 dh in play coins.",
+    "Pay 75 dh.",
+    "Count what is left: QR 1 and 25 dh."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills not notes; one action per line."
+ },
+ {
+  "id": 9030,
+  "set": {
+   "visual": [
+    "Point to the 4 counters in Hundreds.",
+    "Point to the 1 counter in Tens.",
+    "Point to the 3 counters in Ones."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the counters on the slide."
+ },
+ {
+  "id": 9031,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Draw 8 counters in H and 7 counters in O.",
+    "Circle the tens box: it is empty."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Visual is now a drawing; no pipes."
+ },
+ {
+  "id": 9032,
+  "set": {
+   "visual": [
+    "Point to the 3 thousand cubes.",
+    "Point to the 2 flats.",
+    "Point to the 3 rods.",
+    "Point to the 5 small cubes."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the base 10 on the slide."
+ },
+ {
+  "id": 9033,
+  "set": {
+   "visual": [
+    "Point to the 2 thousand cubes.",
+    "Point to the empty Hundreds column: 0.",
+    "Point to the 6 rods.",
+    "Point to the 4 small cubes."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the base 10 on the slide."
+ },
+ {
+  "id": 9034,
+  "set": {
+   "visual": [
+    "Point to the blue 1,000 counter.",
+    "Point to the 3 green 100 counters.",
+    "Point to the 4 yellow 10 counters.",
+    "Point to the empty Ones column: 0."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the counters on the slide."
+ },
+ {
+  "id": 9035,
+  "set": {
+   "concrete": [
+    "Say “one thousand and twenty-five”.",
+    "Put 1 thousand, 0 hundreds, 2 tens and 5 ones counters on a mat.",
+    "Read the number on the mat: 1,025."
+   ],
+   "visual": [
+    "Point to the empty chart on the slide.",
+    "Write 1, 0, 2, 5 above the columns.",
+    "Draw 1 counter in Thousands, 2 in Tens and 5 in Ones."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete is hands-on; visual draws in the slide's chart."
+ },
+ {
+  "id": 9036,
+  "set": {
+   "concrete": [
+    "Put 5 counters in the Thousands column of a mat.",
+    "Put 7 counters in Hundreds and 4 counters in Tens.",
+    "Say the value of each column as you count."
+   ],
+   "visual": [
+    "Point to the 5 counters in Thousands.",
+    "Point to the 7 counters in Hundreds.",
+    "Point to the 4 counters in Tens.",
+    "Point to the empty Ones column: 0."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete names the counts; visual points to the gray counters."
+ },
+ {
+  "id": 9037,
+  "set": {
+   "visual": [
+    "Point to the 2 counters in Thousands.",
+    "Point to the 3 counters in Hundreds.",
+    "Point to the empty Tens column: 0.",
+    "Point to the 4 counters in Ones."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the counters on the slide."
+ },
+ {
+  "id": 9038,
+  "set": {
+   "concrete": [
+    "Build 4,271 with place value counters on a mat.",
+    "Read it place by place.",
+    "Build 6,952 the same way."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Draw 4 counters in Th, 2 in H, 7 in T and 1 in O.",
+    "Write the digit under each column."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One action per line; visual is a drawing."
+ },
+ {
+  "id": 9039,
+  "set": {
+   "concrete": [
+    "Copy the picture with place value counters on a mat.",
+    "Use a 1,000 counter for each big cube and a 100 counter for each flat.",
+    "Use a 10 counter for each rod and a 1 counter for each small cube.",
+    "Read place by place."
+   ],
+   "visual": [
+    "Point to the thousand cube.",
+    "Point to each flat as you count in 100s.",
+    "Point to each rod as you count in 10s.",
+    "Point to each small cube as you count in 1s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: concrete no longer gives the number; visual points to the picture."
+ },
+ {
+  "id": 9040,
+  "set": {
+   "concrete": [
+    "Copy the picture with place value counters on a mat.",
+    "Use a 1,000 counter for each big cube.",
+    "Use a 10 counter for each rod and a 1 counter for each small cube.",
+    "Put a 0 card in the empty column."
+   ],
+   "visual": [
+    "Point to each thousand cube as you count.",
+    "Point to the empty Hundreds column.",
+    "Point to the rod.",
+    "Point to each small cube as you count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: concrete no longer gives the number; visual points to the picture."
+ },
+ {
+  "id": 9041,
+  "set": {
+   "concrete": [
+    "Build 3,000, 600, 40 and 2 with arrow cards.",
+    "Lay the cards on top of each other.",
+    "Read the number."
+   ],
+   "visual": [
+    "Point to the 4 yellow cells on the chart.",
+    "Read them: 3,000, 600, 40 and 2.",
+    "Write 3,000 + 600 + 40 + 2."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Concrete no longer reads out the answer; visual points to the chart."
+ },
+ {
+  "id": 9042,
+  "set": {
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Draw 3 counters in Th, 4 in T and 2 in O.",
+    "Leave H empty."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a drawing."
+ },
+ {
+  "id": 9043,
+  "set": {
+   "concrete": [
+    "Build 4,672 with place value counters on a mat.",
+    "Find the 6 counters.",
+    "Say which column they are in."
+   ],
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write 4, 6, 7, 2 in the columns.",
+    "Circle the 6. Read its column name."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit slide: removed the answer 600."
+ },
+ {
+  "id": 9044,
+  "set": {
+   "visual": [
+    "Point to each blue 1,000 counter as you count.",
+    "Point to each green 100 counter as you count.",
+    "Point to each yellow 10 counter as you count.",
+    "Point to each red 1 counter as you count."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the counters on the slide."
+ },
+ {
+  "id": 9045,
+  "set": {
+   "visual": [
+    "Point to the empty chart on the slide.",
+    "Write each digit of 3,142 above its column.",
+    "Draw that many counters in each column."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now draws counters in the slide's chart."
+ },
+ {
+  "id": 9046,
+  "set": {
+   "concrete": [
+    "Copy Mo's counters onto a mat.",
+    "Build 3,250 on a second mat.",
+    "Find the place that is different."
+   ],
+   "visual": [
+    "Point to the counters in each column.",
+    "Point to the empty column.",
+    "Draw counters for 3,250 in a chart below."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Question slide: removed Mo's number; visual points to the picture."
+ },
+ {
+  "id": 9047,
+  "set": {
+   "concrete": [
+    "Put 6 thousands, 3 tens and 7 ones counters on a mat.",
+    "Put 9 thousands and 5 tens counters on a second mat.",
+    "Put a 0 card in each empty place."
+   ],
+   "visual": [
+    "Draw a Th H T O chart for each number.",
+    "Draw the counters in each column.",
+    "Write 0 under each empty column."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: steps no longer give the answers; visual is a drawing."
+ },
+ {
+  "id": 9048,
+  "set": {
+   "visual": [
+    "Point to the 4 cards: 2, 0, 5, 3.",
+    "Write the cards in a new order in a Th H T O chart.",
+    "Do not put 0 in Thousands."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Visual now points to the cards on the slide."
+ },
+ {
+  "id": 9052,
+  "set": {
+   "concrete": [
+    "Take 2 printed ninths fraction strips.",
+    "Shade 2 ninths on one and 6 ninths on the other.",
+    "Lay them side by side: 6/9 is longer."
+   ],
+   "visual": [
+    "Draw 2 bars, each cut into 9 equal parts.",
+    "Shade 2 parts on one bar and 6 parts on the other.",
+    "Circle the bar with more parts shaded."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide shows fraction cards, not bars; students draw the bars."
+ },
+ {
+  "id": 9053,
+  "set": {
+   "visual": [
+    "Write the value under each letter.",
+    "Circle any small-before-big pair.",
+    "Add: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the British word."
+ },
+ {
+  "id": 9054,
+  "set": {
+   "visual": [
+    "Write the value under each letter.",
+    "Circle any small-before-big pair.",
+    "Add: 9."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the British word."
+ },
+ {
+  "id": 9055,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 ten rods and 2 ones.",
+    "Take away the 7 rods: 70.",
+    "Count what is left: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed the bracket aside."
+ },
+ {
+  "id": 9056,
+  "set": {
+   "visual": [
+    "Point to each letter and its value.",
+    "The values get smaller, so add.",
+    "Add: 50 + 10 + 10 + 5 + 1 = 76."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Slide already shows each value; point to them."
+ },
+ {
+  "id": 9057,
+  "set": {
+   "visual": [
+    "Point to X L: 50 − 10 = 40.",
+    "Point to V I: 5 + 1 = 6.",
+    "Add: 40 + 6 = 46."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Slide already shows the values; point to them."
+ },
+ {
+  "id": 9058,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 94 in the whole, 90 and 4 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a part-whole drawing."
+ },
+ {
+  "id": 9060,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 59 in the whole, 50 and 9 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a part-whole drawing."
+ },
+ {
+  "id": 9061,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: X L I.",
+    "Turn each card over: X = 10, L = 50, I = 1.",
+    "X before L: 50 − 10 = 40. Add I: 41.",
+    "Add 2 more I cards: 43 = XLIII."
+   ],
+   "visual": [
+    "Write the value under each letter of XLI.",
+    "Circle the small-before-big pair: XL = 40.",
+    "Write 41 + 2 = 43."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps now follow XLI + 2 as the slide shows it."
+ },
+ {
+  "id": 9062,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: V I and I V.",
+    "Turn each card over: V = 5, I = 1.",
+    "V I is 5 + 1 = 6. I V is 5 − 1 = 4.",
+    "Add: 6 + 4 = 10 = X."
+   ],
+   "visual": [
+    "Point to V I and I V on the slide.",
+    "Circle the small-before-big pair in I V.",
+    "Add: 6 + 4 = 10."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card now covers both VI and IV, as on the slide."
+ },
+ {
+  "id": 9063,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 23 in the whole, 20 and 3 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a part-whole drawing."
+ },
+ {
+  "id": 9064,
+  "set": {
+   "visual": [
+    "Point to each letter card: X, X, I, V.",
+    "Circle the small-before-big pair: I V.",
+    "Add: 10 + 10 + 4 = 24."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Slide shows the letter cards; point to them; Circle wording."
+ },
+ {
+  "id": 9065,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 41 in the whole, 40 and 1 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a part-whole drawing."
+ },
+ {
+  "id": 9066,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 49 in the whole, 40 and 9 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a part-whole drawing."
+ },
+ {
+  "id": 9067,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 64 in the whole, 60 and 4 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ],
+   "concrete": [
+    "Build 64 with ten rods and ones: 60 and 4.",
+    "Find the tens on the Roman numeral card, then the ones.",
+    "Lay the letter cards for each part in order, tens first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit slide: card order no longer gives the answer; visual is a drawing."
+ },
+ {
+  "id": 9068,
+  "set": {
+   "concrete": [
+    "Lay out letter cards: X C V I I.",
+    "Turn each card over to show its value: X = 10, C = 100, V = 5, I = 1, I = 1.",
+    "A smaller card before a bigger card? Put those 2 together and subtract.",
+    "Add the values."
+   ],
+   "visual": [
+    "Write the value under each letter.",
+    "Circle any small-before-big pair.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit slide: removed the answer 97; Circle wording."
+ },
+ {
+  "id": 9069,
+  "set": {
+   "visual": [
+    "Write the value under each letter.",
+    "Circle any small-before-big pair.",
+    "Add: 71."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the British word."
+ },
+ {
+  "id": 9070,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 26 in the whole, 20 and 6 in the parts.",
+    "Write the Roman numeral under each part.",
+    "Join them: tens first."
+   ],
+   "concrete": [
+    "Build 26 with ten rods and ones: 20 and 6.",
+    "Find the tens on the Roman numeral card, then the ones.",
+    "Lay the letter cards for each part in order, tens first."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: card order no longer gives the answer; visual is a drawing."
+ },
+ {
+  "id": 9071,
+  "set": {
+   "concrete": [
+    "Make V and II with letter cards.",
+    "Put out 7 counters. They are V and II together.",
+    "Split the 7 counters into 2 new groups.",
+    "Write each group as a Roman numeral."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 7.",
+    "Jump 5, then 2, to land on 7.",
+    "Find 2 other jumps that land on 7."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: removed the example answers."
+ },
+ {
+  "id": 9098,
+  "set": {
+   "visual": [
+    "Point to each side of the shape on the slide.",
+    "Count the sides: 1 to 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide shows the shape; point to it."
+ },
+ {
+  "id": 9099,
+  "set": {
+   "concrete": [
+    "Take 2 printed sevenths fraction strips.",
+    "Shade 3 parts on one and 6 parts on the other.",
+    "Lay them side by side."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      7
+     ],
+     "compare": [
+      "3/7",
+      "6/7"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      7
+     ],
+     "compare": [
+      "3/7",
+      "6/7"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool now shows printed sevenths strips, not folding."
+ },
+ {
+  "id": 9100,
+  "set": {
+   "visual": [
+    "Point to the 4 coins on the slide.",
+    "Draw a number line from 0.",
+    "Jump 50, then 25, then 10, then 10: 95."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual now matches the number line tool."
+ },
+ {
+  "id": 9101,
+  "set": {
+   "visual": [
+    "Draw a T O chart.",
+    "Write 7 and 3 in it.",
+    "Circle the O column."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle, not the British word; one action per line."
+ },
+ {
+  "id": 9102,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 73,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Find 73 on a hundred chart.",
+    "Look along the row to the end: 80."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool shows rods and cubes; hundred chart wording."
+ },
+ {
+  "id": 9103,
+  "set": {
+   "concrete": [
+    "Build each number with base 10: flats, rods and cubes.",
+    "Look for loose cubes.",
+    "No loose cubes: it is a multiple of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 304,
+     "b": 300,
+     "op": "show",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Write each number.",
+    "Circle the last digit of each.",
+    "A 0 in the ones place means a multiple of 10."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Base 10 for 3-digit numbers; Circle wording; tools match."
+ },
+ {
+  "id": 9104,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 70 to 80. A student walks to 73.",
+    "Put a counter on 73 on your desk number line, 70 to 80.",
+    "Count the jumps: 3 back to 70, 7 on to 80.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the orange arrow at 73.",
+    "Point to the red halfway mark, 75.",
+    "Circle the closer ten: 70."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9105,
+  "set": {
+   "concrete": [
+    "Put a counter on 75 on your desk number line, 70 to 80.",
+    "Count the jumps back to 70: 5.",
+    "Count the jumps on to 80: 5.",
+    "75 is halfway. Halfway goes up to 80."
+   ],
+   "visual": [
+    "Point to the orange arrow at 75.",
+    "Point to the red halfway mark, 75.",
+    "Halfway goes up. Circle 80."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9106,
+  "set": {
+   "concrete": [
+    "Put a counter on 144 on your desk number line, 140 to 150.",
+    "Count the jumps back to 140: 4.",
+    "Count the jumps on to 150: 6.",
+    "Fewer jumps is closer: 140."
+   ],
+   "visual": [
+    "Point to the orange arrow at 144.",
+    "Point to the red halfway mark, 145.",
+    "Circle the closer ten: 140."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9107,
+  "set": {
+   "concrete": [
+    "Put a counter on 86 on your desk number line, 80 to 90.",
+    "Count the jumps back to 80: 6.",
+    "Count the jumps on to 90: 4.",
+    "Fewer jumps is closer: 90."
+   ],
+   "visual": [
+    "Point to the orange arrow at 86.",
+    "Point to the red halfway mark, 85.",
+    "Circle the closer ten: 90."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9108,
+  "set": {
+   "concrete": [
+    "Put a counter on 78 on your desk number line, 70 to 80.",
+    "Count the jumps back to 70: 8.",
+    "Count the jumps on to 80: 2.",
+    "Fewer jumps is closer: 80."
+   ],
+   "visual": [
+    "Point to the orange arrow at 78.",
+    "Write 70 and 80 in the end boxes.",
+    "Point to the red halfway mark, 75.",
+    "Circle the closer ten: 80."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9109,
+  "set": {
+   "concrete": [
+    "Put a counter on 304 on your desk number line, 300 to 310.",
+    "Count the jumps back to 300: 4.",
+    "Count the jumps on to 310: 6.",
+    "Fewer jumps is closer: 300."
+   ],
+   "visual": [
+    "Point to the orange arrow at 304.",
+    "Write 300 and 310 in the end boxes.",
+    "Point to the red halfway mark, 305.",
+    "Circle the closer ten: 300."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9110,
+  "set": {
+   "concrete": [
+    "Put a counter on 153 on your desk number line, 150 to 160.",
+    "Count the jumps back to 150: 3.",
+    "Count the jumps on to 160: 7.",
+    "Fewer jumps is closer: 150."
+   ],
+   "visual": [
+    "Point to the orange arrow at 153.",
+    "Point to the red halfway mark, 155.",
+    "Circle the closer ten: 150."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9112,
+  "set": {
+   "concrete": [
+    "Put a counter on 27 on your desk number line, 20 to 30.",
+    "Count the jumps back to 20: 7.",
+    "Count the jumps on to 30: 3.",
+    "Fewer jumps is closer: 30."
+   ],
+   "visual": [
+    "Point to the orange arrow at 27.",
+    "Point to the red halfway mark, 25.",
+    "Circle the closer ten: 30."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9113,
+  "set": {
+   "concrete": [
+    "Put a counter on 23 on your desk number line, 20 to 30.",
+    "Count the jumps back to 20: 3.",
+    "Count the jumps on to 30: 7.",
+    "Fewer jumps is closer: 20."
+   ],
+   "visual": [
+    "Point to the orange arrow at 23.",
+    "Point to the red halfway mark, 25.",
+    "Circle the closer ten: 20."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9114,
+  "set": {
+   "concrete": [
+    "Put a counter on 45 on your desk number line, 40 to 50.",
+    "Count the jumps back to 40: 5.",
+    "Count the jumps on to 50: 5.",
+    "45 is halfway. Halfway goes up to 50."
+   ],
+   "visual": [
+    "Point to the orange arrow at 45.",
+    "Point to the red halfway mark, 45.",
+    "Halfway goes up. Circle 50."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Visual points to the slide number line; no bracket asides; Circle wording."
+ },
+ {
+  "id": 9115,
+  "set": {
+   "concrete": [
+    "Put a counter on 145 on your desk number line, 140 to 150.",
+    "Count the jumps back to 140.",
+    "Count the jumps on to 150.",
+    "Say if it is before, on or past halfway, 145."
+   ],
+   "visual": [
+    "Draw a line from 140 to 150 with 145 in the middle.",
+    "Mark 145.",
+    "Circle the ten it rounds to."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit slide: removed the answer 150 and bracket asides."
+ },
+ {
+  "id": 9116,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Put a counter on each number on your desk number line, 750 to 770.",
+    "Keep the cards where 760 is the closest ten."
+   ],
+   "visual": [
+    "Draw a line 750 to 770 with 755 and 765 in red.",
+    "Mark each number.",
+    "Circle each number that is closest to 760."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Cards are now made before they are kept."
+ },
+ {
+  "id": 9117,
+  "set": {
+   "visual": [
+    "Draw a short line for each: 40 to 50, 70 to 80, 90 to 100.",
+    "Mark the number on each line.",
+    "Circle the closer ten."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle wording; one action per line."
+ },
+ {
+  "id": 9118,
+  "set": {
+   "concrete": [
+    "Put a counter on 712 on your desk number line, 710 to 720.",
+    "Do the same for 125 on a line from 120 to 130.",
+    "Do the same for 697 on a line from 690 to 700.",
+    "Count the jumps to each ten."
+   ],
+   "visual": [
+    "Draw a short line for each: 710 to 720, 120 to 130, 690 to 700.",
+    "Mark the number on each line.",
+    "Circle the closer ten."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: removed the answers; concrete matches the number line tool."
+ },
+ {
+  "id": 9119,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Put a counter on each number on your desk number line, 370 to 390.",
+    "Keep the cards where 380 is the closest ten."
+   ],
+   "visual": [
+    "Draw a line 370 to 390.",
+    "Mark 375 and 385 in red.",
+    "Circle each number that is closest to 380."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: removed the answer range; cards are made first."
+ },
+ {
+  "id": 9120,
+  "set": {
+   "concrete": [
+    "Put a counter on 562 on your desk number line, 560 to 570.",
+    "Count the jumps back to 560.",
+    "Count the jumps on to 570."
+   ],
+   "visual": [
+    "Draw a line from 560 to 570 with 565 in the middle.",
+    "Mark 562.",
+    "Circle the closer ten."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: removed the answer and bracket asides."
+ },
+ {
+  "id": 9121,
+  "set": {
+   "concrete": [
+    "Use your desk number line, 40 to 60.",
+    "Put a counter on 49.",
+    "Move it forward one number at a time.",
+    "Stop at the last number that still rounds to 50."
+   ],
+   "visual": [
+    "Draw a line 40 to 60.",
+    "Mark 55 in red.",
+    "Shade every number that rounds to 50."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: removed the answer 54."
+ },
+ {
+  "id": 9073,
+  "set": {
+   "visual": [
+    "Point to the long hand on the clock.",
+    "Point to the 1, 2 and 3. Count 5, 10, 15.",
+    "Point to the short hand just past the 7."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Students cannot write on the slide clock; point to it."
+ },
+ {
+  "id": 9074,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon",
+      "octagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a pentagon and an octagon.",
+    "Number the sides of each shape.",
+    "Add the last numbers: 5 + 8 = 13."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tool now shows the 2 shapes; slide shows no shapes, so students draw them."
+ },
+ {
+  "id": 9075,
+  "set": {
+   "concrete": [
+    "Lay out a QR 1 bill and 50 dh, 25 dh and 5 dh coins.",
+    "Count the coins: 50, 75, 80 dh.",
+    "Put the QR 1 with them: QR 1 and 80 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      50,
+      25,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 dh.",
+    "Jump 100 for QR 1, then 50, 25 and 5.",
+    "You land on 180 dh: QR 1 and 80 dh."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Money steps in QR and dh as on the slide; tools match."
+ },
+ {
+  "id": 9077,
+  "set": {
+   "concrete": [
+    "Build 628 with base 10: 6 flats, 2 rods and 8 cubes.",
+    "Add 2 cubes to make one more rod: 630.",
+    "628 needs only 2 more, so it is closer to 630."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No question; one action per line."
+ },
+ {
+  "id": 9078,
+  "set": {
+   "visual": [
+    "Draw a Th H T O chart.",
+    "Write one digit of 3,851 in each column.",
+    "Read the H column: 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "Th",
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": "3851"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now shows a place value chart; no pipes."
+ },
+ {
+  "id": 9079,
+  "set": {
+   "concrete": [
+    "Build 2,478 with place value counters.",
+    "Take away 8 ones to make 2,470: 8 moves.",
+    "Add 2 ones to make 2,480: 2 moves.",
+    "Fewer moves is closer: 2,480."
+   ],
+   "visual": [
+    "Point to the orange arrow at 2,478.",
+    "Point to the red halfway mark, 2,475.",
+    "2,478 is after halfway. Circle 2,480."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2470,
+     "to": 2480,
+     "step": 1,
+     "labels": [
+      2470,
+      2475,
+      2480
+     ],
+     "marks": [
+      2478
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Visual points to the slide line; clear counter moves; tool is a number line."
+ },
+ {
+  "id": 9080,
+  "set": {
+   "visual": [
+    "Point to the orange arrow at 2,478.",
+    "Point to the red halfway mark, 2,450.",
+    "2,478 is after halfway. Circle 2,500."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2400,
+     "to": 2500,
+     "step": 10,
+     "labels": [
+      2400,
+      2450,
+      2500
+     ],
+     "marks": [
+      2478
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual points to the slide line; tool is a number line."
+ },
+ {
+  "id": 9081,
+  "set": {
+   "concrete": [
+    "Put a counter on 2,478 on your desk number line, 2,000 to 3,000.",
+    "It is before halfway, 2,500.",
+    "Slide the counter back to 2,000."
+   ],
+   "visual": [
+    "Point to the orange arrow at 2,478.",
+    "Point to the red halfway mark, 2,500.",
+    "2,478 is before halfway. Circle 2,000."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2000,
+     "to": 3000,
+     "step": 100,
+     "labels": [
+      2000,
+      2500,
+      3000
+     ],
+     "marks": [
+      2478
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture",
+   "tool"
+  ],
+  "why": "Not the first number-line card: desk line only; visual points to the slide line."
+ },
+ {
+  "id": 9082,
+  "set": {
+   "visual": [
+    "Point to the orange arrow at 5,836.",
+    "Point to the red halfway mark, 5,835.",
+    "5,836 is after halfway. Circle 5,840."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already marks 5,836; point to it."
+ },
+ {
+  "id": 9083,
+  "set": {
+   "visual": [
+    "Point to the orange arrow at 9,515.",
+    "Write 9,500 and 9,600 in the end boxes.",
+    "Point to the red halfway mark, 9,550.",
+    "9,515 is before halfway. Circle 9,500."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 9500,
+     "to": 9600,
+     "step": 10,
+     "labels": [
+      9500,
+      9550,
+      9600
+     ],
+     "marks": [
+      9515
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual points to the slide line; tool is a number line."
+ },
+ {
+  "id": 9084,
+  "set": {
+   "visual": [
+    "Point to the orange arrow on the red halfway mark, 9,515.",
+    "Halfway goes to the next 10: circle 9,520."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the line; point to it."
+ },
+ {
+  "id": 9085,
+  "set": {
+   "concrete": [
+    "Build 9,515 with place value counters.",
+    "Look at the hundreds: 5. 5 or more rounds up.",
+    "The next thousand after 9,000 is 10,000."
+   ],
+   "visual": [
+    "Point to the orange arrow at 9,515 on the top line.",
+    "Point to the red halfway mark, 9,500.",
+    "Point to the bottom line: 9,515 is just past 9,500.",
+    "Circle 10,000."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 9000,
+     "to": 10000,
+     "step": 100,
+     "labels": [
+      9000,
+      9500,
+      10000
+     ],
+     "marks": [
+      9515
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps now show why 9,515 rounds up; visual points to the 2 slide lines."
+ },
+ {
+  "id": 9086,
+  "set": {
+   "concrete": [
+    "Build 3,851 with place value counters.",
+    "Put a finger on the column after the place you round to.",
+    "5 or more rounds up. Less than 5 stays.",
+    "Round 3 times: to 10, 100 and 1,000."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete is now hands-on."
+ },
+ {
+  "id": 9087,
+  "set": {
+   "visual": [
+    "Point to the orange arrow at 3,452.",
+    "Point to the red halfway mark, 3,455.",
+    "3,452 is before halfway. Circle 3,450."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already marks 3,452; point to it."
+ },
+ {
+  "id": 9088,
+  "set": {
+   "visual": [
+    "Point to the orange arrow at 7,329.",
+    "Point to the red halfway mark, 7,350.",
+    "7,329 is before halfway. Circle 7,300."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already marks 7,329; point to it."
+ },
+ {
+  "id": 9089,
+  "set": {
+   "visual": [
+    "Point to the orange arrow at 6,700.",
+    "Point to the red halfway mark, 6,500.",
+    "6,700 is after halfway. Circle 7,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already marks 6,700; point to it."
+ },
+ {
+  "id": 9090,
+  "set": {
+   "concrete": [
+    "Build 7,126 with place value counters.",
+    "Look at the ones digit.",
+    "5 or more rounds up. Less than 5 stays."
+   ],
+   "visual": [
+    "Draw a line from 7,120 to 7,130 with halfway 7,125.",
+    "Mark 7,126.",
+    "Circle the closer ten."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit slide: removed the answer 7,130."
+ },
+ {
+  "id": 9091,
+  "set": {
+   "concrete": [
+    "Put a counter on 4,996 on your desk number line, 4,900 to 5,000.",
+    "Put a counter on 2,006 on a desk number line, 2,000 to 3,000.",
+    "Look at where each counter is from halfway."
+   ],
+   "visual": [
+    "Mark 4,996 on a line from 4,900 to 5,000.",
+    "Mark 2,006 on a line from 2,000 to 3,000.",
+    "Circle the closer end on each line."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 4900,
+     "to": 5000,
+     "step": 10,
+     "labels": [
+      4900,
+      4950,
+      5000
+     ],
+     "marks": [
+      4996
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit slide: removed answers and brackets; tools match."
+ },
+ {
+  "id": 9092,
+  "set": {
+   "concrete": [
+    "Build 2,004 with place value counters.",
+    "Look at the ones, then the tens, then the hundreds.",
+    "For each, 5 or more rounds up. Less than 5 stays."
+   ],
+   "visual": [
+    "Draw 3 lines: 2,000 to 2,010, 2,000 to 2,100, 2,000 to 3,000.",
+    "Mark 2,004 on each line.",
+    "Circle the closer end on each line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: removed the answers and brackets."
+ },
+ {
+  "id": 9093,
+  "set": {
+   "concrete": [
+    "Put a counter on 8,962 on your desk number line, 8,900 to 9,000.",
+    "Put a counter on 1,705 on a line from 1,000 to 2,000.",
+    "Put a counter on 7,511 on a line from 7,000 to 8,000.",
+    "Look at where each counter is from halfway."
+   ],
+   "visual": [
+    "Mark each number on its own line.",
+    "Circle the closer end each time."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete now uses the desk number line the tool shows."
+ },
+ {
+  "id": 9094,
+  "set": {
+   "concrete": [
+    "Write the 6 numbers on cards.",
+    "Put each card on your desk number line, 4,000 to 6,000.",
+    "Keep the cards that are closest to 5,000."
+   ],
+   "visual": [
+    "Draw 4,000 to 6,000 with halfway marks 4,500 and 5,500.",
+    "Mark each of the 6 numbers.",
+    "Circle the numbers closest to 5,000."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 4000,
+     "to": 6000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      4499,
+      4500,
+      4950,
+      5050,
+      5499,
+      5500
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: removed the answer range; tools match."
+ },
+ {
+  "id": 9095,
+  "set": {
+   "concrete": [
+    "Build 4,549 with place value counters.",
+    "Look at the tens digit.",
+    "5 or more rounds up. Less than 5 stays.",
+    "Start from 4,549, not from 4,550."
+   ],
+   "visual": [
+    "Draw a line from 4,500 to 4,600 with halfway 4,550.",
+    "Mark 4,549.",
+    "Circle the closer hundred."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: removed the answer 4,500."
+ },
+ {
+  "id": 9096,
+  "set": {
+   "concrete": [
+    "Write number cards from 2,500 to 2,700 in 50s.",
+    "Keep each card that rounds to 2,600.",
+    "Check the cards you kept also round to 3,000."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 2500,
+     "to": 2700,
+     "step": 50,
+     "labels": "all"
+    }
+   ],
+   "visual": [
+    "Draw a line from 2,500 to 2,700.",
+    "Shade the numbers that round to 2,600.",
+    "Pick any number in the shaded part."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2500,
+     "to": 2700,
+     "step": 50,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: removed the answer range and questions; tools match."
+ }
+]

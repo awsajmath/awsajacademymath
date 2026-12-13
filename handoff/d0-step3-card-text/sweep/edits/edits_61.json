@@ -1,0 +1,3649 @@
+[
+ {
+  "id": 8834,
+  "set": {
+   "visual": [
+    "Draw 7 rows of 3 dots.",
+    "Circle 5 rows: 15.",
+    "Add 2 more rows: 21."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "the circle step now says Circle."
+ },
+ {
+  "id": 8835,
+  "set": {
+   "concrete": [
+    "Put out 5 bills of QR 1. Each bill is 100 dh.",
+    "Take away 1 bill: 400 dh.",
+    "Exchange 1 bill for two 50 dh coins.",
+    "Take away 1 coin: 350 dh."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Money word now bills."
+ },
+ {
+  "id": 8837,
+  "set": {
+   "concrete": [
+    "Make 356 and 128 with base 10 blocks.",
+    "Put the cubes together: 14. Exchange 10 cubes for 1 rod.",
+    "Count: 4 flats, 8 rods, 4 cubes: 484."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 356,
+     "b": 128,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw quick pictures of 356 and 128.",
+    "Circle 10 ones and move them to the tens.",
+    "Read 484."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 356,
+     "b": 128,
+     "op": "+",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers now use base 10 blocks with a matching tool; the circle step now says Circle."
+ },
+ {
+  "id": 8838,
+  "set": {
+   "visual": [
+    "Point to the strip of squares.",
+    "Count the squares: 1, 2, 3, 4, 5.",
+    "The last number is the length: 5 cm."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the strip, so students point to it."
+ },
+ {
+  "id": 8839,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      16,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows cubes like the step."
+ },
+ {
+  "id": 8840,
+  "set": {
+   "visual": [
+    "Draw a 4 by 3 rectangle on the grid.",
+    "Trace around the edge in red: perimeter.",
+    "Color inside in blue: the space inside."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual step now names the 4 by 3 grid rectangle the tool opens."
+ },
+ {
+  "id": 8841,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 25,
+     "start": 0,
+     "end": 24
+    }
+   ],
+   "visual": [
+    "Point to the 4 labels: 9, 3, 9, 3.",
+    "Check off each side as you add it.",
+    "9 + 3 + 9 + 3 = 24 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      9,
+      3,
+      9,
+      3
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already labels all 4 sides; tools now match straws and the 9 by 3 rectangle."
+ },
+ {
+  "id": 8842,
+  "set": {
+   "visual": [
+    "Point to the red tally marks on each side.",
+    "Count the tallies: 4, 2, 4, 2.",
+    "Add: 12 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      4,
+      2,
+      4,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the red tallies; perimeter tool sides fixed to 4, 2, 4, 2."
+ },
+ {
+  "id": 8843,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      1,
+      3,
+      2,
+      1,
+      3,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Perimeter tool sides fixed to the L shape."
+ },
+ {
+  "id": 8844,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      5,
+      2,
+      5,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Perimeter tool sides fixed to 5, 2, 5, 2."
+ },
+ {
+  "id": 8845,
+  "set": {
+   "visual": [
+    "Point to the 4 by 3 rectangle.",
+    "Tally each edge, 2 tallies on each corner square.",
+    "Count the tallies: 14, not 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      4,
+      3,
+      4,
+      3
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rectangle; perimeter tool sides fixed."
+ },
+ {
+  "id": 8846,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      3,
+      2,
+      2,
+      2,
+      1,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Perimeter tool sides fixed to the L shape."
+ },
+ {
+  "id": 8847,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Perimeter tool sides fixed to 3, 3, 3, 3."
+ },
+ {
+  "id": 8848,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 14
+    }
+   ],
+   "visual": [
+    "Write a length on every side.",
+    "Circle the 2 sides that make 7.",
+    "Add the other 2: 14 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      5,
+      2,
+      5,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool now shows the straw lengths; the circle step now says Circle; perimeter sides fixed."
+ },
+ {
+  "id": 8849,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 32,
+     "step": 4,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       8,
+       "+4"
+      ],
+      [
+       8,
+       12,
+       "+4"
+      ],
+      [
+       12,
+       16,
+       "+4"
+      ],
+      [
+       16,
+       20,
+       "+4"
+      ],
+      [
+       20,
+       24,
+       "+4"
+      ],
+      [
+       24,
+       28,
+       "+4"
+      ],
+      [
+       28,
+       32,
+       "+4"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each of the 8 sides of the octagon.",
+    "Say 4 cm for each side.",
+    "Count in 4s around it: 4, 8, ... 32 cm."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the octagon; concrete tool now shows the straws in a line."
+ },
+ {
+  "id": 8850,
+  "set": {
+   "concrete": [
+    "Build a 7 by 2 rectangle with tiles.",
+    "Lay 1 cm cubes along all 4 edges.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Tally each side: 7, 2, 7, 2.",
+    "Add the two 7s, then the two 2s.",
+    "Add the two totals."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      7,
+      2,
+      7,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer removed; perimeter sides fixed."
+ },
+ {
+  "id": 8851,
+  "set": {
+   "concrete": [
+    "Build a 6 by 2 rectangle with square tiles.",
+    "Lay 1 cm cubes along all 4 edges.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "areatiles",
+     "cols": 8,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Tally each side: 6, 2, 6, 2.",
+    "Add the two 6s, then the two 2s.",
+    "Add the two totals."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      6,
+      2,
+      6,
+      2
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; tiles and tools now match the 6 by 2 grid rectangle."
+ },
+ {
+  "id": 8852,
+  "set": {
+   "concrete": [
+    "Cut 2 strips of 7 cm and 2 strips of 4 cm.",
+    "Make the rectangle with them.",
+    "Lay them end to end.",
+    "Measure with a ruler."
+   ],
+   "visual": [
+    "Write 7 cm and 4 cm on the 2 sides with no label.",
+    "Draw a number line. Jump 7, 4, 7, 4.",
+    "Read where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 1,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       7,
+       "+7"
+      ],
+      [
+       7,
+       11,
+       "+4"
+      ],
+      [
+       11,
+       18,
+       "+7"
+      ],
+      [
+       18,
+       22,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; visual step now names the number line the tool opens."
+ },
+ {
+  "id": 8853,
+  "set": {
+   "concrete": [
+    "Build the L with 14 square tiles.",
+    "Put a counter on the top left corner.",
+    "Walk it around the edge. Count each 1 cm."
+   ],
+   "visual": [
+    "Number the 6 sides.",
+    "Write each length: 2, 2, 3, 2, 5, 4.",
+    "Add the 6 lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      2,
+      2,
+      3,
+      2,
+      5,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; perimeter sides fixed."
+ },
+ {
+  "id": 8854,
+  "set": {
+   "concrete": [
+    "Build the C with 10 square tiles.",
+    "Lay 1 cm cubes along every outside edge, inside the gap too.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Number the 8 sides.",
+    "Write each length: 4, 1, 3, 2, 3, 1, 4, 4.",
+    "Add the 8 lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      4,
+      1,
+      3,
+      2,
+      3,
+      1,
+      4,
+      4
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; perimeter sides fixed."
+ },
+ {
+  "id": 8856,
+  "set": {
+   "concrete": [
+    "Build the L with 8 square tiles.",
+    "Walk a counter around the edge from a corner.",
+    "Count each 1 cm."
+   ],
+   "visual": [
+    "Number the 6 sides.",
+    "Write each length: 2, 2, 2, 1, 4, 3.",
+    "Add the 6 lengths."
+   ],
+   "visual_tool": [
+    {
+     "k": "perimeter",
+     "sides": [
+      2,
+      2,
+      2,
+      1,
+      4,
+      3
+     ],
+     "show": "perimeter",
+     "units": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; perimeter sides fixed."
+ },
+ {
+  "id": 8857,
+  "set": {
+   "concrete": [
+    "Make 7 cube sticks of 6 cubes.",
+    "Lay them in 7 rows.",
+    "Count in 6s: 6, 12, 18, 24, 30, 36, 42."
+   ],
+   "visual": [
+    "Draw 7 rows of 6 dots.",
+    "Circle 5 rows: 30.",
+    "Circle the other 2 rows: 12."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "42 loose counters replaced by cube sticks; the circle step now says Circle."
+ },
+ {
+  "id": 8862,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across 1 line.",
+    "Slide it up 2 lines."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor walk on a Check card: counter on a printed grid."
+ },
+ {
+  "id": 8863,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across 3 lines.",
+    "Slide it up 1 line."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor walk on a Check card: counter on a printed grid."
+ },
+ {
+  "id": 8864,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across 3 lines.",
+    "Slide it up 7 lines."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Only the first card uses the floor: counter on a printed grid."
+ },
+ {
+  "id": 8867,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "For G, slide it up 5.",
+    "Put a new counter on 0.",
+    "For H, slide it across 5."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "Only the first card uses the floor: counter on a printed grid."
+ },
+ {
+  "id": 8871,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across 4 lines.",
+    "Slide it up 2 lines."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor walk on a You Do card: counter on a printed grid."
+ },
+ {
+  "id": 8874,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "For G, slide it 0 across and 5 up.",
+    "For H, slide it 9 across and 0 up.",
+    "For J, slide it 7 across and 8 up."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor walk on a You Do card: counter on a printed grid."
+ },
+ {
+  "id": 8879,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across 5 lines.",
+    "Slide it up 2 lines."
+   ]
+  },
+  "kinds": [
+   "floor"
+  ],
+  "why": "No floor walk on an Exit card: counter on a printed grid."
+ },
+ {
+  "id": 8880,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed grid.",
+    "Slide it across 0 lines.",
+    "Slide it up 3 lines."
+   ],
+   "visual": [
+    "Draw the arrows: across 0, up 3."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math"
+  ],
+  "why": "No floor walk on an Exit card; visual no longer gives the answer."
+ },
+ {
+  "id": 8881,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 7 cubes.",
+    "Lay them in 8 rows.",
+    "Count 5 rows: 35. Count 3 rows: 21.",
+    "Add: 56."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 7,
+     "showTotal": true
+    }
+   ],
+   "visual": [
+    "Draw 8 rows of 7 dots.",
+    "Draw a line after row 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 7,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "56 loose counters replaced by cube sticks; array tool split was a column split, not rows."
+ },
+ {
+  "id": 8882,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:10.",
+    "Move the minute hand 4 jumps of 5 minutes.",
+    "Read the time: 4:30."
+   ],
+   "visual": [
+    "Draw a minute line from 10 to 30.",
+    "Jump 20 from 10 to 30: 4:30."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 30,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       10,
+       30,
+       "+20"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete split into one action per line; visual tool now shows the minute jump from 10 to 30."
+ },
+ {
+  "id": 8883,
+  "set": {
+   "concrete": [
+    "Make 12, 8 and 6 with cubes.",
+    "Join 12 and 8: a tower of 20.",
+    "Put 6 next to it: 26."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      20,
+      6
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows cubes like the step."
+ },
+ {
+  "id": 8884,
+  "set": {
+   "visual": [
+    "Draw a number line.",
+    "Jump 30 from 63 to 93.",
+    "Jump back 1 to 92."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 60,
+     "to": 95,
+     "step": 1,
+     "labels": [
+      60,
+      63,
+      92,
+      93
+     ],
+     "jumps": [
+      [
+       63,
+       93,
+       "+30"
+      ],
+      [
+       93,
+       92,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual is now a number line picture with a matching tool."
+ },
+ {
+  "id": 8885,
+  "set": {
+   "visual": [
+    "Point to the hexagon.",
+    "Number each side 1 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "hexagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the hexagon; visual tool now shows a hexagon."
+ },
+ {
+  "id": 8886,
+  "set": {
+   "concrete": [
+    "Make a 5 by 2 rectangle on a geoboard.",
+    "Count the spaces along each side: 5, 2, 5, 2.",
+    "Add: 14."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "perimeter"
+     ]
+    }
+   ],
+   "visual": [
+    "Write 5 cm and 2 cm on the 2 sides with no label.",
+    "Add: 5 + 2 + 5 + 2."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide labels 2 sides already; concrete now a geoboard 5 by 2 rectangle with a matching tool."
+ },
+ {
+  "id": 8887,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "square"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 sides of shape A.",
+    "Point to the 4 sides of shape B.",
+    "Circle the shape with 4 equal sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle",
+      "square"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide has no side lengths and shows A rectangle, B square; tools in slide order."
+ },
+ {
+  "id": 8888,
+  "set": {
+   "concrete": [
+    "Run a finger around each shape card.",
+    "Look for a gap or a curve.",
+    "Put the cards in 2 piles: polygon, not a polygon."
+   ],
+   "visual": [
+    "Point to the gap in shape C.",
+    "Point to the curve in shape B and in shape E.",
+    "Circle A, D and F: closed, with all straight sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "circle",
+      "hexagon",
+      {
+       "name": "pentagon",
+       "regular": false
+      }
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Questions removed; visual names the real slide shapes; visual tool matches."
+ },
+ {
+  "id": 8889,
+  "set": {
+   "concrete": [
+    "Join 4 equal straws into a square.",
+    "Push the square into a rhombus.",
+    "The sides stay equal. The corners change."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "rhombus"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the small line on each side: all 4 sides are equal.",
+    "Color the 2 sharp angles and the 2 wide angles."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already marks the equal sides; bracket aside removed; tool shows square and rhombus."
+ },
+ {
+  "id": 8890,
+  "set": {
+   "concrete": [
+    "Hold an octagon shape.",
+    "Put a counter on each side: 8."
+   ],
+   "visual": [
+    "Point to each side of the octagon.",
+    "Number the sides 1 to 8."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the octagon; one action per line."
+ },
+ {
+  "id": 8891,
+  "set": {
+   "concrete": [
+    "Make the plus shape on a geoboard with a band.",
+    "Count the sides: 12 equal sides.",
+    "Look at the corners: some point in, some point out."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 4,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the plus shape.",
+    "Color the 4 corners that point in."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 4,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Tools now show the plus shape; slide already shows the plus."
+ },
+ {
+  "id": 8892,
+  "set": {
+   "concrete": [
+    "Lay a paper strip on each side of a shape card.",
+    "Put a paper corner on each angle.",
+    "Put the cards in 2 piles: regular, irregular."
+   ],
+   "visual": [
+    "Mark the equal sides on each shape with a small line.",
+    "Circle a shape only if all its sides and all its angles are equal."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "One action per line; Circle and mark wording fixed."
+ },
+ {
+  "id": 8894,
+  "set": {
+   "concrete": [
+    "Hold a pentagon.",
+    "Put a counter on each side: 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete split into one action per line."
+ },
+ {
+  "id": 8895,
+  "set": {
+   "visual": [
+    "Circle the curved side."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "semicircle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "the circle step now says Circle; visual tool now shows a curved side."
+ },
+ {
+  "id": 8896,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each side of the L shape.",
+    "Number the sides 1 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Geoboard now shows the L shape; slide already shows the L."
+ },
+ {
+  "id": 8897,
+  "set": {
+   "concrete": [
+    "Make a shape with 8 sides on a geoboard.",
+    "Count the sides: 8."
+   ],
+   "visual": [
+    "Draw a shape with 8 straight sides.",
+    "Number the sides 1 to 8."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete now names the geoboard the tool opens; visual is a picture step."
+ },
+ {
+  "id": 8898,
+  "set": {
+   "visual": [
+    "Point to a long side and a short side.",
+    "Mark each right angle with a small square."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows no lengths; visual tool now shows the rectangle."
+ },
+ {
+  "id": 8900,
+  "set": {
+   "visual": [
+    "Join 3 dots to make a triangle.",
+    "Join 5 dots to make a pentagon."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 8901,
+  "set": {
+   "concrete": [
+    "Hold an octagon shape.",
+    "Put a counter on each side: 8.",
+    "Lay a paper strip on each side to compare the lengths."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete needs 2 to 4 hands-on lines."
+ },
+ {
+  "id": 8902,
+  "set": {
+   "concrete": [
+    "Lay 5 strips of 5 cm around a pentagon.",
+    "Put the strips end to end.",
+    "Count in 5s along the strips."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete needs 2 to 4 lines; no Exit answer given."
+ },
+ {
+  "id": 8903,
+  "set": {
+   "concrete": [
+    "Lay 8 strips of 4 inches around an octagon.",
+    "Put the strips end to end.",
+    "Count in 4s along the strips."
+   ],
+   "visual": [
+    "Write 4 on every side.",
+    "Count in 4s around the octagon."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer removed."
+ },
+ {
+  "id": 8904,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 7 cubes.",
+    "Lay them in 8 rows.",
+    "Count in 7s: 7, 14, 21, 28, 35, 42, 49, 56."
+   ],
+   "visual": [
+    "Draw an 8 by 7 array of dots.",
+    "Count row by row."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "56 loose counters replaced by cube sticks; a 8 fixed to an 8."
+ },
+ {
+  "id": 8905,
+  "set": {
+   "concrete": [
+    "Fold a strip into 8 equal parts.",
+    "Shade 3 parts.",
+    "Say: 3 out of 8 parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the parts: 1 to 8.",
+    "Count the shaded parts: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the bar; students point to it."
+ },
+ {
+  "id": 8906,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 4,
+     "each": 6,
+     "total": "?",
+     "answer": 24,
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Draw a square.",
+    "Write 6 on every side.",
+    "4 × 6 = 24."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Tool now shows 4 straws of 6 cm; one action per line."
+ },
+ {
+  "id": 8907,
+  "set": {
+   "concrete": [
+    "Put a counter on 4,362 on your desk number line, 4,300 to 4,400.",
+    "Find halfway: 4,350. 4,362 is past it.",
+    "Slide the counter to the nearer hundred: 4,400."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed from the step."
+ },
+ {
+  "id": 8908,
+  "set": {
+   "concrete": [
+    "Put a QR 1 bill next to 2 coins of 50 dh.",
+    "They are worth the same."
+   ],
+   "visual": [
+    "Draw 2 lines, one under the other.",
+    "Mark QR 0 and QR 1 on the top line.",
+    "Mark 0 dh and 100 dh under them."
+   ],
+   "visual_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 1,
+      "step": 1,
+      "label": "QR"
+     },
+     "bottom": {
+      "from": 0,
+      "to": 100,
+      "step": 100,
+      "label": "dh"
+     },
+     "pairs": [
+      [
+       1,
+       "?"
+      ]
+     ],
+     "answers": [
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "money word now bills; visual now a double number line for QR 1 = 100 dh."
+ },
+ {
+  "id": 8909,
+  "set": {
+   "concrete": [
+    "Make 34 dh with play coins: 3 coins of 10 dh.",
+    "Add 4 coins of 1 dh.",
+    "Count on: 10, 20, 30, 31, 32, 33, 34 dh."
+   ],
+   "visual": [
+    "Point to the 3 full columns: 10, 20, 30.",
+    "Draw a number line. Jump 10 three times, then 1 four times.",
+    "Land on 34 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 35,
+     "step": 5,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       10,
+       "+10"
+      ],
+      [
+       10,
+       20,
+       "+10"
+      ],
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       31,
+       "+1"
+      ],
+      [
+       31,
+       32,
+       "+1"
+      ],
+      [
+       32,
+       33,
+       "+1"
+      ],
+      [
+       33,
+       34,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete now builds 34 dh with coins like the tool; visual points to the slide square."
+ },
+ {
+  "id": 8911,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 2 in H, 3 in T and 4 in O.",
+    "Read it: QR 2 and 34 dh is 234 dh."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide has no chart; visual now names the H T O chart the tool opens."
+ },
+ {
+  "id": 8912,
+  "set": {
+   "concrete": [
+    "Lay the bills in one row and the coins in another.",
+    "Count the bills: QR 5.",
+    "Count on the coins, biggest first: 87 dh.",
+    "Say: QR 5 and 87 dh."
+   ],
+   "visual": [
+    "Draw a chart with 4 columns: riyals tens, riyals ones, dirhams tens, dirhams ones.",
+    "Write 5 under riyals and 87 under dirhams."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "money word now bills; bracket aside removed."
+ },
+ {
+  "id": 8913,
+  "set": {
+   "concrete": [
+    "Make A: a QR 1 bill and a 10 dh coin.",
+    "Make B: a QR 1 bill and a 1 dh coin.",
+    "10 dh is 1 ten of dirhams. 1 dh is 1 one."
+   ],
+   "visual": [
+    "Write both in a riyals and dirhams chart.",
+    "A: dirhams 1 ten, 0 ones. B: 0 tens, 1 one."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "money word now bills; one action per line."
+ },
+ {
+  "id": 8914,
+  "set": {
+   "concrete": [
+    "Lay the bills in one row and the coins in another.",
+    "Count the bills: QR 13.",
+    "Count on the coins: 5 dh.",
+    "Say: QR 13 and 5 dh."
+   ],
+   "visual": [
+    "Point to the riyals and dirhams chart.",
+    "Write 1 in riyals Tens and 3 in riyals Ones.",
+    "Write 0 in dirhams Tens and 5 in dirhams Ones."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the chart; money word now bills."
+ },
+ {
+  "id": 8916,
+  "set": {
+   "concrete": [
+    "Make 59 dh with 5 coins of 10 dh.",
+    "Add 9 coins of 1 dh.",
+    "Count on: 10, 20, 30, 40, 50, then 51 to 59 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [],
+     "coins": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Point to the 5 full columns: 50.",
+    "Point to the 9 extra squares.",
+    "Draw a number line. Jump 50, then 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 60,
+     "step": 10,
+     "labels": "ends",
+     "jumps": [
+      [
+       0,
+       50,
+       "+50"
+      ],
+      [
+       50,
+       59,
+       "+9"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "Slide already shows the shading; concrete now uses coins in tens and ones like the tool."
+ },
+ {
+  "id": 8917,
+  "set": {
+   "concrete": [
+    "Lay the bills in one row and the coins in another.",
+    "Count the bills: QR 6.",
+    "Count on the coins: 30 dh.",
+    "Say: QR 6 and 30 dh."
+   ],
+   "visual": [
+    "Draw a chart with 4 columns: riyals tens, riyals ones, dirhams tens, dirhams ones.",
+    "Write 6 under riyals and 30 under dirhams."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "money word now bills; bracket aside removed."
+ },
+ {
+  "id": 8918,
+  "set": {
+   "concrete": [
+    "Lay the bills in one row and the coins in another.",
+    "Count the bills: QR 11.",
+    "Count on the coins, biggest first: 70 dh.",
+    "Say: QR 11 and 70 dh."
+   ],
+   "visual": [
+    "Draw a chart with 4 columns: riyals tens, riyals ones, dirhams tens, dirhams ones.",
+    "Write 11 under riyals and 70 under dirhams."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "money word now bills; bracket aside removed."
+ },
+ {
+  "id": 8919,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 7 dh: 3 bills of QR 1, a 5 dh coin and 2 coins of 1 dh.",
+    "Make the amount on each card.",
+    "Put the matching amount next to it."
+   ],
+   "visual": [
+    "Write each card in a riyals and dirhams chart.",
+    "7 dh is 7 ones, not 7 tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "QR tens",
+      "QR ones",
+      "dh tens",
+      "dh ones"
+     ],
+     "rows": [
+      "a) QR 3 + 70 dh",
+      "b) QR 3 + 7 dh",
+      "c) QR 37",
+      "d) QR 7 + 3 dh"
+     ],
+     "data": [
+      [
+       0,
+       3,
+       7,
+       0
+      ],
+      [
+       0,
+       3,
+       0,
+       7
+      ],
+      [
+       3,
+       7,
+       0,
+       0
+      ],
+      [
+       0,
+       7,
+       0,
+       3
+      ]
+     ],
+     "title": "Which is the same as QR 3 and 7 dh?"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "money word now bills, question removed; visual tool now the chart of the 4 cards."
+ },
+ {
+  "id": 8920,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 50 dh with play money.",
+    "Make the amount on each card.",
+    "Put the matching piles together."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 8921,
+  "set": {
+   "concrete": [
+    "Make Huda: a QR 5 bill and 3 coins of 25 dh.",
+    "Make Ali: a QR 1 bill and 2 coins of 10 dh.",
+    "Put the bills together: QR 6.",
+    "Put the coins together: 95 dh."
+   ],
+   "visual": [
+    "Draw a table with 2 columns: riyals and dirhams.",
+    "Write a row for Huda and a row for Ali.",
+    "Add each column."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "money word now bills; visual now names the table the tool opens."
+ },
+ {
+  "id": 8922,
+  "set": {
+   "concrete": [
+    "Lay the bills in one row and the coins in another.",
+    "Count the bills.",
+    "Count on the coins."
+   ],
+   "visual": [
+    "Draw a chart with 4 columns: riyals tens, riyals ones, dirhams tens, dirhams ones.",
+    "Write the riyals and the dirhams in the chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "QR tens",
+      "QR ones",
+      "dh tens",
+      "dh ones"
+     ],
+     "rows": [
+      "Amount"
+     ],
+     "data": [
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ]
+     ],
+     "title": "3 bills of QR 1 and 2 coins of 10 dh"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit answer removed; money word now bills; bracket aside removed."
+ },
+ {
+  "id": 8923,
+  "set": {
+   "concrete": [
+    "Lay the bills in one row and the coins in another.",
+    "Count the bills.",
+    "Count on the coins."
+   ],
+   "visual": [
+    "Draw a chart with 4 columns: riyals tens, riyals ones, dirhams tens, dirhams ones.",
+    "Write the riyals and the dirhams in the chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "QR tens",
+      "QR ones",
+      "dh tens",
+      "dh ones"
+     ],
+     "rows": [
+      "Amount"
+     ],
+     "data": [
+      [
+       "?",
+       "?",
+       "?",
+       "?"
+      ]
+     ],
+     "title": "4 bills of QR 1 and one 5 dh coin"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit answer removed; money word now bills; bracket aside removed."
+ },
+ {
+  "id": 8924,
+  "set": {
+   "concrete": [
+    "Make QR 1 and 10 dh with play money.",
+    "Make QR 1 and 1 dh next to it.",
+    "Compare the 2 coins."
+   ],
+   "visual": [
+    "Write both amounts in the chart.",
+    "Compare the dirhams tens and the dirhams ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer removed."
+ },
+ {
+  "id": 8925,
+  "set": {
+   "concrete": [
+    "Take play coins: 50, 25, 10, 5 and 1 dh.",
+    "Pick 4 coins.",
+    "Count them on. Try to make 110 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [],
+     "coins": [
+      50,
+      50,
+      25,
+      25,
+      10,
+      10,
+      5,
+      5
+     ],
+     "price": "110 dh",
+     "grade": 3
+    }
+   ],
+   "visual": [
+    "Draw 4 circles for the 4 coins.",
+    "Write a coin value in each circle.",
+    "Jump each value on a number line.",
+    "Check that you land on 110."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 110,
+     "step": 10,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; tools no longer show the solution."
+ },
+ {
+  "id": 8929,
+  "set": {
+   "visual": [
+    "Draw an open number line.",
+    "Jump back 20 from 352 to 332.",
+    "Jump back 7 to 325."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual now starts with drawing the number line picture."
+ },
+ {
+  "id": 8930,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 4,
+     "total": "?",
+     "answer": 24
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools swapped to 6 groups of 4 and 6 rows of 4 like the steps."
+ },
+ {
+  "id": 8931,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 5
+    }
+   ],
+   "visual": [
+    "Circle each row of 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 5,
+     "total": "?",
+     "answer": 15
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools fixed to 3 rows of 5; the circle step now says Circle."
+ },
+ {
+  "id": 8932,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partmat",
+     "whole": 7,
+     "parts": [
+      5,
+      2
+     ],
+     "start": "whole"
+    }
+   ],
+   "visual": [
+    "Draw 7 dots.",
+    "Circle 5.",
+    "Count the rest: 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 7,
+     "layout": "line",
+     "parts": [
+      5,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools now show counters and dots split 5 and 2; the circle step now says Circle."
+ },
+ {
+  "id": 8933,
+  "set": {
+   "visual": [
+    "Point to the 4 rows of 6 dots.",
+    "Point to the turned array: 6 rows of 4.",
+    "Count both arrays: 24."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows both arrays; students point to them."
+ },
+ {
+  "id": 8934,
+  "set": {
+   "visual": [
+    "Point to the 1 row of 9 dots.",
+    "Count the dots: 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 1,
+     "cols": 9
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the row; visual tool fixed to 1 row of 9."
+ },
+ {
+  "id": 8935,
+  "set": {
+   "concrete": [
+    "Lay 7 cube sticks of 6 cubes in 7 rows.",
+    "Lay a ruler under row 5.",
+    "Count each part: 5 × 6 = 30 and 2 × 6 = 12.",
+    "Add: 30 + 12 = 42."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 6
+    }
+   ],
+   "visual": [
+    "Point to the 7 rows of 6 dots.",
+    "Point to the red line after row 5.",
+    "Write 30 + 12 = 42."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "42 loose counters replaced by cube sticks; slide already shows the split; array tool now 7 rows of 6."
+ },
+ {
+  "id": 8938,
+  "set": {
+   "concrete": [
+    "Build 8 rows of 4 counters.",
+    "Lay a ruler under row 5.",
+    "Count each part: 5 × 4 = 20 and 3 × 4 = 12.",
+    "Add: 20 + 12 = 32."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 4
+    }
+   ],
+   "visual": [
+    "Point to the 8 rows of 4 dots.",
+    "Point to the red line after row 5.",
+    "Write 20 + 12 = 32."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 8,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the split; array tool now 8 rows of 4; brackets removed."
+ },
+ {
+  "id": 8943,
+  "set": {
+   "concrete": [
+    "Lay 7 cube sticks of 8 cubes in 7 rows.",
+    "Lay a ruler under row 5.",
+    "Count each part: 5 × 8 = 40 and 2 × 8 = 16.",
+    "Add: 40 + 16 = 56."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 8
+    }
+   ],
+   "visual": [
+    "Draw 7 rows of 8 dots.",
+    "Draw a red line after row 5.",
+    "Write 40 + 16 = 56."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 8
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "56 loose counters replaced by cube sticks; array tool now 7 rows of 8; brackets removed."
+ },
+ {
+  "id": 8944,
+  "set": {
+   "concrete": [
+    "Build 7 rows of 4 counters.",
+    "Lay a ruler under row 5.",
+    "Count the top 5 rows.",
+    "Count the bottom 2 rows. Add the 2 parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 4
+    }
+   ],
+   "visual": [
+    "Point to the 7 rows of 4 dots.",
+    "Point to the red line after row 5.",
+    "Write the 2 parts and add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 7,
+     "cols": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit answer removed; slide already shows the split; array tool now 7 rows of 4."
+ },
+ {
+  "id": 8947,
+  "set": {
+   "concrete": [
+    "Lay 6 cube sticks of 6 cubes in 6 rows.",
+    "Lay a ruler under row 5.",
+    "Count the top 5 rows.",
+    "Count the bottom 1 row. Add the 2 parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 6
+    }
+   ],
+   "visual": [
+    "Point to the 6 rows of 6 dots.",
+    "Point to the red line after row 5.",
+    "Write the 2 parts and add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice answers removed; cube sticks for 36; slide already shows the split."
+ },
+ {
+  "id": 8951,
+  "set": {
+   "concrete": [
+    "Lay 9 cube sticks of 6 cubes in 9 rows.",
+    "Lay a ruler under row 5.",
+    "Count the top 5 rows.",
+    "Count the bottom 4 rows. Add the 2 parts."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": 6
+    }
+   ],
+   "visual": [
+    "Point to the 9 rows of 6 dots.",
+    "Point to the red line after row 5.",
+    "Write the 2 parts and add them."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 9,
+     "cols": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice answers removed; cube sticks for 54; slide already shows the split; array tool now 9 rows of 6."
+ },
+ {
+  "id": 8939,
+  "set": {
+   "concrete": [
+    "Lay 6 cube sticks of 9 cubes on a mat.",
+    "Turn the mat a quarter turn: 9 rows of 6.",
+    "Nothing was split. Nothing was multiplied by 1."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "54 loose counters replaced by cube sticks; one action per line."
+ },
+ {
+  "id": 8940,
+  "set": {
+   "visual": [
+    "Point to the 2 rows of 5 dots.",
+    "Point to the turned array: 5 rows of 2.",
+    "Count both arrays."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows both arrays; students point to them."
+ },
+ {
+  "id": 8941,
+  "set": {
+   "concrete": [
+    "Make 65 with 6 rods and 5 cubes.",
+    "Put them in 1 group.",
+    "1 group of 65 is 65."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 65,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 1 circle.",
+    "Write 65 in it."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 1,
+     "each": 65,
+     "total": "?",
+     "answer": 65
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "65 loose pieces replaced by rods and cubes; visual tool matches the drawn group."
+ },
+ {
+  "id": 8945,
+  "set": {
+   "concrete": [
+    "Lay 4 cube sticks of 12 cubes in 4 rows.",
+    "Lay a ruler after 7 cubes in each row.",
+    "The 2 parts are 4 × 7 and 4 × 5: the same cubes."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "48 loose counters replaced by cube sticks."
+ },
+ {
+  "id": 8946,
+  "set": {
+   "concrete": [
+    "Lay 4 cube sticks of 9 cubes on a mat: 36.",
+    "Turn the mat a quarter turn.",
+    "Read it as 9 rows of 4."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "36 loose counters replaced by cube sticks; Extra Practice answer not given."
+ },
+ {
+  "id": 8949,
+  "set": {
+   "concrete": [
+    "Put 9 counters in 1 row.",
+    "Count them: 1 row of 9 is 9."
+   ],
+   "visual": [
+    "Draw 1 row of 9 dots.",
+    "Count the dots: still 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 1,
+     "cols": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Visual no longer names the answer property; tool matches the drawn row."
+ },
+ {
+  "id": 8950,
+  "set": {
+   "concrete": [
+    "Lay 5 cube sticks of 7 cubes on a mat: 35.",
+    "Turn the mat a quarter turn.",
+    "Read it as 7 rows of 5."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math"
+  ],
+  "why": "35 loose counters replaced by cube sticks; Extra Practice answer not given."
+ },
+ {
+  "id": 8952,
+  "set": {
+   "concrete": [
+    "Make 9 cube sticks of 4 cubes.",
+    "Lay them in 9 rows.",
+    "Count in 4s: 4, 8, 12, 16, 20, 24, 28, 32, 36."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "36 loose counters replaced by cube sticks."
+ },
+ {
+  "id": 8953,
+  "set": {
+   "concrete": [
+    "Make 1,000 dh with a 1,000 place value counter.",
+    "Exchange it for 10 hundreds.",
+    "Exchange 1 hundred for 10 tens.",
+    "Take away 6 hundreds and 5 tens: 350 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 650,
+     "to": 1000,
+     "step": 50,
+     "labels": "all",
+     "jumps": [
+      [
+       650,
+       700,
+       "+50"
+      ],
+      [
+       700,
+       1000,
+       "+300"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete now starts from the 1,000 counter the tool shows; visual tool starts at 650."
+ },
+ {
+  "id": 8954,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 4,
+     "each": 5,
+     "total": "?",
+     "answer": 20,
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Draw a square on grid paper.",
+    "Write 5 cm on each side.",
+    "Count in 5s: 20."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool now shows 4 straws of 5 cm; one action per line."
+ },
+ {
+  "id": 8955,
+  "set": {
+   "concrete": [
+    "Put a counter on 4,385 on your desk number line, 4,300 to 4,400.",
+    "Find halfway: 4,350. 4,385 is past it.",
+    "Slide the counter to the nearer hundred: 4,400."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed from the step."
+ },
+ {
+  "id": 8956,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Count the sides: 5."
+   ],
+   "visual": [
+    "Trace the pentagon with a finger.",
+    "Put a check mark on each side.",
+    "Count the check marks: 5."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete now names the geoboard the tool opens; one action per line."
+ },
+ {
+  "id": 8957,
+  "set": {
+   "visual": [
+    "Point to each corner of the rectangle.",
+    "Draw a small square in each corner.",
+    "Count: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ],
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rectangle; visual tool matches."
+ },
+ {
+  "id": 8958,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Count the sides and corners: 3 and 3.",
+    "It is a triangle."
+   ],
+   "visual": [
+    "Trace the triangle with a finger.",
+    "Put a check mark on each side: 3.",
+    "Tri means 3."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete now names the geoboard the tool opens; one action per line."
+ },
+ {
+  "id": 8959,
+  "set": {
+   "concrete": [
+    "Make shape A and shape B on a geoboard.",
+    "Count the sides of each shape.",
+    "Run a finger along shape C: one side is curved."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 10,
+     "shapes": [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      [
+       [
+        7,
+        0
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        5,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Trace each shape with a finger.",
+    "Put a check mark on each straight side.",
+    "Circle Yes for a shape with 4 straight sides and no curve."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 10,
+     "shapes": [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      [
+       [
+        7,
+        0
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        5,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Shape C has a curve, not a gap; geoboard now shows shapes A and B; one action per line."
+ },
+ {
+  "id": 8960,
+  "set": {
+   "concrete": [
+    "Make the rectangle on a geoboard.",
+    "Put a paper corner in each corner: 4 right angles.",
+    "Lay a ruler on the sides: opposite sides are equal."
+   ],
+   "visual": [
+    "Point to the 4 right angle marks.",
+    "Mark the equal sides with matching small lines.",
+    "Read the marks: it is a rectangle."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide already marks the right angles; one action per line; mark wording made plain."
+ },
+ {
+  "id": 8961,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Put a paper corner in each corner: no right angles.",
+    "Lay a ruler on each side: 4 equal sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        3,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Mark each side with the same small line.",
+    "Point to each corner: no right angles.",
+    "Read the marks: it is a rhombus."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Geoboard now shows the slide rhombus, not a square; one action per line."
+ },
+ {
+  "id": 8962,
+  "set": {
+   "concrete": [
+    "Make each shape on a geoboard.",
+    "Count the sides of each shape.",
+    "Keep the shapes with 4 straight sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 10,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        7,
+        0
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        5,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Trace each shape with a finger.",
+    "Put a check mark on each side.",
+    "Circle the shapes with 4 check marks."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete now names the geoboard; tool shows A as a turned square; one action per line."
+ },
+ {
+  "id": 8963,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Lay a ruler along the top and the bottom: they never meet.",
+    "Check the other 2 sides: they are not parallel."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 red arrows: these sides are parallel.",
+    "Point to the other 2 sides: they are not parallel.",
+    "Read the clue: 1 pair of parallel sides."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide already shows the parallel arrows; geoboard trapezoid now wide at the bottom like the slide."
+ },
+ {
+  "id": 8964,
+  "set": {
+   "concrete": [
+    "Make a square and a rectangle on a geoboard.",
+    "Put a paper corner in each corner of the square: 4 right angles.",
+    "Do the same for the rectangle: 4 right angles."
+   ],
+   "visual": [
+    "Point to the 4 right angle marks on the square.",
+    "Draw a rectangle. Mark its 4 right angles.",
+    "Both have 4 right angles."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide already marks the square's right angles; concrete names the geoboard the tool opens."
+ },
+ {
+  "id": 8965,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Put a paper corner in each corner.",
+    "Count the sides and the right angles."
+   ],
+   "visual": [
+    "Point to the 4 right angle marks.",
+    "Count the sides: 4.",
+    "Write 2 things you see: 4 sides, 4 right angles."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide already marks the right angles; concrete names the geoboard the tool opens."
+ },
+ {
+  "id": 8966,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Put a paper corner in each corner: 4 right angles.",
+    "Lay a ruler on each side: 4 equal sides."
+   ],
+   "visual": [
+    "Point to the 4 right angle marks.",
+    "Mark each side with the same small line.",
+    "Read the marks to name it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide already marks the right angles; one action per line; mark wording made plain."
+ },
+ {
+  "id": 8967,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Lay a ruler on each side: opposite sides are equal.",
+    "Put a paper corner in each corner: no right angles."
+   ],
+   "visual": [
+    "Point to the red arrows: 2 pairs of parallel sides.",
+    "Point to each corner: no right angles.",
+    "Read the clues to name it."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Slide already shows the parallel arrows; one action per line; mark wording made plain."
+ },
+ {
+  "id": 8968,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Put a paper corner in each corner.",
+    "Count the corners where it fits."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each small square mark.",
+    "Check the other 2 corners with a paper corner.",
+    "Count the right angles."
+   ],
+   "visual_tool": [
+    {
+     "k": "geoboard",
+     "size": 6,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     "show": [
+      "angles"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide already marks the 2 right angles; geoboard and visual tool now show the slide shape."
+ },
+ {
+  "id": 8969,
+  "set": {
+   "concrete": [
+    "Make each shape on a geoboard.",
+    "Put a paper corner in each corner.",
+    "Lay a ruler on the sides to compare lengths.",
+    "Keep the rectangles, rhombuses and squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 11,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        7,
+        0
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        7,
+        4
+       ],
+       [
+        5,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        4
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        8,
+        8
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        9,
+        5
+       ],
+       [
+        10,
+        5
+       ],
+       [
+        10,
+        9
+       ],
+       [
+        9,
+        9
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the right angle marks on A, E and F.",
+    "Mark the equal sides on each shape.",
+    "Circle the shapes you keep."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete names the geoboard; tool shows the kept slide shapes; slide already marks right angles."
+ },
+ {
+  "id": 8970,
+  "set": {
+   "concrete": [
+    "Make a square on a geoboard.",
+    "Make a kite on a geoboard.",
+    "Make a triangle and a pentagon."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete now names the geoboard the tool opens."
+ },
+ {
+  "id": 8971,
+  "set": {
+   "concrete": [
+    "Make each shape on a geoboard.",
+    "Put a paper corner in each corner.",
+    "Lay a ruler on the sides to compare lengths.",
+    "Keep the rectangles, rhombuses and squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 11,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      [
+       [
+        6,
+        0
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        9,
+        2
+       ],
+       [
+        5,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        8,
+        9
+       ],
+       [
+        3,
+        9
+       ]
+      ],
+      [
+       [
+        9,
+        3
+       ],
+       [
+        10,
+        4
+       ],
+       [
+        9,
+        7
+       ],
+       [
+        8,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the right angle marks on A.",
+    "Mark the equal sides on each shape.",
+    "Circle the shapes you keep."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "trapezoid",
+      "rhombus",
+      "kite"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps",
+   "math"
+  ],
+  "why": "Concrete names the geoboard with the 4 slide shapes; names hidden on the Exit visual tool."
+ },
+ {
+  "id": 8972,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard.",
+    "Lay a ruler along the top and the bottom.",
+    "Look: the 2 lines never meet."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 red arrows.",
+    "Count the sides.",
+    "Write 2 things you see."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; geoboard trapezoid matches the slide; slide already shows the arrows."
+ },
+ {
+  "id": 8973,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard: 4 equal sides.",
+    "Put a paper corner in each corner: no right angles."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 9,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        8,
+        4
+       ],
+       [
+        3,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a square next to the shape.",
+    "Mark the 4 right angles on the square.",
+    "Look for right angles on the slide shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "rhombus"
+     ],
+     "show": [
+      "sides",
+      "angles"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Geoboard now shows the slide rhombus; visual no longer names the answer."
+ },
+ {
+  "id": 8974,
+  "set": {
+   "concrete": [
+    "Make a shape on a geoboard: 4 sides and 4 right angles.",
+    "Make 2 sides long and 2 sides short.",
+    "Compare it with the 3 names."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 6
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 6,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer removed; tools match the geoboard and grid paper."
+ }
+]

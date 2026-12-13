@@ -1,0 +1,2639 @@
+[
+ {
+  "id": 7549,
+  "set": {
+   "concrete": [
+    "Take a printed array: 7 rows of 8 dots.",
+    "Cover 2 rows. Count the 5 rows: 40.",
+    "Count the 2 rows: 16.",
+    "Add: 40 + 16 = 56."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "56 loose counters is too many; use a printed array."
+ },
+ {
+  "id": 7552,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 12 to 4: 5, 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the clock; point to it instead of drawing one."
+ },
+ {
+  "id": 7555,
+  "set": {
+   "visual": [
+    "Draw an open number line from 348 to 700.",
+    "Jump +2 to 350.",
+    "Jump +50 to 400.",
+    "Jump +300 to 700.",
+    "Add the jumps: 352."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Brackets removed; one jump per line."
+ },
+ {
+  "id": 7556,
+  "set": {
+   "visual": [
+    "Point to the jump from 2,990 to 3,000: +10.",
+    "Point to the jump from 3,000 to 3,008: +8.",
+    "Add the jumps: 10 + 8 = 18."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line and jumps; point to it."
+ },
+ {
+  "id": 7557,
+  "set": {
+   "visual": [
+    "Point to the first pair: 6 red cubes and 4 blue cubes.",
+    "Point to the next pair: 5 red and 3 blue.",
+    "Point to the last pair: 4 red and 2 blue.",
+    "Count the extra red cubes in each pair: 2."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the cube towers; point to them instead of drawing bars."
+ },
+ {
+  "id": 7558,
+  "set": {
+   "concrete": [
+    "Build 699 with base 10: 6 flats, 9 rods, 9 cubes.",
+    "Take away 347: 3 flats, 4 rods, 7 cubes.",
+    "Count what is left: 352."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Towers of 7 and 3 did not match 348; build 699 − 347 with base 10."
+ },
+ {
+  "id": 7559,
+  "set": {
+   "concrete": [
+    "Put a counter on 696 on your desk number line.",
+    "Move it to 700: 4 jumps.",
+    "Move it on to 704: 4 jumps.",
+    "Add the jumps: 4 + 4 = 8."
+   ],
+   "visual": [
+    "Point to the 2 jumps on the slide line.",
+    "Write 4 in the box over 696 to 700.",
+    "Write 4 in the box over 700 to 704.",
+    "Add the jumps: 8."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Not the first number-line card: use a desk number line; point to the slide line."
+ },
+ {
+  "id": 7560,
+  "set": {
+   "visual": [
+    "Draw a place value chart: Th, H, T, O.",
+    "Draw dots for 5,899: 5, 8, 9 and 9 dots.",
+    "Cross out 1 thousand, 6 hundreds, 5 tens and 1 one.",
+    "Count the dots left: 4,248."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was only writing columns; make it a picture."
+ },
+ {
+  "id": 7562,
+  "set": {
+   "concrete": [
+    "Build 6,800 with place value counters.",
+    "Exchange and take 1 one away: 6,799.",
+    "Build 4,538. Take 1 one away: 4,537.",
+    "Both numbers are 1 less. The gap stays the same."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Towers of 8 and 5 did not use the problem's numbers."
+ },
+ {
+  "id": 7563,
+  "set": {
+   "concrete": [
+    "Put a counter on 897 on your desk number line.",
+    "Move it to 900. Count the jumps.",
+    "Move it on to 902. Count the jumps.",
+    "Add the two counts."
+   ],
+   "visual": [
+    "Point to 897, 900 and 902 on the slide line.",
+    "Write the size of each jump in its box.",
+    "Add the two jumps."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math",
+   "picture"
+  ],
+  "why": "Desk line instead of a walk, no jump sizes given away, point to the slide line."
+ },
+ {
+  "id": 7564,
+  "set": {
+   "concrete": [
+    "Take 1 from each: 5,999 and 2,144.",
+    "Build 5,999 with place value counters: 5 thousands, 9 hundreds, 9 tens, 9 ones.",
+    "Take away 2 thousands, 1 hundred, 4 tens, 4 ones.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Point to the column grid on the slide.",
+    "Subtract the ones column first.",
+    "Subtract the tens, the hundreds, then the thousands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete gave the You Do answer; visual was only writing; point to the slide grid."
+ },
+ {
+  "id": 7565,
+  "set": {
+   "concrete": [
+    "Take 3 from each: 2,999 and 1,782.",
+    "Build 2,999 with place value counters: 2 thousands, 9 hundreds, 9 tens, 9 ones.",
+    "Take away 1 thousand, 7 hundreds, 8 tens, 2 ones.",
+    "Count what is left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the You Do answer."
+ },
+ {
+  "id": 7566,
+  "set": {
+   "concrete": [
+    "Build 2,907 with place value counters.",
+    "Take away 2 thousands.",
+    "Put 1 one back.",
+    "Count what you have."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the Exit answer."
+ },
+ {
+  "id": 7567,
+  "set": {
+   "concrete": [
+    "Build 5,000 with place value counters: 5 thousands.",
+    "Exchange and take 1 one away: 4,999.",
+    "Build 3,724. Take 1 one away: 3,723.",
+    "Look: both numbers are 1 less."
+   ],
+   "visual": [
+    "Draw 2 number lines: 3,724 to 5,000 and 3,723 to 4,999.",
+    "Draw an arrow for the gap on each line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Towers of 5 and 3 did not use the problem's numbers; visual was not a picture."
+ },
+ {
+  "id": 7568,
+  "set": {
+   "concrete": [
+    "Put a counter on 1,894 on your desk number line.",
+    "Move it to 1,900. Count the jumps.",
+    "Move it on to 1,902. Count the jumps.",
+    "Add the two counts."
+   ],
+   "visual": [
+    "Point to 1,894, 1,900 and 1,902 on the slide line.",
+    "Write the size of each jump in its box.",
+    "Add the two jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer; the slide shows the line, so point to it."
+ },
+ {
+  "id": 7569,
+  "set": {
+   "concrete": [
+    "Build 2,027 with place value counters.",
+    "Take away 2 thousands.",
+    "We took 1 too many. Put 1 one back.",
+    "Count what you have."
+   ],
+   "visual": [
+    "Draw an open number line with 2,027 at the right end.",
+    "Jump back 2,000.",
+    "Jump forward 1."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer and the visual used a different method."
+ },
+ {
+  "id": 7570,
+  "set": {
+   "concrete": [
+    "Build 3,000 and 1,276 with place value counters.",
+    "Add 1 one counter to each number.",
+    "Both grew by 1. The gap stays the same."
+   ],
+   "visual": [
+    "Draw a number line with 1,276 and 3,000.",
+    "Draw an arrow for the gap.",
+    "Move both numbers 1 the same way. Draw the gap again."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Towers of 5 and 3 did not use the problem's numbers; visual was not a picture."
+ },
+ {
+  "id": 7571,
+  "set": {
+   "concrete": [
+    "Build 5,147 with place value counters.",
+    "Take away 1 thousand.",
+    "997 is 3 less than 1,000. Put 3 ones back.",
+    "Count what you have."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the answer."
+ },
+ {
+  "id": 7572,
+  "set": {
+   "visual": [
+    "Draw a number line from 4,562.",
+    "Jump back 2,000, forward 1. Circle the + 1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Ring changed to Circle."
+ },
+ {
+  "id": 7574,
+  "set": {
+   "visual": [
+    "Point to the long hand on the slide clock.",
+    "Count in 5s from 12 to 3: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the clock; point to it instead of drawing one."
+ },
+ {
+  "id": 7575,
+  "set": {
+   "concrete": [
+    "Make 604: 6 flats and 4 cubes.",
+    "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",
+    "Take away 258. Count: 346."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 604,
+     "b": 258,
+     "op": "-",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw an open number line from 258 to 604.",
+    "Jump +42 to 300.",
+    "Jump +300 to 600.",
+    "Jump +4 to 604.",
+    "Add the jumps: 42 + 300 + 4 = 346."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 258,
+     "to": 604,
+     "open": true,
+     "jumps": [
+      [
+       258,
+       300,
+       "+42"
+      ],
+      [
+       300,
+       600,
+       "+300"
+      ],
+      [
+       600,
+       604,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools swapped to match base 10 and the number line; brackets removed."
+ },
+ {
+  "id": 7576,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "524"
+    }
+   ],
+   "visual": [
+    "Point to each column of the chart on the slide.",
+    "Read it aloud: five hundred twenty-four."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "524"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the chart; point to it. Digits as a string."
+ },
+ {
+  "id": 7577,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ],
+     "shade": {
+      "2": 1,
+      "4": 2
+     }
+    }
+   ],
+   "visual": [
+    "Point to the 2 bars in box 5.",
+    "Point to where the blue shading ends on each bar.",
+    "Lay a ruler down from the end of the top shading."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      2,
+      4
+     ],
+     "shade": {
+      "2": 1,
+      "4": 2
+     },
+     "line": "1/2"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both bars; point to them. Tools now open the halves and fourths strips."
+ },
+ {
+  "id": 7578,
+  "set": {
+   "concrete": [
+    "Put 6 counters in a row, yellow side up.",
+    "Flip 2 counters to red.",
+    "Count all: 6. Count red: 2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "yellow",
+     "rows": 6
+    }
+   ],
+   "visual": [
+    "Point to the bar in box 6.",
+    "Number each part 1 to 6.",
+    "Put a check mark on each shaded part."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Cubes did not match the fraction bar tool; visual now names the slide bar."
+ },
+ {
+  "id": 7579,
+  "set": {
+   "concrete": [
+    "Take a printed fifths strip. Shade 3 parts.",
+    "Count all the parts: 5. That is the denominator."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      5
+     ],
+     "shade": {
+      "5": 3
+     }
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 5,
+     "shaded": 3
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "No folding into 5; use a printed strip and matching tools."
+ },
+ {
+  "id": 7580,
+  "set": {
+   "visual": [
+    "Point to the top bar: 3 of 5 parts shaded.",
+    "Point to the dashed line in each part of the bottom bar.",
+    "Count the small shaded parts: 6 of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      5,
+      10
+     ],
+     "shade": {
+      "5": 3,
+      "10": 6
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both bars; point to them. Tool matches the bars."
+ },
+ {
+  "id": 7581,
+  "set": {
+   "visual": [
+    "Point to the top bar: 3 of 5 parts shaded.",
+    "Point to the bottom bar: 2 dashed lines in each part.",
+    "Count the small shaded parts: 9 of 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      5,
+      10,
+      15
+     ],
+     "shade": {
+      "5": 3,
+      "10": 6,
+      "15": 9
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the bars; point to them. Tool matches the bars."
+ },
+ {
+  "id": 7582,
+  "set": {
+   "concrete": [
+    "Take a printed fourths strip. Shade 1 part.",
+    "Draw 2 lines to split each part into 3.",
+    "Count all the small parts: 12. Count the shaded ones: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      4,
+      12
+     ],
+     "shade": {
+      "4": 1,
+      "12": 3
+     }
+    }
+   ],
+   "visual": [
+    "Point to the top bar: 1 of 4 parts shaded.",
+    "Point to the 2 dashed lines in each part of the bottom bar.",
+    "Count the small shaded parts: 3 of 12."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "No folding into 12; use a printed strip. Point to the slide bars."
+ },
+ {
+  "id": 7583,
+  "set": {
+   "visual": [
+    "Point to the top bar: 2 of 4 parts shaded.",
+    "Point to the middle bar: 1 dashed line in each part.",
+    "Count the small shaded parts: 4 of 8.",
+    "Do the same on the bottom bar: 6 of 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      4,
+      8,
+      12
+     ],
+     "shade": {
+      "4": 2,
+      "8": 4,
+      "12": 6
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the 3 bars; point to them. Tool matches the bars."
+ },
+ {
+  "id": 7584,
+  "set": {
+   "concrete": [
+    "Lay printed thirds, sixths and twelfths strips under each other.",
+    "Shade 2 thirds.",
+    "Shade sixths and twelfths up to the same place: 4 and 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      3,
+      6,
+      12
+     ],
+     "shade": {
+      "3": 2
+     },
+     "line": "2/3"
+    }
+   ],
+   "visual": [
+    "Point to the end of 2 thirds on the fraction wall.",
+    "Lay a ruler straight down from there.",
+    "Count the parts before the ruler in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      3,
+      6,
+      12
+     ],
+     "line": "2/3"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools now open the fraction wall; visual uses the slide wall."
+ },
+ {
+  "id": 7585,
+  "set": {
+   "concrete": [
+    "Shade 4 parts of a printed twelfths strip.",
+    "Lay a sixths strip above: 2 sixths cover the same.",
+    "Lay a thirds strip above: 1 third covers the same."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      3,
+      6,
+      12
+     ],
+     "shade": {
+      "12": 4
+     },
+     "line": "4/12"
+    }
+   ],
+   "visual": [
+    "Point to the end of 4 twelfths on the fraction wall.",
+    "Lay a ruler straight up from there.",
+    "Count the bigger parts before the ruler in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      3,
+      6,
+      12
+     ],
+     "line": "1/3"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "picture"
+  ],
+  "why": "No folding into 12; tools now open the fraction wall; visual uses the slide wall."
+ },
+ {
+  "id": 7586,
+  "set": {
+   "concrete": [
+    "Take printed fifths and fourths strips. Shade 2 parts of each.",
+    "Lay them side by side.",
+    "The shading ends in different places."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      4,
+      5
+     ],
+     "shade": {
+      "4": 2,
+      "5": 2
+     }
+    }
+   ],
+   "visual": [
+    "Point to the 2 bars on the slide.",
+    "Point to where the blue shading ends on each bar.",
+    "Lay a ruler down from the end of 2 fourths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      4,
+      5
+     ],
+     "shade": {
+      "4": 2,
+      "5": 2
+     },
+     "line": "2/4"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "No folding into 5; the slide shows both bars, so point to them."
+ },
+ {
+  "id": 7587,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 2 equal parts. Shade 1.",
+    "Fold each part again into 3.",
+    "Count all the small parts: 6.",
+    "Count the shaded small parts."
+   ],
+   "visual": [
+    "Point to the top bar: 1 of 2 parts shaded.",
+    "Point to the dashed lines in the bottom bar.",
+    "Shade the small parts under the blue part.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answer; the slide shows both bars."
+ },
+ {
+  "id": 7588,
+  "set": {
+   "concrete": [
+    "Lay printed halves, fourths and eighths strips under each other.",
+    "Shade 1 half.",
+    "Shade fourths and eighths to the same place.",
+    "Count the shaded parts in each strip."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4,
+      8
+     ],
+     "shade": {
+      "2": 1
+     }
+    }
+   ],
+   "visual": [
+    "Point to the end of 1 half on the fraction wall.",
+    "Lay a ruler straight down from there.",
+    "Count the shaded parts in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      2,
+      4,
+      8
+     ],
+     "line": "1/2"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answer; tools now open the fraction wall."
+ },
+ {
+  "id": 7589,
+  "set": {
+   "concrete": [
+    "Fold a strip into thirds. Shade 1.",
+    "Fold only the shaded third in 2.",
+    "Check if all the parts are equal.",
+    "Fold every third in 2. Count the parts."
+   ],
+   "visual": [
+    "Point to Mariam's bar on the slide.",
+    "Point to the one dashed line.",
+    "Draw the bar again.",
+    "Draw a dashed line in every third.",
+    "Count the shaded parts and all the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer away; the slide shows Mariam's bar."
+ },
+ {
+  "id": 7590,
+  "set": {
+   "concrete": [
+    "Take a printed thirds strip. Shade 2 parts.",
+    "Draw 2 lines to split each part into 3.",
+    "Count all the small parts. Count the shaded ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      3,
+      9
+     ],
+     "shade": {
+      "3": 2
+     }
+    }
+   ],
+   "visual": [
+    "Point to the top bar in box 1: 2 of 3 parts shaded.",
+    "Point to the dashed lines in the bottom bar.",
+    "Count the small shaded parts."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "No folding into 9; no Exit answer; point to the slide bars."
+ },
+ {
+  "id": 7591,
+  "set": {
+   "concrete": [
+    "Take a printed sixths strip. Shade 4 parts.",
+    "Draw a line to split each part into 2.",
+    "Count all the small parts. Count the shaded ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      6,
+      12
+     ],
+     "shade": {
+      "6": 4
+     }
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 6,
+     "shaded": 4
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "math",
+   "tool"
+  ],
+  "why": "No folding into 12; no Exit answer; tools match the strips and bar."
+ },
+ {
+  "id": 7592,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 2 equal parts. Shade 1.",
+    "Fold each part again into 4.",
+    "Count all the small parts: 8.",
+    "Count the shaded small parts."
+   ],
+   "visual": [
+    "Point to the top bar: 1 of 2 parts shaded.",
+    "Point to the dashed lines in the bottom bar.",
+    "Shade the small parts under the blue part.",
+    "Count the shaded small parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer; the slide shows both bars."
+ },
+ {
+  "id": 7593,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts. Shade 1.",
+    "Fold each part again into 2.",
+    "Count all the small parts: 8.",
+    "Count the shaded small parts."
+   ],
+   "visual": [
+    "Point to the top bar: 1 of 4 parts shaded.",
+    "Point to the dashed lines in the bottom bar.",
+    "Shade the small parts under the blue part.",
+    "Count the shaded small parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 4,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer; the slide shows both bars; tool matches the bar."
+ },
+ {
+  "id": 7594,
+  "set": {
+   "concrete": [
+    "Lay printed fifths, tenths and fifteenths strips under each other.",
+    "Shade 1 fifth.",
+    "Shade tenths and fifteenths to the same place.",
+    "Count the shaded parts in each strip."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      5,
+      10,
+      15
+     ],
+     "shade": {
+      "5": 1
+     }
+    }
+   ],
+   "visual": [
+    "Point to the end of 1 fifth on the fraction wall.",
+    "Lay a ruler straight down from there.",
+    "Count the shaded parts in each row."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      5,
+      10,
+      15
+     ],
+     "line": "1/5"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps gave the answer; tools now open the fraction wall."
+ },
+ {
+  "id": 7595,
+  "set": {
+   "concrete": [
+    "Take the printed fifths strip. Shade 2.",
+    "Draw a line to split each part into 2.",
+    "Count all the small parts: 10.",
+    "Count the shaded small parts."
+   ],
+   "visual": [
+    "Point to the top bar: 2 of 5 parts shaded.",
+    "Point to the dashed lines in the middle and bottom bars.",
+    "Count the small shaded parts in each bar."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      5,
+      10,
+      15
+     ],
+     "shade": {
+      "5": 2
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer; the slide shows the bars; tool matches them."
+ },
+ {
+  "id": 7596,
+  "set": {
+   "concrete": [
+    "Take the printed thirds strip: shade 1.",
+    "Lay the printed ninths strip under it.",
+    "Count the ninths under the shaded third.",
+    "Halving gives sixths or twelfths, never ninths."
+   ],
+   "visual": [
+    "Point to the bottom bar: 2 dashed lines in each third.",
+    "Count the small shaded parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer; the slide shows the bars."
+ },
+ {
+  "id": 7598,
+  "set": {
+   "concrete": [
+    "Lay the QR 1 bill, then the coins.",
+    "Count on the coins: 50, 60 dh."
+   ],
+   "visual": [
+    "Point to the QR 1 bill on the slide.",
+    "Point to the 50 dh coin, then the 10 dh coin.",
+    "Count on: QR 1 and 50, 60 dh."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1
+     ],
+     "coins": [
+      50,
+      10
+     ],
+     "grade": 3
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bills not notes; point to the slide money; visual tool matches it."
+ },
+ {
+  "id": 7600,
+  "set": {
+   "visual": [
+    "Draw a place value chart. Draw dots for both numbers.",
+    "Circle 10 dots in a column.",
+    "Draw 1 dot in the next column for them.",
+    "Read: 923."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "923"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Circle not Ring; one action per line; digits as a string."
+ },
+ {
+  "id": 7601,
+  "set": {
+   "visual": [
+    "Point to the 5 equal jumps on the line in box 5.",
+    "Count the jumps from 0 to each box.",
+    "Write that many fifths in the box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the fifths line; point to it instead of drawing."
+ },
+ {
+  "id": 7602,
+  "set": {
+   "concrete": [
+    "Take a printed halves strip and a fourths strip.",
+    "Lay 2 fourths on 1 half.",
+    "They cover the same length: the same value."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ],
+     "shade": {
+      "2": 1,
+      "4": 2
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Paper strips on a balance do not work; compare lengths of printed strips."
+ },
+ {
+  "id": 7603,
+  "set": {
+   "concrete": [
+    "Take a blank desk number line. Write 1 and 2 at the ends.",
+    "Lay a printed fourths strip between 1 and 2.",
+    "Mark a tick at the end of each fourth.",
+    "Label 1 and 1 fourth, 1 and 2 fourths, 1 and 3 fourths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 jumps on the line in box 7.",
+    "Write the fourths after the 1 in each box."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Use a printed fourths strip to mark the line; point to the slide line."
+ },
+ {
+  "id": 7604,
+  "set": {
+   "visual": [
+    "Point to the thirds line on top and the twelfths line below.",
+    "Point to the red box at 1 third: 4 twelfths.",
+    "Point to the red box at 2 thirds: 8 twelfths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      12
+     ],
+     "to": 1,
+     "marks": [
+      "1/3",
+      "2/3"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both lines; point to them. Tool shows thirds and twelfths."
+ },
+ {
+  "id": 7605,
+  "set": {
+   "concrete": [
+    "Lay 3 printed fourths strips end to end. Do the same with 3 eighths strips.",
+    "Line up the 0 ends. Put a finger on each fraction.",
+    "The lines meet: 1 and 2 fourths = 1 and 4 eighths.",
+    "2 and 3 fourths = 2 and 6 eighths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      4,
+      8
+     ],
+     "line": "2 3/4"
+    }
+   ],
+   "visual": [
+    "Point to the fourths line on top and the eighths line below.",
+    "Point to the red box at 1 and 2 fourths: 1 and 4 eighths.",
+    "Point to the red box at 2 and 3 fourths: 2 and 6 eighths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      4,
+      8
+     ],
+     "to": 3,
+     "marks": [
+      "6/4",
+      "11/4"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "One 0 to 1 strip cannot reach 2 and 3 fourths; point to the slide lines."
+ },
+ {
+  "id": 7606,
+  "set": {
+   "visual": [
+    "Point to the fourths line on top and the twelfths line below.",
+    "Count the small parts from 1 to 2: 12.",
+    "Point to the red box at 1 and 3 fourths: 1 and 9 twelfths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      4,
+      12
+     ],
+     "to": 2,
+     "marks": [
+      "7/4"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both lines; point to them. Tool covers 0 to 2."
+ },
+ {
+  "id": 7607,
+  "set": {
+   "visual": [
+    "Point to the fifths line on top and the tenths line below.",
+    "Point to the red box at 1 fifth: 2 tenths.",
+    "Point to the red box at 3 fifths: 6 tenths."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      5,
+      10
+     ],
+     "to": 1,
+     "marks": [
+      "1/5",
+      "3/5"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both lines; point to them."
+ },
+ {
+  "id": 7608,
+  "set": {
+   "visual": [
+    "Point to the ninths line on top and the thirds line below.",
+    "Point to the red box at 1 and 3 ninths: 1 and 1 third.",
+    "Point to the red box at 1 and 6 ninths: 1 and 2 thirds."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      9
+     ],
+     "to": 2,
+     "marks": [
+      "12/9",
+      "15/9"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both lines; point to them. Tool covers 0 to 2."
+ },
+ {
+  "id": 7609,
+  "set": {
+   "visual": [
+    "Point to 1 fourth on the top line.",
+    "Count the small jumps on the bottom line to the same point: 2.",
+    "Circle the 2 eighths card."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      4,
+      8
+     ],
+     "to": 1,
+     "marks": [
+      "1/4"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows both lines and the cards; point to them."
+ },
+ {
+  "id": 7611,
+  "set": {
+   "concrete": [
+    "Fold one paper strip into 3 equal parts and one the same length into 6 parts.",
+    "Line up the 0 ends. Put a finger on 1 third, then 2 thirds.",
+    "Count the sixths up to each finger."
+   ],
+   "visual": [
+    "Point to the thirds line on top and the sixths line below.",
+    "Point to each red box.",
+    "Read the sixths fraction in each red box."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      6
+     ],
+     "to": 1,
+     "marks": [
+      "1/3",
+      "2/3"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answer; the slide shows both lines."
+ },
+ {
+  "id": 7612,
+  "set": {
+   "concrete": [
+    "Lay 2 printed sixths strips end to end. Do the same with 2 thirds strips.",
+    "Line up the 0 ends. Put a finger on 1 and 4 sixths, then 1 and 2 sixths.",
+    "Read the thirds under each finger."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      3,
+      6
+     ],
+     "line": "1 4/6"
+    }
+   ],
+   "visual": [
+    "Point to the sixths line on top and the thirds line below.",
+    "Find 1 and 4 sixths on the top line.",
+    "Read the point straight below it."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      6
+     ],
+     "to": 2,
+     "marks": [
+      "10/6",
+      "8/6"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "One 0 to 1 strip cannot reach 1 and 4 sixths; no answer given; point to the slide lines."
+ },
+ {
+  "id": 7613,
+  "set": {
+   "concrete": [
+    "Lay 2 printed thirds strips end to end. Do the same with 2 ninths strips.",
+    "Line up the 0 ends. Put a finger on 4 thirds, then 5 thirds.",
+    "Count the ninths up to each finger."
+   ],
+   "visual": [
+    "Point to the thirds line on top and the ninths line below.",
+    "Find 4 thirds on the top line.",
+    "Start at 1: that is 9 ninths.",
+    "Count on the ninths to the point below 4 thirds."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      9
+     ],
+     "to": 2,
+     "marks": [
+      "4/3",
+      "5/3"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the You Do answer; point to the slide lines."
+ },
+ {
+  "id": 7614,
+  "set": {
+   "concrete": [
+    "Take the printed thirds and twelfths strips.",
+    "Line up the 0 ends. Put a finger on 1 third.",
+    "Count the twelfths up to your finger."
+   ],
+   "visual": [
+    "Point to the thirds line on top and the twelfths line below.",
+    "Find 1 third on the top line.",
+    "Read the twelfths fraction straight below it."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      3,
+      12
+     ],
+     "to": 1,
+     "marks": [
+      "1/3"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the Exit answer; point to the slide lines."
+ },
+ {
+  "id": 7615,
+  "set": {
+   "concrete": [
+    "Fold one paper strip into 4 equal parts and one the same length into 8 parts.",
+    "Line up the 0 ends. Put a finger on 2 fourths, then 3 fourths.",
+    "Count the eighths up to each finger."
+   ],
+   "visual": [
+    "Point to the fourths line on top and the eighths line below.",
+    "Find 2 fourths, then 3 fourths, on the top line.",
+    "Read the eighths fraction straight below each one."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      4,
+      8
+     ],
+     "to": 1,
+     "marks": [
+      "2/4",
+      "3/4"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer; point to the slide lines."
+ },
+ {
+  "id": 7616,
+  "set": {
+   "concrete": [
+    "Take the printed fifths and tenths strips.",
+    "Line up the 0 ends. Put a finger on 4 fifths, then 2 fifths.",
+    "Count the tenths up to each finger."
+   ],
+   "visual": [
+    "Point to the fifths line on top and the tenths line below.",
+    "Find 4 fifths, then 2 fifths, on the top line.",
+    "Read the tenths fraction straight below each one."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      5,
+      10
+     ],
+     "to": 1,
+     "marks": [
+      "4/5",
+      "2/5"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer; point to the slide lines."
+ },
+ {
+  "id": 7617,
+  "set": {
+   "concrete": [
+    "Lay 3 printed halves strips end to end. Do the same with 3 fourths strips.",
+    "Line up the 0 ends. Put a finger on 1 and 1 half, then 2 and 2 fourths.",
+    "Read the fraction on the other strip at each finger."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      2,
+      4
+     ],
+     "line": "2 1/2"
+    }
+   ],
+   "visual": [
+    "Point to the halves line on top and the fourths line below.",
+    "Count the small jumps between 1 and 2.",
+    "Read the point under 1 and 1 half."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionlines",
+     "dens": [
+      2,
+      4
+     ],
+     "to": 3,
+     "marks": [
+      "3/2",
+      "10/4"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "One strip cannot reach 2 and 1 half; no answer given; point to the slide lines."
+ },
+ {
+  "id": 7618,
+  "set": {
+   "concrete": [
+    "Put a counter on 4 and 3 fourths on your desk number line, 4 to 5.",
+    "Mark the middle of each fourth.",
+    "Count the eighths from 4 to the counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "den": 8,
+     "labels": "ends"
+    }
+   ],
+   "visual": [
+    "Point to the line from 4 to 5 on the slide.",
+    "Draw a mark in the middle of each fourth.",
+    "Count the eighths to 4 and 3 fourths."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 4,
+     "to": 5,
+     "den": 8,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "math",
+   "tool"
+  ],
+  "why": "No floor walk on You Do; no answer given; tool labels hidden."
+ },
+ {
+  "id": 7619,
+  "set": {
+   "concrete": [
+    "Put a counter on 3 and 1 third on your desk number line, 0 to 7.",
+    "Put a counter on 6 and 2 sixths.",
+    "Look at where the 2 counters are."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 7,
+     "den": 3,
+     "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "marks": [
+      "10/3",
+      "19/3"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the line from 0 to 7.",
+    "Mark 3 and 1 third and 6 and 2 sixths."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 7,
+     "den": 3,
+     "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "marks": [
+      "10/3",
+      "19/3"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the answer; tool marks were on 3 and 6, not the fractions."
+ },
+ {
+  "id": 7620,
+  "set": {
+   "visual": [
+    "Point to 4 and 1 third on the top line.",
+    "Read the sixths point straight below it.",
+    "Point to 5 and 4 sixths on the bottom line.",
+    "Read the thirds point straight above it."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math",
+   "picture"
+  ],
+  "why": "Circle not Ring; no answer given; point to the slide lines."
+ },
+ {
+  "id": 7621,
+  "set": {
+   "concrete": [
+    "Take a printed array: 8 rows of 6 dots.",
+    "Cover the last column. Count 8 fives: 40.",
+    "Count the last column: 8 more. 48."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "48 loose counters is too many; use a printed array."
+ },
+ {
+  "id": 7628,
+  "set": {
+   "concrete": [
+    "Once, whole class: tape a floor line from 0 to 4 km. A student walks to 2 km.",
+    "Put a thousands counter under each km on your desk number line.",
+    "Read 2 km = 2,000 m and 3 km = 3,000 m.",
+    "Move to the picture when you are ready."
+   ],
+   "visual": [
+    "Point to the km line on top and the m line below.",
+    "Point to 2 km. Write 2,000 at the ? below it.",
+    "Point to 3 km. Write 3,000 at the ? below it."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture"
+  ],
+  "why": "Floor line in the standard form; the slide shows the double number line, so point to it."
+ },
+ {
+  "id": 7629,
+  "set": {
+   "visual": [
+    "Point to the table: 1 km is 1,000 m.",
+    "Point to 5 km and the ? next to it.",
+    "5 × 1,000 = 5,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the table; point to it."
+ },
+ {
+  "id": 7630,
+  "set": {
+   "visual": [
+    "Point to the bar: 1,000 m, 1,000 m and 400 m.",
+    "Add the parts: 2,400 m."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the bar; point to it."
+ },
+ {
+  "id": 7631,
+  "set": {
+   "concrete": [
+    "Count 6 thousands counters: 6,000.",
+    "Make 2,000 m with thousands counters. Count the counters: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question removed from a step."
+ },
+ {
+  "id": 7632,
+  "set": {
+   "visual": [
+    "Point to the table on the slide.",
+    "Count in 1,000s down the m column."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the table; point to it."
+ },
+ {
+  "id": 7633,
+  "set": {
+   "visual": [
+    "Point to the bar: 3 parts of 1,000 m and 500 m.",
+    "Count the 1,000s: 3 km."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the bar; point to it."
+ },
+ {
+  "id": 7634,
+  "set": {
+   "visual": [
+    "Point to the bar: 1 km in 4 equal parts.",
+    "Count 250, 500, 750, 1,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the bar; point to it."
+ },
+ {
+  "id": 7635,
+  "set": {
+   "concrete": [
+    "Take 3 thousands counters: each is 1,000 m.",
+    "Count them in 1,000s."
+   ],
+   "visual": [
+    "Draw a double number line 0 to 3 km.",
+    "Write the meters under each km."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 7636,
+  "set": {
+   "concrete": [
+    "Make 8,000 with thousands counters.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Draw a number line in 1,000s to 8,000.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 7637,
+  "set": {
+   "concrete": [
+    "Use thousands counters to check each line.",
+    "Make 6 km with 6 thousands counters. Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the first answer."
+ },
+ {
+  "id": 7638,
+  "set": {
+   "concrete": [
+    "Take 12 hundreds counters. They are Noor's 1,200 m.",
+    "Take 9 hundreds counters. They are Amir's 900 m.",
+    "Match them one to one. Count the extra counters."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Brackets and the answer removed; counters stand for 100 m."
+ },
+ {
+  "id": 7639,
+  "set": {
+   "concrete": [
+    "Take 7 thousands counters. Count them in 1,000s.",
+    "Make 9,000 with thousands counters. Count the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the Exit answers."
+ },
+ {
+  "id": 7640,
+  "set": {
+   "concrete": [
+    "Make 6,450 with place value counters.",
+    "Put the thousands to one side: each is 1 km.",
+    "Read what is left in meters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the Exit answer."
+ },
+ {
+  "id": 7641,
+  "set": {
+   "concrete": [
+    "Take 1 thousands counter and 6 hundreds counters.",
+    "Count on from 1,000 in 100s."
+   ],
+   "visual": [
+    "Point to the bar: 1,000 m and 600 m.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer; the slide shows the bar."
+ },
+ {
+  "id": 7642,
+  "set": {
+   "concrete": [
+    "Make 5,300 with place value counters.",
+    "Count the thousands: that many km.",
+    "Count the rest in meters."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Write 5,300 in it.",
+    "Draw a line after the thousands column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer."
+ },
+ {
+  "id": 7643,
+  "set": {
+   "concrete": [
+    "Make 2 km with 2 thousands counters.",
+    "Make 2,500 with 2 thousands counters and 5 hundreds counters.",
+    "Compare the 2 piles."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Question changed to an action."
+ },
+ {
+  "id": 7644,
+  "set": {
+   "concrete": [
+    "Put 4 thousands counters on a place value chart.",
+    "Add 7 tens counters.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Write 4 km 70 m in the chart.",
+    "Compare with 470."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer."
+ },
+ {
+  "id": 7645,
+  "set": {
+   "concrete": [
+    "Take a printed array: 4 rows of 8 dots.",
+    "Count in 8s: 8, 16, 24, 32."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "32 loose counters is too many; use a printed array."
+ },
+ {
+  "id": 7652,
+  "set": {
+   "concrete": [
+    "Use play QR 100 bills: 4 for the bike and 3 for the helmet.",
+    "Count them: about QR 700.",
+    "Put 9 QR 100 bills next to them: 700 is less."
+   ],
+   "visual": [
+    "Point to 437 on the first line: nearer 400.",
+    "Point to 266 on the second line: nearer 300.",
+    "Add: 400 + 300 = 700. 700 is less than 900."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bills not notes; the slide shows both number lines, so point to them."
+ },
+ {
+  "id": 7653,
+  "set": {
+   "visual": [
+    "Point to 5,867 on the slide line: nearer 6,000.",
+    "Round 2,134 to 2,000.",
+    "6,000 − 2,000 = 4,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line with 5,867; point to it."
+ },
+ {
+  "id": 7657,
+  "set": {
+   "concrete": [
+    "Put counters on 5,000, 5,845 and 5,900 on your desk number line, 5,000 to 6,000.",
+    "5,900 is Kim's estimate. 5,000 is Mo's estimate.",
+    "See which counter is nearer 5,845."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was only writing sums; make it hands-on."
+ },
+ {
+  "id": 7659,
+  "set": {
+   "concrete": [
+    "Put counters on 682 and 219 on desk number lines.",
+    "Slide each counter to the nearer hundred.",
+    "Join that many flats. Count.",
+    "Build the exact answer with base 10. Count."
+   ],
+   "visual": [
+    "Draw 2 lines. Round each number.",
+    "Add the rounded numbers. Compare with the exact answer."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answers."
+ },
+ {
+  "id": 7660,
+  "set": {
+   "concrete": [
+    "Round 1,476 and 2,318 to the nearest 100 on desk number lines.",
+    "Build the rounded numbers with place value counters. Join them. Count.",
+    "Use the column method for the exact answer."
+   ],
+   "visual": [
+    "Draw a bar of 2 parts: 1,476 and 2,318.",
+    "Write the rounded number under each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer."
+ },
+ {
+  "id": 7661,
+  "set": {
+   "concrete": [
+    "Round each number to the nearest hundred.",
+    "Show each pair with hundred flats.",
+    "Add or take away the flats. Count."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 1,000.",
+    "Mark each rounded answer on it.",
+    "Circle the cards whose answer lands on 600."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave all the answers; visual was not a picture."
+ },
+ {
+  "id": 7662,
+  "set": {
+   "concrete": [
+    "Put counters on 607 and 395 on desk number lines.",
+    "Slide each counter to the nearer hundred.",
+    "Join that many flats. Count."
+   ],
+   "visual": [
+    "Draw 2 lines. Round each number.",
+    "Add the rounded numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the Exit answer."
+ },
+ {
+  "id": 7663,
+  "set": {
+   "concrete": [
+    "Put counters on 1,000 and 1,002 on your desk number line, 900 to 1,100.",
+    "Count the jumps between the counters."
+   ],
+   "visual": [
+    "Draw a line from 900 to 1,100.",
+    "Mark 1,000 and 1,002."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the Exit answer."
+ },
+ {
+  "id": 7664,
+  "set": {
+   "concrete": [
+    "Put a counter on 682 on your desk number line, 600 to 700.",
+    "Find the halfway mark, 650.",
+    "Slide the counter to the nearer hundred."
+   ],
+   "visual": [
+    "Draw a line from 600 to 700. Mark the halfway 650.",
+    "Mark 682."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer."
+ },
+ {
+  "id": 7665,
+  "set": {
+   "concrete": [
+    "Put counters on 791 and 312 on desk number lines.",
+    "Slide each counter to the nearer hundred.",
+    "Take away the flats. Count what is left."
+   ],
+   "visual": [
+    "Draw 2 lines. Round each number.",
+    "Subtract the rounded numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer."
+ },
+ {
+  "id": 7666,
+  "set": {
+   "concrete": [
+    "Put counters on 4,762 and 3,195 on your desk number line, 0 to 10,000.",
+    "Slide each counter to the nearer thousand.",
+    "Join that many thousands counters. Count."
+   ],
+   "visual": [
+    "Draw 2 lines in thousands. Mark each number.",
+    "Add the rounded numbers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the answer."
+ },
+ {
+  "id": 7667,
+  "set": {
+   "concrete": [
+    "Row 1: round each number to the nearest hundred.",
+    "Show the rounded numbers with hundred flats. Count.",
+    "Row 2: round each number to the nearest thousand.",
+    "Show them with thousands counters. Count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave both answers."
+ },
+ {
+  "id": 7668,
+  "set": {
+   "concrete": [
+    "Round 2,568 and 1,745 to the nearest hundred.",
+    "Build both with place value counters. Join them.",
+    "Compare the total with Sam's 3,213."
+   ],
+   "visual": [
+    "Draw a line from 3,000 to 5,000.",
+    "Mark 3,213 and your estimate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the estimate the student must find."
+ },
+ {
+  "id": 7670,
+  "set": {
+   "concrete": [
+    "Set a play clock to 9:45.",
+    "Count the minute hand in 5s: 45."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 9.",
+    "Count in 5s from 12 to 9: 45 minutes.",
+    "Point to the short hand: just before 10. It is 9:45."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows the clock; point to it. Brackets removed."
+ },
+ {
+  "id": 7673,
+  "set": {
+   "concrete": [
+    "Set a play clock to 9:45.",
+    "Count the minute hand in 5s: 45."
+   ],
+   "visual": [
+    "Point to the long hand on the slide clock: it is on 9.",
+    "Count in 5s from 12 to 9: 45 minutes.",
+    "Point to the short hand: just before 10. It is 9:45."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the clock; point to it."
+ },
+ {
+  "id": 7671,
+  "set": {
+   "visual": [
+    "Point to the bar on the slide: 10 equal parts.",
+    "Put a finger on each white part. Count: 4.",
+    "4 of 10 parts are not shaded."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the bar; point to it."
+ },
+ {
+  "id": 7672,
+  "set": {
+   "concrete": [
+    "Lay the bills, then the coins.",
+    "Bills: QR 2. Coins: 25, 35 dh."
+   ],
+   "visual": [
+    "Point to the 2 QR 1 bills: QR 2.",
+    "Point to the 25 dh coin, then the 10 dh coin: 25, 35 dh.",
+    "Write QR 2 and 35 dh."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bills not notes; the slide shows the money, so point to it."
+ },
+ {
+  "id": 7677,
+  "set": {
+   "visual": [
+    "Point to 0 and 100 on the slide line.",
+    "Point to the red halfway mark.",
+    "100 ÷ 2 = 50. Write 50 in the box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line and halfway mark; point to it."
+ },
+ {
+  "id": 7678,
+  "set": {
+   "visual": [
+    "Point to 0, 5,000 and 10,000 on the slide line.",
+    "Count the marks in 1,000s to the arrow.",
+    "Find the 2 marks the arrow is between."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "math"
+  ],
+  "why": "Point to the slide line; no answer on the practice slides."
+ },
+ {
+  "id": 7679,
+  "set": {
+   "visual": [
+    "Point to the marks: 0, 2,000, 4,000 … 10,000.",
+    "Each jump is 2,000.",
+    "Point to the arrow: halfway between 6,000 and 8,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the labeled marks; point to them."
+ },
+ {
+  "id": 7680,
+  "set": {
+   "visual": [
+    "Point to 0, 2,500, 5,000, 7,500 and 10,000 on the slide line.",
+    "Find 4,500: just before 5,000.",
+    "Draw the arrow there."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line; point to it."
+ },
+ {
+  "id": 7681,
+  "set": {
+   "visual": [
+    "Point to 0, 2,500, 5,000, 7,500 and 10,000 on the slide line.",
+    "Find 7,300: just before 7,500.",
+    "Draw the arrow there."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line; point to it."
+ },
+ {
+  "id": 7682,
+  "set": {
+   "visual": [
+    "Point to 0, 5,000 and 10,000 on the slide line.",
+    "Point to arrows A, B and C.",
+    "Match each number to the arrow nearest to it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line and arrows; point to them."
+ },
+ {
+  "id": 7683,
+  "set": {
+   "visual": [
+    "Point to 0 and the middle mark, 4,000.",
+    "Point to the end mark.",
+    "4,000 + 4,000 = 8,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line; point to it."
+ },
+ {
+  "id": 7684,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 0 to 1,000.",
+    "Fold it in half.",
+    "Put a counter on the fold. Read the number."
+   ],
+   "visual": [
+    "Point to 0 and 1,000 on the slide line.",
+    "Point to the red halfway mark.",
+    "Halve 1,000 to find the number there."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answer; the slide shows the line."
+ },
+ {
+  "id": 7685,
+  "set": {
+   "visual": [
+    "Point to 6,000 and 7,000 on the slide line.",
+    "Count the small marks in 100s to each arrow.",
+    "Write each estimate in its box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line and arrows; point to them."
+ },
+ {
+  "id": 7686,
+  "set": {
+   "concrete": [
+    "Put a counter where the arrow is on your desk number line, 0 to 10,000.",
+    "Put a counter on 900 and one on 9,000.",
+    "See which counter is nearer the arrow."
+   ],
+   "visual": [
+    "Draw the line 0 to 10,000. Mark 5,000.",
+    "Draw the arrow where the slide shows it.",
+    "Mark 900 and 9,000. Look which is at the arrow."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave the answer; question changed to an action."
+ },
+ {
+  "id": 7687,
+  "set": {
+   "concrete": [
+    "Take your desk number line, 0 to 10,000.",
+    "Fold it in half. Put a sticky note on the fold.",
+    "Fold each half in half again.",
+    "Put a counter on 7,500."
+   ],
+   "visual": [
+    "Point to 0 and 10,000 on the slide line.",
+    "Point to the red halfway mark.",
+    "Find the middle of the right half. Draw the arrow there."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the Exit midpoint; the slide shows the line."
+ },
+ {
+  "id": 7688,
+  "set": {
+   "concrete": [
+    "Put a counter on 5,000 on your desk number line, 0 to 10,000.",
+    "Put a counter on 3,000, then on 9,000.",
+    "Look which side of 5,000 each counter is."
+   ],
+   "visual": [
+    "Point to 5,000, the halfway mark, on the slide line.",
+    "Point to the left half, then the right half.",
+    "Smaller numbers go left. Bigger go right."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answers; the slide shows the line."
+ },
+ {
+  "id": 7689,
+  "set": {
+   "visual": [
+    "Point to 3,000, 3,500 and 4,000 on the slide line.",
+    "Find the mark each number is nearest.",
+    "Draw an arrow for each number."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line; point to it."
+ },
+ {
+  "id": 7690,
+  "set": {
+   "visual": [
+    "Point to 0, 5,000 and 10,000 on the slide line.",
+    "Point to arrows A, B and C.",
+    "Find the nearest mark for each arrow. Estimate."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line and arrows; point to them."
+ },
+ {
+  "id": 7691,
+  "set": {
+   "concrete": [
+    "Take a blank desk number line. Put a sticky note at the midpoint: 3,000.",
+    "Move a counter from 0 to 3,000.",
+    "Move it the same distance again. Read the end."
+   ],
+   "visual": [
+    "Point to 0 and 3,000 on the slide line.",
+    "Point to the end mark.",
+    "Add the same jump again: 3,000 + 3,000."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer; the slide shows the line."
+ }
+]
