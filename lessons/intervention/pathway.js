@@ -29,7 +29,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     times: 'M5 5l6 6M11 5l-6 6M14 15h7M17.5 12v.01M17.5 18v.01', algebra: 'M8 21s-4-3-4-9 4-9 4-9M16 3s4 3 4 9-4 9-4 9M15 9l-6 6M9 9l6 6', bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2',
     shape: 'M12 3l9 16H3z', sheet: 'M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7zM14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8',
     print: 'M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6M7 14h10v8H7z', group: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75', chart: 'M4 20V10M10 20V4M16 20v-7M2 20h20', play: 'M7 4l13 8-13 8z', home: 'M3 11l9-7 9 7M5 10v10h14V10', prev: 'M15 5l-7 7 7 7', info: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v5M12 8v.01', 'chevron-down': 'M6 9l6 6 6-6', 'chevrons-up-down': 'M7 15l5 5 5-5 M7 9l5-5 5 5', 'chevrons-down-up': 'M7 20l5-5 5 5 M7 4l5 5 5-5',
-    clip: 'M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48', parts: 'M4 5h16M4 12h16M4 19h10'
+    clip: 'M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48', parts: 'M4 5h16M4 12h16M4 19h10',
+    eyeoff: 'M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 3.9M6.5 6.6C3.7 8.4 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1'
   };
   const ic = (n, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n] || P.dots}"/></svg>`;
   const GNAME = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
@@ -60,7 +61,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const glanceVars = (fill, pale) => `--sf:${fill};--sd:${darker(fill)};--st:${pale || tint(fill)}`;
   // the marks come from the shared class Progress page (window.AwsajProgress, contract in lessons/player/progress_api.js);
   // nothing is stored here. The class whose marks show: the open class, else the first class, else none.
-  const NOAP = { classes: () => [], current: () => null, isTaught: () => false, mark: () => Promise.resolve(false) };
+  const NOAP = { classes: () => [], current: () => null, isTaught: () => false, mark: () => Promise.resolve(false), startGrade: () => null, setStartGrade: () => Promise.resolve(false) };
   const AP = () => window.AwsajProgress || NOAP;
   const shownClass = () => { const L = AP().classes() || [], c = AP().current(); return L.find(x => x.id === c) || L[0] || null; };
   const taught = key => { const c = shownClass(); return !!(c && key && AP().isTaught(c.id, key)); };
@@ -90,11 +91,64 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     };
     draw('main');
   }
+  // ---- "Starting at" (Tim, 13 Dec, option A; mockups: handoff L8 startgrade): where this class starts in this strand.
+  // The start is the store's (AwsajProgress.startGrade(classId, strandId), strandId = the strand's slug; a store without
+  // the function = no start). Grades before the start (in PK, K, G1 ... G5) fold into one dashed line in the panel and one
+  // above the grade cards; "Show" brings them back faded. Whether they are shown is a view state (el.__sgPeek): never saved.
+  const ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+  const startOf = strand => { const c = shownClass(), P = AP(); let g = null; try { g = c && typeof P.startGrade === 'function' ? P.startGrade(c.id, strand) : null; } catch (e) { } return ORDER.includes(g) ? g : null; };
+  const listAnd = a => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]);
+  const rungsOf = el => [...el.querySelectorAll('.pw-ladder .pw-rung')].map(x => x.dataset.grade);
+  const belowOf = (el, start) => (start ? rungsOf(el).filter(g => ORDER.indexOf(g) < ORDER.indexOf(start)) : []);
+  // m: a strand panel ([data-pw-glance]); its ladder is next to it, in the same mount element
+  function sgApply(m) {
+    const chip = m.querySelector('[data-sg-chip]'), el = m.parentElement; if (!chip || !el) return;
+    const c = shownClass(), start = startOf(m.dataset.pwGlance), below = belowOf(el, start), key = (c ? c.id : '') + '|' + (start || '');
+    if (el.__sgKey !== key) { el.__sgKey = key; let st = null; try { st = /^#step-/.test(location.hash) ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch (e) { }
+      const li = st && el.contains(st) && el.__sgSeen !== st.id ? st.closest('.pw-rung') : null; el.__sgPeek = !!(li && below.includes(li.dataset.grade)); if (el.__sgPeek) el.__sgSeen = st.id; }   // the page's #step- address, once: a step below the start keeps its grade in view (the store may answer late)
+    const peek = !!(el.__sgPeek && below.length);
+    chip.dataset.sgChip = start || '';
+    chip.querySelector('[data-sg-label]').innerHTML = start ? `Starting at <b>${esc(GNAME[start])}</b>` : 'Starting at: <b>all grades</b>';
+    el.querySelectorAll('.pwg-row[data-glance-row], .pw-ladder .pw-rung').forEach(r => { const off = below.includes(r.dataset.glanceRow || r.dataset.grade);
+      r.classList.toggle('sg-off', off && !peek); r.classList.toggle('sg-peek', off && peek); });
+    const names = listAnd(below.map(g => GNAME[g] || g));
+    el.querySelectorAll('[data-sg-fold]').forEach(f => { f.hidden = !below.length; f.dataset.sgFold = peek ? 'shown' : 'hidden';
+      if (!below.length) { f.innerHTML = ''; return; }
+      if (!f.firstChild) f.innerHTML = `${ic('eyeoff', 18)}<span data-sg-text></span><button type="button" data-sg-toggle aria-expanded="false">Show</button>`;
+      f.querySelector('[data-sg-text]').innerHTML = below.length ? `<b>${esc(names)}</b> ` + (peek ? `shown faded: below this group's start (${esc(GNAME[start])})` : `hidden (starting at ${esc(GNAME[start])})`) : '';
+      const b = f.querySelector('[data-sg-toggle]'); b.textContent = peek ? 'Hide' : 'Show'; b.setAttribute('aria-expanded', String(peek));
+      b.setAttribute('aria-label', (peek ? 'Hide ' : 'Show ') + names); });
+  }
+  // a step in a folded grade (a "Builds on" link, a #step- address): open the fold
+  function sgReveal(el, st) { const li = st && el.contains(st) ? st.closest('.pw-rung.sg-off') : null; if (!li) return; el.__sgPeek = true; el.__sgSeen = st.id; paint(el); }
+  const sgFold = cls => `<div class="sg-fold${cls ? ' ' + cls : ''}" data-sg-fold="hidden" hidden></div>`;   // sgApply() fills it when grades are folded
+  // the picker under the chip: "Where does this group start?" One tap saves it for the open class, in this strand only
+  function sgPicker(el, chip) {
+    const m = chip.closest('[data-pw-glance]'), strand = m.dataset.pwGlance, c = shownClass(), P = AP(), start = startOf(strand), rungs = rungsOf(el);
+    const hint = t => `<p class="sg-hint" role="status">${ic('info', 18)}<span>${t}</span></p>`;
+    const opt = (g, on, note, off) => `<li${g === 'PK' ? ' class="sep"' : ''}><button type="button" role="radio" aria-checked="${on}" data-sg-pick="${g}"${off ? ' disabled' : ''}><i></i><span>${g ? GNAME[g] : 'All grades'}</span>${note ? `<small>${note}</small>` : ''}</button></li>`;
+    const html = `<h3>Where does this group start?</h3>` + (!c ? hint('Set up a class on the Progress page to choose a starting grade. Until then every grade shows.')
+      : typeof P.setStartGrade !== 'function' ? hint('A starting grade cannot be saved here yet. Until then every grade shows.')
+      : `<p class="sg-for">${esc(c.name)} · this strand only</p><ul role="radiogroup" aria-label="Where does this group start?">` +
+        opt('', !start, 'nothing hidden') + ORDER.map(g => opt(g, g === start, rungs.includes(g) ? (g === start ? 'start here' : '') : 'no lessons in this strand', !rungs.includes(g) && g !== start)).join('') + `</ul>` +
+        hint('<b>Use the strand assessment to choose.</b> Grades below the start are folded away, never deleted. Change it any time.') + '<p class="sg-err" role="alert" hidden></p>');
+    openPop(chip, html, 'sg-pop', 'Starting at');
+    const me = pop, R = () => [...me.querySelectorAll('[data-sg-pick]:not(:disabled)')];
+    me.style.setProperty('--sg-t', getComputedStyle(m).getPropertyValue('--st') || '#FFF1C9');
+    const f0 = me.querySelector('[aria-checked="true"]:not(:disabled)') || R()[0]; if (f0) f0.focus({ preventScroll: true });
+    me.addEventListener('keydown', e => { const d = /^Arrow(Down|Right)$/.test(e.key) ? 1 : /^Arrow(Up|Left)$/.test(e.key) ? -1 : 0, L = R(), i = L.indexOf(document.activeElement);
+      if (d && L.length) { e.preventDefault(); L[(i + d + L.length) % L.length].focus(); } });
+    me.addEventListener('click', e => { const b = e.target.closest('[data-sg-pick]'); if (!b || b.disabled) return;
+      const g = b.dataset.sgPick || null, all = R(), err = me.querySelector('.sg-err'); all.forEach(x => { x.disabled = true; });
+      Promise.resolve().then(() => P.setStartGrade(c.id, strand, g)).then(() => { if (pop === me) closePop(); paint(document); if (chip.isConnected) chip.focus({ preventScroll: true }); },
+        () => { all.forEach(x => { x.disabled = false; }); if (err) { err.hidden = false; err.textContent = 'Could not save. Please try again.'; } }); });
+  }
   // paint the marks on every strand panel on the page (the blocks carry their lesson key: data-lk)
   function paint(root) {
     (root || document).querySelectorAll('[data-pw-glance]').forEach(m => {
       const c = shownClass(), chip = m.querySelector('[data-gb-class]');
       if (chip) { chip.hidden = !c; chip.lastChild.textContent = c ? c.name : ''; chip.dataset.gbClass = c ? c.id : ''; }
+      sgApply(m);
       m.querySelectorAll('.gb-c[data-al]').forEach(b => { const on = taught(b.dataset.lk); b.classList.toggle('done', on); b.setAttribute('aria-label', b.dataset.al + (on ? ', taught' : '')); });
       m.querySelectorAll('[data-glance-row]').forEach(r => { const B = [...r.querySelectorAll('.gb-c')], n = B.filter(b => b.classList.contains('done')).length, g = r.querySelector('[data-glance-rung]');
         const t = B.length ? n + ' of ' + B.length + ' taught' : 'no lessons', sm = r.querySelector('[data-gb-count]'); if (sm) sm.textContent = t; if (g) g.setAttribute('aria-label', g.dataset.al + ', ' + t); });
@@ -216,7 +270,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Before each unit</small></div><div class="ll-items">` +
       `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}"><div class="k">Strand assessment · ${esc(s.name)}</div>` +
       `<div class="as-strip">${stepBox(1, 'strand', 'Before the unit', 'Strand assessment: ' + s.name, sHtml)}</div>` +
-      `<p class="n">Alternate the forms from unit to unit: Form A before one unit, Form B before the next. The result tells you which grade below each student starts at.</p></div></div></section>`;
+      `<p class="n">Alternate the forms from unit to unit: Form A before one unit, Form B before the next. The result tells you which grade below each student starts at.</p></div>${sgFold('sg-lad')}</div></section>`;
     // one card per grade: First day (rung pre-assessment), the lessons, Last day · STOP (rung post-assessment)
     const nR = s.rungs.length;
     const card = (r, i) => {
@@ -256,7 +310,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const am = (kind, label, full, data) => `<button type="button" class="gb-as k-${kind}" data-glance-pop data-glance-assess="${data}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(full)}">${esc(label)}</button>`;
     const glance = crit => { const cols = (m => (m <= 24 ? m : 20))(Math.max(1, ...s.rungs.map(r => lessonsOf(r, crit).length)));
       return `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}" style="--gb-n:${cols}">` +
-      `<div class="pwg-row pwg-start"><span class="pwg-lab">Start</span><div class="gb-srow">${am('strand', 'Strand assessment', 'Strand assessment: ' + s.name + ', before each unit', 'strand')}<small>before each unit: it shows where each student starts</small></div></div>` +
+      `<div class="pwg-row pwg-start"><span class="pwg-lab">Start</span><div class="gb-srow">${am('strand', 'Strand assessment', 'Strand assessment: ' + s.name + ', before each unit', 'strand')}<small>before each unit: it shows where each student starts</small></div></div>` + sgFold('') +
       s.rungs.map(r => { const L = lessonsOf(r, crit), gn = GSHORT(r.grade), gal = (GNAME[r.grade] || r.grade) + ' rung: ' + plural(L.length, 'lesson') + ' and its assessments';
         return `<div class="pwg-row" data-glance-row="${r.grade}">` +
           `<button type="button" class="pwg-rung" data-glance-pop data-glance-rung="${r.grade}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(gal)}" aria-label="${esc(gal)}"><b>${esc(gn)}</b><small data-gb-count>${L.length ? '0 of ' + L.length + ' taught' : 'no lessons'}</small></button>` +
@@ -267,7 +321,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
           am('post', 'Post', gn + ' rung post-assessment, last day', 'post:' + r.grade) + '</div></div></div>'; }).join('') + '</div>'; };
     const anyNb = allOf(false).some(x => !by[x.id]);
     const map = `<section class="ll-map pwl-map gb" data-pw-glance="${esc(s.id)}" style="${gvars}"><h2><div>This strand at a glance <span>· one bar per grade, one block per lesson in order. Tap a block to see the lesson and mark it as taught.</span></div>` +
-      `<span class="gb-cc" data-gb-class="" hidden title="The class whose taught lessons are shown"><i></i> </span></h2>` +
+      `<span class="sg-chips"><button type="button" class="sg-chip" data-sg-chip="" aria-haspopup="dialog" aria-expanded="false" title="Where this class starts in this strand: grades below it are folded away"><span data-sg-label>Starting at: <b>all grades</b></span>${ic('chevron-down', 16)}</button>` +
+      `<span class="gb-cc" data-gb-class="" hidden title="The class whose taught lessons are shown"><i></i> </span></span></h2>` +
       glance(true) + glance(false) +
       `<div class="ll-key gb-key"><span><i class="gb-sw t"></i><b>Taught</b></span><span><i class="gb-sw n"></i><b>Not taught yet</b></span>` +
       `<span class="pwl-nf"><i class="gb-dot"></i><b>Critical</b> (power standard)</span>` + (anyNb ? `<span><i class="gb-sw nb"></i><b>Not built yet</b></span>` : '') +
@@ -332,6 +387,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f ? 'full' : 'crit'); return; }
       const h = e.target.closest('.pw-rh, [data-open-rung]'); if (h) { const li = h.closest('.pw-rung'); setOpen(li, li.dataset.open !== '1'); saveOpen(); return; }
       const oc = e.target.closest('[data-oc]'); if (oc) { el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, oc.dataset.oc === '1')); saveOpen(); return; }
+      const sc = e.target.closest('[data-sg-chip]'); if (sc && el.contains(sc)) { if (popBtn === sc) closePop(); else sgPicker(el, sc); return; }
+      const sf = e.target.closest('[data-sg-toggle]'); if (sf && el.contains(sf)) { el.__sgPeek = !el.__sgPeek; paint(el); return; }
+      const sl = e.target.closest('a[href*="#step-"]'); if (sl && el.contains(sl)) { let st = null; try { st = document.getElementById(decodeURIComponent(sl.getAttribute('href').split('#')[1])); } catch (x) { } sgReveal(el, st); }
       const g = e.target.closest('[data-glance-pop]');
       if (g && el.contains(g)) { e.preventDefault(); if (popBtn === g) { closePop(); return; } glanceOpen(g, glanceQ(g)); return; }
       act(e, null);
@@ -363,7 +421,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         if (go) { ev.preventDefault(); ev.stopPropagation(); const d = go.dataset, k = d.glanceGo;
           if (k === 'lesson') { const at = shown(`[data-glance-lesson="${CSS.escape(d.id)}"][data-glance-step="${CSS.escape(d.step)}"]`) || b; glanceOpen(at, { kind: 'lesson', id: d.id, step: d.step, grade: d.grade }); }
           else if (k === 'rung') glanceOpen(shown(`[data-glance-rung="${d.grade}"]`) || b, { kind: 'rung', grade: d.grade });
-          else if (k === 'rung-open') { closePop(); const li = el.querySelector(`.pw-rung[data-grade="${d.grade}"]`); if (li) { setOpen(li, true); saveOpen(); li.scrollIntoView({ block: 'start' }); } }
+          else if (k === 'rung-open') { closePop(); const li = el.querySelector(`.pw-rung[data-grade="${d.grade}"]`); if (li) { sgReveal(el, li); setOpen(li, true); saveOpen(); li.scrollIntoView({ block: 'start' }); } }
           return; }
         if (act(ev, b)) ev.stopPropagation();
         else if (pop === me && ev.target.closest('a[href]')) { /* a link: opens in a new tab, the pop-up stays */ }
@@ -373,6 +431,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   // a #step- link opens its grade and shows the step
   function goStep(el) {
     if (!/^#step-/.test(location.hash)) return; const st = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!st || !el.contains(st)) return;
+    sgReveal(el, st);
     const li = st.closest('.pw-rung'); if (li && li.dataset.open !== '1') { const h = li.querySelector('.pw-rh'); if (h) h.click(); }
     if (!st.classList.contains('crit') && el.dataset.view === 'crit') { const fb = el.querySelector('.pw-views [data-view=full]'); if (fb) fb.click(); }
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
@@ -393,7 +452,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return el;
     });
   }
-  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop, glance: { darker, tint, vars: glanceVars, shownClass, taught, markBox, paint } };
+  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop, glance: { darker, tint, vars: glanceVars, shownClass, taught, markBox, paint, startOf } };
 
   // ---- the static pages
   const main = document.getElementById('pw');

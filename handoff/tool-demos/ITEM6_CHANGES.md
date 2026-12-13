@@ -1,0 +1,263 @@
+# Item 6: every ★ change (11 Dec)
+
+Source of truth: lessons/_kit/best_fixes.json (applied by best_fixes.py and render_site.py).
+
+- **g1-10-more-10-less warm-2**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Unitmeasure already lines up both pencils; number rods (not built) add values not in the problem.
+- **g1-add-two-2-digit-numbers-across-a-10 youdo-2**: base10, bundles, column → column. swap base10: Problem adds 18 + 64; show both numbers and the 12 ones exchanged for a ten. drop bundles: Would duplicate the base10 18 + 64 swap; base10 and column are enough.
+- **g1-bonds-to-10 youdo-0**: tenframe, partwhole, partmat → tenframe, partwhole, partmat. fix numbers: 6 red counters; More to make 10 is the hidden 4 (was a full frame of 10).
+- **g1-compare-lengths-and-heights youdo-3**: compare, numberline, bundles → compare. drop numberline: 60 cm = 60 cm; compare already shows it, a 60-70 line adds nothing. drop bundles: 60 cm = 60 cm is a height comparison; bundles add nothing. Compare tool covers it.
+- **g1-compare-lengths-and-heights youdo-6**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: numrods not built; unitmeasure and cube towers already show heights 5, 7, 2.
+- **g1-compare-lengths-and-heights pre-2**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Unit-measure heights and cube towers already show B is taller.
+- **g1-count-vertices-on-3d-shapes warm-3**: bundles, base10, numberline → bundles, base10, numberline. fix numbers: 3 tens and 2 tens make 5 tens: 5 bundles, the Number 50 hidden as ?.
+- **g1-describe-movement wedo-2**: gridmap, numbertrack, turns → gridmap, turns. drop numbertrack: Direction idea; grid map and turns already show forwards = facing way.
+- **g1-doubling-and-halving wedo-0**: tenframe, partwhole, rekenrek → tenframe. drop partwhole: Choosing the doubling picture; double ten frame 4 + 4 shows it directly. drop rekenrek: Rekenrek 8 adds little; ten frame 4+4 and part-whole already show doubling.
+- **g1-draw-2d-shapes warm-2**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Unitmeasure heights already order Ali, Omar, Sara; number rods (not built) add nothing.
+- **g1-equal-and-unequal-parts warm-1**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Pencil picture, no numbers; unitmeasure and cube towers already compare lengths. numrods not built.
+- **g1-hours-in-a-day youdo-5**: clock, numberline, timer → clock, timer. swap numberline: School day 8 am to 2 pm; Time between (6 hours) is a ? until tapped.
+- **g1-hours-in-a-day exit-1**: clock, numberline → clock. swap numberline: Midnight to midnight: one day, 24 hours; digital times hidden until tapped.
+- **g1-hours-in-a-day wedo-2**: clock, numberline, timer → clock, timer. drop numberline: 0-24 line does not contrast units; clock and timer suffice.
+- **g1-make-patterns-with-2d-and-3d-shapes youdo-2**: patternmaker, actionpattern → patternmaker, actionpattern. fix numbers: Triangle, triangle, square twice (C=triangle, B=square). Unit reading says CCB, not AAB: tool limit.
+- **g1-make-tally-charts youdo-4**: tally, datatable, cube → tally, datatable, cube. fix numbers: Tally rows square 6, triangle 8, circle 4 as on the slide; Total 18 stays ? until shown.
+- **g1-numbers-to-20 pre-1**: bundles, base10, numbertrack → bundles, base10, numbertrack. fix numbers: 14 and 1 more: 1 ten 5 ones, the Number 15 hidden as ?.
+- **g1-order-lengths-and-heights ido-1**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Unitmeasure already lines up A, B, C from one start; number rods not built.
+- **g1-order-lengths-and-heights wedo-0**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Bars ordered by length; unitmeasure with cubes already shows it. numrods not built.
+- **g1-order-lengths-and-heights exit-0**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Lines ordered by length; unitmeasure with cubes already shows it. numrods not built.
+- **g1-order-lengths-and-heights youdo-0**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: numrods not built; unitmeasure and cube towers show lengths 5, 9, 7.
+- **g1-order-lengths-and-heights youdo-2**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Unit-measure lengths 6, 3, 9 already order the bars.
+- **g1-order-lengths-and-heights youdo-3**: unitmeasure, ruler, numberline → numberline. fix numbers: Drop unitmeasure (max 15) and ruler (one object, max 30 cm); number line marks 25, 18, 31 cm.
+- **g1-order-objects-and-numbers wedo-3**: base10, bundles, hundred → bundles, hundred. drop base10: Base10 shows only 48; hundred square shading 14, 48, 84 shows the order.
+- **g1-partition-numbers-to-100 warm-2**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: Longer line; unitmeasure and cube towers already show it. numrods not built.
+- **g1-recognise-a-quarter pre-0**: partition, fractionbar, paperfold → partition, fractionbar, paperfold. fix numbers: unequal: true puts an unequal 4-part rectangle first beside an equal one; Equal? checks hidden.
+- **g1-recognise-tens-and-ones pre-2**: bundles, base10, pvchart → bundles, base10. drop pvchart: Rod vs cube picture; a chart counter is abstract. Bundles and base10 show the rod as 10.
+- **g1-recognise-tens-and-ones warm-1**: unitmeasure, numrods, cube → unitmeasure, cube. drop numrods: numrods not built; unitmeasure already compares 8 and 5.
+- **g1-recognise-tens-and-ones youdo-2**: bundles, pvchart, hundred → bundles, pvchart. drop hundred: Hidden 56 on hundred square does not show tens and ones; bundles and pvchart do.
+- **g1-temperature youdo-1**: thermometer, numberline, hundred → thermometer, numberline. drop hundred: Reading a thermometer scale; 100 square does not help. Number line in 10s covers it.
+- **g1-temperature youdo-0**: thermometer, numberline, numbertrack → thermometer, numberline. drop numbertrack: Thermometer and number line already show 9 °C.
+- **g1-temperature youdo-3**: thermometer, numberline, numbertrack → thermometer, numberline. drop numbertrack: Thermometer and number line (step 2) already show 16 °C.
+- **g2-add-two-numbers-across-a-100 youdo-6**: base10, column, pvchart → base10, column. drop pvchart: Column and base-ten already show 466 + 253; a chart of 466 alone adds nothing.
+- **g2-add-two-numbers-across-a-100 wedo-3**: base10, column, pvchart → base10, column. drop pvchart: Missing digits in 346 + 281; chart of one addend adds nothing. Base10 and column cover it.
+- **g2-compare-lengths wedo-3**: barmodel, ruler, numberline → barmodel, ruler. drop numberline: 0-28 line does not show the difference; barmodel compare and ruler do.
+- **g2-doubling-and-halving wedo-3**: tenframe, rekenrek → tenframe. drop rekenrek: Rekenrek 6 adds little; ten frame 3+3 shows doubling.
+- **g2-measure-and-estimate-in-inches-and-feet pre-1**: ruler, numberline → ruler. drop numberline: Ruler already shows start at 0; a 0-1 number line adds nothing.
+- **g2-measure-and-estimate-in-inches-and-feet ido-1**: ruler, convert, numberline → ruler, convert. drop numberline: Choosing feet for a door; inch number line adds little. Ruler and convert ft-in cover it.
+- **g2-measure-and-estimate-in-inches-and-feet youdo-2**: ruler, convert, numberline → ruler, convert. drop numberline: Unit choice; ruler and convert already show inch vs foot.
+- **g2-measure-and-estimate-in-inches-and-feet pre-0**: ruler, numberline → ruler. drop numberline: Number line adds nothing; ruler already compares pencil and crayon.
+- **g2-multiples-of-10 ido-2**: numberline, hundred, countingstick → sorter, pvchart. swap numberline: The task is sorting 1, 30, 501, 200, 89, 90; 501 is off a 0-100 line. swap hundred: Sorter would be listed twice. 501 in a chart shows 0 tens, 1 one: the watch-for. drop countingstick: Third copy of the sorter; sorter plus the 501 place value chart are enough.
+- **g2-multiples-of-5-and-10 wedo-2**: numberline, hundred, countingstick → numberline, hundred. drop countingstick: Hundred square and number line already show 25 is a 5 but not a 10.
+- **g2-multiplication-equal-groups wedo-1**: equalgroups, array, countingstick → equalgroups, array. drop countingstick: Counting stick does not show groups; equal groups and array do.
+- **g2-represent-numbers-to-1000 exit-0**: base10, pvchart, partwhole → base10, pvchart. swap partwhole: Part-whole 200 + 50 + 8 fits, but hide the whole: it is the answer.
+- **g2-subtract-lengths youdo-7**: barmodel, ruler, numberline → barmodel, ruler. drop numberline: Compare bar and ruler already show 28 − 21 = 7.
+- **g2-subtract-two-numbers-across-a-100 wedo-1**: base10, column, pvchart → base10, sorter. swap column: Task sorts 4 calculations into exchange boxes; sorter matches it, column shows one only. drop pvchart: Sorting by exchanges; base10 and column 752 - 168 already show them.
+- **g2-subtract-two-numbers-across-a-100 youdo-6**: base10, column, pvchart → base10, column. drop pvchart: Missing digits in 546 − 283; chart of 546 adds nothing. Base10 and column cover it.
+- **g3-compare-and-order-non-unit-fractions pre-1**: fractionstrips, fractionbar, numberline → fractionstrips, fractionbar. drop numberline: Fraction bar and wall already show 5 of 7 parts unshaded.
+- **g3-convert-between-analogue-and-digital-times pre-1**: clock, numberline, countingstick → clock. swap numberline: Noon to lunch at 12:30: after noon, so p.m.; digital times hidden until tapped. swap countingstick: Noon to lunch at 12:30: after noon, so p.m.; digital times hidden until tapped.
+- **g3-correspondence-problems youdo-7**: array, multchart, equalgroups → array, multchart. drop equalgroups: Equal groups miss the idea: order of the pair does not matter.
+- **g3-equivalent-fraction-families wedo-1**: fractionlines, fractionstrips, numberline → fractionlines, fractionstrips. drop numberline: Fraction wall and fraction lines show 2/3 = 4/6 = 8/12; one 2/3 mark does not.
+- **g3-equivalent-fraction-families wedo-2**: fractionlines, fractionstrips, numberline → fractionlines, fractionstrips. drop numberline: Reading up the fraction wall; fraction lines 3, 6, 12 already show 4/12 = 1/3.
+- **g3-equivalent-fractions-on-a-number-line pre-1**: fractionstrips, numberline, fractionbar → fractionstrips, fractionbar. drop numberline: Vocabulary; fraction wall 1/2 = 2/4 already shows same value.
+- **g3-find-the-rule-in-an-input-output-table youdo-5**: ruletable, numberline, functionmachine → ruletable. fix numbers: Slide table: In 4, ?, 9, ? Out 10, 13, 15, 20; rule add 6 shown; 7 and 14 hidden. drop numberline, functionmachine: both started from the answers 7 and 14.
+- **g3-hundredths-as-decimals youdo-0**: decimalgrid, numberline, pvchart → decimalgrid, pvchart. drop numberline: Hundred grid and place value chart already show 0.24.
+- **g3-hundredths-as-fractions exit-0**: decimalgrid, numberline, pvchart → decimalgrid. drop pvchart: Asks a fraction (7/100); decimal grid shows it, a 0.07 chart does not. drop numberline: Hundred grid and place value chart already show 7 hundredths.
+- **g3-hundredths-as-fractions youdo-0**: decimalgrid, numberline, pvchart → decimalgrid. drop numberline: Question asks the fraction 23/100; decimal grid shows it exactly. drop pvchart: Answer is 23/100; decimal grid shows 23 squares, pvchart adds little.
+- **g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l pre-2**: scale, numberline, balance → scale, balance. drop numberline: Apple vs melon heavier; kg number line does not help. Balance already shown.
+- **g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l wedo-2**: scale, numberline → scale. drop numberline: Choosing g or kg; scale dial already in best.
+- **g3-measure-to-the-half-and-quarter-inch pre-1**: fractionbar, fractionstrips, numberline → fractionbar, fractionstrips. drop numberline: Fraction bar and wall already show 3/4 shaded.
+- **g3-subtract-two-4-digit-numbers-one-exchange youdo-7**: base10, column, pvchart → base10, column. drop pvchart: Base10 and column 862 - 318 show the missing digit; pvchart adds little.
+- **g3-tenths-as-fractions wedo-2**: fractionbar, decimalgrid, numberline → fractionbar, decimalgrid. drop numberline: Fraction bar and decimal grid show 4/10 and 6/10; decimal line adds nothing.
+- **g3-tenths-as-fractions youdo-0**: fractionbar, numberline, fractionstrips → fractionbar, fractionstrips. drop numberline: Shaded bar is 8/10; fraction bar shows it exactly.
+- **g3-tenths-as-fractions exit-0**: fractionbar, numberline, fractionstrips → fractionbar, fractionstrips. drop numberline: Line marks only 7/10; fraction bar shows 7 shaded and 3 not.
+- **g3-tenths-as-fractions wedo-0**: fractionbar, numberline, fractionstrips → fractionbar, partition, fractionstrips. swap numberline: Equal parts with an unequal example shows why only equal tenths count.
+- **g3-understand-improper-fractions wedo-1**: fractionbar, numberline, mixedfrac → fractionbar, mixedfrac. drop numberline: Fraction bars and mixed numbers already show 5/2.
+- **g4-convert-mixed-numbers-to-improper-fractions youdo-7**: mixedfrac, numberline, fractionbar → mixedfrac, fractionbar. drop numberline: Mixed-number and fraction bars already show 1 3/5 = 8/5.
+- **g4-decimals-up-to-2-decimal-places wedo-0**: pvchart, decimalgrid, numberline → pvchart, decimalgrid. drop numberline: Pvchart and decimal grid show 8 tenths 3 hundredths better.
+- **g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings wedo-1**: fractionbar, numberline, fractionstrips → fractionbar, fractionstrips. drop numberline: Fraction bar with colored fifths already shows 1/5 + 3/5.
+- **g4-divide-with-remainders wedo-2**: equalgroups, barmodel, sharemat → equalgroups, sharemat. drop barmodel: Bar of 1 group of 7 is unclear; equalgroups 13 = 7 r 6 shows it.
+- **g4-equivalent-fractions-and-decimals-hundredths youdo-0**: decimalgrid, numberline, zoomline → decimalgrid, zoomline. drop numberline: Grid shows 63 hundredths; decimal grid and zoom line already cover it.
+- **g4-equivalent-fractions-and-decimals-hundredths youdo-1**: decimalgrid, numberline, zoomline → decimalgrid, zoomline. drop numberline: Decimal grid and zoom line already show 5 hundredths.
+- **g4-equivalent-fractions-and-decimals-hundredths ido-0**: decimalgrid, numberline, zoomline → decimalgrid, zoomline. drop numberline: Decimal grid and zoom line already show 0.09.
+- **g4-estimate-capacity wedo-1**: jug, numberline → jug. swap numberline: Tool draws the big container first, so [0.9, 0.4] made it fuller. Reversed: same water, B bigger.
+- **g4-extend-growing-shape-patterns youdo-2**: ruletable, numberline, grid → ruletable, grid. swap numberline: Pattern grows by 4; show the +4 jumps and hide step 4's 16.
+- **g4-extend-growing-shape-patterns warm-3**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Writing 40,075; pvchart and arrow cards show zero places.
+- **g4-find-fractions-equivalent-to-a-unit-fraction pre-1**: fractionstrips, fractionbar, numberline → fractionstrips, fractionbar. drop numberline: Fraction bar and wall already show 1/6 shaded; a line adds nothing.
+- **g4-line-plots-with-fractions exit-0**: lineplot, numberline, fractionstrips → lineplot, fractionstrips. drop numberline: Line plot tool is the exact model; plain number line adds nothing.
+- **g4-multiples youdo-7**: hundred, multchart, numberline → sorter, multchart. swap hundred: Shading covers the multiples colour, so 30, 60, 90 overlap is invisible. Sort Jack's 10s instead. drop numberline: +15 jumps hit 15, 45 (not multiples of 10); hundred square and multchart suffice.
+- **g4-numbers-to-10000 pre-0**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Chart and arrow cards read 253 from H T O; a 200-300 line adds little.
+- **g4-numbers-to-100000 warm-2**: scale, numberline → scale. drop numberline: Choosing grams for an apple; scale dial covers it, number line adds nothing.
+- **g4-numbers-to-100000 pre-0**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Place value chart and arrow cards already show 2,571.
+- **g4-numbers-to-1000000 pre-0**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Read number from chart; pvchart and arrow cards fit, number line does not.
+- **g4-numbers-to-1000000 exit-1**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Write numeral with placeholders; pvchart and arrow cards fit, number line does not.
+- **g4-numbers-to-1000000 pre-1**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Place value chart already shows column order; number line does not.
+- **g4-points-lines-line-segments-and-rays ido-0**: coordgrid, ruler, numberline → coordgrid, ruler. drop numberline: Coordinate grid already draws segment CD; a number line adds nothing.
+- **g4-points-lines-line-segments-and-rays exit-1**: coordgrid, ruler, numberline → coordgrid, ruler. drop numberline: Drawing R to S on a grid; coordinate grid and ruler cover it.
+- **g4-points-lines-line-segments-and-rays pre-2**: ruler, numberline → ruler. drop numberline: Straight vs curved; number line does not help, ruler edge does.
+- **g4-points-lines-line-segments-and-rays youdo-2**: coordgrid, ruler, numberline → coordgrid, ruler. drop numberline: Coordinate grid and ruler already show segment EF.
+- **g4-powers-of-10 pre-2**: pvchart, numberline, arrowcards → pvchart, arrowcards. drop numberline: Place value chart already shows the missing H column.
+- **g4-prime-numbers wedo-3**: counters, factorpairs, array → counters, factorpairs. drop array: Factor pairs already show 2 = 1 × 2 only.
+- **g4-prime-numbers exit-1**: counters, factorpairs, array → counters, factorpairs. drop array: same as We Do 4 (2 is the only even prime); factor pairs show 2 = 1 × 2.
+- **g4-read-and-write-numbers-to-1000000 exit-1**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Writing 306,015; pvchart and arrow cards show it.
+- **g4-regular-and-irregular-polygons youdo-6**: grid, array, areatiles → grid, areatiles. drop array: Grid paper is enough for drawing; array counts area, not shape.
+- **g4-thousandths-as-decimals wedo-2**: pvchart, thousandgrid, numberline → pvchart, thousandgrid. drop numberline: 7 tenths + 3 hundredths + 9 thousandths; chart covers it, number line adds little.
+- **g4-thousandths-as-fractions youdo-0**: pvchart, thousandgrid, numberline → pvchart, thousandgrid. drop numberline: 35/1000 shaded; chart and thousand grid fit, number line adds little.
+- **g4-thousandths-as-fractions wedo-0**: pvchart, thousandgrid, numberline → pvchart, thousandgrid, base10. swap numberline: Base-ten with cube as whole shows 2 hundredths rods and 2 thousandths.
+- **g4-understand-percentages youdo-1**: decimalgrid, percentgrid, pvchart → decimalgrid, percentgrid. drop pvchart: Percent asked; decimal grid shows 90 of 100, chart adds nothing.
+- **g4-understand-percentages ido-0**: decimalgrid, percentgrid, pvchart → decimalgrid, percentgrid. drop pvchart: Decimal grid already shows 49 of 100 shaded.
+- **g5-1-step-function-machines youdo-0**: functionmachine, ruletable, numberline → functionmachine, ruletable. swap numberline: Set-up had no jump; show 50 − 7 landing on a hidden 43.
+- **g5-1-step-function-machines youdo-3**: functionmachine, ruletable, numberline → functionmachine, ruletable. drop numberline: Line has no jumps; function machine and rule table show undoing -2.
+- **g5-1-step-function-machines youdo-5**: functionmachine, ruletable, numberline → functionmachine, ruletable. drop numberline: Function machine and rule table already show + 10.
+- **g5-2-step-function-machines ido-1**: functionmachine, barmodel, barbuilder → functionmachine, barbuilder. drop barmodel: Function machine undoes +1 then x2; a share bar covers only one step.
+- **g5-2-step-function-machines youdo-3**: functionmachine, barmodel, barbuilder → functionmachine, barbuilder. drop barmodel: Function machine undoes +4 then x3; a share bar covers only one step.
+- **g5-add-and-subtract-decimals youdo-4**: pvchart, column, base10 → column, base10. drop pvchart: Column and base-ten already show 23.42 − 1.06.
+- **g5-add-and-subtract-integers youdo-3**: column, pvchart, numberline → column, numberline. drop pvchart: Column and number line already show 640,215 - 312,108.
+- **g5-add-and-subtract-integers youdo-0**: column, pvchart, base10 → column, base10. drop pvchart: Column and base-ten already show 8,113 + 3,926.
+- **g5-area-and-perimeter youdo-3**: perimeter, array, grid → perimeter, geoboard. swap array: L-shape 9,3,4,3,5,6 m; area 42 and perimeter 30 hidden as ?; no split line. fix numbers: Planned tool (not built, not loadable): sides 9, 3, 4, 3, 5, 6; area 42, perimeter 30.
+- **g5-area-and-perimeter pre-2**: perimeter, array, grid → perimeter, geoboard, grid. swap array: 5 by 4 band: perimeter (around, 18) beside area (inside, 20), both ? until tapped.
+- **g5-area-and-perimeter youdo-2**: perimeter, array, grid → perimeter, grid. drop array: Area array is off-idea; planned perimeter tool and grid show the fence.
+- **g5-area-of-a-triangle-counting-squares ido-0**: geoboard, grid, array → geoboard, grid. fix numbers: Right triangle with legs 4 and 4 like the slide; area 8 hidden as ?.
+- **g5-area-of-a-triangle-counting-squares youdo-0**: geoboard, grid, array → geoboard, grid. fix numbers: Right triangle with legs 4 and 4 like the slide; area 8 hidden as ?.
+- **g5-area-of-a-triangle-counting-squares exit-0**: geoboard, grid, array → geoboard, grid. fix numbers: Right triangle with legs 4 and 4 like the slide; area 8 hidden as ?.
+- **g5-compare-and-order-any-integers youdo-0**: pvchart, numberline, arrowcards → compare, arrowcards. swap pvchart: Two 6-digit numbers to compare; chart showed only one. drop numberline: Duplicate of the compare swap for pvchart; compare plus arrow cards are enough.
+- **g5-compare-and-order-any-integers youdo-2**: pvchart, numberline, arrowcards → compare, arrowcards. swap pvchart: Two equal 7-digit numbers to compare; chart showed only one. drop numberline: Duplicate of the compare swap for pvchart; compare plus arrow cards are enough.
+- **g5-compare-and-order-any-integers youdo-1**: pvchart, numberline, arrowcards → compare, arrowcards. swap pvchart: Comparing 96,121 and 96,211; compare shows both and the sign. drop numberline: Duplicate of the compare swap for pvchart; compare plus arrow cards are enough.
+- **g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left youdo-1**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Place value chart and arrow cards show 40 → 400; line does not.
+- **g5-consolidation-of-arithmetic youdo-0**: column, base10, pvchart → array, grid, pvchart. swap column: 3 x (5 + 2): 3 rows of 7 split 5 and 2 = 21, not 17. swap base10: (5 + 2) × 3: 3 rows of 5 + 2 shows parentheses first, 21.
+- **g5-consolidation-of-arithmetic youdo-9**: column, base10, pvchart → array, grid, pvchart. swap column: (5 + 3) x 4: 4 rows of 5 + 3 = 32; adding first matters. swap base10: (5 + 3) × 4: 4 rows of 5 + 3 shows 32, not 5 + 12.
+- **g5-consolidation-of-arithmetic youdo-1**: column, base10, pvchart → column, base10. drop pvchart: 4,503 − 2,178; column and base10 cover it, chart of one number adds little.
+- **g5-consolidation-of-arithmetic youdo-6**: column, base10, pvchart → column, base10. drop pvchart: 6.40 + 2.75; column and base10 cover it, chart of one number adds little.
+- **g5-consolidation-of-arithmetic youdo-2**: column, areamodel, base10 → column, areamodel. drop base10: Column and area model already show 342 × 6.
+- **g5-consolidation-of-arithmetic youdo-7**: column, areamodel, base10 → column, areamodel. drop base10: Column and area model already show 1,296 ÷ 6.
+- **g5-convert-customary-units-of-length-inches-feet-yards-miles youdo-0**: doublenumberline, convert, barmodel → doublenumberline, convert. drop barmodel: Double number line and convert already show 2 ft = 24 in.
+- **g5-divide-by-10-100-and-1000 wedo-3**: pvslide, pvchart, numberline → pvslide, pvchart. swap numberline: Compare 0.57 vs 0.57 gives both quotients away. Chart 57 for 57 ÷ 100, as the def does.
+- **g5-fractions-as-division youdo-0**: fractionbar, numberline, fractionstrips → fractionbar, fractionstrips. swap numberline: 5 wholes cut in 8ths; one person's share shaded in each = 5/8.
+- **g5-fractions-as-division youdo-1**: fractionbar, numberline, pvchart → fractionbar. drop numberline: 2 ÷ 9 = 2/9; fraction bar already shows it. drop pvchart: Pvchart 2 adds nothing; fraction bar and line show 2/9.
+- **g5-fractions-as-division youdo-3**: fractionbar, numberline, pvchart → fractionbar, numberline. swap pvchart: 0.375 loads the answer as counters. Start with 3 ones to exchange; the original set-up was right.
+- **g5-mental-calculations-and-estimation youdo-2**: numberline, pvchart → numberline. drop pvchart: Number line shows 39 + 13 as 40 + 13 - 1; a 99 chart adds nothing.
+- **g5-metric-measures pre-2**: convert, ruler, numberline → convert, ruler. drop numberline: Bar measured on a ruler; ruler tool is the exact model.
+- **g5-multi-step-problems youdo-5**: mixedfrac, numberline, fractionbar → mixedfrac, fractionbar. swap numberline: Difference 5 1/4 − 2 1/2: jump between the two heights, size hidden.
+- **g5-multiplication-as-scaling youdo-6**: fractionbar, numberline, fractionstrips → fractionbar, compare, fractionstrips. swap numberline: Idea is 1/2 > 1/3 so half of 3/8 is more; compare shows it.
+- **g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern wedo-1**: pvchart, numberline, base10 → pvchart. drop numberline: Place value chart shows digits moving; a 7.2-7.3 line is unrelated. drop base10: × 10, 100, 1000 pattern; chart covers it, base-ten cannot show 7,250.
+- **g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern wedo-3**: pvchart, numberline, arrowcards → pvchart, arrowcards. drop numberline: Place value chart already shows 450 digits moving right.
+- **g5-multiply-by-10-100-and-1000 wedo-1**: pvslide, pvchart, numberline → pvslide, pvchart. drop numberline: Place value chart (pvslide) shows x10, x100; a 4-5 line is unrelated.
+- **g5-multiply-by-10-100-and-1000 wedo-3**: pvslide, pvchart, numberline → pvslide, compare. swap pvchart: 7.2 × 10 × 10 = 720 vs 7.2 × 1,000 = 7,200: <. swap numberline: Would duplicate compare. Line 0 to 8,000 with 720 and 7,200, as the def's visual step.
+- **g5-multiply-decimals-by-decimals youdo-0**: decimalgrid, pvchart, thousandgrid → decimalgrid, thousandgrid. drop pvchart: Decimal grid already shows 0.3 × 0.3 = 0.09.
+- **g5-numbers-to-1000000 pre-0**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Read number from chart; pvchart and arrow cards fit, number line does not.
+- **g5-numbers-to-1000000 youdo-1**: pvchart, arrowcards, partwhole → pvchart, arrowcards. drop partwhole: Parts 200000, 70000, 4000, 31 are muddled; chart and arrow cards cover it.
+- **g5-numbers-to-1000000 youdo-0**: pvchart, arrowcards, partwhole → pvchart, arrowcards. drop partwhole: Place value chart and arrow cards already match the counters.
+- **g5-numbers-to-1000000 youdo-2**: pvchart, arrowcards, partwhole → pvchart, arrowcards. drop partwhole: Place value chart and arrow cards already match the counters.
+- **g5-numbers-to-10000000 youdo-0**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Read 7-digit number from chart; pvchart and arrow cards fit, number line does not.
+- **g5-numbers-to-10000000 youdo-2**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Read 7-digit number from chart; pvchart and arrow cards fit, number line does not.
+- **g5-numbers-to-10000000 youdo-1**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Place value chart and arrow cards already show 5,203,617.
+- **g5-numbers-to-10000000 exit-0**: pvchart, arrowcards, numberline → pvchart, arrowcards. drop numberline: Place value chart and arrow cards show the zeros; line does not.
+- **g5-percentage-of-an-amount-multi-step warm-2**: datatable, ratiotable, barchart → datatable, ratiotable, barchart. fix numbers: Row names fix it: rows default to 2. Five group rows show; 15 hidden as ?.
+- **g5-place-value-integers-and-decimals youdo-3**: pvchart, numberline, base10 → pvchart. drop numberline: Partitioning 36.205 and 8.47; chart shows it, a 30-36 jump does not. drop base10: 30 + 6 blocks miss the decimal parts; chart covers 0.2 and 0.4 + 0.07.
+- **g5-place-value-integers-and-decimals youdo-0**: pvchart, numberline → pvchart. drop numberline: Pvchart already shows 14.062.
+- **g5-place-value-within-1 youdo-3**: pvchart, thousandgrid, numberline → pvchart, thousandgrid. drop numberline: Partition 0.648 by place; chart covers it, number line adds little.
+- **g5-primes-to-100 youdo-1**: array, factorpairs, hundred → array, factorpairs. drop hundred: Array and factor pairs show 21 = 3 x 7; plain 100 square adds nothing.
+- **g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form youdo-6**: pvchart, numberline, base10 → pvchart, base10. drop numberline: Place value chart and base-ten already show 9.042.
+- **g5-reasoning-tasks ido-1**: barbuilder, barmodel, numberline → barbuilder, barmodel. drop numberline: Bare 0-12 line; barmodel 6 halved = 3 shows the counterexample.
+- **g5-shapes-same-area youdo-4**: array, perimeter, areatiles → geoboard, perimeter, areatiles. swap array: Rows 3, 6, 6 as one band; area 15 squares is a ? until tapped.
+- **g5-the-first-quadrant pre-1**: coordgrid, gridmap, numberline → coordgrid, gridmap. drop numberline: Coordinate grid already shows the y-axis going up.
+- **g5-understand-percentages youdo-0**: percentgrid, decimalgrid, barmodel → percentgrid, decimalgrid. drop barmodel: Percent and decimal grids already show 81%.
+- **g5-volume-of-a-cuboid youdo-6**: volume, array, column → volume. drop column: Volume tool shows multiply, 5x5x5 = 125; a 2 x 3 column is unrelated. drop array: Volume tool already shows 5 × 5 × 5 = 125.
+- **g5-volume-of-composite-solids youdo-2**: volume, barmodel, array → volume, barmodel. drop array: Volume and bar 8 + 8 show it; a 2 x 4 array is only prism A's layer.
+- **k-add-equal-groups pre-0**: equalgroups, numberline, counters → sharemat, counters. swap equalgroups: Plates show 3, 3, 2; set-up showed 3 equal groups, not the odd one. drop numberline: Plates hold 3, 3, 2; equal groups shows it, the line adds little.
+- **k-before-and-after wedo-1**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: Sequence cards show breakfast, school, bed; a 1-3 track adds nothing.
+- **k-before-and-after youdo-4**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: Sequence cards show wake up then school; a 1-2 track adds nothing.
+- **k-before-and-after ido-0**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: Before/after events; sequencecards (being built) covers it, numbertrack does not.
+- **k-before-and-after youdo-0**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: First event; sequencecards (being built) covers it, numbertrack does not.
+- **k-before-and-after exit-0**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: Before school; sequencecards (being built) covers it, numbertrack does not.
+- **k-before-and-after wedo-0**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: Order idea; sequence cards (planned) already in best.
+- **k-before-and-after youdo-1**: sequencecards, numcards, numbertrack → sequencecards, numcards. drop numbertrack: Order idea; sequence cards (planned) already in best.
+- **k-describe-position-forwards-and-backwards ido-1**: gridmap, numbertrack, numberline → gridmap. drop numbertrack: Grid map shows facing left and moving right = backwards 2. drop numberline: Facing vs moving direction; grid map with the bus facing left covers it.
+- **k-describe-position-forwards-and-backwards wedo-3**: gridmap, numbertrack, numberline → gridmap. drop numbertrack: Grid map shows the bus facing left: forwards is left. drop numberline: Forwards depends on facing; grid map covers it, number line does not.
+- **k-describe-position-forwards-and-backwards youdo-1**: gridmap, numbertrack, numberline → gridmap. drop numbertrack: Grid map shows the car facing left, moving right: backwards. drop numberline: Facing vs moving direction; grid map covers it, number line does not.
+- **k-describe-position-forwards-and-backwards youdo-7**: gridmap, numbertrack, numberline → gridmap. drop numbertrack: Grid map shows facing direction; a number track adds nothing. drop numberline: Car and bus face different ways; grid map covers it.
+- **k-describe-position-forwards-and-backwards pre-2**: gridmap, numbertrack, turns → gridmap, turns. drop numbertrack: Which way the car faces; grid map and turns cover it.
+- **k-describe-position-forwards-and-backwards youdo-0**: gridmap, numbertrack, numberline → gridmap. drop numbertrack: Only direction asked; gridmap with the car shows it. drop numberline: Grid map and number track already show forwards.
+- **k-describe-position-forwards-and-backwards ido-0**: gridmap, numbertrack, numberline → gridmap, numbertrack. drop numberline: Grid map and number track already show forwards 3.
+- **k-describe-position-forwards-and-backwards wedo-0**: gridmap, numbertrack, numberline → gridmap, numbertrack. drop numberline: Grid map and number track already show backwards 2.
+- **k-describe-position-forwards-and-backwards youdo-2**: gridmap, numbertrack, numberline → gridmap, numbertrack. drop numberline: Grid map and number track already show 3 squares.
+- **k-find-a-quarter-of-a-quantity pre-0**: fractionbar, numbertrack → fractionbar, partition. swap numbertrack: Which shape shows a fourth: equal vs unequal 4 parts.
+- **k-introduce-parts-and-wholes wedo-2**: partwhole, partmat, tenframe → partwhole, partmat. drop tenframe: Part-whole 8 and 0 shows the empty part; a ten frame adds nothing.
+- **k-recognise-a-quarter-of-a-quantity exit-1**: sharemat, cube, equalgroups → sharemat, cube. drop equalgroups: Picture is 2, 2, 3, 1; share mat and cubes show it, equal groups do not.
+- **k-unitising youdo-2**: counters, coins, numberline → counters, coins. drop numberline: Counters and coins show 3 worth 1 each; number line adds little.
+- **pk-conceptual-subitising-to-5 warm-1**: tenframe, numbertrack, fingers → tenframe, fingers. drop numbertrack: Empty ten frame and fingers already show zero.
+- **pk-copy-and-continue-simple-patterns youdo-1**: patternmaker, patternmaker, objects → objects, objects. fix numbers: Swap: patternmaker has no car. Objects lays out ball, car, ball, car, ball; tray ball/car to add next. drop patternmaker: its first ? is the A shape; this answer is the B item.
+- **pk-create-own-maps-and-plans-from-story-situations ido-1**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Grid map route shows places in order; a number track adds nothing.
+- **pk-create-own-maps-and-plans-from-story-situations wedo-3**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Grid map route shows the story path; a number track adds nothing.
+- **pk-create-own-maps-and-plans-from-story-situations youdo-3**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Grid map route shows the path end; a number track adds nothing.
+- **pk-create-own-maps-and-plans-from-story-situations pre-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Map route order; grid map covers it, number track does not.
+- **pk-create-own-maps-and-plans-from-story-situations wedo-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Map route order; grid map covers it, number track does not.
+- **pk-create-own-maps-and-plans-from-story-situations youdo-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Tracing a route; grid map covers it, number track does not.
+- **pk-create-own-maps-and-plans-from-story-situations exit-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Following a map to its end; grid map covers it.
+- **pk-create-own-maps-and-plans-from-story-situations pre-1**: sequence, numbertrack, numcards → sequence, numcards. drop numbertrack: Egg then chick; sequence (being built) covers it, numbertrack does not.
+- **pk-create-own-maps-and-plans-from-story-situations wedo-1**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Map task; gridmap and placescene cover it.
+- **pk-create-own-maps-and-plans-from-story-situations youdo-1**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Map task; gridmap covers it.
+- **pk-create-own-maps-and-plans-from-story-situations ido-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Story map path; grid map route already shows it.
+- **pk-create-own-maps-and-plans-from-story-situations wedo-2**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Story map path; grid map route already shows it.
+- **pk-create-own-maps-and-plans-from-story-situations youdo-2**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Order along the map; grid map already shows it.
+- **pk-create-own-maps-from-familiar-places ido-1**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Grid map shows house, trees, park, school in order.
+- **pk-create-own-maps-from-familiar-places exit-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Grid map shows the route house to school.
+- **pk-create-own-maps-from-familiar-places youdo-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Tracing a route; grid map covers it, number track does not.
+- **pk-create-own-maps-from-familiar-places exit-1**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Map route order; grid map covers it, number track does not.
+- **pk-create-own-maps-from-familiar-places pre-1**: sequence, numbertrack, gridmap → sequence, gridmap. drop numbertrack: Gridmap house to school shows first.
+- **pk-create-own-maps-from-familiar-places youdo-1**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Gridmap route shows palms first.
+- **pk-create-own-maps-from-familiar-places ido-0**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Map of familiar place; grid map already shows it.
+- **pk-create-own-maps-from-familiar-places youdo-2**: gridmap, placescene, numbertrack → gridmap, placescene. drop numbertrack: Drawing next to; grid map already shows it.
+- **pk-create-own-pattern-rules pre-1**: patternmaker, patternmaker, objects → objects. fix numbers: Drop: no tool draws stones or sticks; patternmaker always ends on a full repeat. Other ★ tools stay. drop patternmaker: its first ? is the A shape; this answer is the B item.
+- **pk-deepen-understanding wedo-2**: unitmeasure, numbertrack, cube → unitmeasure, cube. drop numbertrack: Cube towers 3, 6, 4 and unitmeasure show most.
+- **pk-deepen-understanding youdo-1**: unitmeasure, numbertrack, cube → unitmeasure, cube. drop numbertrack: Cube towers 3, 7, 5 are already ★; unit measure plus cubes are enough.
+- **pk-explore-sharing youdo-1**: matchline, compare, equalgroups → matchline, compare. drop equalgroups: Plates are 3 and 1; equal groups 2 and 2 misleads. Match lines cover it.
+- **pk-make-pairs-odd-and-even youdo-6**: counters, matchline, tenframe → counters, matchline. drop tenframe: Counters in 2 rows and matchline show 4 pairs; ten frame rows of 5 hide pairs.
+- **pk-make-pairs-odd-and-even youdo-5**: counters, matchline, tenframe → counters, matchline. drop tenframe: Counters in 2 rows and match lines already show pairs and 1 left.
+- **pk-order-and-sequence-time wedo-1**: sequencecards, numbertrack → sequencecards. drop numbertrack: Sequence cards order seed, sprout, flower; a 1-3 track adds nothing.
+- **pk-order-and-sequence-time youdo-1**: sequencecards, numbertrack → sequencecards. drop numbertrack: Sequence cards show what comes after the sprout; a track adds nothing.
+- **pk-order-and-sequence-time ido-1**: sequencecards, calendar, numbertrack → sequencecards, calendar. drop numbertrack: Days of week; calendar and sequencecards cover it.
+- **pk-order-and-sequence-time wedo-3**: sequencecards, calendar, numbertrack → sequencecards, calendar. drop numbertrack: Days of week; calendar and sequencecards cover it.
+- **pk-order-and-sequence-time exit-0**: sequencecards, sequencecards, numbertrack → sequencecards, sequencecards. drop numbertrack: Sandwich order; sequencecards covers it.
+- **pk-order-and-sequence-time wedo-0**: sequencecards, numbertrack, calendar → sequencecards, calendar. drop numbertrack: Sequence cards and calendar already show the day after Friday.
+- **pk-order-and-sequence-time youdo-0**: sequencecards, numbertrack → sequencecards. drop numbertrack: Order idea; sequence cards (planned) already in best.
+- **pk-patterns-and-relationships wedo-1**: numrods, unitmeasure, matchline → unitmeasure, matchline. drop numrods: Unitmeasure (aligned false) shows the unfair start; number rods not built.
+- **pk-patterns-and-relationships youdo-3**: numrods, unitmeasure, cube → unitmeasure, cube. drop numrods: Unitmeasure shows 3 small rods = long rod; number rods not built.
+- **pk-patterns-and-relationships pre-0**: numrods, unitmeasure, matchline → unitmeasure, matchline. drop numrods: Unit-measure and match lines already compare the rods.
+- **pk-patterns-and-relationships youdo-1**: numrods, unitmeasure, cube → unitmeasure, cube. drop numrods: Unit-measure already shows 4 small rods match the long rod.
+- **pk-talk-about-time ido-1**: sequencecards, calendar, numbertrack → sequencecards, calendar. drop numbertrack: Yesterday/tomorrow; calendar and sequencecards cover it.
+
+## Waiting for new models (36)
+Swap in when the tools thread builds the key (key and set-up ready below).
+
+- g2-compare-units-inches-feet-yards-and-centimetres exit-1: numberline → none `None`  (Needs one pencil on an inch ruler and a cm ruler together (6 in, about 15 cm).)
+- g2-use-am-and-pm pre-2: numberline → planned `sequencecards` {"k": "sequencecards", "mode": "sort", "cards": ["eat breakfast", "go to bed"], "groups": ["morning", "night"]} (Sort mode: morning / night columns; breakfast goes in morning.)
+- g4-customary-capacity-cups-pints-quarts-and-gallons warm-1: array → none `None`  (Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.)
+- g4-estimate-capacity youdo-5: numberline → none `None`  (Needs container pictures with capacities: spoon 5 mL, cup 250 mL, bucket 10 L; pour has no spoon.)
+- g4-points-lines-line-segments-and-rays exit-0: numberline → none `None`  (Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces ido-1: equalgroups → planned `expression` {"k": "expression", "expr": "{20 − [2 × (3 + 1)]} ÷ 4", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces wedo-0: array → planned `expression` {"k": "expression", "expr": "[(6 + 4) × 3] − 5", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-1: array → planned `expression` {"k": "expression", "expr": "[10 − (2 + 3)] × 4", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-3: equalgroups → planned `expression` {"k": "expression", "expr": "[(9 − 3) × 5] ÷ 3", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-4: barmodel → planned `expression` {"k": "expression", "expr": "{50 − [4 × (2 + 3)]} ÷ 3", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- k-days-of-the-week warm-1: numberline → planned `sequencecards` {"k": "sequencecards", "cards": ["school", "wake up"], "order": [1, 0], "slots": ["First", "Then"], "mode": "order"} (First / Then slots; wake up first, then school.)
+- g4-common-factors wedo-2: array → planned `venn` {"k": "venn", "rules": ["factor of 9", "factor of 10"], "items": [1, 2, 3, 5, 9, 10], "type": "venn"} (2-rule Venn stays coming soon (swap takes 1 rule); only 1 in overlap.)
+- g4-points-lines-line-segments-and-rays wedo-0: numberline → none `None`  (Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.)
+- k-before-and-after pre-0: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["bed", "wake up"], "order": [1, 0], "slots": ["First", "Then"], "mode": "order"} (Morning order: wake up first, then bed later.)
+- k-before-and-after wedo-3: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["brush teeth", "bed"], "order": [0, 1], "slots": ["First", "Then"], "mode": "order"} (Brush teeth, then bed: brushing is before bed.)
+- k-before-and-after youdo-7: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["school", "play", "dinner"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"} (School then after-school events; any sensible drawing is right.)
+- pk-order-and-sequence-time pre-0: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["flower", "seed"], "order": [1, 0], "slots": ["First", "Then"], "mode": "order"} (Seed first, then flower.)
+- pk-order-and-sequence-time wedo-2: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["egg", "crack", "chick"], "order": [0, 1, 2], "slots": ["First", "Then", "Finally"], "mode": "order"} (Cards start shuffled; egg, crack, chick.)
+- pk-order-and-sequence-time youdo-3: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["egg", "crack"], "order": [0, 1], "slots": ["First", "Then", "Finally"], "mode": "order"} (Finally slot left empty for the drawn chick.)
+- g1-hours-in-a-day pre-2: numberline → planned `sequencecards` {"k": "sequencecards", "mode": "sort", "cards": ["sun up", "moon up"], "groups": ["day", "night"]} (Sort mode: day / night columns; moon up goes in night.)
+- g4-points-lines-line-segments-and-rays youdo-0: numberline → none `None`  (Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.)
+- g5-consolidation-of-arithmetic youdo-0: pvchart → planned `expression` {"k": "expression", "expr": "3 × (5 + 2)", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-consolidation-of-arithmetic youdo-9: pvchart → planned `expression` {"k": "expression", "expr": "5 + 3 × 4", "steps": true} (Steps give 17, not 32; then try (5 + 3) × 4 = 32.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces ido-0: equalgroups → planned `expression` {"k": "expression", "expr": "2 × [3 + (10 − 4)]", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces ido-1: array → planned `expression` {"k": "expression", "expr": "{20 − [2 × (3 + 1)]} ÷ 4", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces wedo-1: equalgroups → planned `expression` {"k": "expression", "expr": "40 ÷ [2 × (7 − 2)]", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-2: numberline → planned `expression` {"k": "expression", "expr": "2 × [12 − (4 + 5)]", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-3: array → planned `expression` {"k": "expression", "expr": "[(9 − 3) × 5] ÷ 3", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-6: equalgroups → planned `expression` {"k": "expression", "expr": "{[(3 + 5) × 2] − 6} × 5", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces ido-0: array → planned `expression` {"k": "expression", "expr": "2 × [3 + (10 − 4)]", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces wedo-0: equalgroups → planned `expression` {"k": "expression", "expr": "[(6 + 4) × 3] − 5", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-1: equalgroups → planned `expression` {"k": "expression", "expr": "[10 − (2 + 3)] × 4", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-2: array → planned `expression` {"k": "expression", "expr": "2 × [12 − (4 + 5)]", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-4: equalgroups → planned `expression` {"k": "expression", "expr": "{50 − [4 × (2 + 3)]} ÷ 3", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- g5-evaluate-expressions-with-parentheses-brackets-and-braces youdo-6: array → planned `expression` {"k": "expression", "expr": "{[(3 + 5) × 2] − 6} × 5", "steps": true} (Stepper peels brackets inside out, one value per line; coming-soon chip.)
+- k-days-of-the-week warm-1: numbertrack → planned `sequencecards` {"k": "sequencecards", "cards": ["school", "wake up"], "order": [1, 0], "slots": ["First", "Then"], "mode": "order"} (First / Then slots; wake up first, then school.)

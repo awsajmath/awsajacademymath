@@ -40,6 +40,45 @@
 .ll-map.gb h2 .gb-cc{font-weight:800}
 .gb-cc[hidden]{display:none}
 .gb-cc i{flex:none;width:9px;height:9px;border-radius:50%;background:#2E8B57}
+/* "Starting at" (the Intervention strand panel, lessons/intervention/pathway.js): the chip next to the class chip, its
+   picker, and the dashed line that stands for the grades below the start (in the panel and above the grade cards).
+   Every target is 44 px tall or more. */
+.sg-chips{flex:none;display:flex;align-items:center;justify-content:flex-end;gap:8px;max-width:60%}
+.sg-chips .gb-cc{flex:0 1 auto;max-width:100%;min-width:0;display:inline-block}
+.sg-chips .gb-cc[hidden]{display:none}
+.sg-chips .gb-cc i{display:inline-block;margin-right:7px}
+.sg-chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0;border:2px solid var(--ink);border-radius:12px;padding:5px 9px 5px 12px;background:var(--paper);color:var(--ink);font:inherit;font-size:14.5px;font-weight:600;letter-spacing:0;text-transform:none;white-space:nowrap;cursor:pointer;line-height:1.45}
+.sg-chip b{font-weight:800}
+.sg-chip svg{flex:none}
+.sg-chip[aria-expanded="true"]{background:var(--ink);color:var(--paper)}
+.sg-chip:focus-visible,.sg-fold button:focus-visible,.sg-pop li button:focus-visible{outline:3px solid #1565C0;outline-offset:2px}
+.sg-off{display:none !important}
+.sg-peek{opacity:.5}
+.sg-fold{display:flex;align-items:center;gap:10px;min-height:44px;margin:2px 0 6px;padding:0 14px;border:1.5px dashed var(--ink-3);border-radius:12px;background:var(--bg,#FAF6EE);font-size:14.5px;line-height:1.3;color:var(--ink-2);letter-spacing:0;text-transform:none;font-weight:600}
+.sg-fold[hidden]{display:none}
+.sg-fold svg{flex:none;color:var(--ink-3)}
+.sg-fold span{flex:1;min-width:0}
+.sg-fold b{font-weight:800;color:var(--ink)}
+.sg-fold button{flex:none;min-height:44px;min-width:44px;margin:0;border:0;background:none;padding:0 4px;font:inherit;font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.sg-fold.sg-lad{margin:10px 0 0}
+.pwl-pop.sg-pop{z-index:9000;width:min(318px,calc(100vw - 16px));border:2px solid var(--ink,#1A1614);border-radius:14px;box-shadow:0 10px 30px rgba(26,22,20,.22);padding:12px;font-size:15px}
+.sg-pop h3{margin:0 2px 2px;font-size:16.5px;font-weight:800}
+.sg-pop .sg-for{margin:0 2px 8px;font-size:13px;font-weight:700;color:var(--ink-3,#6F6556)}
+.sg-pop ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.sg-pop li button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;margin:0;border:1.5px solid transparent;border-radius:10px;background:none;padding:0 10px;font:inherit;font-size:15.5px;font-weight:700;color:var(--ink,#1A1614);text-align:left;cursor:pointer}
+.sg-pop li button i{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box}
+.sg-pop li button[aria-checked="true"]{border-color:var(--ink,#1A1614);background:var(--sg-t,#FFF1C9);color:#1A1614}
+.sg-pop li button[aria-checked="true"] i{background:radial-gradient(circle,#1A1614 0 4.5px,transparent 5px)}
+.sg-pop li button small{margin-left:auto;font-size:12.5px;font-weight:600;color:var(--ink-3,#6F6556)}
+.sg-pop li button[aria-checked="true"] small{color:#4F473F}
+.sg-pop li button:disabled{color:var(--ink-3,#6F6556);cursor:default}.sg-pop li button:disabled i{border-color:var(--line,#E0D8CC)}
+.sg-pop li.sep{border-top:1px solid var(--line,#E0D8CC);margin-top:3px;padding-top:4px}
+.sg-hint{display:flex;gap:8px;margin:10px 0 0;padding:8px 10px;border-radius:10px;background:var(--bg,#FAF6EE);font-size:13.5px;line-height:1.35;color:var(--ink-2,#4F473F)}
+.sg-hint svg{flex:none;margin-top:1px}
+.sg-hint b{color:var(--ink,#1A1614)}
+.sg-err{margin:8px 2px 0;font-size:13.5px;font-weight:700;color:var(--as-r,#B3261E)}
+.sg-err[hidden]{display:none}
+@media print{.sg-chip,.sg-fold button{display:none !important}}
 .pwg-lab{flex:none;font-size:13px;font-weight:700;color:var(--ink-3)}
 .gb-srow{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;font-size:15px;color:var(--ink-2);min-width:0}
 .gb-srow small{font-size:15px;color:var(--ink-2);flex:1 1 240px;min-width:0;line-height:1.3}
@@ -166,7 +205,7 @@
   .pwg-rung{min-height:50px}
   .gb-as.k-pre{width:52px}.gb-as.k-post{width:70px}
   .gb-uh em{margin-left:0}
-  .ll-map.gb h2{flex-wrap:wrap}.ll-map.gb h2>div{flex-basis:100%}.gb-cc{max-width:100%}
+  .ll-map.gb h2{flex-wrap:wrap}.ll-map.gb h2>div{flex-basis:100%}.gb-cc{max-width:100%}.sg-chips{max-width:100%;flex-wrap:wrap;justify-content:flex-start}
   .gb-go{margin-left:0}
 }
 .ll-key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--ink-2);margin-top:10px}
