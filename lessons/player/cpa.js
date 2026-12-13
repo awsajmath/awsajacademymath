@@ -22,7 +22,8 @@
   const STAGES = [
     { k: 'make', label: 'Make it', tag: 'hands-on', letter: 'M' },
     { k: 'see', label: 'See it', tag: 'picture', letter: 'S' },
-    { k: 'write', label: 'Write it', tag: 'numbers', letter: 'W' }];
+    { k: 'write', label: 'Write it', tag: 'numbers', letter: 'W' },
+    { k: 'know', label: 'Know it', tag: 'say it', letter: 'K' }];   // Know it (Ana, 13 Dec): the class echo and the answer
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const txt = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent.replace(/\s+/g, ' ').trim(); };
   const json = s => { try { return JSON.parse(s); } catch (e) { return null; } };
@@ -92,7 +93,7 @@
   }
   function openAt(sec, stage) {
     const S = window.AwsajSteps, it = stepsItem(sec);
-    if (S && it) { S.open(it.q, { stage }); return; }
+    if (S && it) { if (stage === 'know') { S.open(it.q, { stage: 'write' }); if (S._know) S._know(); return; } S.open(it.q, { stage }); return; }
     try { P.nav.toast('No steps for this problem yet.'); } catch (e) { }
   }
   function chips(sec, i) {
@@ -122,12 +123,12 @@
      after each Write it step. st.pre = {lines: [{stage, text}], fold: [Make it lines kept behind the line]}, st.pi = the
      Make it / See it step shown (-1 on Write it). Pictures: the problem's own slide picture for now; each problem type
      gets its own Make it and See it pictures (pic hook) as the types are built. */
-  const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'] };
+  const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'], know: ['KNOW IT', 'say it'] };
   const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
   function pre(el) {
     const c = forProblem(el); if (!c || c.mode === 'pill') return null;
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
-    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el) : null;
+    const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic }));
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
@@ -143,6 +144,10 @@
     const big = box.querySelector('.ps-big'); if (big) big.insertBefore(b, big.firstChild);
   }
   function progH(i, N) { return N > 1 ? `<span>Step ${i + 1} of ${N}</span><span class="ps-bar">${Array.from({ length: N }, (_, j) => `<i class="${j <= i ? 'ps-on' : ''}"></i>`).join('')}</span>` : ''; }
+  function cardPicShown(box) {   // the Steps box already shows the slide's picture (multi-part look): no second copy
+    const c = box.querySelector('.ps-cardpic'); if (!c || !c.querySelector('svg, img')) return false;
+    const r = c.getBoundingClientRect(); return r.width > 60 && r.height > 60;
+  }
   function slidePic(st) {
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
     const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb') && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
@@ -151,14 +156,35 @@
     const c = src.cloneNode(true); c.querySelectorAll('.answer, .jbox, .ps-btn').forEach(x => x.remove());
     return `<div class="cpa-pic">${c.outerHTML}</div>`;
   }
+
+  // the stage chips inside the Steps (Ana, 13 Dec: "buttons on the See it screen so you can skip the Make it"): Make it >
+  // See it > Write it in the Steps' head, the stage shown now marked; a tap goes to the first step of that stage
+  function stageRow(st, show, now) {
+    const box = st.box, head = box.querySelector('.ps-head'); if (!head) return;
+    let row = head.querySelector('.cpa-stages');
+    const has = { make: st.pre.lines.some(x => x.stage === 'make') || st.pre.fold.length > 0, see: st.pre.lines.some(x => x.stage === 'see'), write: true, know: true };
+    if (!row) { row = document.createElement('div'); row.className = 'cpa-stages'; row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Make it, See it, Write it');
+      const goal = head.querySelector('.ps-goalbar'); head.insertBefore(row, goal ? goal.nextSibling : head.firstChild);
+      row.addEventListener('click', e => { const b = e.target.closest('.cpa-chip'); if (!b) return; e.stopPropagation(); go(st, show, b.dataset.stage); }); }
+    row.innerHTML = STAGES.filter(x => has[x.k]).map((x, n) => `${n ? '<i class="cpa-sep" aria-hidden="true">›</i>' : ''}<button type="button" class="cpa-chip cpa-${x.k}${x.k === now ? ' cpa-now' : ''}" data-stage="${x.k}" aria-pressed="${x.k === now}"><b>${x.letter}</b>${esc(x.label)}</button>`).join('');
+  }
+  function go(st, show, stage) {
+    if (stage === 'write') { st.pi = -1; st.kn = false; show(st, 0); return; }
+    if (stage === 'know') { const S = window.AwsajSteps; if (S && S._know) S._know(); else { st.pi = -1; st.kn = true; paintKnow(st, show); } return; }
+    st.kn = false;
+    if (stage === 'make' && st.pre.fold.length) { st.pre.lines = st.pre.fold.concat(st.pre.lines); st.pre.fold = []; }
+    const f = st.pre.lines.findIndex(x => x.stage === stage); if (f < 0) return;
+    st.pi = f; const S = window.AwsajSteps; if (S && S._showPre) S._showPre(); else paintPre(st, show);
+  }
   function paintPre(st, show) {
-    const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M;
+    const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M + 1;   // + 1: Know it
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
     box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
     let pic = ''; try { pic = x.pic ? `<div class="cpa-pic cpa-own">${x.pic()}</div>` : ''; } catch (e) { console.warn('cpa pic', e); }
-    pic = pic || slidePic(st);
+    const card = cardPicShown(box);   // multi-part look: its own picture stays, the step keeps its column
+    pic = card ? '' : pic || slidePic(st);
     box.querySelector('.ps-parts').innerHTML = pic;
-    box.classList.toggle('cpa-nopic', !pic);   // no picture: the step takes the whole width (no empty half)
+    box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text)}</span></div>`;
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
@@ -172,14 +198,15 @@
     const say = box.querySelector('.ps-say'); if (say) say.hidden = true;
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;   // All steps comes after the answer (Write it)
     box.dataset.step = String(i + 1);
-    foldBtn(st, show);
+    foldBtn(st, show); stageRow(st, show, x.stage);
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
   }
   function paintWrite(st, show) {
-    const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M;
-    box.classList.add('cpa-on'); box.dataset.stage = 'write';
+    const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
+    st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know');
     box.classList.remove('cpa-nopic');
     if (!P0 && !st.pre.fold.length) return;
+    stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
     const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);
     box.querySelectorAll('.ps-prev .ps-pn').forEach(e => { e.textContent = String(+e.textContent + P0); });
@@ -189,12 +216,64 @@
     const of = box.querySelector('.ps-of'); if (of && !/Part/.test(of.textContent)) of.textContent = `Step ${k + 1 + P0} of ${N}`;
     if (k === 0 && P0) box.querySelectorAll('.ps-back').forEach(b => { b.disabled = false; });
     box.dataset.step = String(k + 1 + P0);
+    const sy = box.querySelector('.ps-say'); if (sy) sy.hidden = true;   // the class echo is said in Know it
+    if (k === M - 1 && st.view !== 'all') { const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'Next step'; }   // Know it comes next
     foldBtn(st, show);
+  }
+  /* ---------------------------------------------------------------- Know it: the class echo, then the answer sentence
+     The words are the Steps pass's (lessons/steps-write/<slug>.json, kept as data.src.write: say = short chunks of at
+     most 7 words, answer = the sentence). Until
+     they are there: the last Write it step's number sentence read in words, the class says it back. */
+  const WORDS = { '×': 'times', '÷': 'divided by', '+': 'plus', '−': 'minus', '-': 'minus', '=': 'is' };
+  function echo(f) {   // a number sentence as the class says it, in short chunks in the lessons' words
+    const g = /^\s*(\d[\d,.]*)\s*([×÷+−-])\s*(\d[\d,.]*)\s*=\s*(\d[\d,.]*)\s*$/.exec(f);
+    if (g) { const [, a, o, b, c] = g;
+      if (o === '×') return [`${a} groups of ${b}.`, `That is ${c}.`];
+      if (o === '+') return [`${a} and ${b} make ${c}.`];
+      if (o === '÷') return [`${a} divided by ${b} is ${c}.`];
+      return [`${a} take away ${b} is ${c}.`]; }
+    return [f.replace(/\s*([×÷+−=]|-(?=\s|\d))\s*/g, (q, o) => ' ' + WORDS[o] + ' ').replace(/\s+/g, ' ').trim() + '.'];
+  }
+  function sayOf(st) {
+    const src = st.data.src || {}, steps = src.steps || [], w = src.write || {};   // the Steps pass's own words (L5): write.say, write.answer
+    let say = w.say, ans = w.answer || '';
+    if (typeof say === 'string') say = say.split(/(?<=[.!?])\s+/);
+    if (!Array.isArray(say) || !say.length) {
+      // the last number sentence in the steps, else the problem's own (with its answers)
+      const EQ = /(\d[\d,.]*\s*[×÷+−\-]\s*\d[\d,.]*(\s*[×÷+−\-]\s*\d[\d,.]*)*\s*=\s*\d[\d,.]*)/;
+      let last = ''; for (let j = steps.length - 1; j >= 0 && !last; j--) { const t = txt(String(steps[j].text || '')); if (EQ.test(t)) last = t; }
+      if (!last) { const c = st.it.el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove()); c.querySelectorAll('.answer, .jbox, div, p, br').forEach(x => x.after(' ')); last = c.textContent.replace(/\s+/g, ' '); }
+      const m = /(\d[\d,.]*\s*[×÷+−\-]\s*\d[\d,.]*(\s*[×÷+−\-]\s*\d[\d,.]*)*\s*=\s*\d[\d,.]*)/.exec(last);
+      say = m ? echo(m[1].replace(/\.$/, '')) : [];
+    }
+    return { say: say.map(x => String(x).trim()).filter(Boolean), ans: String(ans).trim() };
+  }
+  function paintKnow(st, show) {
+    const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
+    const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
+    box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic'); box.classList.add('cpa-on', 'cpa-know'); box.dataset.stage = 'know';
+    const big = box.querySelector('.ps-big');
+    big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
+      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${esc(x)}</span>`).join('')}` : '')
+      + (ans ? `<span class="cpa-ans">${esc(ans)}</span>` : '') + `</span></div>`;
+    const prev = box.querySelector('.ps-prev'), steps = (st.data.src.steps || []).map(x => txt(String(x.text || ''))), from = Math.max(0, M - 3);
+    if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${esc(y)}</li>`).join('');
+    const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(N - 1, N);
+    const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === N - 1 ? 'ps-on' : ''}"></i>`).join('');
+    box.querySelectorAll('.ps-back').forEach(b => { b.disabled = false; });
+    box.querySelectorAll('.ps-next').forEach(b => { b.disabled = false; });
+    const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'See all steps';
+    const of = box.querySelector('.ps-of'); if (of) of.textContent = `Step ${N} of ${N}`;
+    const sy = box.querySelector('.ps-say'); if (sy) sy.hidden = true;   // said here, not twice
+    const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;
+    box.dataset.step = String(N);
+    stageRow(st, show, 'know');
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
   }
 
   // the problem types' Make it and See it (cpa_types.js), loaded beside this file
   if (!window.AwsajCPATypes && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; document.head.appendChild(sc); } catch (e) { } }
-  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON ? pre(el) : null, paintPre, paintWrite, pic: null };
+  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON ? pre(el) : null, paintPre, paintWrite, paintKnow, sayOf, pic: null };
 
   let tries = 0;
   (function wait() {

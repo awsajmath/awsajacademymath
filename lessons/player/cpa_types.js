@@ -111,10 +111,145 @@
       see: [{ text: `Jump back ${u} from ${a} to ${T10}.`, pic: see1 }, { text: `Jump back ${r} more: ${T10} to ${T10 - r}.`, pic: see2 }] };
   } });
 
+
+  /* ---------------------------------------------------------------- number-bonds: part-whole, find a part or the whole (K to G2, to 20)
+     Make it: counters on ten frames, the known part turned red (find a part), or the two parts pushed together (find
+     the whole). See it: the part-whole (cherry) model with the unknown as a gold ?. K: See it is point to the picture. */
+  const YEL = '#F2B705';
+  function bondFrames(n, col) {   // n counters on ten frames (one or two), col(i) -> color
+    const fr = n > 10 ? 2 : 1; let s = '';
+    for (let f = 0; f < fr; f++) s += frame(20 + f * (5 * C + 24), 20, i => { const k = f * 10 + i; return k < n ? { c: col(k) } : null; });
+    return svg(40 + fr * 5 * C + (fr - 1) * 24, 2 * C + 40, s);
+  }
+  function pwPic(w, a, b, ask, red) {  // whole w, parts a (left) and b (right); ask: 'a' | 'b' | 'w' shows a gold ?; red: the known red part ('a' | 'b')
+    red = red || 'a'; const R = 54, cx = 250, P = [[cx, 76, w, 'w', '#E8F0FB', 'whole'], [120, 260, a, 'a', red === 'a' ? '#FDECEC' : '#FFE07A', 'part'], [380, 260, b, 'b', red === 'b' ? '#FDECEC' : '#FFE07A', 'part']];
+    let s = `<line x1="${cx}" y1="${76 + R}" x2="120" y2="${260 - R}" stroke="${INK}" stroke-width="3"/><line x1="${cx}" y1="${76 + R}" x2="380" y2="${260 - R}" stroke="${INK}" stroke-width="3"/>`;
+    for (const [x, y, v, k, bg, lab] of P) { const q = k === ask;
+      s += `<circle cx="${x}" cy="${y}" r="${R}" fill="${q ? '#FFF8E1' : bg}" stroke="${q ? GOLD : INK}" stroke-width="${q ? 4 : 3}"/>` + txt(x, y + 2, q ? '?' : v, { size: 44, w: 800, fill: q ? GOLD : k === red ? RED : k === 'w' ? INK : '#6E4300' })
+        + (k === 'w' ? txt(x + R + 14, y, lab, { size: 20, w: 600, fill: '#5F6B7A', anchor: 'start' }) : txt(x, y + R + 22, lab, { size: 20, w: 600, fill: '#5F6B7A' })); }
+    return svg(520, 350, s);
+  }
+  T.push({ id: 'number-bonds', match(t) {
+    const G = String((window.LESSON || {}).grade || '').toUpperCase(); if (!/^(K|G1|G2)$/.test(G)) return null;
+    if (/[×÷]|\d\s*of\b|\d\s*\/\s*\d|fact famil/i.test(t)) return null;   // fractions of, fact families: other types
+    const many = (t.match(/=/g) || []).length > 1;   // several facts in one problem: no one model
+    let w = null, a = null, b = null, m, left = false;   // left: the unknown part is written first (_ + 8 = 10)   // find a part: w and a known; find the whole: a and b known
+    if ((m = /parts are (\d+) and (\d+)/i.exec(t)) || (m = /(\d+) is a part\.? (\d+) is a part/i.exec(t)) || (m = /(\d+) [a-z]+ and (\d+) [a-z]+\. How many in all/i.exec(t))) { a = +m[1]; b = +m[2]; }
+    else if ((m = /whole is (\d+)\.? (?:One |The )?(?:one )?part is (\d+)/i.exec(t)) || (m = /whole is (\d+)\.? (\d+) is a part/i.exec(t))) { w = +m[1]; a = +m[2]; }
+    else if ((m = /(\d+) and make (\d+)/i.exec(t))) { w = +m[2]; a = +m[1]; }
+    else if (many) return null;
+    else if ((m = /(?:^|[^\d+=] )(\d+) \+ = (\d+)(?! *[+−\d])/.exec(t)) || (m = /(?:^|[^\d] )\+ (\d+) = (\d+)/.exec(t))) { w = +m[2]; a = +m[1]; left = !/(\d+) \+ = /.test(m[0]); }
+    else if ((m = /(\d+) = \+ (\d+)/.exec(t)) || (m = /(\d+) = (\d+) \+(?! *\d)/.exec(t))) { w = +m[1]; a = +m[2]; left = / = \+ /.test(m[0]); }
+    else return null;
+    const K = G === 'K';
+    if (w != null) { if (!(w <= 20 && a < w && a >= 0)) return null; const r = w - a;
+      return { type: 'number-bonds',
+        make: [{ text: `Count out ${w} counters.`, pic: () => bondFrames(w, () => YEL) },
+          { text: `Turn ${a} counter${a === 1 ? '' : 's'} red.`, pic: () => bondFrames(w, i => i < a ? RED : YEL) }],
+        see: [{ text: K ? `Point to the whole, ${w}. Point to the part, ${a}.` : `Draw a part-whole model. Whole ${w}, part ${a}.`, pic: () => left ? pwPic(w, r, a, 'a', 'b') : pwPic(w, a, r, 'b') }] };
+    }
+    if (!(a + b <= 20)) return null;
+    return { type: 'number-bonds',
+      make: [{ text: `Put ${a} red and ${b} yellow counters.`, pic: () => bondFrames(a + b, i => i < a ? RED : YEL) },
+        { text: 'Push them together. Count them all.', pic: () => bondFrames(a + b, i => i < a ? RED : YEL) }],
+      see: [{ text: K ? `Point to the parts, ${a} and ${b}.` : `Draw a part-whole model. Parts ${a} and ${b}.`, pic: () => pwPic(a + b, a, b, 'w') }] };
+  } });
+
+  /* ---------------------------------------------------------------- times-table-array: multiply and divide facts
+     Make it: counters in rows (a rows of b); division deals onto plates (shared equally into n) or rings groups of n
+     (n in each, fit in, groups of n): L5 decision Q3. See it: the dot array counted row by row, or the grid split where
+     the lesson teaches the split; a division bar or jumps of n on a number line. Warm-up and Check facts (quick):
+     See it is a skip count on a number line, one numbered jump per group (L5 decision Q2). */
+  const DOT = (cx, cy, r, col, ring) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${col}" stroke="${ring ? GOLD : INK}" stroke-width="${ring ? 3 : 1.4}"/>`;
+  function arrayPic(a, b, o) {   // a rows of b; o: {split: k rows, shown: rows drawn, counts: running totals, col}
+    o = o || {}; const r = Math.max(8, Math.min(22, 300 / Math.max(a, b) / 2.3)), g = r * 2.5, x0 = 150, y0 = 56, W = x0 + b * g + 230, H = y0 + a * g + (o.split ? 30 : 0) + 30;
+    let s = txt(x0 + (b - 1) * g / 2, 22, `${b} in each row`, { size: 22, fill: BLUE });
+    const dot = (cx, cy, col) => o.sketch ? `<circle cx="${cx}" cy="${cy}" r="${r * .62}" fill="${col}"/>` : DOT(cx, cy, r, col);
+    for (let i = 0; i < a; i++) { const y = y0 + i * g + (o.split && i >= o.split ? 30 : 0), shown = o.shown == null || i < o.shown;
+      for (let j = 0; j < b; j++) s += shown ? dot(x0 + j * g, y, o.split && i >= o.split ? (o.sketch ? '#C98A00' : '#F2B705') : (o.sketch ? '#3A3F47' : RED)) : '';
+      if (o.counts && shown) s += txt(x0 + b * g + 30, y, (i + 1) * b, { anchor: 'start', size: 24, w: i === a - 1 ? 800 : 600, fill: i === a - 1 ? BLUE : '#5F6B7A' }); }
+    if (o.split && o.sketch) { const yl = y0 + o.split * g - g / 2 + 15; s += `<line x1="${x0 - r - 10}" x2="${x0 + (b - 1) * g + r + 10}" y1="${yl}" y2="${yl}" stroke="${INK}" stroke-width="4"/>`; }
+    else if (o.split) { const yl = y0 + o.split * g - g / 2 + 15; s += `<rect x="${x0 - r - 8}" y="${yl - 6}" width="${(b - 1) * g + 2 * r + 16}" height="12" rx="2" fill="#E9D3A6" stroke="${INK}" stroke-width="1.5"/>`; }
+    if (o.split) { s += txt(x0 - r - 20, y0 + (o.split - 1) * g / 2, `${o.split} rows`, { anchor: 'end', fill: o.sketch ? '#3A3F47' : RED, size: 24 }) + txt(x0 - r - 20, y0 + o.split * g + 30 + (a - o.split - 1) * g / 2, `${a - o.split} rows`, { anchor: 'end', fill: '#8E5B00', size: 24 }); }
+    else s += box(x0 - r - 48, y0 + (a - 1) * g / 2, a, RED, 26) + txt(x0 - r - 48, y0 + (a - 1) * g / 2 + 36, a === 1 ? 'row' : 'rows', { size: 18, w: 500 });
+    return svg(W, H, s);
+  }
+  function platesPic(c, b, dealt) {   // c counters dealt onto b plates (dealt: how many dealt so far)
+    const q = c / b, cols = Math.min(b, 6), pw = 110, ph = 90, rows = Math.ceil(b / cols), W = 40 + cols * (pw + 20), H = 60 + rows * (ph + 30) + 70;
+    let s = box(60, 30, c, RED, 26) + txt(110, 31, 'counters', { anchor: 'start', size: 20, w: 500 });
+    for (let p = 0; p < b; p++) { const px = 40 + (p % cols) * (pw + 20), py = 70 + Math.floor(p / cols) * (ph + 30), n = Math.min(q, Math.floor(dealt / b) + (p < dealt % b ? 1 : 0));
+      s += `<ellipse cx="${px + pw / 2}" cy="${py + ph / 2}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+      for (let k = 0; k < n; k++) { const per = Math.ceil(Math.sqrt(q)), cx = px + pw / 2 + ((k % per) - (per - 1) / 2) * 22, cy = py + ph / 2 + (Math.floor(k / per) - (Math.ceil(q / per) - 1) / 2) * 22; s += DOT(cx, cy, 9, RED); } }
+    s += txt(W / 2, H - 22, `${b} plates`, { size: 22, fill: INK });
+    return svg(W, H, s);
+  }
+  function loosePic(c) {          // c loose counters in a pile, not grouped yet
+    const per = Math.min(c, 8), W = 60 + per * 26, H = 70 + Math.ceil(c / per) * 26 + 20;
+    let s = box(60, 30, c, RED, 26) + txt(110, 31, 'counters', { anchor: 'start', size: 20, w: 500 });
+    for (let k = 0; k < c; k++) s += DOT(40 + (k % per) * 26 + (Math.floor(k / per) % 2) * 8, 76 + Math.floor(k / per) * 26, 9, RED);
+    return svg(Math.max(W, 220), H, s);
+  }
+  function groupsPic(c, b) {     // c counters ringed in groups of b
+    const q = c / b, per = Math.min(q, 6), gw = Math.max(70, Math.min(b, 5) * 22 + 20), gh = Math.ceil(b / 5) * 22 + 24, W = 40 + per * (gw + 16), H = 70 + Math.ceil(q / per) * (gh + 16) + 50;
+    let s = box(60, 30, c, RED, 26) + txt(110, 31, 'counters', { anchor: 'start', size: 20, w: 500 });
+    for (let gI = 0; gI < q; gI++) { const gx = 30 + (gI % per) * (gw + 16), gy = 66 + Math.floor(gI / per) * (gh + 16);
+      s += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" rx="${gh / 2}" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+      for (let k = 0; k < b; k++) s += DOT(gx + 21 + (k % 5) * 22, gy + 23 + Math.floor(k / 5) * 22, 9, RED); }
+    s += txt(W / 2, H - 22, `groups of ${b}`, { size: 22, fill: INK });
+    return svg(W, H, s);
+  }
+  function jumpsPic(n, b, now, o) {   // n jumps of b from 0, numbered (skip count). o.total: the end is the given total, o.count: count the jumps
+    o = o || {}; const blueEnd = now && !o.total, end = n * b, W = 600, x0 = 30, X = v => x0 + v * (W - 60) / end, Y = 150; let s = defs + `<line x1="${x0 - 10}" x2="${W - 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    for (let k = 0; k <= n; k++) { const v = k * b; s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>` + txt(X(v), Y + 32, v, { size: n > 10 ? 15 : 20, w: k === n && blueEnd ? 800 : 500, fill: k === n && blueEnd ? BLUE : '#444' }); }
+    for (let k = 0; k < n; k++) { const a = X(k * b), c = X((k + 1) * b), mx = (a + c) / 2, h = Math.min(40, (c - a) * .55);
+      s += `<path d="M${a} ${Y - 6}Q${mx} ${Y - 6 - h * 2} ${c} ${Y - 6}" fill="none" stroke="${now ? GOLD : MUTE}" stroke-width="3"/>` + txt(mx, Y - 14 - h, k + 1, { size: 20, w: o.count ? 800 : 600, fill: o.count ? BLUE : now ? '#6E4300' : '#5F6B7A' }); }
+    if (o.count) s += txt(W / 2, 30, `${n} jumps`, { size: 26, w: 800, fill: BLUE });
+    return svg(W, 210, s);
+  }
+  function barPic(c, b) {        // a bar of c split into b equal parts
+    const W = 600, x0 = 30, w = W - 60, pw = w / b, q = c / b; let s = `<line x1="${x0}" x2="${x0 + w}" y1="40" y2="40" stroke="${INK}" stroke-width="2"/>` + box(x0 + w / 2, 30, c, RED, 24);
+    for (let k = 0; k < b; k++) s += `<rect x="${x0 + k * pw}" y="70" width="${pw}" height="70" fill="#fff" stroke="${INK}" stroke-width="2.4"/>` + '';
+    s += txt(x0 + w / 2, 170, `${b} equal parts`, { size: 22, fill: INK });
+    return svg(W, 200, s);
+  }
+  const FACT = /(\d{1,3})\s*([×÷])\s*(\d{1,2})(?!\d)\s*=?/g;
+  T.push({ id: 'times-table-array', match(t, ctx) {
+    const facts = [...t.matchAll(FACT)].map(m => ({ a: +m[1], op: m[2], b: +m[3], i: m.index, end: m.index + m[0].length }));
+    if (!facts.length) return null;
+    const find = /Find\s+(\d{1,3})\s*([×÷])\s*(\d{1,2})/.exec(t);
+    let f = find ? { a: +find[1], op: find[2], b: +find[3] } : null;
+    const rowsOf = /(\d{1,2}) rows of (\d{1,2})/.exec(t), groupsOf = /(\d{1,2}) groups of (\d{1,2})/.exec(t);
+    if (!f && rowsOf) f = { a: +rowsOf[1], op: '×', b: +rowsOf[2] };
+    if (!f && groupsOf && !/÷/.test(t)) f = { a: +groupsOf[1], op: '×', b: +groupsOf[2] };
+    if (!f) { const open = facts.filter(x => !/^\s*\d/.test(t.slice(x.end))); f = open.length ? open[open.length - 1] : facts[0]; }   // the fact still to find (no answer after =)
+    const quick = ctx.mode === 'quick';
+    if (f.op === '×') {
+      const a = f.a, b = f.b; if (a < 1 || b < 1 || a > 12 || b > 12) return null;
+      if (quick) return { type: 'times-table-array', make: [], see: [{ text: `Make ${a} jumps of ${b}.`, pic: () => jumpsPic(a, b, true, { total: true }) }] };
+      const sp = /Split \d+ rows of \d+ into (\d+) rows and (\d+) rows/.exec(t), k = sp ? +sp[1] : 0;
+      const make = [{ text: a === 1 ? `Make 1 row of ${b} counters.` : `Make ${a} rows of ${b} counters.`, pic: () => arrayPic(a, b) }];
+      if (k && k < a) make.push({ text: `Lay a ruler under row ${k}.`, pic: () => arrayPic(a, b, { split: k }) });
+      const see = k && k < a ? [{ text: `Draw the dots. Draw a line after row ${k}.`, pic: () => arrayPic(a, b, { split: k, sketch: true }) }]
+        : a === 1 ? [{ text: `Draw 1 row of ${b} dots.`, pic: () => arrayPic(a, b, { counts: true, sketch: true }) }]
+        : [{ text: `Draw ${a} rows of ${b} dots.`, pic: () => arrayPic(a, b, { sketch: true }) }, { text: `Count in ${b}s, row by row.`, pic: () => arrayPic(a, b, { counts: true, sketch: true }) }];
+      return { type: 'times-table-array', make, see };
+    }
+    // division c ÷ b
+    const c = f.a, b = f.b; if (!b || c % b || c / b > 12 || b > 12) return null; const q = c / b;
+    if (quick) return { type: 'times-table-array', make: [], see: [{ text: `Count up in ${b}s to ${c}.`, pic: () => jumpsPic(q, b, true, { total: true, count: true }) }] };
+    const share = /\bshare|shared|equal (teams|groups|parts)|equally|between|onto/i.test(t) && !/\b\d+ (\w+ )?(go |fit )?in each\b|groups of \d|fill/i.test(t);
+    if (share) return { type: 'times-table-array',
+      make: [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Deal them onto ${b} plates, one at a time.`, pic: () => platesPic(c, b, c) }],
+      see: [{ text: `Draw a bar. Split it into ${b} equal parts.`, pic: () => barPic(c, b) }] };
+    return { type: 'times-table-array',
+      make: [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Make groups of ${b}.`, pic: () => groupsPic(c, b) }],
+      see: [{ text: `Count up in ${b}s to ${c}.`, pic: () => jumpsPic(q, b, true, { total: true }) }, { text: `Count the jumps.`, pic: () => jumpsPic(q, b, false, { total: true, count: true }) }] };
+  } });
+
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
   function words(el) {
-    const c = el.cloneNode(true); c.querySelectorAll('.answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
+    const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
     c.querySelectorAll('div, p, br, li, .jbox').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
