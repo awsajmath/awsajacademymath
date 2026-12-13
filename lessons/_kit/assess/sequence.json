@@ -2965,6 +2965,15 @@
 "review": false
 },
 {
+"slug": "k-recognise-numbers-as-words",
+"name": "Recognize numbers as words",
+"ccss": [
+"K.CC.A.3",
+"2.NBT.A.3"
+],
+"review": false
+},
+{
 "slug": "k-count-on-from-any-number",
 "name": "Count on from any number",
 "ccss": [
@@ -3930,6 +3939,32 @@
 "K.OA.A.2"
 ],
 "review": false
+},
+{
+"slug": "k-addition-problems",
+"name": "Addition problems",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-find-a-part",
+"name": "Find a part",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-fact-families-the-eight-facts",
+"name": "Fact families - the eight facts",
+"ccss": [
+"K.OA.A.1",
+"1.OA.B.3",
+"1.OA.B.4"
+],
+"review": false
 }
 ]
 },
@@ -4285,12 +4320,13 @@
 "review": false
 },
 {
-"slug": "k-part-whole-model",
-"name": "Part-whole model",
+"slug": "k-make-doubles",
+"name": "Make doubles",
 "ccss": [
-"K.OA.A.3"
+"K.OA.A.1",
+"1.OA.C.6"
 ],
-"review": true
+"review": false
 },
 {
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
@@ -4332,19 +4368,20 @@
 "review": false
 },
 {
+"slug": "k-make-doubles",
+"name": "Make doubles",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
 },
 {
 "slug": "k-understand-10",
 "name": "Understand 10",
-"ccss": [
-"K.NBT.A.1"
-],
-"review": false
-},
-{
-"slug": "k-understand-11-12-and-13",
-"name": "Understand 11, 12 and 13",
 "ccss": [
 "K.NBT.A.1"
 ],
@@ -4411,6 +4448,14 @@
 }
 ],
 "essential": [
+{
+"slug": "k-understand-11-12-and-13",
+"name": "Understand 11, 12 and 13",
+"ccss": [
+"K.NBT.A.1"
+],
+"review": false
+},
 {
 "slug": "k-understand-14-15-and-16",
 "name": "Understand 14, 15 and 16",
@@ -4619,21 +4664,19 @@
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
+"slug": "k-sort-objects",
+"name": "Sort objects",
+"ccss": [
+"K.MD.B.3"
+],
+"review": false
+},
+{
 "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
 "name": "Sort into categories, count each group and find the total",
 "ccss": [
 "K.MD.B.3",
 "K.CC.B.5"
-],
-"review": false
-},
-{
-"slug": "k-compare-lengths-and-heights",
-"name": "Compare lengths and heights",
-"ccss": [
-"K.MD.A.1",
-"K.MD.A.2",
-"1.MD.A.1"
 ],
 "review": false
 }
@@ -4697,12 +4740,14 @@
 ],
 "essential": [
 {
-"slug": "k-count-objects",
-"name": "Count objects",
+"slug": "k-compare-lengths-and-heights",
+"name": "Compare lengths and heights",
 "ccss": [
-"K.CC.B.5"
+"K.MD.A.1",
+"K.MD.A.2",
+"1.MD.A.1"
 ],
-"review": true
+"review": false
 }
 ]
 },
@@ -4772,9 +4817,27 @@
 "review": false
 },
 {
+"slug": "k-measure-mass",
+"name": "Measure mass",
+"ccss": [
+"K.MD.A.1",
+"K.MD.A.2"
+],
+"review": false
+},
+{
 "slug": "k-compare-mass",
 "name": "Compare mass",
 "ccss": [
+"K.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "k-measure-capacity",
+"name": "Measure capacity",
+"ccss": [
+"K.MD.A.1",
 "K.MD.A.2"
 ],
 "review": false
@@ -4844,16 +4907,16 @@
 "event": "Domain exam \u00b7 Measurement & Data"
 },
 {
-"slug": "k-describe-position-left-and-right",
-"name": "Describe position - left and right",
+"slug": "k-describe-turns",
+"name": "Describe turns",
 "ccss": [
 "K.G.A.1"
 ],
 "review": false
 },
 {
-"slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forwards and backwards",
+"slug": "k-describe-position-left-and-right",
+"name": "Describe position - left and right",
 "ccss": [
 "K.G.A.1"
 ],
@@ -4871,6 +4934,14 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"slug": "k-describe-turns",
+"name": "Describe turns",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
 },
 {
 "slug": "k-describe-position-left-and-right",
@@ -4912,6 +4983,14 @@
 }
 ],
 "priority": [
+{
+"slug": "k-describe-position-forwards-and-backwards",
+"name": "Describe position - forwards and backwards",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+},
 {
 "slug": "k-describe-position-above-and-below",
 "name": "Describe position - above and below",
@@ -5131,6 +5210,14 @@
 "K.G.B.4"
 ],
 "review": false
+},
+{
+"slug": "k-patterns-with-2d-and-3d-shapes",
+"name": "Patterns with 2D and 3D shapes",
+"ccss": [
+"K.G.A.2"
+],
+"review": false
 }
 ],
 "essential": [
@@ -5139,6 +5226,23 @@
 "name": "Count vertices on 2D shapes",
 "ccss": [
 "1.G.A.1"
+],
+"review": false
+},
+{
+"slug": "k-sort-2d-shapes",
+"name": "Sort 2D shapes",
+"ccss": [
+"K.G.A.2",
+"K.G.B.4"
+],
+"review": false
+},
+{
+"slug": "k-patterns-with-2d-and-3d-shapes",
+"name": "Patterns with 2D and 3D shapes",
+"ccss": [
+"K.G.A.2"
 ],
 "review": false
 },
@@ -5640,15 +5744,24 @@
 "review": false
 },
 {
-"slug": "k-count-objects-from-a-larger-group",
-"name": "Count objects from a larger group",
+"slug": "k-before-and-after",
+"name": "Before and after",
 "ccss": [
-"K.CC.B.5"
+"1.MD.B.3"
 ],
-"review": true
+"review": false
 }
 ],
-"essential": []
+"essential": [
+{
+"slug": "k-before-and-after",
+"name": "Before and after",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+}
+]
 },
 {
 "wk": "W38",
@@ -5851,6 +5964,24 @@
 "1.OA.C.6"
 ],
 "review": false
+},
+{
+"slug": "g1-related-facts",
+"name": "Related facts",
+"ccss": [
+"1.OA.B.3",
+"1.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g1-add-and-subtract-1s",
+"name": "Add and subtract 1s",
+"ccss": [
+"1.OA.C.5",
+"1.OA.C.6"
+],
+"review": false
 }
 ]
 },
@@ -6023,6 +6154,14 @@
 "name": "Subtract across 10",
 "ccss": [
 "1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "g1-compare-number-sentences",
+"name": "Compare number sentences",
+"ccss": [
+"1.OA.D.7"
 ],
 "review": false
 }
@@ -6295,6 +6434,15 @@
 "name": "Partition numbers to 100",
 "ccss": [
 "1.NBT.B.2"
+],
+"review": false
+},
+{
+"slug": "g1-write-numbers-to-100-in-words",
+"name": "Write numbers to 100 in words",
+"ccss": [
+"1.NBT.A.1",
+"2.NBT.A.3"
 ],
 "review": false
 },
@@ -6814,14 +6962,6 @@
 "review": true
 },
 {
-"slug": "g1-partition-numbers-to-100",
-"name": "Partition numbers to 100",
-"ccss": [
-"1.NBT.B.2"
-],
-"review": true
-},
-{
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
@@ -6837,6 +6977,16 @@
 "name": "Count vertices on 2D shapes",
 "ccss": [
 "1.G.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-draw-2d-shapes",
+"name": "Draw 2D shapes",
+"ccss": [
+"1.G.A.1",
+"2.G.A.1",
+"K.G.B.5"
 ],
 "review": false
 }
@@ -6852,14 +7002,6 @@
 "review": false
 },
 {
-"slug": "g1-numbers-to-20",
-"name": "Numbers to 20",
-"ccss": [
-"1.NBT.B.2"
-],
-"review": true
-},
-{
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
@@ -6875,6 +7017,16 @@
 "name": "Count vertices on 2D shapes",
 "ccss": [
 "1.G.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-draw-2d-shapes",
+"name": "Draw 2D shapes",
+"ccss": [
+"1.G.A.1",
+"2.G.A.1",
+"K.G.B.5"
 ],
 "review": false
 }
@@ -6961,13 +7113,13 @@
 "review": false
 },
 {
-"slug": "g1-bonds-to-10",
-"name": "Bonds to 10",
+"slug": "g1-count-faces-on-3d-shapes",
+"name": "Count faces on 3D shapes",
 "ccss": [
-"1.OA.C.6",
-"K.OA.A.4"
+"1.G.A.1",
+"2.G.A.1"
 ],
-"review": true
+"review": false
 }
 ]
 },
@@ -7021,25 +7173,9 @@
 "K.G.B.4"
 ],
 "review": false
-},
-{
-"slug": "g1-make-patterns-with-2d-and-3d-shapes",
-"name": "Make patterns with 2D and 3D shapes",
-"ccss": [
-"K.G.A.2"
-],
-"review": false
 }
 ],
 "essential": [
-{
-"slug": "g1-make-patterns-with-2d-and-3d-shapes",
-"name": "Make patterns with 2D and 3D shapes",
-"ccss": [
-"K.G.A.2"
-],
-"review": false
-},
 {
 "slug": "g1-recognise-2d-and-3d-shapes",
 "name": "Recognize 2D and 3D shapes",
@@ -7054,14 +7190,6 @@
 "wk": "W15",
 "block": "3",
 "standard": [
-{
-"slug": "g1-make-patterns-with-2d-and-3d-shapes",
-"name": "Make patterns with 2D and 3D shapes",
-"ccss": [
-"K.G.A.2"
-],
-"review": false
-},
 {
 "slug": "g1-recognise-2d-and-3d-shapes",
 "name": "Recognize 2D and 3D shapes",
@@ -7303,14 +7431,6 @@
 "review": false
 },
 {
-"slug": "g1-language-of-position",
-"name": "Language of position",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
 "slug": "g1-sort-3d-shapes",
 "name": "Sort 3D shapes",
 "ccss": [
@@ -7355,52 +7475,28 @@
 "1.G.A.3"
 ],
 "review": false
+},
+{
+"slug": "g1-unit-fractions",
+"name": "Unit fractions",
+"ccss": [
+"1.G.A.3",
+"3.NF.A.1"
+],
+"review": false
 }
 ]
 },
 {
 "wk": "W19",
 "block": "3",
-"standard": [
-{
-"slug": "g1-describe-movement",
-"name": "Describe movement",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g1-describe-turns",
-"name": "Describe turns",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g1-describe-movement-and-turns",
-"name": "Describe movement and turns",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-}
-],
+"standard": [],
 "priority": [
 {
 "slug": "g1-recognise-three-quarters",
 "name": "Recognize three quarters",
 "ccss": [
 "1.G.A.3"
-],
-"review": false
-},
-{
-"slug": "g1-language-of-position",
-"name": "Language of position",
-"ccss": [
-"K.G.A.1"
 ],
 "review": false
 },
@@ -7470,22 +7566,6 @@
 ],
 "priority": [
 {
-"slug": "g1-describe-movement",
-"name": "Describe movement",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g1-describe-turns",
-"name": "Describe turns",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
 "event": "Domain exam \u00b7 Geometry"
 },
 {
@@ -7508,22 +7588,6 @@
 }
 ],
 "essential": [
-{
-"slug": "g1-language-of-position",
-"name": "Language of position",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g1-describe-turns",
-"name": "Describe turns",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
 {
 "event": "Domain exam \u00b7 Geometry"
 },
@@ -7636,23 +7700,6 @@
 "block": "4",
 "standard": [
 {
-"slug": "g1-compare-mass",
-"name": "Compare mass",
-"ccss": [
-"K.MD.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-compare-volume-and-capacity",
-"name": "Compare volume and capacity",
-"ccss": [
-"K.MD.A.2",
-"3.MD.A.2"
-],
-"review": false
-},
-{
 "slug": "g1-o-clock-and-half-past",
 "name": "O'clock and half past",
 "ccss": [
@@ -7669,25 +7716,7 @@
 "review": false
 }
 ],
-"priority": [
-{
-"slug": "g1-compare-mass",
-"name": "Compare mass",
-"ccss": [
-"K.MD.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-compare-volume-and-capacity",
-"name": "Compare volume and capacity",
-"ccss": [
-"K.MD.A.2",
-"3.MD.A.2"
-],
-"review": false
-}
-],
+"priority": [],
 "essential": [
 {
 "slug": "g1-order-lengths-and-heights",
@@ -7695,14 +7724,6 @@
 "ccss": [
 "1.MD.A.1",
 "2.MD.A.4"
-],
-"review": false
-},
-{
-"slug": "g1-compare-mass",
-"name": "Compare mass",
-"ccss": [
-"K.MD.A.2"
 ],
 "review": false
 }
@@ -7757,6 +7778,15 @@
 "review": false
 },
 {
+"slug": "g1-minutes-in-an-hour",
+"name": "Minutes in an hour",
+"ccss": [
+"1.MD.B.3",
+"4.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g1-make-tally-charts",
 "name": "Make tally charts",
 "ccss": [
@@ -7771,18 +7801,18 @@
 "1.MD.C.4"
 ],
 "review": false
+},
+{
+"slug": "g1-block-diagrams",
+"name": "Block diagrams",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
 }
 ],
 "essential": [
-{
-"slug": "g1-compare-volume-and-capacity",
-"name": "Compare volume and capacity",
-"ccss": [
-"K.MD.A.2",
-"3.MD.A.2"
-],
-"review": false
-},
 {
 "slug": "g1-o-clock-and-half-past",
 "name": "O'clock and half past",
@@ -7792,10 +7822,36 @@
 "review": false
 },
 {
+"slug": "g1-minutes-in-an-hour",
+"name": "Minutes in an hour",
+"ccss": [
+"1.MD.B.3",
+"4.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g1-make-tally-charts",
 "name": "Make tally charts",
 "ccss": [
 "1.MD.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-tables",
+"name": "Tables",
+"ccss": [
+"1.MD.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-block-diagrams",
+"name": "Block diagrams",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
 ],
 "review": false
 }
@@ -7916,14 +7972,6 @@
 "name": "Tables",
 "ccss": [
 "1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-make-patterns-with-2d-and-3d-shapes",
-"name": "Make patterns with 2D and 3D shapes",
-"ccss": [
-"K.G.A.2"
 ],
 "review": true
 }
@@ -8238,14 +8286,6 @@
 ],
 "priority": [
 {
-"slug": "g1-make-patterns-with-2d-and-3d-shapes",
-"name": "Make patterns with 2D and 3D shapes",
-"ccss": [
-"K.G.A.2"
-],
-"review": true
-},
-{
 "slug": "g1-recognise-2d-and-3d-shapes",
 "name": "Recognize 2D and 3D shapes",
 "ccss": [
@@ -8329,7 +8369,18 @@
 "review": true
 }
 ],
-"essential": []
+"essential": [
+{
+"slug": "g1-doubling-and-halving",
+"name": "Doubling and halving",
+"ccss": [
+"2.OA.C.3",
+"3.OA.A.1",
+"3.OA.A.2"
+],
+"review": false
+}
+]
 },
 {
 "wk": "W33",
@@ -8356,14 +8407,6 @@
 "name": "Recognize a quarter",
 "ccss": [
 "1.G.A.3"
-],
-"review": true
-},
-{
-"slug": "g1-language-of-position",
-"name": "Language of position",
-"ccss": [
-"K.G.A.1"
 ],
 "review": true
 }
@@ -8408,14 +8451,6 @@
 "ccss": [
 "1.NBT.C.4",
 "1.NBT.C.6"
-],
-"review": true
-},
-{
-"slug": "g1-describe-movement",
-"name": "Describe movement",
-"ccss": [
-"K.G.A.1"
 ],
 "review": true
 },
@@ -8465,14 +8500,6 @@
 "name": "Temperature",
 "ccss": [],
 "review": false
-},
-{
-"slug": "g1-describe-movement-and-turns",
-"name": "Describe movement and turns",
-"ccss": [
-"K.G.A.1"
-],
-"review": true
 },
 {
 "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
@@ -8562,14 +8589,6 @@
 ],
 "priority": [
 {
-"slug": "g1-language-of-position",
-"name": "Language of position",
-"ccss": [
-"K.G.A.1"
-],
-"review": true
-},
-{
 "slug": "g1-recognise-three-quarters",
 "name": "Recognize three quarters",
 "ccss": [
@@ -8633,14 +8652,6 @@
 "ccss": [
 "1.NBT.C.4",
 "1.NBT.C.6"
-],
-"review": true
-},
-{
-"slug": "g1-describe-movement",
-"name": "Describe movement",
-"ccss": [
-"K.G.A.1"
 ],
 "review": true
 },
@@ -8709,14 +8720,6 @@
 "name": "Compare objects",
 "ccss": [
 "1.NBT.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-describe-movement-and-turns",
-"name": "Describe movement and turns",
-"ccss": [
-"K.G.A.1"
 ],
 "review": true
 }
@@ -9369,6 +9372,14 @@
 "review": false
 },
 {
+"slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+"name": "Subtract two 2-digit numbers (across a 10)",
+"ccss": [
+"2.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g2-subtract-two-numbers-across-a-10",
 "name": "Subtract two numbers (across a 10)",
 "ccss": [
@@ -9411,6 +9422,14 @@
 "review": false
 },
 {
+"slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+"name": "Subtract two 2-digit numbers (across a 10)",
+"ccss": [
+"2.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g2-subtract-two-numbers-across-a-10",
 "name": "Subtract two numbers (across a 10)",
 "ccss": [
@@ -9441,6 +9460,14 @@
 "name": "Add two numbers (across a 10)",
 "ccss": [
 "2.NBT.B.7"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-two-2-digit-numbers-across-a-10",
+"name": "Subtract two 2-digit numbers (across a 10)",
+"ccss": [
+"2.NBT.B.5"
 ],
 "review": false
 }
@@ -9545,6 +9572,23 @@
 "2.NBT.B.7"
 ],
 "review": false
+},
+{
+"slug": "g2-complements-to-100",
+"name": "Complements to 100",
+"ccss": [
+"2.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g2-inverse-operations",
+"name": "Inverse operations",
+"ccss": [
+"2.NBT.B.7",
+"3.NBT.A.2"
+],
+"review": false
 }
 ]
 },
@@ -9557,15 +9601,6 @@
 "name": "Add up to four two-digit numbers",
 "ccss": [
 "2.NBT.B.6"
-],
-"review": false
-},
-{
-"slug": "g2-multiples-of-10",
-"name": "Multiples of 10",
-"ccss": [
-"2.NBT.A.2",
-"3.NBT.A.3"
 ],
 "review": false
 },
@@ -9609,15 +9644,6 @@
 "review": false
 },
 {
-"slug": "g2-multiples-of-10",
-"name": "Multiples of 10",
-"ccss": [
-"2.NBT.A.2",
-"3.NBT.A.3"
-],
-"review": false
-},
-{
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
@@ -9638,8 +9664,8 @@
 "review": false
 },
 {
-"slug": "g2-use-arrays",
-"name": "Use arrays",
+"slug": "g1-make-equal-groups",
+"name": "Make equal groups",
 "ccss": [
 "2.OA.C.4"
 ],
@@ -9665,15 +9691,6 @@
 "review": false
 },
 {
-"slug": "g2-multiples-of-10",
-"name": "Multiples of 10",
-"ccss": [
-"2.NBT.A.2",
-"3.NBT.A.3"
-],
-"review": false
-},
-{
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
@@ -9694,8 +9711,8 @@
 "review": false
 },
 {
-"slug": "g2-use-arrays",
-"name": "Use arrays",
+"slug": "g1-make-equal-groups",
+"name": "Make equal groups",
 "ccss": [
 "2.OA.C.4"
 ],
@@ -9717,87 +9734,61 @@
 "review": false
 },
 {
-"slug": "g2-use-arrays",
-"name": "Use arrays",
+"slug": "g1-make-equal-groups",
+"name": "Make equal groups",
 "ccss": [
 "2.OA.C.4"
 ],
 "review": false
 },
 {
-"slug": "g2-multiples-of-2",
-"name": "Multiples of 2",
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
 "ccss": [
-"2.OA.C.3",
 "2.OA.C.4"
 ],
 "review": false
 },
 {
-"slug": "g2-multiples-of-5-and-10",
-"name": "Multiples of 5 and 10",
+"slug": "k-make-arrays",
+"name": "Make arrays",
 "ccss": [
-"2.NBT.A.2",
 "2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g2-multiply-by-3",
-"name": "Multiply by 3",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
 ],
 "review": false
 }
 ],
 "priority": [
 {
-"slug": "g2-multiples-of-2",
-"name": "Multiples of 2",
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
 "ccss": [
-"2.OA.C.3",
 "2.OA.C.4"
 ],
 "review": false
 },
 {
-"slug": "g2-multiples-of-5-and-10",
-"name": "Multiples of 5 and 10",
+"slug": "k-make-arrays",
+"name": "Make arrays",
 "ccss": [
-"2.NBT.A.2",
 "2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g2-multiply-by-3",
-"name": "Multiply by 3",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
 ],
 "review": false
 }
 ],
 "essential": [
 {
-"slug": "g2-multiples-of-2",
-"name": "Multiples of 2",
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
 "ccss": [
-"2.OA.C.3",
 "2.OA.C.4"
 ],
 "review": false
 },
 {
-"slug": "g2-multiples-of-5-and-10",
-"name": "Multiples of 5 and 10",
+"slug": "k-make-arrays",
+"name": "Make arrays",
 "ccss": [
-"2.NBT.A.2",
 "2.OA.C.4"
 ],
 "review": false
@@ -9807,107 +9798,9 @@
 {
 "wk": "W11",
 "block": "2",
-"standard": [
-{
-"slug": "g2-the-3-times-table",
-"name": "The 3 times-table",
-"ccss": [
-"2.OA.C.4",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-multiply-by-4",
-"name": "Multiply by 4",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-the-4-times-table",
-"name": "The 4 times-table",
-"ccss": [
-"2.OA.C.4",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-doubling-and-halving",
-"name": "Doubling and halving",
-"ccss": [
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g2-the-3-times-table",
-"name": "The 3 times-table",
-"ccss": [
-"2.OA.C.4",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-multiply-by-4",
-"name": "Multiply by 4",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-the-4-times-table",
-"name": "The 4 times-table",
-"ccss": [
-"2.OA.C.4",
-"3.OA.C.7"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g2-multiply-by-3",
-"name": "Multiply by 3",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-the-3-times-table",
-"name": "The 3 times-table",
-"ccss": [
-"2.OA.C.4",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-multiply-by-4",
-"name": "Multiply by 4",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
-],
-"review": false
-}
-]
+"standard": [],
+"priority": [],
+"essential": []
 },
 {
 "wk": "W12",
@@ -9922,15 +9815,6 @@
 "review": false
 },
 {
-"slug": "g2-reasoning-about-multiplication",
-"name": "Reasoning about multiplication",
-"ccss": [
-"2.OA.C.4",
-"3.OA.B.5"
-],
-"review": false
-},
-{
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
 },
 {
@@ -9963,29 +9847,10 @@
 ],
 "priority": [
 {
-"slug": "g2-doubling-and-halving",
-"name": "Doubling and halving",
-"ccss": [
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-],
-"review": false
-},
-{
 "slug": "g2-odd-and-even-numbers",
 "name": "Odd and even numbers",
 "ccss": [
 "2.OA.C.3"
-],
-"review": false
-},
-{
-"slug": "g2-reasoning-about-multiplication",
-"name": "Reasoning about multiplication",
-"ccss": [
-"2.OA.C.4",
-"3.OA.B.5"
 ],
 "review": false
 },
@@ -10021,25 +9886,6 @@
 }
 ],
 "essential": [
-{
-"slug": "g2-the-4-times-table",
-"name": "The 4 times-table",
-"ccss": [
-"2.OA.C.4",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-doubling-and-halving",
-"name": "Doubling and halving",
-"ccss": [
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-],
-"review": false
-},
 {
 "slug": "g2-odd-and-even-numbers",
 "name": "Odd and even numbers",
@@ -10873,12 +10719,20 @@
 "review": false
 },
 {
-"slug": "g2-compare-lengths",
-"name": "Compare lengths",
+"slug": "g2-years-months-and-days",
+"name": "Years, months and days",
 "ccss": [
-"2.MD.A.4"
+"2.MD.C.7"
 ],
-"review": true
+"review": false
+},
+{
+"slug": "g2-minutes-and-seconds",
+"name": "Minutes and seconds",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
 }
 ],
 "essential": [
@@ -10922,16 +10776,16 @@
 "review": false
 },
 {
-"slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
 "review": false
 },
 {
-"slug": "g2-draw-pictograms",
-"name": "Draw pictograms",
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -10948,8 +10802,8 @@
 ],
 "priority": [
 {
-"slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -10988,6 +10842,22 @@
 "2.MD.C.7"
 ],
 "review": false
+},
+{
+"slug": "g2-years-months-and-days",
+"name": "Years, months and days",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-minutes-and-seconds",
+"name": "Minutes and seconds",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
 }
 ]
 },
@@ -11006,8 +10876,16 @@
 ],
 "priority": [
 {
-"slug": "g2-draw-pictograms",
-"name": "Draw pictograms",
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw pictograms (1-1)",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"slug": "g2-interpret-bar-charts",
+"name": "Interpret bar charts",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11016,8 +10894,16 @@
 ],
 "essential": [
 {
-"slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret pictograms (1-1)",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"slug": "g2-interpret-bar-charts",
+"name": "Interpret bar charts",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11059,16 +10945,16 @@
 ],
 "priority": [
 {
-"slug": "g2-interpret-bar-charts",
-"name": "Interpret bar charts",
+"slug": "g2-draw-bar-charts",
+"name": "Draw bar charts",
 "ccss": [
 "2.MD.D.10"
 ],
 "review": false
 },
 {
-"slug": "g2-draw-bar-charts",
-"name": "Draw bar charts",
+"slug": "g2-two-way-tables",
+"name": "Two-way tables",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11080,16 +10966,16 @@
 ],
 "essential": [
 {
-"slug": "g2-interpret-bar-charts",
-"name": "Interpret bar charts",
+"slug": "g2-draw-bar-charts",
+"name": "Draw bar charts",
 "ccss": [
 "2.MD.D.10"
 ],
 "review": false
 },
 {
-"slug": "g2-draw-bar-charts",
-"name": "Draw bar charts",
+"slug": "g2-two-way-tables",
+"name": "Two-way tables",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11105,27 +10991,10 @@
 "block": "4",
 "standard": [
 {
-"slug": "g3-count-squares",
-"name": "Count squares",
-"ccss": [
-"3.MD.C.6",
-"2.G.A.2"
-],
-"review": false
-},
-{
 "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
 "name": "Partition a rectangle into rows and columns of squares",
 "ccss": [
 "2.G.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-equal-and-unequal-parts",
-"name": "Equal and unequal parts",
-"ccss": [
-"1.G.A.3"
 ],
 "review": false
 },
@@ -11141,54 +11010,20 @@
 ],
 "priority": [
 {
-"slug": "g3-count-squares",
-"name": "Count squares",
-"ccss": [
-"3.MD.C.6",
-"2.G.A.2"
-],
-"review": false
-},
-{
 "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
 "name": "Partition a rectangle into rows and columns of squares",
 "ccss": [
 "2.G.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-equal-and-unequal-parts",
-"name": "Equal and unequal parts",
-"ccss": [
-"1.G.A.3"
 ],
 "review": false
 }
 ],
 "essential": [
 {
-"slug": "g3-count-squares",
-"name": "Count squares",
-"ccss": [
-"3.MD.C.6",
-"2.G.A.2"
-],
-"review": false
-},
-{
 "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
 "name": "Partition a rectangle into rows and columns of squares",
 "ccss": [
 "2.G.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-equal-and-unequal-parts",
-"name": "Equal and unequal parts",
-"ccss": [
-"1.G.A.3"
 ],
 "review": false
 }
@@ -11208,10 +11043,9 @@
 "review": false
 },
 {
-"slug": "g2-multiples-of-2",
-"name": "Multiples of 2",
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
 "ccss": [
-"2.OA.C.3",
 "2.OA.C.4"
 ],
 "review": true
@@ -11461,10 +11295,9 @@
 "review": false
 },
 {
-"slug": "g2-multiples-of-5-and-10",
-"name": "Multiples of 5 and 10",
+"slug": "k-make-arrays",
+"name": "Make arrays",
 "ccss": [
-"2.NBT.A.2",
 "2.OA.C.4"
 ],
 "review": true
@@ -11500,19 +11333,17 @@
 "review": false
 },
 {
-"slug": "g2-multiples-of-2",
-"name": "Multiples of 2",
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
 "ccss": [
-"2.OA.C.3",
 "2.OA.C.4"
 ],
 "review": true
 },
 {
-"slug": "g2-multiples-of-5-and-10",
-"name": "Multiples of 5 and 10",
+"slug": "k-make-arrays",
+"name": "Make arrays",
 "ccss": [
-"2.NBT.A.2",
 "2.OA.C.4"
 ],
 "review": true
@@ -11914,16 +11745,16 @@
 "review": true
 },
 {
-"slug": "g2-draw-pictograms",
-"name": "Draw pictograms",
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
 "review": true
 },
 {
-"slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -12013,8 +11844,8 @@
 "review": true
 },
 {
-"slug": "g2-draw-pictograms",
-"name": "Draw pictograms",
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -12071,8 +11902,8 @@
 ],
 "priority": [
 {
-"slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret pictograms (1-1)",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -12240,36 +12071,34 @@
 "review": false
 },
 {
-"slug": "g2-sharing-and-grouping",
-"name": "Sharing and grouping",
+"slug": "g1-introduce-the-multiplication-symbol",
+"name": "Introduce the multiplication symbol",
+"ccss": [
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-make-equal-groups-grouping",
+"name": "Make equal groups \u2013 grouping",
 "ccss": [
 "3.OA.A.2"
 ],
 "review": false
 },
 {
-"slug": "g1-the-5-and-10-times-tables",
-"name": "The 5 and 10 times-tables",
+"slug": "g1-make-equal-groups-sharing",
+"name": "Make equal groups \u2013 sharing",
 "ccss": [
-"2.NBT.A.2",
-"3.OA.C.7"
+"3.OA.A.2"
 ],
 "review": false
 },
 {
-"slug": "g2-the-8-times-table",
-"name": "The 8 times-table",
+"slug": "g2-sharing-and-grouping",
+"name": "Sharing and grouping",
 "ccss": [
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-the-2-4-and-8-times-tables",
-"name": "The 2, 4 and 8 times-tables",
-"ccss": [
-"3.OA.B.5",
-"3.OA.C.7"
+"3.OA.A.2"
 ],
 "review": false
 }
@@ -12285,19 +12114,34 @@
 "review": false
 },
 {
-"slug": "g2-sharing-and-grouping",
-"name": "Sharing and grouping",
+"slug": "g1-introduce-the-multiplication-symbol",
+"name": "Introduce the multiplication symbol",
+"ccss": [
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-make-equal-groups-grouping",
+"name": "Make equal groups \u2013 grouping",
 "ccss": [
 "3.OA.A.2"
 ],
 "review": false
 },
 {
-"slug": "g1-the-5-and-10-times-tables",
-"name": "The 5 and 10 times-tables",
+"slug": "g1-make-equal-groups-sharing",
+"name": "Make equal groups \u2013 sharing",
 "ccss": [
-"2.NBT.A.2",
-"3.OA.C.7"
+"3.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-sharing-and-grouping",
+"name": "Sharing and grouping",
+"ccss": [
+"3.OA.A.2"
 ],
 "review": false
 }
@@ -12313,19 +12157,34 @@
 "review": false
 },
 {
-"slug": "g2-sharing-and-grouping",
-"name": "Sharing and grouping",
+"slug": "g1-introduce-the-multiplication-symbol",
+"name": "Introduce the multiplication symbol",
+"ccss": [
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-make-equal-groups-grouping",
+"name": "Make equal groups \u2013 grouping",
 "ccss": [
 "3.OA.A.2"
 ],
 "review": false
 },
 {
-"slug": "g1-the-5-and-10-times-tables",
-"name": "The 5 and 10 times-tables",
+"slug": "g1-make-equal-groups-sharing",
+"name": "Make equal groups \u2013 sharing",
 "ccss": [
-"2.NBT.A.2",
-"3.OA.C.7"
+"3.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-sharing-and-grouping",
+"name": "Sharing and grouping",
+"ccss": [
+"3.OA.A.2"
 ],
 "review": false
 }
@@ -12336,43 +12195,38 @@
 "block": "1",
 "standard": [
 {
-"slug": "g3-multiples-of-3",
-"name": "Multiples of 3",
+"slug": "g2-link-multiplication-and-division",
+"name": "Link multiplication and division",
 "ccss": [
-"3.OA.C.7",
-"4.OA.B.4"
+"3.OA.B.6"
 ],
 "review": false
 },
 {
-"slug": "g3-multiply-and-divide-by-6",
-"name": "Multiply and divide by 6",
+"slug": "g1-the-5-and-10-times-tables",
+"name": "The 5 and 10 times-tables",
 "ccss": [
-"3.OA.B.5",
+"2.NBT.A.2",
 "3.OA.C.7"
 ],
 "review": false
 },
 {
-"slug": "g3-6-times-table-and-division-facts",
-"name": "6 times-table and division facts",
+"slug": "g1-divide-by-5",
+"name": "Divide by 5",
 "ccss": [
-"3.OA.B.6",
 "3.OA.C.7"
 ],
 "review": false
 },
 {
-"slug": "g3-multiply-and-divide-by-9",
-"name": "Multiply and divide by 9",
+"slug": "g3-divide-by-10",
+"name": "Divide by 10",
 "ccss": [
-"3.OA.B.5",
 "3.OA.C.7"
 ],
 "review": false
-}
-],
-"priority": [
+},
 {
 "slug": "g2-the-8-times-table",
 "name": "The 8 times-table",
@@ -12380,36 +12234,69 @@
 "3.OA.C.7"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g2-link-multiplication-and-division",
+"name": "Link multiplication and division",
+"ccss": [
+"3.OA.B.6"
+],
+"review": false
 },
 {
-"slug": "g2-the-2-4-and-8-times-tables",
-"name": "The 2, 4 and 8 times-tables",
+"slug": "g1-the-5-and-10-times-tables",
+"name": "The 5 and 10 times-tables",
 "ccss": [
-"3.OA.B.5",
+"2.NBT.A.2",
 "3.OA.C.7"
 ],
 "review": false
 },
 {
-"slug": "g3-multiples-of-3",
-"name": "Multiples of 3",
+"slug": "g1-divide-by-5",
+"name": "Divide by 5",
 "ccss": [
-"3.OA.C.7",
-"4.OA.B.4"
+"3.OA.C.7"
 ],
 "review": false
 },
 {
-"slug": "g3-multiply-and-divide-by-6",
-"name": "Multiply and divide by 6",
+"slug": "g3-divide-by-10",
+"name": "Divide by 10",
 "ccss": [
-"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-the-8-times-table",
+"name": "The 8 times-table",
+"ccss": [
 "3.OA.C.7"
 ],
 "review": false
 }
 ],
 "essential": [
+{
+"slug": "g2-link-multiplication-and-division",
+"name": "Link multiplication and division",
+"ccss": [
+"3.OA.B.6"
+],
+"review": false
+},
+{
+"slug": "g1-the-5-and-10-times-tables",
+"name": "The 5 and 10 times-tables",
+"ccss": [
+"2.NBT.A.2",
+"3.OA.C.7"
+],
+"review": false
+},
 {
 "slug": "g2-the-8-times-table",
 "name": "The 8 times-table",
@@ -12443,26 +12330,8 @@
 "block": "1",
 "standard": [
 {
-"slug": "g3-9-times-table-and-division-facts",
-"name": "9 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-the-3-6-and-9-times-tables",
-"name": "The 3, 6 and 9 times-tables",
-"ccss": [
-"3.OA.C.7",
-"3.OA.D.9"
-],
-"review": false
-},
-{
-"slug": "g3-multiply-and-divide-by-7",
-"name": "Multiply and divide by 7",
+"slug": "g2-the-2-4-and-8-times-tables",
+"name": "The 2, 4 and 8 times-tables",
 "ccss": [
 "3.OA.B.5",
 "3.OA.C.7"
@@ -12470,19 +12339,34 @@
 "review": false
 },
 {
-"slug": "g3-7-times-table-and-division-facts",
-"name": "7 times-table and division facts",
+"slug": "g2-divide-by-4",
+"name": "Divide by 4",
 "ccss": [
-"3.OA.B.6",
 "3.OA.C.7"
 ],
 "review": false
 },
 {
-"slug": "g3-11-times-table-and-division-facts",
-"name": "11 times-table and division facts",
+"slug": "g2-divide-by-8",
+"name": "Divide by 8",
 "ccss": [
-"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-multiples-of-3",
+"name": "Multiples of 3",
+"ccss": [
+"3.OA.C.7",
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g2-divide-by-3",
+"name": "Divide by 3",
+"ccss": [
 "3.OA.C.7"
 ],
 "review": false
@@ -12490,17 +12374,8 @@
 ],
 "priority": [
 {
-"slug": "g3-6-times-table-and-division-facts",
-"name": "6 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": false
-},
-{
-"slug": "g3-multiply-and-divide-by-9",
-"name": "Multiply and divide by 9",
+"slug": "g2-the-2-4-and-8-times-tables",
+"name": "The 2, 4 and 8 times-tables",
 "ccss": [
 "3.OA.B.5",
 "3.OA.C.7"
@@ -12508,10 +12383,34 @@
 "review": false
 },
 {
-"slug": "g3-9-times-table-and-division-facts",
-"name": "9 times-table and division facts",
+"slug": "g2-divide-by-4",
+"name": "Divide by 4",
 "ccss": [
-"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-divide-by-8",
+"name": "Divide by 8",
+"ccss": [
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-multiples-of-3",
+"name": "Multiples of 3",
+"ccss": [
+"3.OA.C.7",
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g2-divide-by-3",
+"name": "Divide by 3",
+"ccss": [
 "3.OA.C.7"
 ],
 "review": false
@@ -12552,8 +12451,17 @@
 "block": "1",
 "standard": [
 {
-"slug": "g3-12-times-table-and-division-facts",
-"name": "12 times-table and division facts",
+"slug": "g3-multiply-and-divide-by-6",
+"name": "Multiply and divide by 6",
+"ccss": [
+"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-6-times-table-and-division-facts",
+"name": "6 times-table and division facts",
 "ccss": [
 "3.OA.B.6",
 "3.OA.C.7"
@@ -12561,36 +12469,8 @@
 "review": false
 },
 {
-"slug": "g3-multiply-by-1-and-0",
-"name": "Multiply by 1 and 0",
-"ccss": [
-"3.OA.B.5"
-],
-"review": false
-},
-{
-"slug": "g3-divide-a-number-by-1-and-itself",
-"name": "Divide a number by 1 and itself",
-"ccss": [
-"3.OA.B.5",
-"3.OA.B.6"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g3-the-3-6-and-9-times-tables",
-"name": "The 3, 6 and 9 times-tables",
-"ccss": [
-"3.OA.C.7",
-"3.OA.D.9"
-],
-"review": false
-},
-{
-"slug": "g3-multiply-and-divide-by-7",
-"name": "Multiply and divide by 7",
+"slug": "g3-multiply-and-divide-by-9",
+"name": "Multiply and divide by 9",
 "ccss": [
 "3.OA.B.5",
 "3.OA.C.7"
@@ -12598,8 +12478,46 @@
 "review": false
 },
 {
-"slug": "g3-7-times-table-and-division-facts",
-"name": "7 times-table and division facts",
+"slug": "g3-9-times-table-and-division-facts",
+"name": "9 times-table and division facts",
+"ccss": [
+"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g3-multiply-and-divide-by-6",
+"name": "Multiply and divide by 6",
+"ccss": [
+"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-6-times-table-and-division-facts",
+"name": "6 times-table and division facts",
+"ccss": [
+"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-and-divide-by-9",
+"name": "Multiply and divide by 9",
+"ccss": [
+"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-9-times-table-and-division-facts",
+"name": "9 times-table and division facts",
 "ccss": [
 "3.OA.B.6",
 "3.OA.C.7"
@@ -12633,42 +12551,32 @@
 "block": "1",
 "standard": [
 {
-"slug": "g3-multiply-three-numbers",
-"name": "Multiply three numbers",
+"slug": "g3-the-3-6-and-9-times-tables",
+"name": "The 3, 6 and 9 times-tables",
 "ccss": [
-"3.OA.B.5"
+"3.OA.C.7",
+"3.OA.D.9"
 ],
 "review": false
 },
 {
-"slug": "g3-factor-pairs",
-"name": "Factor pairs",
-"ccss": [
-"3.OA.A.4",
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g3-use-factor-pairs",
-"name": "Use factor pairs",
+"slug": "g3-multiply-and-divide-by-7",
+"name": "Multiply and divide by 7",
 "ccss": [
 "3.OA.B.5",
-"4.OA.B.4"
+"3.OA.C.7"
 ],
 "review": false
 },
 {
-"slug": "g3-correspondence-problems",
-"name": "Correspondence problems",
+"slug": "g3-7-times-table-and-division-facts",
+"name": "7 times-table and division facts",
 "ccss": [
-"3.OA.A.3",
-"3.OA.D.8"
+"3.OA.B.6",
+"3.OA.C.7"
 ],
 "review": false
-}
-],
-"priority": [
+},
 {
 "slug": "g3-11-times-table-and-division-facts",
 "name": "11 times-table and division facts",
@@ -12686,12 +12594,42 @@
 "3.OA.C.7"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g3-the-3-6-and-9-times-tables",
+"name": "The 3, 6 and 9 times-tables",
+"ccss": [
+"3.OA.C.7",
+"3.OA.D.9"
+],
+"review": false
 },
 {
-"slug": "g3-multiply-by-1-and-0",
-"name": "Multiply by 1 and 0",
+"slug": "g3-multiply-and-divide-by-7",
+"name": "Multiply and divide by 7",
 "ccss": [
-"3.OA.B.5"
+"3.OA.B.5",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-7-times-table-and-division-facts",
+"name": "7 times-table and division facts",
+"ccss": [
+"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-11-times-table-and-division-facts",
+"name": "11 times-table and division facts",
+"ccss": [
+"3.OA.B.6",
+"3.OA.C.7"
 ],
 "review": false
 }
@@ -12722,6 +12660,66 @@
 "block": "1",
 "standard": [
 {
+"slug": "g3-multiply-by-1-and-0",
+"name": "Multiply by 1 and 0",
+"ccss": [
+"3.OA.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-divide-a-number-by-1-and-itself",
+"name": "Divide a number by 1 and itself",
+"ccss": [
+"3.OA.B.5",
+"3.OA.B.6"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-three-numbers",
+"name": "Multiply three numbers",
+"ccss": [
+"3.OA.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-one-step-multiplication-and-division-word-problems",
+"name": "One-step multiplication and division word problems",
+"ccss": [
+"3.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "g3-factor-pairs",
+"name": "Factor pairs",
+"ccss": [
+"3.OA.A.4",
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g3-use-factor-pairs",
+"name": "Use factor pairs",
+"ccss": [
+"3.OA.B.5",
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g3-correspondence-problems",
+"name": "Correspondence problems",
+"ccss": [
+"3.OA.A.3",
+"3.OA.D.8"
+],
+"review": false
+},
+{
 "slug": "g3-efficient-multiplication",
 "name": "Efficient multiplication",
 "ccss": [
@@ -12731,34 +12729,42 @@
 },
 {
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
-"slug": "g3-partition-shapes-into-equal-areas",
-"name": "Partition shapes into equal areas",
-"ccss": [
-"3.G.A.2"
-],
-"review": false
-},
-{
-"slug": "g3-understand-the-numerators-of-non-unit-fractions",
-"name": "Understand the numerators of non-unit fractions",
-"ccss": [
-"2.G.A.3",
-"3.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-understand-the-whole",
-"name": "Understand the whole",
-"ccss": [
-"3.NF.A.1"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"slug": "g3-12-times-table-and-division-facts",
+"name": "12 times-table and division facts",
+"ccss": [
+"3.OA.B.6",
+"3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-by-1-and-0",
+"name": "Multiply by 1 and 0",
+"ccss": [
+"3.OA.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-three-numbers",
+"name": "Multiply three numbers",
+"ccss": [
+"3.OA.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-one-step-multiplication-and-division-word-problems",
+"name": "One-step multiplication and division word problems",
+"ccss": [
+"3.OA.A.3"
+],
+"review": false
+},
 {
 "slug": "g3-factor-pairs",
 "name": "Factor pairs",
@@ -12798,30 +12804,12 @@
 "review": false
 },
 {
-"slug": "g3-understand-the-numerators-of-non-unit-fractions",
-"name": "Understand the numerators of non-unit fractions",
-"ccss": [
-"2.G.A.3",
-"3.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-understand-the-whole",
-"name": "Understand the whole",
+"slug": "g2-understand-the-denominators-of-unit-fractions",
+"name": "Understand the denominators of unit fractions",
 "ccss": [
 "3.NF.A.1"
 ],
 "review": false
-},
-{
-"slug": "g3-6-times-table-and-division-facts",
-"name": "6 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
 }
 ],
 "essential": [
@@ -12831,6 +12819,30 @@
 "ccss": [
 "3.OA.B.6",
 "3.OA.C.7"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-by-1-and-0",
+"name": "Multiply by 1 and 0",
+"ccss": [
+"3.OA.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-three-numbers",
+"name": "Multiply three numbers",
+"ccss": [
+"3.OA.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-one-step-multiplication-and-division-word-problems",
+"name": "One-step multiplication and division word problems",
+"ccss": [
+"3.OA.A.3"
 ],
 "review": false
 },
@@ -12855,6 +12867,45 @@
 "review": false
 },
 {
+"slug": "g2-understand-the-denominators-of-unit-fractions",
+"name": "Understand the denominators of unit fractions",
+"ccss": [
+"3.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-understand-the-numerators-of-non-unit-fractions",
+"name": "Understand the numerators of non-unit fractions",
+"ccss": [
+"2.G.A.3",
+"3.NF.A.1"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W07",
+"block": "2",
+"standard": [
+{
+"slug": "g3-partition-shapes-into-equal-areas",
+"name": "Partition shapes into equal areas",
+"ccss": [
+"3.G.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-understand-the-denominators-of-unit-fractions",
+"name": "Understand the denominators of unit fractions",
+"ccss": [
+"3.NF.A.1"
+],
+"review": false
+},
+{
 "slug": "g3-understand-the-numerators-of-non-unit-fractions",
 "name": "Understand the numerators of non-unit fractions",
 "ccss": [
@@ -12870,13 +12921,7 @@
 "3.NF.A.1"
 ],
 "review": false
-}
-]
 },
-{
-"wk": "W07",
-"block": "2",
-"standard": [
 {
 "slug": "g3-fractions-on-a-number-line",
 "name": "Fractions on a number line",
@@ -12884,46 +12929,35 @@
 "3.NF.A.2"
 ],
 "review": false
-},
-{
-"slug": "g3-compare-and-order-non-unit-fractions",
-"name": "Compare and order non-unit fractions",
-"ccss": [
-"3.NF.A.1",
-"3.NF.A.3.D"
-],
-"review": false
-},
-{
-"slug": "g3-6-times-table-and-division-facts",
-"name": "6 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g3-multiply-and-divide-by-6",
-"name": "Multiply and divide by 6",
-"ccss": [
-"3.OA.B.5",
-"3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g3-multiply-and-divide-by-9",
-"name": "Multiply and divide by 9",
-"ccss": [
-"3.OA.B.5",
-"3.OA.C.7"
-],
-"review": true
 }
 ],
 "priority": [
 {
+"slug": "g3-understand-the-numerators-of-non-unit-fractions",
+"name": "Understand the numerators of non-unit fractions",
+"ccss": [
+"2.G.A.3",
+"3.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-understand-the-whole",
+"name": "Understand the whole",
+"ccss": [
+"3.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-compare-and-order-unit-fractions",
+"name": "Compare and order unit fractions",
+"ccss": [
+"3.NF.A.3.D"
+],
+"review": false
+},
+{
 "slug": "g3-compare-and-order-non-unit-fractions",
 "name": "Compare and order non-unit fractions",
 "ccss": [
@@ -12935,15 +12969,6 @@
 {
 "slug": "g3-multiply-and-divide-by-6",
 "name": "Multiply and divide by 6",
-"ccss": [
-"3.OA.B.5",
-"3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g3-multiply-and-divide-by-9",
-"name": "Multiply and divide by 9",
 "ccss": [
 "3.OA.B.5",
 "3.OA.C.7"
@@ -12952,6 +12977,22 @@
 }
 ],
 "essential": [
+{
+"slug": "g3-understand-the-whole",
+"name": "Understand the whole",
+"ccss": [
+"3.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-compare-and-order-unit-fractions",
+"name": "Compare and order unit fractions",
+"ccss": [
+"3.NF.A.3.D"
+],
+"review": false
+},
 {
 "slug": "g3-6-times-table-and-division-facts",
 "name": "6 times-table and division facts",
@@ -12977,11 +13018,36 @@
 "block": "2",
 "standard": [
 {
+"slug": "g2-compare-and-order-unit-fractions",
+"name": "Compare and order unit fractions",
+"ccss": [
+"3.NF.A.3.D"
+],
+"review": false
+},
+{
+"slug": "g3-compare-and-order-non-unit-fractions",
+"name": "Compare and order non-unit fractions",
+"ccss": [
+"3.NF.A.1",
+"3.NF.A.3.D"
+],
+"review": false
+},
+{
 "slug": "g3-understand-improper-fractions",
 "name": "Understand improper fractions",
 "ccss": [
 "3.NF.A.1",
 "3.NF.A.3.C"
+],
+"review": false
+},
+{
+"slug": "g2-equivalent-fractions-as-bar-models",
+"name": "Equivalent fractions as bar models",
+"ccss": [
+"3.NF.A.3.B"
 ],
 "review": false
 },
@@ -12993,24 +13059,6 @@
 "3.NF.A.3.A"
 ],
 "review": false
-},
-{
-"slug": "g3-11-times-table-and-division-facts",
-"name": "11 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g3-7-times-table-and-division-facts",
-"name": "7 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
 }
 ],
 "priority": [
@@ -13024,6 +13072,14 @@
 "review": false
 },
 {
+"slug": "g2-equivalent-fractions-as-bar-models",
+"name": "Equivalent fractions as bar models",
+"ccss": [
+"3.NF.A.3.B"
+],
+"review": false
+},
+{
 "slug": "g3-equivalent-fractions-on-a-number-line",
 "name": "Equivalent fractions on a number line",
 "ccss": [
@@ -13035,15 +13091,6 @@
 {
 "slug": "g3-11-times-table-and-division-facts",
 "name": "11 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g3-7-times-table-and-division-facts",
-"name": "7 times-table and division facts",
 "ccss": [
 "3.OA.B.6",
 "3.OA.C.7"
@@ -13067,6 +13114,14 @@
 "ccss": [
 "3.NF.A.1",
 "3.NF.A.3.C"
+],
+"review": false
+},
+{
+"slug": "g2-equivalent-fractions-as-bar-models",
+"name": "Equivalent fractions as bar models",
+"ccss": [
+"3.NF.A.3.B"
 ],
 "review": false
 },
@@ -13205,15 +13260,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"slug": "g3-represent-numbers-to-1000",
-"name": "Represent numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": false
 }
 ],
 "priority": [
@@ -13254,33 +13300,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"slug": "g3-represent-numbers-to-1000",
-"name": "Represent numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g3-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g3-number-line-to-1000",
-"name": "Number line to 1,000",
-"ccss": [
-"2.MD.B.6",
-"2.NBT.A.1"
-],
-"review": false
 }
 ],
 "essential": [
@@ -13313,24 +13332,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"slug": "g3-represent-numbers-to-1000",
-"name": "Represent numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g3-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": false
 }
 ]
 },
@@ -13338,33 +13339,6 @@
 "wk": "W11",
 "block": "3",
 "standard": [
-{
-"slug": "g3-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g3-number-line-to-1000",
-"name": "Number line to 1,000",
-"ccss": [
-"2.MD.B.6",
-"2.NBT.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-represent-numbers-to-1000",
-"name": "Represent numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": true
-},
 {
 "slug": "g3-multiply-by-1-and-0",
 "name": "Multiply by 1 and 0",
@@ -13374,78 +13348,13 @@
 "review": true
 }
 ],
-"priority": [
-{
-"slug": "g3-represent-numbers-to-1000",
-"name": "Represent numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": true
-},
-{
-"slug": "g3-number-line-to-1000",
-"name": "Number line to 1,000",
-"ccss": [
-"2.MD.B.6",
-"2.NBT.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g3-represent-numbers-to-1000",
-"name": "Represent numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": true
-},
-{
-"slug": "g3-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": true
-}
-]
+"priority": [],
+"essential": []
 },
 {
 "wk": "W12",
 "block": "3",
 "standard": [
-{
-"slug": "g3-number-line-to-1000",
-"name": "Number line to 1,000",
-"ccss": [
-"2.MD.B.6",
-"2.NBT.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-partition-numbers-to-1000",
-"name": "Partition numbers to 1,000",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3"
-],
-"review": true
-},
 {
 "slug": "g3-multiply-three-numbers",
 "name": "Multiply three numbers",
@@ -13555,14 +13464,6 @@
 "3.OA.B.5"
 ],
 "review": true
-},
-{
-"slug": "g2-add-two-numbers-across-a-100",
-"name": "Add two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "priority": [
@@ -13668,14 +13569,6 @@
 "4.NBT.B.4"
 ],
 "review": false
-},
-{
-"slug": "g2-add-two-numbers-across-a-100",
-"name": "Add two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "essential": [
@@ -13720,22 +13613,6 @@
 "4.NBT.B.4"
 ],
 "review": false
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-100",
-"name": "Subtract two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-add-2-digit-and-3-digit-numbers",
-"name": "Add 2-digit and 3-digit numbers",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "priority": [
@@ -13756,14 +13633,6 @@
 "4.NBT.B.4"
 ],
 "review": false
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-100",
-"name": "Subtract two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "essential": [
@@ -13826,22 +13695,6 @@
 "3.OA.B.6"
 ],
 "review": false
-},
-{
-"slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
-"name": "Subtract a 2-digit number from a 3-digit number",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-add-two-numbers-across-a-10",
-"name": "Add two numbers (across a 10)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "priority": [
@@ -13853,22 +13706,6 @@
 "3.OA.D.8"
 ],
 "review": false
-},
-{
-"slug": "g2-add-2-digit-and-3-digit-numbers",
-"name": "Add 2-digit and 3-digit numbers",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
-"name": "Subtract a 2-digit number from a 3-digit number",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "essential": [
@@ -13904,30 +13741,6 @@
 "4.NBT.B.6"
 ],
 "review": false
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-10",
-"name": "Subtract two numbers (across a 10)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-add-10s-across-a-100",
-"name": "Add 10s across a 100",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-subtract-10s-across-a-100",
-"name": "Subtract 10s across a 100",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "priority": [
@@ -13948,22 +13761,6 @@
 "3.OA.B.6"
 ],
 "review": false
-},
-{
-"slug": "g2-add-two-numbers-across-a-10",
-"name": "Add two numbers (across a 10)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-10",
-"name": "Subtract two numbers (across a 10)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 }
 ],
 "essential": [
@@ -13977,19 +13774,20 @@
 "review": false
 },
 {
+"slug": "g3-related-facts-multiplication-and-division",
+"name": "Related facts - multiplication and division",
+"ccss": [
+"3.NBT.A.3",
+"3.OA.B.6"
+],
+"review": false
+},
+{
 "slug": "g3-12-times-table-and-division-facts",
 "name": "12 times-table and division facts",
 "ccss": [
 "3.OA.B.6",
 "3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g2-add-two-numbers-across-a-100",
-"name": "Add two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
 ],
 "review": true
 }
@@ -14048,22 +13846,6 @@
 "review": false
 },
 {
-"slug": "g2-add-10s-across-a-100",
-"name": "Add 10s across a 100",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-subtract-10s-across-a-100",
-"name": "Subtract 10s across a 100",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
@@ -14102,14 +13884,6 @@
 "4.NBT.B.6"
 ],
 "review": false
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-100",
-"name": "Subtract two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
@@ -14154,6 +13928,14 @@
 "3.MD.C.7",
 "3.MD.C.7.C",
 "3.MD.C.7.D"
+],
+"review": false
+},
+{
+"slug": "g2-what-is-perimeter",
+"name": "What is perimeter?",
+"ccss": [
+"3.MD.D.8"
 ],
 "review": false
 },
@@ -14264,6 +14046,14 @@
 "review": false
 },
 {
+"slug": "g2-what-is-perimeter",
+"name": "What is perimeter?",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
 "slug": "g3-perimeter-on-a-grid",
 "name": "Perimeter on a grid",
 "ccss": [
@@ -14280,6 +14070,14 @@
 "3.MD.C.7",
 "3.MD.C.7.C",
 "3.MD.C.7.D"
+],
+"review": false
+},
+{
+"slug": "g2-what-is-perimeter",
+"name": "What is perimeter?",
+"ccss": [
+"3.MD.D.8"
 ],
 "review": false
 },
@@ -14306,42 +14104,50 @@
 "review": false
 },
 {
+"slug": "g2-use-scales",
+"name": "Use scales",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-measure-mass-in-kilograms-and-grams",
+"name": "Measure mass in kilograms and grams",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+"name": "Measure capacity and volume in liters and milliliters",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
 "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
 "name": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
 "ccss": [
 "3.MD.A.2"
 ],
 "review": false
-},
-{
-"slug": "g2-add-and-subtract-mass",
-"name": "Add and subtract mass",
-"ccss": [
-"3.MD.A.2"
-],
-"review": false
-},
-{
-"slug": "g3-compare-amounts-of-money",
-"name": "Compare amounts of money",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
-},
-{
-"slug": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
-"name": "Riyals, tens, ones and dirhams",
-"ccss": [
-"2.MD.C.8"
-],
-"review": true
 }
 ],
 "priority": [
 {
 "slug": "g3-perimeter-of-a-rectangle",
 "name": "Perimeter of a rectangle",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
+"slug": "g3-perimeter-of-rectilinear-shapes",
+"name": "Perimeter of rectilinear shapes",
 "ccss": [
 "3.MD.D.8"
 ],
@@ -14356,8 +14162,24 @@
 "review": false
 },
 {
-"slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-"name": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+"slug": "g2-use-scales",
+"name": "Use scales",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-measure-mass-in-kilograms-and-grams",
+"name": "Measure mass in kilograms and grams",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+"name": "Measure capacity and volume in liters and milliliters",
 "ccss": [
 "3.MD.A.2"
 ],
@@ -14374,10 +14196,34 @@
 "review": false
 },
 {
+"slug": "g3-perimeter-of-rectilinear-shapes",
+"name": "Perimeter of rectilinear shapes",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
 "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
 "name": "Calculate the perimeter of rectilinear shapes",
 "ccss": [
 "3.MD.D.8"
+],
+"review": false
+},
+{
+"slug": "g2-use-scales",
+"name": "Use scales",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-measure-mass-in-kilograms-and-grams",
+"name": "Measure mass in kilograms and grams",
+"ccss": [
+"3.MD.A.2"
 ],
 "review": false
 }
@@ -14388,20 +14234,18 @@
 "block": "4",
 "standard": [
 {
-"slug": "g3-convert-between-pounds-and-pence",
-"name": "Convert between riyals and dirhams",
+"slug": "g2-add-and-subtract-mass",
+"name": "Add and subtract mass",
 "ccss": [
-"2.MD.C.8",
-"4.MD.A.1"
+"3.MD.A.2"
 ],
 "review": false
 },
 {
-"slug": "g3-solve-problems-with-money-us-dollars-cents",
-"name": "Solve problems with money (riyals and dirhams)",
+"slug": "g1-four-operations-with-volume-and-capacity",
+"name": "Four operations with volume and capacity",
 "ccss": [
-"2.MD.C.8",
-"4.MD.A.2"
+"3.MD.A.2"
 ],
 "review": false
 },
@@ -14426,6 +14270,14 @@
 ],
 "priority": [
 {
+"slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+"name": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
+{
 "slug": "g2-add-and-subtract-mass",
 "name": "Add and subtract mass",
 "ccss": [
@@ -14434,16 +14286,23 @@
 "review": false
 },
 {
-"slug": "g3-convert-between-pounds-and-pence",
-"name": "Convert between riyals and dirhams",
+"slug": "g1-four-operations-with-volume-and-capacity",
+"name": "Four operations with volume and capacity",
 "ccss": [
-"2.MD.C.8",
-"4.MD.A.1"
+"3.MD.A.2"
 ],
 "review": false
 }
 ],
 "essential": [
+{
+"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+"name": "Measure capacity and volume in liters and milliliters",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+},
 {
 "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
 "name": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -14486,17 +14345,7 @@
 "review": false
 }
 ],
-"essential": [
-{
-"slug": "g3-convert-between-pounds-and-pence",
-"name": "Convert between riyals and dirhams",
-"ccss": [
-"2.MD.C.8",
-"4.MD.A.1"
-],
-"review": false
-}
-]
+"essential": []
 },
 {
 "wk": "W24",
@@ -14511,6 +14360,14 @@
 "review": false
 },
 {
+"slug": "g2-tell-the-time-to-the-minute",
+"name": "Tell the time to the minute",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g3-convert-between-analogue-and-digital-times",
 "name": "Convert between analogue and digital times",
 "ccss": [
@@ -14519,16 +14376,8 @@
 "review": false
 },
 {
-"slug": "g3-convert-to-the-24-hour-clock",
-"name": "Convert to the 24 hour clock",
-"ccss": [
-"3.MD.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-convert-from-the-24-hour-clock",
-"name": "Convert from the 24 hour clock",
+"slug": "g2-hours-and-minutes-use-start-and-end-times",
+"name": "Hours and minutes - use start and end times",
 "ccss": [
 "3.MD.A.1"
 ],
@@ -14570,6 +14419,22 @@
 "block": "4",
 "standard": [
 {
+"slug": "g3-convert-to-the-24-hour-clock",
+"name": "Convert to the 24 hour clock",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-convert-from-the-24-hour-clock",
+"name": "Convert from the 24 hour clock",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g2-solve-problems-with-time",
 "name": "Solve problems with time",
 "ccss": [
@@ -14584,28 +14449,28 @@
 "3.MD.B.3"
 ],
 "review": false
-},
-{
-"slug": "g2-draw-pictograms",
-"name": "Draw pictograms",
-"ccss": [
-"3.MD.B.3"
-],
-"review": false
-},
-{
-"slug": "g2-interpret-pictograms",
-"name": "Interpret pictograms",
-"ccss": [
-"3.MD.B.3"
-],
-"review": false
 }
 ],
 "priority": [
 {
+"slug": "g2-tell-the-time-to-the-minute",
+"name": "Tell the time to the minute",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g3-convert-between-analogue-and-digital-times",
 "name": "Convert between analogue and digital times",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-hours-and-minutes-use-start-and-end-times",
+"name": "Hours and minutes - use start and end times",
 "ccss": [
 "3.MD.A.1"
 ],
@@ -14638,8 +14503,32 @@
 "review": false
 },
 {
+"slug": "g2-tell-the-time-to-the-minute",
+"name": "Tell the time to the minute",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g3-convert-between-analogue-and-digital-times",
 "name": "Convert between analogue and digital times",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-hours-and-minutes-use-start-and-end-times",
+"name": "Hours and minutes - use start and end times",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-convert-to-the-24-hour-clock",
+"name": "Convert to the 24 hour clock",
 "ccss": [
 "3.MD.A.1"
 ],
@@ -14652,8 +14541,32 @@
 "block": "4",
 "standard": [
 {
+"slug": "g2-draw-pictograms",
+"name": "Draw pictograms",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "g2-interpret-pictograms",
+"name": "Interpret pictograms",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
+},
+{
 "slug": "g3-interpret-charts",
 "name": "Interpret charts",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "g3-draw-scaled-picture-and-bar-graphs",
+"name": "Draw scaled picture and bar graphs",
 "ccss": [
 "3.MD.B.3"
 ],
@@ -14666,20 +14579,20 @@
 "3.MD.B.3"
 ],
 "review": false
-},
-{
-"slug": "g3-measure-to-the-half-and-quarter-inch",
-"name": "Measure to the half and quarter inch",
-"ccss": [
-"3.MD.B.4"
-],
-"review": false
 }
 ],
 "priority": [
 {
 "slug": "g3-interpret-charts",
 "name": "Interpret charts",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "g3-draw-scaled-picture-and-bar-graphs",
+"name": "Draw scaled picture and bar graphs",
 "ccss": [
 "3.MD.B.3"
 ],
@@ -14702,6 +14615,22 @@
 "3.MD.B.3"
 ],
 "review": false
+},
+{
+"slug": "g3-draw-scaled-picture-and-bar-graphs",
+"name": "Draw scaled picture and bar graphs",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "g3-comparison-sum-and-difference",
+"name": "Comparison, sum and difference",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
 }
 ]
 },
@@ -14709,6 +14638,14 @@
 "wk": "W27",
 "block": "4",
 "standard": [
+{
+"slug": "g3-measure-to-the-half-and-quarter-inch",
+"name": "Measure to the half and quarter inch",
+"ccss": [
+"3.MD.B.4"
+],
+"review": false
+},
 {
 "slug": "g3-build-a-line-plot-from-inch-measurements",
 "name": "Build a line plot from inch measurements",
@@ -14727,14 +14664,6 @@
 "3.G.A.1"
 ],
 "review": false
-},
-{
-"slug": "g3-compare-areas",
-"name": "Compare areas",
-"ccss": [
-"3.MD.C.6"
-],
-"review": true
 }
 ],
 "priority": [
@@ -14872,10 +14801,27 @@
 ],
 "essential": [
 {
+"slug": "g3-polygons",
+"name": "Polygons",
+"ccss": [
+"3.G.A.1"
+],
+"review": false
+},
+{
 "slug": "g3-triangles",
 "name": "Triangles",
 "ccss": [
 "3.G.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-quadrilaterals",
+"name": "Quadrilaterals",
+"ccss": [
+"3.G.A.1",
+"5.G.B.3"
 ],
 "review": false
 }
@@ -15776,6 +15722,14 @@
 "block": "1",
 "standard": [
 {
+"slug": "g3-thousands",
+"name": "Thousands",
+"ccss": [
+"4.NBT.A.1"
+],
+"review": false
+},
+{
 "slug": "g4-numbers-to-10000",
 "name": "Numbers to 10,000",
 "ccss": [
@@ -15806,18 +15760,17 @@
 "4.NBT.A.2"
 ],
 "review": false
-},
-{
-"slug": "g4-powers-of-10",
-"name": "Powers of 10",
-"ccss": [
-"4.NBT.A.1",
-"5.NBT.A.2"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"slug": "g3-thousands",
+"name": "Thousands",
+"ccss": [
+"4.NBT.A.1"
+],
+"review": false
+},
 {
 "slug": "g4-numbers-to-10000",
 "name": "Numbers to 10,000",
@@ -15853,6 +15806,14 @@
 ],
 "essential": [
 {
+"slug": "g3-thousands",
+"name": "Thousands",
+"ccss": [
+"4.NBT.A.1"
+],
+"review": false
+},
+{
 "slug": "g4-numbers-to-10000",
 "name": "Numbers to 10,000",
 "ccss": [
@@ -15882,6 +15843,15 @@
 "wk": "W02",
 "block": "1",
 "standard": [
+{
+"slug": "g4-powers-of-10",
+"name": "Powers of 10",
+"ccss": [
+"4.NBT.A.1",
+"5.NBT.A.2"
+],
+"review": false
+},
 {
 "slug": "g4-10-100-1000-10000-100000-more-or-less",
 "name": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
@@ -15979,6 +15949,14 @@
 {
 "slug": "g4-number-line-to-1000000",
 "name": "Number line to 1,000,000",
+"ccss": [
+"4.NBT.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-compare-and-order-numbers-to-100000",
+"name": "Compare and order numbers to 100,000",
 "ccss": [
 "4.NBT.A.2"
 ],
@@ -16295,16 +16273,24 @@
 "review": false
 },
 {
-"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-"name": "Multiply up to a 4-digit number by a 1-digit number",
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"name": "Multiply a 2-digit number by a 1-digit number",
 "ccss": [
 "4.NBT.B.5"
 ],
 "review": false
 },
 {
-"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
-"name": "Multiply a 2-digit number by a 2-digit number (area model)",
+"slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"name": "Multiply a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+"name": "Multiply up to a 4-digit number by a 1-digit number",
 "ccss": [
 "4.NBT.B.5"
 ],
@@ -16383,10 +16369,26 @@
 "block": "1",
 "standard": [
 {
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+"name": "Multiply a 2-digit number by a 2-digit number (area model)",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
 "name": "Multiply a 2-digit number by a 2-digit number",
 "ccss": [
 "4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"name": "Divide a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.6"
 ],
 "review": false
 },
@@ -16409,22 +16411,6 @@
 {
 "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
 "name": "Divide a 4-digit number by a 1-digit number",
-"ccss": [
-"4.NBT.B.6"
-],
-"review": false
-},
-{
-"slug": "g4-divide-with-remainders",
-"name": "Divide with remainders",
-"ccss": [
-"4.NBT.B.6"
-],
-"review": false
-},
-{
-"slug": "g4-efficient-division",
-"name": "Efficient division",
 "ccss": [
 "4.NBT.B.6"
 ],
@@ -16452,16 +16438,24 @@
 "review": false
 },
 {
-"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-"name": "Multiply up to a 4-digit number by a 1-digit number",
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"name": "Multiply a 2-digit number by a 1-digit number",
 "ccss": [
 "4.NBT.B.5"
 ],
 "review": false
 },
 {
-"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
-"name": "Multiply a 2-digit number by a 2-digit number (area model)",
+"slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"name": "Multiply a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+"name": "Multiply up to a 4-digit number by a 1-digit number",
 "ccss": [
 "4.NBT.B.5"
 ],
@@ -16480,6 +16474,22 @@
 "review": false
 },
 {
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"name": "Multiply a 2-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"name": "Multiply a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
 "name": "Multiply up to a 4-digit number by a 1-digit number",
 "ccss": [
@@ -16487,6 +16497,58 @@
 ],
 "review": false
 },
+{
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+"name": "Multiply a 2-digit number by a 2-digit number (area model)",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W08",
+"block": "1",
+"standard": [
+{
+"slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+"name": "Divide a 2-digit number by a 1-digit number - with remainders",
+"ccss": [
+"4.NBT.B.6",
+"4.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-divide-with-remainders",
+"name": "Divide with remainders",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
+},
+{
+"slug": "g4-efficient-division",
+"name": "Efficient division",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Number & Operations in Base Ten"
+},
+{
+"slug": "g4-multiples",
+"name": "Multiples",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+}
+],
+"priority": [
 {
 "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
 "name": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -16502,51 +16564,61 @@
 "4.NBT.B.5"
 ],
 "review": false
-}
-]
 },
 {
-"wk": "W08",
-"block": "1",
-"standard": [
-{
-"event": "Domain exam \u00b7 Number & Operations in Base Ten"
-},
-{
-"slug": "g4-multiples",
-"name": "Multiples",
+"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"name": "Divide a 3-digit number by a 1-digit number",
 "ccss": [
-"4.OA.B.4"
+"4.NBT.B.6"
 ],
 "review": false
 },
 {
-"slug": "g4-factors",
-"name": "Factors",
+"slug": "g4-divide-with-an-area-model",
+"name": "Divide with an area model",
 "ccss": [
-"4.OA.B.4"
+"4.NBT.B.6"
 ],
 "review": false
 },
 {
-"slug": "g4-multi-step-addition-and-subtraction-problems",
-"name": "Multi-step addition and subtraction problems",
+"slug": "g4-short-division",
+"name": "Short division",
 "ccss": [
-"4.NBT.B.4",
+"4.NBT.B.6"
+],
+"review": false
+},
+{
+"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+"name": "Divide a 4-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
+},
+{
+"slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+"name": "Divide a 2-digit number by a 1-digit number - with remainders",
+"ccss": [
+"4.NBT.B.6",
 "4.OA.A.3"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g4-compare-and-order-numbers-to-100000",
-"name": "Compare and order numbers to 100,000",
+"slug": "g4-divide-with-remainders",
+"name": "Divide with remainders",
 "ccss": [
-"4.NBT.A.2"
+"4.NBT.B.6"
 ],
-"review": true
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Number & Operations in Base Ten"
 }
 ],
-"priority": [
+"essential": [
 {
 "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
 "name": "Multiply a 2-digit number by a 2-digit number",
@@ -16556,6 +16628,14 @@
 "review": false
 },
 {
+"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"name": "Divide a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
+},
+{
 "slug": "g4-divide-with-an-area-model",
 "name": "Divide with an area model",
 "ccss": [
@@ -16580,65 +16660,12 @@
 "review": false
 },
 {
-"slug": "g4-divide-with-remainders",
-"name": "Divide with remainders",
+"slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+"name": "Divide a 2-digit number by a 1-digit number - with remainders",
 "ccss": [
-"4.NBT.B.6"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Number & Operations in Base Ten"
-},
-{
-"slug": "g4-multiples",
-"name": "Multiples",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g4-factors",
-"name": "Factors",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g4-multi-step-addition-and-subtraction-problems",
-"name": "Multi-step addition and subtraction problems",
-"ccss": [
-"4.NBT.B.4",
+"4.NBT.B.6",
 "4.OA.A.3"
 ],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g4-divide-with-an-area-model",
-"name": "Divide with an area model",
-"ccss": [
-"4.NBT.B.6"
-],
-"review": false
-},
-{
-"slug": "g4-short-division",
-"name": "Short division",
-"ccss": [
-"4.NBT.B.6"
-],
-"review": false
-},
-{
-"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-"name": "Divide a 4-digit number by a 1-digit number",
-"ccss": [
-"4.NBT.B.6"
-],
 "review": false
 },
 {
@@ -16651,30 +16678,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
-},
-{
-"slug": "g4-multiples",
-"name": "Multiples",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g4-factors",
-"name": "Factors",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g4-prime-numbers",
-"name": "Prime numbers",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
 }
 ]
 },
@@ -16682,6 +16685,14 @@
 "wk": "W09",
 "block": "2",
 "standard": [
+{
+"slug": "g4-factors",
+"name": "Factors",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
 {
 "slug": "g4-prime-numbers",
 "name": "Prime numbers",
@@ -16717,6 +16728,22 @@
 ],
 "priority": [
 {
+"slug": "g4-multiples",
+"name": "Multiples",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g4-factors",
+"name": "Factors",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
+{
 "slug": "g4-prime-numbers",
 "name": "Prime numbers",
 "ccss": [
@@ -16739,38 +16766,46 @@
 "4.OA.A.1"
 ],
 "review": false
-},
-{
-"slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-"name": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-"ccss": [
-"4.OA.A.2"
-],
-"review": false
 }
 ],
 "essential": [
+{
+"slug": "g4-multiples",
+"name": "Multiples",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g4-factors",
+"name": "Factors",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g4-prime-numbers",
+"name": "Prime numbers",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
+{
+"slug": "g4-multiples-of-10-100-and-1000",
+"name": "Multiples of 10, 100 and 1,000",
+"ccss": [
+"4.OA.B.4"
+],
+"review": false
+},
 {
 "slug": "g4-multiplicative-comparison-times-as-many",
 "name": "Multiplicative comparison: times as many",
 "ccss": [
 "4.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
-"name": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-"ccss": [
-"4.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "g4-solve-problems-with-multiplication",
-"name": "Solve problems with multiplication",
-"ccss": [
-"4.OA.A.3"
 ],
 "review": false
 }
@@ -16827,6 +16862,14 @@
 ],
 "priority": [
 {
+"slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+"name": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+"ccss": [
+"4.OA.A.2"
+],
+"review": false
+},
+{
 "slug": "g4-solve-problems-with-multiplication",
 "name": "Solve problems with multiplication",
 "ccss": [
@@ -16873,6 +16916,22 @@
 ],
 "essential": [
 {
+"slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+"name": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+"ccss": [
+"4.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-solve-problems-with-multiplication",
+"name": "Solve problems with multiplication",
+"ccss": [
+"4.OA.A.3"
+],
+"review": false
+},
+{
 "slug": "g4-solve-problems-with-multiplication-and-division",
 "name": "Solve problems with multiplication and division",
 "ccss": [
@@ -16895,6 +16954,14 @@
 {
 "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
 "name": "Find fractions equivalent to a non-unit fraction",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g4-recognise-equivalent-fractions",
+"name": "Recognize equivalent fractions",
 "ccss": [
 "4.NF.A.1"
 ],
@@ -17111,10 +17178,10 @@
 "review": false
 },
 {
-"slug": "g4-add-two-mixed-numbers",
-"name": "Add two mixed numbers",
+"slug": "g3-subtract-two-fractions",
+"name": "Subtract two fractions",
 "ccss": [
-"4.NF.B.3"
+"4.NF.B.3.A"
 ],
 "review": false
 }
@@ -17169,6 +17236,30 @@
 "4.NF.B.3"
 ],
 "review": false
+},
+{
+"slug": "g3-add-two-or-more-fractions",
+"name": "Add two or more fractions",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g3-subtract-two-fractions",
+"name": "Subtract two fractions",
+"ccss": [
+"4.NF.B.3.A"
+],
+"review": false
+},
+{
+"slug": "g4-add-two-mixed-numbers",
+"name": "Add two mixed numbers",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
 }
 ]
 },
@@ -17176,6 +17267,14 @@
 "wk": "W14",
 "block": "3",
 "standard": [
+{
+"slug": "g4-add-two-mixed-numbers",
+"name": "Add two mixed numbers",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
 {
 "slug": "g4-subtract-fractions",
 "name": "Subtract fractions",
@@ -17219,6 +17318,22 @@
 "review": false
 },
 {
+"slug": "g3-add-two-or-more-fractions",
+"name": "Add two or more fractions",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g3-subtract-two-fractions",
+"name": "Subtract two fractions",
+"ccss": [
+"4.NF.B.3.A"
+],
+"review": false
+},
+{
 "slug": "g4-add-two-mixed-numbers",
 "name": "Add two mixed numbers",
 "ccss": [
@@ -17239,6 +17354,14 @@
 {
 "slug": "g4-subtract-fractions",
 "name": "Subtract fractions",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+"name": "Subtract from a mixed number - breaking the whole",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -17295,6 +17418,14 @@
 {
 "slug": "g4-subtract-two-mixed-numbers",
 "name": "Subtract two mixed numbers",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+"name": "Subtract from a mixed number - breaking the whole",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -17407,8 +17538,24 @@
 "review": false
 },
 {
-"slug": "g4-decimals-up-to-2-decimal-places",
-"name": "Decimals up to 2 decimal places",
+"slug": "g3-tenths-as-fractions",
+"name": "Tenths as fractions",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-tenths-as-decimals",
+"name": "Tenths as decimals",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-tenths-on-a-place-value-chart",
+"name": "Tenths on a place value chart",
 "ccss": [
 "4.NF.C.6"
 ],
@@ -17429,6 +17576,30 @@
 "name": "Fraction of an amount",
 "ccss": [
 "4.NF.B.4"
+],
+"review": false
+},
+{
+"slug": "g3-tenths-as-fractions",
+"name": "Tenths as fractions",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-tenths-as-decimals",
+"name": "Tenths as decimals",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-tenths-on-a-place-value-chart",
+"name": "Tenths on a place value chart",
+"ccss": [
+"4.NF.C.6"
 ],
 "review": false
 },
@@ -17490,6 +17661,14 @@
 ],
 "priority": [
 {
+"slug": "g4-decimals-up-to-2-decimal-places",
+"name": "Decimals up to 2 decimal places",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
 "slug": "g4-equivalent-fractions-and-decimals-tenths",
 "name": "Equivalent fractions and decimals (tenths)",
 "ccss": [
@@ -17502,6 +17681,15 @@
 "name": "Tenths on a number line",
 "ccss": [
 "3.NF.A.2",
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-hundredths-as-fractions",
+"name": "Hundredths as fractions",
+"ccss": [
+"4.NF.C.5",
 "4.NF.C.6"
 ],
 "review": false
@@ -17529,6 +17717,15 @@
 "name": "Tenths on a number line",
 "ccss": [
 "3.NF.A.2",
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-hundredths-as-fractions",
+"name": "Hundredths as fractions",
+"ccss": [
+"4.NF.C.5",
 "4.NF.C.6"
 ],
 "review": false
@@ -17600,6 +17797,14 @@
 {
 "slug": "g3-hundredths-as-decimals",
 "name": "Hundredths as decimals",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-hundredths-on-a-place-value-chart",
+"name": "Hundredths on a place value chart",
 "ccss": [
 "4.NF.C.6"
 ],
@@ -17702,6 +17907,14 @@
 {
 "slug": "g3-hundredths-as-decimals",
 "name": "Hundredths as decimals",
+"ccss": [
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-hundredths-on-a-place-value-chart",
+"name": "Hundredths on a place value chart",
 "ccss": [
 "4.NF.C.6"
 ],
@@ -17959,22 +18172,6 @@
 "block": "4",
 "standard": [
 {
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g4-3d-shapes",
-"name": "3D shapes",
-"ccss": [
-"1.G.A.1"
-],
-"review": false
-},
-{
 "slug": "g4-regular-and-irregular-polygons",
 "name": "Regular and irregular polygons",
 "ccss": [
@@ -18012,19 +18209,19 @@
 "review": false
 },
 {
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": false
-},
-{
 "slug": "g4-regular-and-irregular-polygons",
 "name": "Regular and irregular polygons",
 "ccss": [
 "4.G.A.2",
 "5.G.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-lines-of-symmetry",
+"name": "Lines of symmetry",
+"ccss": [
+"4.G.A.3"
 ],
 "review": false
 }
@@ -18040,19 +18237,19 @@
 "review": false
 },
 {
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": false
-},
-{
 "slug": "g4-regular-and-irregular-polygons",
 "name": "Regular and irregular polygons",
 "ccss": [
 "4.G.A.2",
 "5.G.B.3"
+],
+"review": false
+},
+{
+"slug": "g4-lines-of-symmetry",
+"name": "Lines of symmetry",
+"ccss": [
+"4.G.A.3"
 ],
 "review": false
 }
@@ -18061,16 +18258,7 @@
 {
 "wk": "W23",
 "block": "4",
-"standard": [
-{
-"slug": "g4-3d-shapes",
-"name": "3D shapes",
-"ccss": [
-"1.G.A.1"
-],
-"review": true
-}
-],
+"standard": [],
 "priority": [],
 "essential": []
 },
@@ -18087,18 +18275,18 @@
 "review": false
 },
 {
+"slug": "g4-lines-of-symmetry",
+"name": "Lines of symmetry",
+"ccss": [
+"4.G.A.3"
+],
+"review": false
+},
+{
 "slug": "g4-numbers-to-1000000",
 "name": "Numbers to 1,000,000",
 "ccss": [
 "4.NBT.A.2"
-],
-"review": true
-},
-{
-"slug": "g4-factors",
-"name": "Factors",
-"ccss": [
-"4.OA.B.4"
 ],
 "review": true
 },
@@ -18181,22 +18369,6 @@
 "review": false
 },
 {
-"slug": "g4-perimeter-of-rectilinear-shapes",
-"name": "Perimeter of rectilinear shapes",
-"ccss": [
-"3.MD.D.8"
-],
-"review": false
-},
-{
-"slug": "g4-perimeter-of-polygons",
-"name": "Perimeter of polygons",
-"ccss": [
-"3.MD.D.8"
-],
-"review": false
-},
-{
 "slug": "g4-area-of-rectangles",
 "name": "Area of rectangles",
 "ccss": [
@@ -18240,6 +18412,14 @@
 "ccss": [
 "4.MD.A.3",
 "3.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g4-read-and-interpret-tables",
+"name": "Read and interpret tables",
+"ccss": [
+"4.OA.A.3"
 ],
 "review": false
 }
@@ -18303,6 +18483,14 @@
 "ccss": [
 "4.MD.A.3",
 "3.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g4-read-and-interpret-tables",
+"name": "Read and interpret tables",
+"ccss": [
+"4.OA.A.3"
 ],
 "review": false
 },
@@ -18379,6 +18567,22 @@
 "review": false
 },
 {
+"slug": "g4-calculate-angles-around-a-point",
+"name": "Calculate angles around a point",
+"ccss": [
+"4.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g4-calculate-angles-on-a-straight-line",
+"name": "Calculate angles on a straight line",
+"ccss": [
+"4.MD.C.7"
+],
+"review": false
+},
+{
 "slug": "g4-lengths-and-angles-in-shapes",
 "name": "Lengths and angles in shapes",
 "ccss": [
@@ -18400,6 +18604,14 @@
 {
 "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
 "name": "Angles are additive: find an unknown angle in a decomposed angle",
+"ccss": [
+"4.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g4-calculate-angles-around-a-point",
+"name": "Calculate angles around a point",
 "ccss": [
 "4.MD.C.7"
 ],
@@ -18473,6 +18685,14 @@
 ],
 "essential": [
 {
+"slug": "g4-calculate-angles-on-a-straight-line",
+"name": "Calculate angles on a straight line",
+"ccss": [
+"4.MD.C.7"
+],
+"review": false
+},
+{
 "slug": "g4-lengths-and-angles-in-shapes",
 "name": "Lengths and angles in shapes",
 "ccss": [
@@ -18484,6 +18704,14 @@
 {
 "slug": "g4-kilograms-and-kilometres",
 "name": "Kilograms and kilometers",
+"ccss": [
+"4.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g4-millimetres-and-millilitres",
+"name": "Millimeters and milliliters",
 "ccss": [
 "4.MD.A.1"
 ],
@@ -18654,14 +18882,6 @@
 "wk": "W31",
 "block": "5",
 "standard": [
-{
-"slug": "g4-estimate-capacity",
-"name": "Estimate capacity",
-"ccss": [
-"3.MD.A.2"
-],
-"review": false
-},
 {
 "event": "Domain exam \u00b7 Measurement & Data"
 },
@@ -19253,14 +19473,6 @@
 "review": true
 },
 {
-"slug": "g4-perimeter-of-polygons",
-"name": "Perimeter of polygons",
-"ccss": [
-"3.MD.D.8"
-],
-"review": true
-},
-{
 "slug": "g4-perimeter-of-rectangles",
 "name": "Perimeter of rectangles",
 "ccss": [
@@ -19495,14 +19707,6 @@
 "4.NBT.A.3"
 ],
 "review": false
-},
-{
-"slug": "g5-add-and-subtract-integers",
-"name": "Add and subtract integers",
-"ccss": [
-"4.NBT.B.4"
-],
-"review": false
 }
 ],
 "priority": [
@@ -19527,6 +19731,14 @@
 "name": "Round any integer",
 "ccss": [
 "4.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+"name": "Multiply a 3-digit number by a 2-digit number",
+"ccss": [
+"5.NBT.B.5"
 ],
 "review": false
 }
@@ -19571,6 +19783,14 @@
 "review": false
 },
 {
+"slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+"name": "Multiply a 3-digit number by a 2-digit number",
+"ccss": [
+"5.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
 "name": "Multiply up to a 4-digit number by a 2-digit number",
 "ccss": [
@@ -19597,14 +19817,6 @@
 }
 ],
 "priority": [
-{
-"slug": "g5-add-and-subtract-integers",
-"name": "Add and subtract integers",
-"ccss": [
-"4.NBT.B.4"
-],
-"review": false
-},
 {
 "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
 "name": "Multiply up to a 4-digit number by a 2-digit number",
@@ -19637,14 +19849,6 @@
 "name": "Round any integer",
 "ccss": [
 "4.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g5-add-and-subtract-integers",
-"name": "Add and subtract integers",
-"ccss": [
-"4.NBT.B.4"
 ],
 "review": false
 },
@@ -19964,6 +20168,22 @@
 "block": "1",
 "standard": [
 {
+"slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+"name": "Add decimals with the same number of decimal places",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+},
+{
+"slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+"name": "Subtract decimals with the same number of decimal places",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+},
+{
 "slug": "g5-add-and-subtract-decimals",
 "name": "Add and subtract decimals",
 "ccss": [
@@ -19987,14 +20207,6 @@
 "5.NBT.B.7"
 ],
 "review": false
-},
-{
-"slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
-"name": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
-"ccss": [
-"5.NBT.A.2"
-],
-"review": false
 }
 ],
 "priority": [
@@ -20016,18 +20228,26 @@
 "review": false
 },
 {
-"slug": "g5-add-and-subtract-decimals",
-"name": "Add and subtract decimals",
+"slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+"name": "Add decimals with the same number of decimal places",
 "ccss": [
 "5.NBT.B.7"
 ],
 "review": false
 },
 {
-"slug": "g5-multiply-by-10-100-and-1000",
-"name": "Multiply by 10, 100 and 1,000",
+"slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+"name": "Subtract decimals with the same number of decimal places",
 "ccss": [
-"5.NBT.A.2"
+"5.NBT.B.7"
+],
+"review": false
+},
+{
+"slug": "g5-add-and-subtract-decimals",
+"name": "Add and subtract decimals",
+"ccss": [
+"5.NBT.B.7"
 ],
 "review": false
 }
@@ -20043,18 +20263,34 @@
 "review": false
 },
 {
-"slug": "g5-add-and-subtract-decimals",
-"name": "Add and subtract decimals",
+"slug": "g5-round-decimals",
+"name": "Round decimals",
+"ccss": [
+"5.NBT.A.4"
+],
+"review": false
+},
+{
+"slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+"name": "Add decimals with the same number of decimal places",
 "ccss": [
 "5.NBT.B.7"
 ],
 "review": false
 },
 {
-"slug": "g5-multiply-by-10-100-and-1000",
-"name": "Multiply by 10, 100 and 1,000",
+"slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+"name": "Subtract decimals with the same number of decimal places",
 "ccss": [
-"5.NBT.A.2"
+"5.NBT.B.7"
+],
+"review": false
+},
+{
+"slug": "g5-add-and-subtract-decimals",
+"name": "Add and subtract decimals",
+"ccss": [
+"5.NBT.B.7"
 ],
 "review": false
 }
@@ -20064,6 +20300,14 @@
 "wk": "W08",
 "block": "1",
 "standard": [
+{
+"slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+"name": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+"ccss": [
+"5.NBT.A.2"
+],
+"review": false
+},
 {
 "slug": "g5-multiply-decimals-by-integers",
 "name": "Multiply decimals by integers",
@@ -20099,6 +20343,14 @@
 ],
 "priority": [
 {
+"slug": "g5-multiply-by-10-100-and-1000",
+"name": "Multiply by 10, 100 and 1,000",
+"ccss": [
+"5.NBT.A.2"
+],
+"review": false
+},
+{
 "slug": "g5-divide-by-10-100-and-1000",
 "name": "Divide by 10, 100 and 1,000",
 "ccss": [
@@ -20125,6 +20377,14 @@
 }
 ],
 "essential": [
+{
+"slug": "g5-multiply-by-10-100-and-1000",
+"name": "Multiply by 10, 100 and 1,000",
+"ccss": [
+"5.NBT.A.2"
+],
+"review": false
+},
 {
 "slug": "g5-divide-by-10-100-and-1000",
 "name": "Divide by 10, 100 and 1,000",
@@ -20166,14 +20426,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
-},
-{
-"slug": "g5-factors",
-"name": "Factors",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
 },
 {
 "slug": "g5-reason-from-known-facts",
@@ -20231,20 +20483,19 @@
 "review": false
 },
 {
+"slug": "g4-read-and-plot-coordinates",
+"name": "Read and plot coordinates",
+"ccss": [
+"5.G.A.1"
+],
+"review": false
+},
+{
 "slug": "g5-solve-problems-with-multiplication",
 "name": "Solve problems with multiplication",
 "ccss": [
 "5.NBT.B.5",
 "4.OA.A.3"
-],
-"review": true
-},
-{
-"slug": "g5-division-using-factors",
-"name": "Division using factors",
-"ccss": [
-"5.NBT.B.6",
-"3.OA.B.5"
 ],
 "review": true
 }
@@ -20311,22 +20562,6 @@
 "review": false
 },
 {
-"slug": "g5-rules-of-divisibility",
-"name": "Rules of divisibility",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g5-primes-to-100",
-"name": "Primes to 100",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
 "slug": "g5-solve-problems-with-division",
 "name": "Solve problems with division",
 "ccss": [
@@ -20337,22 +20572,6 @@
 }
 ],
 "priority": [
-{
-"slug": "g5-rules-of-divisibility",
-"name": "Rules of divisibility",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g5-primes-to-100",
-"name": "Primes to 100",
-"ccss": [
-"4.OA.B.4"
-],
-"review": false
-},
 {
 "slug": "g5-numbers-to-1000000",
 "name": "Numbers to 1,000,000",
@@ -20365,10 +20584,10 @@
 ],
 "essential": [
 {
-"slug": "g5-primes-to-100",
-"name": "Primes to 100",
+"slug": "g4-read-and-plot-coordinates",
+"name": "Read and plot coordinates",
 "ccss": [
-"4.OA.B.4"
+"5.G.A.1"
 ],
 "review": false
 },
@@ -20388,6 +20607,14 @@
 "block": "2",
 "standard": [
 {
+"slug": "g4-read-and-plot-coordinates",
+"name": "Read and plot coordinates",
+"ccss": [
+"5.G.A.1"
+],
+"review": false
+},
+{
 "slug": "g5-the-first-quadrant",
 "name": "The first quadrant",
 "ccss": [
@@ -20397,13 +20624,12 @@
 "review": false
 },
 {
-"slug": "g5-numbers-to-1000000",
-"name": "Numbers to 1,000,000",
+"slug": "g4-problem-solving-with-coordinates",
+"name": "Problem solving with coordinates",
 "ccss": [
-"5.NBT.A.1",
-"4.NBT.A.2"
+"5.G.A.2"
 ],
-"review": true
+"review": false
 },
 {
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
@@ -20415,6 +20641,14 @@
 "name": "The first quadrant",
 "ccss": [
 "5.G.A.1",
+"5.G.A.2"
+],
+"review": false
+},
+{
+"slug": "g4-problem-solving-with-coordinates",
+"name": "Problem solving with coordinates",
+"ccss": [
 "5.G.A.2"
 ],
 "review": false
@@ -20434,38 +20668,6 @@
 "block": "3",
 "standard": [
 {
-"slug": "g5-equivalent-fractions-and-simplifying",
-"name": "Equivalent fractions and simplifying",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-equivalent-fractions-on-a-number-line",
-"name": "Equivalent fractions on a number line",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-compare-and-order-denominator",
-"name": "Compare and order (denominator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": false
-},
-{
-"slug": "g5-compare-and-order-numerator",
-"name": "Compare and order (numerator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": false
-},
-{
 "slug": "g5-add-and-subtract-simple-fractions",
 "name": "Add and subtract simple fractions",
 "ccss": [
@@ -20474,66 +20676,8 @@
 "review": false
 }
 ],
-"priority": [
-{
-"slug": "g5-equivalent-fractions-and-simplifying",
-"name": "Equivalent fractions and simplifying",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-equivalent-fractions-on-a-number-line",
-"name": "Equivalent fractions on a number line",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-compare-and-order-denominator",
-"name": "Compare and order (denominator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": false
-},
-{
-"slug": "g5-compare-and-order-numerator",
-"name": "Compare and order (numerator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g5-equivalent-fractions-and-simplifying",
-"name": "Equivalent fractions and simplifying",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-equivalent-fractions-on-a-number-line",
-"name": "Equivalent fractions on a number line",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-compare-and-order-denominator",
-"name": "Compare and order (denominator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": false
-}
-]
+"priority": [],
+"essential": []
 },
 {
 "wk": "W13",
@@ -21083,14 +21227,6 @@
 "review": false
 },
 {
-"slug": "g5-imperial-measures",
-"name": "Imperial measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": false
-},
-{
 "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
 "name": "Convert customary units of length (inches, feet, yards, miles)",
 "ccss": [
@@ -21099,10 +21235,10 @@
 "review": false
 },
 {
-"slug": "g5-shapes-same-area",
-"name": "Shapes - same area",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
-"3.MD.D.8"
+"5.MD.A.1"
 ],
 "review": false
 }
@@ -21117,16 +21253,16 @@
 "review": false
 },
 {
-"slug": "g5-imperial-measures",
-"name": "Imperial measures",
+"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+"name": "Convert customary units of length (inches, feet, yards, miles)",
 "ccss": [
 "5.MD.A.1"
 ],
 "review": false
 },
 {
-"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
-"name": "Convert customary units of length (inches, feet, yards, miles)",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
 "5.MD.A.1"
 ],
@@ -21135,16 +21271,16 @@
 ],
 "essential": [
 {
-"slug": "g5-imperial-measures",
-"name": "Imperial measures",
+"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+"name": "Convert customary units of length (inches, feet, yards, miles)",
 "ccss": [
 "5.MD.A.1"
 ],
 "review": false
 },
 {
-"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
-"name": "Convert customary units of length (inches, feet, yards, miles)",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
 "5.MD.A.1"
 ],
@@ -21156,23 +21292,6 @@
 "wk": "W20",
 "block": "4",
 "standard": [
-{
-"slug": "g5-area-and-perimeter",
-"name": "Area and perimeter",
-"ccss": [
-"3.MD.D.8",
-"4.MD.A.3"
-],
-"review": false
-},
-{
-"slug": "g5-area-of-a-triangle-counting-squares",
-"name": "Area of a triangle (counting squares)",
-"ccss": [
-"3.MD.C.6"
-],
-"review": false
-},
 {
 "slug": "g5-calculate-with-metric-measures",
 "name": "Calculate with metric measures",
@@ -21193,23 +21312,6 @@
 ],
 "priority": [
 {
-"slug": "g5-area-and-perimeter",
-"name": "Area and perimeter",
-"ccss": [
-"3.MD.D.8",
-"4.MD.A.3"
-],
-"review": false
-},
-{
-"slug": "g5-area-of-a-triangle-counting-squares",
-"name": "Area of a triangle (counting squares)",
-"ccss": [
-"3.MD.C.6"
-],
-"review": false
-},
-{
 "slug": "g5-calculate-with-metric-measures",
 "name": "Calculate with metric measures",
 "ccss": [
@@ -21219,15 +21321,6 @@
 }
 ],
 "essential": [
-{
-"slug": "g5-area-and-perimeter",
-"name": "Area and perimeter",
-"ccss": [
-"3.MD.D.8",
-"4.MD.A.3"
-],
-"review": false
-},
 {
 "slug": "g5-calculate-with-metric-measures",
 "name": "Calculate with metric measures",
@@ -21324,8 +21417,8 @@
 "review": false
 },
 {
-"slug": "g5-imperial-measures",
-"name": "Imperial measures",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
 "5.MD.A.1"
 ],
@@ -21364,14 +21457,6 @@
 "block": "4",
 "standard": [
 {
-"slug": "g5-dual-bar-charts",
-"name": "Dual bar charts",
-"ccss": [
-"3.MD.B.3"
-],
-"review": false
-},
-{
 "slug": "g5-the-mean",
 "name": "The mean",
 "ccss": [
@@ -21384,15 +21469,6 @@
 "name": "Fraction line plots",
 "ccss": [
 "5.MD.B.2"
-],
-"review": false
-},
-{
-"slug": "g5-measure-and-classify-angles",
-"name": "Measure and classify angles",
-"ccss": [
-"4.MD.C.5",
-"4.MD.C.6"
 ],
 "review": false
 }
@@ -21449,35 +21525,10 @@
 "block": "4",
 "standard": [
 {
-"slug": "g5-calculate-angles",
-"name": "Calculate angles",
-"ccss": [
-"4.MD.C.7"
-],
-"review": false
-},
-{
-"slug": "g5-imperial-measures",
-"name": "Imperial measures",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
 "5.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-shapes-same-area",
-"name": "Shapes - same area",
-"ccss": [
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g5-area-and-perimeter",
-"name": "Area and perimeter",
-"ccss": [
-"3.MD.D.8",
-"4.MD.A.3"
 ],
 "review": true
 }
@@ -21540,44 +21591,8 @@
 "review": true
 }
 ],
-"priority": [
-{
-"slug": "g5-measure-and-classify-angles",
-"name": "Measure and classify angles",
-"ccss": [
-"4.MD.C.5",
-"4.MD.C.6"
-],
-"review": false
-},
-{
-"slug": "g5-calculate-angles",
-"name": "Calculate angles",
-"ccss": [
-"4.MD.C.7"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g5-measure-and-classify-angles",
-"name": "Measure and classify angles",
-"ccss": [
-"4.MD.C.5",
-"4.MD.C.6"
-],
-"review": false
-},
-{
-"slug": "g5-calculate-angles",
-"name": "Calculate angles",
-"ccss": [
-"4.MD.C.7"
-],
-"review": false
-}
-]
+"priority": [],
+"essential": []
 },
 {
 "wk": "W26",
@@ -21595,38 +21610,20 @@
 "review": false
 },
 {
-"slug": "g5-draw-shapes-accurately",
-"name": "Draw shapes accurately",
+"slug": "g4-draw-line-graphs",
+"name": "Draw line graphs",
 "ccss": [
-"4.G.A.1",
-"4.MD.C.6"
+"5.G.A.2"
 ],
 "review": false
-},
-{
-"slug": "g5-dual-bar-charts",
-"name": "Dual bar charts",
-"ccss": [
-"3.MD.B.3"
-],
-"review": true
 }
 ],
 "priority": [
 {
-"slug": "g5-imperial-measures",
-"name": "Imperial measures",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
 "5.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-area-and-perimeter",
-"name": "Area and perimeter",
-"ccss": [
-"3.MD.D.8",
-"4.MD.A.3"
 ],
 "review": true
 },
@@ -21648,6 +21645,14 @@
 "5.G.A.2"
 ],
 "review": false
+},
+{
+"slug": "g4-draw-line-graphs",
+"name": "Draw line graphs",
+"ccss": [
+"5.G.A.2"
+],
+"review": false
 }
 ],
 "essential": [
@@ -21656,15 +21661,6 @@
 "name": "Fraction line plots",
 "ccss": [
 "5.MD.B.2"
-],
-"review": true
-},
-{
-"slug": "g5-area-and-perimeter",
-"name": "Area and perimeter",
-"ccss": [
-"3.MD.D.8",
-"4.MD.A.3"
 ],
 "review": true
 },
@@ -21693,15 +21689,6 @@
 "5.G.B.4"
 ],
 "review": false
-},
-{
-"slug": "g5-draw-shapes-accurately",
-"name": "Draw shapes accurately",
-"ccss": [
-"4.G.A.1",
-"4.MD.C.6"
-],
-"review": true
 },
 {
 "slug": "g5-mental-calculations-and-estimation",
@@ -21768,23 +21755,7 @@
 "block": "5",
 "standard": [
 {
-"slug": "g5-primes-to-100",
-"name": "Primes to 100",
-"ccss": [
-"4.OA.B.4"
-],
-"review": true
-},
-{
 "event": "Domain exam \u00b7 Geometry"
-},
-{
-"slug": "g5-solve-multi-step-problems",
-"name": "Solve multi-step problems",
-"ccss": [
-"4.OA.A.3"
-],
-"review": false
 },
 {
 "slug": "g5-order-of-operations",
@@ -21815,14 +21786,6 @@
 },
 {
 "event": "Domain exam \u00b7 Geometry"
-},
-{
-"slug": "g5-solve-multi-step-problems",
-"name": "Solve multi-step problems",
-"ccss": [
-"4.OA.A.3"
-],
-"review": false
 },
 {
 "slug": "g5-order-of-operations",
@@ -21918,6 +21881,14 @@
 "5.OA.A.2"
 ],
 "review": false
+},
+{
+"slug": "g5-2-step-function-machines",
+"name": "2-step function machines",
+"ccss": [
+"5.OA.A.2"
+],
+"review": false
 }
 ],
 "essential": [
@@ -21932,6 +21903,14 @@
 {
 "slug": "g5-1-step-function-machines",
 "name": "1-step function machines",
+"ccss": [
+"5.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g5-2-step-function-machines",
+"name": "2-step function machines",
 "ccss": [
 "5.OA.A.2"
 ],
@@ -22019,34 +21998,10 @@
 "block": "E",
 "standard": [
 {
-"slug": "g5-compare-and-order-denominator",
-"name": "Compare and order (denominator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": true
-},
-{
 "slug": "g5-powers-of-10",
 "name": "Powers of 10",
 "ccss": [
 "5.NBT.A.2"
-],
-"review": true
-},
-{
-"slug": "g5-rules-of-divisibility",
-"name": "Rules of divisibility",
-"ccss": [
-"4.OA.B.4"
-],
-"review": true
-},
-{
-"slug": "g5-compare-and-order-numerator",
-"name": "Compare and order (numerator)",
-"ccss": [
-"4.NF.A.2"
 ],
 "review": true
 },
@@ -22078,14 +22033,6 @@
 "4.NBT.A.2"
 ],
 "review": true
-},
-{
-"slug": "g5-primes-to-100",
-"name": "Primes to 100",
-"ccss": [
-"4.OA.B.4"
-],
-"review": true
 }
 ],
 "essential": []
@@ -22101,41 +22048,9 @@
 "5.OA.A.1"
 ],
 "review": true
-},
-{
-"slug": "g5-equivalent-fractions-and-simplifying",
-"name": "Equivalent fractions and simplifying",
-"ccss": [
-"4.NF.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-add-and-subtract-integers",
-"name": "Add and subtract integers",
-"ccss": [
-"4.NBT.B.4"
-],
-"review": true
-},
-{
-"slug": "g5-solve-multi-step-problems",
-"name": "Solve multi-step problems",
-"ccss": [
-"4.OA.A.3"
-],
-"review": true
 }
 ],
 "priority": [
-{
-"slug": "g5-compare-and-order-denominator",
-"name": "Compare and order (denominator)",
-"ccss": [
-"4.NF.A.2"
-],
-"review": true
-},
 {
 "slug": "g5-powers-of-10",
 "name": "Powers of 10",
@@ -22145,16 +22060,7 @@
 "review": true
 }
 ],
-"essential": [
-{
-"slug": "g5-primes-to-100",
-"name": "Primes to 100",
-"ccss": [
-"4.OA.B.4"
-],
-"review": true
-}
-]
+"essential": []
 },
 {
 "wk": "W33",
@@ -22195,26 +22101,10 @@
 ],
 "priority": [
 {
-"slug": "g5-rules-of-divisibility",
-"name": "Rules of divisibility",
-"ccss": [
-"4.OA.B.4"
-],
-"review": true
-},
-{
 "slug": "g5-order-of-operations",
 "name": "Order of operations",
 "ccss": [
 "5.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-compare-and-order-numerator",
-"name": "Compare and order (numerator)",
-"ccss": [
-"4.NF.A.2"
 ],
 "review": true
 }
@@ -22267,14 +22157,6 @@
 "ccss": [
 "5.NBT.A.1",
 "4.NBT.A.2"
-],
-"review": true
-},
-{
-"slug": "g5-solve-multi-step-problems",
-"name": "Solve multi-step problems",
-"ccss": [
-"4.OA.A.3"
 ],
 "review": true
 }
@@ -22524,14 +22406,6 @@
 "name": "Fraction line plots",
 "ccss": [
 "5.MD.B.2"
-],
-"review": true
-},
-{
-"slug": "g5-equivalent-fractions-and-simplifying",
-"name": "Equivalent fractions and simplifying",
-"ccss": [
-"4.NF.A.1"
 ],
 "review": true
 }
@@ -24577,6 +24451,13 @@
 "ccss": "4.NBT.B.5"
 },
 {
+"slug": "g4-divide-with-an-area-model",
+"title": "Divide with an area model",
+"kind": "core",
+"critical": false,
+"ccss": "4.NBT.B.6"
+},
+{
 "slug": "g4-short-division",
 "title": "Short division",
 "kind": "core",
@@ -24713,6 +24594,13 @@
 "kind": "optional",
 "critical": true,
 "ccss": "5.NBT.B.6, 3.OA.B.5"
+},
+{
+"slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
+"title": "Divide by a 2-digit number with an area model",
+"kind": "core",
+"critical": true,
+"ccss": "5.NBT.B.6"
 },
 {
 "slug": "g5-introduction-to-long-division",
