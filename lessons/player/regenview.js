@@ -247,7 +247,7 @@
       var a = p.line.accept, fs = (p.boxSize * cm * 22).toFixed(1);
       return '<div class="rg-ans rg-wline" style="display:block;width:100%;max-width:14em;margin:.5em auto 0;font-size:' + fs + 'px">' +
         '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
-        (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
+        (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center;white-space:normal">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
     }
     function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
     function problemS(p, opts) {
