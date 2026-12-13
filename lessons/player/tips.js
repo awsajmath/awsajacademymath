@@ -17,23 +17,60 @@
   function owner(t) { while (t && t.nodeType === 1) { if (t.hasAttribute('title') && t.getAttribute('title').trim() || t === cur) return t; t = t.parentElement; } return null; }
   function stash(o) { if (o.hasAttribute('title')) { o.dataset.awtip = o.getAttribute('title'); o.removeAttribute('title'); } }
   function restore(o) { if (o && o.dataset.awtip != null) { if (!o.hasAttribute('title')) o.setAttribute('title', o.dataset.awtip); delete o.dataset.awtip; } }
-  // the title in gold, like the sequence bar's tip (Tim 13 Dec): the words before the first ': ' (or the first sentence, or the
-  // first line); the rest in white under it. A short hint is all title.
-  function split(text) {
+  // Every tip has a gold title and white words under it (Tim 13 Dec: "never make the whole thing gold, just a title; make sure
+  // each has a title"). The title comes from, in order: a line break, the words before ': ' or ' · ', the first sentence, a short
+  // name before a key in brackets ("Pen (P)" -> Pen / Key: P), the button's own short label ("Go to We Do" on "We Do"), the
+  // names below, or the first words. The white words are the rest, or the whole hint when the title is a short name for it.
+  const NAMES = {
+    'Clear ink on this slide or page': 'Clear ink', 'Move this palette to the other side': 'Move the palette',
+    'Drag to make the deck wider or narrower': 'Resize', 'Drag to resize': 'Resize', 'Tap to send it back out': 'Send it back',
+    'Where the guide goes': 'Guide place', 'Fold the deck to a thin rail': 'Fold the deck', 'Fold the buttons away': 'Fold the buttons',
+    'Fold the top to a thin strip': 'Fold the top', 'Put it on the toolbar': 'Pin it', 'All tools for this problem': 'All tools',
+    'Text size of this panel': 'Text size', 'Open full screen in a new tab': 'Full screen', 'More buttons': 'More',
+    'Show the answer to the problem on screen (A)': 'Answer', 'Pick a problem, even with the pen on (arrow keys)': 'Pick a problem',
+    'Switch between the slides and the student sheet (S)': 'Slides or Sheet', 'The slides': 'Slides',
+    'The student sheet (PDF) here in the player, with the same pens (S)': 'Sheet', 'Show the buttons': 'Buttons'
+  };
+  const COLORS = /^(black|red|orange|yellow|green|blue|pink|purple|white|grey|gray|brown)$/i;
+  const STOP = /^(the|a|an|to|on|this|of|or|and|for|with|in|your|its|it|at|by|from|into|here)$/i;
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+  function label(o, hint) {
+    let l = (o.getAttribute('aria-label') || '').trim();
+    if (!l || l === hint || l.length > 24) l = (o.innerText || '').trim().split('\n')[0].replace(/\s+/g, ' ');
+    l = l.replace(/^[^A-Za-z0-9]+/, '').trim();
+    return l && l !== hint && l.length <= 24 && /[A-Za-z]{2}/.test(l) && !/^A[−-]?\s*A?\+?$/.test(l) ? l : '';
+  }
+  const isKey = k => /^(shift|ctrl|alt)?\s*\+?\s*\S{1,3}$/i.test(k) || /^\S{1,5} (or|and) \S{1,5}( keys?)?$/.test(k) || /keys?$|[↑↓←→\[\]]/.test(k) && k.length < 24;
+  function split(text, o) {
+    const [h, b] = split0(text, o), m = /^(.+?)\s+\(([^()]+)\)$/.exec(h);
+    return m && isKey(m[2]) ? [m[1], b + ' (Key: ' + m[2] + ')'] : [h, b];
+  }
+  function split0(text, o) {
     const s = text.trim(); let m;
     if ((m = /^([^\n]+)\n([\s\S]+)$/.exec(s))) return [m[1], m[2]];
     if ((m = /^(.{1,48}?):\s+([\s\S]+)$/.exec(s))) return [m[1], m[2]];
-    if ((m = /^(.{1,48}?[.?!])\s+([\s\S]+)$/.exec(s))) return [m[1].replace(/\.$/, ''), m[2]];
-    return [s, ''];
+    if ((m = /^(.{1,48}?)\s+·\s+([\s\S]+)$/.exec(s))) return [m[1], m[2].replace(/\s+·\s+/g, ', ')];
+    if ((m = /^(.{1,48}?)[.?!]\s+([\s\S]+)$/.exec(s))) return [m[1], m[2]];
+    if (NAMES[s]) return [NAMES[s], s];
+    if ((m = /^(\S+(?:\s+\S+){0,3})\s+\(([^()]+)\)$/.exec(s))) {
+      const k = m[2], key = isKey(k);
+      return [m[1], key ? (/(\sor\s|\sand\s|keys)/.test(k) ? 'Keys: ' : 'Key: ') + k.replace(/\s*keys?$/, '') : cap(k)];
+    }
+    const l = o && label(o, s); if (l) return [l, s];
+    const w = s.replace(/\s*\([^()]*\)$/, '').split(/\s+/);
+    if (w.length <= 3) return [s, COLORS.test(s) ? 'Pen color' : 'Tap to use it'];
+    let t = w.slice(0, 3); while (t.length > 1 && STOP.test(t[t.length - 1])) t.pop();
+    return [t.join(' '), s];
   }
-  function fill(t, text) {
-    const [h, rest] = split(text); t.textContent = '';
+  function fill(t, text, o) {
+    const [h, rest] = split(text, o); t.textContent = '';
     const b = document.createElement('b'); b.textContent = h; t.appendChild(b);
-    if (rest) { const r = document.createElement('span'); r.className = 't'; r.textContent = rest.charAt(0).toUpperCase() + rest.slice(1); t.appendChild(r); }
+    const r = document.createElement('span'); r.className = 't'; r.textContent = cap(rest); t.appendChild(r);
   }
+  window.AwsajTipsSplit = split;
   function show(o) {
     const text = o.dataset.awtip; if (!text) return;
-    const t = el(); fill(t, text); t.hidden = false; t.classList.remove('below');
+    const t = el(); fill(t, text, o); t.hidden = false; t.classList.remove('below');
     const r = o.getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight, cx = r.left + r.width / 2;
     const left = Math.max(6, Math.min(innerWidth - w - 6, cx - w / 2));
     let top = r.top - 10 - h;
