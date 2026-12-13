@@ -1,7 +1,7 @@
 {
  "strand": "measurement",
  "part_of": "measure_rules.json",
- "about": "Picture rules for clock_read and money_count (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. Read with measure_rules.json (coverage_strands.load_rules); picture rules are tried first.",
+ "about": "Picture rules for clock_read, clock_match and money_count (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. Read with measure_rules.json (coverage_strands.load_rules); picture rules are tried first.",
  "rules": [
   {
    "type": "clock_read",
@@ -65,6 +65,20 @@
    "pattern": "^It is (?:morning|afternoon|evening|night)\\. Write the time on the 24-hour clock\\. \\|$",
    "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
    "note": "It is evening. Write the time on the 24-hour clock."
+  },
+  {
+   "type": "clock_match",
+   "grades": "G1 G2 G3",
+   "pattern": "^Draw the hands(?:\\. Show (?:the time|\\d{1,2}:\\d\\d)| to show \\d{1,2}:\\d\\d)\\. \\|$",
+   "pic": "^\\d{1,2}:\\d\\d 1 2 3 4 5 6 7 8 9 10 11 12$",
+   "note": "Draw the hands. Show 4:30. (a digital card and a blank clock)"
+  },
+  {
+   "type": "clock_match",
+   "grades": "G1 G2 G3",
+   "pattern": "^Circle all the clocks that show \\d{1,2}:\\d\\d\\. \\| A B C D$",
+   "pic": "^(?:(?:1 2 3 4 5 6 7 8 9 10 11 12|\\d{1,2}:\\d\\d) [A-D] ?){3,4}$",
+   "note": "Circle all the clocks that show 6:35."
   },
   {
    "type": "money_count",

@@ -39,6 +39,69 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const slugOf = p => String(p || '').replace(/\/$/, '').split('/').pop();
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { } } };
 
+  // ---- at a glance (B2 progress bars, Tim 13 Dec): the colours and the "taught" marks. Shared with the home app's
+  // "This domain at a glance" (index.html, MaGradeLessons) as window.AwsajPathway.glance.
+  // darker(fill): the same hue made darker until it has 5.5:1 on white (the outline of a block); tint(fill): a pale mix with white
+  const rgbOf = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const lumOf = h => { const [r, g, b] = rgbOf(h).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * r + .7152 * g + .0722 * b; };
+  const contrast = (a, b) => { const x = lumOf(a), y = lumOf(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const hexOf = (h, s, l) => { const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs((h / 60) % 2 - 1)), m = l - c / 2;
+    const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x];
+    return '#' + [r, g, b].map(v => Math.round((v + m) * 255).toString(16).padStart(2, '0')).join('').toUpperCase(); };
+  const dk = {};
+  function darker(fill) {
+    if (!/^#[0-9a-f]{6}$/i.test(fill)) return '#4D5B6B'; if (dk[fill]) return dk[fill];
+    let [r, g, b] = rgbOf(fill).map(v => v / 255); const M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m; let l = (M + m) / 2, h = 0, sat = 0, c = fill;
+    if (d) { sat = d / (1 - Math.abs(2 * l - 1)); h = M === r ? ((g - b) / d) % 6 : M === g ? (b - r) / d + 2 : (r - g) / d + 4; h *= 60; if (h < 0) h += 360; }
+    while (contrast(c, '#FFFFFF') < 5.5 && l > 0) { l -= .005; c = hexOf(h, sat, Math.max(l, 0)); }
+    return (dk[fill] = c);
+  }
+  const tint = (fill, k = .62) => (/^#[0-9a-f]{6}$/i.test(fill) ? '#' + rgbOf(fill).map(v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0')).join('').toUpperCase() : '#E8ECF1');
+  const glanceVars = (fill, pale) => `--sf:${fill};--sd:${darker(fill)};--st:${pale || tint(fill)}`;
+  // the marks come from the shared class Progress page (window.AwsajProgress, contract in lessons/player/progress_api.js);
+  // nothing is stored here. The class whose marks show: the open class, else the first class, else none.
+  const NOAP = { classes: () => [], current: () => null, isTaught: () => false, mark: () => Promise.resolve(false) };
+  const AP = () => window.AwsajProgress || NOAP;
+  const shownClass = () => { const L = AP().classes() || [], c = AP().current(); return L.find(x => x.id === c) || L[0] || null; };
+  const taught = key => { const c = shownClass(); return !!(c && key && AP().isTaught(c.id, key)); };
+  // "Mark as taught" and "Open lesson" in a lesson's pop-up. o: {key: the lesson's folder slug ('' = not built), open: html}.
+  // Mark as taught asks "Taught for which class?" (tick one or more, Save); with no class it says where to set one up.
+  function markBox(host, o) {
+    const draw = (step, msg) => {
+      const P = AP(), L = P.classes() || [], cur = shownClass(), on = L.filter(c => o.key && P.isTaught(c.id, o.key)), mine = !!(cur && on.includes(cur));
+      host.dataset.markStep = step;
+      if (step === 'ask') host.innerHTML = `<p class="gb-q">Taught for which class?</p><div class="gb-cl" role="group" aria-label="Taught for which class?">` +
+        L.map(c => `<label><input type="checkbox" value="${esc(c.id)}"${(on.length ? on.includes(c) : cur && c.id === cur.id) ? ' checked' : ''}><span>${esc(c.name)}</span>${cur && c.id === cur.id ? '<small>open now</small>' : ''}</label>`).join('') +
+        `</div><div class="gb-bt"><button type="button" class="gb-sv" data-mark-save>Save</button><button type="button" class="gb-op" data-mark-back>Cancel</button></div>` +
+        `<p class="gb-fine">Tick one or more. Each class's Progress page shows it too.${on.length ? ' Untick a class to undo.' : ''}</p>`;
+      else if (step === 'none') host.innerHTML = `<p class="gb-setup" role="status">Set up a class on the Progress page to mark lessons taught.</p><div class="gb-bt"><button type="button" class="gb-op" data-mark-back>OK</button></div>`;
+      else host.innerHTML = `<div class="gb-bt">` + (o.key ? `<button type="button" class="gb-mk${mine ? ' on' : ''}" data-mark aria-pressed="${mine}" aria-label="${mine ? 'Taught. Tap to undo or change the class' : 'Mark as taught'}">${mine ? 'Taught ✓' : 'Mark as taught'}</button>` : '') + (o.open || '') + `</div>` +
+        (msg || on.length ? `<p class="gb-fine" role="status">${esc(msg || 'Taught for ' + on.map(c => c.name).join(', ') + '. Tap “' + (mine ? 'Taught ✓' : 'Mark as taught') + '” to undo or change the class.')}</p>` : '');
+    };
+    host.onclick = e => {
+      const t = e.target.closest ? e.target.closest('[data-mark],[data-mark-save],[data-mark-back]') : null; if (!t || !host.contains(t)) return;
+      e.preventDefault(); e.stopPropagation();          // the box is drawn again: the tapped button leaves the page, and the pop-up must stay
+      const focus = sel => { const f = host.querySelector(sel); if (f) f.focus({ preventScroll: true }); };
+      if (t.hasAttribute('data-mark')) { const n = (AP().classes() || []).length; draw(n ? 'ask' : 'none'); focus(n ? 'input' : '[data-mark-back]'); return; }
+      if (t.hasAttribute('data-mark-back')) { draw('main'); focus('[data-mark],a'); return; }
+      const P = AP(), jobs = [...host.querySelectorAll('.gb-cl input')].filter(i => i.checked !== !!P.isTaught(i.value, o.key)).map(i => P.mark(i.value, o.key, i.checked));
+      t.disabled = true;
+      Promise.all(jobs).then(() => { draw('main'); focus('[data-mark],a'); }, () => { draw('main', 'Could not save. Please try again.'); focus('[data-mark],a'); });
+    };
+    draw('main');
+  }
+  // paint the marks on every strand panel on the page (the blocks carry their lesson key: data-lk)
+  function paint(root) {
+    (root || document).querySelectorAll('[data-pw-glance]').forEach(m => {
+      const c = shownClass(), chip = m.querySelector('[data-gb-class]');
+      if (chip) { chip.hidden = !c; chip.lastChild.textContent = c ? c.name : ''; chip.dataset.gbClass = c ? c.id : ''; }
+      m.querySelectorAll('.gb-c[data-al]').forEach(b => { const on = taught(b.dataset.lk); b.classList.toggle('done', on); b.setAttribute('aria-label', b.dataset.al + (on ? ', taught' : '')); });
+      m.querySelectorAll('[data-glance-row]').forEach(r => { const B = [...r.querySelectorAll('.gb-c')], n = B.filter(b => b.classList.contains('done')).length, g = r.querySelector('[data-glance-rung]');
+        const t = B.length ? n + ' of ' + B.length + ' taught' : 'no lessons', sm = r.querySelector('[data-gb-count]'); if (sm) sm.textContent = t; if (g) g.setAttribute('aria-label', g.dataset.al + ', ' + t); });
+    });
+  }
+  window.addEventListener('awsaj-progress-change', () => paint(document));
+
   // ---- data shared by every ladder on the page
   const cache = {};
   const getJson = u => (cache[u] = cache[u] || fetch(u).then(r => (r.ok ? r.json() : null)).catch(() => null));
@@ -116,7 +179,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const links = (lab, l) => (l && l.length ? `<small class="pwl-bo">${lab} ${l.map(x => `<a href="${esc(href(x))}">${esc(x.title)}${x.strand !== s.id ? ` (${esc(sname(x.strand))})` : ''}</a>`).join(', ')}</small>` : '');
     const full = store.get('awsajPathway:view', 'crit') === 'full';
     const isC = st => !!(st.critical || st.connection);
-    const nX = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.connection).length, 0), nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);
+    // a grade's lessons in chain order ({st: its step, id: the lesson}); crit: the Critical path view's lessons only
+    const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
+    const allOf = crit => s.rungs.reduce((a, r) => a.concat(lessonsOf(r, crit)), []);
+    const nLP = allOf(true).length, nLA = allOf(false).length, nLC = allOf(false).filter(x => x.st.critical).length;
     const nLes = (r, crit) => r.steps.filter(st => !crit || isC(st)).reduce((a, st) => a + Math.max(1, st.lessons.length), 0);
     const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span>`;
     // a lesson row: the grade level row (MA_ROW_BTNS in index.html) plus Parts and the paperclip
@@ -175,33 +241,37 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const when = A && A.WHEN ? `<section class="pw-when" id="pw-when"><h2>${ic('info', 20)} When to give the assessments</h2>
       <p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p>
       <p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></section>` : '';
-    const ctl = `<div class="pwl-ctl"><div class="pw-views" role="group" aria-label="Which steps"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Critical path</b><span>${nC} power standards + ${nX} connections</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full chain</b><span>all ${nA} steps</span></button></div>` +
+    const ctl = `<div class="pwl-ctl"><div class="pw-views" role="group" aria-label="Which steps"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Critical path</b><span>${plural(nLP, 'lesson')} · ${nLC} critical</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full chain</b><span>all ${plural(nLA, 'lesson')} · ${nLC} critical</span></button></div>` +
       `<div class="pw-oc" role="group" aria-label="Grades"><button type="button" data-oc="1">${ic('chevrons-up-down', 18)} Open all</button><button type="button" data-oc="0">${ic('chevrons-down-up', 18)} Close all</button></div></div>`;
-    // ---- at a glance (Tim, 5 Dec, SPED_ELL_DECISIONS "Interactive at-a-glance strips"): the strand assessment, then one line per
-    // grade rung: the grade, its pre-assessment, one numbered square per lesson in chain order (Critical filled, Connection
-    // dashed, the rest outlined), its post-assessment. Critical path and Full chain each have their own strip (the view switch
-    // shows one). Every square, grade and marker opens its pop-up on a tap or click (never on hover); the pop-ups use the
-    // ladder's own lesson rows and assessment blocks, so the links are the same.
+    // ---- at a glance (Tim, 13 Dec: B2 progress bar; mockups handoff L8 glance3): the strand assessment, then one bar per grade
+    // rung: Pre and Post are its two ends, one numbered block per lesson in chain order between them (a long Full chain
+    // wraps every 20 lessons; Post follows the last lesson). Taught = solid strand colour, not taught = white with an outline
+    // in a darker shade of the strand colour. Gold dot = Critical (a power standard), in the Full chain view only.
+    // Connections are not shown here (they stay in the lesson rows below). The taught marks come from the class Progress
+    // page (window.AwsajProgress); paint() fills them in. Every block, grade and end opens its pop-up on a tap or click.
     const F = (ctx.AT && ctx.AT.F) || {};
-    const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
     const lt = x => (by[x.id] ? US(by[x.id].title) : x.st.title);
-    const tag = st => (st.critical ? 'Critical' : st.connection ? 'Connection' : '');
-    const am = (kind, label, full, data) => `<button type="button" class="ll-am k-${kind}" data-glance-pop data-glance-assess="${data}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(full)}">${esc(label)}</button>`;
-    const glance = crit => `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}">` +
-      `<div class="pwg-row pwg-start pwl-strand"><span class="pwg-lab">Start</span>${am('strand', 'Strand assessment', 'Strand assessment: ' + s.name + ', before each unit', 'strand')}<small>before each unit: it shows where each student starts</small></div>` +
-      s.rungs.map(r => { const L = lessonsOf(r, crit), gn = GSHORT(r.grade);
-        return `<div class="pwg-row pwl-g${r.grade}" data-glance-row="${r.grade}">` +
-          `<button type="button" class="pwg-rung" data-glance-pop data-glance-rung="${r.grade}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc((GNAME[r.grade] || r.grade) + ' rung: ' + plural(L.length, 'lesson') + ' and its assessments')}"><b>${esc(gn)}</b><small>${plural(L.length, 'lesson')}</small></button>` +
-          am('pre', 'Pre', gn + ' rung pre-assessment, first day', 'pre:' + r.grade) +
-          `<div class="pwg-ls">${L.map((x, n) => `<button type="button" class="pwg-sq${x.st.critical ? ' c' : x.st.connection ? ' x' : ''}${by[x.id] ? '' : ' nb'}" data-glance-pop data-glance-lesson="${esc(x.id)}" data-glance-step="${esc(x.st.step)}" data-glance-grade="${r.grade}" data-glance-n="${n}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(gn + ' lesson ' + (n + 1) + ' of ' + L.length + ': ' + lt(x) + (tag(x.st) ? ' (' + tag(x.st) + ')' : '') + (by[x.id] ? '' : ', not built yet'))}">${n + 1}</button>`).join('') ||
-            '<span class="pwg-none">No critical lessons at this grade</span>'}</div>` +
-          am('post', 'Post', gn + ' rung post-assessment, last day', 'post:' + r.grade) + '</div>'; }).join('') + '</div>';
-    const map = `<section class="ll-map pwl-map" data-pw-glance="${esc(s.id)}"><h2>This strand at a glance <span>· one line per grade, one square per lesson in order. Tap a square, a grade or an assessment to open it.</span></h2>` +
+    const keyOf = id => (by[id] ? slugOf(by[id].path) : '');
+    const COL = SC(s.id) || ['#9AA5B4', '#1A1614', '#E8ECF1'], gvars = glanceVars(COL[0], COL[2]);
+    const am = (kind, label, full, data) => `<button type="button" class="gb-as k-${kind}" data-glance-pop data-glance-assess="${data}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(full)}">${esc(label)}</button>`;
+    const glance = crit => { const cols = (m => (m <= 24 ? m : 20))(Math.max(1, ...s.rungs.map(r => lessonsOf(r, crit).length)));
+      return `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}" style="--gb-n:${cols}">` +
+      `<div class="pwg-row pwg-start"><span class="pwg-lab">Start</span><div class="gb-srow">${am('strand', 'Strand assessment', 'Strand assessment: ' + s.name + ', before each unit', 'strand')}<small>before each unit: it shows where each student starts</small></div></div>` +
+      s.rungs.map(r => { const L = lessonsOf(r, crit), gn = GSHORT(r.grade), gal = (GNAME[r.grade] || r.grade) + ' rung: ' + plural(L.length, 'lesson') + ' and its assessments';
+        return `<div class="pwg-row" data-glance-row="${r.grade}">` +
+          `<button type="button" class="pwg-rung" data-glance-pop data-glance-rung="${r.grade}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(gal)}" aria-label="${esc(gal)}"><b>${esc(gn)}</b><small data-gb-count>${L.length ? '0 of ' + L.length + ' taught' : 'no lessons'}</small></button>` +
+          `<div class="gb-line">${am('pre', 'Pre', gn + ' rung pre-assessment, first day', 'pre:' + r.grade)}<div class="pwg-ls gb-ls">` +
+          (L.map((x, n) => { const al = gn + ' lesson ' + (n + 1) + ' of ' + L.length + ': ' + lt(x) + (!crit && x.st.critical ? ', critical, a power standard' : '') + (by[x.id] ? '' : ', not built yet');
+            return (n && n % cols === 0 ? '<i class="gb-br"></i>' : '') + `<button type="button" class="pwg-sq gb-c${by[x.id] ? '' : ' nb'}" data-glance-pop data-glance-lesson="${esc(x.id)}" data-glance-step="${esc(x.st.step)}" data-glance-grade="${r.grade}" data-glance-n="${n}" data-lk="${esc(keyOf(x.id))}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(al)}" aria-label="${esc(al)}">${n + 1}${!crit && x.st.critical ? '<i class="gb-dot" data-critical-dot></i>' : ''}</button>`; }).join('') ||
+            '<span class="pwg-none">No critical lessons at this grade</span>') +
+          am('post', 'Post', gn + ' rung post-assessment, last day', 'post:' + r.grade) + '</div></div></div>'; }).join('') + '</div>'; };
+    const anyNb = allOf(false).some(x => !by[x.id]);
+    const map = `<section class="ll-map pwl-map gb" data-pw-glance="${esc(s.id)}" style="${gvars}"><h2><div>This strand at a glance <span>· one bar per grade, one block per lesson in order. Tap a block to see the lesson and mark it as taught.</span></div>` +
+      `<span class="gb-cc" data-gb-class="" hidden title="The class whose taught lessons are shown"><i></i> </span></h2>` +
       glance(true) + glance(false) +
-      `<div class="ll-key"><span><i class="ll-sw" style="background:#9AA5B4;border:2px solid #4D5B6B"></i>Critical: a power standard (filled square)</span>` +
-      `<span><i class="ll-sw" style="border:2px dashed #4D5B6B"></i>Connection: a critical lesson needs it first (dashed square)</span>` +
-      `<span class="pwl-nf"><i class="ll-sw" style="border:2px solid #4D5B6B;background:var(--paper)"></i>Other step of the full chain (outlined square)</span>` +
-      `<p class="ll-kp"><b>Strand assessment</b> before each unit; <b>Pre</b> rung pre-assessment, first day; <b>Post</b> rung post-assessment, last day</p></div></section>`;
+      `<div class="ll-key gb-key"><span><i class="gb-sw t"></i><b>Taught</b></span><span><i class="gb-sw n"></i><b>Not taught yet</b></span>` +
+      `<span class="pwl-nf"><i class="gb-dot"></i><b>Critical</b> (power standard)</span>` + (anyNb ? `<span><i class="gb-sw nb"></i><b>Not built yet</b></span>` : '') +
+      `<span><i class="gb-sw sa"></i><b>Strand assessment</b></span><span><i class="gb-sw pr"></i><b>Pre</b> first day</span><span><i class="gb-sw po"></i><b>Post</b> last day</span></div></section>`;
     // the pop-ups (wire() opens them): {kind: 'lesson'|'rung'|'assess', ...} -> {html, cls, label}
     const print = (lab, h) => (A && A.printBtn ? A.printBtn(lab, h) : '');
     const form = (q, lab) => (A && A.formBtn ? A.formBtn(A.formOf(F, q), lab) : '');
@@ -217,16 +287,18 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const r = q.grade ? s.rungs.find(x => x.grade === q.grade) : null;
       if (q.kind === 'lesson' && r) {
         const L = lessonsOf(r, view === 'crit'); let n = L.findIndex(x => x.id === q.id && x.st.step === q.step); if (n < 0) n = L.findIndex(x => x.id === q.id); const x = L[n]; if (!x) return null;
-        const nav = d => { const y = L[n + d]; return `<button type="button" data-glance-go="lesson" data-id="${y ? esc(y.id) : ''}" data-step="${y ? esc(y.st.step) : ''}" data-grade="${r.grade}"${y ? '' : ' disabled'}>${d < 0 ? '‹ Previous lesson' : 'Next lesson ›'}</button>`; };
-        return { cls: 'pwl pwl-g' + r.grade, label: lt(x),
-          html: head(`${GNAME[r.grade] || r.grade} · lesson ${n + 1} of ${L.length}${tag(x.st) ? ' · ' + tag(x.st) : ''}`, lt(x)) +
-            `<div class="pwl-pb"><p class="gl-when">${esc(view === 'crit' ? 'Critical path' : 'Full chain')} · ${esc(GNAME[r.grade] || r.grade)} rung</p>${row(x.st, x.id, r)}<div class="gl-nav">${nav(-1)}${nav(1)}</div></div>` };
+        const l = by[x.id], why = view === 'full' && x.st.critical;      // Critical shows in the Full chain view only
+        return { cls: 'pwl gb-pop pwl-g' + r.grade, label: lt(x), vars: gvars, key: keyOf(x.id),
+          open: l ? `<a class="ll-b gb-open" href="${esc(root + l.path + '#slides&pw=' + encodeURIComponent(s.id))}" target="_blank" rel="noreferrer" title="The lesson slides, with pens, tools and teacher notes" data-lesson="${esc(x.id)}" data-open-lesson="${esc(l.path)}">Open lesson</a>`
+            : `<span class="ll-b ll-off" aria-disabled="true">Not built yet</span>`,
+          html: head(`${GNAME[r.grade] || r.grade} · Lesson ${n + 1} of ${L.length}`, lt(x)) +
+            `<div class="pwl-pb">${why ? '<p class="gb-why" data-critical-line><i class="gb-dot"></i><span><b>Critical:</b> a power standard</span></p>' : ''}<div class="gb-mark" data-mark-box></div></div>` };
       }
       if (q.kind === 'rung' && r) {
         const L = lessonsOf(r, view === 'crit'), i = s.rungs.indexOf(r);
         return { cls: 'pwl pwl-g' + r.grade, label: (GNAME[r.grade] || r.grade) + ' rung',
           html: head(`Grade rung ${i + 1} of ${nR} · ${view === 'crit' ? 'Critical path' : 'Full chain'} · ${plural(L.length, 'lesson')}`, (GNAME[r.grade] || r.grade) + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '')) +
-            `<div class="pwl-pb"><h3>Lessons</h3><ol class="gl-ls" data-glance-rung-lessons="${r.grade}">${L.map((x, n) => `<li><button type="button" class="gl-lt" data-glance-go="lesson" data-id="${esc(x.id)}" data-step="${esc(x.st.step)}" data-grade="${r.grade}"><small>${n + 1}${tag(x.st) ? ' · ' + tag(x.st) : ''}</small>${esc(lt(x))}</button>` +
+            `<div class="pwl-pb"><h3>Lessons</h3><ol class="gl-ls" data-glance-rung-lessons="${r.grade}">${L.map((x, n) => `<li><button type="button" class="gl-lt" data-glance-go="lesson" data-id="${esc(x.id)}" data-step="${esc(x.st.step)}" data-grade="${r.grade}"><small>${n + 1}${view === 'full' && x.st.critical ? ' · Critical' : ''}</small>${esc(lt(x))}</button>` +
               (by[x.id] ? lb(root + by[x.id].path + '#slides&pw=' + encodeURIComponent(s.id), 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-open-lesson="${esc(by[x.id].path)}"`) : '<span class="ll-none">Not built yet</span>') + '</li>').join('') || '<li class="ll-none">No critical lessons at this grade</li>'}</ol>` +
             `<h3>Assessments</h3><div class="as-strip">${rungAs(r, 'pre')}${rungAs(r, 'post')}</div>` +
             `<button type="button" class="gl-go" data-glance-go="rung-open" data-grade="${r.grade}">Show these lessons in the ladder below</button></div>` };
@@ -283,7 +355,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const glanceOpen = (b, q) => {
       ctx = el.__pwlCtx || ctx; const P = ctx.glancePop && ctx.glancePop(q); if (!P) return;
       openPop(b, P.html, 'gl-pop ' + P.cls, P.label);
-      const me = pop;
+      const me = pop, mb = pop.querySelector('[data-mark-box]');
+      if (P.vars) String(P.vars).split(';').forEach(v => { const i = v.indexOf(':'); if (i > 0) pop.style.setProperty(v.slice(0, i), v.slice(i + 1)); });
+      if (mb) markBox(mb, { key: P.key, open: P.open });
       pop.addEventListener('click', ev => {
         const go = ev.target.closest('[data-glance-go]');
         if (go) { ev.preventDefault(); ev.stopPropagation(); const d = go.dataset, k = d.glanceGo;
@@ -309,7 +383,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function mount(el, ctx) {
     const root = ctx.root || '', key = el.__pwlKey = {};
     const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
-      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); };
+      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); };
     const had = !!(got['c' + root] && got['h' + root]);
     draw();
     return Promise.all([clipsOf(root), hwOf(root)]).then(([clips, hw]) => {
@@ -319,7 +393,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return el;
     });
   }
-  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop };
+  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop, glance: { darker, tint, vars: glanceVars, shownClass, taught, markBox, paint } };
 
   // ---- the static pages
   const main = document.getElementById('pw');

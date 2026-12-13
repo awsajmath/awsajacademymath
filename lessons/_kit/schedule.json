@@ -1715,14 +1715,14 @@
 28,
 "Count sides on 2D shapes",
 [
-"1.G.A.1"
+"K.G.B.4"
 ]
 ],
 [
 28,
 "Count vertices on 2D shapes",
 [
-"1.G.A.1"
+"K.G.B.4"
 ]
 ],
 [
@@ -1756,6 +1756,13 @@
 ],
 [
 30,
+"Number bonds within 10",
+[
+"K.OA.A.3"
+]
+],
+[
+30,
 "Domain exam · Geometry",
 []
 ],
@@ -1763,13 +1770,6 @@
 30,
 "MAP Growth window (spring)",
 []
-],
-[
-30,
-"Number bonds within 10",
-[
-"K.OA.A.3"
-]
 ],
 [
 31,
@@ -2371,13 +2371,6 @@
 ],
 [
 15,
-"Make patterns with 2D and 3D shapes",
-[
-"K.G.A.2"
-]
-],
-[
-15,
 "Recognize 2D and 3D shapes",
 [
 "1.G.A.1"
@@ -2464,13 +2457,6 @@
 ],
 [
 18,
-"Language of position",
-[
-"K.G.A.1"
-]
-],
-[
-18,
 "Sort 3D shapes",
 [
 "1.G.A.1",
@@ -2479,27 +2465,6 @@
 ],
 [
 19,
-"Describe movement",
-[
-"K.G.A.1"
-]
-],
-[
-19,
-"Describe turns",
-[
-"K.G.A.1"
-]
-],
-[
-19,
-"Describe movement and turns",
-[
-"K.G.A.1"
-]
-],
-[
-20,
 "Shape patterns with turns",
 [
 "1.G.A.1"
@@ -2549,21 +2514,6 @@
 "1.OA.B.3",
 "1.OA.B.4",
 "1.OA.C.6"
-]
-],
-[
-22,
-"Compare mass",
-[
-"K.MD.A.2"
-]
-],
-[
-22,
-"Compare volume and capacity",
-[
-"K.MD.A.2",
-"3.MD.A.2"
 ]
 ],
 [
@@ -2779,13 +2729,6 @@
 ],
 [
 31,
-"Make patterns with 2D and 3D shapes",
-[
-"K.G.A.2"
-]
-],
-[
-31,
 "Use a place value chart",
 [
 "1.NBT.B.2"
@@ -2898,13 +2841,6 @@
 ],
 [
 36,
-"Language of position",
-[
-"K.G.A.1"
-]
-],
-[
-36,
 "Recognize three quarters",
 [
 "1.G.A.3"
@@ -2927,23 +2863,9 @@
 ],
 [
 37,
-"Describe movement",
-[
-"K.G.A.1"
-]
-],
-[
-37,
 "Add two 2-digit numbers (across a 10)",
 [
 "1.NBT.C.4"
-]
-],
-[
-37,
-"Describe movement and turns",
-[
-"K.G.A.1"
 ]
 ],
 [
@@ -3175,6 +3097,13 @@
 ],
 [
 7,
+"Subtract two 2-digit numbers (across a 10)",
+[
+"2.NBT.B.5"
+]
+],
+[
+7,
 "Subtract two numbers (across a 10)",
 [
 "2.NBT.B.7"
@@ -3241,14 +3170,6 @@
 ],
 [
 9,
-"Multiples of 10",
-[
-"2.NBT.A.2",
-"3.NBT.A.3"
-]
-],
-[
-9,
 "Domain exam · Number & Operations in Base Ten",
 []
 ],
@@ -3269,83 +3190,30 @@
 ],
 [
 10,
-"Use arrays",
+"Make equal groups",
 [
 "2.OA.C.4"
 ]
 ],
 [
 10,
-"Multiples of 2",
+"Add equal groups",
 [
-"2.OA.C.3",
 "2.OA.C.4"
 ]
 ],
 [
 10,
-"Multiples of 5 and 10",
+"Make arrays",
 [
-"2.NBT.A.2",
 "2.OA.C.4"
 ]
 ],
 [
-10,
-"Multiply by 3",
-[
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
-]
-],
-[
 11,
-"The 3 times-table",
-[
-"2.OA.C.4",
-"3.OA.C.7"
-]
-],
-[
-11,
-"Multiply by 4",
-[
-"2.OA.C.4",
-"3.OA.A.1",
-"3.OA.C.7"
-]
-],
-[
-11,
-"The 4 times-table",
-[
-"2.OA.C.4",
-"3.OA.C.7"
-]
-],
-[
-11,
-"Doubling and halving",
-[
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-]
-],
-[
-12,
 "Odd and even numbers",
 [
 "2.OA.C.3"
-]
-],
-[
-12,
-"Reasoning about multiplication",
-[
-"2.OA.C.4",
-"3.OA.B.5"
 ]
 ],
 [
@@ -3471,13 +3339,6 @@
 ]
 ],
 [
-15,
-"Hundreds",
-[
-"2.NBT.A.1"
-]
-],
-[
 16,
 "Measure and estimate in inches and feet",
 [
@@ -3504,6 +3365,13 @@
 "Record the measurement data in a table",
 [
 "2.MD.D.9"
+]
+],
+[
+16,
+"Hundreds",
+[
+"2.NBT.A.1"
 ]
 ],
 [
@@ -3671,14 +3539,14 @@
 ],
 [
 22,
-"Interpret pictograms",
+"Interpret pictograms (1-1)",
 [
 "2.MD.D.10"
 ]
 ],
 [
 22,
-"Draw pictograms",
+"Draw pictograms (1-1)",
 [
 "2.MD.D.10"
 ]
@@ -3698,21 +3566,21 @@
 ]
 ],
 [
-24,
+23,
 "Draw bar charts",
 [
 "2.MD.D.10"
 ]
 ],
 [
-24,
+23,
 "Collect and represent data",
 [
 "2.MD.D.10"
 ]
 ],
 [
-24,
+23,
 "Two-way tables",
 [
 "2.MD.D.10"
@@ -3725,14 +3593,6 @@
 ],
 [
 25,
-"Count squares",
-[
-"3.MD.C.6",
-"2.G.A.2"
-]
-],
-[
-25,
 "Partition a rectangle into rows and columns of squares",
 [
 "2.G.A.2"
@@ -3740,16 +3600,8 @@
 ],
 [
 25,
-"Equal and unequal parts",
+"Add equal groups",
 [
-"1.G.A.3"
-]
-],
-[
-25,
-"Multiples of 2",
-[
-"2.OA.C.3",
 "2.OA.C.4"
 ]
 ],
@@ -3777,7 +3629,7 @@
 ]
 ],
 [
-27,
+26,
 "Recognize and describe 2D shapes",
 [
 "2.G.A.1",
@@ -3864,9 +3716,8 @@
 ],
 [
 29,
-"Multiples of 5 and 10",
+"Make arrays",
 [
-"2.NBT.A.2",
 "2.OA.C.4"
 ]
 ],
@@ -4007,7 +3858,7 @@
 ],
 [
 34,
-"Draw pictograms",
+"Draw pictograms (1-1)",
 [
 "2.MD.D.10"
 ]
@@ -4021,7 +3872,7 @@
 ],
 [
 35,
-"Interpret pictograms",
+"Interpret pictograms (1-1)",
 [
 "2.MD.D.10"
 ]
@@ -4152,13 +4003,41 @@
 ],
 [
 1,
-"Sharing and grouping",
+"Introduce the multiplication symbol",
+[
+"3.OA.A.1"
+]
+],
+[
+1,
+"Make equal groups – grouping",
 [
 "3.OA.A.2"
 ]
 ],
 [
 1,
+"Make equal groups – sharing",
+[
+"3.OA.A.2"
+]
+],
+[
+1,
+"Sharing and grouping",
+[
+"3.OA.A.2"
+]
+],
+[
+2,
+"Link multiplication and division",
+[
+"3.OA.B.6"
+]
+],
+[
+2,
 "The 5 and 10 times-tables",
 [
 "2.NBT.A.2",
@@ -4166,14 +4045,28 @@
 ]
 ],
 [
-1,
+2,
+"Divide by 5",
+[
+"3.OA.C.7"
+]
+],
+[
+2,
+"Divide by 10",
+[
+"3.OA.C.7"
+]
+],
+[
+2,
 "The 8 times-table",
 [
 "3.OA.C.7"
 ]
 ],
 [
-1,
+3,
 "The 2, 4 and 8 times-tables",
 [
 "3.OA.B.5",
@@ -4181,7 +4074,28 @@
 ]
 ],
 [
-2,
+3,
+"The 4 times-table",
+[
+"3.OA.C.7"
+]
+],
+[
+3,
+"Divide by 4",
+[
+"3.OA.C.7"
+]
+],
+[
+3,
+"Divide by 8",
+[
+"3.OA.C.7"
+]
+],
+[
+3,
 "Multiples of 3",
 [
 "3.OA.C.7",
@@ -4189,7 +4103,21 @@
 ]
 ],
 [
-2,
+4,
+"The 3 times table",
+[
+"3.OA.C.7"
+]
+],
+[
+4,
+"Divide by 3",
+[
+"3.OA.C.7"
+]
+],
+[
+4,
 "Multiply and divide by 6",
 [
 "3.OA.B.5",
@@ -4197,7 +4125,7 @@
 ]
 ],
 [
-2,
+4,
 "6 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4205,7 +4133,7 @@
 ]
 ],
 [
-2,
+5,
 "Multiply and divide by 9",
 [
 "3.OA.B.5",
@@ -4213,7 +4141,7 @@
 ]
 ],
 [
-3,
+5,
 "9 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4221,7 +4149,7 @@
 ]
 ],
 [
-3,
+5,
 "The 3, 6 and 9 times-tables",
 [
 "3.OA.C.7",
@@ -4229,7 +4157,7 @@
 ]
 ],
 [
-3,
+5,
 "Multiply and divide by 7",
 [
 "3.OA.B.5",
@@ -4237,7 +4165,7 @@
 ]
 ],
 [
-3,
+6,
 "7 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4245,7 +4173,7 @@
 ]
 ],
 [
-3,
+6,
 "11 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4253,7 +4181,7 @@
 ]
 ],
 [
-4,
+6,
 "12 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4261,14 +4189,14 @@
 ]
 ],
 [
-4,
+6,
 "Multiply by 1 and 0",
 [
 "3.OA.B.5"
 ]
 ],
 [
-4,
+6,
 "Divide a number by 1 and itself",
 [
 "3.OA.B.5",
@@ -4276,21 +4204,21 @@
 ]
 ],
 [
-5,
+7,
 "Multiply three numbers",
 [
 "3.OA.B.5"
 ]
 ],
 [
-5,
+7,
 "One-step multiplication and division word problems",
 [
 "3.OA.A.3"
 ]
 ],
 [
-5,
+7,
 "Factor pairs",
 [
 "3.OA.A.4",
@@ -4298,7 +4226,7 @@
 ]
 ],
 [
-5,
+7,
 "Use factor pairs",
 [
 "3.OA.B.5",
@@ -4306,7 +4234,7 @@
 ]
 ],
 [
-5,
+7,
 "Correspondence problems",
 [
 "3.OA.A.3",
@@ -4314,26 +4242,28 @@
 ]
 ],
 [
-6,
+8,
 "Efficient multiplication",
 [
 "3.OA.B.5"
 ]
 ],
 [
-6,
-"Domain exam · Operations & Algebraic Thinking",
-[]
-],
-[
-6,
+8,
 "Partition shapes into equal areas",
 [
 "3.G.A.2"
 ]
 ],
 [
-6,
+8,
+"Understand the denominators of unit fractions",
+[
+"3.NF.A.1"
+]
+],
+[
+8,
 "Understand the numerators of non-unit fractions",
 [
 "2.G.A.3",
@@ -4341,21 +4271,28 @@
 ]
 ],
 [
-6,
+8,
 "Understand the whole",
 [
 "3.NF.A.1"
 ]
 ],
 [
-7,
+9,
 "Fractions on a number line",
 [
 "3.NF.A.2"
 ]
 ],
 [
-7,
+9,
+"Compare and order unit fractions",
+[
+"3.NF.A.3.D"
+]
+],
+[
+9,
 "Compare and order non-unit fractions",
 [
 "3.NF.A.1",
@@ -4363,31 +4300,7 @@
 ]
 ],
 [
-7,
-"6 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-7,
-"Multiply and divide by 6",
-[
-"3.OA.B.5",
-"3.OA.C.7"
-]
-],
-[
-7,
-"Multiply and divide by 9",
-[
-"3.OA.B.5",
-"3.OA.C.7"
-]
-],
-[
-8,
+9,
 "Understand improper fractions",
 [
 "3.NF.A.1",
@@ -4395,7 +4308,14 @@
 ]
 ],
 [
-8,
+9,
+"Equivalent fractions as bar models",
+[
+"3.NF.A.3.B"
+]
+],
+[
+10,
 "Equivalent fractions on a number line",
 [
 "3.NF.A.2",
@@ -4403,23 +4323,7 @@
 ]
 ],
 [
-8,
-"11 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-8,
-"7 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-9,
+10,
 "Equivalent fraction families",
 [
 "3.NF.A.3.B",
@@ -4427,51 +4331,11 @@
 ]
 ],
 [
-9,
+10,
 "Understand improper fractions",
 [
 "3.NF.A.1",
 "3.NF.A.3.C"
-]
-],
-[
-9,
-"9 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-9,
-"Multiply and divide by 7",
-[
-"3.OA.B.5",
-"3.OA.C.7"
-]
-],
-[
-9,
-"The 3, 6 and 9 times-tables",
-[
-"3.OA.C.7",
-"3.OA.D.9"
-]
-],
-[
-10,
-"12 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-10,
-"Divide a number by 1 and itself",
-[
-"3.OA.B.5",
-"3.OA.B.6"
 ]
 ],
 [
@@ -4481,34 +4345,9 @@
 ],
 [
 10,
-"Represent numbers to 1,000",
+"Round to the nearest 10",
 [
-"2.NBT.A.1",
-"2.NBT.A.3"
-]
-],
-[
-11,
-"Partition numbers to 1,000",
-[
-"2.NBT.A.1",
-"2.NBT.A.3"
-]
-],
-[
-11,
-"Number line to 1,000",
-[
-"2.MD.B.6",
-"2.NBT.A.1"
-]
-],
-[
-11,
-"Represent numbers to 1,000",
-[
-"2.NBT.A.1",
-"2.NBT.A.3"
+"3.NBT.A.1"
 ]
 ],
 [
@@ -4519,19 +4358,10 @@
 ]
 ],
 [
-12,
-"Number line to 1,000",
+11,
+"Round to the nearest 100",
 [
-"2.MD.B.6",
-"2.NBT.A.1"
-]
-],
-[
-12,
-"Partition numbers to 1,000",
-[
-"2.NBT.A.1",
-"2.NBT.A.3"
+"3.NBT.A.1"
 ]
 ],
 [
@@ -4550,21 +4380,7 @@
 ]
 ],
 [
-13,
-"Round to the nearest 10",
-[
-"3.NBT.A.1"
-]
-],
-[
-13,
-"Round to the nearest 100",
-[
-"3.NBT.A.1"
-]
-],
-[
-13,
+12,
 "Round to the nearest 10, 100 or 1,000",
 [
 "3.NBT.A.1",
@@ -4580,13 +4396,6 @@
 ],
 [
 13,
-"Add two numbers (across a 100)",
-[
-"2.NBT.B.7"
-]
-],
-[
-14,
 "Add two 3-digit numbers - one exchange",
 [
 "3.NBT.A.2",
@@ -4632,20 +4441,6 @@
 ]
 ],
 [
-15,
-"Subtract two numbers (across a 100)",
-[
-"2.NBT.B.7"
-]
-],
-[
-15,
-"Add 2-digit and 3-digit numbers",
-[
-"2.NBT.B.7"
-]
-],
-[
 16,
 "Solve addition and subtraction word problems within 1,000 using bar models",
 [
@@ -4670,46 +4465,11 @@
 ]
 ],
 [
-16,
-"Subtract a 2-digit number from a 3-digit number",
-[
-"2.NBT.B.7"
-]
-],
-[
-16,
-"Add two numbers (across a 10)",
-[
-"2.NBT.B.7"
-]
-],
-[
 17,
 "Divide a 2-digit number by a 1-digit number (1)",
 [
 "3.OA.B.5",
 "4.NBT.B.6"
-]
-],
-[
-17,
-"Subtract two numbers (across a 10)",
-[
-"2.NBT.B.7"
-]
-],
-[
-17,
-"Add 10s across a 100",
-[
-"2.NBT.B.7"
-]
-],
-[
-17,
-"Subtract 10s across a 100",
-[
-"2.NBT.B.7"
 ]
 ],
 [
@@ -4767,13 +4527,20 @@
 ],
 [
 19,
+"What is perimeter?",
+[
+"3.MD.D.8"
+]
+],
+[
+19,
 "Perimeter on a grid",
 [
 "3.MD.D.8"
 ]
 ],
 [
-20,
+19,
 "Perimeter of a rectangle",
 [
 "3.MD.D.8"
@@ -4816,30 +4583,44 @@
 ],
 [
 21,
+"Use scales",
+[
+"3.MD.A.2"
+]
+],
+[
+21,
+"Measure mass in kilograms and grams",
+[
+"3.MD.A.2"
+]
+],
+[
+21,
+"Measure capacity and volume in liters and milliliters",
+[
+"3.MD.A.2"
+]
+],
+[
+21,
 "Measure and estimate mass and liquid volume (g, kg, ml, l)",
 [
 "3.MD.A.2"
 ]
 ],
 [
-21,
+22,
 "Add and subtract mass",
 [
 "3.MD.A.2"
 ]
 ],
 [
-21,
-"Compare amounts of money",
+22,
+"Four operations with volume and capacity",
 [
-"2.MD.C.8"
-]
-],
-[
-21,
-"Pounds, tens, ones and pence (US: dollars & cents)",
-[
-"2.MD.C.8"
+"3.MD.A.2"
 ]
 ],
 [
@@ -4867,7 +4648,7 @@
 ]
 ],
 [
-22,
+23,
 "Calculate with money (US: dollars & cents)",
 [
 "3.OA.D.8",
@@ -4882,14 +4663,21 @@
 ]
 ],
 [
-24,
+23,
 "Hours, minutes and seconds",
 [
 "3.MD.A.1"
 ]
 ],
 [
-24,
+23,
+"Tell the time to the minute",
+[
+"3.MD.A.1"
+]
+],
+[
+23,
 "Convert between analogue and digital times",
 [
 "3.MD.A.1"
@@ -4897,13 +4685,20 @@
 ],
 [
 24,
+"Hours and minutes - use start and end times",
+[
+"3.MD.A.1"
+]
+],
+[
+25,
 "Convert to the 24 hour clock",
 [
 "3.MD.A.1"
 ]
 ],
 [
-24,
+25,
 "Convert from the 24 hour clock",
 [
 "3.MD.A.1"
@@ -4924,14 +4719,14 @@
 ]
 ],
 [
-25,
+26,
 "Draw pictograms",
 [
 "3.MD.B.3"
 ]
 ],
 [
-25,
+26,
 "Interpret pictograms",
 [
 "3.MD.B.3"
@@ -4959,7 +4754,7 @@
 ]
 ],
 [
-26,
+27,
 "Measure to the half and quarter inch",
 [
 "3.MD.B.4"
@@ -4978,17 +4773,10 @@
 []
 ],
 [
-27,
+28,
 "Polygons",
 [
 "3.G.A.1"
-]
-],
-[
-27,
-"Compare areas",
-[
-"3.MD.C.6"
 ]
 ],
 [
@@ -5022,18 +4810,18 @@
 ]
 ],
 [
-28,
-"Make shapes",
-[
-"3.MD.C.5",
-"3.MD.C.6"
-]
-],
-[
 29,
 "Triangles",
 [
 "3.G.A.1"
+]
+],
+[
+29,
+"Make shapes",
+[
+"3.MD.C.5",
+"3.MD.C.6"
 ]
 ],
 [
@@ -5057,13 +4845,6 @@
 ]
 ],
 [
-29,
-"What is area?",
-[
-"3.MD.C.5"
-]
-],
-[
 30,
 "Properties of multiplication: commutative, identity and distributive",
 [
@@ -5076,6 +4857,11 @@
 [
 "3.OA.D.8"
 ]
+],
+[
+30,
+"Domain exam · Operations & Algebraic Thinking",
+[]
 ],
 [
 30,
@@ -5354,6 +5140,13 @@
 "G4": [
 [
 1,
+"Thousands",
+[
+"4.NBT.A.1"
+]
+],
+[
+1,
 "Numbers to 10,000",
 [
 "4.NBT.A.2"
@@ -5381,7 +5174,7 @@
 ]
 ],
 [
-1,
+2,
 "Powers of 10",
 [
 "4.NBT.A.1",
@@ -5530,13 +5323,27 @@
 ],
 [
 6,
-"Multiply up to a 4-digit number by a 1-digit number",
+"Multiply a 2-digit number by a 1-digit number",
 [
 "4.NBT.B.5"
 ]
 ],
 [
 6,
+"Multiply a 3-digit number by a 1-digit number",
+[
+"4.NBT.B.5"
+]
+],
+[
+6,
+"Multiply up to a 4-digit number by a 1-digit number",
+[
+"4.NBT.B.5"
+]
+],
+[
+7,
 "Multiply a 2-digit number by a 2-digit number (area model)",
 [
 "4.NBT.B.5"
@@ -5547,6 +5354,13 @@
 "Multiply a 2-digit number by a 2-digit number",
 [
 "4.NBT.B.5"
+]
+],
+[
+7,
+"Divide a 3-digit number by a 1-digit number",
+[
+"4.NBT.B.6"
 ]
 ],
 [
@@ -5564,21 +5378,29 @@
 ]
 ],
 [
-7,
+8,
 "Divide a 4-digit number by a 1-digit number",
 [
 "4.NBT.B.6"
 ]
 ],
 [
-7,
+8,
+"Divide a 2-digit number by a 1-digit number - with remainders",
+[
+"4.NBT.B.6",
+"4.OA.A.3"
+]
+],
+[
+8,
 "Divide with remainders",
 [
 "4.NBT.B.6"
 ]
 ],
 [
-7,
+8,
 "Efficient division",
 [
 "4.NBT.B.6"
@@ -5590,32 +5412,17 @@
 []
 ],
 [
-8,
+9,
 "Multiples",
 [
 "4.OA.B.4"
 ]
 ],
 [
-8,
+9,
 "Factors",
 [
 "4.OA.B.4"
-]
-],
-[
-8,
-"Multi-step addition and subtraction problems",
-[
-"4.NBT.B.4",
-"4.OA.A.3"
-]
-],
-[
-8,
-"Compare and order numbers to 100,000",
-[
-"4.NBT.A.2"
 ]
 ],
 [
@@ -5640,7 +5447,7 @@
 ]
 ],
 [
-9,
+10,
 "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
 [
 "4.OA.A.2"
@@ -5669,19 +5476,14 @@
 ]
 ],
 [
-10,
-"Domain exam · Operations & Algebraic Thinking",
-[]
-],
-[
-10,
+11,
 "Find fractions equivalent to a unit fraction",
 [
 "4.NF.A.1"
 ]
 ],
 [
-10,
+11,
 "Find fractions equivalent to a non-unit fraction",
 [
 "4.NF.A.1"
@@ -5737,7 +5539,7 @@
 ]
 ],
 [
-12,
+13,
 "Add and subtract fractions with the same denominator",
 [
 "4.NF.B.3"
@@ -5772,7 +5574,14 @@
 ]
 ],
 [
-13,
+14,
+"Subtract two fractions",
+[
+"4.NF.B.3.A"
+]
+],
+[
+14,
 "Add two mixed numbers",
 [
 "4.NF.B.3"
@@ -5800,7 +5609,7 @@
 ]
 ],
 [
-14,
+15,
 "Subtract from a mixed number",
 [
 "4.NF.B.3"
@@ -5828,7 +5637,7 @@
 ]
 ],
 [
-15,
+16,
 "Calculate a fraction of a quantity",
 [
 "4.NF.B.4"
@@ -5863,7 +5672,7 @@
 ]
 ],
 [
-16,
+17,
 "Tenths as decimals",
 [
 "4.NF.C.6"
@@ -5899,7 +5708,7 @@
 ]
 ],
 [
-17,
+18,
 "Hundredths on a place value chart",
 [
 "4.NF.C.6"
@@ -5934,7 +5743,7 @@
 ]
 ],
 [
-18,
+19,
 "Equivalent fractions and decimals",
 [
 "4.NF.C.6"
@@ -5997,7 +5806,7 @@
 ]
 ],
 [
-20,
+21,
 "Understand and use degrees",
 [
 "4.MD.C.6"
@@ -6035,20 +5844,6 @@
 ],
 [
 22,
-"Triangles",
-[
-"3.G.A.1"
-]
-],
-[
-22,
-"3D shapes",
-[
-"1.G.A.1"
-]
-],
-[
-22,
 "Regular and irregular polygons",
 [
 "4.G.A.2",
@@ -6072,30 +5867,23 @@
 ],
 [
 23,
-"3D shapes",
-[
-"1.G.A.1"
-]
-],
-[
-24,
 "Lines of symmetry",
 [
 "4.G.A.3"
 ]
 ],
 [
-24,
-"Numbers to 1,000,000",
+23,
+"Lines of symmetry",
 [
-"4.NBT.A.2"
+"4.G.A.3"
 ]
 ],
 [
-24,
-"Factors",
+23,
+"Numbers to 1,000,000",
 [
-"4.OA.B.4"
+"4.NBT.A.2"
 ]
 ],
 [
@@ -6108,20 +5896,6 @@
 "Perimeter of rectangles",
 [
 "4.MD.A.3",
-"3.MD.D.8"
-]
-],
-[
-25,
-"Perimeter of rectilinear shapes",
-[
-"3.MD.D.8"
-]
-],
-[
-25,
-"Perimeter of polygons",
-[
 "3.MD.D.8"
 ]
 ],
@@ -6156,14 +5930,14 @@
 ]
 ],
 [
-27,
+26,
 "Read and interpret timetables",
 [
 "4.MD.A.2"
 ]
 ],
 [
-27,
+26,
 "Two-way tables",
 [
 "4.OA.A.3"
@@ -6249,7 +6023,7 @@
 ]
 ],
 [
-30,
+29,
 "Customary length and weight - inches, feet, yards, ounces and pounds",
 [
 "4.MD.A.1"
@@ -6281,13 +6055,6 @@
 "Metric measures",
 [
 "4.MD.A.1"
-]
-],
-[
-31,
-"Estimate capacity",
-[
-"3.MD.A.2"
 ]
 ],
 [
@@ -6337,6 +6104,11 @@
 "4.OA.A.3",
 "5.NBT.B.6"
 ]
+],
+[
+32,
+"Domain exam · Operations & Algebraic Thinking",
+[]
 ],
 [
 32,
@@ -6531,13 +6303,6 @@
 ],
 [
 38,
-"Perimeter of polygons",
-[
-"3.MD.D.8"
-]
-],
-[
-38,
 "Perimeter of rectangles",
 [
 "4.MD.A.3",
@@ -6599,15 +6364,15 @@
 ]
 ],
 [
-2,
-"Add and subtract integers",
+3,
+"Multiply up to a 4-digit number by a 1-digit number",
 [
-"4.NBT.B.4"
+"5.NBT.B.5"
 ]
 ],
 [
 3,
-"Multiply up to a 4-digit number by a 1-digit number",
+"Multiply a 3-digit number by a 2-digit number",
 [
 "5.NBT.B.5"
 ]
@@ -6726,6 +6491,20 @@
 ],
 [
 7,
+"Add decimals with the same number of decimal places",
+[
+"5.NBT.B.7"
+]
+],
+[
+7,
+"Subtract decimals with the same number of decimal places",
+[
+"5.NBT.B.7"
+]
+],
+[
+7,
 "Add and subtract decimals",
 [
 "5.NBT.B.7"
@@ -6747,7 +6526,7 @@
 ]
 ],
 [
-7,
+8,
 "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
 [
 "5.NBT.A.2"
@@ -6795,13 +6574,6 @@
 ],
 [
 9,
-"Factors",
-[
-"4.OA.B.4"
-]
-],
-[
-9,
 "Reason from known facts",
 [
 "5.NBT.B.5",
@@ -6809,7 +6581,7 @@
 ]
 ],
 [
-10,
+9,
 "Mental calculations and estimation",
 [
 "5.OA.A.2",
@@ -6818,24 +6590,17 @@
 ],
 [
 10,
-"Rules of divisibility",
-[
-"4.OA.B.4"
-]
-],
-[
-10,
-"Primes to 100",
-[
-"4.OA.B.4"
-]
-],
-[
-10,
 "Solve problems with division",
 [
 "5.NBT.B.6",
 "4.OA.A.3"
+]
+],
+[
+10,
+"Read and plot coordinates",
+[
+"5.G.A.1"
 ]
 ],
 [
@@ -6848,43 +6613,9 @@
 ],
 [
 11,
-"Numbers to 1,000,000",
+"Problem solving with coordinates",
 [
-"5.NBT.A.1",
-"4.NBT.A.2"
-]
-],
-[
-11,
-"Domain exam · Operations & Algebraic Thinking",
-[]
-],
-[
-12,
-"Equivalent fractions and simplifying",
-[
-"4.NF.A.1"
-]
-],
-[
-12,
-"Equivalent fractions on a number line",
-[
-"4.NF.A.1"
-]
-],
-[
-12,
-"Compare and order (denominator)",
-[
-"4.NF.A.2"
-]
-],
-[
-12,
-"Compare and order (numerator)",
-[
-"4.NF.A.2"
+"5.G.A.2"
 ]
 ],
 [
@@ -7067,28 +6798,6 @@
 ]
 ],
 [
-19,
-"Shapes - same area",
-[
-"3.MD.D.8"
-]
-],
-[
-20,
-"Area and perimeter",
-[
-"3.MD.D.8",
-"4.MD.A.3"
-]
-],
-[
-20,
-"Area of a triangle (counting squares)",
-[
-"3.MD.C.6"
-]
-],
-[
 20,
 "Calculate with metric measures",
 [
@@ -7104,7 +6813,7 @@
 ]
 ],
 [
-21,
+20,
 "Cubic centimeters",
 [
 "5.MD.C.3",
@@ -7142,13 +6851,6 @@
 ],
 [
 23,
-"Dual bar charts",
-[
-"3.MD.B.3"
-]
-],
-[
-23,
 "The mean",
 [
 "5.MD.B.2"
@@ -7162,40 +6864,10 @@
 ]
 ],
 [
-23,
-"Measure and classify angles",
-[
-"4.MD.C.5",
-"4.MD.C.6"
-]
-],
-[
-24,
-"Calculate angles",
-[
-"4.MD.C.7"
-]
-],
-[
 24,
 "Convert customary units of weight and capacity",
 [
 "5.MD.A.1"
-]
-],
-[
-24,
-"Shapes - same area",
-[
-"3.MD.D.8"
-]
-],
-[
-24,
-"Area and perimeter",
-[
-"3.MD.D.8",
-"4.MD.A.3"
 ]
 ],
 [
@@ -7226,17 +6898,9 @@
 ],
 [
 26,
-"Draw shapes accurately",
+"Draw line graphs",
 [
-"4.G.A.1",
-"4.MD.C.6"
-]
-],
-[
-26,
-"Dual bar charts",
-[
-"3.MD.B.3"
+"5.G.A.2"
 ]
 ],
 [
@@ -7245,14 +6909,6 @@
 [
 "5.G.B.3",
 "5.G.B.4"
-]
-],
-[
-27,
-"Draw shapes accurately",
-[
-"4.G.A.1",
-"4.MD.C.6"
 ]
 ],
 [
@@ -7273,22 +6929,8 @@
 ],
 [
 28,
-"Primes to 100",
-[
-"4.OA.B.4"
-]
-],
-[
-28,
 "Domain exam · Geometry",
 []
-],
-[
-28,
-"Solve multi-step problems",
-[
-"4.OA.A.3"
-]
 ],
 [
 28,
@@ -7327,7 +6969,7 @@
 ]
 ],
 [
-30,
+29,
 "2-step function machines",
 [
 "5.OA.A.2"
@@ -7349,35 +6991,19 @@
 ],
 [
 30,
-"MAP Growth window (spring)",
+"Domain exam · Operations & Algebraic Thinking",
 []
 ],
 [
-31,
-"Compare and order (denominator)",
-[
-"4.NF.A.2"
-]
+30,
+"MAP Growth window (spring)",
+[]
 ],
 [
 31,
 "Powers of 10",
 [
 "5.NBT.A.2"
-]
-],
-[
-31,
-"Rules of divisibility",
-[
-"4.OA.B.4"
-]
-],
-[
-31,
-"Compare and order (numerator)",
-[
-"4.NF.A.2"
 ]
 ],
 [
@@ -7393,27 +7019,6 @@
 "Order of operations",
 [
 "5.OA.A.1"
-]
-],
-[
-32,
-"Equivalent fractions and simplifying",
-[
-"4.NF.A.1"
-]
-],
-[
-32,
-"Add and subtract integers",
-[
-"4.NBT.B.4"
-]
-],
-[
-32,
-"Solve multi-step problems",
-[
-"4.OA.A.3"
 ]
 ],
 [
