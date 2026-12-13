@@ -43,6 +43,7 @@
     'file-plus': '<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M9 15h6"/><path d="M12 18v-6"/>',
     'layout-grid': '<rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/>',
     'list-ordered': '<path d="M10 12h11"/><path d="M10 18h11"/><path d="M10 6h11"/><path d="M4 10h2"/><path d="M4 6h1v4"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/>',
+    'play': '<polygon points="6 3 20 12 6 21 6 3" fill="currentColor"/>',
     'eye': '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
     'plus': '<path d="M5 12h14"/><path d="M12 5v14"/>',
     'message-square': '<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/>'
@@ -51,8 +52,8 @@
     return `<svg class="lu" data-lu="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`; };
   const ORDER = ['steps', 'answer', 'easier', 'same', 'harder', 'practice', 'feedback'];
   const BTN = {
-    menu: { ic: 'plus', word: 'More', tip: 'More for this problem: Steps, new problems like it' },
-    steps: { ic: 'list-ordered', word: 'Steps', tip: 'Steps: show how to solve this problem, one step at a time' },
+    menu: { ic: 'plus', word: 'More', tip: 'More for this problem: Show me, new problems like it' },
+    steps: { ic: 'play', word: 'Show me', tip: 'Show me: how to solve this problem, one step at a time' },
     answer: { ic: 'eye', word: 'Answer', tip: 'Show the answer to this problem' },
     easier: { ic: 'chevrons-down', word: 'Easier', tip: 'Easier: a new problem like this one, a step easier' },
     same: { ic: 'refresh-cw', word: 'Same', tip: 'Same: a new version of this problem (new numbers, same kind)' },

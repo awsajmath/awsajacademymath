@@ -4465,7 +4465,7 @@
       const el = PM.sheet(e.q); if (PM.has(el, 'steps')) return;
       const it = sheetItem(e.q); if (!it) return;
       const lb = String((GP[e.q] || {}).label || '').replace(/\s*★+$/, '');
-      PM.add(el, 'steps', () => open(e.q, { btn: PM.corner(el) }), { cls: 'ps-btn ps-sbtn', data: { q: e.q }, tip: lb ? `Steps: show how to solve ${lb}, one step at a time` : '' });
+      PM.add(el, 'steps', () => open(e.q, { btn: PM.corner(el) }), { cls: 'ps-btn ps-sbtn', data: { q: e.q }, tip: lb ? `Show me: how to solve ${lb}, one step at a time` : '' });
     });
   }
 
