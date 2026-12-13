@@ -175,8 +175,8 @@
       return circ(x + cs / 2, y + cs / 2, rad, { f: v >= 25 ? '#e9e3d0' : '#f0c98a', sw: 0.7 }) + circ(x + cs / 2, y + cs / 2, rad - 1.6, { sw: 0.3 }) +
         tx(x + cs / 2, y + cs / 2 + 0.6, v, 6.4, { b: 1 }) + tx(x + cs / 2, y + cs / 2 + 5.4, 'dirham' + (v > 1 ? 's' : ''), 2.6); }) +
       tx(105, 272, '100 dirhams = 1 riyal (QR 1)', 5, { b: 1 }), { title: 'Qatar coins (dirhams)', how: CUT });
-    const notes = [1, 5, 10, 50, 100, 1], nw = 90, nh = 42, nx = (210 - 2 * nw) / 2;
-    const np = page(cells(nx, 22, 2, 6, nw, nh, (x, y, i, c, r) => noteCard(x + 3, y + 1, notes[r], nw - 6, nh - 2)),
+    const notes = [1, 5, 10, 50, 100], nw = 90, nh = 42, nx = (210 - 2 * nw) / 2;
+    const np = page(cells(nx, 22, 2, 6, nw, nh, (x, y, i, c, r) => noteCard(x + 3, y + 1, r < 5 ? notes[r] : (c ? 500 : 200), nw - 6, nh - 2)),
       { title: 'Qatar notes (riyals)', how: CUT });
     return [cp, np];
   }

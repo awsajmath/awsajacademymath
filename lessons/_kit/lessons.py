@@ -98,10 +98,22 @@ def coins_svg(groups, gap=14, sep=34, grade=None):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:14mm">{"".join(parts)}</svg>'
 
 
+# riyal notes (Ana 13 Dec, "improved riyal notes", same as the printables library): a color for each value (never blue,
+# blue is for answers), a light inner frame, a big "QR 5", the word "5 riyals" and corner numbers. Plain value cards.
+NOTE_C = {1: '#e3d3b0', 5: '#f3bf98', 10: '#b5dcaa', 50: '#f4b3ac', 100: '#cfbfea', 200: '#acdcd5', 500: '#f2da82'}
+
+
 def _note(x, y, riyals, w=110, h=58):
-    fs = h * 0.42
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{NOTE_FILL}" stroke="#333" stroke-width="2"/>'
-            f'<text x="{x + w / 2}" y="{y + h / 2 + fs * .36}" font-size="{fs:.0f}" font-family="Andika" font-weight="700" text-anchor="middle">QR {riyals}</text>')
+    k, v = h / 40, riyals
+    try: n = int(str(v).replace(',', ''))
+    except ValueError: n = None
+    big = h * (0.36 if len(str(v)) > 2 else 0.42)          # as big as the old plain note
+    t = lambda xx, yy, s, sz, b=True: (f'<text x="{xx:.1f}" y="{yy:.1f}" font-size="{sz:.1f}" font-family="Andika" font-weight="{700 if b else 400}" '
+                                         f'text-anchor="middle" fill="#1b1b1b">{s}</text>')
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{2.5 * k:.1f}" fill="{NOTE_C.get(n, "#e6e6e6")}" stroke="#1b1b1b" stroke-width="{0.7 * k:.2f}"/>'
+            f'<rect x="{x + 3 * k:.1f}" y="{y + 3 * k:.1f}" width="{w - 6 * k:.1f}" height="{h - 6 * k:.1f}" rx="{1.6 * k:.1f}" fill="#ffffff" fill-opacity=".55" stroke="#1b1b1b" stroke-width="{0.3 * k:.2f}"/>'
+            + t(x + w / 2, y + h * 0.58, f'QR {v}', big) + t(x + w / 2, y + h * 0.86, '1 riyal' if n == 1 else f'{v} riyals', 5.6 * k, False)
+            + (t(x + 9 * k, y + 10.5 * k, v, 5.6 * k) + t(x + w - 9 * k, y + h - 5.5 * k, v, 5.6 * k) if 0.6 * big * len(f'QR {v}') <= w - 2 * (9 * k + 2.4 * k * len(str(v))) else ''))   # corner numbers only where the value leaves room
 
 
 def notes_svg(groups, gap=14, sep=34, w=110, h=58):
