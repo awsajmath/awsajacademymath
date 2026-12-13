@@ -168,7 +168,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/standard-pre.pdf",
      "key": "g4-operations-and-algebra/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 9,
      "items": [
       {
@@ -197,7 +197,7 @@
        "answer_line": "Step 4 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-1.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -235,7 +235,7 @@
        "answer_line": "Step 5 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-2.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -275,7 +275,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-3.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -317,7 +317,7 @@
        "answer_line": "A Alternate B All odd C All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-4.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -359,7 +359,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-5.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -397,7 +397,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-6.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -441,7 +441,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-7.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -479,7 +479,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-8.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -517,7 +517,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-pre-9.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-pre-9.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -529,7 +529,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -564,7 +566,7 @@
        "answer_line": "Step 4 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-1.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -602,7 +604,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-2.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -644,7 +646,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-3.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -686,7 +688,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-4.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -724,7 +726,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-5.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -768,7 +770,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-6.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -806,7 +808,7 @@
        "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-7.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -844,7 +846,7 @@
        "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-standard-post-8.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1004,7 +1006,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/priority-pre.pdf",
      "key": "g4-operations-and-algebra/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 9,
      "items": [
       {
@@ -1033,7 +1035,7 @@
        "answer_line": "Step 4 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-1.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -1071,7 +1073,7 @@
        "answer_line": "Step 5 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-2.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -1111,7 +1113,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-3.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1153,7 +1155,7 @@
        "answer_line": "A Alternate B All odd C All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-4.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1195,7 +1197,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-5.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1233,7 +1235,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-6.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1277,7 +1279,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-7.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1315,7 +1317,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-8.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1353,7 +1355,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-pre-9.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-pre-9.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1365,7 +1367,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -1400,7 +1404,7 @@
        "answer_line": "Step 4 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-1.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -1438,7 +1442,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-2.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -1480,7 +1484,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-3.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1522,7 +1526,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-4.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1560,7 +1564,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-5.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1604,7 +1608,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-6.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -1642,7 +1646,7 @@
        "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-7.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1680,7 +1684,7 @@
        "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-priority-post-8.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1840,7 +1844,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/essential-pre.pdf",
      "key": "g4-operations-and-algebra/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 9,
      "items": [
       {
@@ -1869,7 +1873,7 @@
        "answer_line": "Step 4 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-1.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -1907,7 +1911,7 @@
        "answer_line": "Step 5 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-2.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -1947,7 +1951,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-3.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -1989,7 +1993,7 @@
        "answer_line": "A Alternate B All odd C All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-4.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -2031,7 +2035,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-5.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -2069,7 +2073,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-6.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -2113,7 +2117,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-7.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -2151,7 +2155,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-8.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -2189,7 +2193,7 @@
        "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-pre-9.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-pre-9.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -2201,7 +2205,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -2236,7 +2242,7 @@
        "answer_line": "Step 4 has ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-1.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -2274,7 +2280,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-2.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Extend_growing_shape_patterns",
         "title": "Extend growing shape patterns",
@@ -2316,7 +2322,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-3.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -2358,7 +2364,7 @@
        "answer_line": "Alternate All odd All even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-4.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
@@ -2396,7 +2402,7 @@
        "answer_line": "The rule is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-5.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -2440,7 +2446,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-6.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
@@ -2478,7 +2484,7 @@
        "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-7.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -2516,7 +2522,7 @@
        "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-operations-and-algebra/paper/G4_OA_3-essential-post-8.png",
+       "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -2532,5 +2538,357 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "thin": false,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+    "key_title": "Follow a given rule to extend a number pattern",
+    "key_slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+    "ccss": [
+     "4.OA.C.5"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-10-more-10-less",
+      "lesson": "G1_10_more_10_less",
+      "title": "10 more, 10 less"
+     },
+     "G2": {
+      "slug": "g2-find-1-10-or-100-more-or-less",
+      "lesson": "G2_Find_1_10_or_100_more_or_less",
+      "title": "Find 1, 10 or 100 more or less"
+     },
+     "G3": {
+      "slug": "g3-find-the-rule-in-an-input-output-table",
+      "lesson": "G3_Find_the_rule_in_an_input_output_table",
+      "title": "Find the rule in an input-output table"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G4_Divide_and_interpret_the_remainder",
+    "key_title": "Multi-step word problems: divide and interpret the remainder",
+    "key_slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+    "ccss": [
+     "4.OA.A.3"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+      "lesson": "G1_Word_problems_within_20_bar_models",
+      "title": "Solve one-step word problems within 20 using bar models"
+     },
+     "G2": {
+      "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+      "lesson": "G2_Two_step_word_problems",
+      "title": "Solve two-step word problems identifying both operations"
+     },
+     "G3": {
+      "slug": "g3-two-step-word-problems-with-the-four-operations",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "title": "Two-step word problems with the four operations"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G4.OA.3 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G1_10_more_10_less as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.OA.3 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.OA.3 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Find_the_rule_in_an_input_output_table as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.OA.3 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G4_OA_3-part1-G1-1",
+    "n": 1,
+    "ccss": [
+     "1.NBT.C.5"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.C.5",
+    "prompt": "Complete the table.",
+    "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "14, 34",
+    "answer_full": "14, 34 · 51, 71",
+    "points": 1,
+    "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_10_more_10_less",
+     "title": "10 more, 10 less",
+     "url": "/lessons/g1-10-more-10-less/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "ml_table"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-10-more-10-less"
+   },
+   {
+    "id": "G4_OA_3-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.A.1",
+    "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+    "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "12",
+    "accept": [
+     "12"
+    ],
+    "paper_answer": "8 + 4 = 12 apples",
+    "answer_full": "8 + 4 = 12 apples",
+    "points": 1,
+    "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "4",
+     "7": "8",
+     "13": "12"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   },
+   {
+    "id": "G4_OA_3-part1-G2-1",
+    "n": 3,
+    "ccss": [
+     "2.NBT.B.8"
+    ],
+    "review": false,
+    "ccss_label": "2.NBT.B.8",
+    "prompt": "Find 1 more than 499.",
+    "form_prompt": "Find 1 more than 499. 1 more than 499 is ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "500",
+    "accept": [
+     "500"
+    ],
+    "paper_answer": "500",
+    "answer_full": "500",
+    "points": 1,
+    "help": "Say: \"Find 1 more than 499.\" Read the answer line: \"1 more than 499 is blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 1 more than 499.\" Read the answer line: \"1 more than 499 is blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "1 more than 499 is ___",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Find_1_10_or_100_more_or_less",
+     "title": "Find 1, 10 or 100 more or less",
+     "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+     "week": "W00",
+     "problem": "You Do 4",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "299": "499",
+     "300": "500"
+    },
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-find-1-10-or-100-more-or-less"
+   },
+   {
+    "id": "G4_OA_3-part1-G2-2",
+    "n": 4,
+    "ccss": [
+     "2.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.A.1",
+    "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+    "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "25",
+    "accept": [
+     "25"
+    ],
+    "paper_answer": "25",
+    "answer_full": "35 · 25",
+    "points": 1,
+    "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Two_step_word_problems",
+     "title": "Solve two-step word problems identifying both operations",
+     "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "steps2"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-solve-two-step-word-problems-identifying-both-operations"
+   },
+   {
+    "id": "G4_OA_3-part1-G3-1",
+    "n": 5,
+    "ccss": [
+     "3.OA.D.9"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.D.9",
+    "prompt": "Find the rule. Write the missing output.",
+    "form_prompt": "Find the rule. Write the missing output.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "add 7",
+    "accept": [
+     "add 7"
+    ],
+    "paper_answer": "add 7",
+    "answer_full": "add 7. 14",
+    "points": 1,
+    "help": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the rule. Write the missing output.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Find_the_rule_in_an_input_output_table",
+     "title": "Find the rule in an input-output table",
+     "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "IO"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-find-the-rule-in-an-input-output-table"
+   },
+   {
+    "id": "G4_OA_3-part1-G3-2",
+    "n": 6,
+    "ccss": [
+     "3.OA.D.8"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.D.8",
+    "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+    "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 0. 20; 14",
+    "accept": [
+     "2; 0. 20; 14",
+     "2, 0. 20, 14"
+    ],
+    "paper_answer": "14 oranges",
+    "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+    "points": 1,
+    "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "5 × 4 = ___ ___ − 6 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-operations-and-algebra/img/G4_OA_3-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Two_step_word_problems_with_the_four_operations",
+     "title": "Two-step word problems with the four operations",
+     "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bar"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-two-step-word-problems-with-the-four-operations"
+   }
+  ]
  }
 }

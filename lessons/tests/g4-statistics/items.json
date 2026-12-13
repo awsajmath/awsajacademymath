@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G4_Read_and_interpret_tables",
      "title": "Read and interpret tables",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "4.OA.A.3"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W28",
+     "week": "W26",
      "codes": [
       "4.MD.A.2"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W28",
+     "week": "W26",
      "codes": [
       "4.OA.A.3"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "4.MD.C.7"
      ],
@@ -149,7 +149,7 @@
      "name": "Pre-assessment",
      "paper": "g4-statistics/standard-pre.pdf",
      "key": "g4-statistics/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -178,12 +178,12 @@
        "answer_line": "___ more children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "colors"
        },
@@ -222,12 +222,12 @@
        "answer_line": "Amir Dana Rami Omar",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "run_table"
        },
@@ -261,12 +261,12 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -299,12 +299,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -337,12 +337,12 @@
        "answer_line": "___ boys",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -376,12 +376,12 @@
        "answer_line": "a = ___ b = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -414,12 +414,12 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -455,12 +455,12 @@
        "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-pre-8.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 4",
         "helper": "A"
        },
@@ -470,7 +470,9 @@
         "150": "170"
        }
       }
-     ]
+     ],
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -505,12 +507,12 @@
        "answer_line": "___ books",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "books"
        },
@@ -551,12 +553,12 @@
        "answer_line": "a) Sunday b) Monday c) Wednesday d) Thursday",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_tables",
         "title": "Read and interpret tables",
         "url": "/lessons/g4-read-and-interpret-tables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "books"
        },
@@ -596,12 +598,12 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -634,12 +636,12 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -672,12 +674,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "Name"
        },
@@ -710,12 +712,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Two_way_tables",
         "title": "Two-way tables",
         "url": "/lessons/g4-two-way-tables/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -748,12 +750,12 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -789,12 +791,12 @@
        "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-standard-post-8.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 4",
         "helper": "A"
        },
@@ -811,12 +813,21 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W27",
    "lessons": [
+    {
+     "id": "G4_Read_and_interpret_tables",
+     "title": "Read and interpret tables",
+     "week": "W25",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true
+    },
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "4.MD.A.2"
      ],
@@ -825,7 +836,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W28",
+     "week": "W26",
      "codes": [
       "4.MD.C.7"
      ],
@@ -834,17 +845,29 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G4.MD.2 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Read_and_interpret_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Priority pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
      },
@@ -852,11 +875,23 @@
       "level": "WARN",
       "where": "G4.MD.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
      }
@@ -867,12 +902,94 @@
      "name": "Pre-assessment",
      "paper": "g4-statistics/priority-pre.pdf",
      "key": "g4-statistics/priority-pre-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 6,
+     "minutes": 6,
      "items": [
       {
        "id": "G4_MD_2-priority-pre-1",
        "n": 1,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find how many more children chose blue than red.",
+       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14 (17 − 3)",
+       "points": 1,
+       "help": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "colors"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Circle the winner of the 50 m run.",
+       "form_prompt": "Circle the winner of the 50 m run.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Amir",
+        "Dana",
+        "Rami",
+        "Omar"
+       ],
+       "answer": "Rami",
+       "accept": [
+        "Rami",
+        "rami"
+       ],
+       "paper_answer": "Rami",
+       "answer_full": "Rami (8 seconds: the smallest time)",
+       "points": 1,
+       "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Amir Dana Rami Omar",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "run_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-priority-pre-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -897,12 +1014,12 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -910,8 +1027,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-priority-pre-2",
-       "n": 2,
+       "id": "G4_MD_2-priority-pre-4",
+       "n": 4,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -935,12 +1052,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -948,8 +1065,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-priority-pre-3",
-       "n": 3,
+       "id": "G4_MD_2-priority-pre-5",
+       "n": 5,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -973,12 +1090,12 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -989,8 +1106,8 @@
        }
       },
       {
-       "id": "G4_MD_2-priority-pre-4",
-       "n": 4,
+       "id": "G4_MD_2-priority-pre-6",
+       "n": 6,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1014,12 +1131,12 @@
        "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "A"
        },
@@ -1029,18 +1146,104 @@
         "150": "170"
        }
       }
-     ]
+     ],
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 15"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g4-statistics/priority-post.pdf",
      "key": "g4-statistics/priority-post-key.pdf",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "G4_MD_2-priority-post-1",
        "n": 1,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find the books on Tuesday.",
+       "form_prompt": "Find the books on Tuesday. ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "books"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Circle the day with the most books.",
+       "form_prompt": "Circle the day with the most books.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Sunday",
+        "b) Monday",
+        "c) Wednesday",
+        "d) Thursday"
+       ],
+       "answer": "d) Thursday",
+       "accept": [
+        "d) Thursday",
+        "d",
+        "Thursday",
+        "d) thursday"
+       ],
+       "paper_answer": "d) Thursday",
+       "answer_full": "d) Thursday",
+       "points": 1,
+       "help": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) Sunday b) Monday c) Wednesday d) Thursday",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "books"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-priority-post-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1071,12 +1274,12 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -1084,8 +1287,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-priority-post-2",
-       "n": 2,
+       "id": "G4_MD_2-priority-post-4",
+       "n": 4,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1109,12 +1312,12 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -1122,8 +1325,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-priority-post-3",
-       "n": 3,
+       "id": "G4_MD_2-priority-post-5",
+       "n": 5,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1147,12 +1350,12 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -1163,8 +1366,8 @@
        }
       },
       {
-       "id": "G4_MD_2-priority-post-4",
-       "n": 4,
+       "id": "G4_MD_2-priority-post-6",
+       "n": 6,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1188,12 +1391,12 @@
        "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "A"
        },
@@ -1210,12 +1413,21 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W27",
    "lessons": [
+    {
+     "id": "G4_Read_and_interpret_tables",
+     "title": "Read and interpret tables",
+     "week": "W26",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true
+    },
     {
      "id": "G4_Read_and_interpret_timetables",
      "title": "Read and interpret timetables",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "4.MD.A.2"
      ],
@@ -1224,7 +1436,7 @@
     {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "4.MD.C.7"
      ],
@@ -1233,17 +1445,29 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G4.MD.2 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Read_and_interpret_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
      },
@@ -1251,11 +1475,23 @@
       "level": "WARN",
       "where": "G4.MD.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_tables as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.MD.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.2 Essential post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Read_and_interpret_timetables as the lesson has it"
      }
@@ -1266,12 +1502,94 @@
      "name": "Pre-assessment",
      "paper": "g4-statistics/essential-pre.pdf",
      "key": "g4-statistics/essential-pre-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 6,
+     "minutes": 6,
      "items": [
       {
        "id": "G4_MD_2-essential-pre-1",
        "n": 1,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find how many more children chose blue than red.",
+       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14 (17 − 3)",
+       "points": 1,
+       "help": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more children chose blue than red.\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "colors"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Circle the winner of the 50 m run.",
+       "form_prompt": "Circle the winner of the 50 m run.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Amir",
+        "Dana",
+        "Rami",
+        "Omar"
+       ],
+       "answer": "Rami",
+       "accept": [
+        "Rami",
+        "rami"
+       ],
+       "paper_answer": "Rami",
+       "answer_full": "Rami (8 seconds: the smallest time)",
+       "points": 1,
+       "help": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the winner of the 50 m run.\" Point to the picture. Read the choices: \"Amir\", \"Dana\", \"Rami\", \"Omar\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Amir Dana Rami Omar",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W26",
+        "problem": "Exit ticket 2",
+        "helper": "run_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-essential-pre-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1296,12 +1614,12 @@
        "answer_line": "___ hours ___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "tline"
        },
@@ -1309,8 +1627,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-essential-pre-2",
-       "n": 2,
+       "id": "G4_MD_2-essential-pre-4",
+       "n": 4,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1334,12 +1652,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "sbus"
        },
@@ -1347,8 +1665,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-essential-pre-3",
-       "n": 3,
+       "id": "G4_MD_2-essential-pre-5",
+       "n": 5,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1372,12 +1690,12 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -1388,8 +1706,8 @@
        }
       },
       {
-       "id": "G4_MD_2-essential-pre-4",
-       "n": 4,
+       "id": "G4_MD_2-essential-pre-6",
+       "n": 6,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1413,12 +1731,12 @@
        "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 4",
         "helper": "A"
        },
@@ -1428,18 +1746,104 @@
         "150": "170"
        }
       }
-     ]
+     ],
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 15"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g4-statistics/essential-post.pdf",
      "key": "g4-statistics/essential-post-key.pdf",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "G4_MD_2-essential-post-1",
        "n": 1,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find the books on Tuesday.",
+       "form_prompt": "Find the books on Tuesday. ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "answer_full": "17",
+       "points": 1,
+       "help": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the books on Tuesday.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W26",
+        "problem": "You Do 1",
+        "helper": "books"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Circle the day with the most books.",
+       "form_prompt": "Circle the day with the most books.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Sunday",
+        "b) Monday",
+        "c) Wednesday",
+        "d) Thursday"
+       ],
+       "answer": "d) Thursday",
+       "accept": [
+        "d) Thursday",
+        "d",
+        "Thursday",
+        "d) thursday"
+       ],
+       "paper_answer": "d) Thursday",
+       "answer_full": "d) Thursday",
+       "points": 1,
+       "help": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the day with the most books.\" Point to the picture. Read the choices: \"a) Sunday\", \"b) Monday\", \"c) Wednesday\", \"d) Thursday\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) Sunday b) Monday c) Wednesday d) Thursday",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "books"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_2-essential-post-3",
+       "n": 3,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1470,12 +1874,12 @@
        "answer_line": "a) 06:52 b) 07:05 c) 07:15 d) 07:25",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "sbus"
        },
@@ -1483,8 +1887,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-essential-post-2",
-       "n": 2,
+       "id": "G4_MD_2-essential-post-4",
+       "n": 4,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1508,12 +1912,12 @@
        "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Read_and_interpret_timetables",
         "title": "Read and interpret timetables",
         "url": "/lessons/g4-read-and-interpret-timetables/",
-        "week": "W27",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "sbus"
        },
@@ -1521,8 +1925,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_MD_2-essential-post-3",
-       "n": 3,
+       "id": "G4_MD_2-essential-post-5",
+       "n": 5,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1546,12 +1950,12 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 2",
         "helper": "A"
        },
@@ -1562,8 +1966,8 @@
        }
       },
       {
-       "id": "G4_MD_2-essential-post-4",
-       "n": 4,
+       "id": "G4_MD_2-essential-post-6",
+       "n": 6,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1587,12 +1991,12 @@
        "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-statistics/paper/G4_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/g4-statistics/img/G4_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 4",
         "helper": "A"
        },
@@ -1606,5 +2010,531 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "thin": false,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G4_Read_and_interpret_tables",
+    "key_title": "Read and interpret tables",
+    "key_slug": "g4-read-and-interpret-tables",
+    "ccss": [
+     "4.OA.A.3"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-tables",
+      "lesson": "G1_Tables",
+      "title": "Tables"
+     },
+     "G2": {
+      "slug": "g2-two-way-tables",
+      "lesson": "G2_Two_way_tables",
+      "title": "Two-way tables"
+     },
+     "G3": {
+      "slug": "g3-comparison-sum-and-difference",
+      "lesson": "G3_Comparison_sum_and_difference",
+      "title": "Comparison, sum and difference"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G4_Read_and_interpret_timetables",
+    "key_title": "Read and interpret timetables",
+    "key_slug": "g4-read-and-interpret-timetables",
+    "ccss": [
+     "4.MD.A.2"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-minutes-in-an-hour",
+      "lesson": "G1_Minutes_in_an_hour",
+      "title": "Minutes in an hour"
+     },
+     "G2": {
+      "slug": "g2-hours-and-minutes-use-start-and-end-times",
+      "lesson": "G2_Hours_and_minutes_use_start_and_end_times",
+      "title": "Hours and minutes - use start and end times"
+     },
+     "G3": {
+      "slug": "g3-convert-from-the-24-hour-clock",
+      "lesson": "G3_Convert_from_the_24_hour_clock",
+      "title": "Convert from the 24 hour clock"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G4_Angles_are_additive",
+    "key_title": "Angles are additive: find an unknown angle in a decomposed angle",
+    "key_slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "ccss": [
+     "4.MD.C.7"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-describe-turns",
+      "lesson": "G1_Describe_turns",
+      "title": "Describe turns"
+     },
+     "G2": {
+      "slug": "g2-right-angles",
+      "lesson": "G2_Right_angles",
+      "title": "Right angles"
+     },
+     "G3": {
+      "slug": "g3-identify-angles",
+      "lesson": "G3_Identify_angles",
+      "title": "Identify angles"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 8,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Minutes_in_an_hour as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Describe_turns as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Two_way_tables as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Hours_and_minutes_use_start_and_end_times as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.MD.2 Part 1 8",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G3_Convert_from_the_24_hour_clock as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G4_MD_2-part1-G1-1",
+    "n": 1,
+    "ccss": [
+     "1.MD.C.4"
+    ],
+    "review": false,
+    "ccss_label": "1.MD.C.4",
+    "prompt": "Find how many more chose chocolate than vanilla.",
+    "form_prompt": "Find how many more chose chocolate than vanilla. ___ more",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "13 − 7 = 6",
+    "accept": [
+     "13 − 7 = 6"
+    ],
+    "paper_answer": "13 − 7 = 6 more",
+    "answer_full": "13 − 7 = 6 more",
+    "points": 1,
+    "help": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ more",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Tables",
+     "title": "Tables",
+     "url": "/lessons/g1-tables/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "dtable"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-tables"
+   },
+   {
+    "id": "G4_MD_2-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.MD.B.3"
+    ],
+    "review": false,
+    "ccss_label": "1.MD.B.3",
+    "prompt": "1 hour and 15 minutes. How many minutes?",
+    "form_prompt": "1 hour and 15 minutes. How many minutes? ___ minutes",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "75",
+    "accept": [
+     "75"
+    ],
+    "paper_answer": "75",
+    "answer_full": "75",
+    "points": 1,
+    "help": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"1 hour and 15 minutes. How many minutes?\" Point to the picture. Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ minutes",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Minutes_in_an_hour",
+     "title": "Minutes in an hour",
+     "url": "/lessons/g1-minutes-in-an-hour/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "min_bar"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-minutes-in-an-hour"
+   },
+   {
+    "id": "G4_MD_2-part1-G1-3",
+    "n": 3,
+    "ccss": [
+     "K.G.A.1"
+    ],
+    "review": true,
+    "ccss_label": "Review · K.G.A.1",
+    "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+    "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "answer": "C",
+    "accept": [
+     "C",
+     "c"
+    ],
+    "paper_answer": "C",
+    "answer_full": "C (down)",
+    "points": 1,
+    "help": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"The arrow points up. It does a half turn. Circle the arrow after.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "A B C D",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G1-3.png",
+    "source_lesson": {
+     "id": "G1_Describe_turns",
+     "title": "Describe turns",
+     "url": "/lessons/g1-describe-turns/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "facing_row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 3,
+    "rung": "g1-describe-turns"
+   },
+   {
+    "id": "G4_MD_2-part1-G2-1",
+    "n": 4,
+    "ccss": [
+     "2.MD.D.10"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.D.10",
+    "prompt": "How many more children chose Football than Rugby?",
+    "form_prompt": "How many more children chose Football than Rugby? ___ more",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "20",
+    "accept": [
+     "20"
+    ],
+    "paper_answer": "20",
+    "answer_full": "20",
+    "points": 1,
+    "help": "Say: \"How many more children chose Football than Rugby?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many more children chose Football than Rugby?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ more",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Two_way_tables",
+     "title": "Two-way tables",
+     "url": "/lessons/g2-two-way-tables/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "ttable"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-two-way-tables"
+   },
+   {
+    "id": "G4_MD_2-part1-G2-2",
+    "n": 5,
+    "ccss": [
+     "2.MD.C.7"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.C.7",
+    "prompt": "Find the duration.",
+    "form_prompt": "Find the duration. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "30",
+    "answer_full": "30",
+    "points": 1,
+    "help": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the duration.\" Point to the picture. Read the answer line: \"From 6:00 to 6:30 is blank minutes.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "From 6:00 to 6:30 is ___ minutes.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Hours_and_minutes_use_start_and_end_times",
+     "title": "Hours and minutes - use start and end times",
+     "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "se_clocks"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-hours-and-minutes-use-start-and-end-times"
+   },
+   {
+    "id": "G4_MD_2-part1-G2-3",
+    "n": 6,
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.1",
+    "prompt": "Is this a right angle? How do you know?",
+    "form_prompt": "Is this a right angle? How do you know?",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "Yes",
+    "accept": [
+     "Yes",
+     "yes"
+    ],
+    "paper_answer": "Yes",
+    "answer_full": "Yes. The checker fits. It is a quarter turn.",
+    "points": 1,
+    "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G2-3.png",
+    "source_lesson": {
+     "id": "G2_Right_angles",
+     "title": "Right angles",
+     "url": "/lessons/g2-right-angles/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "BIG"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 3,
+    "rung": "g2-right-angles"
+   },
+   {
+    "id": "G4_MD_2-part1-G3-1",
+    "n": 7,
+    "ccss": [
+     "3.MD.B.3"
+    ],
+    "review": false,
+    "ccss_label": "3.MD.B.3",
+    "prompt": "How many more hours of sun on Wednesday than on Friday?",
+    "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "2",
+    "accept": [
+     "2"
+    ],
+    "paper_answer": "2",
+    "answer_full": "2",
+    "points": 1,
+    "help": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ more hours",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Comparison_sum_and_difference",
+     "title": "Comparison, sum and difference",
+     "url": "/lessons/g3-comparison-sum-and-difference/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "SUN"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-comparison-sum-and-difference"
+   },
+   {
+    "id": "G4_MD_2-part1-G3-2",
+    "n": 8,
+    "ccss": [
+     "3.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.MD.A.1",
+    "prompt": "Write 15:00 as a 12-hour time.",
+    "form_prompt": "Write 15:00 as a 12-hour time. ___ p.m.",
+    "form": "as on paper",
+    "kind": "time",
+    "choices": [],
+    "answer": "3:00",
+    "accept": [
+     "3:00"
+    ],
+    "paper_answer": "3:00 p.m",
+    "answer_full": "3:00 p.m.",
+    "points": 1,
+    "help": "Say: \"Write 15:00 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank p.m.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write 15:00 as a 12-hour time.\" Point to the picture. Read the answer line: \"blank p.m.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ p.m.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Convert_from_the_24_hour_clock",
+     "title": "Convert from the 24 hour clock",
+     "url": "/lessons/g3-convert-from-the-24-hour-clock/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "dclock"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-convert-from-the-24-hour-clock"
+   },
+   {
+    "id": "G4_MD_2-part1-G3-3",
+    "n": 9,
+    "ccss": [
+     "3.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.G.A.1",
+    "prompt": "Draw 4 acute angles.",
+    "form_prompt": "Draw 4 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "4 angles less than a right angle",
+    "answer_full": "4 angles less than a right angle",
+    "points": 1,
+    "help": "Say: \"Draw 4 acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw 4 acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-statistics/img/G4_MD_2-part1-G3-3.png",
+    "source_lesson": {
+     "id": "G3_Identify_angles",
+     "title": "Identify angles",
+     "url": "/lessons/g3-identify-angles/",
+     "week": "W00",
+     "problem": "You Do 4",
+     "helper": "draw_space"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "2": "4"
+    },
+    "grade": "G3",
+    "skill": 3,
+    "rung": "g3-identify-angles"
+   }
+  ]
  }
 }

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W20",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G4_Decimals_up_to_2_decimal_places",
      "title": "Decimals up to 2 decimal places",
-     "week": "W19",
+     "week": "W18",
      "codes": [
       "4.NF.C.6"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_tenths",
      "title": "Equivalent fractions and decimals (tenths)",
-     "week": "W19",
+     "week": "W18",
      "codes": [
       "4.NF.C.6"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_hundredths",
      "title": "Equivalent fractions and decimals (hundredths)",
-     "week": "W19",
+     "week": "W18",
      "codes": [
       "4.NF.C.6"
      ],
@@ -125,7 +125,7 @@
      "name": "Pre-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/standard-pre.pdf",
      "key": "g4-decimals-tenths-and-hundredths/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -154,12 +154,12 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-1.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "pvd"
        },
@@ -193,12 +193,12 @@
        "answer_line": "___ hundredths The decimal is ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-2.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "hsq"
        },
@@ -231,12 +231,12 @@
        "answer_line": "5/10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-3.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -278,12 +278,12 @@
        "answer_line": "A 6/10 B 6 tenths C 0.06 D 6/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-4.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -312,10 +312,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.04; 8/100",
+       "answer": "0.04 and 8/100",
        "accept": [
-        "0.04; 8/100",
-        "0.04, 8/100"
+        "0.04 and 8/100"
        ],
        "paper_answer": "0.04 and 8/100",
        "answer_full": "0.04 and 8/100",
@@ -326,12 +325,12 @@
        "answer_line": "4/100 = ___ 0.08 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-5.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -376,12 +375,12 @@
        "answer_line": "a) 0.9 b) 0.09 c) 9.0 d) 0.17",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-6.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -418,7 +417,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-7.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -457,7 +456,7 @@
        "answer_line": "1/4 = ___ 3/5 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-8.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -469,7 +468,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
      "name": "Post-assessment",
@@ -504,12 +505,12 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-1.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -542,12 +543,12 @@
        "answer_line": "The value is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-2.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -580,12 +581,12 @@
        "answer_line": "2/10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-3.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -627,12 +628,12 @@
        "answer_line": "A 9/10 B 9 tenths C 0.09 D 9/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-4.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -661,10 +662,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.02; 4/100",
+       "answer": "0.02 and 4/100",
        "accept": [
-        "0.02; 4/100",
-        "0.02, 4/100"
+        "0.02 and 4/100"
        ],
        "paper_answer": "0.02 and 4/100",
        "answer_full": "0.02 and 4/100",
@@ -675,12 +675,12 @@
        "answer_line": "2/100 = ___ 0.04 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-5.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -725,12 +725,12 @@
        "answer_line": "a) 0.8 b) 0.08 c) 8.0 d) 0.17",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-6.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -754,10 +754,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 0.4",
+       "answer": "4/10 = 0.4",
        "accept": [
-        "4; 0.4",
-        "4, 0.4"
+        "4/10 = 0.4"
        ],
        "paper_answer": "4/10 = 0.4",
        "answer_full": "4/10 = 0.4",
@@ -768,7 +767,7 @@
        "answer_line": "2/5 = ___ /10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-7.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -793,10 +792,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80; 0.8",
+       "answer": "80/100 = 0.8",
        "accept": [
-        "80; 0.8",
-        "80, 0.8"
+        "80/100 = 0.8"
        ],
        "paper_answer": "80/100 = 0.8",
        "answer_full": "80/100 = 0.8",
@@ -807,7 +805,7 @@
        "answer_line": "4/5 = ___ /100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-8.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
@@ -826,7 +824,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W20",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G4_Decimals_up_to_2_decimal_places",
@@ -840,7 +838,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_tenths",
      "title": "Equivalent fractions and decimals (tenths)",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "4.NF.C.6"
      ],
@@ -849,7 +847,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_hundredths",
      "title": "Equivalent fractions and decimals (hundredths)",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "4.NF.C.6"
      ],
@@ -858,7 +856,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals",
      "title": "Equivalent fractions and decimals",
-     "week": "W19",
+     "week": "W18",
      "codes": [
       "4.NF.C.6"
      ],
@@ -924,7 +922,7 @@
      "name": "Pre-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/priority-pre.pdf",
      "key": "g4-decimals-tenths-and-hundredths/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -953,7 +951,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-1.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
@@ -992,7 +990,7 @@
        "answer_line": "___ hundredths The decimal is ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-2.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
@@ -1030,12 +1028,12 @@
        "answer_line": "5/10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-3.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1077,12 +1075,12 @@
        "answer_line": "A 6/10 B 6 tenths C 0.06 D 6/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-4.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1111,10 +1109,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.04; 8/100",
+       "answer": "0.04 and 8/100",
        "accept": [
-        "0.04; 8/100",
-        "0.04, 8/100"
+        "0.04 and 8/100"
        ],
        "paper_answer": "0.04 and 8/100",
        "answer_full": "0.04 and 8/100",
@@ -1125,12 +1122,12 @@
        "answer_line": "4/100 = ___ 0.08 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-5.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1175,12 +1172,12 @@
        "answer_line": "a) 0.9 b) 0.09 c) 9.0 d) 0.17",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-6.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1217,12 +1214,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-7.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "fline"
        },
@@ -1256,19 +1253,21 @@
        "answer_line": "1/4 = ___ 3/5 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-8.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
      "name": "Post-assessment",
@@ -1303,7 +1302,7 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-1.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
@@ -1341,7 +1340,7 @@
        "answer_line": "The value is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-2.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
@@ -1379,12 +1378,12 @@
        "answer_line": "2/10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-3.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1426,12 +1425,12 @@
        "answer_line": "A 9/10 B 9 tenths C 0.09 D 9/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-4.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1460,10 +1459,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.02; 4/100",
+       "answer": "0.02 and 4/100",
        "accept": [
-        "0.02; 4/100",
-        "0.02, 4/100"
+        "0.02 and 4/100"
        ],
        "paper_answer": "0.02 and 4/100",
        "answer_full": "0.02 and 4/100",
@@ -1474,12 +1472,12 @@
        "answer_line": "2/100 = ___ 0.04 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-5.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1524,12 +1522,12 @@
        "answer_line": "a) 0.8 b) 0.08 c) 8.0 d) 0.17",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-6.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1553,10 +1551,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 0.4",
+       "answer": "4/10 = 0.4",
        "accept": [
-        "4; 0.4",
-        "4, 0.4"
+        "4/10 = 0.4"
        ],
        "paper_answer": "4/10 = 0.4",
        "answer_full": "4/10 = 0.4",
@@ -1567,12 +1564,12 @@
        "answer_line": "2/5 = ___ /10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-7.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1592,10 +1589,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80; 0.8",
+       "answer": "80/100 = 0.8",
        "accept": [
-        "80; 0.8",
-        "80, 0.8"
+        "80/100 = 0.8"
        ],
        "paper_answer": "80/100 = 0.8",
        "answer_full": "80/100 = 0.8",
@@ -1606,12 +1602,12 @@
        "answer_line": "4/5 = ___ /100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-8.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1625,12 +1621,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W20",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G4_Decimals_up_to_2_decimal_places",
      "title": "Decimals up to 2 decimal places",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1639,7 +1635,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_tenths",
      "title": "Equivalent fractions and decimals (tenths)",
-     "week": "W18",
+     "week": "W17",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1648,7 +1644,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals_hundredths",
      "title": "Equivalent fractions and decimals (hundredths)",
-     "week": "W19",
+     "week": "W18",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1657,7 +1653,7 @@
     {
      "id": "G4_Equivalent_fractions_and_decimals",
      "title": "Equivalent fractions and decimals",
-     "week": "W19",
+     "week": "W18",
      "codes": [
       "4.NF.C.6"
      ],
@@ -1723,7 +1719,7 @@
      "name": "Pre-assessment",
      "paper": "g4-decimals-tenths-and-hundredths/essential-pre.pdf",
      "key": "g4-decimals-tenths-and-hundredths/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -1752,12 +1748,12 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-1.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "pvd"
        },
@@ -1791,12 +1787,12 @@
        "answer_line": "___ hundredths The decimal is ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-2.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "hsq"
        },
@@ -1829,12 +1825,12 @@
        "answer_line": "5/10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-3.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1876,12 +1872,12 @@
        "answer_line": "A 6/10 B 6 tenths C 0.06 D 6/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-4.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1910,10 +1906,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.04; 8/100",
+       "answer": "0.04 and 8/100",
        "accept": [
-        "0.04; 8/100",
-        "0.04, 8/100"
+        "0.04 and 8/100"
        ],
        "paper_answer": "0.04 and 8/100",
        "answer_full": "0.04 and 8/100",
@@ -1924,12 +1919,12 @@
        "answer_line": "4/100 = ___ 0.08 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-5.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1974,12 +1969,12 @@
        "answer_line": "a) 0.9 b) 0.09 c) 9.0 d) 0.17",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-6.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -2016,12 +2011,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-7.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "fline"
        },
@@ -2055,19 +2050,21 @@
        "answer_line": "1/4 = ___ 3/5 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-8.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
     },
     "post": {
      "name": "Post-assessment",
@@ -2102,12 +2099,12 @@
        "answer_line": "The number is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-1.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2140,12 +2137,12 @@
        "answer_line": "The value is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-2.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Decimals_up_to_2_decimal_places",
         "title": "Decimals up to 2 decimal places",
         "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-        "week": "W17",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2178,12 +2175,12 @@
        "answer_line": "2/10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-3.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2225,12 +2222,12 @@
        "answer_line": "A 9/10 B 9 tenths C 0.09 D 9/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-4.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_tenths",
         "title": "Equivalent fractions and decimals (tenths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
-        "week": "W18",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2259,10 +2256,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.02; 4/100",
+       "answer": "0.02 and 4/100",
        "accept": [
-        "0.02; 4/100",
-        "0.02, 4/100"
+        "0.02 and 4/100"
        ],
        "paper_answer": "0.02 and 4/100",
        "answer_full": "0.02 and 4/100",
@@ -2273,12 +2269,12 @@
        "answer_line": "2/100 = ___ 0.04 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-5.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2323,12 +2319,12 @@
        "answer_line": "a) 0.8 b) 0.08 c) 8.0 d) 0.17",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-6.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals_hundredths",
         "title": "Equivalent fractions and decimals (hundredths)",
         "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -2352,10 +2348,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 0.4",
+       "answer": "4/10 = 0.4",
        "accept": [
-        "4; 0.4",
-        "4, 0.4"
+        "4/10 = 0.4"
        ],
        "paper_answer": "4/10 = 0.4",
        "answer_full": "4/10 = 0.4",
@@ -2366,12 +2361,12 @@
        "answer_line": "2/5 = ___ /10 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-7.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -2391,10 +2386,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80; 0.8",
+       "answer": "80/100 = 0.8",
        "accept": [
-        "80; 0.8",
-        "80, 0.8"
+        "80/100 = 0.8"
        ],
        "paper_answer": "80/100 = 0.8",
        "answer_full": "80/100 = 0.8",
@@ -2405,12 +2399,12 @@
        "answer_line": "4/5 = ___ /100 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-8.png",
+       "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-essential-post-8.png",
        "source_lesson": {
         "id": "G4_Equivalent_fractions_and_decimals",
         "title": "Equivalent fractions and decimals",
         "url": "/lessons/g4-equivalent-fractions-and-decimals/",
-        "week": "W19",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -2421,5 +2415,358 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "thin": false,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G4_Decimals_up_to_2_decimal_places",
+    "key_title": "Decimals up to 2 decimal places",
+    "key_slug": "g4-decimals-up-to-2-decimal-places",
+    "ccss": [
+     "4.NF.C.6"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-partition-numbers-to-100",
+      "lesson": "G1_Partition_numbers_to_100",
+      "title": "Partition numbers to 100"
+     },
+     "G2": {
+      "slug": "g2-partition-numbers-to-1000",
+      "lesson": "G2_Partition_numbers_to_1000",
+      "title": "Partition numbers to 1,000"
+     },
+     "G3": {
+      "slug": "g3-hundredths-on-a-place-value-chart",
+      "lesson": "G3_Hundredths_on_a_place_value_chart",
+      "title": "Hundredths on a place value chart"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G4_Equivalent_fractions_and_decimals_hundredths",
+    "key_title": "Equivalent fractions and decimals (hundredths)",
+    "key_slug": "g4-equivalent-fractions-and-decimals-hundredths",
+    "ccss": [
+     "4.NF.C.6"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-non-unit-fractions",
+      "lesson": "G1_Non_unit_fractions",
+      "title": "Non-unit fractions"
+     },
+     "G2": {
+      "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+      "lesson": "G2_Understand_the_numerators_of_non_unit_fractions",
+      "title": "Understand the numerators of non-unit fractions"
+     },
+     "G3": {
+      "slug": "g3-equivalent-fraction-families",
+      "lesson": "G3_Equivalent_fraction_families",
+      "title": "Equivalent fraction families"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G4.NF.3 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Non_unit_fractions as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NF.3 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NF.3 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G3_Hundredths_on_a_place_value_chart as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NF.3 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G4_NF_3-part1-G1-1",
+    "n": 1,
+    "ccss": [
+     "1.NBT.B.2"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.B.2",
+    "prompt": "Find the whole.",
+    "form_prompt": "Find the whole. 80 + 7 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "87",
+    "accept": [
+     "87"
+    ],
+    "paper_answer": "87",
+    "answer_full": "87",
+    "points": 1,
+    "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "80 + 7 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Partition_numbers_to_100",
+     "title": "Partition numbers to 100",
+     "url": "/lessons/g1-partition-numbers-to-100/",
+     "week": "W00",
+     "problem": "You Do 7",
+     "helper": "PW"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "9": "7",
+     "50": "80",
+     "59": "87"
+    },
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-partition-numbers-to-100"
+   },
+   {
+    "id": "G4_NF_3-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.3",
+    "prompt": "5 equal parts. 4 parts are shaded. Write the fraction.",
+    "form_prompt": "5 equal parts. 4 parts are shaded. Write the fraction. (a) ___ / Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "4/5",
+    "accept": [
+     "4/5"
+    ],
+    "paper_answer": "4/5",
+    "answer_full": "4/5",
+    "points": 1,
+    "help": "Say: \"5 equal parts. 4 parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"5 equal parts. 4 parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Non_unit_fractions",
+     "title": "Non-unit fractions",
+     "url": "/lessons/g1-non-unit-fractions/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "rect_parts"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-non-unit-fractions"
+   },
+   {
+    "id": "G4_NF_3-part1-G2-1",
+    "n": 3,
+    "ccss": [
+     "2.NBT.A.1",
+     "2.NBT.A.3"
+    ],
+    "review": false,
+    "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+    "prompt": "Partition 518.",
+    "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "500; 10; 8",
+    "accept": [
+     "500; 10; 8",
+     "500, 10, 8"
+    ],
+    "paper_answer": "518 = 500 + 10 + 8",
+    "answer_full": "518 = 500 + 10 + 8",
+    "points": 1,
+    "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "518 = ___ + ___ + ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "url": "/lessons/g2-partition-numbers-to-1000/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "base10_hto"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-partition-numbers-to-1000"
+   },
+   {
+    "id": "G4_NF_3-part1-G2-2",
+    "n": 4,
+    "ccss": [
+     "2.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.3",
+    "prompt": "Complete.",
+    "form_prompt": "Complete. 3/5 is ___ groups of 1/5",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "paper_answer": "3",
+    "answer_full": "3",
+    "points": 1,
+    "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"3/5 is blank groups of 1/5\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"3/5 is blank groups of 1/5\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "3/5 is ___ groups of 1/5",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Understand_the_numerators_of_non_unit_fractions",
+     "title": "Understand the numerators of non-unit fractions",
+     "url": "/lessons/g2-understand-the-numerators-of-non-unit-fractions/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "BAR"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "3",
+     "6": "5"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-understand-the-numerators-of-non-unit-fractions"
+   },
+   {
+    "id": "G4_NF_3-part1-G3-1",
+    "n": 5,
+    "ccss": [
+     "3.NF.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.NF.A.1",
+    "prompt": "Write 7 tenths and 4 hundredths as hundredths.",
+    "form_prompt": "Write 7 tenths and 4 hundredths as hundredths. ___ hundredths",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "74",
+    "accept": [
+     "74"
+    ],
+    "paper_answer": "74",
+    "answer_full": "74",
+    "points": 1,
+    "help": "Say: \"Write 7 tenths and 4 hundredths as hundredths.\" Read the answer line: \"blank hundredths\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write 7 tenths and 4 hundredths as hundredths.\" Read the answer line: \"blank hundredths\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ hundredths",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Hundredths_on_a_place_value_chart",
+     "title": "Hundredths on a place value chart",
+     "url": "/lessons/g3-hundredths-on-a-place-value-chart/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": ""
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-hundredths-on-a-place-value-chart"
+   },
+   {
+    "id": "G4_NF_3-part1-G3-2",
+    "n": 6,
+    "ccss": [
+     "3.NF.A.3.B"
+    ],
+    "review": false,
+    "ccss_label": "3.NF.A.3.B",
+    "prompt": "Split each third into 3 equal parts. Complete.",
+    "form_prompt": "Split each third into 3 equal parts. Complete.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "2/3 = 6/9",
+    "accept": [
+     "2/3 = 6/9"
+    ],
+    "paper_answer": "2/3 = 6/9",
+    "answer_full": "2/3 = 6/9",
+    "points": 1,
+    "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Equivalent_fraction_families",
+     "title": "Equivalent fraction families",
+     "url": "/lessons/g3-equivalent-fraction-families/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-equivalent-fraction-families"
+   }
+  ]
  }
 }

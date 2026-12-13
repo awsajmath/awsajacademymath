@@ -3,7 +3,7 @@
  "unit": "G4.NBT.3",
  "name": "Multiplication and Division B",
  "grade": "G4",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Multiplication and Division",
  "slug": "g4-multiplication-and-division-b",
  "ways": [
   "Student online",
@@ -41,11 +41,11 @@
     {
      "id": "G4_Multiply_2digit_by_2digit_area_model",
      "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "4.NBT.B.5"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G4_Multiply_2digit_by_2digit",
@@ -53,6 +53,15 @@
      "week": "W07",
      "codes": [
       "4.NBT.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Divide_with_an_area_model",
+     "title": "Divide with an area model",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.6"
      ],
      "tested": true
     },
@@ -68,7 +77,7 @@
     {
      "id": "G4_Divide_4digit_by_1digit",
      "title": "Divide a 4-digit number by a 1-digit number",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -77,7 +86,7 @@
     {
      "id": "G4_Divide_with_remainders",
      "title": "Divide with remainders",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.6"
      ],
@@ -86,11 +95,11 @@
     {
      "id": "G4_Efficient_division",
      "title": "Efficient division",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "4.NBT.B.6"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G4_Solve_problems_with_multiplication",
@@ -100,11 +109,21 @@
       "4.OA.A.3"
      ],
      "tested": true
+    },
+    {
+     "id": "G4_Solve_problems_mult_and_div",
+     "title": "Solve problems with multiplication and division",
+     "week": "W10",
+     "codes": [
+      "4.OA.A.2",
+      "4.OA.A.3"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -116,13 +135,13 @@
       "level": "WARN",
       "where": "G4.NBT.3 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Multiply_2digit_by_2digit_area_model as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_2digit_by_2digit as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.3 Standard pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Multiply_2digit_by_2digit as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_with_an_area_model as the lesson has it"
      },
      {
       "level": "WARN",
@@ -144,9 +163,9 @@
      },
      {
       "level": "WARN",
-      "where": "G4.NBT.3 Standard pre 7",
+      "where": "G4.NBT.3 Standard pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Efficient_division as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Solve_problems_mult_and_div as the lesson has it"
      },
      {
       "level": "WARN",
@@ -158,13 +177,13 @@
       "level": "WARN",
       "where": "G4.NBT.3 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Multiply_2digit_by_2digit_area_model as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Multiply_2digit_by_2digit as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.3 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Multiply_2digit_by_2digit as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Divide_with_an_area_model as the lesson has it"
      },
      {
       "level": "WARN",
@@ -186,9 +205,21 @@
      },
      {
       "level": "WARN",
-      "where": "G4.NBT.3 Standard post 7",
+      "where": "G4.NBT.3 Standard post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Efficient_division as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Solve_problems_mult_and_div as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Standard",
+      "rule": "sampled",
+      "msg": "\"Multiply a 2-digit number by a 2-digit number (area model)\" (G4_Multiply_2digit_by_2digit_area_model, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Standard",
+      "rule": "sampled",
+      "msg": "\"Efficient division\" (G4_Efficient_division, W08) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -197,7 +228,7 @@
      "name": "Pre-assessment",
      "paper": "g4-multiplication-and-division-b/standard-pre.pdf",
      "key": "g4-multiplication-and-division-b/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 7,
      "minutes": 8,
      "items": [
       {
@@ -206,6 +237,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Multiply. Use the column method.",
        "form_prompt": "Multiply. Use the column method.",
        "form": "as on paper",
@@ -225,7 +258,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -243,50 +276,15 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 26 × 31. Complete the area model.",
-       "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "806",
-       "accept": [
-        "806"
-       ],
-       "paper_answer": "600 + 180 + 20 + 6 = 806",
-       "answer_full": "600 + 180 + 20 + 6 = 806",
-       "points": 1,
-       "help": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Total: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-2.png",
-       "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit_area_model",
-        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "agrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NBT_3-standard-pre-3",
-       "n": 3,
-       "ccss": [
-        "4.NBT.B.5"
-       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Work out 23 × 14. Use the column method.",
        "form_prompt": "Work out 23 × 14. Use the column method.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "322",
+       "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "accept": [
-        "322",
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
        "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
@@ -298,7 +296,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -311,11 +309,51 @@
        "numbers_changed": {}
       },
       {
+       "id": "G4_NBT_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
+       "prompt": "Find 72 ÷ 3. Use the area model.",
+       "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24 (20 + 4)",
+       "points": 1,
+       "help": "Say: \"Find 72 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"72 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 72 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"72 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "72 ÷ 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Divide_with_an_area_model",
+        "title": "Divide with an area model",
+        "url": "/lessons/g4-divide-with-an-area-model/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_NBT_3-standard-pre-4",
        "n": 4,
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
        "form_prompt": "Find 552 ÷ 6. Write the digit in the hundreds place. In the hundreds place I write (a) ___ 552 ÷ 6 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -335,7 +373,7 @@
        "answer_line": "In the hundreds place I write ___ 552 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -353,15 +391,15 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 6,115 ÷ 5. Use short division.",
        "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1,223",
+       "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
        "accept": [
-        "1,223",
-        "1223",
         "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
        ],
        "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
@@ -373,12 +411,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "bus"
        },
@@ -391,14 +429,15 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 8,407 ÷ 4. Use short division.",
        "form_prompt": "Work out 8,407 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2,101 r 3",
+       "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
        "accept": [
-        "2,101 r 3",
         "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
        "paper_answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
@@ -410,12 +449,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 1",
         "helper": "B"
        },
@@ -426,44 +465,10 @@
        "id": "G4_NBT_3-standard-pre-7",
        "n": 7,
        "ccss": [
-        "4.NBT.B.6"
-       ],
-       "prompt": "Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.",
-       "form_prompt": "Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3. 396 ÷ 6 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "66",
-       "accept": [
-        "66"
-       ],
-       "paper_answer": "396 ÷ 2 = 198, 198 ÷ 3 = 66",
-       "answer_full": "396 ÷ 2 = 198, 198 ÷ 3 = 66. 396 ÷ 6 = 66",
-       "points": 1,
-       "help": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture. Read the answer line: \"396 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out 396 ÷ 6. Split 6 into 2 × 3: divide by 2, then by 3.\" Point to the picture. Read the answer line: \"396 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "396 ÷ 6 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-7.png",
-       "source_lesson": {
-        "id": "G4_Efficient_division",
-        "title": "Efficient division",
-        "url": "/lessons/g4-efficient-division/",
-        "week": "W07",
-        "problem": "Exit ticket 1",
-        "helper": "C"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NBT_3-standard-pre-8",
-       "n": 8,
-       "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Find 21 × 99. Use 21 × 100 first.",
        "form_prompt": "Find 21 × 99. Use 21 × 100 first. 21 × 100 = (a) ___ (b) ___ − 21 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -484,7 +489,7 @@
        "answer_line": "21 × 100 = ___ ___ − 21 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -499,8 +504,50 @@
         "4100": "2100",
         "4059": "2079"
        }
+      },
+      {
+       "id": "G4_NBT_3-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.OA.A.2",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.2 · 4.OA.A.3",
+       "prompt": "7 boxes of 24 eggs. How many eggs?",
+       "form_prompt": "7 boxes of 24 eggs. How many eggs? 24 × 7 = (a) ___ Answer: (b) ___ eggs Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 168",
+       "accept": [
+        "24; 168",
+        "24, 168"
+       ],
+       "paper_answer": "24 × 7 = 168 eggs",
+       "answer_full": "24 × 7 = 168 eggs",
+       "points": 1,
+       "help": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 × 7 = ___ Answer: ___ eggs",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_mult_and_div",
+        "title": "Solve problems with multiplication and division",
+        "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "bar_model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -515,6 +562,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Multiply.",
        "form_prompt": "Multiply.",
        "form": "as on paper",
@@ -534,7 +583,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -552,42 +601,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 21 × 12. Complete the area model.",
-       "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "252",
-       "accept": [
-        "252"
-       ],
-       "paper_answer": "200 + 10 + 40 + 2 = 252",
-       "answer_full": "200 + 10 + 40 + 2 = 252",
-       "points": 1,
-       "help": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Total: ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-2.png",
-       "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit_area_model",
-        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "week": "W06",
-        "problem": "You Do 1",
-        "helper": "agrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NBT_3-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "4.NBT.B.5"
-       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Use the area model: 31 × 12.",
        "form_prompt": "Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -607,7 +622,7 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -620,11 +635,51 @@
        "numbers_changed": {}
       },
       {
+       "id": "G4_NBT_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
+       "prompt": "Find 345 ÷ 5. Use the area model.",
+       "form_prompt": "Find 345 ÷ 5. Use the area model. 345 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "69",
+       "accept": [
+        "69"
+       ],
+       "paper_answer": "69",
+       "answer_full": "69 (60 + 9)",
+       "points": 1,
+       "help": "Say: \"Find 345 ÷ 5. Use the area model.\" Point to the picture. Read the answer line: \"345 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 345 ÷ 5. Use the area model.\" Point to the picture. Read the answer line: \"345 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "345 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "G4_Divide_with_an_area_model",
+        "title": "Divide with an area model",
+        "url": "/lessons/g4-divide-with-an-area-model/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G4_NBT_3-standard-post-4",
        "n": 4,
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "78 ÷ 3. Use the counters to help.",
        "form_prompt": "78 ÷ 3. Use the counters to help.",
        "form": "as on paper",
@@ -643,7 +698,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -661,6 +716,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 9,306 ÷ 3. What goes in the tens place?",
        "form_prompt": "Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -681,12 +738,12 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
-        "week": "W07",
+        "week": "W08",
         "problem": "Exit ticket 2",
         "helper": "bus"
        },
@@ -699,6 +756,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Ring groups of 4. Then complete.",
        "form_prompt": "Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -718,12 +777,12 @@
        "answer_line": "27 ÷ 4 = ___ r ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
         "url": "/lessons/g4-divide-with-remainders/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "dotset"
        },
@@ -734,45 +793,10 @@
        "id": "G4_NBT_3-standard-post-7",
        "n": 7,
        "ccss": [
-        "4.NBT.B.6"
-       ],
-       "prompt": "24 ÷ 6. Split the array in half, then into 3 rows.",
-       "form_prompt": "24 ÷ 6. Split the array in half, then into 3 rows. 24 ÷ 2 = (a) ___ (b) ___ ÷ 3 = (c) ___ 24 ÷ 6 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "12; 12; 4; 4",
-       "accept": [
-        "12; 12; 4; 4",
-        "12, 12, 4, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "12 · 12 ÷ 3 = 4 · 4",
-       "points": 1,
-       "help": "Say: \"24 ÷ 6. Split the array in half, then into 3 rows.\" Point to the picture. Read the answer line: \"24 ÷ 2 = blank blank ÷ 3 = blank 24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"24 ÷ 6. Split the array in half, then into 3 rows.\" Point to the picture. Read the answer line: \"24 ÷ 2 = blank blank ÷ 3 = blank 24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "24 ÷ 2 = ___ ___ ÷ 3 = ___ 24 ÷ 6 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-7.png",
-       "source_lesson": {
-        "id": "G4_Efficient_division",
-        "title": "Efficient division",
-        "url": "/lessons/g4-efficient-division/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "split_array"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NBT_3-standard-post-8",
-       "n": 8,
-       "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Find 11 × 99. Use 11 × 100 first.",
        "form_prompt": "Find 11 × 99. Use 11 × 100 first. 11 × 100 = (a) ___ (b) ___ − 11 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -793,7 +817,7 @@
        "answer_line": "11 × 100 = ___ ___ − 11 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-standard-post-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
@@ -808,6 +832,46 @@
         "4100": "1100",
         "4059": "1089"
        }
+      },
+      {
+       "id": "G4_NBT_3-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "4.OA.A.2",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.2 · 4.OA.A.3",
+       "prompt": "4 children share 96 stickers. How many each?",
+       "form_prompt": "4 children share 96 stickers. How many each? 96 ÷ 4 = (a) ___ Answer: (b) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "96; 24",
+       "accept": [
+        "96; 24",
+        "96, 24"
+       ],
+       "paper_answer": "96 ÷ 4 = 24 stickers",
+       "answer_full": "96 ÷ 4 = 24 stickers",
+       "points": 1,
+       "help": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "96 ÷ 4 = ___ Answer: ___ stickers",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-standard-post-8.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_mult_and_div",
+        "title": "Solve problems with multiplication and division",
+        "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "bar_model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -839,11 +903,20 @@
     {
      "id": "G4_Multiply_2digit_by_2digit",
      "title": "Multiply a 2-digit number by a 2-digit number",
-     "week": "W08",
+     "week": "W07",
      "codes": [
       "4.NBT.B.5"
      ],
      "tested": true
+    },
+    {
+     "id": "G4_Divide_with_an_area_model",
+     "title": "Divide with an area model",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false
     },
     {
      "id": "G4_Short_division",
@@ -871,11 +944,30 @@
       "4.NBT.B.6"
      ],
      "tested": true
+    },
+    {
+     "id": "G4_Solve_problems_with_multiplication",
+     "title": "Solve problems with multiplication",
+     "week": "W10",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Solve_problems_mult_and_div",
+     "title": "Solve problems with multiplication and division",
+     "week": "W10",
+     "codes": [
+      "4.OA.A.2",
+      "4.OA.A.3"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -915,6 +1007,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.NBT.3 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Solve_problems_mult_and_div as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.3 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
@@ -948,6 +1046,18 @@
       "where": "G4.NBT.3 Priority post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Solve_problems_mult_and_div as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Priority",
+      "rule": "sampled",
+      "msg": "\"Divide with an area model\" (G4_Divide_with_an_area_model, W07) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -956,8 +1066,8 @@
      "name": "Pre-assessment",
      "paper": "g4-multiplication-and-division-b/priority-pre.pdf",
      "key": "g4-multiplication-and-division-b/priority-pre-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "G4_NBT_3-priority-pre-1",
@@ -965,6 +1075,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Multiply. Use the column method.",
        "form_prompt": "Multiply. Use the column method.",
        "form": "as on paper",
@@ -984,7 +1096,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1002,6 +1114,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Find 26 × 31. Complete the area model.",
        "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
        "form": "as on paper",
@@ -1020,7 +1134,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1038,14 +1152,15 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Work out 23 × 14. Use the column method.",
        "form_prompt": "Work out 23 × 14. Use the column method.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "322",
+       "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "accept": [
-        "322",
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
        "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
@@ -1057,12 +1172,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
         "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
-        "week": "W08",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "M"
        },
@@ -1075,6 +1190,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
        "form_prompt": "Find 552 ÷ 6. Write the digit in the hundreds place. In the hundreds place I write (a) ___ 552 ÷ 6 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1094,7 +1211,7 @@
        "answer_line": "In the hundreds place I write ___ 552 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1112,15 +1229,15 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 6,115 ÷ 5. Use short division.",
        "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1,223",
+       "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
        "accept": [
-        "1,223",
-        "1223",
         "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
        ],
        "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
@@ -1132,7 +1249,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1150,14 +1267,15 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 8,407 ÷ 4. Use short division.",
        "form_prompt": "Work out 8,407 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2,101 r 3",
+       "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
        "accept": [
-        "2,101 r 3",
         "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
        "paper_answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
@@ -1169,7 +1287,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -1180,15 +1298,101 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_3-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find 21 × 99. Use 21 × 100 first.",
+       "form_prompt": "Find 21 × 99. Use 21 × 100 first. 21 × 100 = (a) ___ (b) ___ − 21 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,100; 2,100; 2,079",
+       "accept": [
+        "2,100; 2,100; 2,079",
+        "2100; 2100; 2079",
+        "2,100, 2,100, 2,079"
+       ],
+       "paper_answer": "2,100 and 2,100 − 21 = 2,079",
+       "answer_full": "2,100 and 2,100 − 21 = 2,079",
+       "points": 1,
+       "help": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "21 × 100 = ___ ___ − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "adjust_bar"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "21",
+        "4100": "2100",
+        "4059": "2079"
+       }
+      },
+      {
+       "id": "G4_NBT_3-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.OA.A.2",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.2 · 4.OA.A.3",
+       "prompt": "7 boxes of 24 eggs. How many eggs?",
+       "form_prompt": "7 boxes of 24 eggs. How many eggs? 24 × 7 = (a) ___ Answer: (b) ___ eggs Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 168",
+       "accept": [
+        "24; 168",
+        "24, 168"
+       ],
+       "paper_answer": "24 × 7 = 168 eggs",
+       "answer_full": "24 × 7 = 168 eggs",
+       "points": 1,
+       "help": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 × 7 = ___ Answer: ___ eggs",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_mult_and_div",
+        "title": "Solve problems with multiplication and division",
+        "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "bar_model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g4-multiplication-and-division-b/priority-post.pdf",
      "key": "g4-multiplication-and-division-b/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "G4_NBT_3-priority-post-1",
@@ -1196,6 +1400,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Multiply.",
        "form_prompt": "Multiply.",
        "form": "as on paper",
@@ -1215,7 +1421,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1233,6 +1439,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Find 21 × 12. Complete the area model.",
        "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
        "form": "as on paper",
@@ -1251,7 +1459,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1269,6 +1477,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Use the area model: 31 × 12.",
        "form_prompt": "Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1288,12 +1498,12 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
         "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
-        "week": "W08",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "area"
        },
@@ -1306,6 +1516,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "78 ÷ 3. Use the counters to help.",
        "form_prompt": "78 ÷ 3. Use the counters to help.",
        "form": "as on paper",
@@ -1324,7 +1536,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1342,6 +1554,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 9,306 ÷ 3. What goes in the tens place?",
        "form_prompt": "Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1362,7 +1576,7 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1380,6 +1594,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Ring groups of 4. Then complete.",
        "form_prompt": "Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1399,7 +1615,7 @@
        "answer_line": "27 ÷ 4 = ___ r ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-priority-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -1407,6 +1623,90 @@
         "week": "W08",
         "problem": "You Do 1",
         "helper": "dotset"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_3-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find 11 × 99. Use 11 × 100 first.",
+       "form_prompt": "Find 11 × 99. Use 11 × 100 first. 11 × 100 = (a) ___ (b) ___ − 11 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1,100; 1,100; 1,089",
+       "accept": [
+        "1,100; 1,100; 1,089",
+        "1100; 1100; 1089",
+        "1,100, 1,100, 1,089"
+       ],
+       "paper_answer": "1,100 and 1,100 − 11 = 1,089",
+       "answer_full": "1,100 and 1,100 − 11 = 1,089",
+       "points": 1,
+       "help": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "11 × 100 = ___ ___ − 11 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-7.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "adjust_bar"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "11",
+        "4100": "1100",
+        "4059": "1089"
+       }
+      },
+      {
+       "id": "G4_NBT_3-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "4.OA.A.2",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.2 · 4.OA.A.3",
+       "prompt": "4 children share 96 stickers. How many each?",
+       "form_prompt": "4 children share 96 stickers. How many each? 96 ÷ 4 = (a) ___ Answer: (b) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "96; 24",
+       "accept": [
+        "96; 24",
+        "96, 24"
+       ],
+       "paper_answer": "96 ÷ 4 = 24 stickers",
+       "answer_full": "96 ÷ 4 = 24 stickers",
+       "points": 1,
+       "help": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "96 ÷ 4 = ___ Answer: ___ stickers",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-priority-post-8.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_mult_and_div",
+        "title": "Solve problems with multiplication and division",
+        "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "bar_model"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1448,6 +1748,15 @@
      "tested": true
     },
     {
+     "id": "G4_Divide_with_an_area_model",
+     "title": "Divide with an area model",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false
+    },
+    {
      "id": "G4_Short_division",
      "title": "Short division",
      "week": "W08",
@@ -1473,11 +1782,30 @@
       "4.NBT.B.6"
      ],
      "tested": true
+    },
+    {
+     "id": "G4_Solve_problems_with_multiplication",
+     "title": "Solve problems with multiplication",
+     "week": "W10",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Solve_problems_mult_and_div",
+     "title": "Solve problems with multiplication and division",
+     "week": "W10",
+     "codes": [
+      "4.OA.A.2",
+      "4.OA.A.3"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -1517,6 +1845,12 @@
      },
      {
       "level": "WARN",
+      "where": "G4.NBT.3 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Solve_problems_mult_and_div as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G4.NBT.3 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Multiply_up_to_4digit_by_1digit as the lesson has it"
@@ -1550,6 +1884,18 @@
       "where": "G4.NBT.3 Essential post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Solve_problems_mult_and_div as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NBT.3 Essential",
+      "rule": "sampled",
+      "msg": "\"Divide with an area model\" (G4_Divide_with_an_area_model, W07) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1558,8 +1904,8 @@
      "name": "Pre-assessment",
      "paper": "g4-multiplication-and-division-b/essential-pre.pdf",
      "key": "g4-multiplication-and-division-b/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "G4_NBT_3-essential-pre-1",
@@ -1567,6 +1913,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Multiply. Use the column method.",
        "form_prompt": "Multiply. Use the column method.",
        "form": "as on paper",
@@ -1586,7 +1934,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1604,6 +1952,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Find 26 × 31. Complete the area model.",
        "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
        "form": "as on paper",
@@ -1622,7 +1972,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1640,14 +1990,15 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Work out 23 × 14. Use the column method.",
        "form_prompt": "Work out 23 × 14. Use the column method.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "322",
+       "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
        "accept": [
-        "322",
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
        "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
@@ -1659,7 +2010,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1677,6 +2028,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Find 552 ÷ 6. Write the digit in the hundreds place.",
        "form_prompt": "Find 552 ÷ 6. Write the digit in the hundreds place. In the hundreds place I write (a) ___ 552 ÷ 6 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1696,7 +2049,7 @@
        "answer_line": "In the hundreds place I write ___ 552 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1714,15 +2067,15 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 6,115 ÷ 5. Use short division.",
        "form_prompt": "Work out 6,115 ÷ 5. Use short division.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1,223",
+       "answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
        "accept": [
-        "1,223",
-        "1223",
         "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3"
        ],
        "paper_answer": "6 ÷ 5 = 1 r 1, 11 ÷ 5 = 2 r 1, 11 ÷ 5 = 2 r 1, 15 ÷ 5 = 3",
@@ -1734,7 +2087,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1752,14 +2105,15 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 8,407 ÷ 4. Use short division.",
        "form_prompt": "Work out 8,407 ÷ 4. Use short division.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2,101 r 3",
+       "answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
        "accept": [
-        "2,101 r 3",
         "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3"
        ],
        "paper_answer": "8 ÷ 4 = 2, 4 ÷ 4 = 1, 0 ÷ 4 = 0, 7 ÷ 4 = 1 r 3",
@@ -1771,7 +2125,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -1782,15 +2136,101 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_3-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find 21 × 99. Use 21 × 100 first.",
+       "form_prompt": "Find 21 × 99. Use 21 × 100 first. 21 × 100 = (a) ___ (b) ___ − 21 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,100; 2,100; 2,079",
+       "accept": [
+        "2,100; 2,100; 2,079",
+        "2100; 2100; 2079",
+        "2,100, 2,100, 2,079"
+       ],
+       "paper_answer": "2,100 and 2,100 − 21 = 2,079",
+       "answer_full": "2,100 and 2,100 − 21 = 2,079",
+       "points": 1,
+       "help": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 21 × 99. Use 21 × 100 first.\" Point to the picture. Read the answer line: \"21 × 100 = blank blank − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "21 × 100 = ___ ___ − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "adjust_bar"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "21",
+        "4100": "2100",
+        "4059": "2079"
+       }
+      },
+      {
+       "id": "G4_NBT_3-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.OA.A.2",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.2 · 4.OA.A.3",
+       "prompt": "7 boxes of 24 eggs. How many eggs?",
+       "form_prompt": "7 boxes of 24 eggs. How many eggs? 24 × 7 = (a) ___ Answer: (b) ___ eggs Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 168",
+       "accept": [
+        "24; 168",
+        "24, 168"
+       ],
+       "paper_answer": "24 × 7 = 168 eggs",
+       "answer_full": "24 × 7 = 168 eggs",
+       "points": 1,
+       "help": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"7 boxes of 24 eggs. How many eggs?\" Point to the picture. Read the answer line: \"24 × 7 = blank Answer: blank eggs\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 × 7 = ___ Answer: ___ eggs",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_mult_and_div",
+        "title": "Solve problems with multiplication and division",
+        "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "bar_model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g4-multiplication-and-division-b/essential-post.pdf",
      "key": "g4-multiplication-and-division-b/essential-post-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "G4_NBT_3-essential-post-1",
@@ -1798,6 +2238,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Multiply.",
        "form_prompt": "Multiply.",
        "form": "as on paper",
@@ -1817,7 +2259,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-1.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Multiply_up_to_4digit_by_1digit",
         "title": "Multiply up to a 4-digit number by a 1-digit number",
@@ -1835,6 +2277,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Find 21 × 12. Complete the area model.",
        "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
        "form": "as on paper",
@@ -1853,7 +2297,7 @@
        "answer_line": "Total: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-2.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit_area_model",
         "title": "Multiply a 2-digit number by a 2-digit number (area model)",
@@ -1871,6 +2315,8 @@
        "ccss": [
         "4.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
        "prompt": "Use the area model: 31 × 12.",
        "form_prompt": "Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1890,7 +2336,7 @@
        "answer_line": "31 × 12 = ___ + ___ + ___ + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-3.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Multiply_2digit_by_2digit",
         "title": "Multiply a 2-digit number by a 2-digit number",
@@ -1908,6 +2354,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "78 ÷ 3. Use the counters to help.",
        "form_prompt": "78 ÷ 3. Use the counters to help.",
        "form": "as on paper",
@@ -1926,7 +2374,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-4.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Short_division",
         "title": "Short division",
@@ -1944,6 +2392,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Work out 9,306 ÷ 3. What goes in the tens place?",
        "form_prompt": "Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1964,7 +2414,7 @@
        "answer_line": "In the tens place I write ___ 9,306 ÷ 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-5.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-5.png",
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
@@ -1982,6 +2432,8 @@
        "ccss": [
         "4.NBT.B.6"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
        "prompt": "Ring groups of 4. Then complete.",
        "form_prompt": "Ring groups of 4. Then complete. 27 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2001,7 +2453,7 @@
        "answer_line": "27 ÷ 4 = ___ r ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-b/paper/G4_NBT_3-essential-post-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Divide_with_remainders",
         "title": "Divide with remainders",
@@ -2012,10 +2464,779 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_NBT_3-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "Find 11 × 99. Use 11 × 100 first.",
+       "form_prompt": "Find 11 × 99. Use 11 × 100 first. 11 × 100 = (a) ___ (b) ___ − 11 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1,100; 1,100; 1,089",
+       "accept": [
+        "1,100; 1,100; 1,089",
+        "1100; 1100; 1089",
+        "1,100, 1,100, 1,089"
+       ],
+       "paper_answer": "1,100 and 1,100 − 11 = 1,089",
+       "answer_full": "1,100 and 1,100 − 11 = 1,089",
+       "points": 1,
+       "help": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "11 × 100 = ___ ___ − 11 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-7.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "adjust_bar"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "41": "11",
+        "4100": "1100",
+        "4059": "1089"
+       }
+      },
+      {
+       "id": "G4_NBT_3-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "4.OA.A.2",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.2 · 4.OA.A.3",
+       "prompt": "4 children share 96 stickers. How many each?",
+       "form_prompt": "4 children share 96 stickers. How many each? 96 ÷ 4 = (a) ___ Answer: (b) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "96; 24",
+       "accept": [
+        "96; 24",
+        "96, 24"
+       ],
+       "paper_answer": "96 ÷ 4 = 24 stickers",
+       "answer_full": "96 ÷ 4 = 24 stickers",
+       "points": 1,
+       "help": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4 children share 96 stickers. How many each?\" Point to the picture. Read the answer line: \"96 ÷ 4 = blank Answer: blank stickers\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "96 ÷ 4 = ___ Answer: ___ stickers",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-essential-post-8.png",
+       "source_lesson": {
+        "id": "G4_Solve_problems_mult_and_div",
+        "title": "Solve problems with multiplication and division",
+        "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "bar_model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "thin": false,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G4_Multiply_up_to_4digit_by_1digit",
+    "key_title": "Multiply up to a 4-digit number by a 1-digit number",
+    "key_slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+    "ccss": [
+     "4.NBT.B.5"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-use-arrays",
+      "lesson": "G1_Use_arrays",
+      "title": "Use arrays"
+     },
+     "G2": {
+      "slug": "g2-use-arrays",
+      "lesson": "G2_Use_arrays",
+      "title": "Use arrays"
+     },
+     "G3": {
+      "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+      "lesson": "G3_Multiply_2digit_by_1digit",
+      "title": "Multiply a 2-digit number by a 1-digit number"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G4_Divide_with_an_area_model",
+    "key_title": "Divide with an area model",
+    "key_slug": "g4-divide-with-an-area-model",
+    "ccss": [
+     "4.NBT.B.6"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-count-in-2s-5s-and-10s",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "title": "Count in 2s, 5s and 10s"
+     },
+     "G2": {
+      "slug": "g2-multiplication-equal-groups",
+      "lesson": "G2_Multiplication_equal_groups",
+      "title": "Multiplication - equal groups"
+     },
+     "G3": {
+      "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+      "lesson": "G3_Divide_2digit_by_1digit_1",
+      "title": "Divide a 2-digit number by a 1-digit number (1)"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G4_Solve_problems_with_multiplication",
+    "key_title": "Solve problems with multiplication",
+    "key_slug": "g4-solve-problems-with-multiplication",
+    "ccss": [
+     "4.OA.A.3"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-mixed-addition-and-subtraction",
+      "lesson": "G1_Mixed_addition_and_subtraction",
+      "title": "Mixed addition and subtraction"
+     },
+     "G2": {
+      "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+      "lesson": "G2_Two_step_word_problems",
+      "title": "Solve two-step word problems identifying both operations"
+     },
+     "G3": {
+      "slug": "g3-two-step-word-problems-with-the-four-operations",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "title": "Two-step word problems with the four operations"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G4_Solve_problems_mult_and_div",
+    "key_title": "Solve problems with multiplication and division",
+    "key_slug": "g4-solve-problems-with-multiplication-and-division",
+    "ccss": [
+     "4.OA.A.2",
+     "4.OA.A.3"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+      "lesson": "G1_Word_problems_within_20_bar_models",
+      "title": "Solve one-step word problems within 20 using bar models"
+     },
+     "G2": {
+      "slug": "g2-solve-one-step-word-problems-using-bar-models",
+      "lesson": "G2_One_step_word_problems_bar_models",
+      "title": "Solve one-step word problems using bar models"
+     },
+     "G3": {
+      "slug": "g3-multiply-by-10",
+      "lesson": "G3_Multiply_by_10",
+      "title": "Multiply by 10"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 5,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G4.NBT.3 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Use_arrays as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NBT.3 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NBT.3 Part 1 9",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G3_Multiply_2digit_by_1digit as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NBT.3 Part 1 10",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NBT.3 Part 1 11",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G4_NBT_3-part1-G1-1",
+    "n": 1,
+    "ccss": [
+     "1.OA.C.5"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.C.5",
+    "prompt": "How many counters?",
+    "form_prompt": "How many counters? 6 + 6 + 6 = (a) ___ 3 × 6 = (b) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "18; 18",
+    "accept": [
+     "18; 18",
+     "18, 18"
+    ],
+    "paper_answer": "18",
+    "answer_full": "18 · 3 × 6 = 18",
+    "points": 1,
+    "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"6 + 6 + 6 = blank 3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"6 + 6 + 6 = blank 3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "6 + 6 + 6 = ___ 3 × 6 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Use_arrays",
+     "title": "Use arrays",
+     "url": "/lessons/g1-use-arrays/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "arr"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-use-arrays"
+   },
+   {
+    "id": "G4_NBT_3-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.A.1",
+    "prompt": "Count in 5s. Fill in the missing numbers.",
+    "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "85; 90",
+    "accept": [
+     "85; 90",
+     "85, 90"
+    ],
+    "paper_answer": "85, 90",
+    "answer_full": "85, 90",
+    "points": 1,
+    "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "70, 75, 80, ___ , ___ , 95",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Count_in_2s_5s_and_10s",
+     "title": "Count in 2s, 5s and 10s",
+     "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "60": "70",
+     "85": "95",
+     "65": "75",
+     "70": "80",
+     "75": "85",
+     "80": "90"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-count-in-2s-5s-and-10s"
+   },
+   {
+    "id": "G4_NBT_3-part1-G1-3",
+    "n": 3,
+    "ccss": [
+     "1.NBT.C.4",
+     "1.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+    "prompt": "Complete the bar model. Write + or −.",
+    "form_prompt": "Complete the bar model. Write + or −. 36 (a) ___ 13 = (b) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "−; 23",
+    "accept": [
+     "−; 23",
+     "−, 23"
+    ],
+    "paper_answer": "36 − 13 = 23",
+    "answer_full": "36 − 13 = 23",
+    "points": 1,
+    "help": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"36 blank 13 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"36 blank 13 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "36 ___ 13 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-3.png",
+    "source_lesson": {
+     "id": "G1_Mixed_addition_and_subtraction",
+     "title": "Mixed addition and subtraction",
+     "url": "/lessons/g1-mixed-addition-and-subtraction/",
+     "week": "W00",
+     "problem": "You Do 4",
+     "helper": "bar"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "23": "13",
+     "56": "36",
+     "33": "23"
+    },
+    "grade": "G1",
+    "skill": 3,
+    "rung": "g1-mixed-addition-and-subtraction"
+   },
+   {
+    "id": "G4_NBT_3-part1-G1-4",
+    "n": 4,
+    "ccss": [
+     "1.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.A.1",
+    "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+    "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "14",
+    "accept": [
+     "14"
+    ],
+    "paper_answer": "9 + 5 = 14 apples",
+    "answer_full": "9 + 5 = 14 apples",
+    "points": 1,
+    "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-4.png",
+    "source_lesson": {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "5",
+     "7": "9",
+     "13": "14"
+    },
+    "grade": "G1",
+    "skill": 4,
+    "rung": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   },
+   {
+    "id": "G4_NBT_3-part1-G2-1",
+    "n": 5,
+    "ccss": [
+     "2.OA.C.4"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.C.4",
+    "prompt": "Write the multiplication for the columns.",
+    "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "5 columns of 4. 5; 4; 20",
+    "accept": [
+     "5 columns of 4. 5; 4; 20",
+     "5 columns of 4. 5, 4, 20"
+    ],
+    "paper_answer": "20",
+    "answer_full": "5 columns of 4. 5 × 4 = 20",
+    "points": 1,
+    "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Use_arrays",
+     "title": "Use arrays",
+     "url": "/lessons/g2-use-arrays/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "arr"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "4",
+     "4": "5",
+     "12": "20"
+    },
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-use-arrays"
+   },
+   {
+    "id": "G4_NBT_3-part1-G2-2",
+    "n": 6,
+    "ccss": [
+     "2.OA.C.4"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.C.4",
+    "prompt": "Make 6 equal groups of 5. Draw them.",
+    "form_prompt": "Make 6 equal groups of 5. Draw them. There are ___ altogether.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "30",
+    "accept": [
+     "30"
+    ],
+    "paper_answer": "5 in each circle",
+    "answer_full": "5 in each circle · 30 altogether",
+    "points": 1,
+    "help": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "There are ___ altogether.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Multiplication_equal_groups",
+     "title": "Multiplication - equal groups",
+     "url": "/lessons/g2-multiplication-equal-groups/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "rings"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "5",
+     "4": "6",
+     "12": "30"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-multiplication-equal-groups"
+   },
+   {
+    "id": "G4_NBT_3-part1-G2-3",
+    "n": 7,
+    "ccss": [
+     "2.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.A.1",
+    "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+    "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "25",
+    "accept": [
+     "25"
+    ],
+    "paper_answer": "25",
+    "answer_full": "35 · 25",
+    "points": 1,
+    "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G2-3.png",
+    "source_lesson": {
+     "id": "G2_Two_step_word_problems",
+     "title": "Solve two-step word problems identifying both operations",
+     "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "steps2"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 3,
+    "rung": "g2-solve-two-step-word-problems-identifying-both-operations"
+   },
+   {
+    "id": "G4_NBT_3-part1-G2-4",
+    "n": 8,
+    "ccss": [
+     "2.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.A.1",
+    "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
+    "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "39",
+    "accept": [
+     "39"
+    ],
+    "paper_answer": "24 + 15 = ?",
+    "answer_full": "24 + 15 = ? · ? = 39",
+    "points": 1,
+    "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "24 + 15 = ? ? = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G2-4.png",
+    "source_lesson": {
+     "id": "G2_One_step_word_problems_bar_models",
+     "title": "Solve one-step word problems using bar models",
+     "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "25": "15",
+     "34": "24",
+     "59": "39"
+    },
+    "grade": "G2",
+    "skill": 4,
+    "rung": "g2-solve-one-step-word-problems-using-bar-models"
+   },
+   {
+    "id": "G4_NBT_3-part1-G3-1",
+    "n": 9,
+    "ccss": [
+     "3.NBT.A.3"
+    ],
+    "review": false,
+    "ccss_label": "3.NBT.A.3",
+    "prompt": "Find 71 × 3 in columns.",
+    "form_prompt": "Find 71 × 3 in columns.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "213",
+    "accept": [
+     "213"
+    ],
+    "paper_answer": "213",
+    "answer_full": "213",
+    "points": 1,
+    "help": "Say: \"Find 71 × 3 in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 71 × 3 in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Multiply_2digit_by_1digit",
+     "title": "Multiply a 2-digit number by a 1-digit number",
+     "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "SHORT"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   },
+   {
+    "id": "G4_NBT_3-part1-G3-2",
+    "n": 10,
+    "ccss": [
+     "3.OA.B.5"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.B.5",
+    "prompt": "Partition 63. Then divide by 3.",
+    "form_prompt": "Partition 63. Then divide by 3.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "60 and 3",
+    "accept": [
+     "60 and 3"
+    ],
+    "paper_answer": "60 and 3",
+    "answer_full": "60 and 3. 20 + 1 = 21",
+    "points": 1,
+    "help": "Say: \"Partition 63. Then divide by 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Partition 63. Then divide by 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Divide_2digit_by_1digit_1",
+     "title": "Divide a 2-digit number by a 1-digit number (1)",
+     "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pwd"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   },
+   {
+    "id": "G4_NBT_3-part1-G3-3",
+    "n": 11,
+    "ccss": [
+     "3.OA.D.8"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.D.8",
+    "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+    "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 0. 20; 14",
+    "accept": [
+     "2; 0. 20; 14",
+     "2, 0. 20, 14"
+    ],
+    "paper_answer": "14 oranges",
+    "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+    "points": 1,
+    "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "5 × 4 = ___ ___ − 6 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G3-3.png",
+    "source_lesson": {
+     "id": "G3_Two_step_word_problems_with_the_four_operations",
+     "title": "Two-step word problems with the four operations",
+     "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bar"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 3,
+    "rung": "g3-two-step-word-problems-with-the-four-operations"
+   },
+   {
+    "id": "G4_NBT_3-part1-G3-4",
+    "n": 12,
+    "ccss": [
+     "3.NBT.A.3"
+    ],
+    "review": false,
+    "ccss_label": "3.NBT.A.3",
+    "prompt": "Use the place value chart. Work out 21 × 10.",
+    "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "210",
+    "accept": [
+     "210"
+    ],
+    "paper_answer": "210",
+    "answer_full": "210",
+    "points": 1,
+    "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "21 × 10 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G3-4.png",
+    "source_lesson": {
+     "id": "G3_Multiply_by_10",
+     "title": "Multiply by 10",
+     "url": "/lessons/g3-multiply-by-10/",
+     "week": "W00",
+     "problem": "You Do 5",
+     "helper": "pvx"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "31": "21",
+     "310": "210"
+    },
+    "grade": "G3",
+    "skill": 4,
+    "rung": "g3-multiply-by-10"
+   }
+  ]
  }
 }

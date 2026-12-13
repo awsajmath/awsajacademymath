@@ -450,6 +450,12 @@ class Plan:
         if frac_unit and self.gn == 3: self.frac_sets = {F(x) for x in (2, 3, 4, 6, 8)}
         if frac_unit and self.gn == 4: self.frac_sets = {F(x) for x in (2, 3, 4, 5, 6, 8, 10, 12, 100)}
         fixed |= word_values(self.text)
+        # a fraction a/b whose parts are drawn as shapes (a bar of b parts drawn from a list, not from the number b):
+        # changing b in the words would leave the picture with the old number of parts ("Shade 2/3", bar of 5 parts)
+        if d.get('svg'):
+            for a_, b_ in re.findall(r'(?<![\d.])(\d+)\s*/\s*(\d+)(?![\d.])', self.text):
+                if 2 <= int(b_) <= 12 and int(b_) != 10 and F(int(b_)) not in S:
+                    fixed |= {F(int(a_)), F(int(b_))}           # (a reason here would keep every number: not set)
         low = ctx.lower()
         for w, n in (('triangle', 3), ('square', 4), ('rectangle', 4), ('quadrilateral', 4), ('pentagon', 5), ('hexagon', 6),
                      ('heptagon', 7), ('octagon', 8), ('cube', 6), ('week', 7)):
