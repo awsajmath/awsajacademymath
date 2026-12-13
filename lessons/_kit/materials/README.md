@@ -24,3 +24,15 @@ The per-student amount is the biggest single build in any problem's Concrete (ha
 = 8 rods, 15 cubes; "Put 3 cubes on each of 4 plates" = 12 cubes), rounded up to a tidy number and capped.
 Real-only objects (balance, jugs, meter stick, dice, 3D solids) are per group of 3 or 4.
 Items named only in the Support line get a default amount.
+
+## Printable materials and the one-PDF lesson kit (11 Dec)
+- `printables.js`: the printable library (top 15, Ana's order). A4 pages drawn as SVG in mm, true to size at 100%,
+  straight dashed cut lines edge to edge, round pieces in square cells. `perSheet` says how many pieces one copy gives;
+  `sheetsFor()` works out copies for the class (10 students + 1 teacher set). `variantFor()` picks the number line,
+  track, chart and place value mat that fit the lesson's grade and wording.
+- `print/<id>[_<variant>].pdf`: the pages, pre-rendered. Rebuild after changing printables.js:
+  `node lessons/_kit/materials/render_printables.js` (Playwright).
+- `print.html`: every printable item ticked; the teacher unticks what they have. **Print kit (one PDF)** builds one
+  PDF in the browser (pdf-lib from home/vendor): the materials list, one copy of each ticked printable, then one copy
+  of each ticked lesson paper. The list says how many copies to make (Tim, 11 Dec). Real objects stay on the list; ones with a paper stand-in can be ticked to print it.
+- `TODO.md`: the printables still to make.

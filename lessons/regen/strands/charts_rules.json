@@ -4,7 +4,7 @@
   "statistics-data",
   "measurement"
  ],
- "about": "Coverage rules for the chart types (lessons/regen/strands/charts.js): problems that READ a bar chart, a block diagram, a pictogram or tally marks. An add-on rules file: coverage_strands.load_rules puts these rules first in each strand named in addon_for. Every rule reads the words (anchored on the whole row) and, but for tally marks alone, the picture's own text (pic): a bar chart's scale, a pictogram's key, a tally chart's heading. Making a chart, Tiny, True or False and two-question problems are left out. Params: charts_params.py (the lesson's own chart).",
+ "about": "Coverage rules for the chart types (lessons/regen/strands/charts.js): problems that READ a bar chart, a block diagram, a pictogram or tally marks. An add-on rules file: coverage_strands.load_rules puts these rules first in each strand named in addon_for. Every rule reads the words (anchored on the whole row) and, but for tally marks alone, the picture's own text (pic): a bar chart's scale, a pictogram's key, a tally chart's heading. Making a chart, Tiny, True or False and two-question problems are left out. Params: charts_params.py (the lesson's own chart). G5 double bar charts (_yb56.dbar: two series and a key) read as chart_bar with S.f 'd'.",
  "rules": [
   {
    "type": "chart_bar",
@@ -40,6 +40,20 @@
    "pattern": "^(?:\\| )?(?:Circle the [\\w -]*?\\b(?:most|fewest|least|tallest)\\b[\\w -]*\\.|(?:Which|On which) [\\w -]*?\\b(?:most|least)\\b[\\w -]*\\? Circle\\.)(?: \\[PIC\\])? (?:\\| )?(?:[a-d]\\) [A-Za-z]+(?: [a-d]\\) [A-Za-z]+)+|[A-Za-z]+(?: [A-Za-z]+)+)$",
    "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
    "note": "most: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^Find the difference between [\\w' -]+? and [\\w' -]+? (?:in|on|for) [\\w' -]+?\\.(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "diff: a double bar chart (_yb56.dbar), the difference between the 2 series on one label"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^\\| Read the bar for [a-z]+\\. \\[PIC\\] [a-z]+$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "one: the Check box of the double bar chart lesson (_yb56.dbar with 1 series; the printed word after the picture)"
   },
   {
    "type": "chart_pict",

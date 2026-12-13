@@ -100,7 +100,7 @@
   // ---- the icon: on pages without the player's toolbar Full screen button
   const ICON = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
   const TIP = 'Open full screen in a new tab';
-  const hasBarButton = () => !!document.getElementById('sbar') || !!(window.AwsajBar && window.AwsajBar.on) || !!document.querySelector('[data-fulllink]');
+  const hasBarButton = () => !!document.getElementById('sbar') || !!document.querySelector('#apPen .ap-rfs, #apHdrFs') || !!(window.AwsajBar && window.AwsajBar.on) || !!document.querySelector('[data-fulllink]');
   let framed = false; try { framed = window.top !== window; } catch (e) { framed = true; }
   function addIcon() {
     document.querySelectorAll('[data-fulllink]').forEach(x => {          // a page's own toolbar button is the link

@@ -50,6 +50,16 @@
     var tight = Math.min(top, w / ems(0.6, 0.5));
     if (tight > fs * 1.15) { pad = 0.6; gap = 0.5; fs = tight; }
     fs = Math.max(13, fs);
+    var ch = p.choices;
+    if (ch.pre != null || ch.post != null) {
+      // circle a word in a printed sentence: the words around the items sit on the same line ("The melon is heavier / lighter than the apple.")
+      var len = (ch.pre || '').length + (ch.post || '').length + it.join(' / ').length + 4;
+      var sfs = Math.max(13, Math.min(cm * 37.8 * 0.62, w / (len * 0.55)));
+      return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + sfs.toFixed(1) + 'px;--cg:.35em;flex-wrap:wrap;font-weight:400">' +
+        (ch.pre ? '<span>' + esc(ch.pre) + '</span>' : '') + it.map(function (x, i) {
+          return (i ? '<span>/</span>' : '') + '<span class="rg-ci' + (key && i === ch.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
+            ' style="padding:.15em .3em;font-weight:700">' + esc(x) + LOOP + '</span>'; }).join('') + (ch.post ? '<span>' + esc(ch.post) + '</span>' : '') + '</div>';
+    }
     return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + fs.toFixed(1) + 'px;--cg:' + gap + 'em">' +
       it.map(function (x, i) {
         return '<span class="rg-ci' + (key && i === p.choices.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
@@ -255,7 +265,11 @@
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
         (side ? '<div class="rg-side">' + fr + '<div class="rg-pic">' + p.picture + '</div></div>' : (big ? '' : fr) +
         (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>')) +
-        (p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
+        // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
+        // circle the picture (choices.style 'picture', strands/compare.js): the things drawn are the choices; no answer
+        // row; the key's picture (meta.keyPicture) loops the right one in red
+        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">Teacher check: the drawing matches this clock.</div>' : '') :
+          p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
