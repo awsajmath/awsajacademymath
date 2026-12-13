@@ -2562,9 +2562,10 @@
    "G3"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -2576,9 +2577,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-use-arrays",
-      "lesson": "G1_Use_arrays",
-      "title": "Use arrays"
+      "slug": "g1-count-in-2s-5s-and-10s",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "title": "Count in 2s, 5s and 10s"
      },
      "G2": {
       "slug": "g2-use-arrays",
@@ -2586,9 +2587,9 @@
       "title": "Use arrays"
      },
      "G3": {
-      "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
-      "lesson": "G3_Multiply_2digit_by_1digit",
-      "title": "Multiply a 2-digit number by a 1-digit number"
+      "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+      "lesson": "G3_Properties_of_multiplication",
+      "title": "Properties of multiplication: commutative, identity and distributive"
      }
     }
    },
@@ -2602,9 +2603,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-count-in-2s-5s-and-10s",
-      "lesson": "G1_Count_in_2s_5s_and_10s",
-      "title": "Count in 2s, 5s and 10s"
+      "slug": "g1-flexibly-partition-numbers-to-100",
+      "lesson": "G1_Flexibly_partition_numbers_to_100",
+      "title": "Flexibly partition numbers to 100"
      },
      "G2": {
       "slug": "g2-multiplication-equal-groups",
@@ -2628,9 +2629,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-mixed-addition-and-subtraction",
-      "lesson": "G1_Mixed_addition_and_subtraction",
-      "title": "Mixed addition and subtraction"
+      "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+      "lesson": "G1_Word_problems_within_20_bar_models",
+      "title": "Solve one-step word problems within 20 using bar models"
      },
      "G2": {
       "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
@@ -2655,9 +2656,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-      "lesson": "G1_Word_problems_within_20_bar_models",
-      "title": "Solve one-step word problems within 20 using bar models"
+      "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+      "lesson": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+      "title": "Fact families - addition and subtraction bonds within 20"
      },
      "G2": {
       "slug": "g2-solve-one-step-word-problems-using-bar-models",
@@ -2674,25 +2675,19 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 5,
+   "warn": 4,
    "findings": [
     {
      "level": "WARN",
      "where": "G4.NBT.3 Part 1 1",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G1_Use_arrays as the lesson has it"
+     "msg": "no number to change: Exit ticket 2 of G1_Count_in_2s_5s_and_10s as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G4.NBT.3 Part 1 7",
      "rule": "numbers",
      "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G4.NBT.3 Part 1 9",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G3_Multiply_2digit_by_1digit as the lesson has it"
     },
     {
      "level": "WARN",
@@ -2713,143 +2708,94 @@
     "id": "G4_NBT_3-part1-G1-1",
     "n": 1,
     "ccss": [
-     "1.OA.C.5"
-    ],
-    "review": false,
-    "ccss_label": "1.OA.C.5",
-    "prompt": "How many counters?",
-    "form_prompt": "How many counters? 6 + 6 + 6 = (a) ___ 3 × 6 = (b) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "18; 18",
-    "accept": [
-     "18; 18",
-     "18, 18"
-    ],
-    "paper_answer": "18",
-    "answer_full": "18 · 3 × 6 = 18",
-    "points": 1,
-    "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"6 + 6 + 6 = blank 3 × 6 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"6 + 6 + 6 = blank 3 × 6 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "6 + 6 + 6 = ___ 3 × 6 = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-1.png",
-    "source_lesson": {
-     "id": "G1_Use_arrays",
-     "title": "Use arrays",
-     "url": "/lessons/g1-use-arrays/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "arr"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G1",
-    "skill": 1,
-    "rung": "g1-use-arrays"
-   },
-   {
-    "id": "G4_NBT_3-part1-G1-2",
-    "n": 2,
-    "ccss": [
      "1.NBT.A.1"
     ],
     "review": false,
     "ccss_label": "1.NBT.A.1",
-    "prompt": "Count in 5s. Fill in the missing numbers.",
-    "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
+    "prompt": "Count back in 10s from 82.",
+    "form_prompt": "Count back in 10s from 82. 82, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "85; 90",
+    "answer": "72; 62; 52",
     "accept": [
-     "85; 90",
-     "85, 90"
+     "72; 62; 52",
+     "72, 62, 52"
     ],
-    "paper_answer": "85, 90",
-    "answer_full": "85, 90",
+    "paper_answer": "72, 62, 52",
+    "answer_full": "72, 62, 52",
     "points": 1,
-    "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "70, 75, 80, ___ , ___ , 95",
+    "answer_line": "82, ___ , ___ , ___",
     "scoring": "auto",
     "picture": false,
-    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-2.png",
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-1.png",
     "source_lesson": {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
      "url": "/lessons/g1-count-in-2s-5s-and-10s/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "Exit ticket 2",
+     "helper": ""
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-count-in-2s-5s-and-10s"
+   },
+   {
+    "id": "G4_NBT_3-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.NBT.B.2"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.B.2",
+    "prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
+    "form_prompt": "Tiny says: “84 = 20 + 60.” Circle True or False.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "False",
+    "accept": [
+     "False",
+     "false"
+    ],
+    "paper_answer": "False",
+    "answer_full": "False. 20 + 60 = 80, not 84.",
+    "points": 1,
+    "help": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Tiny says: “84 = 20 + 60.” Circle True or False.\" Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "True False",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Flexibly_partition_numbers_to_100",
+     "title": "Flexibly partition numbers to 100",
+     "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
      "helper": ""
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "60": "70",
-     "85": "95",
-     "65": "75",
-     "70": "80",
-     "75": "85",
-     "80": "90"
+     "30": "20",
+     "40": "60",
+     "74": "84",
+     "70": "80"
     },
     "grade": "G1",
     "skill": 2,
-    "rung": "g1-count-in-2s-5s-and-10s"
+    "rung": "g1-flexibly-partition-numbers-to-100"
    },
    {
     "id": "G4_NBT_3-part1-G1-3",
     "n": 3,
-    "ccss": [
-     "1.NBT.C.4",
-     "1.OA.A.1"
-    ],
-    "review": false,
-    "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
-    "prompt": "Complete the bar model. Write + or −.",
-    "form_prompt": "Complete the bar model. Write + or −. 36 (a) ___ 13 = (b) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "−; 23",
-    "accept": [
-     "−; 23",
-     "−, 23"
-    ],
-    "paper_answer": "36 − 13 = 23",
-    "answer_full": "36 − 13 = 23",
-    "points": 1,
-    "help": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"36 blank 13 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete the bar model. Write + or −.\" Point to the picture. Read the answer line: \"36 blank 13 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "36 ___ 13 = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-3.png",
-    "source_lesson": {
-     "id": "G1_Mixed_addition_and_subtraction",
-     "title": "Mixed addition and subtraction",
-     "url": "/lessons/g1-mixed-addition-and-subtraction/",
-     "week": "W00",
-     "problem": "You Do 4",
-     "helper": "bar"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "23": "13",
-     "56": "36",
-     "33": "23"
-    },
-    "grade": "G1",
-    "skill": 3,
-    "rung": "g1-mixed-addition-and-subtraction"
-   },
-   {
-    "id": "G4_NBT_3-part1-G1-4",
-    "n": 4,
     "ccss": [
      "1.OA.A.1"
     ],
@@ -2873,7 +2819,7 @@
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-4.png",
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-3.png",
     "source_lesson": {
      "id": "G1_Word_problems_within_20_bar_models",
      "title": "Solve one-step word problems within 20 using bar models",
@@ -2889,8 +2835,53 @@
      "13": "14"
     },
     "grade": "G1",
-    "skill": 4,
+    "skill": 3,
     "rung": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   },
+   {
+    "id": "G4_NBT_3-part1-G1-4",
+    "n": 4,
+    "ccss": [
+     "1.OA.B.3",
+     "1.OA.B.4"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+    "prompt": "Complete the facts.",
+    "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "11",
+    "answer_full": "11 · 4",
+    "points": 1,
+    "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "4 + 7 = ___ 11 − 7 = ___",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G1-4.png",
+    "source_lesson": {
+     "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+     "title": "Fact families - addition and subtraction bonds within 20",
+     "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "PW"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "4",
+     "6": "7"
+    },
+    "grade": "G1",
+    "skill": 4,
+    "rung": "g1-fact-families-addition-and-subtraction-bonds-within-20"
    },
    {
     "id": "G4_NBT_3-part1-G2-1",
@@ -3073,42 +3064,44 @@
     "id": "G4_NBT_3-part1-G3-1",
     "n": 9,
     "ccss": [
-     "3.NBT.A.3"
+     "3.OA.B.5"
     ],
     "review": false,
-    "ccss_label": "3.NBT.A.3",
-    "prompt": "Find 71 × 3 in columns.",
-    "form_prompt": "Find 71 × 3 in columns.",
-    "form": "as on paper",
+    "ccss_label": "3.OA.B.5",
+    "prompt": "Complete.",
+    "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
     "kind": "number",
     "choices": [],
-    "answer": "213",
+    "answer": "1",
     "accept": [
-     "213"
+     "1"
     ],
-    "paper_answer": "213",
-    "answer_full": "213",
+    "paper_answer": "75",
+    "answer_full": "75",
     "points": 1,
-    "help": "Say: \"Find 71 × 3 in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find 71 × 3 in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Complete.\" Read the answer line: \"75 × 1 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete.\" Read the answer line: \"75 × 1 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "75 × 1 = ___",
     "scoring": "auto",
-    "picture": true,
+    "picture": false,
     "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G3-1.png",
     "source_lesson": {
-     "id": "G3_Multiply_2digit_by_1digit",
-     "title": "Multiply a 2-digit number by a 1-digit number",
-     "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+     "id": "G3_Properties_of_multiplication",
+     "title": "Properties of multiplication: commutative, identity and distributive",
+     "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
      "week": "W00",
-     "problem": "Exit ticket 2",
-     "helper": "SHORT"
+     "problem": "You Do 2",
+     "helper": ""
     },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
+    "how": "numbers changed",
+    "numbers_changed": {
+     "65": "75"
+    },
     "grade": "G3",
     "skill": 1,
-    "rung": "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+    "rung": "g3-properties-of-multiplication-commutative-identity-and-distributive"
    },
    {
     "id": "G4_NBT_3-part1-G3-2",
@@ -3201,22 +3194,22 @@
     ],
     "review": false,
     "ccss_label": "3.NBT.A.3",
-    "prompt": "Use the place value chart. Work out 21 × 10.",
-    "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+    "prompt": "Multiply.",
+    "form_prompt": "Multiply.",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "210",
+    "answer": "120",
     "accept": [
-     "210"
+     "120"
     ],
-    "paper_answer": "210",
-    "answer_full": "210",
+    "paper_answer": "120",
+    "answer_full": "120",
     "points": 1,
-    "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "21 × 10 = ___",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-multiplication-and-division-b/img/G4_NBT_3-part1-G3-4.png",
@@ -3225,13 +3218,14 @@
      "title": "Multiply by 10",
      "url": "/lessons/g3-multiply-by-10/",
      "week": "W00",
-     "problem": "You Do 5",
-     "helper": "pvx"
+     "problem": "You Do 4",
+     "helper": "vcol"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "31": "21",
-     "310": "210"
+     "5": "3",
+     "60": "40",
+     "300": "120"
     },
     "grade": "G3",
     "skill": 4,

@@ -2193,9 +2193,10 @@
    "G4"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -2212,9 +2213,9 @@
       "title": "Represent numbers to 1,000"
      },
      "G3": {
-      "slug": "g3-represent-numbers-to-1000",
-      "lesson": "G3_Represent_numbers_to_1000",
-      "title": "Represent numbers to 1,000"
+      "slug": "g3-multiply-by-10",
+      "lesson": "G3_Multiply_by_10",
+      "title": "Multiply by 10"
      },
      "G4": {
       "slug": "g4-numbers-to-1000000",
@@ -2238,9 +2239,9 @@
       "title": "Hundreds"
      },
      "G3": {
-      "slug": "g3-multiply-by-10",
-      "lesson": "G3_Multiply_by_10",
-      "title": "Multiply by 10"
+      "slug": "g3-round-to-the-nearest-100",
+      "lesson": "G3_Round_to_the_nearest_100",
+      "title": "Round to the nearest 100"
      },
      "G4": {
       "slug": "g4-powers-of-10",
@@ -2252,14 +2253,8 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 2,
+   "warn": 1,
    "findings": [
-    {
-     "level": "WARN",
-     "where": "G5.NBT.1 Part 1 3",
-     "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Represent_numbers_to_1000 as the lesson has it"
-    },
     {
      "level": "WARN",
      "where": "G5.NBT.1 Part 1 5",
@@ -2364,54 +2359,12 @@
     "id": "G5_NBT_1-part1-G3-1",
     "n": 3,
     "ccss": [
-     "2.NBT.A.1",
-     "2.NBT.A.3"
-    ],
-    "review": true,
-    "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
-    "prompt": "Count the candies.",
-    "form_prompt": "Count the candies. The number is ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "243",
-    "accept": [
-     "243"
-    ],
-    "paper_answer": "243",
-    "answer_full": "243",
-    "points": 1,
-    "help": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "The number is ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-part1-G3-1.png",
-    "source_lesson": {
-     "id": "G3_Represent_numbers_to_1000",
-     "title": "Represent numbers to 1,000",
-     "url": "/lessons/g3-represent-numbers-to-1000/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "objects_hto"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G3",
-    "skill": 1,
-    "rung": "g3-represent-numbers-to-1000"
-   },
-   {
-    "id": "G5_NBT_1-part1-G3-2",
-    "n": 4,
-    "ccss": [
      "3.NBT.A.3"
     ],
     "review": false,
     "ccss_label": "3.NBT.A.3",
-    "prompt": "Use the place value chart. Work out 21 × 10.",
-    "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+    "prompt": "Multiply.",
+    "form_prompt": "Multiply.",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
@@ -2422,29 +2375,74 @@
     "paper_answer": "210",
     "answer_full": "210",
     "points": 1,
-    "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "21 × 10 = ___",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-part1-G3-2.png",
+    "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-part1-G3-1.png",
     "source_lesson": {
      "id": "G3_Multiply_by_10",
      "title": "Multiply by 10",
      "url": "/lessons/g3-multiply-by-10/",
      "week": "W00",
-     "problem": "You Do 5",
-     "helper": "pvx"
+     "problem": "You Do 4",
+     "helper": "vcol"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "31": "21",
-     "310": "210"
+     "5": "3",
+     "60": "70",
+     "300": "210"
+    },
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-multiply-by-10"
+   },
+   {
+    "id": "G5_NBT_1-part1-G3-2",
+    "n": 4,
+    "ccss": [
+     "3.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.NBT.A.1",
+    "prompt": "Round 743 to the nearest 100.",
+    "form_prompt": "Round 743 to the nearest 100. 743 is between (a) ___ and (b) ___ . 743 rounds to (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "700; 800; 700",
+    "accept": [
+     "700; 800; 700",
+     "700, 800, 700"
+    ],
+    "paper_answer": "743 is between 700 and 800",
+    "answer_full": "743 is between 700 and 800. It rounds to 700.",
+    "points": 1,
+    "help": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "743 is between ___ and ___ . 743 rounds to ___",
+    "scoring": "teacher",
+    "picture": false,
+    "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "url": "/lessons/g3-round-to-the-nearest-100/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "713": "743"
     },
     "grade": "G3",
     "skill": 2,
-    "rung": "g3-multiply-by-10"
+    "rung": "g3-round-to-the-nearest-100"
    },
    {
     "id": "G5_NBT_1-part1-G4-1",

@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.G.A.2"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Area_as_multiplication",
      "title": "Area as multiplication",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.A",
@@ -52,7 +52,7 @@
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -63,7 +63,7 @@
     {
      "id": "G3_Perimeter_on_a_grid",
      "title": "Perimeter on a grid",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "3.MD.D.8"
      ],
@@ -72,7 +72,7 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W21",
+     "week": "W19",
      "codes": [
       "3.MD.D.8"
      ],
@@ -81,7 +81,7 @@
     {
      "id": "G3_Perimeter_of_rectilinear_shapes",
      "title": "Perimeter of rectilinear shapes",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.D.8"
      ],
@@ -90,7 +90,7 @@
     {
      "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
      "title": "Find missing lengths in rectilinear shapes",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.D.8"
      ],
@@ -99,7 +99,7 @@
     {
      "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
      "title": "Calculate the perimeter of rectilinear shapes",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.D.8"
      ],
@@ -108,7 +108,7 @@
     {
      "id": "G3_Perimeter_of_regular_polygons",
      "title": "Perimeter of regular polygons",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.D.8"
      ],
@@ -117,7 +117,7 @@
     {
      "id": "G3_Perimeter_of_polygons",
      "title": "Perimeter of polygons",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "3.MD.D.8"
      ],
@@ -126,7 +126,7 @@
     {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "3.MD.A.2"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -183,31 +183,31 @@
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W20) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W19) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W21) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W19) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter of rectilinear shapes\" (G3_Perimeter_of_rectilinear_shapes, W21) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Perimeter of rectilinear shapes\" (G3_Perimeter_of_rectilinear_shapes, W20) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Perimeter of regular polygons\" (G3_Perimeter_of_regular_polygons, W21) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Perimeter of regular polygons\" (G3_Perimeter_of_regular_polygons, W20) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Standard",
       "rule": "sampled",
-      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W28) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Build a line plot from inch measurements\" (G3_Build_a_line_plot_from_inch_measurements, W27) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -216,7 +216,7 @@
      "name": "Pre-assessment",
      "paper": "g3-length-and-perimeter/standard-pre.pdf",
      "key": "g3-length-and-perimeter/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -225,6 +225,8 @@
        "ccss": [
         "3.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
        "form_prompt": "What fraction of the area is the shaded part?",
        "form": "as on paper",
@@ -243,12 +245,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "rparts"
        },
@@ -262,6 +264,8 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
        "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
@@ -280,12 +284,12 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -303,15 +307,17 @@
         "3.MD.C.7",
         "3.MD.C.7.C"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of each part. Add.",
        "form_prompt": "Find the area of each part. Add.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "32",
+       "answer": "A = 20",
        "accept": [
-        "32",
-        "A = 20"
+        "A = 20",
+        "a = 20"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -322,12 +328,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "SPL"
        },
@@ -340,6 +346,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "Find the missing side.",
        "form_prompt": "Find the missing side. ___ m",
        "form": "as on paper",
@@ -358,12 +366,12 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
         "url": "/lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "rect"
        },
@@ -378,6 +386,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
        "form_prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -396,12 +406,12 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -418,6 +428,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "Find the perimeter of the triangle.",
        "form_prompt": "Find the perimeter of the triangle. Perimeter = ___ cm",
        "form": "as on paper",
@@ -436,12 +448,12 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
         "url": "/lessons/g3-perimeter-of-polygons/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "tri"
        },
@@ -458,6 +470,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
        "prompt": "Read the mass.",
        "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
@@ -476,12 +490,12 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -497,6 +511,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Measure the pencil to the nearest half inch.",
        "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
        "form": "as on paper",
@@ -515,7 +531,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-pre-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -530,7 +546,9 @@
         "5": "6"
        }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -545,6 +563,8 @@
        "ccss": [
         "3.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
        "form_prompt": "What fraction of the area is the shaded part?",
        "form": "as on paper",
@@ -563,12 +583,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "cparts"
        },
@@ -582,6 +602,8 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
        "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
@@ -600,12 +622,12 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -623,15 +645,17 @@
         "3.MD.C.7",
         "3.MD.C.7.C"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of the L shape.",
        "form_prompt": "Find the area of the L shape.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "24",
+       "answer": "A = 6 × 2 = 12",
        "accept": [
-        "24",
-        "A = 6 × 2 = 12"
+        "A = 6 × 2 = 12",
+        "a = 6 × 2 = 12"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -642,12 +666,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "lshape"
        },
@@ -660,6 +684,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "Find the missing side.",
        "form_prompt": "Find the missing side. ___ m",
        "form": "as on paper",
@@ -678,12 +704,12 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
         "url": "/lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "rect"
        },
@@ -698,6 +724,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
        "form_prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -716,12 +744,12 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -738,6 +766,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "Find the perimeter of the triangle.",
        "form_prompt": "Find the perimeter of the triangle. Perimeter = ___ cm",
        "form": "as on paper",
@@ -756,12 +786,12 @@
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
         "url": "/lessons/g3-perimeter-of-polygons/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "tri"
        },
@@ -777,6 +807,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
        "prompt": "Read the mass.",
        "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
@@ -795,12 +827,12 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -816,6 +848,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Measure the pencil to the nearest half inch.",
        "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
        "form": "as on paper",
@@ -834,7 +868,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-standard-post-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -856,12 +890,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.G.A.2"
      ],
@@ -870,7 +904,7 @@
     {
      "id": "G3_Area_as_multiplication",
      "title": "Area as multiplication",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.A",
@@ -881,7 +915,7 @@
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -892,7 +926,7 @@
     {
      "id": "G3_Perimeter_on_a_grid",
      "title": "Perimeter on a grid",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.D.8"
      ],
@@ -901,7 +935,16 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W22",
+     "week": "W20",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Perimeter_of_rectilinear_shapes",
+     "title": "Perimeter of rectilinear shapes",
+     "week": "W21",
      "codes": [
       "3.MD.D.8"
      ],
@@ -910,11 +953,11 @@
     {
      "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
      "title": "Calculate the perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
@@ -928,7 +971,7 @@
     {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -937,7 +980,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -946,7 +989,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -965,6 +1008,12 @@
       "where": "G3.MD.2 Priority pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.2 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -992,6 +1041,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.MD.2 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.MD.2 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
@@ -1000,7 +1055,13 @@
       "level": "WARN",
       "where": "G3.MD.2 Priority",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W20) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Calculate the perimeter of rectilinear shapes\" (G3_Calculate_the_perimeter_of_rectilinear_shapes, W21) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1009,7 +1070,7 @@
      "name": "Pre-assessment",
      "paper": "g3-length-and-perimeter/priority-pre.pdf",
      "key": "g3-length-and-perimeter/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 7,
      "minutes": 8,
      "items": [
       {
@@ -1018,6 +1079,8 @@
        "ccss": [
         "3.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
        "form_prompt": "What fraction of the area is the shaded part?",
        "form": "as on paper",
@@ -1036,12 +1099,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "rparts"
        },
@@ -1055,6 +1118,8 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
        "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
@@ -1073,12 +1138,12 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -1096,15 +1161,17 @@
         "3.MD.C.7",
         "3.MD.C.7.C"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of each part. Add.",
        "form_prompt": "Find the area of each part. Add.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "32",
+       "answer": "A = 20",
        "accept": [
-        "32",
-        "A = 20"
+        "A = 20",
+        "a = 20"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -1115,12 +1182,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "SPL"
        },
@@ -1133,6 +1200,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "The perimeter is 30 cm. Find the width.",
        "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
        "form": "as on paper",
@@ -1151,12 +1220,12 @@
        "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "rect"
        },
@@ -1169,39 +1238,37 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "22",
+       "answer": "24",
        "accept": [
-        "22"
+        "24"
        ],
-       "paper_answer": "22 cm",
-       "answer_full": "22 cm",
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
        "points": 1,
-       "help": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-5.png",
+       "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-5.png",
        "source_lesson": {
-        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-        "title": "Calculate the perimeter of rectilinear shapes",
-        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lab"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "8",
-        "24": "22"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_MD_2-priority-pre-6",
@@ -1209,6 +1276,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
        "prompt": "Read the mass.",
        "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
@@ -1227,7 +1296,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1248,6 +1317,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Measure the pencil to the nearest half inch.",
        "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
        "form": "as on paper",
@@ -1266,12 +1337,12 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -1287,6 +1358,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Find how many sticks are 1 3/4 inches long.",
        "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
        "form": "as on paper",
@@ -1305,19 +1378,21 @@
        "answer_line": "___ sticks",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-pre-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "lplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -1332,6 +1407,8 @@
        "ccss": [
         "3.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
        "form_prompt": "What fraction of the area is the shaded part?",
        "form": "as on paper",
@@ -1350,12 +1427,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "cparts"
        },
@@ -1369,6 +1446,8 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
        "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
@@ -1387,12 +1466,12 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -1410,15 +1489,17 @@
         "3.MD.C.7",
         "3.MD.C.7.C"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of the L shape.",
        "form_prompt": "Find the area of the L shape.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "24",
+       "answer": "A = 6 × 2 = 12",
        "accept": [
-        "24",
-        "A = 6 × 2 = 12"
+        "A = 6 × 2 = 12",
+        "a = 6 × 2 = 12"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -1429,12 +1510,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "lshape"
        },
@@ -1447,6 +1528,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
        "form": "as on paper",
@@ -1465,12 +1548,12 @@
        "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -1483,39 +1566,37 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter. 1 square = 1 cm.",
+       "form_prompt": "Find the perimeter. 1 square = 1 cm. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "32",
+       "answer": "14",
        "accept": [
-        "32"
+        "14"
        ],
-       "paper_answer": "32 cm",
-       "answer_full": "32 cm",
+       "paper_answer": "14 cm",
+       "answer_full": "14 cm",
        "points": 1,
-       "help": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-5.png",
+       "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-5.png",
        "source_lesson": {
-        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-        "title": "Calculate the perimeter of rectilinear shapes",
-        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "gridshape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7",
-        "7": "9",
-        "24": "32"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_MD_2-priority-post-6",
@@ -1523,6 +1604,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
        "prompt": "Read the mass.",
        "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
@@ -1541,7 +1624,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1562,6 +1645,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Measure the pencil to the nearest half inch.",
        "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
        "form": "as on paper",
@@ -1580,12 +1665,12 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -1601,6 +1686,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Find how many crayons are 3 inches long.",
        "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
        "form": "as on paper",
@@ -1619,12 +1706,12 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-priority-post-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "lplot"
        },
@@ -1638,12 +1725,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W27",
    "lessons": [
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.G.A.2"
      ],
@@ -1652,7 +1739,7 @@
     {
      "id": "G3_Area_as_multiplication",
      "title": "Area as multiplication",
-     "week": "W20",
+     "week": "W19",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.A",
@@ -1663,7 +1750,7 @@
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -1674,7 +1761,7 @@
     {
      "id": "G3_Perimeter_on_a_grid",
      "title": "Perimeter on a grid",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.D.8"
      ],
@@ -1683,7 +1770,16 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W22",
+     "week": "W21",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Perimeter_of_rectilinear_shapes",
+     "title": "Perimeter of rectilinear shapes",
+     "week": "W21",
      "codes": [
       "3.MD.D.8"
      ],
@@ -1692,16 +1788,16 @@
     {
      "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
      "title": "Calculate the perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "3.MD.A.2"
      ],
@@ -1710,7 +1806,7 @@
     {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -1719,7 +1815,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -1728,7 +1824,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -1747,6 +1843,12 @@
       "where": "G3.MD.2 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.2 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1774,6 +1876,12 @@
      },
      {
       "level": "WARN",
+      "where": "G3.MD.2 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G3.MD.2 Essential post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
@@ -1782,7 +1890,13 @@
       "level": "WARN",
       "where": "G3.MD.2 Essential",
       "rule": "sampled",
-      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W21) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W20) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.2 Essential",
+      "rule": "sampled",
+      "msg": "\"Calculate the perimeter of rectilinear shapes\" (G3_Calculate_the_perimeter_of_rectilinear_shapes, W21) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1791,7 +1905,7 @@
      "name": "Pre-assessment",
      "paper": "g3-length-and-perimeter/essential-pre.pdf",
      "key": "g3-length-and-perimeter/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 7,
      "minutes": 8,
      "items": [
       {
@@ -1800,6 +1914,8 @@
        "ccss": [
         "3.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
        "form_prompt": "What fraction of the area is the shaded part?",
        "form": "as on paper",
@@ -1818,12 +1934,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "rparts"
        },
@@ -1837,6 +1953,8 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
        "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
@@ -1855,12 +1973,12 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -1878,15 +1996,17 @@
         "3.MD.C.7",
         "3.MD.C.7.C"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of each part. Add.",
        "form_prompt": "Find the area of each part. Add.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "32",
+       "answer": "A = 20",
        "accept": [
-        "32",
-        "A = 20"
+        "A = 20",
+        "a = 20"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -1897,12 +2017,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "SPL"
        },
@@ -1915,6 +2035,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "The perimeter is 30 cm. Find the width.",
        "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
        "form": "as on paper",
@@ -1933,12 +2055,12 @@
        "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "rect"
        },
@@ -1951,39 +2073,37 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "22",
+       "answer": "24",
        "accept": [
-        "22"
+        "24"
        ],
-       "paper_answer": "22 cm",
-       "answer_full": "22 cm",
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
        "points": 1,
-       "help": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-5.png",
+       "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-5.png",
        "source_lesson": {
-        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-        "title": "Calculate the perimeter of rectilinear shapes",
-        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "lab"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "7": "8",
-        "24": "22"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_MD_2-essential-pre-6",
@@ -1991,6 +2111,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
        "prompt": "Read the mass.",
        "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
@@ -2009,12 +2131,12 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -2030,6 +2152,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Measure the pencil to the nearest half inch.",
        "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
        "form": "as on paper",
@@ -2048,12 +2172,12 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -2069,6 +2193,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Find how many sticks are 1 3/4 inches long.",
        "form_prompt": "Find how many sticks are 1 3/4 inches long. ___ sticks",
        "form": "as on paper",
@@ -2087,19 +2213,21 @@
        "answer_line": "___ sticks",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-pre-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "lplot"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -2114,6 +2242,8 @@
        "ccss": [
         "3.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
        "form_prompt": "What fraction of the area is the shaded part?",
        "form": "as on paper",
@@ -2132,12 +2262,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 2",
         "helper": "cparts"
        },
@@ -2151,6 +2281,8 @@
         "3.MD.C.7",
         "3.MD.C.7.A"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
        "prompt": "Find the area.",
        "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
@@ -2169,12 +2301,12 @@
        "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W20",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -2192,15 +2324,17 @@
         "3.MD.C.7",
         "3.MD.C.7.C"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
        "prompt": "Find the area of the L shape.",
        "form_prompt": "Find the area of the L shape.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "24",
+       "answer": "A = 6 × 2 = 12",
        "accept": [
-        "24",
-        "A = 6 × 2 = 12"
+        "A = 6 × 2 = 12",
+        "a = 6 × 2 = 12"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -2211,12 +2345,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "lshape"
        },
@@ -2229,6 +2363,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
        "form": "as on paper",
@@ -2247,12 +2383,12 @@
        "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -2265,39 +2401,37 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Find the perimeter. 1 square = 1 cm.",
+       "form_prompt": "Find the perimeter. 1 square = 1 cm. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "32",
+       "answer": "14",
        "accept": [
-        "32"
+        "14"
        ],
-       "paper_answer": "32 cm",
-       "answer_full": "32 cm",
+       "paper_answer": "14 cm",
+       "answer_full": "14 cm",
        "points": 1,
-       "help": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-5.png",
+       "picture": true,
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-5.png",
        "source_lesson": {
-        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-        "title": "Calculate the perimeter of rectilinear shapes",
-        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "gridshape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7",
-        "7": "9",
-        "24": "32"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_MD_2-essential-post-6",
@@ -2305,6 +2439,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "3.MD.A.2",
        "prompt": "Read the mass.",
        "form_prompt": "Read the mass. ___ g",
        "form": "as on paper",
@@ -2323,12 +2459,12 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-6.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -2344,6 +2480,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Measure the pencil to the nearest half inch.",
        "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
        "form": "as on paper",
@@ -2362,12 +2500,12 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-7.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -2383,6 +2521,8 @@
        "ccss": [
         "3.MD.B.4"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
        "prompt": "Find how many crayons are 3 inches long.",
        "form_prompt": "Find how many crayons are 3 inches long. ___ crayons",
        "form": "as on paper",
@@ -2401,12 +2541,12 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-length-and-perimeter/paper/G3_MD_2-essential-post-8.png",
+       "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "lplot"
        },
@@ -2417,5 +2557,691 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "K",
+   "G1",
+   "G2"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G3_Partition_shapes_into_equal_areas",
+    "key_title": "Partition shapes into equal areas",
+    "key_slug": "g3-partition-shapes-into-equal-areas",
+    "ccss": [
+     "3.G.A.2"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-equal-parts",
+      "lesson": "K_Equal_parts",
+      "title": "Equal parts"
+     },
+     "G1": {
+      "slug": "g1-recognise-a-quarter",
+      "lesson": "G1_Recognise_a_quarter",
+      "title": "Recognize a quarter"
+     },
+     "G2": {
+      "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+      "lesson": "G2_Partition_rectangle_rows_columns_squares",
+      "title": "Partition a rectangle into rows and columns of squares"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G3_Area_as_multiplication",
+    "key_title": "Area as multiplication",
+    "key_slug": "g3-area-as-multiplication",
+    "ccss": [
+     "3.MD.C.7",
+     "3.MD.C.7.A",
+     "3.MD.C.7.B"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-compose-shapes-from-smaller-shapes",
+      "lesson": "K_Compose_shapes",
+      "title": "Compose shapes from smaller shapes"
+     },
+     "G1": {
+      "slug": "g1-compose-and-recompose-shapes",
+      "lesson": "G1_Compose_and_recompose_shapes",
+      "title": "Compose and recompose shapes"
+     },
+     "G2": {
+      "slug": "g2-solve-shorter-by-problems-using-bar-models",
+      "lesson": "G2_Solve_shorter_by_problems_bar_models",
+      "title": "Solve 'shorter by' problems using bar models"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G3_Measure_and_estimate_mass_and_liquid_volume",
+    "key_title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+    "key_slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "ccss": [
+     "3.MD.A.2"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-measure-capacity",
+      "lesson": "K_Measure_capacity",
+      "title": "Measure capacity"
+     },
+     "G1": {
+      "slug": "g1-measure-in-centimetres",
+      "lesson": "G1_Measure_in_centimetres",
+      "title": "Measure length with cubes"
+     },
+     "G2": {
+      "slug": "g2-use-scales",
+      "lesson": "G2_Use_scales",
+      "title": "Use scales"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G3_Measure_to_the_half_and_quarter_inch",
+    "key_title": "Measure to the half and quarter inch",
+    "key_slug": "g3-measure-to-the-half-and-quarter-inch",
+    "ccss": [
+     "3.MD.B.4"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-measure-length-using-objects",
+      "lesson": "K_Measure_length_using_objects",
+      "title": "Measure length using objects"
+     },
+     "G1": {
+      "slug": "g1-order-lengths-and-heights",
+      "lesson": "G1_Order_lengths_and_heights",
+      "title": "Order lengths and heights"
+     },
+     "G2": {
+      "slug": "g2-measure-and-estimate-in-inches-and-feet",
+      "lesson": "G2_Measure_estimate_inches_feet",
+      "title": "Measure and estimate in inches and feet"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 6,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G3.MD.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Measure_length_using_objects as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.2 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.2 Part 1 8",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.2 Part 1 9",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G3_MD_2-part1-K-1",
+    "n": 1,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Are the groups equal? Circle.",
+    "form_prompt": "Are the groups equal? Circle.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "Yes",
+     "No"
+    ],
+    "answer": "Yes",
+    "accept": [
+     "Yes",
+     "yes"
+    ],
+    "paper_answer": "Yes",
+    "answer_full": "Yes. 4 and 4.",
+    "points": 1,
+    "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Equal_parts",
+     "title": "Equal parts",
+     "url": "/lessons/k-equal-parts/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "plates"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-equal-parts"
+   },
+   {
+    "id": "G3_MD_2-part1-K-2",
+    "n": 2,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Circle the shape the 2 triangles make.",
+    "form_prompt": "Circle the shape the 2 triangles make.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "circle",
+     "rectangle"
+    ],
+    "answer": "rectangle",
+    "accept": [
+     "rectangle"
+    ],
+    "paper_answer": "rectangle",
+    "answer_full": "rectangle",
+    "points": 1,
+    "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "circle rectangle",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Compose_shapes",
+     "title": "Compose shapes from smaller shapes",
+     "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "join"
+    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-compose-shapes-from-smaller-shapes"
+   },
+   {
+    "id": "G3_MD_2-part1-K-3",
+    "n": 3,
+    "ccss": [
+     "K.MD.A.1",
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.1 · K.MD.A.2",
+    "prompt": "Count the full cups.",
+    "form_prompt": "Count the full cups. The capacity is ___ cups.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "4",
+    "answer_full": "4",
+    "points": 1,
+    "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "The capacity is ___ cups.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-K-3.png",
+    "source_lesson": {
+     "id": "K_Measure_capacity",
+     "title": "Measure capacity",
+     "url": "/lessons/k-measure-capacity/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "cups_fill"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "4"
+    },
+    "grade": "K",
+    "skill": 3,
+    "rung": "k-measure-capacity"
+   },
+   {
+    "id": "G3_MD_2-part1-K-4",
+    "n": 4,
+    "ccss": [
+     "K.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.1",
+    "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "No",
+    "accept": [
+     "No",
+     "no"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. The pen does not start level. It is 4 cubes long.",
+    "points": 1,
+    "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-K-4.png",
+    "source_lesson": {
+     "id": "K_Measure_length_using_objects",
+     "title": "Measure length using objects",
+     "url": "/lessons/k-measure-length-using-objects/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "meas"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 4,
+    "rung": "k-measure-length-using-objects"
+   },
+   {
+    "id": "G3_MD_2-part1-G1-1",
+    "n": 5,
+    "ccss": [
+     "1.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.3",
+    "prompt": "Does this show a quarter? Circle.",
+    "form_prompt": "Does this show a quarter? Circle.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "No",
+    "accept": [
+     "No",
+     "no"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. The parts are not equal.",
+    "points": 1,
+    "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Recognise_a_quarter",
+     "title": "Recognize a quarter",
+     "url": "/lessons/g1-recognise-a-quarter/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "rect_parts"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-recognise-a-quarter"
+   },
+   {
+    "id": "G3_MD_2-part1-G1-2",
+    "n": 6,
+    "ccss": [
+     "1.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.2",
+    "prompt": "Count the cubes.",
+    "form_prompt": "Count the cubes.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "4 cubes",
+    "answer_full": "4 cubes",
+    "points": 1,
+    "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "url": "/lessons/g1-compose-and-recompose-shapes/",
+     "week": "W00",
+     "problem": "You Do 3",
+     "helper": "cubes"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "4"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-compose-and-recompose-shapes"
+   },
+   {
+    "id": "G3_MD_2-part1-G1-3",
+    "n": 7,
+    "ccss": [
+     "1.MD.A.2",
+     "1.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.MD.A.2 · 1.MD.A.1",
+    "prompt": "How many cubes long is the marker?",
+    "form_prompt": "How many cubes long is the marker?",
+    "form": "as on paper",
+    "kind": "measure",
+    "choices": [],
+    "answer": "8 cubes",
+    "accept": [
+     "8 cubes",
+     "8"
+    ],
+    "paper_answer": "8 cubes",
+    "answer_full": "8 cubes",
+    "points": 1,
+    "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G1-3.png",
+    "source_lesson": {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "url": "/lessons/g1-measure-in-centimetres/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "hm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "9": "8"
+    },
+    "grade": "G1",
+    "skill": 3,
+    "rung": "g1-measure-in-centimetres"
+   },
+   {
+    "id": "G3_MD_2-part1-G1-4",
+    "n": 8,
+    "ccss": [
+     "1.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.MD.A.1",
+    "prompt": "Order the lines from longest to shortest. Write the letters.",
+    "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "B; A; C",
+    "accept": [
+     "B; A; C",
+     "B, A, C",
+     "b; a; c"
+    ],
+    "paper_answer": "B, A, C",
+    "answer_full": "B, A, C",
+    "points": 1,
+    "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G1-4.png",
+    "source_lesson": {
+     "id": "G1_Order_lengths_and_heights",
+     "title": "Order lengths and heights",
+     "url": "/lessons/g1-order-lengths-and-heights/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "lines_abc"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 4,
+    "rung": "g1-order-lengths-and-heights"
+   },
+   {
+    "id": "G3_MD_2-part1-G2-1",
+    "n": 9,
+    "ccss": [
+     "2.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.2",
+    "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+    "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 5; 10",
+    "accept": [
+     "2; 5; 10",
+     "2, 5, 10"
+    ],
+    "paper_answer": "2 rows of 5",
+    "answer_full": "2 rows of 5 · 10 squares",
+    "points": 1,
+    "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ rows ___ in each row ___ squares",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "rect_grid"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   },
+   {
+    "id": "G3_MD_2-part1-G2-2",
+    "n": 10,
+    "ccss": [
+     "2.MD.B.5"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.B.5",
+    "prompt": "The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.",
+    "form_prompt": "The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw. 48 + / − 14 = ? ? = ___ cm",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "34",
+    "accept": [
+     "34"
+    ],
+    "paper_answer": "48 − 14 = ?",
+    "answer_full": "48 − 14 = ? · ? = 34 cm",
+    "points": 1,
+    "help": "Say: \"The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.\" Point to the picture. Read the answer line: \"48 + / − 14 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.\" Point to the picture. Read the answer line: \"48 + / − 14 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "48 + / − 14 = ? ? = ___ cm",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Solve_shorter_by_problems_bar_models",
+     "title": "Solve 'shorter by' problems using bar models",
+     "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "cmp"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "24": "14",
+     "58": "48"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-solve-shorter-by-problems-using-bar-models"
+   },
+   {
+    "id": "G3_MD_2-part1-G2-3",
+    "n": 11,
+    "ccss": [
+     "2.MD.B.6"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.B.6",
+    "prompt": "Write the number the arrow points to.",
+    "form_prompt": "Write the number the arrow points to.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "60",
+    "accept": [
+     "60"
+    ],
+    "paper_answer": "60",
+    "answer_full": "60",
+    "points": 1,
+    "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G2-3.png",
+    "source_lesson": {
+     "id": "G2_Use_scales",
+     "title": "Use scales",
+     "url": "/lessons/g2-use-scales/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "nline"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "6",
+     "40": "60"
+    },
+    "grade": "G2",
+    "skill": 3,
+    "rung": "g2-use-scales"
+   },
+   {
+    "id": "G3_MD_2-part1-G2-4",
+    "n": 12,
+    "ccss": [
+     "2.MD.A.3"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.A.3",
+    "prompt": "Find the length of the crayon.",
+    "form_prompt": "Find the length of the crayon. ___ inches",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "5",
+    "accept": [
+     "5"
+    ],
+    "paper_answer": "5 inches",
+    "answer_full": "5 inches",
+    "points": 1,
+    "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ inches",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-part1-G2-4.png",
+    "source_lesson": {
+     "id": "G2_Measure_estimate_inches_feet",
+     "title": "Measure and estimate in inches and feet",
+     "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "ruler"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "5"
+    },
+    "grade": "G2",
+    "skill": 4,
+    "rung": "g2-measure-and-estimate-in-inches-and-feet"
+   }
+  ]
  }
 }

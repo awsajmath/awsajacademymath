@@ -293,7 +293,7 @@
      "name": "Post-assessment",
      "paper": "g5-shape/standard-post.pdf",
      "key": "g5-shape/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "items": [
       {
@@ -437,14 +437,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -465,8 +464,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        }
       }
      ]
@@ -742,7 +742,7 @@
      "name": "Post-assessment",
      "paper": "g5-shape/priority-post.pdf",
      "key": "g5-shape/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "items": [
       {
@@ -886,14 +886,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -914,8 +913,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        }
       }
      ]
@@ -1191,7 +1191,7 @@
      "name": "Post-assessment",
      "paper": "g5-shape/essential-post.pdf",
      "key": "g5-shape/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "items": [
       {
@@ -1335,14 +1335,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -1363,8 +1362,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        }
       }
      ]
@@ -1380,9 +1380,10 @@
    "G4"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -1421,9 +1422,9 @@
     ],
     "rungs": {
      "G2": {
-      "slug": "g2-parallel-and-perpendicular",
-      "lesson": "G2_Parallel_and_perpendicular",
-      "title": "Parallel and perpendicular"
+      "slug": "g2-draw-polygons",
+      "lesson": "G2_Draw_polygons",
+      "title": "Draw polygons"
      },
      "G3": {
       "slug": "g3-triangles",
@@ -1440,7 +1441,7 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 5,
+   "warn": 6,
    "findings": [
     {
      "level": "WARN",
@@ -1452,7 +1453,7 @@
      "level": "WARN",
      "where": "G5.G.1 Part 1 2",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Parallel_and_perpendicular as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1465,6 +1466,12 @@
      "where": "G5.G.1 Part 1 4",
      "rule": "numbers",
      "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.G.1 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 3 of G4_Read_and_plot_coordinates as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1524,8 +1531,8 @@
     ],
     "review": false,
     "ccss_label": "2.G.A.1",
-    "prompt": "Circle the word for each pair of lines.",
-    "form_prompt": "Circle the word for each pair of lines. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "prompt": "Draw a rectangle that is not a square.",
+    "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
     "form": "paper",
     "kind": "number",
     "choices": [],
@@ -1533,29 +1540,29 @@
     "accept": [
      "1"
     ],
-    "paper_answer": "A: parallel",
-    "answer_full": "A: parallel. B: perpendicular.",
+    "paper_answer": "Any rectangle with 2 long and 2 short sides",
+    "answer_full": "Any rectangle with 2 long and 2 short sides.",
     "points": 1,
-    "help": "Say: \"Circle the word for each pair of lines.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Circle the word for each pair of lines.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "A: parallel perpendicular B: parallel perpendicular",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-shape/img/G5_G_1-part1-G2-2.png",
     "source_lesson": {
-     "id": "G2_Parallel_and_perpendicular",
-     "title": "Parallel and perpendicular",
-     "url": "/lessons/g2-parallel-and-perpendicular/",
+     "id": "G2_Draw_polygons",
+     "title": "Draw polygons",
+     "url": "/lessons/g2-draw-polygons/",
      "week": "W00",
      "problem": "Exit ticket 1",
-     "helper": "lettered"
+     "helper": "dotpaper"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
     "skill": 2,
-    "rung": "g2-parallel-and-perpendicular"
+    "rung": "g2-draw-polygons"
    },
    {
     "id": "G5_G_1-part1-G3-1",
@@ -1649,20 +1656,21 @@
     ],
     "review": false,
     "ccss_label": "4.G.A.1",
-    "prompt": "Plot (0, 5). Label it B.",
-    "form_prompt": "Plot (0, 5). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "prompt": "Find the point at (7, 2). Write its letter.",
+    "form_prompt": "Find the point at (7, 2). Write its letter.",
+    "form": "as on paper",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "Q",
     "accept": [
-     "1"
+     "Q",
+     "q"
     ],
-    "paper_answer": "B on the y-axis at 5",
-    "answer_full": "B on the y-axis at 5.",
+    "paper_answer": "Q",
+    "answer_full": "Q",
     "points": 1,
-    "help": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find the point at (7, 2). Write its letter.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the point at (7, 2). Write its letter.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -1673,13 +1681,11 @@
      "title": "Read and plot coordinates",
      "url": "/lessons/g4-read-and-plot-coordinates/",
      "week": "W00",
-     "problem": "Exit ticket 2",
+     "problem": "You Do 3",
      "helper": "hstack"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "7": "5"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G4",
     "skill": 1,
     "rung": "g4-read-and-plot-coordinates"

@@ -264,7 +264,7 @@
      "name": "Pre-assessment",
      "paper": "g3-multiplication-and-division-a/standard-pre.pdf",
      "key": "g3-multiplication-and-division-a/standard-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -581,8 +581,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 7,
+     "paper_numbers": "Part 1: 1 to 7; Part 2 (these items): 8 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -1151,7 +1151,7 @@
      "name": "Pre-assessment",
      "paper": "g3-multiplication-and-division-a/priority-pre.pdf",
      "key": "g3-multiplication-and-division-a/priority-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -1468,8 +1468,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 7,
+     "paper_numbers": "Part 1: 1 to 7; Part 2 (these items): 8 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -2010,7 +2010,7 @@
      "name": "Pre-assessment",
      "paper": "g3-multiplication-and-division-a/essential-pre.pdf",
      "key": "g3-multiplication-and-division-a/essential-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -2330,8 +2330,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 7,
+     "paper_numbers": "Part 1: 1 to 7; Part 2 (these items): 8 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -2671,9 +2671,13 @@
    "G2"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
-  "thin": false,
-  "notes": [],
+  "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [
+   "Skill 2 (Multiply and divide by 7): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it",
+   "Skill 3 (7 times-table and division facts): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
+  ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -2690,9 +2694,9 @@
       "title": "Count from 50 to 100"
      },
      "G1": {
-      "slug": "g1-count-in-3s",
-      "lesson": "G1_Count_in_3s",
-      "title": "Count in 3s"
+      "slug": "g1-count-in-2s-5s-and-10s",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "title": "Count in 2s, 5s and 10s"
      },
      "G2": {
       "slug": "g2-the-3-times-table",
@@ -2716,11 +2720,7 @@
       "lesson": "K_Tens_to_100",
       "title": "Tens to 100"
      },
-     "G1": {
-      "slug": "g1-count-in-2s-5s-and-10s",
-      "lesson": "G1_Count_in_2s_5s_and_10s",
-      "title": "Count in 2s, 5s and 10s"
-     },
+     "G1": null,
      "G2": {
       "slug": "g2-multiples-of-5-and-10",
       "lesson": "G2_Multiples_of_5_and_10",
@@ -2743,11 +2743,7 @@
       "lesson": "K_Make_doubles",
       "title": "Make doubles"
      },
-     "G1": {
-      "slug": "g1-use-arrays",
-      "lesson": "G1_Use_arrays",
-      "title": "Use arrays"
-     },
+     "G1": null,
      "G2": {
       "slug": "g2-reasoning-about-multiplication",
       "lesson": "G2_Reasoning_about_multiplication",
@@ -2758,7 +2754,7 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 4,
+   "warn": 6,
    "findings": [
     {
      "level": "WARN",
@@ -2768,21 +2764,33 @@
     },
     {
      "level": "WARN",
+     "where": "G3.OA.1 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Count_in_2s_5s_and_10s as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.OA.1 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_The_3_times_table as the lesson has it"
+    },
+    {
+     "level": "WARN",
      "where": "G3.OA.1 Part 1 6",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G1_Use_arrays as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G3.OA.1 Part 1 7",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_The_3_times_table as the lesson has it"
-    },
-    {
-     "level": "WARN",
-     "where": "G3.OA.1 Part 1 8",
-     "rule": "numbers",
      "msg": "no number to change: You Do 1 of G2_Multiples_of_5_and_10 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.OA.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 2 (Multiply and divide by 7): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.OA.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 3 (7 times-table and division facts): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
     }
    ]
   },
@@ -2807,8 +2815,8 @@
     "paper_answer": "61, 62, 63, 65",
     "answer_full": "61, 62, 63, 65",
     "points": 1,
-    "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-    "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "help": "Say: \"Complete the number track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the number track.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -2857,8 +2865,8 @@
     "paper_answer": "60",
     "answer_full": "6 tens. 60.",
     "points": 1,
-    "help": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
-    "read_aloud": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". The child may point, say or write the answer. Record what they show.",
+    "help": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"6 full ten frames. How many tens? What number?\" Point to the picture. Read the answer line: \"There are blank tens. This is equal to blank .\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "There are ___ tens. This is equal to ___ .",
     "scoring": "auto",
@@ -2901,8 +2909,8 @@
     "paper_answer": "Double 2 is 4",
     "answer_full": "Double 2 is 4.",
     "points": 1,
-    "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-    "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+    "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "Double 2 is ___ .",
     "scoring": "auto",
@@ -2930,163 +2938,65 @@
     ],
     "review": false,
     "ccss_label": "1.NBT.A.1",
-    "prompt": "Count in 3s. Fill in the missing numbers.",
-    "form_prompt": "Count in 3s. Fill in the missing numbers. 53, 56, 59, (a) ___ , (b) ___ , 68 Type the answers in order, with a ; between them.",
+    "prompt": "Count back in 10s from 82.",
+    "form_prompt": "Count back in 10s from 82. 82, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "62; 65",
+    "answer": "72; 62; 52",
     "accept": [
-     "62; 65",
-     "62, 65"
+     "72; 62; 52",
+     "72, 62, 52"
     ],
-    "paper_answer": "62, 65",
-    "answer_full": "62, 65",
+    "paper_answer": "72, 62, 52",
+    "answer_full": "72, 62, 52",
     "points": 1,
-    "help": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"53, 56, 59, blank , blank , 68\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count in 3s. Fill in the missing numbers.\" Read the answer line: \"53, 56, 59, blank , blank , 68\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "53, 56, 59, ___ , ___ , 68",
+    "answer_line": "82, ___ , ___ , ___",
     "scoring": "auto",
     "picture": false,
     "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-part1-G1-1.png",
-    "source_lesson": {
-     "id": "G1_Count_in_3s",
-     "title": "Count in 3s",
-     "url": "/lessons/g1-count-in-3s/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": ""
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "63": "53",
-     "78": "68",
-     "66": "56",
-     "69": "59",
-     "72": "62",
-     "75": "65"
-    },
-    "grade": "G1",
-    "skill": 1,
-    "rung": "g1-count-in-3s"
-   },
-   {
-    "id": "G3_OA_1-part1-G1-2",
-    "n": 5,
-    "ccss": [
-     "1.NBT.A.1"
-    ],
-    "review": false,
-    "ccss_label": "1.NBT.A.1",
-    "prompt": "Count in 5s. Fill in the missing numbers.",
-    "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "85; 90",
-    "accept": [
-     "85; 90",
-     "85, 90"
-    ],
-    "paper_answer": "85, 90",
-    "answer_full": "85, 90",
-    "points": 1,
-    "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "70, 75, 80, ___ , ___ , 95",
-    "scoring": "auto",
-    "picture": false,
-    "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-part1-G1-2.png",
     "source_lesson": {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
      "url": "/lessons/g1-count-in-2s-5s-and-10s/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "Exit ticket 2",
      "helper": ""
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "60": "70",
-     "85": "95",
-     "65": "75",
-     "70": "80",
-     "75": "85",
-     "80": "90"
-    },
-    "grade": "G1",
-    "skill": 2,
-    "rung": "g1-count-in-2s-5s-and-10s"
-   },
-   {
-    "id": "G3_OA_1-part1-G1-3",
-    "n": 6,
-    "ccss": [
-     "1.OA.C.5"
-    ],
-    "review": false,
-    "ccss_label": "1.OA.C.5",
-    "prompt": "How many counters?",
-    "form_prompt": "How many counters? 6 + 6 + 6 = (a) ___ 3 × 6 = (b) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
-    "choices": [],
-    "answer": "18; 18",
-    "accept": [
-     "18; 18",
-     "18, 18"
-    ],
-    "paper_answer": "18",
-    "answer_full": "18 · 3 × 6 = 18",
-    "points": 1,
-    "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"6 + 6 + 6 = blank 3 × 6 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"6 + 6 + 6 = blank 3 × 6 = blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "6 + 6 + 6 = ___ 3 × 6 = ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-part1-G1-3.png",
-    "source_lesson": {
-     "id": "G1_Use_arrays",
-     "title": "Use arrays",
-     "url": "/lessons/g1-use-arrays/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "arr"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G1",
-    "skill": 3,
-    "rung": "g1-use-arrays"
+    "skill": 1,
+    "rung": "g1-count-in-2s-5s-and-10s"
    },
    {
     "id": "G3_OA_1-part1-G2-1",
-    "n": 7,
+    "n": 5,
     "ccss": [
      "2.OA.C.4"
     ],
     "review": false,
     "ccss_label": "2.OA.C.4",
-    "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
-    "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+    "prompt": "Count the groups of 3. Write the × fact.",
+    "form_prompt": "Count the groups of 3. Write the × fact. (a) ___ × 3 = (b) ___ Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+    "answer": "5 groups of 3. 5; 15",
     "accept": [
-     "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
-     "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
+     "5 groups of 3. 5; 15",
+     "5 groups of 3. 5, 15"
     ],
-    "paper_answer": "6 × 3 = 18",
-    "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
+    "paper_answer": "15",
+    "answer_full": "5 groups of 3. 5 × 3 = 15",
     "points": 1,
-    "help": "Say: \"An array has 6 groups of 3. Write one × fact and one ÷ fact.\" Point to the picture. Read the answer line: \"blank × blank = blank blank ÷ blank = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"An array has 6 groups of 3. Write one × fact and one ÷ fact.\" Point to the picture. Read the answer line: \"blank × blank = blank blank ÷ blank = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the groups of 3. Write the × fact.\" Point to the picture. Read the answer line: \"blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the groups of 3. Write the × fact.\" Point to the picture. Read the answer line: \"blank × 3 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "___ × 3 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g3-multiplication-and-division-a/img/G3_OA_1-part1-G2-1.png",
@@ -3095,8 +3005,8 @@
      "title": "The 3 times table",
      "url": "/lessons/g2-the-3-times-table/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "label"
+     "problem": "You Do 1",
+     "helper": "groups"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
@@ -3106,7 +3016,7 @@
    },
    {
     "id": "G3_OA_1-part1-G2-2",
-    "n": 8,
+    "n": 6,
     "ccss": [
      "2.NBT.A.2",
      "2.OA.C.4"
@@ -3148,7 +3058,7 @@
    },
    {
     "id": "G3_OA_1-part1-G2-3",
-    "n": 9,
+    "n": 7,
     "ccss": [
      "2.OA.C.4"
     ],

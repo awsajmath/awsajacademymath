@@ -85,13 +85,13 @@ A rung needs 3 key skills. Under that, the direct prerequisites (connection step
 - **Multiplication and Division K**: 1 critical step(s) make questions; filled with pk-grouping (earlier step), k-make-doubles (step on this rung).
 - **Multiplication and Division G1**: 0 critical step(s) make questions; filled with k-make-doubles (earlier step), pk-play-with-and-build-doubles (earlier step), g1-doubling-and-halving (step on this rung).
 - **Multiplication and Division G2**: 2 critical step(s) make questions; filled with g2-multiplication-equal-groups (prerequisite).
-- **Fractions, Decimals and Percentages K**: 1 critical step(s) make questions; nothing else on the rung makes questions.
+- **Fractions, Decimals and Percentages K**: 1 critical step(s) make questions; nothing else on the rung makes questions. Kept as it is (Tim, 13 Dec): it only checks what the step teaches.
 - **Fractions, Decimals and Percentages G2**: 2 critical step(s) make questions; filled with g1-compose-and-recompose-shapes (earlier step).
 - **Decimals and Percents G4**: 0 critical step(s) make questions; filled with g4-decimals-up-to-2-decimal-places (core step), g4-add-tenths-and-hundredths-rename-tenths-as-hundredths (core step), g4-equivalent-fractions-and-decimals (prerequisite).
 - **Fractions G5**: 2 critical step(s) make questions; filled with g5-divide-any-fraction-by-an-integer (prerequisite).
 - **Geometry G5**: 2 critical step(s) make questions; filled with g5-measure-and-classify-angles (core step).
 - **Statistics and Data G5**: 1 critical step(s) make questions; filled with g5-dual-bar-charts (step on this rung), g5-the-mean (core step).
-- **Operations and Algebra PK**: 2 critical step(s) make questions; nothing else on the rung makes questions.
+- **Operations and Algebra PK**: 2 critical step(s) make questions; nothing else on the rung makes questions. Kept as it is (Tim, 13 Dec): it only checks what the step teaches.
 - **Operations and Algebra G2**: 2 critical step(s) make questions; filled with g1-solve-one-step-word-problems-within-20-using-bar-models (earlier step).
 - **Operations and Algebra G3**: 1 critical step(s) make questions; filled with g3-properties-of-multiplication-commutative-identity-and-distributive (prerequisite), g3-two-step-word-problems-with-the-four-operations (prerequisite).
 - **Operations and Algebra G4**: 1 critical step(s) make questions; filled with g4-extend-growing-shape-patterns (core step), g4-follow-a-given-rule-to-extend-a-number-pattern (prerequisite).

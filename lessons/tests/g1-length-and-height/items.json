@@ -108,7 +108,7 @@
      "name": "Pre-assessment",
      "paper": "g1-length-and-height/standard-pre.pdf",
      "key": "g1-length-and-height/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 6,
      "items": [
       {
@@ -118,6 +118,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -137,7 +139,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -158,6 +160,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -177,7 +181,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -197,6 +201,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
        "form": "as on paper",
@@ -215,7 +221,7 @@
        "answer_line": "11 cm ___ 7 cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -233,6 +239,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lengths. Start with the shortest.",
        "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -241,7 +249,8 @@
        "answer": "C; A; B",
        "accept": [
         "C; A; B",
-        "C, A, B"
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -252,7 +261,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -270,6 +279,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -288,7 +299,7 @@
        "answer_line": "5 cm · 8 cm · 2 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -310,6 +321,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from longest to shortest. Write the letters.",
        "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -330,7 +343,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -342,7 +355,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -358,6 +373,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -377,7 +394,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -398,6 +415,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -417,7 +436,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -437,6 +456,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Circle the word.",
        "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -455,7 +476,7 @@
        "answer_line": "A is longer shorter than B.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -473,6 +494,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
        "form": "as on paper",
@@ -491,7 +514,7 @@
        "answer_line": "9 cm ___ 6 cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -509,6 +532,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -527,7 +552,7 @@
        "answer_line": "7 cm · 8 cm · 6 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -549,6 +574,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from shortest to longest. Write the letters.",
        "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -569,7 +596,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -669,7 +696,7 @@
      "name": "Pre-assessment",
      "paper": "g1-length-and-height/priority-pre.pdf",
      "key": "g1-length-and-height/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 6,
      "items": [
       {
@@ -679,6 +706,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -698,7 +727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -719,6 +748,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -738,7 +769,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -758,6 +789,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
        "form": "as on paper",
@@ -776,7 +809,7 @@
        "answer_line": "11 cm ___ 7 cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -794,6 +827,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lengths. Start with the shortest.",
        "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -802,7 +837,8 @@
        "answer": "C; A; B",
        "accept": [
         "C; A; B",
-        "C, A, B"
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -813,7 +849,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -831,6 +867,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -849,7 +887,7 @@
        "answer_line": "5 cm · 8 cm · 2 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-pre-5.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -871,6 +909,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from longest to shortest. Write the letters.",
        "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -891,7 +931,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-pre-6.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -903,7 +943,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -919,6 +961,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -938,7 +982,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -959,6 +1003,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -978,7 +1024,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -998,6 +1044,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Circle the word.",
        "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1016,7 +1064,7 @@
        "answer_line": "A is longer shorter than B.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1034,6 +1082,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
        "form": "as on paper",
@@ -1052,7 +1102,7 @@
        "answer_line": "9 cm ___ 6 cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1070,6 +1120,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1088,7 +1140,7 @@
        "answer_line": "7 cm · 8 cm · 6 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-post-5.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1110,6 +1162,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from shortest to longest. Write the letters.",
        "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1130,7 +1184,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-priority-post-6.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1230,7 +1284,7 @@
      "name": "Pre-assessment",
      "paper": "g1-length-and-height/essential-pre.pdf",
      "key": "g1-length-and-height/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 6,
      "items": [
       {
@@ -1240,6 +1294,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -1259,7 +1315,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -1280,6 +1336,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -1299,7 +1357,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -1319,6 +1377,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 11 cm ___ 7 cm",
        "form": "as on paper",
@@ -1337,7 +1397,7 @@
        "answer_line": "11 cm ___ 7 cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1355,6 +1415,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lengths. Start with the shortest.",
        "form_prompt": "Order the lengths. Start with the shortest. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1363,7 +1425,8 @@
        "answer": "C; A; B",
        "accept": [
         "C; A; B",
-        "C, A, B"
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "C, A, B",
        "answer_full": "C, A, B",
@@ -1374,7 +1437,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1392,6 +1455,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1410,7 +1475,7 @@
        "answer_line": "5 cm · 8 cm · 2 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-pre-5.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1432,6 +1497,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from longest to shortest. Write the letters.",
        "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1452,7 +1519,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-pre-6.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1464,7 +1531,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -1480,6 +1549,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the marker?",
        "form_prompt": "How many cubes long is the marker?",
        "form": "as on paper",
@@ -1499,7 +1570,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -1520,6 +1591,8 @@
         "1.MD.A.2",
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.2 · 1.MD.A.1",
        "prompt": "How many cubes long is the eraser?",
        "form_prompt": "How many cubes long is the eraser?",
        "form": "as on paper",
@@ -1539,7 +1612,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
@@ -1559,6 +1632,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Circle the word.",
        "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1577,7 +1652,7 @@
        "answer_line": "A is longer shorter than B.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1595,6 +1670,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Measure both. Write <, > or =.",
        "form_prompt": "Measure both. Write <, > or =. 9 cm ___ 6 cm",
        "form": "as on paper",
@@ -1613,7 +1690,7 @@
        "answer_line": "9 cm ___ 6 cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
@@ -1631,6 +1708,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the heights. Start with the shortest.",
        "form_prompt": "Order the heights. Start with the shortest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1649,7 +1728,7 @@
        "answer_line": "7 cm · 8 cm · 6 cm ___ , ___ , ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-post-5.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1671,6 +1750,8 @@
        "ccss": [
         "1.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.MD.A.1",
        "prompt": "Order the lines from shortest to longest. Write the letters.",
        "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1691,7 +1772,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-length-and-height/paper/G1_MD_2-essential-post-6.png",
+       "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1707,5 +1788,261 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G1_Measure_in_centimetres",
+    "key_title": "Measure length with cubes",
+    "key_slug": "g1-measure-in-centimetres",
+    "ccss": [
+     "1.MD.A.2",
+     "1.MD.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-length",
+      "lesson": "PK_Compare_length",
+      "title": "Compare length"
+     },
+     "K": {
+      "slug": "k-measure-length-using-objects",
+      "lesson": "K_Measure_length_using_objects",
+      "title": "Measure length using objects"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G1_Compare_lengths_and_heights",
+    "key_title": "Compare lengths and heights",
+    "key_slug": "g1-compare-lengths-and-heights",
+    "ccss": [
+     "1.MD.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-height",
+      "lesson": "PK_Compare_height",
+      "title": "Compare height"
+     },
+     "K": {
+      "slug": "k-compare-lengths-and-heights",
+      "lesson": "K_Compare_lengths_and_heights",
+      "title": "Compare lengths and heights"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G1.MD.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.MD.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.MD.2 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Measure_length_using_objects as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.MD.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Compare_lengths_and_heights as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G1_MD_2-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.2",
+    "prompt": "Compare the ends. Circle the longer one.",
+    "form_prompt": "Compare the ends. Circle the longer one.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "accept": [
+     "the purple ribbon. “The ribbon is longer than the pencil.”",
+     "the purple ribbon. “the ribbon is longer than the pencil.”"
+    ],
+    "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "points": 1,
+    "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Compare_length",
+     "title": "Compare length",
+     "url": "/lessons/pk-compare-length/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "lengths"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-compare-length"
+   },
+   {
+    "id": "G1_MD_2-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.2",
+    "prompt": "Circle the taller one.",
+    "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the tree",
+    "answer_full": "the tree",
+    "points": 1,
+    "help": "Say: \"Circle the taller one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Compare_height",
+     "title": "Compare height",
+     "url": "/lessons/pk-compare-height/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "_w"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-compare-height"
+   },
+   {
+    "id": "G1_MD_2-part1-K-1",
+    "n": 3,
+    "ccss": [
+     "K.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.1",
+    "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "No",
+    "accept": [
+     "No",
+     "no"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. The pen does not start level. It is 4 cubes long.",
+    "points": 1,
+    "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Measure_length_using_objects",
+     "title": "Measure length using objects",
+     "url": "/lessons/k-measure-length-using-objects/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "meas"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-measure-length-using-objects"
+   },
+   {
+    "id": "G1_MD_2-part1-K-2",
+    "n": 4,
+    "ccss": [
+     "K.MD.A.1",
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.1 · K.MD.A.2",
+    "prompt": "Circle all the words for the butterfly. Look at the elephant next to it.",
+    "form_prompt": "Circle all the words for the butterfly. Look at the elephant next to it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "light, small, short",
+    "answer_full": "light, small, short",
+    "points": 1,
+    "help": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle all the words for the butterfly. Look at the elephant next to it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "short long heavy light large small",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-length-and-height/img/G1_MD_2-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "url": "/lessons/k-compare-lengths-and-heights/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "Name"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-compare-lengths-and-heights"
+   }
+  ]
  }
 }

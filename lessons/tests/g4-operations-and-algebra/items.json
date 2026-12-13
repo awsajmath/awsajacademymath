@@ -168,7 +168,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/standard-pre.pdf",
      "key": "g4-operations-and-algebra/standard-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 9,
      "items": [
       {
@@ -1006,7 +1006,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/priority-pre.pdf",
      "key": "g4-operations-and-algebra/priority-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 9,
      "items": [
       {
@@ -1844,7 +1844,7 @@
      "name": "Pre-assessment",
      "paper": "g4-operations-and-algebra/essential-pre.pdf",
      "key": "g4-operations-and-algebra/essential-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 9,
      "items": [
       {
@@ -2547,9 +2547,10 @@
    "G3"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

@@ -114,9 +114,9 @@
   "findings": []
  },
  "PK.G.2 standard-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 1,
   "findings": []
  },
  "PK.G.2 priority-pre": {
@@ -542,7 +542,7 @@
  "PK.CC.8 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "PK.CC.8 standard-post": {
@@ -572,7 +572,7 @@
  "PK.CC.8 essential-post": {
   "pages": 1,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "PK.G.6 standard-pre": {

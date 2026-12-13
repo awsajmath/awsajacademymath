@@ -61,6 +61,8 @@ SEC_CSS = """
 
 
 # ------------------------------------------------------------------ the pathway
+KEPT_SHORT = {('Fractions, Decimals and Percentages', 'K'), ('Operations and Algebra', 'PK')}   # short step checks kept as they are (Tim, 13 Dec)
+
 def pathways():
     return json.load(open(PATHWAYS, encoding='utf-8'))
 
@@ -524,7 +526,7 @@ def rung_notes(P, form):
     rows = []
     for it in its:
         acc = ' · '.join(H.escape(a) for a in it['accept'])
-        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
+        link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(RDE.show_title(it["lesson_title"]))}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td>{it["skill"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                     f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td>'
                     f'<td>{link}<br><span style="color:#555">{H.escape(it["source"])}, {H.escape(it["how"])}</span></td><td>{H.escape(it["read_aloud"])}</td></tr>')
@@ -712,7 +714,8 @@ def write_report(deleted=()):
         if nc < MIN_SKILLS:
             filled = [f'{k["step"]} ({k["role"]})' for k in ks if k['role'] != 'key skill']
             few.append(f'- **{R["name"]} {R["grade"]}**: {nc} critical step(s) make questions'
-                       + (f'; filled with {", ".join(filled)}' if filled else '; nothing else on the rung makes questions') + '.')
+                       + (f'; filled with {", ".join(filled)}' if filled else '; nothing else on the rung makes questions') + '.'
+                       + (' Kept as it is (Tim, 13 Dec): it only checks what the step teaches.' if (R['name'], R['grade']) in KEPT_SHORT else ''))
         if g.get('n_crit_all', 0) > nc and nc >= MIN_SKILLS:
             cap.append(f'- {R["name"]} {R["grade"]}: {nc} of {g["n_crit_all"]} critical steps (cap {MAX_SKILLS[R["grade"]]}, one per standard first)')
     L += ['## Step checks (rung assessments)', '',

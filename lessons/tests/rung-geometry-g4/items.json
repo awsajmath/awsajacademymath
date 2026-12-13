@@ -1164,10 +1164,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "right,; obtuse,; acute,; right",
+       "answer": "right; obtuse; acute; right",
        "accept": [
-        "right,; obtuse,; acute,; right",
-        "right,, obtuse,, acute,, right"
+        "right; obtuse; acute; right",
+        "right, obtuse, acute, right"
        ],
        "paper_answer": "A right, B obtuse, C acute, D right",
        "answer_full": "A right, B obtuse, C acute, D right",
