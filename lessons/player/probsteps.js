@@ -1889,6 +1889,11 @@
       .map(([k, r]) => { const m = r.exec(t); return m ? [m.index, k] : null; }).filter(Boolean).sort((x, y) => x[0] - y[0]);
     return (LMODEL = found.length ? found[0][1] : '');
   }
+  // L5 Q2/Q3 (Ana, 13 Dec): a Write it run that skip counts ("Count in 5s, 6 times", "Count up in 4s to 24") draws the
+  // jumps on a number line, not equal groups; SKIP is the size it counts in, set while that run's model is built
+  let SKIPN = 0;
+  function skipOf(src) { if (!src || src.from !== 'write') return 0; if (src.pic || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '')))) return 0;   // an array, a bar or sharing keeps its own picture
+    for (const x of src.steps || []) { const m = /\bcount (?:up )?in (\d+)s\b/i.exec(String(x.text || '')); if (m) return +m[1]; } return 0; }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
     const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
@@ -1898,6 +1903,9 @@
       if (col && a >= 10 && b >= 10) return { vis: 'column', a, op, b, r, blank: e.blank };
       return hopsPart(e);
     }
+    if (op === '*' && int && SKIPN && (SKIPN === b || SKIPN === a) && r <= 144 && ![10, 100, 1000].includes(a) && ![10, 100, 1000].includes(b)) { const sz = SKIPN, n = r / sz;
+      if (Number.isInteger(n) && n >= 1 && n <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: n }, (_, i) => ({ from: i * sz, to: (i + 1) * sz, size: sz })), ans: r, op: '+', skip: true, groups: true, wskip: true, a: n, b: sz }; }
+    if (op === '/' && int && SKIPN === b && r >= 1 && r <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: r }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, wskip: true, a, b, div: true };
     if (op === '*' && int) {
       if ([10, 100, 1000].includes(b) || [10, 100, 1000].includes(a)) return { vis: 'shift', a: [10, 100, 1000].includes(b) ? a : b, k: [10, 100, 1000].includes(b) ? b : a, r, op };
       if (r <= 60 && Math.min(a, b) <= 12) return { vis: 'groups', g: a, each: b, r, op, blank: e.blank };
@@ -2070,6 +2078,9 @@
     // a line rebuilt from the words: each jump on the step that says it, the start on the step that names it
     parts.forEach((p, pi) => { if (p && p.vis === 'hops' && p.words) evs.forEach(e => { if (e.part !== pi) return;
       if (e.what === 'hop') e.step = Math.min(M - 1, p.hops[e.hop].step); else if (e.what === 'start') e.step = Math.min(M - 1, p.startStep || 0); }); });
+    // L5 Q2: a Write it skip count ("Count in 8s, 6 times: 8, 16, ... 48."): each jump on the step that names where it lands
+    parts.forEach((p, pi) => { if (!p || p.vis !== 'hops' || !p.wskip) return; const c0 = ms.findIndex(m => /\bcount (?:up )?in \d+s\b/.test(m.t)); if (c0 < 0) return;
+      evs.forEach(e => { if (e.part !== pi || e.what !== 'hop') return; const h = p.hops[e.hop]; let k = c0; while (k < M && !ms[k].n.some(x => near(x, h.to))) k++; e.step = k < M ? k : c0; }); });
     return { model, parts, evs, ms, M };
   }
 
@@ -3095,7 +3106,7 @@
         const cm = /\b(\d+)\s+(?:jumps|hops)\b|\b(?:jump|hop|count)(?:\s+(?:back|on|forward|up))?\s+(?:1,\s*)?(\d+)\s+times\b/i.exec(t);
         if (cm && hk.length && hk.length !== +(cm[1] || cm[2]) && H.length !== +(cm[1] || cm[2])) return `step ${k + 1} says ${cm[1] || cm[2]} jumps, the line draws ${hk.length}`;
         // a step that names a jump draws it on that step (round 6: "Step on 1." drew nothing, the hop came a step late)
-        if (!last && !hk.length && /\b(jump|jumps|hop|hops|step on|step back|step to|steps? (?:on|back|forward)|move (?:\d+ )?(?:steps? )?(?:on|back|forward)|next number|number before|count on|count back|count up|count down)\b/.test(t)) return `step ${k + 1} names a jump but draws none`;
+        if (!last && !hk.length && !(p.wskip && /\b(?:that is|count the|is) \d* ?jumps?\b|\bjumps?\b.*\b\d+\b/i.test(t) && P.evs.some(e => e.part === pi && e.what === 'hop' && e.step < k)) && /\b(jump|jumps|hop|hops|step on|step back|step to|steps? (?:on|back|forward)|move (?:\d+ )?(?:steps? )?(?:on|back|forward)|next number|number before|count on|count back|count up|count down)\b/.test(t)) return `step ${k + 1} names a jump but draws none`;
         if (/\bcount(?:ing)? (?:on|up)\b/.test(t) && !/\bback\b/.test(t) && H.length && H.every(h => h.to < h.from)) return `step ${k + 1} counts on, the jumps go back`;
         // "Count on: 8, 9." names a run of numbers the jumps should land on
         const run = /\bcount(?:s|ing)?\s+(?:on|back|up|down)\b[^.]*?(\d+(?:\s*,\s*\d+)+)/i.exec(t);
@@ -3106,6 +3117,7 @@
     const keyN = nums(src.keys && src.keys.length ? src.keys.join(' ') : ansNums(src.answer));
     // a count of jumps ("That is 5 jumps.", round 5 B19) is the answer, not the landing
     const nJ = lp && lp.vis === 'hops' && lp.hops.every(h => Math.abs(h.to - h.from) === 1) ? lp.hops.length : -1, lastT = ms[M - 1] ? ms[M - 1].t : '';
+    if (end != null && lp.wskip && lp.div && keyN.some(x => near(x, lp.hops.length))) return '';   // L5 Q3: a bare division counts the jumps
     if (end != null && keyN.length === 1 && near(keyN[0], nJ) && /\bjumps?\b/.test(src.steps.map(x => x.text).join(' ').toLowerCase())) return '';
     if (end != null && keyN.length && !data.model.check && !keyN.some(x => near(x, end))) return `the line lands on ${end}, the answer is ${keyN.join(', ')}`;
     return '';
@@ -3390,7 +3402,7 @@
     // M12: a missing addend or subtrahend is found with the inverse (or counted on in jumps of 1 when the gap is 8 or less)
     let inv = null; if (!dcm) { try { inv = invModel(src); } catch (e) { } if (inv) { words = false; delete S.words[it.q]; S.inv = S.inv || {}; S.inv[it.q] = inv.inv; } }
     if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
-    let model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src));
+    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src)); } finally { SKIPN = 0; }
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
     // the card's own picture
@@ -3409,7 +3421,11 @@
         || (model.parts.every(p => !p || p.vis !== 'hops' || p.groups || p.skip) && !/\bgroups?\b/i.test(allT));
       const notLine = /\b(line up|columns?|place value|exchange|build \d|base[- ]?(?:10|ten)|rods?|bar model|compare bar|equal groups bar|part[- ]whole|the whole is|perimeter|area|sides?|pattern|step \d)\b/i.test(allT)
         || (/\d\s*[⁄\/]\s*\d/.test(src.prompt + ' ' + (src.answer || '')) && !/number-line/.test(slug));
-      if (other || (keyN.length && !lands) || notLine || !lineWay) { model = { kind: 'words', ans: ansCore(src.answer), html: own || '' }; S.words[it.q] = S.words[it.q] || 'not a number line'; }
+      if (other || (keyN.length && !lands) || notLine || !lineWay) {
+        // L5: a skip count line that does not fit goes back to the picture the problem had without it (groups, the card's own)
+        const back = model.parts.some(p => p && p.wskip) ? (() => { try { return buildModel(src); } catch (e) { return null; } })() : null;
+        if (back && !(back.kind === 'parts' && back.parts.some(p => p && p.vis === 'hops'))) model = back;
+        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || '' }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
     } } catch (e) { }
     // draw what the words say (quality check, 11 Dec): "Count on 9, 10, 11, 12" is four jumps of 1, not one +4; "Get to
     // 10" breaks a jump across the ten at 10 (8 + 7: +2 to 10, then +5)
