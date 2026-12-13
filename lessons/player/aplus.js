@@ -207,6 +207,7 @@
     const W = {};                  // panel id -> { id, k, el, where: 'tab'|'stage'|'float'|'overlay', tucked, used, upd }
     let view = 'slides', quiet = 0, penOff = 0, released = false, restoring = false;
     const saved = LS.get(KEY, null);
+    let tzNow = 1;                 // the panel's size from Aa (0.7 to 1.5), set by the Aa pop-up below
     if (saved) Object.assign(S, { collapsed: !!saved.collapsed, width: saved.width || null, active: saved.active || 'guide', two: saved.two || null, width2: saved.width2 || null });
     let bootQuiet = 0;
     function save() {
@@ -889,6 +890,8 @@
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
       const el = w.el;
+      // the panel's size (Aa, Tim 12 Dec: like zoom, smaller or bigger): a kit tool in a tab takes it as its own size
+      { const tz = Math.max(0.7, Math.min(1.45, tzNow)); if (el._tk && el.isConnected && w.where === 'tab' && el._tk.setZoom && Math.abs((el._tk.z || 1) - tz) > 0.01) el._tk.setZoom(tz); }
       // a band takes the height its kit tool asks for (tool_read): lay out again when the band is off by more than a little
       if (el._tk && el.isConnected && w.where === 'stage' && stageW() === w.id && bandE(edgeOf(w.k))) { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); }
       if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
@@ -1208,11 +1211,14 @@
     // device (awsajPlayer:aplus:textSize). The Guide, Support and Contents tabs grow; a tool in a tab keeps its own size.
     (function () {
       const btn = $('#apTsz'), pop = h('div', 'ap-ui'); pop.id = 'apTszPop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Text size of this panel'); pop.hidden = true;
-      pop.innerHTML = '<div class="row"><span class="a1" aria-hidden="true">A</span><input type="range" min="100" max="160" step="5" aria-label="Text size of this panel, percent"><span class="a2" aria-hidden="true">A</span><b></b></div><small>Text size of this panel</small>';
+      // Tim, 12 Dec: like the browser's zoom, smaller or bigger, and the whole panel (text, buttons, tools) together
+      pop.innerHTML = '<div class="hd">Size of this panel</div><div class="row tz-row"><button type="button" class="tz-b" data-d="-1" aria-label="Smaller">−</button><b></b><button type="button" class="tz-b" data-d="1" aria-label="Bigger">+</button></div>' +
+        '<input type="range" min="70" max="150" step="5" aria-label="Size of this panel, percent"><div class="ticks"><span>70%</span><span>100%</span><span>150%</span></div><small>Text, buttons and tools grow or shrink together.</small>';
       body.appendChild(pop);
       const rng = $('input', pop), out = $('b', pop);
-      const apply = v => { v = Math.max(100, Math.min(160, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100).toFixed(2)); rng.value = v; out.textContent = v + '%';
-        btn.classList.toggle('on', v !== 100); return v; };
+      const apply = v => { v = Math.max(70, Math.min(150, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100).toFixed(2)); rng.value = v; out.textContent = v + '%';
+        btn.classList.toggle('on', v !== 100); tzNow = v / 100; Object.values(W).forEach(w => { try { fitTool(w); } catch (e) { /* */ } }); return v; };
+      pop.addEventListener('click', e => { const b = e.target.closest('.tz-b'); if (b) LS.set('textSize', apply(+rng.value + 10 * +b.dataset.d)); });
       apply(LS.get('textSize', 100));
       const place = () => { const r = btn.getBoundingClientRect(); pop.style.top = (r.bottom + 6) + 'px'; pop.style.left = Math.max(8, Math.min(innerWidth - 276, r.right - 268)) + 'px'; };
       const show = on => { pop.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); if (on) place(); };
