@@ -5,6 +5,7 @@ This is the ONE job list. It replaces the order in NEXT_SESSION.md, NEXT_JOBS.md
 How to run it:
 - Go top to bottom. Run one or two jobs at a time; start the next when one is merged or stopped.
 - Every job: its own branch from origin/main; merge only after the full test list in NEXT_SESSION.md passes ON THE MERGE; show Tim screenshots before anything visual goes live; write handoff/<job>/STATUS.md.
+- Mockups: every website mockup must follow handoff/STYLE_GUIDE.md (the site's colors, fonts, top bar, buttons); build them with handoff/mockup-kit/site.css (Tim, 13 Dec).
 - Rules: never commit lessons/index.json; never touch lessons/tests/strand-measurement; "assessment" and "instructional assistant"; no em dashes; keep vocabulary lines like "Difference: take away."
 - Usage: stop starting new jobs at about 15% usage left; finish, merge and update this file.
 - When a job is merged, cross it out here, one by one: change "- [ ] S1. text" to "- [x] ~~S1. text~~ (merged <commit>, <date>)", then push.

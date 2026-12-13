@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-solve-ratio-problems-with-a-ratio-table",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-solve-ratio-problems-with-a-ratio-table/warmup-core.json",
+    "support": "lessons/papers/g5-solve-ratio-problems-with-a-ratio-table/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g5-solve-ratio-problems-with-a-ratio-table/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-solve-ratio-problems-with-a-ratio-table/homework-core.json",
+    "support": "lessons/papers/g5-solve-ratio-problems-with-a-ratio-table/homework-support.json"
+   }
+  }
+ ]
+}
