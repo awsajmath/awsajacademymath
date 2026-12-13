@@ -15,7 +15,7 @@ picture helper and new numbers; too few critical steps: the rung's prerequisites
 spread over the rung, one standard each first. Forms A and B are parallel (same problems, new numbers; a problem with
 no number to change: a sibling problem of the lesson on Form B). The old tests/strand_items.json (from the Nov Sheet)
 is no longer read.
-Student page: "Placement check" (never "test", "intervention" or "reteach"), big blue circled numbers, no CCSS (as
+Student page: "Placement check" (never "test", "intervention" or "reteach"), big blue circled numbers, CCSS on every problem (Tim 13 Dec: codes on every assessment page; was no CCSS as
 before); key: answers in red, then CCSS, source lesson, read-aloud line per item, the start and stop rules, when to
 give it, and a class record. Gate: render_unit_test.gate per grade (answers recomputed, Form A and B differ,
 language), 3 items per grade, the student page words, check_test_layout.py.
@@ -148,7 +148,7 @@ def booklet(s, grades, form, key):
     sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]} · Awsaj Academy'
     foot = f'Placement check · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
     score = ''.join(f'<span class="sc"><b>{G["grade"]}</b> <span class="sbox"></span>/ {len(G["forms"][form])}</span>' for G in grades)
-    return RR.page_html(grades[0]['R']['uid'], SCALE, title, sub, foot, secs, key, False, score + '<span class="ra">Read any question aloud.</span>')
+    return RR.page_html(grades[0]['R']['uid'], SCALE, title, sub, foot, secs, key, True, score + '<span class="ra">Read any question aloud.</span>')
 
 
 def notes(s, grades, form):

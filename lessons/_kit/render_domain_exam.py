@@ -92,6 +92,21 @@ def exams(seq=None):
                         x = ls.setdefault(it['slug'], dict(slug=it['slug'], name=it['name'], ccss=[], week=99, pos=(99, 99), pacings=set()))
                         x['week'] = min(x['week'], wk(w['wk'])); x['pos'] = min(x['pos'], (wi, ii))
                         x['ccss'] += [c for c in it['ccss'] if c not in x['ccss']]
+            # Tim 13 Dec: a domain exam covers ALL the domain's standards. A standard of this domain taught in another block
+            # (3.G.A.2 in NF, 4.MD.C.5 in G, 5.G.A.1 in OA) joins from the lessons that teach it there, if taught by the post week.
+            base = lambda c: re.match(r'^[^.]+\.[A-Z]+\.[A-D]\.\d+', c).group(0) if re.match(r'^[^.]+\.[A-Z]+\.[A-D]\.\d+', c) else c
+            mine = lambda c: c.split('.')[1:2] == [dom] and RU.on_grade(c, g)
+            have = {base(c) for x in ls.values() for c in x['ccss'] if mine(c)}
+            for tr in TRS:
+                for wi, w in enumerate(G['weeks']):
+                    if wk(w['wk']) > post: continue
+                    for ii, it in enumerate(w[tr]):
+                        if not it.get('slug') or it.get('review') or it['slug'] in ls: continue
+                        new = [c for c in it['ccss'] if mine(c) and base(c) not in have]
+                        if not new: continue
+                        ls[it['slug']] = dict(slug=it['slug'], name=it['name'], ccss=[c for c in it['ccss'] if mine(c)], week=wk(w['wk']),
+                                              pos=(wi, ii), pacings=set(), other_block=where.get((tr, wi, ii)))
+                        have |= {base(c) for c in new}
             for x in ls.values():         # S/P/E: the pacings that taught the lesson (not a review) by the post week
                 for tr in TRS:
                     if any(it.get('slug') == x['slug'] and not it.get('review') and wk(w['wk']) <= post for w in G['weeks'] for it in w[tr]):
