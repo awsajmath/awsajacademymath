@@ -357,6 +357,17 @@ def choose(uid, tr, ls, g):
     return [(l, 1) for l in pick], [l for l in ls if l not in pick]
 
 
+def _ans_sig(d):
+    """an item's answer, plain and lower case ('' when it has none)."""
+    return re.sub(r'\s+', ' ', plain(str(d.get('a') or ''))).strip().lower()
+
+
+def _same_q(d1, d2):
+    """two items that print the same: same words, same picture, same answer."""
+    return (plain(str(d1.get('prompt') or '')) == plain(str(d2.get('prompt') or '')) and str(d1.get('svg') or '') == str(d2.get('svg') or '')
+            and str(d1.get('work') or '') == str(d2.get('work') or '') and _ans_sig(d1) == _ans_sig(d2))
+
+
 def build_items(uid, tr, by, tw):
     """({'pre': [...], 'post': [...]}, untested lessons) for one version."""
     from render_domain_exam import fix_words          # "groups of" never "lots of", "jump" never "hop"
@@ -366,7 +377,13 @@ def build_items(uid, tr, by, tw):
     forms = {'pre': [], 'post': []}
     for l, k in chosen:
         cands = lesson_candidates(l, uid)
-        pick = cands[:k]
+        pick, seen = [], set()                    # audit 13 Dec: no two questions in a form with the same answer from one lesson
+        for x in cands:
+            if len(pick) >= k: break
+            s_ = _ans_sig(x[2][0])
+            if s_ and s_ in seen: continue
+            pick.append(x); seen.add(s_)
+        pick += [x for x in cands if x not in pick][:k - len(pick)]
         used = {x[1].label for x in pick}
         for x in pick:
             sc, P, (dA, iA), (dB, iB) = x[:4]
@@ -375,6 +392,10 @@ def build_items(uid, tr, by, tw):
                 alt = next((y for y in cands if y[2][1]['how'] != 'numbers' and y[1].label not in used and y[1] is not P), None)
                 if alt: sibP, dB, iB = alt[1], alt[2][0], dict(alt[2][1], sibling=alt[1].label)
                 else: sibP, (dB, iB) = P, x[2]
+            if _same_q(dA, dB):                              # audit 13 Dec: the post item word for word the pre item
+                alt = next((y for y in cands if y[1].label not in used and y[1] is not P and not _same_q(dA, y[2][0])
+                            and _ans_sig(y[2][0]) not in seen), None)
+                if alt: sibP, dB, iB = alt[1], alt[2][0], dict(alt[2][1], sibling=alt[1].label)
             used.add(sibP.label)
             for form, d, info, PP in (('pre', dA, iA, P), ('post', dB, iB, sibP)):
                 for dd in CF.split(l.L['id'], PP.label, d, PP.mod):     # audit 05: one question per item
@@ -762,17 +783,126 @@ def p1_lesson(s, h):
     return T.Lesson(L['title'], 0, L, True, lc), None
 
 
+# Part 1 by CCSS grade (audit 13 Dec, default the curriculum lead's go-ahead allows; can change later): an item sits in
+# the section of its own CCSS grade. Its printed code must be of that grade, and what the problem asks must not be above
+# it (content_grade: the lowest CCSS grade that asks it, from the words and numbers). A skill with no such item at a grade
+# skips that grade, and the key says so.
+_FRAC = re.compile(r'(?<![\d/])(\d+)\s*/\s*(\d+)(?![\d/])')
+
+
+def content_grade(d):
+    """the lowest CCSS grade (K = 0) whose standards ask what this problem asks, from its words and numbers."""
+    from tests import lesson_items as LI
+    txt = ' '.join(plain(str(d.get(k) or '')) for k in ('prompt', 'work', 'a'))
+    t = txt.lower()
+    nums = []
+    for x in re.findall(r'(?<![\d.])\d[\d,]*(?:\.\d+)?', txt) + list(LI.svg_numbers(d)):
+        try: nums.append(float(x.replace(',', '')))
+        except ValueError: pass
+    big = max(nums) if nums else 0
+    g = 0
+    up = lambda n: max(g, n)
+    if re.search(r'(?<![\d,.])\d+\.\d+', txt) or 'decimal' in t or 'tenths' in t or 'hundredths' in t: g = up(4)
+    fr = _FRAC.findall(txt)
+    if fr or re.search(r'\bfraction|numerator|denominator', t): g = up(3)
+    if fr and re.search(r'F\s*[+−-]\s*F', _FRAC.sub('F', txt)):
+        dens = {b for _a, b in fr}
+        g = up(5 if len(dens) > 1 else 4)
+    if fr and (re.search(r'\d+\s*/\s*\d+\s+of\b', txt) or re.search(r'[×x]\s*\d+\s*/|\d+\s*/\s*\d+\s*[×x]', txt)): g = up(4)
+    if any(int(a) > int(b) for a, b in fr if int(b)) or re.search(r'\bmixed number|improper', t): g = up(4)
+    if any(int(b) not in (1, 2, 3, 4, 6, 8) for _a, b in fr): g = up(4)      # 3.NF: denominators 2, 3, 4, 6, 8 only (13 Dec)
+    if fr and re.search(r'part-whole|bar model', t): g = up(4)               # two fraction parts make a whole: adding fractions
+    if re.search(r'\b(half|halves|quarter|third)s? of \d', t): g = up(2)
+    if re.search(r'÷|\bdivid|\bdivision', t): g = up(3)
+    if re.search(r'remainder|\br\s*\d', t): g = up(4)
+    for a, op, b in re.findall(r'(\d[\d,]*)\s*([×÷])\s*(\d[\d,]*)', txt):
+        a, b = int(a.replace(',', '')), int(b.replace(',', ''))
+        if op == '×':
+            if a <= 5 and b <= 5: g = up(2)
+            else: g = up(3)
+            if (a >= 10 and a % 10 and b >= 2) or (b >= 10 and b % 10 and a >= 2): g = up(4)
+            if min(a, b) >= 10 and max(a, b) >= 100: g = up(5)
+        else:
+            g = up(3)
+            if a >= 100: g = up(4)
+            if b >= 10: g = up(5)
+    if re.search(r'\bmultipl|\btimes\b', t): g = up(2)
+    if re.search(r'\b(factor|multiple|prime)s?\b', t): g = up(4)
+    adds = re.findall(r'(\d[\d,]*)\s*([+−-])\s*(\d[\d,]*)', txt)
+    for a, op, b in adds:
+        a, b = int(a.replace(',', '')), int(b.replace(',', ''))
+        m = max(a, b, a + b if op == '+' else 0)
+        if m > 1000: g = up(4)
+        elif m > 100: g = up(2)
+        elif m > 20: g = up(1 if op == '+' or (b % 10 == 0 and a % 10 == 0) else 2)
+        elif m > 10: g = up(1)
+    if 'column' in t: g = up(2)
+    if big > 1000: g = up(4)
+    elif big > 120: g = up(2)
+    elif big > 100: g = up(1)
+    if re.search(r'\btens?\b.*\bones?\b|\bones?\b.*\btens?\b|place value', t): g = up(1)
+    if re.search(r'\bhundreds?\b', t) and not re.search(r'\bhundredths', t): g = up(2)
+    if re.search(r'\bthousands?\b', t): g = up(4 if big > 1000 else 2)
+    if re.search(r'\bround', t): g = up(4 if big >= 1000 else 3)
+    if re.search(r"o'clock|half past", t): g = up(1)
+    if re.search(r'quarter (past|to)|minutes? past|minutes? to|a\.m\.|p\.m\.', t): g = up(2)
+    if re.search(r'\d+:\d\d', txt):
+        mins = [int(x) for x in re.findall(r'\d+:(\d\d)', txt)]
+        g = up(3 if any(m % 5 for m in mins) else (2 if any(m not in (0, 30) for m in mins) else 1))
+    if re.search(r'how long|elapsed|later\b.*\btime|start(s|ed)? at .* end', t): g = up(3)
+    if re.search(r'\bqr\b|riyal|dirham|\bdh\b|\bcoins?\b|\bnotes?\b worth', t): g = up(2)
+    if re.search(r'\b(cm|centimet|metres?|meters?|inch|inches|feet|foot|ruler)\b', t): g = up(2)
+    if re.search(r'\b(kg|kilogram|grams?|litres?|liters?|ml|millilit)\b', t): g = up(3)
+    if re.search(r'\b(km|mm|kilomet|millimet|miles?|convert)\b', t): g = up(4)
+    if re.search(r'perimeter|\barea\b|square units?', t): g = up(3)
+    if re.search(r'volume|cubic|unit cubes', t): g = up(5)
+    if re.search(r'acute|obtuse|degrees?|°|perpendicular|parallel|protractor|symmetr|right angle|isosceles|equilateral|scalene|reflex', t): g = up(4)
+    if re.search(r'quadrilateral|rhombus|trapezi?o|pentagon|parallelogram|octagon', t): g = up(2)
+    if re.search(r'coordinate|\baxis\b|\bplot the point', t): g = up(5)
+    if re.search(r'\b(odd|even)\b', t): g = up(2)
+    if re.search(r'bar (graph|chart)|pictogram|picture graph|line plot|tally', t): g = up(2 if re.search(r'bar|pictogram|picture graph|line plot', t) else 1)
+    if re.search(r'\badd|\+|in total|altogether|more\b', t) and 10 < big <= 20: g = up(1)       # K adds within 10
+    m_ = re.search(r'count\w*\b[^.]*?\b(?:in|by) (\d+)s\b', t)
+    if m_: g = up(3 if m_.group(1) not in ('1', '2', '5', '10', '100') else (2 if m_.group(1) in ('2', '5', '100') or big > 100 else 0))
+    FW = r'(halves|thirds|fourths|quarters|fifths|sixths|sevenths|eighths|ninths|tenths|twelfths)'
+    for w in re.findall(r'\b' + FW + r'\b', t): g = up(2 if w in ('halves', 'thirds', 'fourths', 'quarters') else 3)
+    if re.search(r'\d+ and \d+ ' + FW, t): g = up(4)
+    if re.search(FW, t) and re.search(r'\badd|\bsubtract|\+|−', t): g = up(4)
+    for n in re.findall(r'out of (\d+)', t): g = up(3 if int(n) > 4 else 2 if int(n) == 3 else 1)
+    if re.search(r'equal (parts|shares|pieces)', t):
+        g = up(3 if big > 4 else 2 if big == 3 else 1)
+    for n in re.findall(r'(?:parts of|partition|split) (\d[\d,]*)', t):
+        n = int(n.replace(',', '')); g = up(4 if n > 1000 else 2 if n > 100 else 1 if n > 19 else 0)
+    if re.search(r'\bhalf of (a number|\d)|\bdouble|\bhalve', t) and big > 10: g = up(2)
+    if '%' in txt or 'percent' in t: g = up(6)
+    return g
+
+
+KEY_DOMAINS = {'NF': {'NF', 'G'}, 'NBT': {'NBT', 'CC', 'OA'}, 'OA': {'OA', 'NBT', 'CC'}, 'CC': {'CC', 'NBT', 'OA'},
+               'MD': {'MD', 'G'}, 'G': {'G', 'MD'}, 'NS': {'NS', 'NF', 'NBT'}, 'RP': {'RP', 'NF', 'OA'}}
+
+
+def code_domain(c):
+    m = re.match(r'^(?:K|\d)\.([A-Z]+)\.', c)
+    return m.group(1) if m else None
+
+
+
 P1_BAD = set()          # (lesson id, problem label) that failed the Part 1 gate: never chosen again
 
 
-def p1_item(uid, s, h, used):
-    """(lesson, x) the best problem of slug s at grade h for Part 1, or (None, reason). used: lesson ids taken."""
+def p1_item(uid, s, h, used, doms=None):
+    """(lesson, x) the best problem of slug s at grade h for Part 1, or (None, reason). used: lesson ids taken. doms: the
+    CCSS domains that stand for the key skill (None: any)."""
     l, why = p1_lesson(s, h)
     if not l: return None, why
     if l.L['id'] in used: return None, 'already on Part 1'
     m = maps().get(s) or {}
     puid = p1_uid(uid, h, m.get('strand_name') or (psteps().get(s) or {}).get('strand_name') or unit_info(uid)['strand'])
-    if not item_codes(l, h, None): return None, f'no CCSS code at or below {h}'
+    ic = item_codes(l, h, None)
+    if not ic: return None, f'no CCSS code at or below {h}'
+    if not any(code_g(c) == gnum(h) for c in ic): return None, f'no {h} CCSS code'          # sorted by CCSS grade
+    if doms and not any(code_domain(c) in doms for c in ic): return None, 'another CCSS domain than the key skill'
     from tests import lesson_items as LI
     from render_domain_exam import _variant_wrap
     old, oldv = globals()['SALT'], LI.variant
@@ -784,6 +914,8 @@ def p1_item(uid, s, h, used):
     finally:
         globals()['SALT'] = old; LI.variant = oldv
     if not cands: return None, 'no problem makes an item'
+    cands = [x for x in cands if content_grade(x[2][0]) <= gnum(h)]       # what the problem asks is not above the section's grade
+    if not cands: return None, f'every problem asks more than {h}'
     num = [x for x in cands if x[2][1]['how'] == 'numbers']
     return (l, (num or cands)[0], puid), None
 
@@ -810,14 +942,17 @@ def p1_plan(uid, by):
             cs = [c for c in l.codes if CODE_RE.match(c) and on_grade(c, g)]
             keys.append(dict(lesson=l, slug=T.lesson_slug(l.L), code=RT.base_code(cs[0]) if cs else None, codes=cs))
     # each key lesson's rungs: the first candidate slug per grade that makes an item
+    def doms_of(k):
+        ds = {code_domain(c) for c in k['codes'] or k['lesson'].codes if CODE_RE.match(c)}
+        return set().union(*(KEY_DOMAINS.get(x, {x}) for x in ds)) if ds else None
     def rungs(k, used):
         out = {}
         for h in hs:
             for c in rung_candidates(k['slug'], h):
-                r, why = p1_item(uid, c, h, used.get(h, set()))
+                r, why = p1_item(uid, c, h, used.get(h, set()), k['doms'])
                 if r: out[h] = (c, r); break
         return out
-    for k in keys: k['rungs'] = rungs(k, {})
+    for k in keys: k['doms'] = doms_of(k); k['rungs'] = rungs(k, {})
     keys = [k for k in keys if k['rungs']]
     sig = lambda k: tuple(k['rungs'].get(h, (None,))[0] for h in hs)
     # choose 2 to 4: one per standard first (the key lesson with the most grades covered), spread over the unit
@@ -846,14 +981,15 @@ def p1_plan(uid, by):
     items, skills = [], []
     for si, k in enumerate(pick, 1):
         sk = dict(n=si, key_lesson=k['lesson'].L['id'], key_title=k['lesson'].title, key_slug=k['slug'], codes=k['codes'],
-                  map_skills=(maps().get(k['slug']) or {}).get('skills') or [], rungs={})
+                  map_skills=(maps().get(k['slug']) or {}).get('skills') or [], rungs={}, skipped={})
         for h in hs:
             got = None
             for c in rung_candidates(k['slug'], h):
-                r, why = p1_item(uid, c, h, used[h])
+                r, why = p1_item(uid, c, h, used[h], k['doms'])
                 if r: got = (c, r); break
             if not got:
-                sk['rungs'][h] = None; notes.append(f'Skill {si} ({k["lesson"].title}): no {h} rung makes an item'); continue
+                sk['rungs'][h] = None; sk['skipped'][h] = f'no {GNAME[h]} question: no {GNAME[h]} standard item on this skill\'s ladder'
+                notes.append(f'Skill {si} ({k["lesson"].title}): no {h} item of a {h} CCSS standard on its ladder, so {h} is skipped for it'); continue
             c, (l, x, puid) = got
             used[h].add(l.L['id'])
             sk['rungs'][h] = dict(slug=c, lesson=l.L['id'], title=l.title)
@@ -891,6 +1027,8 @@ def p1_gate(uid, P1):
         if GRADES.index(lg) >= GRADES.index(unit_info(uid)['grade']): add('FAIL', w, 'alignment', f'{L["id"]} is not below the unit\'s grade')
         if not os.path.isfile(os.path.join(RT.SITE, T.lesson_slug(L), 'index.html')): add('FAIL', w, 'alignment', 'not published')
         if not it['ccss']: add('FAIL', w, 'ccss', 'no CCSS code')
+        elif not any(code_g(c) == gnum(h) for c in it['ccss']): add('FAIL', w, 'ccss', f'{" · ".join(it["ccss"])} is not a {h} standard (Part 1 sorts by CCSS grade)')
+        if content_grade(it) > gnum(h): add('FAIL', w, 'off-grade', f'the problem asks Grade {content_grade(it)} work, above {h}')
         for c in it['ccss']:
             if not CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
             if code_g(c) > gnum(h): add('FAIL', w, 'ccss', f'{c} is above {h}')
@@ -941,7 +1079,8 @@ def p1_level_rule(hs):
     return (f'Stop rule: start at Section A ({names[0]}) and climb one section (one grade) at a time. For each key skill, '
             f'stop after 2 grades missed in a row. The student\'s level on that skill is the last grade answered right before '
             f'the stop (both of the 2 lowest wrong: below {names[0]}; teach the skill\'s first rung). All right: ready for the '
-            f'unit\'s grade on that skill.')
+            f'unit\'s grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not '
+            f'count as missed. Each question sits in the section of its own CCSS grade.')
 
 
 def student_words(html):
@@ -992,6 +1131,8 @@ def cell(it, n, idx, key=False):
         if it['kind'] == 'choice':
             right = {x.lower() for x in [it['answer']] + it['accept']}
             c = CF.mark_right(c, lambda x: plain(x).replace(' / ', '/').lower() in right)
+            if re.search(r'class="[^"]*\bkc\b', c):      # the right choice circled on the key: the in-flow answer line would push the
+                c = re.sub(r'<div class="knote kn5">(?:(?!</div>).)*</div>', '', c, count=1, flags=re.S)   # choices out of the cell
         if m and tag in c and '<div class="qh">' in c:
             # as on the paper: the chip on the prompt's line; the red answer note keeps the line under the prompt to
             # itself (.ccssl.kline, answer_boxes.KEY_CSS), never over the answer boxes
@@ -1048,7 +1189,9 @@ def build_html(uid, tr, form, its, key=False, part1=None):
     blk(bar + rs[0], grow=True)
     for r in rs[1:]: blk(r, grow=True)
     pk = g == 'PK'
-    from render_domain_exam import NUM_CSS                 # big blue circled question numbers (ELL/SPED)
+    # blue circled question numbers: 7 mm on every assessment (curriculum lead, 13 Dec: the middle of 9 mm and the 6 mm lesson size)
+    NUM_CSS = ('.qh > .num, .cband > .num { width: 7mm; height: 7mm; line-height: 7mm; font-size: 12pt; background: #1565c0; flex: none; '
+               'margin-right: 1.8mm; } .qh > .prompt { padding-top: 0.6mm; }')
     style = (css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + CSS3
              + (KEY_DGT_CSS if key else '') + NUM_CSS + (P1_CSS if p1 else ''))
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
@@ -1068,7 +1211,8 @@ def p1_notes(uid, part1, title):
         for h in hs:
             it = next((x for x in p1 if x['skill'] == sk['n'] and x['p1_grade'] == h), None)
             tds.append(f'<td>Question {it["n"]}<br><span style="color:#555">{H.escape(it["lesson_title"])} ({" · ".join(it["ccss"])})</span></td>'
-                       if it else '<td class="muted">no question (no rung at this grade makes one)</td>')
+                       if it else f'<td class="muted">skipped: no {GNAME[h]} question on this skill (no {GNAME[h]} standard item on its ladder). '
+                                  f'Do not count it as missed.</td>')
         grid.append(f'<tr><td><b>Skill {sk["n"]}</b>: {H.escape(sk["key_title"])}<br><span style="color:#555">{" · ".join(sk["codes"])}</span></td>{"".join(tds)}'
                     f'<td></td></tr>')
     rows = []
@@ -1152,7 +1296,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
             f'{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 
-def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None):
+def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None, _retry=False):
     g = unit_info(uid)['grade']
     d = os.path.join(OUT, slug(uid)); os.makedirs(d, exist_ok=True)
     f = f'{tr}-{form}'
@@ -1182,9 +1326,14 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None):
             r['findings'].append(dict(level=lv, page=pg, label='', rule='overflow', msg=f'{a["file"]}: a problem runs {over} mm past its cell'))
     words = student_words(open(os.path.join(d, f'{f}.html'), encoding='utf-8').read())
     if words: r['findings'].append(dict(level='FAIL', page=0, label='', rule='words', msg=f'student page says {", ".join(words)}'))
-    report.append(r)                   # layout result only: the printed documents are freed (memory)
     del doc, kdoc
     import gc; gc.collect()
+    over = {int(m.group(1)) for x in r['findings'] if x['level'] == 'FAIL' and x['rule'] == 'overflow'
+            for m in [re.match(r'You Do (\d+)$', x.get('label') or '')] if m}
+    if over and not _retry and all(0 < n <= len(all_its) and not all_its[n - 1].get('wide') for n in over):
+        for n in over: all_its[n - 1]['wide'] = True        # a half-width cell its problem runs out of: the full width
+        return build_test(uid, tr, form, its, by, tw, untested, fc, report, part1, _retry=True)
+    report.append(r)                   # layout result only: the printed documents are freed (memory)
     return rep['pages']
 
 
@@ -1226,9 +1375,21 @@ def export_images(uid, items_by_id, fc=None):
     doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{RT._font_faces()}{css}</style></head><body>{"".join(pages)}</body></html>'
     with tempfile.TemporaryDirectory() as tmp:
         pdf = os.path.join(tmp, 'p.pdf')
-        HTML(string=doc, base_url=B).write_pdf(pdf, **({'font_config': fc} if fc else {}))
-        subprocess.run(['pdftoppm', '-r', '110', '-png', pdf, os.path.join(tmp, 'q')], check=True)
-        pngs = sorted(glob.glob(os.path.join(tmp, 'q-*.png')), key=lambda f: int(re.search(r'-(\d+)\.png$', f).group(1)))
+        kw = {'font_config': fc} if fc else {}
+        rd = HTML(string=doc, base_url=B).render(**kw)
+        if len(rd.pages) == len(ids):
+            rd.write_pdf(pdf)
+            subprocess.run(['pdftoppm', '-r', '110', '-png', pdf, os.path.join(tmp, 'q')], check=True)
+            pngs = sorted(glob.glob(os.path.join(tmp, 'q-*.png')), key=lambda f: int(re.search(r'-(\d+)\.png$', f).group(1)))
+        else:                                   # audit 13 Dec: a picture ran onto a second page, so pages and items no longer line up:
+            pngs = []                           # one picture at a time, its first page only
+            print(f'  images {uid}: {len(rd.pages)} pages for {len(ids)} pictures, so one at a time')
+            head, tail = doc.split('<body>')[0] + '<body>', '</body></html>'
+            for i, pg in enumerate(pages):
+                f1 = os.path.join(tmp, f'one{i}.pdf')
+                HTML(string=head + pg + tail, base_url=B).write_pdf(f1, **kw)
+                subprocess.run(['pdftoppm', '-r', '110', '-png', '-f', '1', '-l', '1', '-singlefile', f1, os.path.join(tmp, f'one{i}')], check=True)
+                pngs.append(os.path.join(tmp, f'one{i}.png'))
         for iid, f in zip(ids, pngs):
             im = Image.open(f).convert('RGB')
             bg = Image.new('RGB', im.size, (255, 255, 255))
@@ -1436,7 +1597,7 @@ def write_page():
             f'<h1>Unit assessments: three pacings, pre and post</h1><p class="sub">Lesson-focused tests for every unit, PK4 to Grade 5. Each version '
             f'covers only the lessons that pacing teaches in the unit (Standard pacing 4 new lessons a week, Priority 3, Essential 2). Every '
             f'question is a problem from one of those lessons, drawn with the lesson\'s own picture, with new numbers; the CCSS code is printed '
-            f'on every question. About 8 minutes each. Every pre-assessment starts with Part 1 (the same on the 3 pacings): the unit\'s 2 to 4 key '
+            f'on every question. About 8 minutes each. Every pre-assessment from Kindergarten up starts with Part 1 (the same on the 3 pacings; PK has no grade below): the unit\'s 2 to 4 key '
             f'skills at the 3 grades below, one question per skill per grade, with a stop rule that gives the student\'s level on each skill. '
             f'Keys: answers, accepted forms, source lesson, read-aloud script, class record. '
             f'{tot["units"]} units, {tot["tests"]} assessments, {tot["items"]} questions ({tot["numbers"]} with new numbers), plus {{P1}} Part 1 questions. '

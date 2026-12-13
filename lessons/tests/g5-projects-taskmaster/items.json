@@ -756,7 +756,7 @@
    "G4"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
   "skills": [
@@ -830,7 +830,7 @@
      "level": "WARN",
      "where": "G5.OA.3 Part 1 2",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G2_Metres_centimetres_and_millimetres as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G2_Metres_centimetres_and_millimetres as the lesson has it"
     },
     {
      "level": "WARN",
@@ -902,36 +902,32 @@
     ],
     "review": false,
     "ccss_label": "2.MD.A.1",
-    "prompt": "Circle the best unit to measure the door.",
-    "form_prompt": "Circle the best unit to measure the door.",
+    "prompt": "Write <, > or =.",
+    "form_prompt": "Write <, > or =. 50 cm ___ 1 m",
     "form": "as on paper",
-    "kind": "choice",
-    "choices": [
-     "mm",
-     "cm",
-     "m"
-    ],
-    "answer": "m",
+    "kind": "text",
+    "choices": [],
+    "answer": "<",
     "accept": [
-     "m"
+     "<"
     ],
-    "paper_answer": "m",
-    "answer_full": "m",
+    "paper_answer": "<",
+    "answer_full": "< (1 m = 100 cm)",
     "points": 1,
-    "help": "Say: \"Circle the best unit to measure the door.\" Point to the picture. Read the choices: \"mm\", \"cm\", \"m\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Circle the best unit to measure the door.\" Point to the picture. Read the choices: \"mm\", \"cm\", \"m\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Write <, > or =.\" Read the answer line: \"50 cm blank 1 m\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"50 cm blank 1 m\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "mm cm m",
+    "answer_line": "50 cm ___ 1 m",
     "scoring": "auto",
-    "picture": true,
+    "picture": false,
     "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G2-2.png",
     "source_lesson": {
      "id": "G2_Metres_centimetres_and_millimetres",
      "title": "Meters, centimeters and millimeters",
      "url": "/lessons/g2-metres-centimetres-and-millimetres/",
      "week": "W00",
-     "problem": "You Do 1",
-     "helper": "icon"
+     "problem": "Exit ticket 1",
+     "helper": ""
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},

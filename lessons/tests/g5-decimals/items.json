@@ -563,14 +563,14 @@
        }
       }
      ],
-     "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
+     "part1_items": 11,
+     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g5-decimals/standard-post.pdf",
      "key": "g5-decimals/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -1445,14 +1445,14 @@
        }
       }
      ],
-     "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
+     "part1_items": 11,
+     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g5-decimals/priority-post.pdf",
      "key": "g5-decimals/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -2314,14 +2314,14 @@
        }
       }
      ],
-     "part1_items": 12,
-     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
+     "part1_items": 11,
+     "paper_numbers": "Part 1: 1 to 11; Part 2 (these items): 12 to 19"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g5-decimals/essential-post.pdf",
      "key": "g5-decimals/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "items": [
       {
@@ -2668,18 +2668,19 @@
    "G4"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
-  "thin": false,
-  "notes": [],
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [
+   "Skill 2 (Read and write decimals to thousandths in word form and expanded form): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
+  ],
   "skills": [
    {
     "n": 1,
-    "key_lesson": "G5_Place_value_within_1",
-    "key_title": "Place value within 1",
-    "key_slug": "g5-place-value-within-1",
+    "key_lesson": "G5_Compare_digit_values",
+    "key_title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+    "key_slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
     "ccss": [
-     "5.NBT.A.1",
-     "5.NBT.A.3"
+     "5.NBT.A.1"
     ],
     "rungs": {
      "G2": {
@@ -2688,41 +2689,37 @@
       "title": "Partition numbers to 1,000"
      },
      "G3": {
-      "slug": "g3-hundredths-on-a-place-value-chart",
-      "lesson": "G3_Hundredths_on_a_place_value_chart",
-      "title": "Hundredths on a place value chart"
-     },
-     "G4": {
-      "slug": "g4-decimals-up-to-2-decimal-places",
-      "lesson": "G4_Decimals_up_to_2_decimal_places",
-      "title": "Decimals up to 2 decimal places"
-     }
-    }
-   },
-   {
-    "n": 2,
-    "key_lesson": "G5_Round_decimals",
-    "key_title": "Round decimals",
-    "key_slug": "g5-round-decimals",
-    "ccss": [
-     "5.NBT.A.4"
-    ],
-    "rungs": {
-     "G2": {
-      "slug": "g2-estimate-on-a-number-line-to-1000",
-      "lesson": "G2_Estimate_on_a_number_line_to_1000",
-      "title": "Estimate on a number line to 1,000"
-     },
-     "G3": {
-      "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
-      "lesson": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
-      "title": "Solve addition and subtraction word problems within 1,000 using bar models"
+      "slug": "g3-multiply-by-10",
+      "lesson": "G3_Multiply_by_10",
+      "title": "Multiply by 10"
      },
      "G4": {
       "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
       "lesson": "G4_Place_value_10_times_and_one_tenth",
       "title": "Place value: 10 times and one tenth of a digit's value"
      }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G5_Read_write_decimals_thousandths",
+    "key_title": "Read and write decimals to thousandths in word form and expanded form",
+    "key_slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+    "ccss": [
+     "5.NBT.A.3.A"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-partition-numbers-to-100",
+      "lesson": "G2_Partition_numbers_to_100",
+      "title": "Partition numbers to 100"
+     },
+     "G3": {
+      "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+      "lesson": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+      "title": "Solve addition and subtraction word problems within 1,000 using bar models"
+     },
+     "G4": null
     }
    },
    {
@@ -2766,9 +2763,9 @@
       "title": "Multiples of 10"
      },
      "G3": {
-      "slug": "g3-multiply-by-10",
-      "lesson": "G3_Multiply_by_10",
-      "title": "Multiply by 10"
+      "slug": "g3-two-step-word-problems-with-the-four-operations",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "title": "Two-step word problems with the four operations"
      },
      "G4": {
       "slug": "g4-multiply-by-10-100-and-1000",
@@ -2796,27 +2793,27 @@
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.3 Part 1 5",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G3_Hundredths_on_a_place_value_chart as the lesson has it"
-    },
-    {
-     "level": "WARN",
      "where": "G5.NBT.3 Part 1 7",
      "rule": "numbers",
      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.3 Part 1 9",
+     "where": "G5.NBT.3 Part 1 8",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G4_Decimals_up_to_2_decimal_places as the lesson has it"
+     "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G5.NBT.3 Part 1 10",
+     "where": "G5.NBT.3 Part 1 9",
      "rule": "numbers",
      "msg": "no number to change: Exit ticket 2 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NBT.3 Part 1",
+     "rule": "thin",
+     "msg": "Skill 2 (Read and write decimals to thousandths in word form and expanded form): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
     }
    ]
   },
@@ -2868,45 +2865,46 @@
     "id": "G5_NBT_3-part1-G2-2",
     "n": 2,
     "ccss": [
-     "2.MD.B.6",
-     "2.NBT.A.1"
+     "2.NBT.A.1",
+     "2.NBT.A.3"
     ],
     "review": false,
-    "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-    "prompt": "Is 924 closer to 900 or 1,000?",
-    "form_prompt": "Is 924 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+    "prompt": "Find the whole.",
+    "form_prompt": "Find the whole. 50 + 4 = ___",
+    "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "54",
     "accept": [
-     "1"
+     "54"
     ],
-    "paper_answer": "900",
-    "answer_full": "900 (halfway is 950; 924 is less than halfway)",
+    "paper_answer": "54",
+    "answer_full": "54",
     "points": 1,
-    "help": "Say: \"Is 924 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Is 924 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"50 + 4 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"50 + 4 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "924 is closer to 900 / 1,000",
+    "answer_line": "50 + 4 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G2-2.png",
     "source_lesson": {
-     "id": "G2_Estimate_on_a_number_line_to_1000",
-     "title": "Estimate on a number line to 1,000",
-     "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+     "id": "G2_Partition_numbers_to_100",
+     "title": "Partition numbers to 100",
+     "url": "/lessons/g2-partition-numbers-to-100/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "nl"
+     "problem": "You Do 5",
+     "helper": "pwb"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "934": "924"
+     "70": "50",
+     "74": "54"
     },
     "grade": "G2",
     "skill": 2,
-    "rung": "g2-estimate-on-a-number-line-to-1000"
+    "rung": "g2-partition-numbers-to-100"
    },
    {
     "id": "G5_NBT_3-part1-G2-3",
@@ -2998,42 +2996,46 @@
     "id": "G5_NBT_3-part1-G3-1",
     "n": 5,
     "ccss": [
-     "3.NF.A.1"
+     "3.NBT.A.3"
     ],
     "review": false,
-    "ccss_label": "3.NF.A.1",
-    "prompt": "Write 7 tenths and 4 hundredths as hundredths.",
-    "form_prompt": "Write 7 tenths and 4 hundredths as hundredths. ___ hundredths",
+    "ccss_label": "3.NBT.A.3",
+    "prompt": "Multiply.",
+    "form_prompt": "Multiply.",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "74",
+    "answer": "120",
     "accept": [
-     "74"
+     "120"
     ],
-    "paper_answer": "74",
-    "answer_full": "74",
+    "paper_answer": "120",
+    "answer_full": "120",
     "points": 1,
-    "help": "Say: \"Write 7 tenths and 4 hundredths as hundredths.\" Read the answer line: \"blank hundredths\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write 7 tenths and 4 hundredths as hundredths.\" Read the answer line: \"blank hundredths\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "___ hundredths",
+    "answer_line": null,
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G3-1.png",
     "source_lesson": {
-     "id": "G3_Hundredths_on_a_place_value_chart",
-     "title": "Hundredths on a place value chart",
-     "url": "/lessons/g3-hundredths-on-a-place-value-chart/",
+     "id": "G3_Multiply_by_10",
+     "title": "Multiply by 10",
+     "url": "/lessons/g3-multiply-by-10/",
      "week": "W00",
-     "problem": "Exit ticket 2",
-     "helper": ""
+     "problem": "You Do 4",
+     "helper": "vcol"
     },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "3",
+     "60": "40",
+     "300": "120"
+    },
     "grade": "G3",
     "skill": 1,
-    "rung": "g3-hundredths-on-a-place-value-chart"
+    "rung": "g3-multiply-by-10"
    },
    {
     "id": "G5_NBT_3-part1-G3-2",
@@ -3126,90 +3128,47 @@
     "id": "G5_NBT_3-part1-G3-4",
     "n": 8,
     "ccss": [
-     "3.NBT.A.3"
+     "3.OA.D.8"
     ],
     "review": false,
-    "ccss_label": "3.NBT.A.3",
-    "prompt": "Use the place value chart. Work out 21 × 10.",
-    "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
-    "form": "as on paper",
-    "kind": "number",
+    "ccss_label": "3.OA.D.8",
+    "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+    "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "210",
+    "answer": "2; 0. 20; 14",
     "accept": [
-     "210"
+     "2; 0. 20; 14",
+     "2, 0. 20, 14"
     ],
-    "paper_answer": "210",
-    "answer_full": "210",
+    "paper_answer": "14 oranges",
+    "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
     "points": 1,
-    "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "21 × 10 = ___",
+    "answer_line": "5 × 4 = ___ ___ − 6 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G3-4.png",
     "source_lesson": {
-     "id": "G3_Multiply_by_10",
-     "title": "Multiply by 10",
-     "url": "/lessons/g3-multiply-by-10/",
+     "id": "G3_Two_step_word_problems_with_the_four_operations",
+     "title": "Two-step word problems with the four operations",
+     "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
      "week": "W00",
-     "problem": "You Do 5",
-     "helper": "pvx"
+     "problem": "You Do 1",
+     "helper": "bar"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "31": "21",
-     "310": "210"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G3",
     "skill": 4,
-    "rung": "g3-multiply-by-10"
+    "rung": "g3-two-step-word-problems-with-the-four-operations"
    },
    {
     "id": "G5_NBT_3-part1-G4-1",
     "n": 9,
-    "ccss": [
-     "4.NF.C.6"
-    ],
-    "review": false,
-    "ccss_label": "4.NF.C.6",
-    "prompt": "Write the number on the chart.",
-    "form_prompt": "Write the number on the chart. The number is ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "0.23",
-    "accept": [
-     "0.23"
-    ],
-    "paper_answer": "0.23",
-    "answer_full": "0.23",
-    "points": 1,
-    "help": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write the number on the chart.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "The number is ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-1.png",
-    "source_lesson": {
-     "id": "G4_Decimals_up_to_2_decimal_places",
-     "title": "Decimals up to 2 decimal places",
-     "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "pvd"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G4",
-    "skill": 1,
-    "rung": "g4-decimals-up-to-2-decimal-places"
-   },
-   {
-    "id": "G5_NBT_3-part1-G4-2",
-    "n": 10,
     "ccss": [
      "4.NBT.A.1"
     ],
@@ -3238,7 +3197,7 @@
     "answer_line": "1,452 3,507 5,013",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-2.png",
+    "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-1.png",
     "source_lesson": {
      "id": "G4_Place_value_10_times_and_one_tenth",
      "title": "Place value: 10 times and one tenth of a digit's value",
@@ -3250,12 +3209,12 @@
     "how": "as in the lesson, no number to change, choices in a new order",
     "numbers_changed": {},
     "grade": "G4",
-    "skill": 2,
+    "skill": 1,
     "rung": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
    },
    {
     "id": "G5_NBT_3-part1-G4-3",
-    "n": 11,
+    "n": 10,
     "ccss": [
      "4.NBT.B.4"
     ],
@@ -3300,29 +3259,28 @@
    },
    {
     "id": "G5_NBT_3-part1-G4-4",
-    "n": 12,
+    "n": 11,
     "ccss": [
      "4.NBT.A.1"
     ],
     "review": false,
     "ccss_label": "4.NBT.A.1",
-    "prompt": "Find 65 × 100.",
-    "form_prompt": "Find 65 × 100. 65 × 100 = ___",
+    "prompt": "Find 45 × 10.",
+    "form_prompt": "Find 45 × 10. 45 × 10 = ___",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "6,500",
+    "answer": "450",
     "accept": [
-     "6,500",
-     "6500"
+     "450"
     ],
-    "paper_answer": "6,500",
-    "answer_full": "6,500",
+    "paper_answer": "450",
+    "answer_full": "450",
     "points": 1,
-    "help": "Say: \"Find 65 × 100.\" Point to the picture. Read the answer line: \"65 × 100 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find 65 × 100.\" Point to the picture. Read the answer line: \"65 × 100 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find 45 × 10.\" Point to the picture. Read the answer line: \"45 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 45 × 10.\" Point to the picture. Read the answer line: \"45 × 10 = blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "65 × 100 = ___",
+    "answer_line": "45 × 10 = ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-4.png",
@@ -3331,13 +3289,13 @@
      "title": "Multiply by 10, 100 and 1,000",
      "url": "/lessons/g4-multiply-by-10-100-and-1000/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "You Do 1",
      "helper": "chart"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "45": "65",
-     "4500": "6500"
+     "25": "45",
+     "250": "450"
     },
     "grade": "G4",
     "skill": 4,

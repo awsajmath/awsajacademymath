@@ -146,7 +146,7 @@
      "name": "Pre-assessment",
      "paper": "k-mass-and-volume/standard-pre.pdf",
      "key": "k-mass-and-volume/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 7,
      "items": [
       {
@@ -176,7 +176,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -215,7 +215,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -255,7 +255,7 @@
        "answer_line": "4 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -300,7 +300,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -338,7 +338,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -377,7 +377,7 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-6.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -417,7 +417,7 @@
        "answer_line": "3 ___ 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-pre-7.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -431,7 +431,9 @@
         "5": "3"
        }
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
      "name": "Post-assessment",
@@ -467,7 +469,7 @@
        "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -506,7 +508,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -546,7 +548,7 @@
        "answer_line": "6 − 3 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -592,7 +594,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-4.png",
        "source_lesson": {
         "id": "K_Full_and_empty",
         "title": "Full and empty",
@@ -633,7 +635,7 @@
        "answer_line": "more less",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-5.png",
        "source_lesson": {
         "id": "K_Compare_volume",
         "title": "Compare volume",
@@ -672,7 +674,7 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-6.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-6.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
@@ -712,7 +714,7 @@
        "answer_line": "4 ___ 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-standard-post-7.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-standard-post-7.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -769,7 +771,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W25",
+     "week": "W24",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -810,7 +812,7 @@
      "name": "Pre-assessment",
      "paper": "k-mass-and-volume/priority-pre.pdf",
      "key": "k-mass-and-volume/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 5,
      "items": [
       {
@@ -840,7 +842,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -879,7 +881,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -919,7 +921,7 @@
        "answer_line": "4 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -961,12 +963,12 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W25",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1001,7 +1003,7 @@
        "answer_line": "3 ___ 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-pre-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1015,7 +1017,9 @@
         "5": "3"
        }
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
      "name": "Post-assessment",
@@ -1051,7 +1055,7 @@
        "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1090,7 +1094,7 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "K_Measure_mass",
         "title": "Measure mass",
@@ -1130,7 +1134,7 @@
        "answer_line": "6 − 3 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1172,12 +1176,12 @@
        "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-4.png",
        "source_lesson": {
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W25",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -1212,7 +1216,7 @@
        "answer_line": "4 ___ 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-priority-post-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-priority-post-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
@@ -1247,6 +1251,17 @@
      "tested": true
     },
     {
+     "id": "K_Measure_mass",
+     "title": "Measure mass",
+     "week": "W23",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2 (readiness)",
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "K_Compare_mass",
      "title": "Compare mass",
      "week": "W23",
@@ -1256,9 +1271,20 @@
      "tested": true
     },
     {
+     "id": "K_Measure_capacity",
+     "title": "Measure capacity",
+     "week": "W23",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2 (readiness)",
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W25",
+     "week": "W24",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1267,7 +1293,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 2,
     "findings": [
      {
       "level": "WARN",
@@ -1277,33 +1303,9 @@
      },
      {
       "level": "WARN",
-      "where": "K.MD.2 Essential pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Heavier_and_lighter as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.MD.2 Essential pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Compare_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "K.MD.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Heavier_and_lighter as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.MD.2 Essential post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Heavier_and_lighter as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.MD.2 Essential post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Compare_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Heavier_and_lighter as the lesson has it"
      }
     ]
    },
@@ -1312,8 +1314,8 @@
      "name": "Pre-assessment",
      "paper": "k-mass-and-volume/essential-pre.pdf",
      "key": "k-mass-and-volume/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 5,
      "items": [
       {
        "id": "K_MD_2-essential-pre-1",
@@ -1342,7 +1344,7 @@
        "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
@@ -1363,35 +1365,37 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle all the words for the melon.",
-       "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "The scale is level. Count the cubes.",
+       "form_prompt": "The scale is level. Count the cubes. ___ cubes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "heavy, large",
-       "answer_full": "heavy, large",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "heavy light large small",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-2.png",
        "source_lesson": {
-        "id": "K_Heavier_and_lighter",
-        "title": "Heavier and lighter",
-        "url": "/lessons/k-heavier-and-lighter/",
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
         "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "one"
+        "problem": "Exit ticket 1",
+        "helper": "lv"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6"
+       }
       },
       {
        "id": "K_MD_2-essential-pre-3",
@@ -1419,7 +1423,7 @@
        "answer_line": "4 − 2 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1438,40 +1442,41 @@
        "id": "K_MD_2-essential-pre-4",
        "n": 4,
        "ccss": [
+        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes. ___ cubes",
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Count the full cups.",
+       "form_prompt": "Count the full cups. The capacity is ___ cups.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "4",
        "accept": [
-        "5"
+        "4"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ cubes",
+       "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-4.png",
        "source_lesson": {
-        "id": "K_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/k-compare-mass/",
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
         "week": "W23",
-        "problem": "You Do 3",
-        "helper": "cube_scale"
+        "problem": "You Do 1",
+        "helper": "cups_fill"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "5"
+        "5": "4"
        }
       },
       {
@@ -1500,12 +1505,12 @@
        "answer_line": "3 ___ 3",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
+        "week": "W24",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1513,57 +1518,17 @@
        "numbers_changed": {
         "5": "3"
        }
-      },
-      {
-       "id": "K_MD_2-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Circle the container with the greater capacity.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
-       "accept": [
-        "A",
-        "a"
-       ],
-       "paper_answer": "A",
-       "answer_full": "A",
-       "points": 1,
-       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-pre-6.png",
-       "source_lesson": {
-        "id": "K_Compare_capacity",
-        "title": "Compare capacity",
-        "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "holds_row"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-mass-and-volume/essential-post.pdf",
      "key": "k-mass-and-volume/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "K_MD_2-essential-post-1",
@@ -1574,41 +1539,35 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "clip",
-        "book"
-       ],
-       "answer": "book",
+       "prompt": "Circle all the words for the melon.",
+       "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "book"
+        "1"
        ],
-       "paper_answer": "book",
-       "answer_full": "book (clip = mixes up heavier and lighter)",
+       "paper_answer": "heavy, large",
+       "answer_full": "heavy, large",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A clip B book",
+       "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-1.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-1.png",
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
         "title": "Heavier and lighter",
         "url": "/lessons/k-heavier-and-lighter/",
         "week": "W23",
-        "problem": "You Do 1",
-        "helper": "balance"
+        "problem": "Exit ticket 2",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "mistakes": {
-        "clip": "mixes up heavier and lighter"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "K_MD_2-essential-post-2",
@@ -1619,40 +1578,36 @@
        ],
        "review": false,
        "ccss_label": "K.MD.A.1 · K.MD.A.2",
-       "prompt": "Circle the lighter one.",
-       "form_prompt": "Circle the lighter one.",
+       "prompt": "The scale is level. Count the cubes.",
+       "form_prompt": "The scale is level. Count the cubes. ___ cubes",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "spoon",
-        "bucket"
-       ],
-       "answer": "spoon",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "spoon"
+        "5"
        ],
-       "paper_answer": "spoon",
-       "answer_full": "spoon (bucket = mixes up lighter and heavier (chose the bigger one))",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "A spoon B bucket",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-2.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-2.png",
        "source_lesson": {
-        "id": "K_Heavier_and_lighter",
-        "title": "Heavier and lighter",
-        "url": "/lessons/k-heavier-and-lighter/",
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
         "week": "W23",
-        "problem": "You Do 2",
-        "helper": "balance"
+        "problem": "Exit ticket 1",
+        "helper": "lv"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "mistakes": {
-        "bucket": "mixes up lighter and heavier (chose the bigger one)"
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
        }
       },
       {
@@ -1681,7 +1636,7 @@
        "answer_line": "6 − 3 = ___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-3.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-3.png",
        "source_lesson": {
         "id": "K_Compare_mass",
         "title": "Compare mass",
@@ -1700,40 +1655,41 @@
        "id": "K_MD_2-essential-post-4",
        "n": 4,
        "ccss": [
+        "K.MD.A.1",
         "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Count the cubes.",
-       "form_prompt": "Count the cubes. ___ cubes",
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Count the full cups.",
+       "form_prompt": "Count the full cups. The capacity is ___ cups.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "3",
        "accept": [
-        "6"
+        "3"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ cubes",
+       "answer_line": "The capacity is ___ cups.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-4.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-4.png",
        "source_lesson": {
-        "id": "K_Compare_mass",
-        "title": "Compare mass",
-        "url": "/lessons/k-compare-mass/",
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
         "week": "W23",
-        "problem": "You Do 3",
-        "helper": "cube_scale"
+        "problem": "You Do 1",
+        "helper": "cups_fill"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7": "6"
+        "5": "3"
        }
       },
       {
@@ -1762,12 +1718,12 @@
        "answer_line": "4 ___ 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-5.png",
+       "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-essential-post-5.png",
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
+        "week": "W24",
         "problem": "You Do 4",
         "helper": "holds_row"
        },
@@ -1775,52 +1731,158 @@
        "numbers_changed": {
         "5": "4"
        }
-      },
-      {
-       "id": "K_MD_2-essential-post-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Circle the container with the greater capacity.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
-       "accept": [
-        "B",
-        "b"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the container with the greater capacity.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "A B",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-6.png",
-       "source_lesson": {
-        "id": "K_Compare_capacity",
-        "title": "Compare capacity",
-        "url": "/lessons/k-compare-capacity/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "holds_row"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ]
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "K_Heavier_and_lighter",
+    "key_title": "Heavier and lighter",
+    "key_slug": "k-heavier-and-lighter",
+    "ccss": [
+     "K.MD.A.1",
+     "K.MD.A.2"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-mass-spring",
+      "lesson": "PK_Compare_mass_spring",
+      "title": "Compare mass"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "K_Compare_capacity",
+    "key_title": "Compare capacity",
+    "key_slug": "k-compare-capacity",
+    "ccss": [
+     "K.MD.A.2"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-capacity-spring",
+      "lesson": "PK_Compare_capacity_spring",
+      "title": "Compare capacity"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 2,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "K.MD.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.MD.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Compare_capacity_spring as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "K_MD_2-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.2",
+    "prompt": "Circle the heavier object.",
+    "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the brick; “It went down",
+    "answer_full": "the brick; “It went down. It is lower.”",
+    "points": 1,
+    "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Compare_mass_spring",
+     "title": "Compare mass",
+     "url": "/lessons/pk-compare-mass-spring/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "_w"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-compare-mass-spring"
+   },
+   {
+    "id": "K_MD_2-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.2",
+    "prompt": "Count the cups. Circle the one that holds the most.",
+    "form_prompt": "Count the cups. Circle the one that holds the most.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "The jug holds the most",
+    "accept": [
+     "The jug holds the most",
+     "the jug holds the most"
+    ],
+    "paper_answer": "The jug holds the most",
+    "answer_full": "The jug holds the most (4 cupfuls). The glass holds 2, the bottle 3.",
+    "points": 1,
+    "help": "Say: \"Count the cups. Circle the one that holds the most.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Count the cups. Circle the one that holds the most.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-mass-and-volume/img/K_MD_2-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Compare_capacity_spring",
+     "title": "Compare capacity",
+     "url": "/lessons/pk-compare-capacity-spring/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "_row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-compare-capacity-spring"
+   }
+  ]
  }
 }

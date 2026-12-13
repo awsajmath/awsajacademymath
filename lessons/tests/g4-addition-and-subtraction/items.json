@@ -158,7 +158,7 @@
      "name": "Pre-assessment",
      "paper": "g4-addition-and-subtraction/standard-pre.pdf",
      "key": "g4-addition-and-subtraction/standard-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -1672,7 +1672,7 @@
      "name": "Pre-assessment",
      "paper": "g4-addition-and-subtraction/essential-pre.pdf",
      "key": "g4-addition-and-subtraction/essential-pre-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 5,
      "items": [
       {
@@ -2108,7 +2108,7 @@
    "G3"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
   "skills": [
@@ -2132,9 +2132,9 @@
       "title": "Apply number bonds within 10"
      },
      "G3": {
-      "slug": "g3-add-and-subtract-1s-10s-100s-and-1000s",
-      "lesson": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
-      "title": "Add and subtract 1s, 10s, 100s and 1,000s"
+      "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+      "lesson": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+      "title": "Solve addition and subtraction word problems within 1,000 using bar models"
      }
     }
    },
@@ -2495,47 +2495,46 @@
     "id": "G4_NBT_2-part1-G3-1",
     "n": 7,
     "ccss": [
-     "3.NBT.A.2"
+     "3.NBT.A.2",
+     "3.OA.D.8"
     ],
     "review": false,
-    "ccss_label": "3.NBT.A.2",
-    "prompt": "Find the answer.",
-    "form_prompt": "Find the answer. 3,925 + 500 = ___",
+    "ccss_label": "3.NBT.A.2 · 3.OA.D.8",
+    "prompt": "A school has 525 books. It buys 138 more. Find how many books it has now.",
+    "form_prompt": "A school has 525 books. It buys 138 more. Find how many books it has now. ___ books",
     "form": "as on paper",
-    "kind": "number",
+    "kind": "text",
     "choices": [],
-    "answer": "4,425",
+    "answer": "525 + 138 = 663",
     "accept": [
-     "4,425",
-     "4425"
+     "525 + 138 = 663"
     ],
-    "paper_answer": "4,425",
-    "answer_full": "4,425",
+    "paper_answer": "525 + 138 = 663 books",
+    "answer_full": "525 + 138 = 663 books",
     "points": 1,
-    "help": "Say: \"Find the answer.\" Read the answer line: \"3,925 + 500 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"3,925 + 500 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"A school has 525 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "3,925 + 500 = ___",
+    "answer_line": "___ books",
     "scoring": "auto",
-    "picture": false,
+    "picture": true,
     "image": "/lessons/tests/g4-addition-and-subtraction/img/G4_NBT_2-part1-G3-1.png",
     "source_lesson": {
-     "id": "G3_Add_and_subtract_1s_10s_100s_and_1000s",
-     "title": "Add and subtract 1s, 10s, 100s and 1,000s",
-     "url": "/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/",
+     "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+     "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+     "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
      "week": "W00",
      "problem": "Exit ticket 1",
-     "helper": ""
+     "helper": "PW"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "400": "500",
-     "3825": "3925",
-     "4225": "4425"
+     "238": "138",
+     "425": "525"
     },
     "grade": "G3",
     "skill": 1,
-    "rung": "g3-add-and-subtract-1s-10s-100s-and-1000s"
+    "rung": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
    },
    {
     "id": "G4_NBT_2-part1-G3-2",

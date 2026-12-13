@@ -32,7 +32,7 @@
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.NF.A.1"
      ],
@@ -192,9 +192,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6 equal",
        "accept": [
-        "6"
+        "6 equal"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -205,12 +205,12 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "BAR"
        },
@@ -249,12 +249,12 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 3",
         "helper": "row"
        },
@@ -280,9 +280,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "12 quarters: 12/4",
        "accept": [
-        "12"
+        "12 quarters: 12/4"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -293,7 +293,7 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -332,7 +332,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -354,14 +354,13 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 4",
+       "answer": "1",
        "accept": [
-        "2; 4",
-        "2, 4"
+        "1"
        ],
        "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
        "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
@@ -369,10 +368,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/3 = ___/6 and 2/3 = ___/6",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -394,14 +393,13 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 4",
+       "answer": "1",
        "accept": [
-        "8; 4",
-        "8, 4"
+        "1"
        ],
        "paper_answer": "4/5 = 8/10 and 2/5 = 4/10",
        "answer_full": "4/5 = 8/10 and 2/5 = 4/10",
@@ -409,10 +407,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/5 = ___/10 and 2/5 = ___/10",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -437,9 +435,8 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/9",
+       "answer": "2/3 = 6/9",
        "accept": [
-        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -451,7 +448,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -489,7 +486,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -501,7 +498,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -516,6 +515,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -534,12 +535,12 @@
        "answer_line": "5/8 + ___ / = 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 4",
         "helper": "BAR"
        },
@@ -552,6 +553,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -570,12 +573,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 6",
         "helper": "pw"
        },
@@ -589,6 +592,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -607,7 +612,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -626,6 +631,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Find how many wholes.",
        "form_prompt": "Find how many wholes.",
        "form": "as on paper",
@@ -633,8 +640,7 @@
        "choices": [],
        "answer": "6, 3, 2",
        "accept": [
-        "6, 3, 2",
-        "6; 3; 2"
+        "6, 3, 2"
        ],
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
@@ -645,7 +651,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -664,15 +670,16 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1 4/6 = 1 (a) ___/3 and 1 2/6 = 1 (b) ___/3 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "1",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "1"
        ],
        "paper_answer": "1 4/6 = 1 2/3 and 1 2/6 = 1 1/3",
        "answer_full": "1 4/6 = 1 2/3 and 1 2/6 = 1 1/3",
@@ -680,10 +687,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 4/6 = 1 ___/3 and 1 2/6 = 1 ___/3",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -702,15 +709,16 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Count the equal divisions. Complete.",
-       "form_prompt": "Count the equal divisions. Complete. 1 1/2 = 1 (a) ___/4 and 2 2/4 = 2 (b) ___/2 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "form_prompt": "Count the equal divisions. Complete.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2"
        ],
        "paper_answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "answer_full": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
@@ -718,10 +726,10 @@
        "help": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 1/2 = 1 ___/4 and 2 2/4 = 2 ___/2",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -739,6 +747,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Shade the bottom bar to show the same amount.",
        "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -757,7 +767,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -775,6 +785,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Shade the bottom bar to show the same amount.",
        "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -793,7 +805,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-standard-post-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -812,12 +824,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W10",
+   "test_week": "W09",
    "lessons": [
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.NF.A.1"
      ],
@@ -846,7 +858,7 @@
     {
      "id": "G3_Equivalent_fraction_families",
      "title": "Equivalent fraction families",
-     "week": "W10",
+     "week": "W09",
      "codes": [
       "3.NF.A.3.B",
       "4.NF.A.1"
@@ -977,9 +989,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6 equal",
        "accept": [
-        "6"
+        "6 equal"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -990,12 +1002,12 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "BAR"
        },
@@ -1034,12 +1046,12 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 3",
         "helper": "row"
        },
@@ -1065,9 +1077,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "12 quarters: 12/4",
        "accept": [
-        "12"
+        "12 quarters: 12/4"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -1078,7 +1090,7 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1117,7 +1129,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1139,14 +1151,13 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 4",
+       "answer": "1",
        "accept": [
-        "2; 4",
-        "2, 4"
+        "1"
        ],
        "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
        "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
@@ -1154,10 +1165,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/3 = ___/6 and 2/3 = ___/6",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1179,14 +1190,13 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 4",
+       "answer": "1",
        "accept": [
-        "8; 4",
-        "8, 4"
+        "1"
        ],
        "paper_answer": "4/5 = 8/10 and 2/5 = 4/10",
        "answer_full": "4/5 = 8/10 and 2/5 = 4/10",
@@ -1194,10 +1204,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/5 = ___/10 and 2/5 = ___/10",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1222,9 +1232,8 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/9",
+       "answer": "2/3 = 6/9",
        "accept": [
-        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -1236,12 +1245,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -1274,19 +1283,21 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -1301,6 +1312,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1319,12 +1332,12 @@
        "answer_line": "5/8 + ___ / = 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 4",
         "helper": "BAR"
        },
@@ -1337,6 +1350,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1355,12 +1370,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 6",
         "helper": "pw"
        },
@@ -1374,6 +1389,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1392,7 +1409,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1411,6 +1428,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Find how many wholes.",
        "form_prompt": "Find how many wholes.",
        "form": "as on paper",
@@ -1418,8 +1437,7 @@
        "choices": [],
        "answer": "6, 3, 2",
        "accept": [
-        "6, 3, 2",
-        "6; 3; 2"
+        "6, 3, 2"
        ],
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
@@ -1430,7 +1448,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1449,15 +1467,16 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1 4/6 = 1 (a) ___/3 and 1 2/6 = 1 (b) ___/3 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "1",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "1"
        ],
        "paper_answer": "1 4/6 = 1 2/3 and 1 2/6 = 1 1/3",
        "answer_full": "1 4/6 = 1 2/3 and 1 2/6 = 1 1/3",
@@ -1465,10 +1484,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 4/6 = 1 ___/3 and 1 2/6 = 1 ___/3",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1487,15 +1506,16 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Count the equal divisions. Complete.",
-       "form_prompt": "Count the equal divisions. Complete. 1 1/2 = 1 (a) ___/4 and 2 2/4 = 2 (b) ___/2 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "form_prompt": "Count the equal divisions. Complete.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2"
        ],
        "paper_answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "answer_full": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
@@ -1503,10 +1523,10 @@
        "help": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 1/2 = 1 ___/4 and 2 2/4 = 2 ___/2",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1524,6 +1544,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Shade the bottom bar to show the same amount.",
        "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1542,12 +1564,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "pic"
        },
@@ -1560,6 +1582,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Shade the bottom bar to show the same amount.",
        "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1578,12 +1602,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-priority-post-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": "pic"
        },
@@ -1597,12 +1621,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W10",
+   "test_week": "W09",
    "lessons": [
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W07",
+     "week": "W08",
      "codes": [
       "3.NF.A.1"
      ],
@@ -1631,7 +1655,7 @@
     {
      "id": "G3_Equivalent_fraction_families",
      "title": "Equivalent fraction families",
-     "week": "W10",
+     "week": "W09",
      "codes": [
       "3.NF.A.3.B",
       "4.NF.A.1"
@@ -1762,9 +1786,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6 equal",
        "accept": [
-        "6"
+        "6 equal"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -1775,12 +1799,12 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 1",
         "helper": "BAR"
        },
@@ -1819,12 +1843,12 @@
        "answer_line": "A B C D",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 3",
         "helper": "row"
        },
@@ -1850,9 +1874,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "12 quarters: 12/4",
        "accept": [
-        "12"
+        "12 quarters: 12/4"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -1863,7 +1887,7 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1902,7 +1926,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -1924,14 +1948,13 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 4",
+       "answer": "1",
        "accept": [
-        "2; 4",
-        "2, 4"
+        "1"
        ],
        "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
        "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
@@ -1939,10 +1962,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/3 = ___/6 and 2/3 = ___/6",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1964,14 +1987,13 @@
        "review": false,
        "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 4",
+       "answer": "1",
        "accept": [
-        "8; 4",
-        "8, 4"
+        "1"
        ],
        "paper_answer": "4/5 = 8/10 and 2/5 = 4/10",
        "answer_full": "4/5 = 8/10 and 2/5 = 4/10",
@@ -1979,10 +2001,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4/5 = ___/10 and 2/5 = ___/10",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -2007,9 +2029,8 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/9",
+       "answer": "2/3 = 6/9",
        "accept": [
-        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -2021,12 +2042,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
@@ -2059,19 +2080,21 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "Exit ticket 2",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -2086,6 +2109,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2104,12 +2129,12 @@
        "answer_line": "5/8 + ___ / = 1",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 4",
         "helper": "BAR"
        },
@@ -2122,6 +2147,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2140,12 +2167,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W08",
         "problem": "You Do 6",
         "helper": "pw"
        },
@@ -2159,6 +2186,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Complete.",
        "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2177,7 +2206,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -2196,6 +2225,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Find how many wholes.",
        "form_prompt": "Find how many wholes.",
        "form": "as on paper",
@@ -2203,8 +2234,7 @@
        "choices": [],
        "answer": "6, 3, 2",
        "accept": [
-        "6, 3, 2",
-        "6; 3; 2"
+        "6, 3, 2"
        ],
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
@@ -2215,7 +2245,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
@@ -2234,15 +2264,16 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1 4/6 = 1 (a) ___/3 and 1 2/6 = 1 (b) ___/3 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "1",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "1"
        ],
        "paper_answer": "1 4/6 = 1 2/3 and 1 2/6 = 1 1/3",
        "answer_full": "1 4/6 = 1 2/3 and 1 2/6 = 1 1/3",
@@ -2250,10 +2281,10 @@
        "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 4/6 = 1 ___/3 and 1 2/6 = 1 ___/3",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -2272,15 +2303,16 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Count the equal divisions. Complete.",
-       "form_prompt": "Count the equal divisions. Complete. 1 1/2 = 1 (a) ___/4 and 2 2/4 = 2 (b) ___/2 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "form_prompt": "Count the equal divisions. Complete.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2; 1",
+       "answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "accept": [
-        "2; 1",
-        "2, 1"
+        "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2"
        ],
        "paper_answer": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
        "answer_full": "1 1/2 = 1 2/4 and 2 2/4 = 2 1/2",
@@ -2288,10 +2320,10 @@
        "help": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the equal divisions. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 1/2 = 1 ___/4 and 2 2/4 = 2 ___/2",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -2309,6 +2341,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Shade the bottom bar to show the same amount.",
        "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2327,12 +2361,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "You Do 1",
         "helper": "pic"
        },
@@ -2345,6 +2379,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Shade the bottom bar to show the same amount.",
        "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2363,12 +2399,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/paper/G3_NF_1-essential-post-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W09",
         "problem": "You Do 2",
         "helper": "pic"
        },
@@ -2379,5 +2415,204 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "K",
+   "G1",
+   "G2"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G3_Understand_the_whole",
+    "key_title": "Understand the whole",
+    "key_slug": "g3-understand-the-whole",
+    "ccss": [
+     "3.NF.A.1"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-equal-parts",
+      "lesson": "K_Equal_parts",
+      "title": "Equal parts"
+     },
+     "G1": {
+      "slug": "g1-equal-and-unequal-parts",
+      "lesson": "G1_Equal_and_unequal_parts",
+      "title": "Equal and unequal parts"
+     },
+     "G2": {
+      "slug": "g2-understand-the-whole",
+      "lesson": "G2_Understand_the_whole",
+      "title": "Understand the whole"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G3.NF.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.NF.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.NF.1 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.NF.1 Part 1",
+     "rule": "thin",
+     "msg": "1 key skill(s) with a rung below the unit's grade"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G3_NF_1-part1-K-1",
+    "n": 1,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Are the groups equal? Circle.",
+    "form_prompt": "Are the groups equal? Circle.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "Yes",
+     "No"
+    ],
+    "answer": "Yes",
+    "accept": [
+     "Yes",
+     "yes"
+    ],
+    "paper_answer": "Yes",
+    "answer_full": "Yes. 4 and 4.",
+    "points": 1,
+    "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-fractions/img/G3_NF_1-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Equal_parts",
+     "title": "Equal parts",
+     "url": "/lessons/k-equal-parts/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "plates"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-equal-parts"
+   },
+   {
+    "id": "G3_NF_1-part1-G1-1",
+    "n": 2,
+    "ccss": [
+     "1.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.3",
+    "prompt": "Draw 1 line. Split the square into 2 equal parts.",
+    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "middle",
+    "accept": [
+     "middle"
+    ],
+    "paper_answer": "A line down the middle, across the middle or corner to corner",
+    "answer_full": "A line down the middle, across the middle or corner to corner.",
+    "points": 1,
+    "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-fractions/img/G3_NF_1-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Equal_and_unequal_parts",
+     "title": "Equal and unequal parts",
+     "url": "/lessons/g1-equal-and-unequal-parts/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "blank"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-equal-and-unequal-parts"
+   },
+   {
+    "id": "G3_NF_1-part1-G2-1",
+    "n": 3,
+    "ccss": [
+     "2.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.3",
+    "prompt": "All 3 parts are shaded. Complete.",
+    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "3 thirds = 1 whole",
+    "answer_full": "3 thirds = 1 whole",
+    "points": 1,
+    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ thirds = 1 whole",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-fractions/img/G3_NF_1-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Understand_the_whole",
+     "title": "Understand the whole",
+     "url": "/lessons/g2-understand-the-whole/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "BAR"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-understand-the-whole"
+   }
+  ]
  }
 }

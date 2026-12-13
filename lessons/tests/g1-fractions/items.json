@@ -63,11 +63,20 @@
      "codes": [
       "1.G.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
+     "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Find_a_quarter",
+     "title": "Find a quarter",
      "week": "W17",
      "codes": [
       "1.G.A.3"
@@ -105,7 +114,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -123,13 +132,13 @@
       "level": "WARN",
       "where": "G1.G.2 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.G.2 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Find_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -165,13 +174,13 @@
       "level": "WARN",
       "where": "G1.G.2 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.G.2 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Find_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,6 +199,12 @@
       "where": "G1.G.2 Standard post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Recognise_three_quarters as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.2 Standard",
+      "rule": "sampled",
+      "msg": "\"Find a half\" (G1_Find_a_half, W17) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -198,7 +213,7 @@
      "name": "Pre-assessment",
      "paper": "g1-fractions/standard-pre.pdf",
      "key": "g1-fractions/standard-pre-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -227,7 +242,7 @@
        "answer_line": "The whole is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-1.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
@@ -265,7 +280,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-2.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
@@ -305,7 +320,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
@@ -320,44 +335,6 @@
       {
        "id": "G1_G_2-standard-pre-4",
        "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-standard-pre-5",
-       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
@@ -381,7 +358,7 @@
        "answer_line": "1/",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-5.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
@@ -389,6 +366,44 @@
         "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "bar_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
+       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "plates"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -419,7 +434,7 @@
        "answer_line": "1/3 of ___ = 5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-6.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Find_the_whole",
         "title": "Find the whole",
@@ -457,7 +472,7 @@
        "answer_line": "1 ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-7.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
@@ -495,7 +510,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-pre-8.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
@@ -507,7 +522,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -547,7 +564,7 @@
        "answer_line": "window door roof ball",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-1.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
@@ -585,7 +602,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-2.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
@@ -629,7 +646,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-3.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
@@ -644,44 +661,6 @@
       {
        "id": "G1_G_2-standard-post-4",
        "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-4.png",
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "numbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-standard-post-5",
-       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
@@ -706,7 +685,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-5.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
@@ -714,6 +693,44 @@
         "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "A quarter of a number is 3. Find the number.",
+       "form_prompt": "A quarter of a number is 3. Find the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -744,7 +761,7 @@
        "answer_line": "The race is ___ m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-6.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Find_the_whole",
         "title": "Find the whole",
@@ -782,7 +799,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-7.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-7.png",
        "source_lesson": {
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
@@ -826,7 +843,7 @@
        "answer_line": "a) one quarter b) three quarters c) one whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-standard-post-8.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-standard-post-8.png",
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
@@ -881,11 +898,20 @@
      "codes": [
       "1.G.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
+     "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Find_a_quarter",
+     "title": "Find a quarter",
      "week": "W17",
      "codes": [
       "1.G.A.3"
@@ -923,7 +949,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -941,13 +967,13 @@
       "level": "WARN",
       "where": "G1.G.2 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.G.2 Priority pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Find_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -983,13 +1009,13 @@
       "level": "WARN",
       "where": "G1.G.2 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.G.2 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Find_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1008,6 +1034,12 @@
       "where": "G1.G.2 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Recognise_three_quarters as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Find a half\" (G1_Find_a_half, W17) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1016,7 +1048,7 @@
      "name": "Pre-assessment",
      "paper": "g1-fractions/priority-pre.pdf",
      "key": "g1-fractions/priority-pre-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -1045,7 +1077,7 @@
        "answer_line": "The whole is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-1.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
@@ -1083,7 +1115,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-2.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
@@ -1123,7 +1155,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
@@ -1138,44 +1170,6 @@
       {
        "id": "G1_G_2-priority-pre-4",
        "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-priority-pre-5",
-       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
@@ -1199,7 +1193,7 @@
        "answer_line": "1/",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-5.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
@@ -1207,6 +1201,44 @@
         "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "bar_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
+       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "plates"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1237,7 +1269,7 @@
        "answer_line": "1/3 of ___ = 5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-6.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G1_Find_the_whole",
         "title": "Find the whole",
@@ -1275,7 +1307,7 @@
        "answer_line": "1 ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-7.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
@@ -1313,7 +1345,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-pre-8.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
@@ -1325,7 +1357,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -1365,7 +1399,7 @@
        "answer_line": "window door roof ball",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-1.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
@@ -1403,7 +1437,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-2.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
@@ -1447,7 +1481,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-3.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
@@ -1462,44 +1496,6 @@
       {
        "id": "G1_G_2-priority-post-4",
        "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-4.png",
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "numbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-priority-post-5",
-       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
@@ -1524,7 +1520,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-5.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
@@ -1532,6 +1528,44 @@
         "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "A quarter of a number is 3. Find the number.",
+       "form_prompt": "A quarter of a number is 3. Find the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1562,7 +1596,7 @@
        "answer_line": "The race is ___ m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-6.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-6.png",
        "source_lesson": {
         "id": "G1_Find_the_whole",
         "title": "Find the whole",
@@ -1600,7 +1634,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-7.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-7.png",
        "source_lesson": {
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
@@ -1644,7 +1678,7 @@
        "answer_line": "a) one quarter b) three quarters c) one whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-priority-post-8.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-8.png",
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
@@ -1699,12 +1733,21 @@
      "codes": [
       "1.G.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G1_Recognise_a_quarter",
      "title": "Recognize a quarter",
      "week": "W17",
+     "codes": [
+      "1.G.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Find_a_quarter",
+     "title": "Find a quarter",
+     "week": "W18",
      "codes": [
       "1.G.A.3"
      ],
@@ -1720,6 +1763,16 @@
      "tested": true
     },
     {
+     "id": "G1_Unit_fractions",
+     "title": "Unit fractions",
+     "week": "W18",
+     "codes": [
+      "1.G.A.3",
+      "3.NF.A.1"
+     ],
+     "tested": true
+    },
+    {
      "id": "G1_Recognise_three_quarters",
      "title": "Recognize three quarters",
      "week": "W19",
@@ -1731,7 +1784,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -1749,13 +1802,13 @@
       "level": "WARN",
       "where": "G1.G.2 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.G.2 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Find_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1766,6 +1819,12 @@
      {
       "level": "WARN",
       "where": "G1.G.2 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.2 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Recognise_three_quarters as the lesson has it"
      },
@@ -1785,13 +1844,13 @@
       "level": "WARN",
       "where": "G1.G.2 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G1.G.2 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Find_a_quarter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1803,7 +1862,19 @@
       "level": "WARN",
       "where": "G1.G.2 Essential post 7",
       "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.2 Essential post 8",
+      "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Recognise_three_quarters as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.2 Essential",
+      "rule": "sampled",
+      "msg": "\"Find a half\" (G1_Find_a_half, W17) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1812,8 +1883,8 @@
      "name": "Pre-assessment",
      "paper": "g1-fractions/essential-pre.pdf",
      "key": "g1-fractions/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 7,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_G_2-essential-pre-1",
@@ -1841,7 +1912,7 @@
        "answer_line": "The whole is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-1.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
@@ -1879,7 +1950,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-2.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
@@ -1919,7 +1990,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
@@ -1934,44 +2005,6 @@
       {
        "id": "G1_G_2-essential-pre-4",
        "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8",
-       "answer_full": "8",
-       "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "plates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-essential-pre-5",
-       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
@@ -1995,7 +2028,7 @@
        "answer_line": "1/",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-5.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
@@ -2003,6 +2036,44 @@
         "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "bar_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
+       "form_prompt": "Share 16 into 4 equal groups. Find a quarter of 16. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture. Read the answer line: \"1/4 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/4 of 16 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "plates"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2033,7 +2104,7 @@
        "answer_line": "1/3 of ___ = 5",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-6.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Find_the_whole",
         "title": "Find the whole",
@@ -2048,6 +2119,44 @@
       {
        "id": "G1_G_2-essential-pre-7",
        "n": 7,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "3 equal parts. 1 part is shaded. Write the fraction.",
+       "form_prompt": "3 equal parts. 1 part is shaded. Write the fraction. 1 ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "/3",
+       "accept": [
+        "/3"
+       ],
+       "paper_answer": "1/3",
+       "answer_full": "1/3 (3 equal parts, 1 shaded)",
+       "points": 1,
+       "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "circle_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-essential-pre-8",
+       "n": 8,
        "ccss": [
         "1.G.A.3"
        ],
@@ -2071,7 +2180,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-pre-7.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
@@ -2083,14 +2192,16 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-fractions/essential-post.pdf",
      "key": "g1-fractions/essential-post-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_G_2-essential-post-1",
@@ -2123,7 +2234,7 @@
        "answer_line": "window door roof ball",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-1.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Introduction_to_parts_and_whole",
         "title": "Introduction to parts and whole",
@@ -2161,7 +2272,7 @@
        "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-2.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Equal_and_unequal_parts",
         "title": "Equal and unequal parts",
@@ -2205,7 +2316,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-3.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
@@ -2220,44 +2331,6 @@
       {
        "id": "G1_G_2-essential-post-4",
        "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-4.png",
-       "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W17",
-        "problem": "Exit ticket 2",
-        "helper": "numbar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-essential-post-5",
-       "n": 5,
        "ccss": [
         "1.G.A.3"
        ],
@@ -2282,7 +2355,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-5.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
         "title": "Recognize a quarter",
@@ -2290,6 +2363,44 @@
         "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "A quarter of a number is 3. Find the number.",
+       "form_prompt": "A quarter of a number is 3. Find the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A quarter of a number is 3. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-5.png",
+       "source_lesson": {
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "numbar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2320,7 +2431,7 @@
        "answer_line": "The race is ___ m.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-6.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Find_the_whole",
         "title": "Find the whole",
@@ -2335,6 +2446,44 @@
       {
        "id": "G1_G_2-essential-post-7",
        "n": 7,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "Circle the unit fractions.",
+       "form_prompt": "Circle the unit fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/2 and 1/4",
+       "answer_full": "1/2 and 1/4",
+       "points": 1,
+       "help": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-7.png",
+       "source_lesson": {
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "frac_cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_2-essential-post-8",
+       "n": 8,
        "ccss": [
         "1.G.A.3"
        ],
@@ -2364,7 +2513,7 @@
        "answer_line": "a) one quarter b) three quarters c) one whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-fractions/paper/G1_G_2-essential-post-7.png",
+       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-8.png",
        "source_lesson": {
         "id": "G1_Recognise_three_quarters",
         "title": "Recognize three quarters",
@@ -2380,5 +2529,173 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [
+   "Skill 1 (Introduction to parts and whole): no K item of a K CCSS standard on its ladder, so K is skipped for it",
+   "Skill 2 (Equal and unequal parts): no PK item of a PK CCSS standard on its ladder, so PK is skipped for it"
+  ],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G1_Introduction_to_parts_and_whole",
+    "key_title": "Introduction to parts and whole",
+    "key_slug": "g1-introduction-to-parts-and-whole",
+    "ccss": [
+     "1.G.A.3"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-decompose-shapes",
+      "lesson": "PK_Decompose_shapes",
+      "title": "Decompose shapes"
+     },
+     "K": null
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G1_Equal_and_unequal_parts",
+    "key_title": "Equal and unequal parts",
+    "key_slug": "g1-equal-and-unequal-parts",
+    "ccss": [
+     "1.G.A.3"
+    ],
+    "rungs": {
+     "PK": null,
+     "K": {
+      "slug": "k-equal-parts",
+      "lesson": "K_Equal_parts",
+      "title": "Equal parts"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G1.G.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Decompose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.G.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.G.2 Part 1",
+     "rule": "thin",
+     "msg": "Skill 1 (Introduction to parts and whole): no K item of a K CCSS standard on its ladder, so K is skipped for it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.G.2 Part 1",
+     "rule": "thin",
+     "msg": "Skill 2 (Equal and unequal parts): no PK item of a PK CCSS standard on its ladder, so PK is skipped for it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G1_G_2-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "the 2 triangles",
+    "accept": [
+     "the 2 triangles"
+    ],
+    "paper_answer": "the 2 triangles",
+    "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+    "points": 1,
+    "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-fractions/img/G1_G_2-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Decompose_shapes",
+     "title": "Decompose shapes",
+     "url": "/lessons/pk-decompose-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-decompose-shapes"
+   },
+   {
+    "id": "G1_G_2-part1-K-2",
+    "n": 2,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Are the groups equal? Circle.",
+    "form_prompt": "Are the groups equal? Circle.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "Yes",
+     "No"
+    ],
+    "answer": "Yes",
+    "accept": [
+     "Yes",
+     "yes"
+    ],
+    "paper_answer": "Yes",
+    "answer_full": "Yes. 4 and 4.",
+    "points": 1,
+    "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-fractions/img/G1_G_2-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Equal_parts",
+     "title": "Equal parts",
+     "url": "/lessons/k-equal-parts/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "plates"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-equal-parts"
+   }
+  ]
  }
 }

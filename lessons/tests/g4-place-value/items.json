@@ -234,7 +234,7 @@
      "name": "Pre-assessment",
      "paper": "g4-place-value/standard-pre.pdf",
      "key": "g4-place-value/standard-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -574,8 +574,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
      "name": "Post-assessment",
@@ -1135,7 +1135,7 @@
      "name": "Pre-assessment",
      "paper": "g4-place-value/priority-pre.pdf",
      "key": "g4-place-value/priority-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -1475,8 +1475,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
      "name": "Post-assessment",
@@ -2006,7 +2006,7 @@
      "name": "Pre-assessment",
      "paper": "g4-place-value/essential-pre.pdf",
      "key": "g4-place-value/essential-pre-key.pdf",
-     "pages": 6,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -2347,8 +2347,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
      "name": "Post-assessment",
@@ -2708,38 +2708,14 @@
    "G3"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
-  "thin": false,
-  "notes": [],
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [
+   "Skill 2 (Partition numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+  ],
   "skills": [
    {
     "n": 1,
-    "key_lesson": "G4_Numbers_to_10000",
-    "key_title": "Numbers to 10,000",
-    "key_slug": "g4-numbers-to-10000",
-    "ccss": [
-     "4.NBT.A.2"
-    ],
-    "rungs": {
-     "G1": {
-      "slug": "g1-recognise-tens-and-ones",
-      "lesson": "G1_Recognise_tens_and_ones",
-      "title": "Recognize tens and ones"
-     },
-     "G2": {
-      "slug": "g2-represent-numbers-to-1000",
-      "lesson": "G2_Represent_numbers_to_1000",
-      "title": "Represent numbers to 1,000"
-     },
-     "G3": {
-      "slug": "g3-represent-numbers-to-1000",
-      "lesson": "G3_Represent_numbers_to_1000",
-      "title": "Represent numbers to 1,000"
-     }
-    }
-   },
-   {
-    "n": 2,
     "key_lesson": "G4_Powers_of_10",
     "key_title": "Powers of 10",
     "key_slug": "g4-powers-of-10",
@@ -2762,6 +2738,28 @@
       "lesson": "G3_Multiply_by_10",
       "title": "Multiply by 10"
      }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G4_Partition_numbers_to_1000000",
+    "key_title": "Partition numbers to 1,000,000",
+    "key_slug": "g4-partition-numbers-to-1000000",
+    "ccss": [
+     "4.NBT.A.2"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-partition-numbers-to-100",
+      "lesson": "G1_Partition_numbers_to_100",
+      "title": "Partition numbers to 100"
+     },
+     "G2": {
+      "slug": "g2-partition-numbers-to-1000",
+      "lesson": "G2_Partition_numbers_to_1000",
+      "title": "Partition numbers to 1,000"
+     },
+     "G3": null
     }
    },
    {
@@ -2797,15 +2795,15 @@
    "findings": [
     {
      "level": "WARN",
-     "where": "G4.NBT.1 Part 1 1",
+     "where": "G4.NBT.1 Part 1 5",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G1_Recognise_tens_and_ones as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G4.NBT.1 Part 1 7",
-     "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Represent_numbers_to_1000 as the lesson has it"
+     "where": "G4.NBT.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 2 (Partition numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
     }
    ]
   },
@@ -2813,47 +2811,6 @@
    {
     "id": "G4_NBT_1-part1-G1-1",
     "n": 1,
-    "ccss": [
-     "1.NBT.B.2"
-    ],
-    "review": false,
-    "ccss_label": "1.NBT.B.2",
-    "prompt": "Write the number.",
-    "form_prompt": "Write the number. The number is ___ .",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "45",
-    "accept": [
-     "45"
-    ],
-    "paper_answer": "4 tens 5 ones",
-    "answer_full": "4 tens 5 ones · 45",
-    "points": 1,
-    "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "The number is ___ .",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G1-1.png",
-    "source_lesson": {
-     "id": "G1_Recognise_tens_and_ones",
-     "title": "Recognize tens and ones",
-     "url": "/lessons/g1-recognise-tens-and-ones/",
-     "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "B10"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G1",
-    "skill": 1,
-    "rung": "g1-recognise-tens-and-ones"
-   },
-   {
-    "id": "G4_NBT_1-part1-G1-2",
-    "n": 2,
     "ccss": [
      "1.NBT.A.1",
      "1.NBT.B.2"
@@ -2878,7 +2835,7 @@
     "answer_line": "There are ___ cubes.",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G1-2.png",
+    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G1-1.png",
     "source_lesson": {
      "id": "G1_Count_objects_to_100_by_making_10s",
      "title": "Count objects to 100 by making 10s",
@@ -2892,8 +2849,53 @@
      "46": "76"
     },
     "grade": "G1",
-    "skill": 2,
+    "skill": 1,
     "rung": "g1-count-objects-to-100-by-making-10s"
+   },
+   {
+    "id": "G4_NBT_1-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.NBT.B.2"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.B.2",
+    "prompt": "Find the whole.",
+    "form_prompt": "Find the whole. 80 + 8 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "88",
+    "accept": [
+     "88"
+    ],
+    "paper_answer": "88",
+    "answer_full": "88",
+    "points": 1,
+    "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 8 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 8 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "80 + 8 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Partition_numbers_to_100",
+     "title": "Partition numbers to 100",
+     "url": "/lessons/g1-partition-numbers-to-100/",
+     "week": "W00",
+     "problem": "You Do 7",
+     "helper": "PW"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "9": "8",
+     "50": "80",
+     "59": "88"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-partition-numbers-to-100"
    },
    {
     "id": "G4_NBT_1-part1-G1-3",
@@ -2945,53 +2947,6 @@
     "id": "G4_NBT_1-part1-G2-1",
     "n": 4,
     "ccss": [
-     "2.NBT.A.1",
-     "2.NBT.A.3"
-    ],
-    "review": false,
-    "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-    "prompt": "Complete the part-whole model.",
-    "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
-    "form": "rephrased",
-    "kind": "number",
-    "choices": [],
-    "answer": "648",
-    "accept": [
-     "648"
-    ],
-    "paper_answer": "648",
-    "answer_full": "648",
-    "points": 1,
-    "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": null,
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G2-1.png",
-    "source_lesson": {
-     "id": "G2_Represent_numbers_to_1000",
-     "title": "Represent numbers to 1,000",
-     "url": "/lessons/g2-represent-numbers-to-1000/",
-     "week": "W00",
-     "problem": "You Do 4",
-     "helper": "part_whole"
-    },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "7": "8",
-     "20": "40",
-     "500": "600",
-     "527": "648"
-    },
-    "grade": "G2",
-    "skill": 1,
-    "rung": "g2-represent-numbers-to-1000"
-   },
-   {
-    "id": "G4_NBT_1-part1-G2-2",
-    "n": 5,
-    "ccss": [
      "2.NBT.A.1"
     ],
     "review": false,
@@ -3014,7 +2969,7 @@
     "answer_line": "___ balloons",
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G2-2.png",
+    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G2-1.png",
     "source_lesson": {
      "id": "G2_Hundreds",
      "title": "Hundreds",
@@ -3029,8 +2984,51 @@
      "600": "500"
     },
     "grade": "G2",
-    "skill": 2,
+    "skill": 1,
     "rung": "g2-hundreds"
+   },
+   {
+    "id": "G4_NBT_1-part1-G2-2",
+    "n": 5,
+    "ccss": [
+     "2.NBT.A.1",
+     "2.NBT.A.3"
+    ],
+    "review": false,
+    "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+    "prompt": "Partition 518.",
+    "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "500; 10; 8",
+    "accept": [
+     "500; 10; 8",
+     "500, 10, 8"
+    ],
+    "paper_answer": "518 = 500 + 10 + 8",
+    "answer_full": "518 = 500 + 10 + 8",
+    "points": 1,
+    "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "518 = ___ + ___ + ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "url": "/lessons/g2-partition-numbers-to-1000/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "base10_hto"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-partition-numbers-to-1000"
    },
    {
     "id": "G4_NBT_1-part1-G2-3",
@@ -3041,22 +3039,22 @@
     ],
     "review": false,
     "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-    "prompt": "Is 924 closer to 900 or 1,000?",
-    "form_prompt": "Is 924 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
+    "prompt": "Find halfway between 700 and 900.",
+    "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
+    "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "1",
+    "answer": "800",
     "accept": [
-     "1"
+     "800"
     ],
-    "paper_answer": "900",
-    "answer_full": "900 (halfway is 950; 924 is less than halfway)",
+    "paper_answer": "800",
+    "answer_full": "800",
     "points": 1,
-    "help": "Say: \"Is 924 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Is 924 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "924 is closer to 900 / 1,000",
+    "answer_line": "Halfway is ___",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G2-3.png",
@@ -3065,12 +3063,14 @@
      "title": "Estimate on a number line to 1,000",
      "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
      "week": "W00",
-     "problem": "Exit ticket 1",
+     "problem": "You Do 1",
      "helper": "nl"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "934": "924"
+     "600": "700",
+     "800": "900",
+     "700": "800"
     },
     "grade": "G2",
     "skill": 3,
@@ -3080,91 +3080,50 @@
     "id": "G4_NBT_1-part1-G3-1",
     "n": 7,
     "ccss": [
-     "2.NBT.A.1",
-     "2.NBT.A.3"
-    ],
-    "review": true,
-    "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
-    "prompt": "Count the candies.",
-    "form_prompt": "Count the candies. The number is ___",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "243",
-    "accept": [
-     "243"
-    ],
-    "paper_answer": "243",
-    "answer_full": "243",
-    "points": 1,
-    "help": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "The number is ___",
-    "scoring": "auto",
-    "picture": true,
-    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G3-1.png",
-    "source_lesson": {
-     "id": "G3_Represent_numbers_to_1000",
-     "title": "Represent numbers to 1,000",
-     "url": "/lessons/g3-represent-numbers-to-1000/",
-     "week": "W00",
-     "problem": "You Do 1",
-     "helper": "objects_hto"
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G3",
-    "skill": 1,
-    "rung": "g3-represent-numbers-to-1000"
-   },
-   {
-    "id": "G4_NBT_1-part1-G3-2",
-    "n": 8,
-    "ccss": [
      "3.NBT.A.3"
     ],
     "review": false,
     "ccss_label": "3.NBT.A.3",
-    "prompt": "Use the place value chart. Work out 21 × 10.",
-    "form_prompt": "Use the place value chart. Work out 21 × 10. 21 × 10 = ___",
+    "prompt": "Multiply.",
+    "form_prompt": "Multiply.",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "210",
+    "answer": "120",
     "accept": [
-     "210"
+     "120"
     ],
-    "paper_answer": "210",
-    "answer_full": "210",
+    "paper_answer": "120",
+    "answer_full": "120",
     "points": 1,
-    "help": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Use the place value chart. Work out 21 × 10.\" Point to the picture. Read the answer line: \"21 × 10 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Multiply.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "21 × 10 = ___",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
-    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G3-2.png",
+    "image": "/lessons/tests/g4-place-value/img/G4_NBT_1-part1-G3-1.png",
     "source_lesson": {
      "id": "G3_Multiply_by_10",
      "title": "Multiply by 10",
      "url": "/lessons/g3-multiply-by-10/",
      "week": "W00",
-     "problem": "You Do 5",
-     "helper": "pvx"
+     "problem": "You Do 4",
+     "helper": "vcol"
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "31": "21",
-     "310": "210"
+     "5": "4",
+     "60": "30",
+     "300": "120"
     },
     "grade": "G3",
-    "skill": 2,
+    "skill": 1,
     "rung": "g3-multiply-by-10"
    },
    {
     "id": "G4_NBT_1-part1-G3-3",
-    "n": 9,
+    "n": 8,
     "ccss": [
      "3.NBT.A.1"
     ],

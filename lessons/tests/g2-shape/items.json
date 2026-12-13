@@ -42,7 +42,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -183,7 +183,7 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/standard-pre.pdf",
      "key": "g2-shape/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 7,
      "items": [
       {
@@ -212,7 +212,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
@@ -252,12 +252,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -291,7 +291,7 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -335,7 +335,7 @@
        "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -374,7 +374,7 @@
        "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
@@ -413,7 +413,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-6.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -451,7 +451,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-7.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -463,7 +463,9 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
      "name": "Post-assessment",
@@ -498,7 +500,7 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
@@ -539,12 +541,12 @@
        "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
@@ -577,7 +579,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -621,7 +623,7 @@
        "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -660,7 +662,7 @@
        "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
@@ -699,7 +701,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-6.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -737,7 +739,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-7.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -878,7 +880,7 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 5,
      "items": [
       {
@@ -907,7 +909,7 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -946,7 +948,7 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -990,7 +992,7 @@
        "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -1029,7 +1031,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -1067,7 +1069,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -1079,13 +1081,15 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/priority-post.pdf",
      "key": "g2-shape/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 5,
      "items": [
       {
@@ -1115,7 +1119,7 @@
        "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -1153,7 +1157,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -1197,7 +1201,7 @@
        "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -1236,7 +1240,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -1274,7 +1278,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -1415,7 +1419,7 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 5,
      "items": [
       {
@@ -1444,7 +1448,7 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -1483,7 +1487,7 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -1527,7 +1531,7 @@
        "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -1566,7 +1570,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -1604,7 +1608,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -1616,13 +1620,15 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/essential-post.pdf",
      "key": "g2-shape/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 5,
      "items": [
       {
@@ -1652,7 +1658,7 @@
        "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
@@ -1690,7 +1696,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
@@ -1734,7 +1740,7 @@
        "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
@@ -1773,7 +1779,7 @@
        "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Right_angles",
         "title": "Right angles",
@@ -1811,7 +1817,7 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
@@ -1827,5 +1833,363 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K",
+   "G1"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G2_Measure_and_draw_accurately",
+    "key_title": "Measure and draw accurately",
+    "key_slug": "g2-measure-and-draw-accurately",
+    "ccss": [
+     "2.MD.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-length",
+      "lesson": "PK_Compare_length",
+      "title": "Compare length"
+     },
+     "K": {
+      "slug": "k-measure-length-using-objects",
+      "lesson": "K_Measure_length_using_objects",
+      "title": "Measure length using objects"
+     },
+     "G1": {
+      "slug": "g1-measure-in-centimetres",
+      "lesson": "G1_Measure_in_centimetres",
+      "title": "Measure length with cubes"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G2_Recognise_and_describe_2D_shapes",
+    "key_title": "Recognize and describe 2D shapes",
+    "key_slug": "g2-recognise-and-describe-2d-shapes",
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-identify-and-name-circles-and-triangles",
+      "lesson": "PK_Identify_and_name_circles_and_triangles",
+      "title": "Identify and name circles and triangles"
+     },
+     "K": {
+      "slug": "k-recognise-and-name-2d-shapes",
+      "lesson": "K_Recognise_and_name_2D_shapes",
+      "title": "Recognize and name 2D shapes"
+     },
+     "G1": {
+      "slug": "g1-count-sides-on-2d-shapes",
+      "lesson": "G1_Count_sides_on_2D_shapes",
+      "title": "Count sides on 2D shapes"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 5,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Compare_length as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Measure_length_using_objects as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G2_G_2-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.2",
+    "prompt": "Compare the ends. Circle the longer one.",
+    "form_prompt": "Compare the ends. Circle the longer one.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "accept": [
+     "the purple ribbon. “The ribbon is longer than the pencil.”",
+     "the purple ribbon. “the ribbon is longer than the pencil.”"
+    ],
+    "paper_answer": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "answer_full": "the purple ribbon. “The ribbon is longer than the pencil.”",
+    "points": 1,
+    "help": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Compare the ends. Circle the longer one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Compare_length",
+     "title": "Compare length",
+     "url": "/lessons/pk-compare-length/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "lengths"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-compare-length"
+   },
+   {
+    "id": "G2_G_2-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2",
+    "prompt": "Find the triangle. Say how you know.",
+    "form_prompt": "Find the triangle. Say how you know.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+    "accept": [
+     "the middle shape: “It has 3 straight sides and 3 corners.”",
+     "the middle shape: “it has 3 straight sides and 3 corners.”"
+    ],
+    "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+    "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
+    "points": 1,
+    "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Identify_and_name_circles_and_triangles",
+     "title": "Identify and name circles and triangles",
+     "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-identify-and-name-circles-and-triangles"
+   },
+   {
+    "id": "G2_G_2-part1-K-1",
+    "n": 3,
+    "ccss": [
+     "K.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.A.1",
+    "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "No",
+    "accept": [
+     "No",
+     "no"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. The pen does not start level. It is 4 cubes long.",
+    "points": 1,
+    "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Measure_length_using_objects",
+     "title": "Measure length using objects",
+     "url": "/lessons/k-measure-length-using-objects/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "meas"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-measure-length-using-objects"
+   },
+   {
+    "id": "G2_G_2-part1-K-2",
+    "n": 4,
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2 · K.G.A.3",
+    "prompt": "Circle the triangles.",
+    "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "B and C",
+    "answer_full": "B and C",
+    "points": 1,
+    "help": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Recognise_and_name_2D_shapes",
+     "title": "Recognize and name 2D shapes",
+     "url": "/lessons/k-recognise-and-name-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-recognise-and-name-2d-shapes"
+   },
+   {
+    "id": "G2_G_2-part1-G1-1",
+    "n": 5,
+    "ccss": [
+     "1.MD.A.2",
+     "1.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.MD.A.2 · 1.MD.A.1",
+    "prompt": "How many cubes long is the marker?",
+    "form_prompt": "How many cubes long is the marker?",
+    "form": "as on paper",
+    "kind": "measure",
+    "choices": [],
+    "answer": "8 cubes",
+    "accept": [
+     "8 cubes",
+     "8"
+    ],
+    "paper_answer": "8 cubes",
+    "answer_full": "8 cubes",
+    "points": 1,
+    "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "url": "/lessons/g1-measure-in-centimetres/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "hm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "9": "8"
+    },
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-measure-in-centimetres"
+   },
+   {
+    "id": "G2_G_2-part1-G1-2",
+    "n": 6,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "Kim says it is a square. Circle Yes or No.",
+    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "6",
+    "accept": [
+     "6"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. It has 6 sides. It is a hexagon.",
+    "points": 1,
+    "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No It has ___ sides. It is a ________.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "url": "/lessons/g1-count-sides-on-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "shape"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-count-sides-on-2d-shapes"
+   }
+  ]
  }
 }

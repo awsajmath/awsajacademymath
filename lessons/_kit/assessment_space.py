@@ -170,6 +170,31 @@ def cell_over(doc):
     return bad
 
 
+def cell_over_q(doc):
+    """[(page, overflow px, data-q of the cell)]: as cell_over, with the cell's question id."""
+    import render_sheet_weasy as RW
+    bad = []
+    for pi, pg in enumerate(doc.pages):
+        for b, el, _ in RW._first_boxes(pg._page_box):
+            if 'cell' not in RW._classes(el): continue
+            d = RW._bottom(b) - (b.position_y + b.margin_height())
+            if d > 2: bad.append((pi + 1, d, el.get('data-q')))
+    return bad
+
+
+def shrink_rows(h, q, f):
+    """the answer rows of question cell q (data-q) printed f times as big: their font sizes and boxes."""
+    i = h.find(f'data-q="{q}"')
+    if i < 0: return h
+    j = h.find('data-q="', i + 8); j = len(h) if j < 0 else j
+    seg = h[i:j]
+    seg = re.sub(r'font-size:calc\(([0-9.]+)mm', lambda m: f'font-size:calc({float(m.group(1)) * f:.2f}mm', seg)
+    seg = re.sub(r'(height|width|--dsq):([0-9.]+)mm', lambda m: f'{m.group(1)}:{float(m.group(2)) * f:.2f}mm', seg)
+    seg = re.sub(r'line-height:calc\(var\(--fl\) \* var\(--k\) \* ([0-9.]+)\)', lambda m: f'line-height:calc(var(--fl) * var(--k) * {float(m.group(1)) * f:.3f})', seg)
+    seg = re.sub(r'<p class="ans frame" style="(?!line-height)', f'<p class="ans frame" style="line-height:calc(var(--fl) * var(--k) * {f:.3f});', seg)
+    return h[:i] + seg + h[j:]
+
+
 def page_divs(h):
     import render_sheet_weasy as RW
     i = h.index('<div id="pages"'); i = h.index('>', i) + 1
@@ -577,6 +602,12 @@ def one(f, fc, hops=None, pdf=False, tops=None):
         if not hit: break
         sized = setsizes(strip_sizes(sized), sizes)
         page, sp = space(sized, doc0, sizes, share=False)
+        doc = render(page, base, fc)
+        ov = overflow(doc)
+    for _ in range(3):                    # still out of its cell (no picture left to shrink): its answer rows a size smaller
+        co = [(pg_, d, q) for pg_, d, q in cell_over_q(doc) if q]
+        if not co: break
+        for _pg, d, q in co: page = shrink_rows(page, q, .85)
         doc = render(page, base, fc)
         ov = overflow(doc)
     after = cur_sizes(page)

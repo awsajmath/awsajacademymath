@@ -469,8 +469,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
     },
     "post": {
      "name": "Post-assessment",
@@ -1266,8 +1266,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
     },
     "post": {
      "name": "Post-assessment",
@@ -2063,8 +2063,8 @@
        "numbers_changed": {}
       }
      ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
     },
     "post": {
      "name": "Post-assessment",
@@ -2424,9 +2424,11 @@
    "G3"
   ],
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
-  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
-  "thin": false,
-  "notes": [],
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [
+   "Skill 1 (Decimals up to 2 decimal places): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+  ],
   "skills": [
    {
     "n": 1,
@@ -2438,20 +2440,16 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-partition-numbers-to-100",
-      "lesson": "G1_Partition_numbers_to_100",
-      "title": "Partition numbers to 100"
+      "slug": "g1-equal-and-unequal-parts",
+      "lesson": "G1_Equal_and_unequal_parts",
+      "title": "Equal and unequal parts"
      },
      "G2": {
-      "slug": "g2-partition-numbers-to-1000",
-      "lesson": "G2_Partition_numbers_to_1000",
-      "title": "Partition numbers to 1,000"
+      "slug": "g2-understand-the-whole",
+      "lesson": "G2_Understand_the_whole",
+      "title": "Understand the whole"
      },
-     "G3": {
-      "slug": "g3-hundredths-on-a-place-value-chart",
-      "lesson": "G3_Hundredths_on_a_place_value_chart",
-      "title": "Hundredths on a place value chart"
-     }
+     "G3": null
     }
    },
    {
@@ -2464,9 +2462,9 @@
     ],
     "rungs": {
      "G1": {
-      "slug": "g1-non-unit-fractions",
-      "lesson": "G1_Non_unit_fractions",
-      "title": "Non-unit fractions"
+      "slug": "g1-compose-and-recompose-shapes",
+      "lesson": "G1_Compose_and_recompose_shapes",
+      "title": "Compose and recompose shapes"
      },
      "G2": {
       "slug": "g2-understand-the-numerators-of-non-unit-fractions",
@@ -2483,31 +2481,37 @@
   ],
   "gate": {
    "fail": 0,
-   "warn": 4,
+   "warn": 5,
    "findings": [
     {
      "level": "WARN",
-     "where": "G4.NF.3 Part 1 2",
+     "where": "G4.NF.3 Part 1 1",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G1_Non_unit_fractions as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G4.NF.3 Part 1 3",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
+     "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.NF.3 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 6 of G2_Understand_the_numerators_of_non_unit_fractions as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G4.NF.3 Part 1 5",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 2 of G3_Hundredths_on_a_place_value_chart as the lesson has it"
+     "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
     },
     {
      "level": "WARN",
-     "where": "G4.NF.3 Part 1 6",
-     "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+     "where": "G4.NF.3 Part 1",
+     "rule": "thin",
+     "msg": "Skill 1 (Decimals up to 2 decimal places): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
     }
    ]
   },
@@ -2516,130 +2520,126 @@
     "id": "G4_NF_3-part1-G1-1",
     "n": 1,
     "ccss": [
-     "1.NBT.B.2"
+     "1.G.A.3"
     ],
     "review": false,
-    "ccss_label": "1.NBT.B.2",
-    "prompt": "Find the whole.",
-    "form_prompt": "Find the whole. 80 + 7 = ___",
-    "form": "as on paper",
-    "kind": "number",
+    "ccss_label": "1.G.A.3",
+    "prompt": "Draw 1 line. Split the square into 2 equal parts.",
+    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
+    "form": "rephrased",
+    "kind": "text",
     "choices": [],
-    "answer": "87",
+    "answer": "middle",
     "accept": [
-     "87"
+     "middle"
     ],
-    "paper_answer": "87",
-    "answer_full": "87",
+    "paper_answer": "A line down the middle, across the middle or corner to corner",
+    "answer_full": "A line down the middle, across the middle or corner to corner.",
     "points": 1,
-    "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 7 = blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "80 + 7 = ___",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G1-1.png",
     "source_lesson": {
-     "id": "G1_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
-     "url": "/lessons/g1-partition-numbers-to-100/",
+     "id": "G1_Equal_and_unequal_parts",
+     "title": "Equal and unequal parts",
+     "url": "/lessons/g1-equal-and-unequal-parts/",
      "week": "W00",
-     "problem": "You Do 7",
-     "helper": "PW"
+     "problem": "Exit ticket 1",
+     "helper": "blank"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "9": "7",
-     "50": "80",
-     "59": "87"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G1",
     "skill": 1,
-    "rung": "g1-partition-numbers-to-100"
+    "rung": "g1-equal-and-unequal-parts"
    },
    {
     "id": "G4_NF_3-part1-G1-2",
     "n": 2,
     "ccss": [
-     "1.G.A.3"
+     "1.G.A.2"
     ],
     "review": false,
-    "ccss_label": "1.G.A.3",
-    "prompt": "5 equal parts. 4 parts are shaded. Write the fraction.",
-    "form_prompt": "5 equal parts. 4 parts are shaded. Write the fraction. (a) ___ / Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
+    "ccss_label": "1.G.A.2",
+    "prompt": "Count the cubes.",
+    "form_prompt": "Count the cubes.",
+    "form": "as on paper",
+    "kind": "number",
     "choices": [],
-    "answer": "4/5",
+    "answer": "3",
     "accept": [
-     "4/5"
+     "3"
     ],
-    "paper_answer": "4/5",
-    "answer_full": "4/5",
+    "paper_answer": "3 cubes",
+    "answer_full": "3 cubes",
     "points": 1,
-    "help": "Say: \"5 equal parts. 4 parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"5 equal parts. 4 parts are shaded. Write the fraction.\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G1-2.png",
     "source_lesson": {
-     "id": "G1_Non_unit_fractions",
-     "title": "Non-unit fractions",
-     "url": "/lessons/g1-non-unit-fractions/",
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "url": "/lessons/g1-compose-and-recompose-shapes/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "rect_parts"
+     "problem": "You Do 3",
+     "helper": "cubes"
     },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
+    "how": "numbers changed",
+    "numbers_changed": {
+     "5": "3"
+    },
     "grade": "G1",
     "skill": 2,
-    "rung": "g1-non-unit-fractions"
+    "rung": "g1-compose-and-recompose-shapes"
    },
    {
     "id": "G4_NF_3-part1-G2-1",
     "n": 3,
     "ccss": [
-     "2.NBT.A.1",
-     "2.NBT.A.3"
+     "2.G.A.3"
     ],
     "review": false,
-    "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-    "prompt": "Partition 518.",
-    "form_prompt": "Partition 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
-    "form": "rephrased",
-    "kind": "text",
+    "ccss_label": "2.G.A.3",
+    "prompt": "All 3 parts are shaded. Complete.",
+    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "500; 10; 8",
+    "answer": "1",
     "accept": [
-     "500; 10; 8",
-     "500, 10, 8"
+     "1"
     ],
-    "paper_answer": "518 = 500 + 10 + 8",
-    "answer_full": "518 = 500 + 10 + 8",
+    "paper_answer": "3 thirds = 1 whole",
+    "answer_full": "3 thirds = 1 whole",
     "points": 1,
-    "help": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Partition 518.\" Point to the picture. Read the answer line: \"518 = blank + blank + blank\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "518 = ___ + ___ + ___",
+    "answer_line": "___ thirds = 1 whole",
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G2-1.png",
     "source_lesson": {
-     "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
-     "url": "/lessons/g2-partition-numbers-to-1000/",
+     "id": "G2_Understand_the_whole",
+     "title": "Understand the whole",
+     "url": "/lessons/g2-understand-the-whole/",
      "week": "W00",
      "problem": "Exit ticket 1",
-     "helper": "base10_hto"
+     "helper": "BAR"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G2",
     "skill": 1,
-    "rung": "g2-partition-numbers-to-1000"
+    "rung": "g2-understand-the-whole"
    },
    {
     "id": "G4_NF_3-part1-G2-2",
@@ -2650,21 +2650,21 @@
     "review": false,
     "ccss_label": "2.G.A.3",
     "prompt": "Complete.",
-    "form_prompt": "Complete. 3/5 is ___ groups of 1/5",
-    "form": "as on paper",
+    "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
     "kind": "number",
     "choices": [],
-    "answer": "3",
+    "answer": "1",
     "accept": [
-     "3"
+     "1"
     ],
-    "paper_answer": "3",
-    "answer_full": "3",
+    "paper_answer": "4 and 3",
+    "answer_full": "4 and 3",
     "points": 1,
-    "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"3/5 is blank groups of 1/5\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"3/5 is blank groups of 1/5\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": "3/5 is ___ groups of 1/5",
+    "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G2-2.png",
@@ -2673,81 +2673,37 @@
      "title": "Understand the numerators of non-unit fractions",
      "url": "/lessons/g2-understand-the-numerators-of-non-unit-fractions/",
      "week": "W00",
-     "problem": "Exit ticket 2",
-     "helper": "BAR"
+     "problem": "You Do 6",
+     "helper": "Constant"
     },
-    "how": "numbers changed",
-    "numbers_changed": {
-     "5": "3",
-     "6": "5"
-    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
     "grade": "G2",
     "skill": 2,
     "rung": "g2-understand-the-numerators-of-non-unit-fractions"
    },
    {
-    "id": "G4_NF_3-part1-G3-1",
-    "n": 5,
-    "ccss": [
-     "3.NF.A.1"
-    ],
-    "review": false,
-    "ccss_label": "3.NF.A.1",
-    "prompt": "Write 7 tenths and 4 hundredths as hundredths.",
-    "form_prompt": "Write 7 tenths and 4 hundredths as hundredths. ___ hundredths",
-    "form": "as on paper",
-    "kind": "number",
-    "choices": [],
-    "answer": "74",
-    "accept": [
-     "74"
-    ],
-    "paper_answer": "74",
-    "answer_full": "74",
-    "points": 1,
-    "help": "Say: \"Write 7 tenths and 4 hundredths as hundredths.\" Read the answer line: \"blank hundredths\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Write 7 tenths and 4 hundredths as hundredths.\" Read the answer line: \"blank hundredths\". Do not read out numbers that are only in the picture.",
-    "model_boxes": false,
-    "answer_line": "___ hundredths",
-    "scoring": "auto",
-    "picture": false,
-    "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/img/G4_NF_3-part1-G3-1.png",
-    "source_lesson": {
-     "id": "G3_Hundredths_on_a_place_value_chart",
-     "title": "Hundredths on a place value chart",
-     "url": "/lessons/g3-hundredths-on-a-place-value-chart/",
-     "week": "W00",
-     "problem": "Exit ticket 2",
-     "helper": ""
-    },
-    "how": "as in the lesson, no number to change",
-    "numbers_changed": {},
-    "grade": "G3",
-    "skill": 1,
-    "rung": "g3-hundredths-on-a-place-value-chart"
-   },
-   {
     "id": "G4_NF_3-part1-G3-2",
-    "n": 6,
+    "n": 5,
     "ccss": [
      "3.NF.A.3.B"
     ],
     "review": false,
     "ccss_label": "3.NF.A.3.B",
-    "prompt": "Split each third into 3 equal parts. Complete.",
-    "form_prompt": "Split each third into 3 equal parts. Complete.",
-    "form": "as on paper",
-    "kind": "text",
+    "prompt": "Shade the bottom bar to show the same amount.",
+    "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "2/3 = 6/9",
+    "answer": "1",
     "accept": [
-     "2/3 = 6/9"
+     "1"
     ],
-    "paper_answer": "2/3 = 6/9",
-    "answer_full": "2/3 = 6/9",
+    "paper_answer": "3/6",
+    "answer_full": "3/6",
     "points": 1,
-    "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -2758,8 +2714,8 @@
      "title": "Equivalent fraction families",
      "url": "/lessons/g3-equivalent-fraction-families/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "row"
+     "problem": "You Do 1",
+     "helper": "pic"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
