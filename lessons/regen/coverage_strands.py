@@ -31,6 +31,7 @@ import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson
 import compare_params  # noqa: E402  (the PK / K picture comparisons: the lesson's words, objects and Harder kind)
 import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
+import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -282,6 +283,8 @@ def _chart_ok(t, text, pic):
     and a question the generator does not ask are left out)"""
     if t.startswith("bal_"):
         return balance_params.ok(t, text, getattr(pic, "svg", ""))  # one tipped (or level) balance of the lesson's own kind
+    if t.startswith("hv_"):
+        return heavy_params.ok(t, text, getattr(pic, "svg", ""))  # no balance; hv_hands: the child holding two things
     return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
 
 
@@ -478,6 +481,10 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, jug, dial or thermometer style; af, st
     if t.startswith("bal_"):
         P.update(balance_params.wording(t, text, answer, pic, grade))  # the lesson's balance style, question and tier
+        P["key"] = None  # the tier is set here (no numbers to size it by)
+        return P
+    if t.startswith("hv_"):
+        P.update(heavy_params.wording(t, text, answer, pic, grade))  # the lesson's look (K boxes, PK lettered boxes, side by side), ask, tier
         P["key"] = None  # the tier is set here (no numbers to size it by)
         return P
     if t in ("cmp_length", "cmp_height", "cmp_capacity"):
