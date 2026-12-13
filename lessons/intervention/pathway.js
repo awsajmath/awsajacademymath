@@ -75,7 +75,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         L.map(c => `<label><input type="checkbox" value="${esc(c.id)}"${(on.length ? on.includes(c) : cur && c.id === cur.id) ? ' checked' : ''}><span>${esc(c.name)}</span>${cur && c.id === cur.id ? '<small>open now</small>' : ''}</label>`).join('') +
         `</div><div class="gb-bt"><button type="button" class="gb-sv" data-mark-save>Save</button><button type="button" class="gb-op" data-mark-back>Cancel</button></div>` +
         `<p class="gb-fine">Tick one or more. Each class's Progress page shows it too.${on.length ? ' Untick a class to undo.' : ''}</p>`;
-      else if (step === 'none') host.innerHTML = `<p class="gb-setup" role="status">Set up a class on the Progress page to mark lessons taught.</p><div class="gb-bt"><button type="button" class="gb-op" data-mark-back>OK</button></div>`;
+      else if (step === 'none') host.innerHTML = `<p class="gb-setup" role="status">Set up a class on the Progress page to mark lessons taught.</p><div class="gb-bt">${typeof AP().pageUrl === 'function' ? `<a class="ll-b gb-sv" href="${esc(AP().pageUrl())}" data-progress-page>Open the Progress page</a>` : ''}<button type="button" class="gb-op" data-mark-back>OK</button></div>`;
       else host.innerHTML = `<div class="gb-bt">` + (o.key ? `<button type="button" class="gb-mk${mine ? ' on' : ''}" data-mark aria-pressed="${mine}" aria-label="${mine ? 'Taught. Tap to undo or change the class' : 'Mark as taught'}">${mine ? 'Taught ✓' : 'Mark as taught'}</button>` : '') + (o.open || '') + `</div>` +
         (msg || on.length ? `<p class="gb-fine" role="status">${esc(msg || 'Taught for ' + on.map(c => c.name).join(', ') + '. Tap “' + (mine ? 'Taught ✓' : 'Mark as taught') + '” to undo or change the class.')}</p>` : '');
     };
@@ -90,6 +90,20 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       Promise.all(jobs).then(() => { draw('main'); focus('[data-mark],a'); }, () => { draw('main', 'Could not save. Please try again.'); focus('[data-mark],a'); });
     };
     draw('main');
+  }
+  // a test (strand assessment, rung Pre / Post) is only ticked "given" for the open class (Progress page store: isGiven / give;
+  // keys strand:<strand>, pre:<strand>:<grade>, post:<strand>:<grade>). A store without them: no tick, no button.
+  const giveKey = (strand, a) => { const [w, g] = String(a).split(':'); return w === 'strand' ? 'strand:' + strand : w + ':' + strand + ':' + g; };
+  const given = key => { const c = shownClass(), P = AP(); let v = false; try { v = !!(c && typeof P.isGiven === 'function' && P.isGiven(c.id, key)); } catch (e) { } return v; };
+  function giveBox(host, key) {
+    const draw = msg => { const c = shownClass(), P = AP(), on = given(key);
+      host.innerHTML = !c || typeof P.give !== 'function' ? '' : `<div class="gb-bt"><button type="button" class="gb-mk${on ? ' on' : ''}" data-give aria-pressed="${on}">${on ? 'Given ✓' : 'Mark as given'}</button></div>` +
+        `<p class="gb-fine" role="status">${esc(msg || (on ? 'Ticked as given for ' + c.name + '.' : 'For ' + c.name + '. Only a tick: no dates and no scores are kept.'))}</p>`; };
+    host.onclick = e => { const t = e.target.closest ? e.target.closest('[data-give]') : null; if (!t || !host.contains(t)) return; e.preventDefault(); e.stopPropagation();
+      const c = shownClass(); if (!c) return; t.disabled = true;
+      const again = m => { draw(m); const f = host.querySelector('[data-give]'); if (f) f.focus({ preventScroll: true }); };
+      Promise.resolve(AP().give(c.id, key, !given(key))).then(() => again(), () => again('Could not save. Please try again.')); };
+    draw();
   }
   // ---- "Starting at" (Tim, 13 Dec, option A; mockups: handoff L8 startgrade): where this class starts in this strand.
   // The start is the store's (AwsajProgress.startGrade(classId, strandId), strandId = the strand's slug; a store without
@@ -150,6 +164,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (chip) { chip.hidden = !c; chip.lastChild.textContent = c ? c.name : ''; chip.dataset.gbClass = c ? c.id : ''; }
       sgApply(m);
       m.querySelectorAll('.gb-c[data-al]').forEach(b => { const on = taught(b.dataset.lk); b.classList.toggle('done', on); b.setAttribute('aria-label', b.dataset.al + (on ? ', taught' : '')); });
+      m.querySelectorAll('.gb-as[data-glance-assess]').forEach(b => { const on = given(giveKey(m.dataset.pwGlance, b.dataset.glanceAssess));
+        if (!b.dataset.al) { b.dataset.al = b.getAttribute('aria-label') || ''; b.dataset.lb = b.textContent; }
+        b.classList.toggle('given', on); b.textContent = (on ? '✓ ' : '') + b.dataset.lb; b.setAttribute('aria-label', b.dataset.al + (on ? ', given' : '')); });
       m.querySelectorAll('[data-glance-row]').forEach(r => { const B = [...r.querySelectorAll('.gb-c')], n = B.filter(b => b.classList.contains('done')).length, g = r.querySelector('[data-glance-rung]');
         const t = B.length ? n + ' of ' + B.length + ' taught' : 'no lessons', sm = r.querySelector('[data-gb-count]'); if (sm) sm.textContent = t; if (g) g.setAttribute('aria-label', g.dataset.al + ', ' + t); });
     });
@@ -360,10 +377,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       }
       if (q.kind === 'assess') {
         if (q.which === 'strand') return { cls: 'pwl gl-k-strand pwl-strand', label: 'Strand assessment',
-          html: head('Before each unit · ' + s.name, 'Strand assessment') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><p class="gl-note">Alternate the forms from unit to unit: Form A before one unit, Form B before the next.</p></div>` };
+          html: head('Before each unit · ' + s.name, 'Strand assessment') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div><p class="gl-note">Alternate the forms from unit to unit: Form A before one unit, Form B before the next.</p></div>` };
         if (r) return { cls: 'pwl gl-k-' + q.which + ' pwl-g' + r.grade, label: 'Rung ' + q.which + '-assessment',
           html: head((GNAME[r.grade] || r.grade) + ' rung · ' + (q.which === 'pre' ? 'First day' : 'Last day · STOP'), 'Rung ' + q.which + '-assessment') +
-            `<div class="pwl-pb"><div class="as-strip">${rungAs(r, q.which)}</div><button type="button" class="gl-go" data-glance-go="rung" data-grade="${r.grade}">The ${esc(GSHORT(r.grade))} rung: its lessons and assessments</button></div>` };
+            `<div class="pwl-pb"><div class="as-strip">${rungAs(r, q.which)}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, q.which + ':' + r.grade))}"></div><button type="button" class="gl-go" data-glance-go="rung" data-grade="${r.grade}">The ${esc(GSHORT(r.grade))} rung: its lessons and assessments</button></div>` };
       }
       return null;
     };
@@ -416,6 +433,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const me = pop, mb = pop.querySelector('[data-mark-box]');
       if (P.vars) String(P.vars).split(';').forEach(v => { const i = v.indexOf(':'); if (i > 0) pop.style.setProperty(v.slice(0, i), v.slice(i + 1)); });
       if (mb) markBox(mb, { key: P.key, open: P.open });
+      const gv = pop.querySelector('[data-give-box]'); if (gv) giveBox(gv, gv.dataset.giveBox);
       pop.addEventListener('click', ev => {
         const go = ev.target.closest('[data-glance-go]');
         if (go) { ev.preventDefault(); ev.stopPropagation(); const d = go.dataset, k = d.glanceGo;

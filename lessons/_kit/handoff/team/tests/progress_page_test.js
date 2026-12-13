@@ -34,6 +34,9 @@ const make = async (p, name, grade, strand) => { await p.locator('[data-pg-add]'
   // the picker needs a name and one item
   await p.click('[data-pg-add]'); await p.click('[data-pg-save]'); ok(await p.locator('.pg-err').count() === 1, 'no name: an error line');
   await p.keyboard.press('Escape'); ok(await p.locator('[data-pg-picker]').count() === 0 && await p.locator('[data-pg-page]').count() === 1, 'Escape closes the picker only');
+  { const q0 = await ctx.newPage(); await q0.goto(B + 'lessons/intervention/' + FDP + '/'); await q0.waitForSelector('.pwg-crit .gb-c');
+    await q0.locator('.pwg-crit .gb-c:not(.nb)').first().click(); await q0.click('[data-mark]');
+    ok(/index\.html#progress$/.test(await q0.locator('[data-progress-page]').getAttribute('href').catch(() => '')), 'strand panel, no class: a link to the Progress page'); await q0.close(); }
   // ---- one class: grade 3 + the fractions strand
   await make(p, '3B', 'G3', FDP);
   let S = await store(p); const c1 = S.classes[0].id;
@@ -102,6 +105,13 @@ const make = async (p, name, grade, strand) => { await p.locator('[data-pg-add]'
   ok(await q.locator(`.ll-lb > .awp-t.on[data-awp-key="${taughtKey}"]`).count() >= 1, 'strand page row: the lesson marked on the Progress page shows Taught');
   ok(await q.locator('.gb-c.done').count() >= 1, 'strand panel: its block is solid');
   ok(await q.locator('.gb-cc').first().innerText().then(t => /Pathway group/.test(t)), 'strand panel names the open class');
+  // given ticks on the strand panel: the same store (keys strand:, pre:, post:)
+  await q.evaluate(() => { document.querySelectorAll('[data-sg-fold] [data-sg-toggle]').forEach(b => b.click()); });
+  await q.locator('.pwg-crit .gb-as.k-strand').click(); await q.click('[data-give]'); S = await store(p);
+  ok(S.given[c2]['strand:' + FDP] && await q.locator('.pwg-crit .gb-as.k-strand.given').count() === 1, 'strand panel: Strand assessment ticked given, saved as strand:<strand>');
+  await q.keyboard.press('Escape'); await q.locator('.pwg-crit [data-glance-assess="pre:G3"]').click(); await q.click('[data-give]'); S = await store(p);
+  ok(S.given[c2]['pre:' + FDP + ':G3'] && /^✓/.test(await q.locator('.pwg-crit [data-glance-assess="pre:G3"]').innerText()), 'strand panel: Pre ticked given, saved as pre:<strand>:<grade>');
+  await q.click('[data-give]'); S = await store(p); ok(!S.given[c2]['pre:' + FDP + ':G3'], 'tap again = not given');
   await q.close();
   // ---- the lesson player
   for (const lay of ['', '?layout=aplus&bar=simple']) {
