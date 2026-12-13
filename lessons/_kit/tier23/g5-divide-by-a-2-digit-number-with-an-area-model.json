@@ -1,0 +1,31 @@
+{
+ "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
+ "lines": {
+  "75736e2ea5": "Give the first step: 20 × 4 = 80 is written. Student does 3 × 4 and adds.",
+  "3af8963cd0": "Prerequisite first: 24 × 3 = 72 on an area model. Then make it tens.",
+  "0ceba36992": "Give the first step: 5,000 is written as 4 thousands, 9 hundreds, 9 tens, 10 ones. Student subtracts.",
+  "06a3f6ede4": "Smaller: 800 ÷ 4, 40 ÷ 4 and 8 ÷ 4 one at a time with place value counters.",
+  "e87b433075": "Give the first step: 23 × 4 = 92 is written. Student makes it tens.",
+  "37a4d398be": "Give the first step: 1,035 − 900 = 135 is written. Student takes away 20.",
+  "2111794267": "Point: teacher marks 288 on a number line. Student marks 240 and 360 and picks the one below 288.",
+  "ff88236e8a": "Act it out: cut a paper rectangle into 2 parts and write the numbers on them. Then the area model.",
+  "96bb7bf438": "Prerequisite first: 23 × 40 = 920 with the multiples list. Then the student says each take-away with the teacher.",
+  "c21041b7af": "Prerequisite first: 14 × 20 = 280 with the multiples list. Then the student says each take-away with the teacher.",
+  "f096ad2030": "Prerequisite first: 24 × 100 = 2,400 with the multiples list. Then the student says each take-away with the teacher.",
+  "33b30e0e3d": "Partly done: the next top number (2) is given. Student finds its area with the multiples list and adds the parts.",
+  "44db75c204": "Partly done: the next top number (5) is given. Student finds its area with the multiples list and adds the parts.",
+  "61efafd0a8": "Partly done: the next top number (7) is given. Student finds its area with the multiples list and adds the parts.",
+  "8021cdc71e": "Give the first part: 15 × 200 = 3,000 is written in the model. Student does the rest with the multiples list.",
+  "f13522d966": "Partly done: the next top number (4) is given. Student finds its area with the multiples list and adds the parts.",
+  "13de99b277": "Give the first part: 27 × 100 = 2,700 is written in the model. Student does the rest with the multiples list.",
+  "7340728fc4": "Give the first part: 24 × 40 = 960 is written in the model. Student does the rest with the multiples list.",
+  "962343b0f5": "Give the first part: 36 × 40 = 1,440 is written in the model. Student does the rest with the multiples list.",
+  "e0b0186e19": "Give the first part: 28 × 30 = 840 is written in the model. Student does the rest with the multiples list.",
+  "e826d0bea2": "Partly done: the next top number (6) is given. Student finds its area with the multiples list and adds the parts.",
+  "eff67c2329": "Partly done: the next top number (2) is given. Student finds its area with the multiples list and adds the parts.",
+  "430eb11ba8": "Give the first part: 54 × 20 = 1,080 is written in the model. Student does the rest with the multiples list.",
+  "ad21926ee8": "Give the first part: 45 × 50 = 2,250 is written in the model. Student does the rest with the multiples list.",
+  "8dbc22e808": "Give the first part: 32 × 30 = 960 is written in the model. Student does the rest with the multiples list.",
+  "5cdde71d57": "Give the first part: 25 × 100 = 2,500 is written in the model. Student does the rest with the multiples list."
+ }
+}

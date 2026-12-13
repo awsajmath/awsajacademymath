@@ -142,6 +142,16 @@
     b.style.bottom = Math.round((bar ? bar.getBoundingClientRect().height + 10 : fr && fr.left < 70 ? innerHeight - fr.top + 8 : 10) / z) + 'px';
   }
   const replace = () => { const b = document.getElementById('awFullLink'); if (b) placeIcon(b); };
+  // a tool window over the corner (tool audit fault 5, 11 Dec): the icon sat on the tool's Load button ("oad"), so it steps
+  // aside while a window covers its spot (the lesson's own Full screen button is still on the bar)
+  function clearOfTools() {
+    const b = document.getElementById('awFullLink'); if (!b) return;
+    const L = parseFloat(b.style.left) || 10, B0 = parseFloat(b.style.bottom) || 10, w = 44, x0 = L, y1 = innerHeight - B0, y0 = y1 - w, x1 = x0 + w;
+    const hit = [...document.querySelectorAll('body > .panel')].some(p => { if (!p.getClientRects().length) return false; const r = p.getBoundingClientRect();
+      return r.left < x1 + 6 && r.right > x0 - 6 && r.top < y1 + 6 && r.bottom > y0 - 6; });
+    b.style.visibility = hit ? 'hidden' : '';
+  }
+  setInterval(() => { if (P()) clearOfTools(); }, 600);
   addEventListener('resize', replace);
   document.addEventListener('click', () => setTimeout(replace, 60), true);      // a text size button may zoom the page
   // ---- a tab opened by the link: one tap goes full screen (simplebar.js has its own prompt in the player)

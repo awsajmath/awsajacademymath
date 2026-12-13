@@ -1,0 +1,124 @@
+"""The lesson's own wording and size, as params for clock_read and money_count (lessons/regen/strands/clockmoney.js).
+
+coverage_strands.params_for calls wording(type, text, answer, pic) for clock_* and money_*. Each keeps the lesson's
+own question (ask), its answer frame (kind) and the size class of its own time or money (s; af = 'box', the lesson's
+digit-box form, so Same is the lesson's form and Easier / Harder step to choices / a writing line of the same size).
+    clock_read   kind (past | to | half | oclock | hour | digital | ampm | h24), ask, it (False: no "It is"), part, s
+    money_count  kind (dh | dhs | riyals | qrdhw | qrdh | dec), ask, words (the money listed in the question), s
+
+    wording(type, text, answer="", pic=()) -> dict of params (pic: the picture's numbers, coverage_strands.pic_numbers)
+"""
+import re
+
+
+def _parts(text):
+    """"prompt | work" -> (the question, the printed answer words); a Check box ("| What time is it? [PIC] o'clock") has
+    its question in the work line, before the picture"""
+    ask, work = (re.split(r"\s*\|\s*", text.strip(), maxsplit=1) + [""])[:2]
+    ask, work = ask.strip(), work.strip()
+    if ask == "" and "[PIC]" in work:
+        ask, work = [x.strip() for x in work.split("[PIC]", 1)]
+    return ask, work
+
+
+def _minute_class(m, kind):
+    if kind == "digital":
+        return 0 if m == 0 else 1 if m == 30 else 2 if m in (15, 45) else 3 if m % 5 == 0 else 4
+    return 0 if m % 15 == 0 else 1 if m % 5 == 0 else 2
+
+
+def clock(text, answer):
+    ask, work = _parts(text)
+    P = dict(af="box")
+    part = re.match(r"It is (morning|afternoon|evening|night)\. (.*)$", ask)
+    m = re.search(r"(\d{1,2}):(\d\d)", answer or "")
+    mins = int(m.group(2)) if m else 0
+    if part:
+        P["part"], P["ask"] = part.group(1), part.group(2)
+        P["kind"] = "h24" if "24-hour" in ask else "ampm"
+        P["s"] = _minute_class(mins, P["kind"])
+        return P
+    P["ask"] = ask
+    if re.fullmatch(r"minutes past", work):
+        P.update(kind="past", s=0)
+    elif re.fullmatch(r"minutes to", work):
+        P.update(kind="to", s=0)
+    elif "half past" in work:
+        P.update(kind="half", s=0, it=work.startswith("It is"))
+    elif re.search(r"o[’']clock", work):
+        P.update(kind="oclock", s=0, it=work.startswith("It is"))
+    elif ask == "Write the hour.":
+        P.update(kind="hour", s=0)
+    else:
+        P.update(kind="digital", s=_minute_class(mins, "digital"))
+    return P
+
+
+_ITEM = re.compile(r"QR (\d+)|(\d+) dh")
+
+
+def _amount(answer):
+    """the lesson's own answer in dirhams: "6 riyals and 66 dirhams", "QR 5 and 85 dh", "91 dirhams", "85 dh", "QR 15.90" """
+    a = (answer or "").replace(",", "")
+    m = re.search(r"QR (\d+)\.(\d\d)", a)
+    if m:
+        return int(m.group(1)) * 100 + int(m.group(2))
+    q = re.search(r"(\d+) riyals?|QR (\d+)", a)
+    d = re.search(r"(\d+) (?:dirhams?|dh)\b", a)
+    if not q and not d:
+        return None
+    return (int(q.group(1) or q.group(2)) * 100 if q else 0) + (int(d.group(1)) if d else 0)
+
+
+def _split(nums, total):
+    """the lesson's picture numbers (notes first, then coins, as the lessons draw them) -> (notes, coins) in dirhams"""
+    if any("." in x for x in nums):
+        return [int(x) * 100 for x in nums if "." not in x], [round(float(x) * 100) for x in nums if "." in x]
+    v = [int(x) for x in nums]
+    for k in range(len(v) + 1):
+        if total is not None and sum(100 * x for x in v[:k]) + sum(v[k:]) == total:
+            return [100 * x for x in v[:k]], v[k:]
+    return [], v
+
+
+def money(text, answer, pic):
+    ask, work = _parts(text)
+    P = dict(af="box")
+    words = re.match(r"(How much money\?) ((?:QR \d+|\d+ dh)(?:, (?:QR \d+|\d+ dh))+)$", ask)
+    if words:
+        P["words"], ask = True, words.group(1)
+        vals = [int(a) * 100 if a else int(b) for a, b in _ITEM.findall(words.group(2))]
+        notes, coins = [x for x in vals if x >= 100], [x for x in vals if x < 100]
+    else:
+        notes, coins = _split(list(pic or ()), _amount(answer))
+    P["ask"] = ask
+    cs = sum(coins)
+    if re.fullmatch(r"(?:\| )?dirhams", work):
+        kind = "dh"
+    elif work == "dh":
+        kind = "dhs"
+    elif work == "riyals":
+        kind = "riyals"
+    elif work == "riyals and dirhams":
+        kind = "qrdhw"
+    elif work == "QR" and any("." in x for x in (pic or ())):
+        kind = "dec"
+    else:
+        kind = "qrdh"
+    P["kind"] = kind
+    if kind in ("dh", "dhs"):
+        s = 0 if len(coins) <= 3 and cs <= 60 and len(set(coins)) == len(coins) else 1 if len(coins) <= (5 if kind == "dh" else 4) else 2
+    elif kind == "riyals":
+        s = 0 if len(notes) <= 3 and max(notes or [0]) <= 500 else 1 if len(notes) <= 4 else 2
+    else:
+        s = 2 if cs >= 100 else 0 if len(notes) <= 2 and len(coins) <= 3 and max(notes or [0]) <= 500 else 1
+    P["s"] = s
+    return P
+
+
+def wording(t, text, answer="", pic=()):
+    if t == "clock_read":
+        return clock(text, answer)
+    if t == "money_count":
+        return money(text, answer, pic)
+    return {}

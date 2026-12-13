@@ -66,6 +66,18 @@ function lessons() {
   const n = Object.keys(res).length, wr = Object.values(res).filter(e => e.wr && e.wr.length).length;
   const dir = path.join(ROOT, 'lessons/player/res'); fs.mkdirSync(dir, { recursive: true });
   for (const f of fs.readdirSync(dir)) if (f.endsWith('.json')) fs.unlinkSync(path.join(dir, f));
+  // the lesson's own files (12 Dec, area model division): a lesson that ships an answer key (answers.pdf) lists its
+  // student sheet, answer key, Extra Practice and warm-up / homework papers in the Resources box ("own"); links are
+  // relative to the lesson page (lessons/<slug>/)
+  for (const [slug, e] of Object.entries(res)) {
+    const has = f => fs.existsSync(path.join(ROOT, 'lessons', slug, f)), pap = f => fs.existsSync(path.join(ROOT, 'lessons/papers', slug, f));
+    if (!has('answers.pdf')) continue;
+    const paper = k => `../paper/?src=lessons/papers/${slug}/${k}-core.json&back=lessons/${slug}/`;
+    e.own = [has('sheet.pdf') && { l: 'Sheet', n: 'Student sheet (PDF)', u: 'sheet.pdf' }, { l: 'Answers', n: 'Answer key: sheet and Extra Practice, every answer filled in (PDF)', u: 'answers.pdf', s: 1 },
+      has('extra.pdf') && { l: 'Extra', n: 'Extra Practice (PDF)', u: 'extra.pdf' },
+      pap('warmup-core.json') && { l: 'Warm-up', n: 'Warm-up paper (slides, key and print)', u: paper('warmup') },
+      pap('homework-core.json') && { l: 'Homework', n: 'Homework paper (slides, key and print)', u: paper('homework') }].filter(Boolean);
+  }
   for (const [slug, e] of Object.entries(res)) fs.writeFileSync(path.join(dir, slug + '.json'), JSON.stringify(e));
   console.log(`${n} lessons, ${wr} with White Rose files`);
 })();

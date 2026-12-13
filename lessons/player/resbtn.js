@@ -52,7 +52,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
     const by = {}; (e.wr || []).forEach(f => (by[f.g] = by[f.g] || []).push(f));
     GROUPS.forEach(([g, t, c]) => { const xs = by[g]; if (!xs || !xs.length) return;
       h += `<div class="rg"><div class="rt" style="color:${c}">${t}</div><div class="rs">${xs.map(f => a(f.u, esc(nice(f.l)), f.n, f.s ? 'star' : '')).join('')}</div></div>`; });
-    if (!(e.wr || []).length) h += `<div class="rnote">White Rose has no file for this lesson (it is a CCSS lesson made for this site). Use the practice links below.</div>`;
+    if ((e.own || []).length) h += `<div class="rg"><div class="rt" style="color:#1565C0">This lesson's own files</div><div class="rs">${e.own.map(f => a(f.u, esc(f.l), f.n, f.s ? 'star' : '')).join('')}</div></div>`;
+    if (!(e.wr || []).length && !(e.own || []).length) h += `<div class="rnote">White Rose has no file for this lesson (it is a CCSS lesson made for this site). Use the practice links below.</div>`;
     const ws = e.ws || {}, nws = (ws.c || []).length + (ws.p || []).length;
     h += `<div class="rg"><div class="rt" style="color:#2E7D32">More practice</div><div class="rs">` +
       a(e.tw, 'Twinkl', 'Search Twinkl for this lesson topic (school sign-in)') +
