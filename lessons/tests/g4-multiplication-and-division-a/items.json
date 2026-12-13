@@ -332,11 +332,13 @@
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1,300; 3,900",
        "accept": [
-        "1"
+        "1,300; 3,900",
+        "1300; 3900",
+        "1,300, 3,900"
        ],
        "paper_answer": "1,300, then 3,900",
        "answer_full": "1,300, then 3,900",
@@ -1051,11 +1053,13 @@
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1,300; 3,900",
        "accept": [
-        "1"
+        "1,300; 3,900",
+        "1300; 3900",
+        "1,300, 3,900"
        ],
        "paper_answer": "1,300, then 3,900",
        "answer_full": "1,300, then 3,900",
@@ -1770,11 +1774,13 @@
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1,300; 3,900",
        "accept": [
-        "1"
+        "1,300; 3,900",
+        "1300; 3900",
+        "1,300, 3,900"
        ],
        "paper_answer": "1,300, then 3,900",
        "answer_full": "1,300, then 3,900",
@@ -2193,6 +2199,7 @@
   "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

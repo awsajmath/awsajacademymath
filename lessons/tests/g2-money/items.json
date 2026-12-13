@@ -1598,17 +1598,26 @@
   "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
   "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": true,
-  "notes": [],
+  "notes": [
+   "no Part 1: none of the unit's key skills has a question from a lower grade's CCSS standard on its ladder (the prerequisite maps), so there is nothing to check at earlier grades"
+  ],
+  "none_why": "none of the unit's key skills has a question from a lower grade's CCSS standard on its ladder (the prerequisite maps), so there is nothing to check at earlier grades",
   "skills": [],
   "gate": {
    "fail": 0,
-   "warn": 1,
+   "warn": 2,
    "findings": [
     {
      "level": "WARN",
      "where": "G2.MD.3 Part 1",
      "rule": "thin",
      "msg": "0 key skill(s) with a rung below the unit's grade"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.MD.3 Part 1",
+     "rule": "thin",
+     "msg": "no Part 1: none of the unit's key skills has a question from a lower grade's CCSS standard on its ladder (the prerequisite maps), so there is nothing to check at earlier grades"
     }
    ]
   },

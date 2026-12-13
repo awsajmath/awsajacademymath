@@ -1,8 +1,8 @@
 {
  "G2.NBT.1 standard-pre": {
-  "pages": 7,
+  "pages": 6,
   "fail": 0,
-  "warn": 9,
+  "warn": 7,
   "findings": []
  },
  "G2.NBT.1 standard-post": {
@@ -12,9 +12,9 @@
   "findings": []
  },
  "G2.NBT.1 priority-pre": {
-  "pages": 7,
+  "pages": 6,
   "fail": 0,
-  "warn": 9,
+  "warn": 7,
   "findings": []
  },
  "G2.NBT.1 priority-post": {
@@ -24,9 +24,9 @@
   "findings": []
  },
  "G2.NBT.1 essential-pre": {
-  "pages": 7,
+  "pages": 6,
   "fail": 0,
-  "warn": 8,
+  "warn": 6,
   "findings": []
  },
  "G2.NBT.1 essential-post": {

@@ -2930,6 +2930,7 @@
   "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -3031,7 +3032,7 @@
      "level": "WARN",
      "where": "G2.NBT.2 Part 1 3",
      "rule": "numbers",
-     "msg": "no number to change: Exit ticket 1 of PK_Composition_to_10 as the lesson has it"
+     "msg": "no number to change: You Do 1 of PK_Composition_to_10 as the lesson has it"
     },
     {
      "level": "WARN",
@@ -3141,20 +3142,20 @@
     ],
     "review": false,
     "ccss_label": "K.OA.A.3",
-    "prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
-    "form_prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
-    "form": "as on paper",
-    "kind": "text",
+    "prompt": "Circle 2 plates that make 5.",
+    "form_prompt": "Circle 2 plates that make 5. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
     "choices": [],
-    "answer": "3 and 5",
+    "answer": "1",
     "accept": [
-     "3 and 5"
+     "1"
     ],
-    "paper_answer": "3 and 5",
-    "answer_full": "3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)",
+    "paper_answer": "3 and 2",
+    "answer_full": "3 and 2",
     "points": 1,
-    "help": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Circle 2 plates that make 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle 2 plates that make 5.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -3165,8 +3166,8 @@
      "title": "Composition to 10",
      "url": "/lessons/pk-composition-to-10/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "side"
+     "problem": "You Do 1",
+     "helper": "_w"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},

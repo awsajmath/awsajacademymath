@@ -219,16 +219,17 @@ def _helper(P):
     return type(sv).__name__ if sv is not None else ''
 
 
-def lesson_candidates(l, uid):
-    """[(score, P, (dA, infoA), (dB, infoB)[, sibling P])] for one lesson: its problems that make a pre and a post item."""
+def lesson_candidates(l, uid, wide=False):
+    """[(score, P, (dA, infoA), (dB, infoB)[, sibling P])] for one lesson: its problems that make a pre and a post item.
+    wide: every problem of the lesson, star 3 and multi-step too (audit 2, 13 Dec: post items when the easy ones run out)."""
     from tests import lesson_items as LI
-    key = (uid, l.L['id'])
+    key = (uid, l.L['id'], wide)
     if key in _CAND: return _CAND[key]
     u = unit_info(uid); g = u['grade']
     out = []
     probs = LI.problems(l.L)
     easy = [P for P in probs if P.stars != 3 and not ((P.orig or {}).get('multistep') or (P.orig or {}).get('work') is True)]
-    for P in (easy or probs):                     # star 3 / multi-step problems only when the lesson has nothing else
+    for P in (probs if wide else (easy or probs)):  # star 3 / multi-step problems only when the lesson has nothing else
         o = P.orig or {}
         if re.search(r'\b(problem|question|number) \d\b|\babove\b|\bprevious\b|\blast (problem|question)\b', plain(o.get('prompt')), re.I): continue
         pr = re.sub(r'<[^>]+>', ' ', str(o.get('prompt', '')))
@@ -272,6 +273,7 @@ def lesson_candidates(l, uid):
             import importlib
             mod = importlib.import_module('defs.' + par['module'])
             dB = dict(x[2][0], prompt=par['prompt'], svg=eval(par['svg'], vars(mod)), a=par['a'])
+            if par.get('work'): dB['work'] = eval(par['work'], vars(mod))
             fixed.append((x[0], x[1], x[2], (dB, dict(x[2][1], sibling=par['sibling'], source_label=par['sibling'])), x[1])); continue
         sib = next((y for y in nonum if y is not x and y[1].kind == x[1].kind and _helper(y[1]) == _helper(x[1])), None) or \
               next((y for y in nonum if y is not x), None)
@@ -307,6 +309,20 @@ PARALLEL_POST = {
     ('G5_Classify_two_dimensional_figures_in_a_hierarchy', 'You Do 1'): dict(
         module='g5_classify_two_dimensional_figures', sibling='You Do 7',
         prompt='Circle every name for this parallelogram.', svg='quad("parallelogram")', a='quadrilateral, parallelogram'),
+    # audit 2, 13 Dec: G5 Fractions A post forms repeated the pre forms (fraction problems get no new numbers)
+    ('G5_Add_and_subtract_simple_fractions', 'You Do 7'): dict(
+        module='g5_add_and_subtract_simple_fractions', sibling='You Do 7 (post)',
+        prompt='Find 2/3 − 1/12 − 1/4.', svg='col(E((None, 12), "−", (1, 12), "−", (None, 12), fs=40), E("=", (None, 12), fs=40), gap=4)',
+        a='8/12 − 1/12 − 3/12 = 4/12 = 1/3'),
+    ('G5_Add_and_subtract_simple_fractions', 'You Do 8'): dict(
+        module='g5_add_and_subtract_simple_fractions', sibling='You Do 8 (post)',
+        prompt='The whole is 7/8. One part is 1/4. Find the other part.',
+        svg='stack(fbars([R(8, 7, fill=C1, lab=(7, 8)), R(4, 1, fill=C2, lab=(1, 4))], unit=230, h=44, fs=30), col(E((7, 8), "−", (None, 8), "=", (None, 8), fs=36), gap=4))',
+        a='7/8 − 2/8 = 5/8'),
+    ('G5_Add_and_subtract_any_two_fractions', 'You Do 3'): dict(
+        module='g5_add_and_subtract_any_two_fractions', sibling='You Do 3 (post)',
+        prompt='Find 1/3 + 1/4. Circle the answer.', svg='xeq([(1, 3), "+", (1, 4), "=", "?"], fs=48)',
+        work='choices(["2/7", "7/12", "2/12"])', a='7/12'),
 }
 
 
@@ -379,6 +395,16 @@ def _same_q(d1, d2):
             and str(d1.get('work') or '') == str(d2.get('work') or '') and _ans_sig(d1) == _ans_sig(d2))
 
 
+def p2_off_grade(d, g):
+    """audit 2: a lesson problem that asks a lower or higher grade than the unit's (column subtraction in Grade 1 is 2.NBT;
+    rounding a 2-digit number to the nearest 10 in Grade 4 is 3.NBT)."""
+    t = ' '.join(plain(str(d.get(k) or '')) for k in ('prompt', 'work', 'a')).lower()
+    nums = [int(x) for x in re.findall(r'(?<![\d.,])\d+(?![\d.,])', t)]
+    if gnum(g) <= 1 and 'column' in t and ('subtract' in t or '−' in t): return True
+    if gnum(g) >= 4 and 'round' in t and 'nearest 10' in t and 'nearest 100' not in t and nums and max(nums) < 100: return True
+    return False
+
+
 def build_items(uid, tr, by, tw):
     """({'pre': [...], 'post': [...]}, untested lessons) for one version."""
     from render_domain_exam import fix_words          # "groups of" never "lots of", "jump" never "hop"
@@ -388,6 +414,7 @@ def build_items(uid, tr, by, tw):
     forms = {'pre': [], 'post': []}
     for l, k in chosen:
         cands = lesson_candidates(l, uid)
+        cands = [x for x in cands if not (p2_off_grade(x[2][0], g) or p2_off_grade(x[3][0], g))] or cands   # audit 2
         pick, seen = [], set()                    # audit 13 Dec: no two questions in a form with the same answer from one lesson
         for x in cands:
             if len(pick) >= k: break
@@ -403,9 +430,11 @@ def build_items(uid, tr, by, tw):
                 alt = next((y for y in cands if y[2][1]['how'] != 'numbers' and y[1].label not in used and y[1] is not P), None)
                 if alt: sibP, dB, iB = alt[1], alt[2][0], dict(alt[2][1], sibling=alt[1].label)
                 else: sibP, (dB, iB) = P, x[2]
-            if _same_q(dA, dB):                              # audit 13 Dec: the post item word for word the pre item
-                alt = next((y for y in cands if y[1].label not in used and y[1] is not P and not _same_q(dA, y[2][0])
-                            and _ans_sig(y[2][0]) not in seen), None)
+            # audit 13 Dec: the post item word for word the pre item; audit 2: or the same problem with its choices reordered
+            if _same_q(dA, dB) or (sibP is P and iB.get('how') != 'numbers' and not iB.get('source_label')):
+                ok = lambda y: (y[1].label not in used and y[1].label != P.label and not _same_q(dA, y[2][0])
+                                and _ans_sig(y[2][0]) not in seen and _ans_sig(y[2][0]) != _ans_sig(dA))
+                alt = next((y for y in cands if ok(y)), None) or next((y for y in lesson_candidates(l, uid, wide=True) if ok(y)), None)
                 if alt: sibP, dB, iB = alt[1], alt[2][0], dict(alt[2][1], sibling=alt[1].label)
             used.add(sibP.label)
             for form, d, info, PP in (('pre', dA, iA, P), ('post', dB, iB, sibP)):
@@ -554,6 +583,23 @@ def form_version(d, ans, ch, g):
     return pr, ans, None, None
 
 
+NUM_FULL = re.compile(r'(?<![\d.])(?<!\d,)\d{1,3}(?:,\d{3})+(?:\.\d+)?(?!\d|,\d)|(?<![\d.])(?<!\d,)\d+(?:\.\d+)?(?!\d|[.,]\d)')
+
+
+def fix_machine(a, full):
+    """audit 2: the machine answer kept the full answer's numbers whole. "8; ; 5" -> "8; 5"; "5; 530; 80" from
+    "5,530, 80,500, 85,000" -> "5,530; 80,500; 85,000"; "1" from "1,300, then 3,900" -> "1,300; 3,900"."""
+    if not a or not isinstance(a, str): return a
+    parts = [x.strip() for x in a.split(';')]
+    parts = [x for x in parts if x]
+    whole = [m.group(0) for m in NUM_FULL.finditer(full or '')]
+    big = [w for w in whole if ',' in w]
+    frag = lambda x: re.fullmatch(r'\d{1,3}', x) and x not in whole and any(x in w.split(',') for w in big)
+    if big and any(frag(x) for x in parts):
+        return '; '.join(whole)
+    return '; '.join(parts) if len(parts) > 1 or a.count(';') else (parts[0] if parts else a)
+
+
 def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     from tests import lesson_items as LI
     a_full = plain(d.get('a'))
@@ -569,6 +615,9 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
            'as in the lesson, no number to change' + (', choices in a new order' if 'new order' in info['how'] else ''))
     mp = {LI._fmt(k): LI._fmt(v) for k, v in (info.get('mapping') or {}).items() if k != v}
     fp, fa, fk, fhow = form_version(d, ans, ch, g)
+    ans, fa = fix_machine(ans, a_full), fix_machine(fa, a_full)        # audit 2: the machine answer splitter
+    kind = kind_of(ans, ch)
+    if fk == 'number' and ';' in str(fa): fk = None
     if not ch and fhow != 'paper':                 # a Form question must not print its own answer ("Shade 3 blocks" -> 3)
         parts = [x.strip() for x in re.split(r'[;,]', str(fa)) if x.strip()]
         toks = set(re.findall(r'(?<![\d.,/])\d[\d,]*(?:\.\d+)?(?:/\d+)?(?![\d.,/])', fp))
@@ -820,7 +869,7 @@ def content_grade(d):
     if re.search(r'(?<![\d,.])\d+\.\d+', txt) or 'decimal' in t or 'tenths' in t or 'hundredths' in t: g = up(4)
     fr = _FRAC.findall(txt)
     if fr or re.search(r'\bfraction|numerator|denominator', t): g = up(3)
-    if fr and re.search(r'F\s*[+−-]\s*F', _FRAC.sub('F', txt)):
+    if fr and re.search(r'F\s*[+−-]\s*(\d+\s+)?F', _FRAC.sub('F', txt)):
         dens = {b for _a, b in fr}
         g = up(5 if len(dens) > 1 else 4)
     if fr and (re.search(r'\d+\s*/\s*\d+\s+of\b', txt) or re.search(r'[×x]\s*\d+\s*/|\d+\s*/\s*\d+\s*[×x]', txt)): g = up(4)
@@ -851,6 +900,8 @@ def content_grade(d):
         elif m > 100: g = up(2)
         elif m > 20: g = up(1 if op == '+' or (b % 10 == 0 and a % 10 == 0) else 2)
         elif m > 10: g = up(1)
+        if op == '+' and min(a, b) >= 10 and a % 10 and b % 10: g = up(2)       # audit 2: 2-digit + 2-digit is 2.NBT.B.5 (1.NBT.C.4: + 1-digit or a ten)
+    if re.search(r'(?<![\d,.])\d+\.\d+', txt) and re.search(r'[+−]|\badd|\bsubtract|\bcolumns?\b|\btotal|difference|how much (more|less)', t): g = up(5)   # audit 2: decimal sums are 5.NBT.B.7
     if 'column' in t: g = up(2)
     if big > 1000: g = up(4)
     elif big > 120: g = up(2)
@@ -882,6 +933,7 @@ def content_grade(d):
     FW = r'(halves|thirds|fourths|quarters|fifths|sixths|sevenths|eighths|ninths|tenths|twelfths)'
     for w in re.findall(r'\b' + FW + r'\b', t): g = up(2 if w in ('halves', 'thirds', 'fourths', 'quarters') else 3)
     if re.search(r'\d+ and \d+ ' + FW, t): g = up(4)
+    if re.search(r'\b\d+ and (a|an|one|\d+) (half|third|fourth|quarter|fifth|sixth|seventh|eighth|ninth|tenth|twelfth)s?\b', t) or re.search(r'(?<![\d/])\d+ \d+/\d+', txt): g = up(4)   # audit 2: mixed numbers are 4.NF.B.3
     if re.search(FW, t) and re.search(r'\badd|\bsubtract|\+|−', t): g = up(4)
     for n in re.findall(r'out of (\d+)', t): g = up(3 if int(n) > 4 else 2 if int(n) == 3 else 1)
     if re.search(r'equal (parts|shares|pieces)', t):
@@ -904,6 +956,9 @@ def code_domain(c):
 
 
 P1_BAD = set()          # (lesson id, problem label) that failed the Part 1 gate: never chosen again
+
+
+ORAL_RE = re.compile(r'(?<!\w)(?:say\b(?! *s)|build\b|point to\b|show the\b|show me\b|tell\b|put \d+ (?:more )?counters?\b|clap\b|act out\b)', re.I)
 
 
 def p1_item(uid, s, h, used, doms=None):
@@ -931,6 +986,9 @@ def p1_item(uid, s, h, used, doms=None):
     if not cands: return None, 'no problem makes an item'
     cands = [x for x in cands if content_grade(x[2][0]) <= gnum(h)]       # what the problem asks is not above the section's grade
     if not cands: return None, f'every problem asks more than {h}'
+    if gnum(unit_info(uid)['grade']) >= 2:          # audit 2: Grade 2 up does Part 1 on paper as a whole class
+        cands = [x for x in cands if not ORAL_RE.search(plain(str(x[2][0].get('prompt') or '')))]
+        if not cands: return None, 'only oral or hands-on problems (Part 1 is on paper from Grade 2)'
     num = [x for x in cands if x[2][1]['how'] == 'numbers']
     return (l, (num or cands)[0], puid), None
 
@@ -1020,7 +1078,10 @@ def p1_plan(uid, by):
     items.sort(key=lambda it: (GRADES.index(it['p1_grade']), it['skill']))
     for i, it in enumerate(items, 1): it['n'] = i
     thin = len(skills) < P1_MIN or any(v is None for sk in skills for v in sk['rungs'].values()) or len(hs) < P1_BELOW
-    return dict(grades=hs, skills=skills, items=items, notes=notes, thin=thin, n_key=len(keys))
+    none_why = None if items else ('none of the unit\'s key skills has a question from a lower grade\'s CCSS standard on its ladder '
+                                   '(the prerequisite maps), so there is nothing to check at earlier grades')
+    if none_why: notes.append(f'no Part 1: {none_why}')
+    return dict(grades=hs, skills=skills, items=items, notes=notes, thin=thin, n_key=len(keys), none_why=none_why)
 
 
 def p1_gate(uid, P1):
@@ -1304,6 +1365,8 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. Secure 80% or more, Developing 50% or more, '
            f'else Beginning. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}'
            f'<th>Score<br>/ {len(its)}</th><th>Band</th></tr>{body}</table></div>')
+    if form == 'pre' and not p1 and (part1 or {}).get('none_why'):
+        lead = lead.replace('</p>', f' <b>No Part 1 on this pre-assessment:</b> {H.escape(part1["none_why"])}. Give it as one part.</p>', 1)
     if p1:
         lead = (f'<p class="lead"><b>Part 2</b> (questions {k0 + 1} to {k0 + len(its)}): the unit\'s own lessons. Score Part 2 on its own; '
                 f'Part 1 gives a level per key skill (previous pages).</p>' + lead)
@@ -1484,7 +1547,7 @@ def forms_json(uid, plans, part1=None):
                   'earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key '
                   'skill (stop rule), not in the Part 2 score.',
             grades=part1['grades'], mode=p1_mode(u['grade']) if part1['grades'] else None,
-            stop_rule=p1_level_rule(part1['grades']) if part1['grades'] else None, thin=part1['thin'], notes=part1['notes'],
+            stop_rule=p1_level_rule(part1['grades']) if part1['grades'] else None, thin=part1['thin'], notes=part1['notes'], none_why=part1.get('none_why'),
             skills=[dict(n=sk['n'], key_lesson=sk['key_lesson'], key_title=sk['key_title'], key_slug=sk['key_slug'], ccss=sk['codes'],
                          rungs=sk['rungs']) for sk in part1['skills']],
             gate=dict(fail=gt.get('fail', 0), warn=gt.get('warn', 0), findings=gt.get('findings', [])),
@@ -1602,7 +1665,7 @@ def write_page():
                          f'({nnum} new numbers) · {v["test_week"]} · {fp.get("pages") or "?"} / {fq.get("pages") or "?"} pages</span></td>')
         p1 = d.get('part1') or {}
         p1t = (f'Pre Part 1: {len(p1.get("skills") or [])} key skills, {len(p1.get("items") or [])} questions '
-               f'({", ".join(p1.get("grades") or [])}){" · thin" if p1.get("thin") else ""}' if p1.get('items') else 'Pre Part 1: none (no grade below)' if g == 'PK' else 'Pre Part 1: none')
+               f'({", ".join(p1.get("grades") or [])}){" · thin" if p1.get("thin") else ""}' if p1.get('items') else 'Pre Part 1: none (no grade below)' if g == 'PK' else 'Pre Part 1: none (no lower-grade question on its key skills; said on the key)')
         tot['p1'] = tot.get('p1', 0) + len(p1.get('items') or [])
         rows.append(f'<tr><td><span class="g" style="background:{RT.GRADE_COLOR[g]}">{g}</span></td><td><b>{H.escape(u["name"])}</b>'
                     f'<br><span class="muted">{uid} · {H.escape(u["strand"])} · {u["weeks"]}</span><br><span class="muted">{p1t}</span>'
@@ -1614,7 +1677,7 @@ def write_page():
             f'<h1>Unit assessments: three pacings, pre and post</h1><p class="sub">Lesson-focused tests for every unit, PK4 to Grade 5. Each version '
             f'covers only the lessons that pacing teaches in the unit (Standard pacing 4 new lessons a week, Priority 3, Essential 2). Every '
             f'question is a problem from one of those lessons, drawn with the lesson\'s own picture, with new numbers; the CCSS code is printed '
-            f'on every question. About 8 minutes each. Every pre-assessment from Kindergarten up starts with Part 1 (the same on the 3 pacings; PK has no grade below): the unit\'s 2 to 4 key '
+            f'on every question. About 8 minutes each. Pre-assessments from Kindergarten up start with Part 1 (the same on the 3 pacings; PK has no grade below, and a unit whose key skills have no lower-grade question says so on its key): the unit\'s 2 to 4 key '
             f'skills at the 3 grades below, one question per skill per grade, with a stop rule that gives the student\'s level on each skill. '
             f'Keys: answers, accepted forms, source lesson, read-aloud script, class record. '
             f'{tot["units"]} units, {tot["tests"]} assessments, {tot["items"]} questions ({tot["numbers"]} with new numbers), plus {{P1}} Part 1 questions. '
@@ -1688,7 +1751,8 @@ def write_report():
                     (f'`{sk["rungs"][h]["slug"]}`' if (sk.get('rungs') or {}).get(h) else 'none') for h in p1['grades']) + ' |')
             body.append('')
         else:
-            body += ['Pre Part 1: none' + (' (PK4: no grade below).' if d['grade'] == 'PK' else '.'), '']
+            body += ['Pre Part 1: none' + (' (PK4: no grade below).' if d['grade'] == 'PK' else
+                                           f' ({(d.get("part1") or {}).get("none_why") or "no lower-grade question"}).'), '']
         body += ['| Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |',
                  '|---|---|---|---|---|---|---|']
         for tr, v in d['versions'].items():

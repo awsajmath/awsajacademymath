@@ -842,7 +842,7 @@
       "level": "WARN",
       "where": "PK.G.4 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Find_2_D_shapes_within_3_D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_2_D_shapes_within_3_D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1213,8 +1213,8 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.3 · K.G.B.4",
-       "prompt": "Circle the shape of a cube face.",
-       "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw the print the cone makes.",
+       "form_prompt": "Draw the print the cone makes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1222,11 +1222,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the square",
-       "answer_full": "the square",
+       "paper_answer": "a circle",
+       "answer_full": "a circle",
        "points": 1,
-       "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the print the cone makes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the print the cone makes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1237,7 +1237,7 @@
         "title": "Find 2-D shapes within 3-D shapes",
         "url": "/lessons/pk-find-2-d-shapes-within-3-d-shapes/",
         "week": "W25",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1831,6 +1831,7 @@
   "notes": [
    "PK4: no grade below, so no Part 1."
   ],
+  "none_why": null,
   "skills": [],
   "gate": {
    "fail": 0,

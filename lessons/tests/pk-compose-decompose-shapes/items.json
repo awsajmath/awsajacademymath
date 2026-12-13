@@ -1320,7 +1320,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "findings": [
      {
       "level": "WARN",
@@ -1351,12 +1351,6 @@
       "where": "PK.G.5 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of PK_Compose_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.G.5 Essential post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1587,20 +1581,20 @@
        ],
        "review": false,
        "ccss_label": "K.G.B.6",
-       "prompt": "Count the pieces. Circle the number.",
-       "form_prompt": "Count the pieces. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Draw 3 lines. Make 5 small triangles.",
+       "form_prompt": "Draw 3 lines. Make 5 small triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "paper_answer": "3 lines join the dots: 5 small triangles",
+       "answer_full": "3 lines join the dots: 5 small triangles",
        "points": 1,
-       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw 3 lines. Make 5 small triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 3 lines. Make 5 small triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1611,11 +1605,13 @@
         "title": "Compose shapes",
         "url": "/lessons/pk-compose-shapes/",
         "week": "W30",
-        "problem": "You Do 2",
-        "helper": "stack"
+        "problem": "You Do 4",
+        "helper": "dots_tri"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5"
+       }
       },
       {
        "id": "PK_G_5-essential-post-3",
@@ -1707,6 +1703,7 @@
   "notes": [
    "PK4: no grade below, so no Part 1."
   ],
+  "none_why": null,
   "skills": [],
   "gate": {
    "fail": 0,

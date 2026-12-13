@@ -6,9 +6,9 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 
 | Grade | Units | Tests | Questions | With new numbers | Gate FAIL |
 |---|---|---|---|---|---|
-| PK | 17 | 102 | 574 | 28 (4%) | 0 |
+| PK | 17 | 102 | 574 | 29 (5%) | 0 |
 | K | 11 | 66 | 410 | 184 (44%) | 0 |
-| G1 | 8 | 48 | 306 | 140 (45%) | 0 |
+| G1 | 8 | 48 | 306 | 138 (45%) | 0 |
 | G2 | 11 | 66 | 384 | 168 (43%) | 0 |
 | G3 | 12 | 68 | 458 | 108 (23%) | 0 |
 | G4 | 13 | 78 | 553 | 170 (30%) | 0 |
@@ -82,7 +82,7 @@ Pre Part 1: none (PK4: no grade below).
 |---|---|---|---|---|---|
 | Match objects | `PK_Match_objects` | W01 | K.MD.B.3 (readiness) | 1 (K.CC.C.6, K.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (K.CC.C.6, K.MD.B.3; You Do 4; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 6) |
 | Sort objects to a type | `PK_Sort_objects_to_a_type` | W01 | K.MD.B.3 | 3 (K.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 4 (K.MD.B.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
-| Compare amounts | `PK_Compare_amounts` | W02 | K.CC.C.6 | 5 (K.CC.C.6; You Do 4; as in the lesson, no number to change); 6 (K.CC.C.6; You Do 5; as in the lesson, no number to change) | 5 (You Do 4); 6 (You Do 5) |
+| Compare amounts | `PK_Compare_amounts` | W02 | K.CC.C.6 | 5 (K.CC.C.6; You Do 4; as in the lesson, no number to change); 6 (K.CC.C.6; You Do 5; as in the lesson, no number to change) | 5 (You Do 6); 6 (You Do 5) |
 
 - WARN ccss: PK.CC.1 Essential pre 1: K.CC.C.6: the lesson has no code; the unit's code
 - WARN ccss: PK.CC.1 Essential pre 1: K.MD.B.3: the lesson has no code; the unit's code
@@ -636,7 +636,7 @@ Pre Part 1: none (PK4: no grade below).
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Recognize and name 3-D shapes | `PK_Recognise_and_name_3_D_shapes` | W24 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change); 2 (K.G.A.2, K.G.A.3; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Find 2-D shapes within 3-D shapes | `PK_Find_2_D_shapes_within_3_D_shapes` | W25 | K.G.A.3, K.G.B.4 | 3 (K.G.A.3, K.G.B.4; You Do 2; as in the lesson, no number to change); 4 (K.G.A.3, K.G.B.4; You Do 3; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Find 2-D shapes within 3-D shapes | `PK_Find_2_D_shapes_within_3_D_shapes` | W25 | K.G.A.3, K.G.B.4 | 3 (K.G.A.3, K.G.B.4; You Do 2; as in the lesson, no number to change); 4 (K.G.A.3, K.G.B.4; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 3) |
 | 3-D shapes in the environment | `PK_3_D_shapes_in_the_environment` | W26 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Copy and continue patterns | `PK_Copy_and_continue_patterns` | W27 |  | 6 (K.G.A.1, K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
@@ -738,7 +738,7 @@ Pre Part 1: none (PK4: no grade below).
 |---|---|---|---|---|---|
 | Add more | `PK_Add_more` | W29 | K.OA.A.1, K.OA.A.2 | 1 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
 | How many did I add | `PK_How_many_did_I_add` | W29 | K.OA.A.1, K.OA.A.2 | 3 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1, K.OA.A.2; You Do 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
-| How many did I take away | `PK_How_many_did_I_take_away` | W29 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 6 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 1) |
+| How many did I take away | `PK_How_many_did_I_take_away` | W29 | K.OA.A.1, K.OA.A.2 | 5 (K.OA.A.1, K.OA.A.2; Exit ticket 1; as in the lesson, no number to change); 6 (K.OA.A.1, K.OA.A.2; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 4) |
 
 ## PK.G.5 Compose & Decompose Shapes
 
@@ -748,7 +748,7 @@ Pre Part 1: none (PK4: no grade below).
 |---|---|---|---|---|---|---|
 | Standard pacing | 8 | 6 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 14 WARN |
 | Priority pacing | 6 | 6 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 12 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W32 | 0 FAIL, 8 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 1 of 8 | W32 | 0 FAIL, 7 WARN |
 
 ### Standard pacing
 
@@ -778,7 +778,7 @@ Pre Part 1: none (PK4: no grade below).
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Compose shapes | `PK_Compose_shapes` | W30 | K.G.B.6 | 1 (K.G.B.6; You Do 1; as in the lesson, no number to change); 2 (K.G.B.6; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 2) |
+| Compose shapes | `PK_Compose_shapes` | W30 | K.G.B.6 | 1 (K.G.B.6; You Do 1; as in the lesson, no number to change); 2 (K.G.B.6; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 4) |
 | Decompose shapes | `PK_Decompose_shapes` | W31 | K.G.B.6 | 3 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change); 4 (K.G.B.6; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
 
 ## PK.CC.8 Sharing & Grouping; Doubles
@@ -834,7 +834,7 @@ Pre Part 1: none (PK4: no grade below).
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Sharing | `PK_Sharing` | W32 | K.CC.B.5 (readiness) | 1 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
-| Grouping | `PK_Grouping` | W33 | K.OA.A.1 | 3 (K.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 2) |
+| Grouping | `PK_Grouping` | W33 | K.OA.A.1 | 3 (K.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (K.OA.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 4) |
 
 - WARN ccss: PK.CC.8 Essential pre 1: K.OA.A.1: the lesson has no code; the unit's code
 - WARN ccss: PK.CC.8 Essential pre 2: K.OA.A.1: the lesson has no code; the unit's code
@@ -1512,7 +1512,7 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Bonds to 10 | `G1_Bonds_to_10` | W01 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
 | Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W01 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 1 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
 | Related facts | `G1_Related_facts` | W01 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | 2 (1.OA.B.4, 1.NBT.C.4; You Do 5; numbers changed) | 2 (You Do 5) |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W01 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 3 (1.OA.C.5, 1.NBT.C.4; You Do 4; numbers changed) | 3 (You Do 4) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W01 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 3 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
 | Add by making 10 | `G1_Add_by_making_10` | W02 | 1.OA.B.3, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W02 | 1.OA.A.2, 1.OA.B.3 | 5 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Subtract across 10 | `G1_Subtract_across_10` | W03 | 1.OA.C.6 | sampled | sampled |
@@ -1527,7 +1527,7 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Bonds to 10 | `G1_Bonds_to_10` | W01 | 1.OA.C.6, K.OA.A.4 | sampled | sampled |
 | Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W01 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 1 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 1 (You Do 2) |
 | Related facts | `G1_Related_facts` | W01 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | 2 (1.OA.B.4, 1.NBT.C.4; You Do 5; numbers changed) | 2 (You Do 5) |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W02 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 3 (1.OA.C.5, 1.NBT.C.4; You Do 4; numbers changed) | 3 (You Do 4) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W02 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 3 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
 | Add by making 10 | `G1_Add_by_making_10` | W03 | 1.OA.B.3, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
 | Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W03 | 1.OA.A.2, 1.OA.B.3 | 5 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Subtract across 10 | `G1_Subtract_across_10` | W03 | 1.OA.C.6 | sampled | sampled |
@@ -1542,7 +1542,7 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Bonds to 10 | `G1_Bonds_to_10` | W01 | 1.OA.C.6, K.OA.A.4 | 1 (1.OA.C.6; You Do 1; numbers changed) | 1 (You Do 1) |
 | Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W01 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 2 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 2 (You Do 2) |
 | Related facts | `G1_Related_facts` | W01 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | 3 (1.OA.B.4, 1.NBT.C.4; You Do 5; numbers changed) | 3 (You Do 5) |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W01 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 4 (1.OA.C.5, 1.NBT.C.4; You Do 4; numbers changed) | 4 (You Do 4) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W01 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 4 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 4 (You Do 3) |
 | Add by making 10 | `G1_Add_by_making_10` | W03 | 1.OA.B.3, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
 | Subtract across 10 | `G1_Subtract_across_10` | W03 | 1.OA.C.6 | sampled | sampled |
 | Compare number sentences | `G1_Compare_number_sentences` | W03 | 1.OA.D.7 | 6 (1.OA.D.7; You Do 1; numbers changed) | 6 (You Do 1) |
@@ -1563,7 +1563,7 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 4 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 17 | 8 | 8 / 8 | 16 of 16 | W09 | 0 FAIL, 9 WARN |
 | Priority pacing | 16 | 8 | 8 / 8 | 16 of 16 | W09 | 0 FAIL, 8 WARN |
-| Essential pacing | 13 | 8 | 8 / 8 | 16 of 16 | W09 | 0 FAIL, 5 WARN |
+| Essential pacing | 13 | 8 | 8 / 8 | 14 of 16 | W09 | 0 FAIL, 7 WARN |
 
 ### Standard pacing
 
@@ -1612,7 +1612,7 @@ Pre Part 1 (all pacings): grades PK, K; 6 questions; thin; gate 0 FAIL, 4 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Numbers to 20 | `G1_Numbers_to_20` | W04 | 1.NBT.B.2 | 1 (1.NBT.B.2; You Do 5; numbers changed) | 1 (You Do 5) |
+| Numbers to 20 | `G1_Numbers_to_20` | W04 | 1.NBT.B.2 | 1 (1.NBT.B.2; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 4) |
 | Count objects to 100 by making 10s | `G1_Count_objects_to_100_by_making_10s` | W05 | 1.NBT.A.1, 1.NBT.B.2 | 2 (1.NBT.A.1, 1.NBT.B.2; Exit ticket 2; numbers changed) | 2 (Exit ticket 2) |
 | Recognize tens and ones | `G1_Recognise_tens_and_ones` | W05 | 1.NBT.B.2 | sampled | sampled |
 | Use a place value chart | `G1_Use_a_place_value_chart` | W05 | 1.NBT.B.2 | sampled | sampled |
@@ -1779,7 +1779,7 @@ Pre Part 1 (all pacings): grades PK, K; 4 questions; thin; gate 0 FAIL, 4 WARN.
 
 ## G1.MD.3 Mass, Capacity and Temperature
 
-Pre Part 1: none.
+Pre Part 1: none (no lower-grade question).
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -2069,7 +2069,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 9 questions; gate 0 FAIL, 5 WARN.
 
 ## G2.OA.2 Multiplication and Division B
 
-Pre Part 1: none.
+Pre Part 1: none (no lower-grade question).
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -2210,7 +2210,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 
 ## G2.MD.3 Money
 
-Pre Part 1: none.
+Pre Part 1: none (none of the unit's key skills has a question from a lower grade's CCSS standard on its ladder (the prerequisite maps), so there is nothing to check at earlier grades).
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -2792,7 +2792,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 12 questions; gate 0 FAIL, 6 WARN.
 
 ## G3.MD.3 Money
 
-Pre Part 1: none.
+Pre Part 1: none (no lower-grade question).
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -3005,7 +3005,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W02 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
 | Compare and order numbers to 100,000 | `G4_Compare_and_order_numbers_to_100000` | W02 | 4.NBT.A.2 | 4 (4.NBT.A.2; You Do 5; numbers changed) | 4 (You Do 5) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | 5 (4.NBT.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
-| Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 1; numbers changed) | 6 (You Do 1) |
+| Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
 | Round within 100,000 | `G4_Round_within_100000` | W03 | 4.NBT.A.3 | sampled | sampled |
 | Round within 1,000,000 | `G4_Round_within_1000000` | W03 | 4.NBT.A.3 | 7 (4.NBT.A.3; Exit ticket 2; numbers changed) | 7 (Exit ticket 2) |
 | Place value: 10 times and one tenth of a digit's value | `G4_Place_value_10_times_and_one_tenth` | W05 | 4.NBT.A.1, 5.NBT.A.1 | sampled | sampled |
@@ -3025,7 +3025,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W02 | 4.NBT.A.2 | 3 (4.NBT.A.2; Exit ticket 2; numbers changed) | 3 (Exit ticket 2) |
 | Compare and order numbers to 100,000 | `G4_Compare_and_order_numbers_to_100000` | W03 | 4.NBT.A.2 | 4 (4.NBT.A.2; You Do 5; numbers changed) | 4 (You Do 5) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | 5 (4.NBT.A.2; Exit ticket 2; numbers changed) | 5 (Exit ticket 2) |
-| Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 1; numbers changed) | 6 (You Do 1) |
+| Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
 | Round within 100,000 | `G4_Round_within_100000` | W03 | 4.NBT.A.3 | sampled | sampled |
 | Round within 1,000,000 | `G4_Round_within_1000000` | W03 | 4.NBT.A.3 | 7 (4.NBT.A.3; Exit ticket 2; numbers changed) | 7 (Exit ticket 2) |
 | Place value: 10 times and one tenth of a digit's value | `G4_Place_value_10_times_and_one_tenth` | W05 | 4.NBT.A.1, 5.NBT.A.1 | sampled | sampled |
@@ -3044,7 +3044,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 8 questions; thin; gate 0 FAIL, 2 W
 | Number line to 1,000,000 | `G4_Number_line_to_1000000` | W02 | 4.NBT.A.2 | 4 (4.NBT.A.2; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
 | Compare and order numbers to 100,000 | `G4_Compare_and_order_numbers_to_100000` | W02 | 4.NBT.A.2 | 5 (4.NBT.A.2; You Do 5; numbers changed) | 5 (You Do 5) |
 | Compare and order numbers to 1,000,000 | `G4_Compare_and_order_numbers_to_1000000` | W03 | 4.NBT.A.2 | sampled | sampled |
-| Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 1; numbers changed) | 6 (You Do 1) |
+| Round to the nearest 10, 100 or 1,000 | `G4_Round_to_nearest_10_100_or_1000` | W03 | 4.NBT.A.3 | 6 (4.NBT.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
 | Round within 1,000,000 | `G4_Round_within_1000000` | W03 | 4.NBT.A.3 | 7 (4.NBT.A.3; Exit ticket 2; numbers changed) | 7 (Exit ticket 2) |
 | Place value: 10 times and one tenth of a digit's value | `G4_Place_value_10_times_and_one_tenth` | W05 | 4.NBT.A.1, 5.NBT.A.1 | sampled | sampled |
 | Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30) | `G4_Multiply_divide_multiples_of_10_basic_facts` | W06 | 4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6 | 8 (4.NBT.A.1, 4.NBT.B.5; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
@@ -3253,7 +3253,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 10 questions; thin; gate 0 FAIL, 9 
 | Add two mixed numbers | `G4_Add_two_mixed_numbers` | W14 | 4.NF.B.3 | sampled | sampled |
 | Subtract fractions | `G4_Subtract_fractions` | W14 | 4.NF.B.3 | sampled | sampled |
 | Subtract two mixed numbers | `G4_Subtract_two_mixed_numbers` | W14 | 4.NF.B.3 | sampled | sampled |
-| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W14 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 3) |
+| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W14 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 8) |
 | Subtract from a mixed number | `G4_Subtract_from_a_mixed_number` | W15 | 4.NF.B.3 | sampled | sampled |
 | Add tenths and hundredths (rename tenths as hundredths) | `G4_Add_tenths_and_hundredths` | W18 | 4.NF.C.5 | 8 (4.NF.C.5; You Do 1; numbers changed) | 8 (You Do 1) |
 
@@ -3277,7 +3277,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 10 questions; thin; gate 0 FAIL, 9 
 | Add two mixed numbers | `G4_Add_two_mixed_numbers` | W14 | 4.NF.B.3 | sampled | sampled |
 | Subtract fractions | `G4_Subtract_fractions` | W14 | 4.NF.B.3 | sampled | sampled |
 | Subtract two mixed numbers | `G4_Subtract_two_mixed_numbers` | W14 | 4.NF.B.3 | sampled | sampled |
-| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W15 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 3) |
+| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W15 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 8) |
 | Subtract from a mixed number | `G4_Subtract_from_a_mixed_number` | W15 | 4.NF.B.3 | sampled | sampled |
 | Add tenths and hundredths (rename tenths as hundredths) | `G4_Add_tenths_and_hundredths` | W18 | 4.NF.C.5 | 8 (4.NF.C.5; You Do 1; numbers changed) | 8 (You Do 1) |
 
@@ -3298,7 +3298,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 10 questions; thin; gate 0 FAIL, 9 
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W13 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 7; as in the lesson, no number to change) | 6 (You Do 8) |
 | Add two mixed numbers | `G4_Add_two_mixed_numbers` | W13 | 4.NF.B.3 | sampled | sampled |
 | Subtract fractions | `G4_Subtract_fractions` | W14 | 4.NF.B.3 | sampled | sampled |
-| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W14 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 3) |
+| Subtract from a mixed number - breaking the whole | `G4_Subtract_from_a_mixed_number_breaking_the_whole` | W14 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 8) |
 | Subtract from a mixed number | `G4_Subtract_from_a_mixed_number` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add tenths and hundredths (rename tenths as hundredths) | `G4_Add_tenths_and_hundredths` | W18 | 4.NF.C.5 | 8 (4.NF.C.5; You Do 1; numbers changed) | 8 (You Do 1) |
 
@@ -3554,13 +3554,13 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 7 questions; thin; gate 0 FAIL, 9 W
 
 ## G4.MD.3 Converting Units
 
-Pre Part 1 (all pacings): grades G1, G2, G3; 9 questions; gate 0 FAIL, 4 WARN.
+Pre Part 1 (all pacings): grades G1, G2, G3; 9 questions; gate 0 FAIL, 5 WARN.
 
 | Key skill | G1 | G2 | G3 |
 |---|---|---|---|
 | Line plots with fractions (4.MD.B.4) | `g1-make-tally-charts` | `g2-show-measurement-data-on-a-line-plot` | `g3-build-a-line-plot-from-inch-measurements` |
 | Kilograms and kilometers (4.MD.A.1) | `g1-measure-in-centimetres` | `g2-equivalent-lengths-metres-and-centimetres` | `g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l` |
-| Measurement word problems: distance, time, mass, money and capacity (4.MD.A.2) | `g1-order-lengths-and-heights` | `g2-add-lengths` | `g3-measure-to-the-half-and-quarter-inch` |
+| Measurement word problems: distance, time, mass, money and capacity (4.MD.A.2) | `g1-order-lengths-and-heights` | `g2-add-lengths` | `g3-hours-minutes-and-seconds` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -3902,7 +3902,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 5 WARN.
 | Key skill | G2 | G3 | G4 |
 |---|---|---|---|
 | Add and subtract any two fractions (5.NF.A.1) | `g2-understand-the-whole` | `g3-equivalent-fraction-families` | `g4-recognise-equivalent-fractions` |
-| Add mixed numbers (5.NF.A.1) | `g2-understand-the-numerators-of-non-unit-fractions` | `g3-add-fractions-and-mixed-numbers` | `g4-add-two-mixed-numbers` |
+| Add mixed numbers (5.NF.A.1) | `g2-understand-the-numerators-of-non-unit-fractions` | `g3-understand-improper-fractions` | `g4-add-two-mixed-numbers` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -3914,29 +3914,29 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 5 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract simple fractions | `G5_Add_and_subtract_simple_fractions` | W12 | 5.NF.A.1 | 1 (5.NF.A.1; You Do 7; as in the lesson, no number to change) | 1 (You Do 8) |
-| Add and subtract any two fractions | `G5_Add_and_subtract_any_two_fractions` | W13 | 5.NF.A.1 | 2 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 2 (You Do 3) |
-| Add mixed numbers | `G5_Add_mixed_numbers` | W13 | 5.NF.A.1 | 3 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
-| Subtract mixed numbers | `G5_Subtract_mixed_numbers` | W13 | 5.NF.A.1 | 4 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 4 (You Do 3) |
+| Add and subtract simple fractions | `G5_Add_and_subtract_simple_fractions` | W12 | 5.NF.A.1 | 1 (5.NF.A.1; You Do 7; as in the lesson, no number to change) | 1 (You Do 7 (post)) |
+| Add and subtract any two fractions | `G5_Add_and_subtract_any_two_fractions` | W13 | 5.NF.A.1 | 2 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 2 (You Do 3 (post)) |
+| Add mixed numbers | `G5_Add_mixed_numbers` | W13 | 5.NF.A.1 | 3 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 8) |
+| Subtract mixed numbers | `G5_Subtract_mixed_numbers` | W13 | 5.NF.A.1 | 4 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 4 (You Do 8) |
 | Multi-step problems | `G5_Multi_step_problems` | W14 | 5.NF.A.2 | 5 (5.NF.A.2; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract simple fractions | `G5_Add_and_subtract_simple_fractions` | W12 | 5.NF.A.1 | 1 (5.NF.A.1; You Do 7; as in the lesson, no number to change); 2 (5.NF.A.1; You Do 8; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
-| Add and subtract any two fractions | `G5_Add_and_subtract_any_two_fractions` | W13 | 5.NF.A.1 | 3 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
-| Add mixed numbers | `G5_Add_mixed_numbers` | W13 | 5.NF.A.1 | 4 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 4 (You Do 3) |
-| Subtract mixed numbers | `G5_Subtract_mixed_numbers` | W14 | 5.NF.A.1 | 5 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 5 (You Do 3) |
+| Add and subtract simple fractions | `G5_Add_and_subtract_simple_fractions` | W12 | 5.NF.A.1 | 1 (5.NF.A.1; You Do 7; as in the lesson, no number to change); 2 (5.NF.A.1; You Do 8; as in the lesson, no number to change) | 1 (You Do 7 (post)); 2 (You Do 8 (post)) |
+| Add and subtract any two fractions | `G5_Add_and_subtract_any_two_fractions` | W13 | 5.NF.A.1 | 3 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3 (post)) |
+| Add mixed numbers | `G5_Add_mixed_numbers` | W13 | 5.NF.A.1 | 4 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 4 (You Do 8) |
+| Subtract mixed numbers | `G5_Subtract_mixed_numbers` | W14 | 5.NF.A.1 | 5 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 5 (You Do 8) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract simple fractions | `G5_Add_and_subtract_simple_fractions` | W12 | 5.NF.A.1 | 1 (5.NF.A.1; You Do 7; as in the lesson, no number to change); 2 (5.NF.A.1; You Do 8; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
-| Add and subtract any two fractions | `G5_Add_and_subtract_any_two_fractions` | W13 | 5.NF.A.1 | 3 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
-| Add mixed numbers | `G5_Add_mixed_numbers` | W13 | 5.NF.A.1 | 4 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 4 (You Do 3) |
-| Subtract mixed numbers | `G5_Subtract_mixed_numbers` | W14 | 5.NF.A.1 | 5 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 5 (You Do 3) |
+| Add and subtract simple fractions | `G5_Add_and_subtract_simple_fractions` | W12 | 5.NF.A.1 | 1 (5.NF.A.1; You Do 7; as in the lesson, no number to change); 2 (5.NF.A.1; You Do 8; as in the lesson, no number to change) | 1 (You Do 7 (post)); 2 (You Do 8 (post)) |
+| Add and subtract any two fractions | `G5_Add_and_subtract_any_two_fractions` | W13 | 5.NF.A.1 | 3 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3 (post)) |
+| Add mixed numbers | `G5_Add_mixed_numbers` | W13 | 5.NF.A.1 | 4 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 4 (You Do 8) |
+| Subtract mixed numbers | `G5_Subtract_mixed_numbers` | W14 | 5.NF.A.1 | 5 (5.NF.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 5 (You Do 8) |
 
 ## G5.NF.2 Fractions B
 
@@ -4036,12 +4036,12 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 6 WARN.
 
 ## G5.MD.1 Converting Units
 
-Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 4 WARN.
+Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 5 WARN.
 
 | Key skill | G2 | G3 | G4 |
 |---|---|---|---|
 | Metric measures (5.MD.A.1) | `g2-metres-centimetres-and-millimetres` | `g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l` | `g4-convert-units-of-length` |
-| Convert metric measures (5.MD.A.1) | `g2-equivalent-lengths-metres-and-centimetres` | `g3-measure-to-the-half-and-quarter-inch` | `g4-kilograms-and-kilometres` |
+| Convert metric measures (5.MD.A.1) | `g2-equivalent-lengths-metres-and-centimetres` | `g3-hours-minutes-and-seconds` | `g4-kilograms-and-kilometres` |
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -4075,11 +4075,11 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 4 WARN.
 
 ## G5.MD.2 Area, Perimeter and Volume
 
-Pre Part 1 (all pacings): grades G2, G3, G4; 9 questions; gate 0 FAIL, 4 WARN.
+Pre Part 1 (all pacings): grades G2, G3, G4; 9 questions; gate 0 FAIL, 5 WARN.
 
 | Key skill | G2 | G3 | G4 |
 |---|---|---|---|
-| Convert customary units of length (inches, feet, yards, miles) (5.MD.A.1) | `g2-measure-and-estimate-in-inches-and-feet` | `g3-measure-to-the-half-and-quarter-inch` | `g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds` |
+| Convert customary units of length (inches, feet, yards, miles) (5.MD.A.1) | `g2-measure-and-estimate-in-inches-and-feet` | `g3-hours-minutes-and-seconds` | `g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds` |
 | Convert customary units of weight and capacity (5.MD.A.1) | `g2-metres-centimetres-and-millimetres` | `g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l` | `g4-convert-units-of-length` |
 | Volume - counting cubes (5.MD.C.3, 5.MD.C.4) | `g2-partition-a-rectangle-into-rows-and-columns-of-squares` | `g3-area-as-multiplication` | `g4-area-of-rectangles` |
 
@@ -4195,7 +4195,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 3 questions; thin; gate 0 FAIL, 3 W
 
 ## G5.OA.1 Ratio
 
-Pre Part 1: none.
+Pre Part 1: none (none of the unit's key skills has a question from a lower grade's CCSS standard on its ladder (the prerequisite maps), so there is nothing to check at earlier grades).
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
@@ -4224,7 +4224,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 5 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Consolidation of arithmetic | `G5_Consolidation_of_arithmetic` | W38 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 6; as in the lesson, no number to change, choices in a new order) | 1 (You Do 6) |
+| Consolidation of arithmetic | `G5_Consolidation_of_arithmetic` | W38 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 6; as in the lesson, no number to change, choices in a new order) | 1 (You Do 11) |
 | Problem solving across strands | `G5_Problem_solving_across_strands` | W38 | 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6, 5.OA.A.1 | 2 (5.MD.A.1, 5.NBT.B.7; Exit ticket 1; numbers changed); 3 (5.MD.A.1, 5.NBT.B.7; You Do 1; numbers changed) | 2 (Exit ticket 1); 3 (You Do 1) |
 | End-of-year investigation projects | `G5_Endofyear_investigation_projects` | W38 | 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5, 5.OA.A.1 | 4 (5.NBT.B.7, 5.MD.B.2; Exit ticket 2; numbers changed); 5 (5.NBT.B.7, 5.MD.B.2; You Do 1; as in the lesson, no number to change) | 4 (Exit ticket 2); 5 (You Do 2) |
 | Reasoning tasks | `G5_Reasoning_tasks` | W38 | 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4, 5.OA.A.1 | 6 (5.NBT.A.3.B, 5.NF.B.5; Exit ticket 2; numbers changed); 7 (5.NBT.A.3.B, 5.NF.B.5; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2); 7 (You Do 1) |

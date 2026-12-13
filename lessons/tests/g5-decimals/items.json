@@ -2673,6 +2673,7 @@
   "notes": [
    "Skill 2 (Read and write decimals to thousandths in word form and expanded form): no G4 item of a G4 CCSS standard on its ladder, so G4 is skipped for it"
   ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -3220,38 +3221,38 @@
     ],
     "review": false,
     "ccss_label": "4.NBT.B.4",
-    "prompt": "Subtract in columns.",
-    "form_prompt": "Subtract in columns.",
+    "prompt": "Ali has QR 5.50. He spends QR 2.05. How much is left?",
+    "form_prompt": "Ali has QR 5.50. He spends QR 2.05. How much is left? QR ___",
     "form": "as on paper",
     "kind": "number",
     "choices": [],
-    "answer": "4.25",
+    "answer": "3",
     "accept": [
-     "4.25"
+     "3"
     ],
-    "paper_answer": "4.25",
-    "answer_full": "4.25",
+    "paper_answer": "QR 3.45",
+    "answer_full": "QR 3.45",
     "points": 1,
-    "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Ali has QR 5.50. He spends QR 2.05. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Ali has QR 5.50. He spends QR 2.05. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
-    "answer_line": null,
+    "answer_line": "QR ___",
     "scoring": "auto",
-    "picture": true,
+    "picture": false,
     "image": "/lessons/tests/g5-decimals/img/G5_NBT_3-part1-G4-3.png",
     "source_lesson": {
      "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
      "title": "Subtract decimals with the same number of decimal places",
      "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
      "week": "W00",
-     "problem": "Exit ticket 1",
-     "helper": "colsub"
+     "problem": "Exit ticket 2",
+     "helper": ""
     },
     "how": "numbers changed",
     "numbers_changed": {
-     "2.18": "1.18",
-     "7.43": "5.43",
-     "5.25": "4.25"
+     "1.75": "2.05",
+     "4.5": "5.5",
+     "2.75": "3.45"
     },
     "grade": "G4",
     "skill": 3,

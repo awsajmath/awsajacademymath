@@ -1839,6 +1839,7 @@
    "Skill 1 (Multiply by 1 and 0): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it",
    "Skill 3 (Factor pairs): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
   ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

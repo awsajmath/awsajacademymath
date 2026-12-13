@@ -2543,6 +2543,7 @@
    "Skill 1 (Introduction to parts and whole): no K item of a K CCSS standard on its ladder, so K is skipped for it",
    "Skill 2 (Equal and unequal parts): no PK item of a PK CCSS standard on its ladder, so PK is skipped for it"
   ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

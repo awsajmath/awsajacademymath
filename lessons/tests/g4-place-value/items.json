@@ -419,10 +419,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 530; 80",
+       "answer": "5,530; 80,500; 85,000",
        "accept": [
-        "5; 530; 80",
-        "5, 530, 80"
+        "5,530; 80,500; 85,000",
+        "5530; 80500; 85000",
+        "5,530, 80,500, 85,000"
        ],
        "paper_answer": "5,530, 80,500, 85,000",
        "answer_full": "5,530, 80,500, 85,000",
@@ -457,20 +458,21 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.3",
-       "prompt": "Round 54 to the nearest 10.",
-       "form_prompt": "Round 54 to the nearest 10.",
+       "prompt": "Round 1,652 to the nearest 100.",
+       "form_prompt": "Round 1,652 to the nearest 100.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "1,700",
        "accept": [
-        "50"
+        "1,700",
+        "1700"
        ],
-       "paper_answer": "50",
-       "answer_full": "50",
+       "paper_answer": "1,700",
+       "answer_full": "1,700",
        "points": 1,
-       "help": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 1,652 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,652 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -481,14 +483,14 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rline"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "74": "54",
-        "70": "50",
-        "80": "60"
+        "1552": "1652",
+        "1500": "1600",
+        "1600": "1700"
        }
       },
       {
@@ -766,10 +768,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 520; 70",
+       "answer": "5,520; 70,500; 75,000",
        "accept": [
-        "5; 520; 70",
-        "5, 520, 70"
+        "5,520; 70,500; 75,000",
+        "5520; 70500; 75000",
+        "5,520, 70,500, 75,000"
        ],
        "paper_answer": "5,520, 70,500, 75,000",
        "answer_full": "5,520, 70,500, 75,000",
@@ -804,20 +807,21 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.3",
-       "prompt": "Round 64 to the nearest 10.",
-       "form_prompt": "Round 64 to the nearest 10.",
+       "prompt": "Round 2,552 to the nearest 100.",
+       "form_prompt": "Round 2,552 to the nearest 100.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "2,600",
        "accept": [
-        "60"
+        "2,600",
+        "2600"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "2,600",
+       "answer_full": "2,600",
        "points": 1,
-       "help": "Say: \"Round 64 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 64 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -828,14 +832,14 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rline"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "74": "64",
-        "70": "60",
-        "80": "70"
+        "1552": "2552",
+        "1500": "2500",
+        "1600": "2600"
        }
       },
       {
@@ -1320,10 +1324,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 530; 80",
+       "answer": "5,530; 80,500; 85,000",
        "accept": [
-        "5; 530; 80",
-        "5, 530, 80"
+        "5,530; 80,500; 85,000",
+        "5530; 80500; 85000",
+        "5,530, 80,500, 85,000"
        ],
        "paper_answer": "5,530, 80,500, 85,000",
        "answer_full": "5,530, 80,500, 85,000",
@@ -1358,20 +1363,21 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.3",
-       "prompt": "Round 54 to the nearest 10.",
-       "form_prompt": "Round 54 to the nearest 10.",
+       "prompt": "Round 1,652 to the nearest 100.",
+       "form_prompt": "Round 1,652 to the nearest 100.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "1,700",
        "accept": [
-        "50"
+        "1,700",
+        "1700"
        ],
-       "paper_answer": "50",
-       "answer_full": "50",
+       "paper_answer": "1,700",
+       "answer_full": "1,700",
        "points": 1,
-       "help": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 1,652 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,652 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1382,14 +1388,14 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rline"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "74": "54",
-        "70": "50",
-        "80": "60"
+        "1552": "1652",
+        "1500": "1600",
+        "1600": "1700"
        }
       },
       {
@@ -1667,10 +1673,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 520; 70",
+       "answer": "5,520; 70,500; 75,000",
        "accept": [
-        "5; 520; 70",
-        "5, 520, 70"
+        "5,520; 70,500; 75,000",
+        "5520; 70500; 75000",
+        "5,520, 70,500, 75,000"
        ],
        "paper_answer": "5,520, 70,500, 75,000",
        "answer_full": "5,520, 70,500, 75,000",
@@ -1705,20 +1712,21 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.3",
-       "prompt": "Round 64 to the nearest 10.",
-       "form_prompt": "Round 64 to the nearest 10.",
+       "prompt": "Round 2,552 to the nearest 100.",
+       "form_prompt": "Round 2,552 to the nearest 100.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "2,600",
        "accept": [
-        "60"
+        "2,600",
+        "2600"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "2,600",
+       "answer_full": "2,600",
        "points": 1,
-       "help": "Say: \"Round 64 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 64 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1729,14 +1737,14 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rline"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "74": "64",
-        "70": "60",
-        "80": "70"
+        "1552": "2552",
+        "1500": "2500",
+        "1600": "2600"
        }
       },
       {
@@ -2230,20 +2238,21 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.3",
-       "prompt": "Round 54 to the nearest 10.",
-       "form_prompt": "Round 54 to the nearest 10.",
+       "prompt": "Round 1,652 to the nearest 100.",
+       "form_prompt": "Round 1,652 to the nearest 100.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "1,700",
        "accept": [
-        "50"
+        "1,700",
+        "1700"
        ],
-       "paper_answer": "50",
-       "answer_full": "50",
+       "paper_answer": "1,700",
+       "answer_full": "1,700",
        "points": 1,
-       "help": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 1,652 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,652 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2254,14 +2263,14 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rline"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "74": "54",
-        "70": "50",
-        "80": "60"
+        "1552": "1652",
+        "1500": "1600",
+        "1600": "1700"
        }
       },
       {
@@ -2578,20 +2587,21 @@
        ],
        "review": false,
        "ccss_label": "4.NBT.A.3",
-       "prompt": "Round 64 to the nearest 10.",
-       "form_prompt": "Round 64 to the nearest 10.",
+       "prompt": "Round 2,552 to the nearest 100.",
+       "form_prompt": "Round 2,552 to the nearest 100.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "2,600",
        "accept": [
-        "60"
+        "2,600",
+        "2600"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "2,600",
+       "answer_full": "2,600",
        "points": 1,
-       "help": "Say: \"Round 64 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 64 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2602,14 +2612,14 @@
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
         "week": "W03",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rline"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "74": "64",
-        "70": "60",
-        "80": "70"
+        "1552": "2552",
+        "1500": "2500",
+        "1600": "2600"
        }
       },
       {
@@ -2713,6 +2723,7 @@
   "notes": [
    "Skill 2 (Partition numbers to 1,000,000): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
   ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

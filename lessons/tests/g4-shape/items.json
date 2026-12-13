@@ -608,10 +608,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 32",
+       "answer": "8; 32",
        "accept": [
-        "8; ; 32",
-        "8, , 32"
+        "8; 32",
+        "8, 32"
        ],
        "paper_answer": "32 cm",
        "answer_full": "8 sides; 32 cm",
@@ -1222,10 +1222,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 32",
+       "answer": "8; 32",
        "accept": [
-        "8; ; 32",
-        "8, , 32"
+        "8; 32",
+        "8, 32"
        ],
        "paper_answer": "32 cm",
        "answer_full": "8 sides; 32 cm",
@@ -1836,10 +1836,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 32",
+       "answer": "8; 32",
        "accept": [
-        "8; ; 32",
-        "8, , 32"
+        "8; 32",
+        "8, 32"
        ],
        "paper_answer": "32 cm",
        "answer_full": "8 sides; 32 cm",
@@ -1882,6 +1882,7 @@
    "Skill 3 (Measure angles up to 180°): no G2 item of a G2 CCSS standard on its ladder, so G2 is skipped for it",
    "Skill 3 (Measure angles up to 180°): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
   ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

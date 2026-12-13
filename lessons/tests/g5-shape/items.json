@@ -437,14 +437,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -465,8 +464,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        }
       }
      ]
@@ -886,14 +886,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -914,8 +913,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        }
       }
      ]
@@ -1335,14 +1335,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -1363,8 +1362,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        }
       }
      ]
@@ -1383,6 +1383,7 @@
   "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

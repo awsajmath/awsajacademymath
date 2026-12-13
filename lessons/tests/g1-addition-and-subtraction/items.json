@@ -293,38 +293,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "57",
+       "answer": "52; 95",
        "accept": [
-        "57"
+        "52; 95",
+        "52, 95"
        ],
-       "paper_answer": "57",
-       "answer_full": "57",
+       "paper_answer": "95",
+       "answer_full": "52; 95",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "51 + 1 = ___ 96 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "week": "W01",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
+        "71": "51",
+        "86": "96",
+        "72": "52",
+        "85": "95"
        }
       },
       {
@@ -642,38 +644,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "96",
+       "answer": "52; 65",
        "accept": [
-        "96"
+        "52; 65",
+        "52, 65"
        ],
-       "paper_answer": "96",
-       "answer_full": "96",
+       "paper_answer": "65",
+       "answer_full": "52; 65",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "51 + 1 = ___ 66 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "week": "W01",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "69": "99",
-        "65": "96"
+        "71": "51",
+        "86": "66",
+        "72": "52",
+        "85": "65"
        }
       },
       {
@@ -1149,38 +1153,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "57",
+       "answer": "52; 95",
        "accept": [
-        "57"
+        "52; 95",
+        "52, 95"
        ],
-       "paper_answer": "57",
-       "answer_full": "57",
+       "paper_answer": "95",
+       "answer_full": "52; 95",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "51 + 1 = ___ 96 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "week": "W02",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
+        "71": "51",
+        "86": "96",
+        "72": "52",
+        "85": "95"
        }
       },
       {
@@ -1498,38 +1504,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "96",
+       "answer": "52; 65",
        "accept": [
-        "96"
+        "52; 65",
+        "52, 65"
        ],
-       "paper_answer": "96",
-       "answer_full": "96",
+       "paper_answer": "65",
+       "answer_full": "52; 65",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "51 + 1 = ___ 66 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "week": "W02",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "69": "99",
-        "65": "96"
+        "71": "51",
+        "86": "66",
+        "72": "52",
+        "85": "65"
        }
       },
       {
@@ -2018,38 +2026,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "57",
+       "answer": "52; 95",
        "accept": [
-        "57"
+        "52; 95",
+        "52, 95"
        ],
-       "paper_answer": "57",
-       "answer_full": "57",
+       "paper_answer": "95",
+       "answer_full": "52; 95",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "51 + 1 = ___ 96 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "week": "W01",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
+        "71": "51",
+        "86": "96",
+        "72": "52",
+        "85": "95"
        }
       },
       {
@@ -2369,38 +2379,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "96",
+       "answer": "52; 65",
        "accept": [
-        "96"
+        "52; 65",
+        "52, 65"
        ],
-       "paper_answer": "96",
-       "answer_full": "96",
+       "paper_answer": "65",
+       "answer_full": "52; 65",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "51 + 1 = ___ 66 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
         "week": "W01",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "69": "99",
-        "65": "96"
+        "71": "51",
+        "86": "66",
+        "72": "52",
+        "85": "65"
        }
       },
       {
@@ -2579,6 +2591,7 @@
   "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": true,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,

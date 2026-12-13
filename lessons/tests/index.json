@@ -3616,7 +3616,7 @@
         "paper": "g2-place-value/standard-pre.pdf",
         "key": "g2-place-value/standard-pre-key.pdf",
         "items": 8,
-        "pages": 7
+        "pages": 6
        },
        "post": {
         "paper": "g2-place-value/standard-post.pdf",
@@ -3647,7 +3647,7 @@
         "paper": "g2-place-value/priority-pre.pdf",
         "key": "g2-place-value/priority-pre-key.pdf",
         "items": 8,
-        "pages": 7
+        "pages": 6
        },
        "post": {
         "paper": "g2-place-value/priority-post.pdf",
@@ -3675,7 +3675,7 @@
         "paper": "g2-place-value/essential-pre.pdf",
         "key": "g2-place-value/essential-pre-key.pdf",
         "items": 8,
-        "pages": 7
+        "pages": 6
        },
        "post": {
         "paper": "g2-place-value/essential-post.pdf",
@@ -4888,7 +4888,7 @@
         "paper": "g3-fractions/standard-pre.pdf",
         "key": "g3-fractions/standard-pre-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g3-fractions/standard-post.pdf",
@@ -4911,7 +4911,7 @@
         "paper": "g3-fractions/priority-pre.pdf",
         "key": "g3-fractions/priority-pre-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g3-fractions/priority-post.pdf",
@@ -4934,7 +4934,7 @@
         "paper": "g3-fractions/essential-pre.pdf",
         "key": "g3-fractions/essential-pre-key.pdf",
         "items": 8,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g3-fractions/essential-post.pdf",
@@ -7512,7 +7512,7 @@
         "paper": "g5-fractions-a/standard-pre.pdf",
         "key": "g5-fractions-a/standard-pre-key.pdf",
         "items": 5,
-        "pages": 3
+        "pages": 4
        },
        "post": {
         "paper": "g5-fractions-a/standard-post.pdf",

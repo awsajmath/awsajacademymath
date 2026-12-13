@@ -276,7 +276,7 @@
       "level": "WARN",
       "where": "G4.NF.1 Standard post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 8 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -920,26 +920,26 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.3",
-       "prompt": "Find 4 2/5 − 3/5. Circle the answer.",
-       "form_prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "prompt": "True or false? 5 1/8 − 3/8 is more than 5. Explain why.",
+       "form_prompt": "True or false? 5 1/8 − 3/8 is more than 5. Explain why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3 4/5",
-        "3 1/5",
-        "4 1/5"
+        "False",
+        "True"
        ],
-       "answer": "3 4/5",
+       "answer": "False",
        "accept": [
-        "3 4/5"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 4/5",
-       "answer_full": "3 4/5",
+       "paper_answer": "False",
+       "answer_full": "False. 3/8 is more than 1/8, so we break a whole: 4 6/8, less than 5.",
        "points": 1,
-       "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? 5 1/8 − 3/8 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 5 1/8 − 3/8 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 4/5 3 1/5 4 1/5",
+       "answer_line": "False True It is not, because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-standard-post-7.png",
@@ -948,7 +948,7 @@
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
         "week": "W14",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -1251,7 +1251,7 @@
       "level": "WARN",
       "where": "G4.NF.1 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 8 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1895,26 +1895,26 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.3",
-       "prompt": "Find 4 2/5 − 3/5. Circle the answer.",
-       "form_prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "prompt": "True or false? 5 1/8 − 3/8 is more than 5. Explain why.",
+       "form_prompt": "True or false? 5 1/8 − 3/8 is more than 5. Explain why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3 4/5",
-        "3 1/5",
-        "4 1/5"
+        "False",
+        "True"
        ],
-       "answer": "3 4/5",
+       "answer": "False",
        "accept": [
-        "3 4/5"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 4/5",
-       "answer_full": "3 4/5",
+       "paper_answer": "False",
+       "answer_full": "False. 3/8 is more than 1/8, so we break a whole: 4 6/8, less than 5.",
        "points": 1,
-       "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? 5 1/8 − 3/8 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 5 1/8 − 3/8 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 4/5 3 1/5 4 1/5",
+       "answer_line": "False True It is not, because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-priority-post-7.png",
@@ -1923,7 +1923,7 @@
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
         "week": "W15",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -2199,7 +2199,7 @@
       "level": "WARN",
       "where": "G4.NF.1 Essential post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 8 of G4_Subtract_from_a_mixed_number_breaking_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
@@ -2825,26 +2825,26 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.3",
-       "prompt": "Find 4 2/5 − 3/5. Circle the answer.",
-       "form_prompt": "Find 4 2/5 − 3/5. Circle the answer.",
+       "prompt": "True or false? 5 1/8 − 3/8 is more than 5. Explain why.",
+       "form_prompt": "True or false? 5 1/8 − 3/8 is more than 5. Explain why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3 4/5",
-        "3 1/5",
-        "4 1/5"
+        "False",
+        "True"
        ],
-       "answer": "3 4/5",
+       "answer": "False",
        "accept": [
-        "3 4/5"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 4/5",
-       "answer_full": "3 4/5",
+       "paper_answer": "False",
+       "answer_full": "False. 3/8 is more than 1/8, so we break a whole: 4 6/8, less than 5.",
        "points": 1,
-       "help": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4 2/5 − 3/5. Circle the answer.\" Point to the picture. Read the choices: \"3 4/5\", \"3 1/5\", \"4 1/5\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? 5 1/8 − 3/8 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 5 1/8 − 3/8 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 4/5 3 1/5 4 1/5",
+       "answer_line": "False True It is not, because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-fractions-a/img/G4_NF_1-essential-post-7.png",
@@ -2853,7 +2853,7 @@
         "title": "Subtract from a mixed number - breaking the whole",
         "url": "/lessons/g4-subtract-from-a-mixed-number-breaking-the-whole/",
         "week": "W14",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -2919,6 +2919,7 @@
    "Skill 3 (Compare fractions less than 1): no G2 item of a G2 CCSS standard on its ladder, so G2 is skipped for it",
    "Skill 4 (Add tenths and hundredths (rename tenths as hundredths)): no G1 item of a G1 CCSS standard on its ladder, so G1 is skipped for it"
   ],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -3055,7 +3056,7 @@
      "level": "WARN",
      "where": "G4.NF.1 Part 1 7",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+     "msg": "no number to change: You Do 4 of G3_Equivalent_fraction_families as the lesson has it"
     },
     {
      "level": "WARN",
@@ -3335,20 +3336,20 @@
     ],
     "review": false,
     "ccss_label": "3.NF.A.3.B",
-    "prompt": "Shade the bottom bar to show the same amount.",
-    "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "prompt": "Use the fraction wall to complete the family.",
+    "form_prompt": "Use the fraction wall to complete the family.",
+    "form": "as on paper",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "1/2 = 2/4 = 4/8",
     "accept": [
-     "1"
+     "1/2 = 2/4 = 4/8"
     ],
-    "paper_answer": "3/6",
-    "answer_full": "3/6",
+    "paper_answer": "1/2 = 2/4 = 4/8",
+    "answer_full": "1/2 = 2/4 = 4/8",
     "points": 1,
-    "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Use the fraction wall to complete the family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Use the fraction wall to complete the family.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -3359,7 +3360,7 @@
      "title": "Equivalent fraction families",
      "url": "/lessons/g3-equivalent-fraction-families/",
      "week": "W00",
-     "problem": "You Do 1",
+     "problem": "You Do 4",
      "helper": "pic"
     },
     "how": "as in the lesson, no number to change",

@@ -113,25 +113,25 @@
       "level": "WARN",
       "where": "G5.NF.1 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 8 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+      "msg": "no number to change: You Do 7 (post) of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+      "msg": "no number to change: You Do 3 (post) of G5_Add_and_subtract_any_two_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Add_mixed_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Subtract_mixed_numbers as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Subtract_mixed_numbers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -146,7 +146,7 @@
      "name": "Pre-assessment",
      "paper": "g5-fractions-a/standard-pre.pdf",
      "key": "g5-fractions-a/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 5,
      "items": [
       {
@@ -370,20 +370,20 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "accept": [
-        "9/10 − 4/10 = 5/10 = 1/2"
+        "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
-       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
-       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
+       "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer_full": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "points": 1,
-       "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 2/3 − 1/12 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 2/3 − 1/12 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -394,8 +394,8 @@
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W12",
-        "problem": "You Do 8",
-        "helper": "stack"
+        "problem": "You Do 7 (post)",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -408,26 +408,26 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1/5 + 1/2. Circle the answer.",
-       "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
+       "prompt": "Find 1/3 + 1/4. Circle the answer.",
+       "form_prompt": "Find 1/3 + 1/4. Circle the answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "2/7",
-        "2/10",
-        "7/10"
+        "7/12",
+        "2/12"
        ],
-       "answer": "7/10",
+       "answer": "7/12",
        "accept": [
-        "7/10"
+        "7/12"
        ],
-       "paper_answer": "7/10",
-       "answer_full": "7/10",
+       "paper_answer": "7/12",
+       "answer_full": "7/12",
        "points": 1,
-       "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1/3 + 1/4. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"7/12\", \"2/12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/3 + 1/4. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"7/12\", \"2/12\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/7 2/10 7/10",
+       "answer_line": "2/7 7/12 2/12",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-2.png",
@@ -436,7 +436,7 @@
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 3 (post)",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -450,26 +450,22 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
-       "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
+       "prompt": "Find the missing mixed number.",
+       "form_prompt": "Find the missing mixed number.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3 2/6",
-        "3 2/4",
-        "3 3/4"
-       ],
-       "answer": "3 3/4",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3 1/10",
        "accept": [
-        "3 3/4"
+        "3 1/10"
        ],
-       "paper_answer": "3 3/4",
-       "answer_full": "3 3/4",
+       "paper_answer": "3 1/10",
+       "answer_full": "3 1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)",
        "points": 1,
-       "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 2/6 3 2/4 3 3/4",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-3.png",
@@ -478,10 +474,10 @@
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -492,26 +488,26 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
-       "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
+       "prompt": "True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.",
+       "form_prompt": "True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3 1/4",
-        "7 3/4",
-        "3 1/2"
+        "False",
+        "True"
        ],
-       "answer": "3 1/4",
+       "answer": "False",
        "accept": [
-        "3 1/4"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 1/4",
-       "answer_full": "3 1/4",
+       "paper_answer": "False",
+       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
        "points": 1,
-       "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "answer_line": "False True It is not, because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-standard-post-4.png",
@@ -520,7 +516,7 @@
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -648,31 +644,31 @@
       "level": "WARN",
       "where": "G5.NF.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+      "msg": "no number to change: You Do 7 (post) of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 8 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+      "msg": "no number to change: You Do 8 (post) of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+      "msg": "no number to change: You Do 3 (post) of G5_Add_and_subtract_any_two_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Add_mixed_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Subtract_mixed_numbers as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Subtract_mixed_numbers as the lesson has it"
      }
     ]
    },
@@ -905,20 +901,20 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "accept": [
-        "8/16 − 3/16 − 4/16 = 1/16"
+        "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
-       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
-       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
+       "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer_full": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "points": 1,
-       "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 2/3 − 1/12 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 2/3 − 1/12 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -929,7 +925,7 @@
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W12",
-        "problem": "You Do 7",
+        "problem": "You Do 7 (post)",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -943,20 +939,20 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
+       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "7/8 − 2/8 = 5/8",
        "accept": [
-        "9/10 − 4/10 = 5/10 = 1/2"
+        "7/8 − 2/8 = 5/8"
        ],
-       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
-       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
+       "paper_answer": "7/8 − 2/8 = 5/8",
+       "answer_full": "7/8 − 2/8 = 5/8",
        "points": 1,
-       "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The whole is 7/8. One part is 1/4. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 7/8. One part is 1/4. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -967,7 +963,7 @@
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W12",
-        "problem": "You Do 8",
+        "problem": "You Do 8 (post)",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -981,26 +977,26 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1/5 + 1/2. Circle the answer.",
-       "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
+       "prompt": "Find 1/3 + 1/4. Circle the answer.",
+       "form_prompt": "Find 1/3 + 1/4. Circle the answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "2/7",
-        "2/10",
-        "7/10"
+        "7/12",
+        "2/12"
        ],
-       "answer": "7/10",
+       "answer": "7/12",
        "accept": [
-        "7/10"
+        "7/12"
        ],
-       "paper_answer": "7/10",
-       "answer_full": "7/10",
+       "paper_answer": "7/12",
+       "answer_full": "7/12",
        "points": 1,
-       "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1/3 + 1/4. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"7/12\", \"2/12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/3 + 1/4. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"7/12\", \"2/12\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/7 2/10 7/10",
+       "answer_line": "2/7 7/12 2/12",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-3.png",
@@ -1009,7 +1005,7 @@
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 3 (post)",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -1023,26 +1019,22 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
-       "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
+       "prompt": "Find the missing mixed number.",
+       "form_prompt": "Find the missing mixed number.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3 2/6",
-        "3 2/4",
-        "3 3/4"
-       ],
-       "answer": "3 3/4",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3 1/10",
        "accept": [
-        "3 3/4"
+        "3 1/10"
        ],
-       "paper_answer": "3 3/4",
-       "answer_full": "3 3/4",
+       "paper_answer": "3 1/10",
+       "answer_full": "3 1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)",
        "points": 1,
-       "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 2/6 3 2/4 3 3/4",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-4.png",
@@ -1051,10 +1043,10 @@
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -1065,26 +1057,26 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
-       "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
+       "prompt": "True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.",
+       "form_prompt": "True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3 1/4",
-        "7 3/4",
-        "3 1/2"
+        "False",
+        "True"
        ],
-       "answer": "3 1/4",
+       "answer": "False",
        "accept": [
-        "3 1/4"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 1/4",
-       "answer_full": "3 1/4",
+       "paper_answer": "False",
+       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
        "points": 1,
-       "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "answer_line": "False True It is not, because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-priority-post-5.png",
@@ -1093,7 +1085,7 @@
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
         "week": "W14",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -1183,31 +1175,31 @@
       "level": "WARN",
       "where": "G5.NF.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+      "msg": "no number to change: You Do 7 (post) of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 8 of G5_Add_and_subtract_simple_fractions as the lesson has it"
+      "msg": "no number to change: You Do 8 (post) of G5_Add_and_subtract_simple_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Add_and_subtract_any_two_fractions as the lesson has it"
+      "msg": "no number to change: You Do 3 (post) of G5_Add_and_subtract_any_two_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Add_mixed_numbers as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Add_mixed_numbers as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NF.1 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Subtract_mixed_numbers as the lesson has it"
+      "msg": "no number to change: You Do 8 of G5_Subtract_mixed_numbers as the lesson has it"
      }
     ]
    },
@@ -1440,20 +1432,20 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "accept": [
-        "8/16 − 3/16 − 4/16 = 1/16"
+        "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
-       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
-       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
+       "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer_full": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "points": 1,
-       "help": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/2 − 3/16 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 2/3 − 1/12 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 2/3 − 1/12 − 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1464,7 +1456,7 @@
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W12",
-        "problem": "You Do 7",
+        "problem": "You Do 7 (post)",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -1478,20 +1470,20 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
+       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "7/8 − 2/8 = 5/8",
        "accept": [
-        "9/10 − 4/10 = 5/10 = 1/2"
+        "7/8 − 2/8 = 5/8"
        ],
-       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
-       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
+       "paper_answer": "7/8 − 2/8 = 5/8",
+       "answer_full": "7/8 − 2/8 = 5/8",
        "points": 1,
-       "help": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The whole is 9/10. One part is 2/5. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The whole is 7/8. One part is 1/4. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The whole is 7/8. One part is 1/4. Find the other part.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1502,7 +1494,7 @@
         "title": "Add and subtract simple fractions",
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "week": "W12",
-        "problem": "You Do 8",
+        "problem": "You Do 8 (post)",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1516,26 +1508,26 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1/5 + 1/2. Circle the answer.",
-       "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
+       "prompt": "Find 1/3 + 1/4. Circle the answer.",
+       "form_prompt": "Find 1/3 + 1/4. Circle the answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "2/7",
-        "2/10",
-        "7/10"
+        "7/12",
+        "2/12"
        ],
-       "answer": "7/10",
+       "answer": "7/12",
        "accept": [
-        "7/10"
+        "7/12"
        ],
-       "paper_answer": "7/10",
-       "answer_full": "7/10",
+       "paper_answer": "7/12",
+       "answer_full": "7/12",
        "points": 1,
-       "help": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/5 + 1/2. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"2/10\", \"7/10\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find 1/3 + 1/4. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"7/12\", \"2/12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/3 + 1/4. Circle the answer.\" Point to the picture. Read the choices: \"2/7\", \"7/12\", \"2/12\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2/7 2/10 7/10",
+       "answer_line": "2/7 7/12 2/12",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-3.png",
@@ -1544,7 +1536,7 @@
         "title": "Add and subtract any two fractions",
         "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 3 (post)",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -1558,26 +1550,22 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
-       "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
+       "prompt": "Find the missing mixed number.",
+       "form_prompt": "Find the missing mixed number.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3 2/6",
-        "3 2/4",
-        "3 3/4"
-       ],
-       "answer": "3 3/4",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3 1/10",
        "accept": [
-        "3 3/4"
+        "3 1/10"
        ],
-       "paper_answer": "3 3/4",
-       "answer_full": "3 3/4",
+       "paper_answer": "3 1/10",
+       "answer_full": "3 1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)",
        "points": 1,
-       "help": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 1/2 + 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 2/6\", \"3 2/4\", \"3 3/4\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 2/6 3 2/4 3 3/4",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-4.png",
@@ -1586,10 +1574,10 @@
         "title": "Add mixed numbers",
         "url": "/lessons/g5-add-mixed-numbers/",
         "week": "W13",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
@@ -1600,26 +1588,26 @@
        ],
        "review": false,
        "ccss_label": "5.NF.A.1",
-       "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
-       "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
+       "prompt": "True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.",
+       "form_prompt": "True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3 1/4",
-        "7 3/4",
-        "3 1/2"
+        "False",
+        "True"
        ],
-       "answer": "3 1/4",
+       "answer": "False",
        "accept": [
-        "3 1/4"
+        "False",
+        "false"
        ],
-       "paper_answer": "3 1/4",
-       "answer_full": "3 1/4",
+       "paper_answer": "False",
+       "answer_full": "False. 1/6 is less than 4/6, so we break a whole: 6 7/6 − 2 4/6 = 4 3/6.",
        "points": 1,
-       "help": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 5 1/2 − 2 1/4. Circle the answer.\" Point to the picture. Read the choices: \"3 1/4\", \"7 3/4\", \"3 1/2\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 7 1/6 − 2 2/3 is more than 5. Explain why.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 1/4 7 3/4 3 1/2",
+       "answer_line": "False True It is not, because ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-essential-post-5.png",
@@ -1628,7 +1616,7 @@
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
         "week": "W14",
-        "problem": "You Do 3",
+        "problem": "You Do 8",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
@@ -1650,6 +1638,7 @@
   "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
   "thin": false,
   "notes": [],
+  "none_why": null,
   "skills": [
    {
     "n": 1,
@@ -1692,9 +1681,9 @@
       "title": "Understand the numerators of non-unit fractions"
      },
      "G3": {
-      "slug": "g3-add-fractions-and-mixed-numbers",
-      "lesson": "G3_Add_fractions_and_mixed_numbers",
-      "title": "Add fractions and mixed numbers"
+      "slug": "g3-understand-improper-fractions",
+      "lesson": "G3_Understand_improper_fractions",
+      "title": "Understand improper fractions"
      },
      "G4": {
       "slug": "g4-add-two-mixed-numbers",
@@ -1724,13 +1713,13 @@
      "level": "WARN",
      "where": "G5.NF.1 Part 1 3",
      "rule": "numbers",
-     "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+     "msg": "no number to change: You Do 4 of G3_Equivalent_fraction_families as the lesson has it"
     },
     {
      "level": "WARN",
      "where": "G5.NF.1 Part 1 4",
      "rule": "numbers",
-     "msg": "no number to change: You Do 2 of G3_Add_fractions_and_mixed_numbers as the lesson has it"
+     "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
     },
     {
      "level": "WARN",
@@ -1831,20 +1820,20 @@
     ],
     "review": false,
     "ccss_label": "3.NF.A.3.B",
-    "prompt": "Shade the bottom bar to show the same amount.",
-    "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "prompt": "Use the fraction wall to complete the family.",
+    "form_prompt": "Use the fraction wall to complete the family.",
+    "form": "as on paper",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "1/2 = 2/4 = 4/8",
     "accept": [
-     "1"
+     "1/2 = 2/4 = 4/8"
     ],
-    "paper_answer": "3/6",
-    "answer_full": "3/6",
+    "paper_answer": "1/2 = 2/4 = 4/8",
+    "answer_full": "1/2 = 2/4 = 4/8",
     "points": 1,
-    "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Use the fraction wall to complete the family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Use the fraction wall to complete the family.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
@@ -1855,7 +1844,7 @@
      "title": "Equivalent fraction families",
      "url": "/lessons/g3-equivalent-fraction-families/",
      "week": "W00",
-     "problem": "You Do 1",
+     "problem": "You Do 4",
      "helper": "pic"
     },
     "how": "as in the lesson, no number to change",
@@ -1868,42 +1857,43 @@
     "id": "G5_NF_1-part1-G3-2",
     "n": 4,
     "ccss": [
-     "3.NF.A.1"
+     "3.NF.A.1",
+     "3.NF.A.3.C"
     ],
     "review": false,
-    "ccss_label": "3.NF.A.1",
-    "prompt": "Circle True or False for each one.",
-    "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-    "form": "paper",
-    "kind": "number",
+    "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
+    "prompt": "Find how many wholes.",
+    "form_prompt": "Find how many wholes.",
+    "form": "as on paper",
+    "kind": "text",
     "choices": [],
-    "answer": "1",
+    "answer": "6, 3, 2",
     "accept": [
-     "1"
+     "6, 3, 2"
     ],
-    "paper_answer": "True",
-    "answer_full": "True. False (3 + 1 sixth = 3 and 1 sixth). True.",
+    "paper_answer": "6, 3, 2",
+    "answer_full": "6, 3, 2",
     "points": 1,
-    "help": "Say: \"Circle True or False for each one.\" Point to the picture. Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Circle True or False for each one.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": null,
     "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g5-fractions-a/img/G5_NF_1-part1-G3-2.png",
     "source_lesson": {
-     "id": "G3_Add_fractions_and_mixed_numbers",
-     "title": "Add fractions and mixed numbers",
-     "url": "/lessons/g3-add-fractions-and-mixed-numbers/",
+     "id": "G3_Understand_improper_fractions",
+     "title": "Understand improper fractions",
+     "url": "/lessons/g3-understand-improper-fractions/",
      "week": "W00",
      "problem": "You Do 2",
-     "helper": "TF"
+     "helper": "col"
     },
     "how": "as in the lesson, no number to change",
     "numbers_changed": {},
     "grade": "G3",
     "skill": 2,
-    "rung": "g3-add-fractions-and-mixed-numbers"
+    "rung": "g3-understand-improper-fractions"
    },
    {
     "id": "G5_NF_1-part1-G4-1",

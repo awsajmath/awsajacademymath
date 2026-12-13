@@ -572,7 +572,7 @@
  "PK.CC.8 essential-post": {
   "pages": 1,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "PK.G.6 standard-pre": {

@@ -1629,6 +1629,7 @@
   "notes": [
    "PK4: no grade below, so no Part 1."
   ],
+  "none_why": null,
   "skills": [],
   "gate": {
    "fail": 0,
