@@ -25,14 +25,16 @@ The per-student amount is the biggest single build in any problem's Concrete (ha
 Real-only objects (balance, jugs, meter stick, dice, 3D solids) are per group of 3 or 4.
 Items named only in the Support line get a default amount.
 
-## Printable materials and the one-PDF lesson kit (11 Dec)
-- `printables.js`: the printable library (top 15, Ana's order). A4 pages drawn as SVG in mm, true to size at 100%,
-  straight dashed cut lines edge to edge, round pieces in square cells. `perSheet` says how many pieces one copy gives;
-  `sheetsFor()` works out copies for the class (10 students + 1 teacher set). `variantFor()` picks the number line,
-  track, chart and place value mat that fit the lesson's grade and wording.
-- `print/<id>[_<variant>].pdf`: the pages, pre-rendered. Rebuild after changing printables.js:
-  `node lessons/_kit/materials/render_printables.js` (Playwright).
-- `print.html`: every printable item ticked; the teacher unticks what they have. **Print kit (one PDF)** builds one
-  PDF in the browser (pdf-lib from home/vendor): the materials list, one copy of each ticked printable, then one copy
-  of each ticked lesson paper. The list says how many copies to make (Tim, 11 Dec). Real objects stay on the list; ones with a paper stand-in can be ticked to print it.
+## Printable materials and the one-PDF lesson kit (11 Dec; moved 13 Dec)
+lessons/_kit is not on the live site (publish.py EXCLUDE), so the kit's runtime files are in **lessons/materials/**:
+- `lessons/materials/printables.js`: the printable library (top 15, Ana's order). A4 pages drawn as SVG in mm, true to
+  size at 100%, straight dashed cut lines edge to edge, round pieces in square cells. `sheetsFor()` works out copies for
+  the class (10 students + 1 teacher set); `variantFor()` picks the number line, track, chart and place value mat.
+- `lessons/materials/print/<id>[_<variant>].pdf`: the pages, pre-rendered. Rebuild after changing printables.js:
+  `node lessons/_kit/render_printables.js` (Playwright).
+- `lessons/materials/lists/<grade>.json`: the served copy of these lists (only the fields the kit page uses), one file
+  per grade to keep the file count low. Written by `lessons/_kit/materials_publish.py` (materials_build.py runs it).
+- `lessons/materials/print.html?lesson=<slug>`: every printable ticked; the teacher unticks what they have.
+  **Print kit (one PDF)**: the list, one copy of each ticked printable, one copy of each ticked lesson paper; the list
+  says how many copies to make (Tim, 11 Dec). Each row also has a copies number and **Print this** (Tim, option A).
 - `TODO.md`: the printables still to make.
