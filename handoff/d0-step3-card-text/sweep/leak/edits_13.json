@@ -1,0 +1,1574 @@
+[
+ {
+  "lid": 2649,
+  "set": {
+   "concrete": [
+    "Lay out 4 tens rods.",
+    "Count the rods in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      10,
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 40, and the bar tool showed the total 40."
+ },
+ {
+  "lid": 2650,
+  "set": {
+   "concrete": [
+    "Put 10 cubes on 2 plates, 1 at a time.",
+    "Count the cubes on 1 plate."
+   ],
+   "visual": [
+    "Draw a bar of 10 split into 2 equal parts.",
+    "Find how many are in each part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 for half of 10."
+ },
+ {
+  "lid": 2651,
+  "set": {
+   "concrete": [
+    "Make 40 with 4 rods.",
+    "Take away 1 rod: 30.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 5 cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Start at 40 on the number line.",
+    "Jump back 10.",
+    "Jump back 5.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 40,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       40,
+       30,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Card and number line jump landed on 25; one line had two actions."
+ },
+ {
+  "lid": 2658,
+  "set": {
+   "concrete": [
+    "Put 5 rods and 3 cubes.",
+    "Push them together. Count them."
+   ],
+   "visual": [
+    "Point to the part-whole circles: 50 and 3.",
+    "Put the parts together: 50 + 3.",
+    "Write the whole in the top circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the whole 53."
+ },
+ {
+  "lid": 2659,
+  "set": {
+   "concrete": [
+    "Make 13: 5 red and 8 blue cubes.",
+    "Take the 8 blue away.",
+    "Count the cubes that are left."
+   ],
+   "visual": [
+    "Draw a bar: 13 on top, 5 and 8 below.",
+    "Cover 8 with your hand.",
+    "Read the part you can see."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 for 13 − 8."
+ },
+ {
+  "lid": 2660,
+  "set": {
+   "concrete": [
+    "Show 45 with rods and cubes.",
+    "Add 1 rod: 55.",
+    "Take the rod away again.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a line 40 to 60.",
+    "Jump +10 to 55.",
+    "Jump −10 back.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 60,
+     "jumps": [
+      [
+       45,
+       55,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and the back jump landed on 45 for 55 − 10."
+ },
+ {
+  "lid": 2662,
+  "set": {
+   "visual": [
+    "Draw a line 20 to 40.",
+    "Jump +10 from 26 to 36.",
+    "Jump −10 back from 36.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 40,
+     "jumps": [
+      [
+       26,
+       36,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The back jump landed on 26, the answer; one line had two actions."
+ },
+ {
+  "lid": 2670,
+  "set": {
+   "concrete": [
+    "Build 2 rows of 5 counters.",
+    "Count the counters in 5s."
+   ],
+   "visual": [
+    "Point to the 2 rows of 5 red counters.",
+    "Circle each row of 5.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 10 and wrote 2 × 5 = 10."
+ },
+ {
+  "lid": 2671,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 4 counters.",
+    "Count all the counters.",
+    "Count the counters in 1 row.",
+    "Count the counters in 1 column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 12 and 4, answers on the Check slide."
+ },
+ {
+  "lid": 2672,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 4 counters.",
+    "Count all the counters.",
+    "Turn the mat. Count again.",
+    "Count 1 row.",
+    "Count 1 column."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two lines had two actions each."
+ },
+ {
+  "lid": 2673,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 4 ten rods.",
+    "Count the rods.",
+    "Say that many tens as a number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 20 tens, which gives 200."
+ },
+ {
+  "lid": 2680,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 6 counters: 18.",
+    "Change each counter for a ten rod.",
+    "Count the rods in 10s.",
+    "For 30 × 60, change each counter for a hundred counter."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 18 hundreds for 30 × 60, which shows c) is false."
+ },
+ {
+  "lid": 2681,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 3 ten rods.",
+    "Count the rods in 10s.",
+    "For 40 × 30, change each rod for a hundred counter.",
+    "Count them in 100s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 12 hundreds for 40 × 30, the answer 1,200."
+ },
+ {
+  "lid": 2682,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The 3D shape tool showed the name cube, the answer to Name the shape."
+ },
+ {
+  "lid": 2683,
+  "set": {
+   "concrete": [
+    "Hold a cube.",
+    "Put a sticker on each face as you count.",
+    "Count the stickers."
+   ],
+   "visual": [
+    "Draw the net of a cube.",
+    "Count the squares."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "faces",
+      "net"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cube"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 6 faces; the 3D tool showed the shape name."
+ },
+ {
+  "lid": 2684,
+  "set": {
+   "visual": [
+    "Point to the shape on the slide.",
+    "Point to its rectangle faces."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid",
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "nets",
+     "shape": "cuboid"
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cuboid",
+     "show": [
+      "faces"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card named the prism and the 3D tool showed its name, the answer."
+ },
+ {
+  "lid": 2685,
+  "set": {
+   "concrete": [
+    "Build a square-based pyramid with straws and clay balls.",
+    "Count each straw as you touch it.",
+    "Count each clay ball as you touch it."
+   ],
+   "visual": [
+    "Point to each red straw on the slide as you count.",
+    "Point to each blue ball as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8 straws and 5 clay balls, the Exit answers."
+ },
+ {
+  "lid": 2686,
+  "set": {
+   "concrete": [
+    "Build a rectangular prism with straws and clay balls.",
+    "Count each straw as you touch it.",
+    "Count each clay ball as you touch it."
+   ],
+   "visual": [
+    "Point to each red straw on the slide as you count.",
+    "Point to each blue ball as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 12 straws for a rectangular prism, the Exit True or False answer."
+ },
+ {
+  "lid": 2695,
+  "set": {
+   "concrete": [
+    "Make a tower of 8 cubes.",
+    "Take away 3 cubes.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 8 dots.",
+    "Cross out 3 dots.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 for 8 − 3."
+ },
+ {
+  "lid": 2696,
+  "set": {
+   "concrete": [
+    "Lay rods on a hundred flat until it is covered.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Use a printed hundred square.",
+    "Run a finger along each row of 10.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 tens make 100, the answer."
+ },
+ {
+  "lid": 2697,
+  "set": {
+   "concrete": [
+    "Build 120 with 1 flat and 2 rods.",
+    "Take away the flat.",
+    "Count what is left in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card stated 20 is left; one line had two actions."
+ },
+ {
+  "lid": 2699,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 7,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The bundles tool loaded 9 tens, the answer 90."
+ },
+ {
+  "lid": 2701,
+  "set": {
+   "concrete": [
+    "Build 325 with flats, rods and cubes.",
+    "Put each set on a card: 300, 20, 5."
+   ],
+   "visual": [
+    "Draw a place value chart for 325.",
+    "Write 300 + 20 + 5 under it."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 3 hundreds, 2 tens and 5 ones, the blanks the student fills."
+ },
+ {
+  "lid": 2704,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 8,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The bundles tool loaded 13 tens, the answer."
+ },
+ {
+  "lid": 2706,
+  "set": {
+   "concrete": [
+    "Lay out 6 rods and 5 rods.",
+    "Count the rods.",
+    "Change 10 rods for a flat.",
+    "Read the number.",
+    "Compare it with 1,100."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 5,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The bundles tool loaded 11 tens, the answer; one line had two actions."
+ },
+ {
+  "lid": 2708,
+  "set": {
+   "concrete": [
+    "Make 2 piles of counters.",
+    "Push them together to make the whole.",
+    "Say what you do to find the whole: add or subtract."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts.",
+    "Write ? over the whole bar.",
+    "Say what you do to find the whole: add or subtract."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said add, the answer to Add or subtract."
+ },
+ {
+  "lid": 2709,
+  "set": {
+   "concrete": [
+    "Build 2 cube towers of different heights.",
+    "Stand them side by side.",
+    "Point to the extra cubes: that is the difference.",
+    "Say how to find it: add or subtract."
+   ],
+   "visual": [
+    "Draw 2 bars, one longer.",
+    "Mark the gap: that is the difference.",
+    "Say how to find the gap: add or subtract."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said subtract, the answer to Add or subtract."
+ },
+ {
+  "lid": 2710,
+  "set": {
+   "concrete": [
+    "Build 52 with 5 rods and 2 cubes.",
+    "Add cubes one at a time to make 60.",
+    "Count the cubes you added."
+   ],
+   "visual": [
+    "Draw a number line from 50 to 60.",
+    "Jump from 52 to 60 in ones.",
+    "Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 60,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       52,
+       60,
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 8 and the jump label showed +8."
+ },
+ {
+  "lid": 2712,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 57,
+     "to": 97,
+     "open": true,
+     "jumps": [
+      [
+       62,
+       92,
+       "+30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The second jump landed on 91, the answer."
+ },
+ {
+  "lid": 2714,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 85,
+     "open": true,
+     "jumps": [
+      [
+       80,
+       50,
+       "−30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The second jump landed on 45, the answer."
+ },
+ {
+  "lid": 2716,
+  "set": {
+   "concrete": [
+    "Build 24 with 2 rods and 4 cubes.",
+    "Add 5 rods.",
+    "Count what you have.",
+    "Change 1 rod for 10 cubes.",
+    "Take away 1 rod and 5 cubes.",
+    "Count what is left."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 19,
+     "to": 79,
+     "open": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The jumps landed on 74 and 59, the answers; two lines had two actions."
+ },
+ {
+  "lid": 2721,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "open": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The jumps landed on 45 and 46, the answers."
+ },
+ {
+  "lid": 2722,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 53,
+     "to": 83,
+     "open": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The jumps landed on 78 and 77, the answers."
+ },
+ {
+  "lid": 2723,
+  "set": {
+   "concrete": [
+    "Lay 1 cm cubes along the line.",
+    "Count the cubes.",
+    "Check with a real ruler from 0."
+   ],
+   "visual": [
+    "Point to the blue line above the ruler.",
+    "Follow the dashed lines down from each end.",
+    "Read the number at the end."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 cm, the answer."
+ },
+ {
+  "lid": 2724,
+  "set": {
+   "concrete": [
+    "Look at 0 to 1 cm on a real ruler.",
+    "Count the small marks."
+   ],
+   "visual": [
+    "Point to 0 to 1 cm on the ruler.",
+    "Count the small spaces."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated and drew 10 mm in 1 cm, the answer."
+ },
+ {
+  "lid": 2725,
+  "set": {
+   "concrete": [
+    "Take 4 rods and 6 cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes in 1s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 46, the answer."
+ },
+ {
+  "lid": 2726,
+  "set": {
+   "concrete": [
+    "Put 0 of the ruler on a dot.",
+    "Count 40 small mm marks.",
+    "Mark a dot there.",
+    "Join the dots along the ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual": [
+    "Find 40 mm on a ruler.",
+    "Draw a line from 0 to that mark.",
+    "Check it with a ruler."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 40 mm is 4 cm, and the tools showed a 4 cm line, the answer."
+ },
+ {
+  "lid": 2734,
+  "set": {
+   "concrete": [
+    "Put 0 of the ruler on a dot.",
+    "Count 80 small mm marks.",
+    "Mark a dot there.",
+    "Join the dots along the ruler."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual": [
+    "Find 80 mm on a ruler.",
+    "Draw a line from 0 to that mark.",
+    "Check it with a ruler."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 80 mm is 8 cm, and the tools showed an 8 cm line, the answer."
+ },
+ {
+  "lid": 2738,
+  "set": {
+   "concrete": [
+    "Pick up an inch ruler.",
+    "Point to the mark at the left end.",
+    "Read the number there."
+   ],
+   "visual": [
+    "Draw a ruler with numbered marks.",
+    "Circle the first mark on the left.",
+    "Read its number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 6,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card named 0 and the number line marked 0, the answer."
+ },
+ {
+  "lid": 2740,
+  "set": {
+   "concrete": [
+    "Put an inch ruler on the desk.",
+    "Lay a paper strip on the ruler like the object on the slide.",
+    "Count the inch spaces under the strip."
+   ],
+   "visual": [
+    "Point to the left end of the object at 0.",
+    "Point to its other end.",
+    "Count the inch spaces under it."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card read the end at 2, the answer, and named the key on the eraser slide."
+ },
+ {
+  "lid": 2753,
+  "set": {
+   "concrete": [
+    "Pour water into a real measuring jug up to the same line as the slide.",
+    "Find what 1 mark is worth.",
+    "Count up the marks to the water line."
+   ],
+   "visual": [
+    "Point to the 500 mL mark and the 1 L mark.",
+    "Count the spaces from the bottom to 500 mL.",
+    "Find what 1 mark is worth.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted the marks to 750 mL, the Exit answer."
+ },
+ {
+  "lid": 2766,
+  "set": {
+   "concrete": [
+    "Use a 1,000 mL jug with 100 mL marks.",
+    "Pour water to the same mark as the slide.",
+    "Count the marks in 100s up to the water line."
+   ],
+   "visual": [
+    "Point to the 500 mL and 1,000 mL marks.",
+    "Find what 1 mark is worth.",
+    "Count the marks from the bottom up to the water line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted the marks to 300 mL, the You Do answer."
+ },
+ {
+  "lid": 2767,
+  "set": {
+   "concrete": [
+    "Tape a paper strip up the side of a 1,000 mL jug.",
+    "Mark the strip in 4 equal parts.",
+    "Share 1,000 mL between the 4 parts.",
+    "Write the number on each mark.",
+    "Pour water to the same mark as the slide."
+   ],
+   "visual": [
+    "Point to the 1,000 mL mark.",
+    "Count the spaces from the bottom: 4.",
+    "Find what 1 mark is worth.",
+    "Count up the marks to the water line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 250 on the marks and stated 500 mL, the answers."
+ },
+ {
+  "lid": 2780,
+  "set": {
+   "concrete": [
+    "Lay a paper strip from 0 to 4 cm and 5 mm on a ruler.",
+    "Count the small marks in 10s up to 4 cm.",
+    "Count on the small marks after 4 cm."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 45, the answer."
+ },
+ {
+  "lid": 2794,
+  "set": {
+   "concrete": [
+    "Stand a meter stick on the floor.",
+    "Stand a ruler on top of it.",
+    "Count up the ruler in 10s to the same height as the plant.",
+    "Say the meters, then the centimeters."
+   ],
+   "visual": [
+    "Point to the top of the plant.",
+    "Follow the red dotted line to the stick.",
+    "Point to 1 m.",
+    "Count up in 10s to the dotted line."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 1 m and 30 cm, the answer; one line had two actions."
+ },
+ {
+  "lid": 2801,
+  "set": {
+   "visual": [
+    "Point to the top of the door.",
+    "Follow the red dotted line to the stick.",
+    "Point to 1 m.",
+    "Count up in 10s to the dotted line."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 2808,
+  "set": {
+   "concrete": [
+    "Lay a paper strip on a ruler from 1 cm to 6 cm and 2 mm.",
+    "Count the mm it covers.",
+    "Slide the strip to 0 to check."
+   ],
+   "visual": [
+    "Point to the left end of the purple line at 1 cm: 10 mm.",
+    "Point to its right end at 62 mm.",
+    "Count the mm from 10 to 62."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 52 mm, the answer."
+ },
+ {
+  "lid": 2820,
+  "set": {
+   "concrete": [
+    "Cut a paper strip to match the pencil on the slide.",
+    "Lay it on your ruler with one end on 0.",
+    "Read the number at the other end."
+   ],
+   "visual": [
+    "Point to the 0 under the end of the pencil.",
+    "Count the inch spaces to the tip."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 5,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 4 inches and the number line marked 4, the answer."
+ },
+ {
+  "lid": 2821,
+  "set": {
+   "concrete": [
+    "Put a counter just past 3 on a printed number line, like the arrow.",
+    "Slide it to the closer whole number."
+   ],
+   "visual": [
+    "Draw 3 and 4 with a half way mark.",
+    "Find which side of half way the arrow is on.",
+    "Say the closer whole number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3, the closer whole number asked for."
+ },
+ {
+  "lid": 2822,
+  "set": {
+   "concrete": [
+    "Cut strips of 5 inches and 8 inches.",
+    "Line up the ends.",
+    "Find the strip that sticks out."
+   ],
+   "visual": [
+    "Draw 2 bars from the same start: 5 and 8.",
+    "Circle the longer bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8 inches is longer, the answer."
+ },
+ {
+  "lid": 2823,
+  "set": {
+   "concrete": [
+    "Cut a paper strip to match the crayon on the slide.",
+    "Lay it on your ruler with one end on 0.",
+    "Find the 2 marks beside its end: 3 and 4.",
+    "Put a finger on the closer mark."
+   ],
+   "visual": [
+    "Draw a line from 3 to 4.",
+    "Mark the half way point.",
+    "Find which side of half way the end is on.",
+    "Say the closer whole number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 5,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card and number line gave about 3 inches, the answer; one line had two actions."
+ },
+ {
+  "lid": 2824,
+  "set": {
+   "concrete": [
+    "Cut a paper strip to match the stick on the slide.",
+    "Lay it on your ruler with one end on 0.",
+    "Find the 2 marks beside its end: 6 and 7.",
+    "Put a finger on the closer mark."
+   ],
+   "visual": [
+    "Draw a line from 6 to 7.",
+    "Mark the half way point.",
+    "Find which side of half way the end is on.",
+    "Say the closer whole number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card and number line gave about 6 cm, the answer; one line had two actions."
+ },
+ {
+  "lid": 2825,
+  "set": {
+   "concrete": [
+    "Cut a paper strip to match the straw on the slide.",
+    "Lay it on your ruler with one end on 0.",
+    "Find the 2 marks beside its end: 4 and 5.",
+    "Put a finger on the closer mark."
+   ],
+   "visual": [
+    "Draw a line from 4 to 5.",
+    "Mark the half way point.",
+    "Find which side of half way the end is on.",
+    "Say the closer whole number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 6,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card and number line gave about 5 inches, the answer; one line had two actions."
+ },
+ {
+  "lid": 2826,
+  "set": {
+   "concrete": [
+    "Cut 3 paper strips to match A, B and C on the slide.",
+    "Lay each strip on your ruler with one end on 0.",
+    "Put a finger on the mark closest to each end.",
+    "Write each length in inches."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 6,
+     "step": 1,
+     "labels": "all",
+     "marks": []
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated about 3, 5 and 4 inches and the number line marked them."
+ },
+ {
+  "lid": 2827,
+  "set": {
+   "concrete": [
+    "Cut a paper strip to match the glue stick on the slide.",
+    "Lay it on your ruler with one end on 0.",
+    "Find the 2 marks beside its end: 7 and 8.",
+    "Put a finger on the closer mark."
+   ],
+   "visual": [
+    "Draw a line from 7 to 8.",
+    "Mark the half way point.",
+    "Find which side of half way the end is on.",
+    "Say the closer whole number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 9,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card and number line gave about 7 cm, the answer; one line had two actions."
+ },
+ {
+  "lid": 2828,
+  "set": {
+   "concrete": [
+    "Cut a paper strip to match the pencil on the slide.",
+    "Lay it on your ruler with one end on 2.",
+    "Put a finger on the mark closest to the other end: 6.",
+    "Count the inches from 2 to 6."
+   ],
+   "visual": [
+    "Point to the start of the pencil at 2.",
+    "Point to its end, closest to 6.",
+    "Count the jumps from 2 to 6."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 inches, the answer."
+ },
+ {
+  "lid": 2829,
+  "set": {
+   "visual": [
+    "Draw a line from 6 to 7.",
+    "Mark the half way point.",
+    "Mark where the end is.",
+    "Find the closer whole number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The number line marked 6, the answer; two lines had two actions."
+ },
+ {
+  "lid": 2830,
+  "set": {
+   "visual": [
+    "Draw a line from 8 to 9.",
+    "Mark the half way point.",
+    "Mark where the end is.",
+    "Find the closer whole number."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 11,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "The number line marked 9, the answer; two lines had two actions."
+ },
+ {
+  "lid": 2832,
+  "set": {
+   "concrete": [
+    "Cut 3 paper strips to match A, B and C on the slide.",
+    "Lay each strip on your ruler with one end on 0.",
+    "Put a finger on the mark closest to each end.",
+    "Lay the 3 strips side by side.",
+    "Find the longest."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 2833,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a number line in 10s.",
+    "Jump in 10s to the arrow."
+   ],
+   "visual": [
+    "Point to 0 on the line on the slide.",
+    "Write 10, 20, 30 ... under the marks up to the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 60, the answer."
+ },
+ {
+  "lid": 2834,
+  "set": {
+   "concrete": [
+    "Put 2 weights of 50 g on the table: 100 g.",
+    "Add one 50 g weight at a time.",
+    "Count on in 50s from 100."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 250 and 300, the answers."
+ },
+ {
+  "lid": 2835,
+  "set": {
+   "concrete": [
+    "Take 5 ten rods: 50.",
+    "Share them into 5 equal piles.",
+    "Count one pile."
+   ],
+   "visual": [
+    "Draw a bar of 50.",
+    "Split it into 5 equal parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 10 for 50 ÷ 5; one line had two actions."
+ },
+ {
+  "lid": 2836,
+  "set": {
+   "concrete": [
+    "Put weights on a kitchen scale until the pointer is where the slide shows.",
+    "Read the start and the end: 0 g and 1,000 g.",
+    "Count in 100s to the pointer."
+   ],
+   "visual": [
+    "Unroll the dial: draw a line from 0 to 1,000 in 100s.",
+    "Mark the arrow where the slide shows it.",
+    "Read the number at the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card loaded 200 g of weights and read 200 g, the answer."
+ },
+ {
+  "lid": 2837,
+  "set": {
+   "concrete": [
+    "Put weights on a kitchen scale until the pointer is where the slide shows.",
+    "Find the pointer between 400 and 500.",
+    "Read the number half way between."
+   ],
+   "visual": [
+    "Draw a line from 400 to 500.",
+    "Fold it in half.",
+    "Write the number at the middle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card loaded 450 g of weights and read 450 g, the answer."
+ },
+ {
+  "lid": 2838,
+  "set": {
+   "concrete": [
+    "Lay a printed line like the slide, with 5 gaps from 0 to 50.",
+    "Share 5 ten rods into the 5 gaps.",
+    "Keep laying 1 rod in each gap up to the arrow.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw a line from 0 to 100 with 10 gaps.",
+    "Share 50 between the 5 gaps from 0 to 50.",
+    "Jump 1 gap at a time to the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10 g and counted to 60 g, the answers."
+ },
+ {
+  "lid": 2839,
+  "set": {
+   "concrete": [
+    "Hold a real apple in one hand.",
+    "Hold 2 paper clips in the other: about 2 g.",
+    "Hold 2 bags of 1 kg rice: 2,000 g.",
+    "Compare the apple with each."
+   ],
+   "visual": [
+    "Draw a tiny bar for 2 g.",
+    "Draw a bar for 200 g.",
+    "Draw a very long bar for 2,000 g.",
+    "Choose the bar that fits an apple."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated and circled 200 g, the answer; one line had two actions."
+ },
+ {
+  "lid": 2840,
+  "set": {
+   "concrete": [
+    "Put 100 g and 50 g on one side of a balance.",
+    "Balance it with 10 g weights.",
+    "Count the weights in 10s.",
+    "Share the weights into 3 equal piles.",
+    "Count 1 pile in 10s."
+   ],
+   "visual": [
+    "Draw a bar for 100 g and 50 g together.",
+    "Split it into 3 equal parts.",
+    "Find the size of each part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 150 g and 50 g, the answers; one line had two actions."
+ },
+ {
+  "lid": 2841,
+  "set": {
+   "visual": [
+    "Draw a line from 0 to 50 with 5 gaps.",
+    "Share 50 between the 5 gaps.",
+    "Jump 1 gap at a time to the arrow."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Jumping in 10s gave away 1 interval = 10 g, an Exit answer."
+ },
+ {
+  "lid": 2842,
+  "set": {
+   "concrete": [
+    "Build 164: 1 flat, 6 rods and 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 6 cubes.",
+    "Exchange the flat for 10 rods.",
+    "Take away 9 rods.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a bar of 164.",
+    "Cut off 96.",
+    "Find the part that is left."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Lines had two actions with the exchange after the take away."
+ },
+ {
+  "lid": 2843,
+  "set": {
+   "visual": [
+    "Point to the arrow on the dial on the slide.",
+    "Point to the 600 and 700 marks beside it.",
+    "Draw a line from 600 to 700.",
+    "Mark the arrow on it."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 2845,
+  "set": {
+   "concrete": [
+    "Put a counter on 600 on a printed number line in 10s.",
+    "Put a counter on 700.",
+    "Move a third counter to the middle.",
+    "Read its number."
+   ],
+   "visual": [
+    "Draw a line from 600 to 700.",
+    "Mark the middle.",
+    "Write its number."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two lines had two actions."
+ }
+]

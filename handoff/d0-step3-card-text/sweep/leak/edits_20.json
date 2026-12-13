@@ -1,0 +1,1201 @@
+[
+ {
+  "lid": 4052,
+  "set": {
+   "concrete": [
+    "Build 651 and 372 with base 10 blocks.",
+    "Compare the hundreds first."
+   ],
+   "visual": [
+    "Write both in an H T O chart.",
+    "Compare the hundreds digits."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 6 > 3 in the hundreds, which gives the > answer."
+ },
+ {
+  "lid": 4053,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 24 dh with play money: 3 bills, 2 coins of 10 dh, 4 coins of 1 dh.",
+    "Point to the coins that show the 2.",
+    "Count their value in dirhams."
+   ],
+   "visual": [
+    "Draw an H T O chart in dirhams: 324.",
+    "Find the place of the 2.",
+    "Write what the 2 is worth in dh."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 20 dh, the hidden answer."
+ },
+ {
+  "lid": 4054,
+  "set": {
+   "concrete": [
+    "Put a QR 1 bill next to 2 coins of 50 dh.",
+    "They are worth the same. Count the coins in dirhams."
+   ],
+   "visual": [
+    "Draw a QR 1 bill and 2 coins of 50 dh.",
+    "Count the dirhams in the coins.",
+    "Write the number after QR 1 =."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 100 dh, the hidden answer."
+ },
+ {
+  "lid": 4055,
+  "set": {
+   "concrete": [
+    "Make QR 7 and 43 dh and QR 7 and 34 dh with play bills and coins.",
+    "Count the riyals: both are 7.",
+    "Compare the dirhams: 43 dh and 34 dh.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote the > answer."
+ },
+ {
+  "lid": 4056,
+  "set": {
+   "concrete": [
+    "Make QR 4 and 7 dh and QR 4 and 70 dh with play bills and coins.",
+    "Count the riyals: both are 4.",
+    "Compare the dirhams: 7 dh and 70 dh.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote the < answer."
+ },
+ {
+  "lid": 4057,
+  "set": {
+   "concrete": [
+    "Make box A: a QR 10 bill, 50 dh and 5 dh.",
+    "Make box B: 2 QR 5 bills, 50 dh and 5 dh.",
+    "Swap 2 QR 5 bills for QR 10.",
+    "Compare the 2 boxes. Write <, > or =."
+   ],
+   "visual": [
+    "Point to box A: QR 10, 50 dh and 5 dh.",
+    "Point to box B: QR 5, QR 5, 50 dh and 5 dh.",
+    "Write the total under each box.",
+    "Compare the totals. Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated both are QR 10 and 55 dh and wrote =, the hidden answer."
+ },
+ {
+  "lid": 4058,
+  "set": {
+   "concrete": [
+    "Make each amount with play money.",
+    "Look at the riyals: 4, 46, 6, 45.",
+    "Find the most riyals. Circle that amount."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 5000,
+     "step": 500,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card named 46 riyals, and the number line ended on the answer amount."
+ },
+ {
+  "lid": 4059,
+  "set": {
+   "concrete": [
+    "Make Noor's money: a QR 5 bill and 2 coins of 50 dh.",
+    "Swap the 2 coins of 50 dh for a QR 1 bill.",
+    "Make Omar's money: 3 QR 1 bills and 10 coins of 25 dh.",
+    "Group the 25 dh coins 4 at a time. Swap each group for QR 1."
+   ],
+   "visual": [
+    "Draw each purse with its bills and coins.",
+    "Write each total in dirhams.",
+    "Compare the 2 totals."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated QR 6, QR 5 and 50 dh, 600 dh and 550 dh, the hidden answers."
+ },
+ {
+  "lid": 4061,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 2800,
+     "step": 100,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line came with all 4 amounts marked, which showed the order."
+ },
+ {
+  "lid": 4062,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 5600,
+     "step": 100,
+     "labels": "ends"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line came with all 4 amounts marked, which showed the order."
+ },
+ {
+  "lid": 4065,
+  "set": {
+   "concrete": [
+    "Fold a right angle checker.",
+    "Put it on the angle.",
+    "See if the angle fits inside the checker."
+   ],
+   "visual": [
+    "Point to the angle in box 5.",
+    "Draw a right angle next to it.",
+    "Compare the 2 angles."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the answer, acute."
+ },
+ {
+  "lid": 4066,
+  "set": {
+   "concrete": [
+    "Put the right angle checker on the angle.",
+    "See if the angle opens past the checker."
+   ],
+   "visual": [
+    "Point to the angle in box 6.",
+    "Draw a right angle next to it.",
+    "Compare the 2 angles."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the answer, obtuse."
+ },
+ {
+  "lid": 4067,
+  "set": {
+   "concrete": [
+    "Put the checker on A, B and C.",
+    "Find the one that fits exactly."
+   ],
+   "visual": [
+    "Point to A, B and C.",
+    "Find the angle with the square corner mark."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named B, the hidden answer."
+ },
+ {
+  "lid": 4068,
+  "set": {
+   "concrete": [
+    "Make A with the angle maker.",
+    "Make B with a second angle maker.",
+    "Compare how far each one opens."
+   ],
+   "visual": [
+    "Trace A.",
+    "Lay it on B, corners together."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said B opens more and they are not the same size, the hidden answer."
+ },
+ {
+  "lid": 4069,
+  "set": {
+   "concrete": [
+    "Open the angle maker to match A.",
+    "Open a second one to match B.",
+    "Compare how wide they open."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said A opens wider, the hidden answer."
+ },
+ {
+  "lid": 4070,
+  "set": {
+   "concrete": [
+    "Trace B.",
+    "Lay it on A, corners together.",
+    "See which angle sits inside the other."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said B is smaller, the hidden answer."
+ },
+ {
+  "lid": 4071,
+  "set": {
+   "concrete": [
+    "Cut out the 3 angles.",
+    "Lay 2 angles on top of each other, corners together.",
+    "Put the angles in order, smallest first."
+   ],
+   "visual": [
+    "Write a or o under each angle.",
+    "Write the smallest first."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave B smaller than C and A last, the hidden order."
+ },
+ {
+  "lid": 4074,
+  "set": {
+   "concrete": [
+    "Make the same angle with short and long straws.",
+    "Lay one on the other.",
+    "Compare the turns."
+   ],
+   "visual": [
+    "Draw an angle with short lines.",
+    "Make its lines longer with a ruler.",
+    "Compare the turn."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the angles match and are equal, which gives the False answer."
+ },
+ {
+  "lid": 4078,
+  "set": {
+   "concrete": [
+    "Make a right angle with the angle maker.",
+    "Make an acute angle. Lay it on the right angle.",
+    "Make an obtuse angle. Lay it on the right angle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said acute is inside and obtuse outside, which fills the less and greater blanks."
+ },
+ {
+  "lid": 4080,
+  "set": {
+   "concrete": [
+    "Make a tower of 7 cubes and a tower of 4 cubes.",
+    "Stand them side by side.",
+    "Compare the heights."
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Mark 4 and 7.",
+    "Find the number further right."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 7 > 4, the hidden answer."
+ },
+ {
+  "lid": 4081,
+  "set": {
+   "concrete": [
+    "Take 3 paper strips cut into fourths.",
+    "Shade the strips to match the picture.",
+    "Count the whole strips. Count the fourths left."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 2 wholes and 1 fourth, the hidden answer."
+ },
+ {
+  "lid": 4086,
+  "set": {
+   "concrete": [
+    "Write the 3 numbers on cards.",
+    "Sort the cards by the wholes.",
+    "Same wholes: compare the fourths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card sorted the wholes 1, 1, 2, which gives part of the order."
+ },
+ {
+  "lid": 4090,
+  "set": {
+   "concrete": [
+    "Write the 4 numbers on cards.",
+    "Sort the cards by the wholes, greatest first.",
+    "Same wholes: compare the eighths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the two 3s first and the eighths to compare, part of the hidden order."
+ },
+ {
+  "lid": 4092,
+  "set": {
+   "visual": [
+    "Point to the bar in box 5.",
+    "Count all the parts: 7.",
+    "Count the blue parts: 2.",
+    "Write the fraction: blue parts over all parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 2 over 7, the hidden answer."
+ },
+ {
+  "lid": 4093,
+  "set": {
+   "concrete": [
+    "Use the strip from the last problem.",
+    "Count the parts not colored."
+   ],
+   "visual": [
+    "Point to the bar in box 6.",
+    "Touch each white part and count.",
+    "Write the fraction: white parts over all parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted 5 and wrote 5 over 7, the hidden answer."
+ },
+ {
+  "lid": 4094,
+  "set": {
+   "visual": [
+    "Draw a bar in 8 parts.",
+    "Shade 3 parts.",
+    "Find the number that counts the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the numerator is 3, the hidden answer."
+ },
+ {
+  "lid": 4095,
+  "set": {
+   "concrete": [
+    "Fold 2 paper strips of the same length into 8 equal parts.",
+    "Shade 5 parts on one, 3 parts on the other.",
+    "Lay them together. Find the longer one."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Step was a question."
+ },
+ {
+  "lid": 4096,
+  "set": {
+   "concrete": [
+    "Fold 2 paper strips of the same length into 6 equal parts.",
+    "Shade 2 parts on one, 5 parts on the other.",
+    "Lay them together. Find the longer one."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Step was a question."
+ },
+ {
+  "lid": 4097,
+  "set": {
+   "concrete": [
+    "Fold 2 paper strips into 6 equal parts.",
+    "Shade 3 parts on one and 4 on the other.",
+    "Fold 2 paper strips into 8 equal parts.",
+    "Shade 5 parts on each.",
+    "Compare the strips."
+   ],
+   "visual": [
+    "Draw 2 bars of the same length in 6 parts.",
+    "Shade 3 parts and 4 parts.",
+    "Draw 2 bars in 8 parts.",
+    "Shade 5 parts of each.",
+    "Compare the lengths shaded."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 4098,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Take the printed fifths strip.",
+    "Shade 3 parts on each.",
+    "Lay them together. Find the longer one."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Step was a question."
+ },
+ {
+  "lid": 4102,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      1,
+      9
+     ],
+     "pieces": [
+      "7/9",
+      "2/9",
+      "4/9",
+      "1/9"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1,
+     "den": 9,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The tools showed the fractions already in order."
+ },
+ {
+  "lid": 4104,
+  "set": {
+   "concrete": [
+    "Take the printed fifths and sevenths strips.",
+    "Shade 4 parts on each.",
+    "Lay them together. Find the longer one."
+   ],
+   "visual": [
+    "Draw 2 bars of the same length: 5 parts and 7 parts.",
+    "Shade 4 of each.",
+    "Compare the size of 1 part in each bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card gave the because answer, fewer parts make bigger parts, and a step was a question."
+ },
+ {
+  "lid": 4105,
+  "set": {
+   "visual": [
+    "Find 18 and 24 on a number line.",
+    "Find the number further along."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 24 is greater, the hidden answer."
+ },
+ {
+  "lid": 4106,
+  "set": {
+   "concrete": [
+    "Make 4 rows of 6 tiles.",
+    "Count in 6s, one row at a time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 24, the hidden answer."
+ },
+ {
+  "lid": 4107,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line came with the 3 numbers marked, which showed the order."
+ },
+ {
+  "lid": 4110,
+  "set": {
+   "visual": [
+    "Write each row's count at the side: 3, 5, 8, 7, 5, 2.",
+    "Add the row counts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 30, the hidden answer."
+ },
+ {
+  "lid": 4111,
+  "set": {
+   "concrete": [
+    "Make each school with 25 tiles: 5 rows of 5.",
+    "Take away the garden tiles: 3 and 6.",
+    "Count what is left on each."
+   ],
+   "visual": [
+    "Count the green squares row by row.",
+    "Write each total.",
+    "Draw a bar for each total.",
+    "Find the difference."
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 5,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 22 and 19, and the bar model was loaded with them."
+ },
+ {
+  "lid": 4118,
+  "set": {
+   "concrete": [
+    "Build 27 and 21 with tens and ones.",
+    "The tens are the same: 2.",
+    "Compare the ones."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card wrote 7 > 1, which gives the > answer, on a line with two actions."
+ },
+ {
+  "lid": 4119,
+  "set": {
+   "concrete": [
+    "Build 6.51 with counters: 6 ones, 5 tenths, 1 hundredth.",
+    "Find the column the 5 is in.",
+    "Write the value of the 5."
+   ],
+   "visual": [
+    "Write 6.51 in an O t h chart.",
+    "Circle the column the 5 is in.",
+    "Read the name of that column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated the 5 is 0.5, 5 tenths, the hidden answer."
+ },
+ {
+  "lid": 4120,
+  "set": {
+   "concrete": [
+    "Put 4 one counters, 2 tenth counters and 3 hundredth counters in a chart.",
+    "Read the digits from left to right.",
+    "Write the number with a decimal point."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4.23, the hidden answer."
+ },
+ {
+  "lid": 4121,
+  "set": {
+   "concrete": [
+    "Build 1.47 and 0.76 with place value counters (ones, tenths, hundredths).",
+    "Start on the left. Compare the ones first.",
+    "Write <, > or =."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote 1.47 > 0.76, the hidden answer."
+ },
+ {
+  "lid": 4123,
+  "set": {
+   "visual": [
+    "Draw a 0.3 to 0.4 number line in hundredths.",
+    "Mark 0.34.",
+    "Every number to the right is greater."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 4127,
+  "set": {
+   "visual": [
+    "Draw the line.",
+    "Mark 2.5.",
+    "Mark 2.48, 2.6, 2.05, 3.1 and 2.52.",
+    "Circle the numbers to the right of 2.5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "lid": 4131,
+  "set": {
+   "concrete": [
+    "Build 509 with place value counters.",
+    "Count the hundred counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 5 hundreds, the hidden answer."
+ },
+ {
+  "lid": 4132,
+  "set": {
+   "concrete": [
+    "Build 352 and 523 with counters, one row each.",
+    "Compare the hundreds first: 3 and 5.",
+    "Circle the number with more hundreds."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named 523, the hidden answer."
+ },
+ {
+  "lid": 4133,
+  "set": {
+   "concrete": [
+    "Build 145 and 129 with counters.",
+    "Hundreds: 1 and 1, the same.",
+    "Compare the tens: 4 and 2."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 145 has more, which gives the > answer."
+ },
+ {
+  "lid": 4134,
+  "set": {
+   "concrete": [
+    "Build 3,195 and 3,591 with place value counters.",
+    "Thousands: the same.",
+    "Compare the hundreds: 1 and 5."
+   ],
+   "visual": [
+    "Look at the circled place: the hundreds.",
+    "Compare the hundreds digits."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 3,591 is greater and 1 hundred is less than 5 hundreds, the < answer."
+ },
+ {
+  "lid": 4135,
+  "set": {
+   "concrete": [
+    "Build 5,100 and 800 with place value counters.",
+    "Count the thousand counters in each number.",
+    "Compare the thousands."
+   ],
+   "visual": [
+    "Write 800 under 5,100, ones under ones.",
+    "Look at the Th box for 800."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 5,100 is greater and 800 has 0 thousands, the hidden answers."
+ },
+ {
+  "lid": 4136,
+  "set": {
+   "concrete": [
+    "Put a digit card 0 to 9 in the hundreds box.",
+    "Read the number. Compare it with 4,632.",
+    "Keep the cards that make it true."
+   ],
+   "visual": [
+    "Write 4,632 and 4,_38 digit under digit.",
+    "Try each digit in the box.",
+    "List the digits that work."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card listed 6, 7, 8, 9, the hidden answer, and a step was a question."
+ },
+ {
+  "lid": 4144,
+  "set": {
+   "concrete": [
+    "Make a tower of 9 cubes and a tower of 4 cubes.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Draw 2 bars: 9 and 4.",
+    "Shade the gap.",
+    "Count the squares in the gap."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 5, the hidden answer."
+ },
+ {
+  "lid": 4145,
+  "set": {
+   "concrete": [
+    "Put a ruler across the top of the bar.",
+    "Follow it to the scale.",
+    "Count in 2s up the scale to the ruler."
+   ],
+   "visual": [
+    "Point to the top of the bar.",
+    "Follow the line across to the scale.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 6 and read 6, the hidden answer."
+ },
+ {
+  "lid": 4146,
+  "set": {
+   "concrete": [
+    "Make a tower of 13 cubes and a tower of 6 cubes.",
+    "Stand them side by side.",
+    "Find the taller tower."
+   ],
+   "visual": [
+    "Mark 6 and 13 on a number line.",
+    "Find the number further along."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card said 13 is taller and greater, the hidden answer, in a question."
+ },
+ {
+  "lid": 4147,
+  "set": {
+   "concrete": [
+    "Put a ruler across the top of the banana bar.",
+    "Read the scale where the ruler meets it."
+   ],
+   "visual": [
+    "Follow the top of the bar to the scale with a finger.",
+    "Write the number on the bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 20, the hidden answer."
+ },
+ {
+  "lid": 4148,
+  "set": {
+   "concrete": [
+    "Make banana with 20 cubes and apple with 12 cubes.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Draw 2 bars: 20 and 12.",
+    "Shade the gap.",
+    "Count the gap."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 8, the hidden answer."
+ },
+ {
+  "lid": 4149,
+  "set": {
+   "concrete": [
+    "Make a cube tower for each fruit: 12, 20, 6, 8.",
+    "Join 12 and 8 to make 20.",
+    "Join all the towers into 1 long train.",
+    "Count in 10s and 1s."
+   ],
+   "visual": [
+    "Draw 1 long bar with 4 parts.",
+    "Add 12 + 8 first.",
+    "Add the other parts on, one at a time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted and added to 46, the hidden answer."
+ },
+ {
+  "lid": 4150,
+  "set": {
+   "visual": [
+    "Draw a bar of 46 split into 2 halves of 23.",
+    "Draw the banana bar of 20 under it.",
+    "Compare the 2 bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the banana bar is shorter, which gives the False answer."
+ },
+ {
+  "lid": 4155,
+  "set": {
+   "concrete": [
+    "Make each fruit with cubes.",
+    "Join 2 towers at a time.",
+    "Find the pair that makes 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Step was a question."
+ },
+ {
+  "lid": 4157,
+  "set": {
+   "concrete": [
+    "Cut out a paper rectangle.",
+    "Fold it down the middle, short side to short side.",
+    "Check if the 2 halves match."
+   ],
+   "visual": [
+    "Point to the rectangle in box 5.",
+    "Point to the dashed line down the middle.",
+    "Compare the 2 halves."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the halves match, Yes, the hidden answer."
+ },
+ {
+  "lid": 4158,
+  "set": {
+   "concrete": [
+    "Put a counter on the dot.",
+    "Slide it 1 square at a time to the line.",
+    "Count each slide."
+   ],
+   "visual": [
+    "Color each square between the dot and the line.",
+    "Count the colored squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 3, the hidden answer."
+ },
+ {
+  "lid": 4159,
+  "set": {
+   "concrete": [
+    "Make a square with 4 equal straws.",
+    "Make a rectangle with 2 long and 2 short straws.",
+    "Find the shape with 4 equal sides."
+   ],
+   "visual": [
+    "Draw a shape with 4 equal sides on grid paper.",
+    "Check each corner with a right angle checker."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card named the square, the hidden answer."
+ },
+ {
+  "lid": 4167,
+  "set": {
+   "concrete": [
+    "Build pattern A with counters.",
+    "Put a mirror on its line.",
+    "Check if the halves match.",
+    "Do the same for B and C."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Step was a question with two actions."
+ },
+ {
+  "lid": 4175,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The clocks opened with the hands already on 4:30, the hidden answer."
+ },
+ {
+  "lid": 4187,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Write 6 in the hundreds.",
+    "Fill the tens and ones.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card wrote the zeros of 600, the hidden answer, on a line with two actions."
+ },
+ {
+  "lid": 4188,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Show QR 2 and 30 dh in the chart.",
+    "Show 905 dh below it.",
+    "Hundreds are riyals. Tens and ones are dirhams."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 2 hundreds and 3 tens, which is 230, the hidden answer."
+ },
+ {
+  "lid": 4193,
+  "set": {
+   "visual": [
+    "Draw an H T O chart.",
+    "Show QR 4 and 5 dh in the chart.",
+    "Show 450 below it.",
+    "Compare the tens."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "digits": 450
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and chart gave 405 dh, the hidden answer."
+ },
+ {
+  "lid": 4239,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "The number line came with the jump of 8 already landing on 20, the hidden answer."
+ },
+ {
+  "lid": 4243,
+  "set": {
+   "visual": [
+    "Point to the clock and the moon on the slide.",
+    "Read the clock time.",
+    "Draw a day line.",
+    "Mark the hour.",
+    "Jump on 12 hours."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Three actions on one line."
+ },
+ {
+  "lid": 4246,
+  "set": {
+   "concrete": [
+    "Put a counter on 23 on your printed day line.",
+    "Move it on to the end of the day.",
+    "Look at the start and the end of the line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      23
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools pointed to 0 as where the new day begins, the hidden answer 00:00."
+ }
+]

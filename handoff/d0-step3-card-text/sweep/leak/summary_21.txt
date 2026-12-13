@@ -1,0 +1,9 @@
+Chunk 21 (lids 4251 to 4446)
+Items checked: 196
+Items changed: 117
+Kinds:
+  math: 79
+  picture: 0
+  steps: 54
+  tool: 17
+  wording: 1

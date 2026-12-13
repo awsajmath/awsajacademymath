@@ -1,0 +1,2892 @@
+[
+ {
+  "lid": 3244,
+  "set": {
+   "concrete": [
+    "Make a triangle on a geoboard with a band.",
+    "Put a counter on each side as you trace it.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Put a dot on one vertex. Check off each side as you go around once.",
+    "Write the number of sides by the shape.",
+    "Write the name of the shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 3 sides and the name triangle, and the tool showed the name."
+ },
+ {
+  "lid": 3245,
+  "set": {
+   "concrete": [
+    "Put a counter on each corner of a square card.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Touch each vertex as you count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 4 vertices and the tools numbered every vertex."
+ },
+ {
+  "lid": 3246,
+  "set": {
+   "concrete": [
+    "Make shape B on a geoboard with a band.",
+    "Run a finger around it back to the start.",
+    "Look for a gap."
+   ],
+   "visual": [
+    "Trace shape A with a finger. Look for a gap.",
+    "Trace shape B with a finger. Look for a gap.",
+    "Circle the shape that joins up."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said B is closed, the answer to question 7."
+ },
+ {
+  "lid": 3247,
+  "set": {
+   "concrete": [
+    "Make the shape on a geoboard with a band.",
+    "Put a counter on each side as you trace it.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Put a dot on one vertex. Check off each side as you go around once.",
+    "Write the number of sides by the shape.",
+    "Write the name of the shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 5 sides and pentagon on the You Do slide, and the tool showed the name."
+ },
+ {
+  "lid": 3248,
+  "set": {
+   "concrete": [
+    "Put a counter on each side of a pentagon card.",
+    "Put a counter on each vertex.",
+    "Count the counters on the sides.",
+    "Count the counters on the vertices."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 5 and 5 and the tools numbered every side and vertex."
+ },
+ {
+  "lid": 3249,
+  "set": {
+   "concrete": [
+    "Lay out shape cards like A, B and C.",
+    "Count the sides of each card: 4, 5, 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "pentagon",
+      "hexagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "pentagon",
+      "hexagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools named the three shapes, the hidden answer."
+ },
+ {
+  "lid": 3256,
+  "set": {
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Point to the dashed edges on B.",
+    "Circle the shape that is solid."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "circle"
+     ],
+     "hideNames": true
+    },
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said B is 3D and the tool named the square face."
+ },
+ {
+  "lid": 3257,
+  "set": {
+   "concrete": [
+    "Press a cube face on paper and trace it.",
+    "Count the sides.",
+    "Check if the sides are equal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square",
+     "hideNames": true
+    }
+   ],
+   "visual": [
+    "Trace each side with a finger.",
+    "Check if the sides are equal.",
+    "Write the name of the shape."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said the face is a square and the tools showed the name."
+ },
+ {
+  "lid": 3258,
+  "set": {
+   "concrete": [
+    "Trace a rectangle card with a finger.",
+    "Count each side."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "rectangle"
+    }
+   ],
+   "visual": [
+    "Write a number on each side as you count."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "rectangle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted to 4 sides and the tools numbered every side."
+ },
+ {
+  "lid": 3259,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube",
+     "show": [
+      "faces2d"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the cube on the slide.",
+    "Point to the dashed edges: they are hidden.",
+    "Count the edges: on top, on the bottom, then up the sides."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 12 edges and the tools numbered every edge."
+ },
+ {
+  "lid": 3260,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ],
+     "hideNames": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "sphere"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed the name sphere, the hidden answer."
+ },
+ {
+  "lid": 3261,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular prism",
+     "show": [
+      "faces2d"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the prism on the slide.",
+    "Count the triangle faces.",
+    "Count the rectangle faces."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "triangular prism"
+     ],
+     "show": [
+      "faces2d"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Tools numbered every face, edge and vertex, and the card gave the face count."
+ },
+ {
+  "lid": 3262,
+  "set": {
+   "concrete": [
+    "Hold a cube and a square card.",
+    "Press a cube face on the card.",
+    "Check if they match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cube"
+    }
+   ],
+   "visual": [
+    "Point to the cube on the slide.",
+    "Draw one face of the cube beside it.",
+    "Write the name of the face."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "show": [
+      "sides"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said the cube is 3D with square faces, the hidden answer."
+ },
+ {
+  "lid": 3263,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cuboid",
+     "show": [
+      "faces2d"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools numbered every face, edge and vertex, the hidden answer."
+ },
+ {
+  "lid": 3264,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shape": "cylinder"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools numbered the 2 flat faces, the hidden answer."
+ },
+ {
+  "lid": 3266,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "square pyramid"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cuboid",
+      "square pyramid"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools numbered every face, edge and vertex, the table answers."
+ },
+ {
+  "lid": 3268,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cylinder"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes3d",
+     "shapes": [
+      "cube",
+      "square pyramid",
+      "cylinder"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools numbered every face, edge and vertex, so the clue match showed at once."
+ },
+ {
+  "lid": 3270,
+  "set": {
+   "concrete": [
+    "Read the table: find Noor’s row.",
+    "Read across to the number."
+   ],
+   "visual": [
+    "Point to Noor.",
+    "Slide your finger right to the number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 6, the hidden answer, and had two actions on one line."
+ },
+ {
+  "lid": 3271,
+  "set": {
+   "concrete": [
+    "Lay a crayon on a ruler with one end on 0.",
+    "Count the inch spaces."
+   ],
+   "visual": [
+    "Point to the crayon on the slide ruler.",
+    "Count the inch spaces from 0."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 3 inches, the hidden answer."
+ },
+ {
+  "lid": 3272,
+  "set": {
+   "concrete": [
+    "Lay the marker on a ruler with one end on 0.",
+    "Find the end: it is between 3 and 4.",
+    "Decide which number the end is closer to."
+   ],
+   "visual": [
+    "Point to the end of the marker on the slide ruler.",
+    "Find the middle of 3 and 4.",
+    "Decide which number the end is closer to."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated about 4 inches, the hidden answer."
+ },
+ {
+  "lid": 3274,
+  "set": {
+   "concrete": [
+    "Cut a paper strip for each length in the table.",
+    "Line up the strips from the same start.",
+    "Find the longest strip."
+   ],
+   "visual": [
+    "Draw a bar for each row, from the same start.",
+    "Compare the bars.",
+    "Circle the object with the longest bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the ribbon is longest, the hidden answer."
+ },
+ {
+  "lid": 3275,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 5,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Ruler was in inches but the slide measures in cm."
+ },
+ {
+  "lid": 3276,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 24, 25, 24, 24, 23.",
+    "Sort the notes into piles.",
+    "Find the biggest pile."
+   ],
+   "visual": [
+    "Make a tally for 23, 24 and 25.",
+    "Find the longest tally."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "23 in",
+      "24 in",
+      "25 in"
+     ],
+     "counts": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 24 is the biggest pile and the tally was loaded with the counts."
+ },
+ {
+  "lid": 3278,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Length (in)"
+     ],
+     "rows": [
+      "brush",
+      "marker",
+      "straw"
+     ],
+     "data": [
+      [
+       7
+      ],
+      [
+       "?"
+      ],
+      [
+       6
+      ]
+     ],
+     "corner": "Object",
+     "answers": [
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Table tool showed the marker length 5 at once."
+ },
+ {
+  "lid": 3283,
+  "set": {
+   "concrete": [
+    "Lay out 6 ten rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 6 sticks.",
+    "Write the 10s under them as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 60, the hidden answer."
+ },
+ {
+  "lid": 3284,
+  "set": {
+   "concrete": [
+    "Put 3 cubes on each of 4 plates.",
+    "Count in 3s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 12, the hidden answer."
+ },
+ {
+  "lid": 3285,
+  "set": {
+   "concrete": [
+    "Count out 15 counters.",
+    "Make groups of 5.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Draw 15 dots in rows of 5.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3 groups, the hidden answer."
+ },
+ {
+  "lid": 3286,
+  "set": {
+   "concrete": [
+    "Put 4 cubes on each of 2 plates.",
+    "Count the cubes.",
+    "Swap every cube for a ten rod.",
+    "Count the rods in tens."
+   ],
+   "visual": [
+    "Point to the 2 circles on the slide.",
+    "Point to the 4 rods in each circle.",
+    "Count in tens."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8 and 80, the hidden answers."
+ },
+ {
+  "lid": 3287,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 5 plates.",
+    "Count the cubes.",
+    "Swap every cube for a ten rod.",
+    "Count the rods in tens."
+   ],
+   "visual": [
+    "Draw 5 circles with 2 ten sticks in each.",
+    "Count the sticks in tens.",
+    "Write the answer to 5 × 20."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 10 and 100, the hidden answers."
+ },
+ {
+  "lid": 3288,
+  "set": {
+   "concrete": [
+    "Count out 8 ten rods: 80.",
+    "Share them onto 2 plates.",
+    "Count the rods on one plate."
+   ],
+   "visual": [
+    "Draw a bar of 8 tens split into 2 equal parts.",
+    "Count the tens in one part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 rods and 40, the hidden answers."
+ },
+ {
+  "lid": 3289,
+  "set": {
+   "concrete": [
+    "Put 3 cubes on each of 6 plates.",
+    "Count the cubes.",
+    "Swap every cube for a ten rod.",
+    "Count the rods in tens."
+   ],
+   "visual": [
+    "Draw 6 circles with 3 ten sticks in each.",
+    "Count the sticks in tens.",
+    "Write the answer to 6 × 30."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 18 and 180, the hidden answers."
+ },
+ {
+  "lid": 3290,
+  "set": {
+   "concrete": [
+    "Build 4 × 90: 4 plates of 9 rods.",
+    "Count the rods in tens.",
+    "Share 12 rods onto 4 plates.",
+    "Count the rods on one plate in tens.",
+    "Build 6 plates of 3 rods and 3 plates of 6 rods.",
+    "Count each set of rods in tens."
+   ],
+   "visual": [
+    "Draw 4 circles with 9 sticks in each.",
+    "Count the sticks in tens.",
+    "Draw a bar of 12 tens in 4 equal parts.",
+    "Count the tens in one part.",
+    "Draw 6 circles of 3 sticks and 3 circles of 6 sticks.",
+    "Count each set in tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Card gave true, false, true with the totals, the hidden answers."
+ },
+ {
+  "lid": 3291,
+  "set": {
+   "visual": [
+    "Draw 4 circles with 2 ten sticks in each.",
+    "Count the sticks in tens."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed an aside in brackets."
+ },
+ {
+  "lid": 3296,
+  "set": {
+   "concrete": [
+    "Lay 4 rods: 40.",
+    "Add rods one at a time: 50, 60.",
+    "Add 1 more rod.",
+    "Count the rods in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 40 to 70.",
+    "Jump 10 from 40, then 10 from 50.",
+    "Jump 10 more from 60.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "step": 10,
+     "labels": [
+      40,
+      50,
+      60
+     ],
+     "jumps": [
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools counted on to 70, the hidden answer."
+ },
+ {
+  "lid": 3297,
+  "set": {
+   "concrete": [
+    "Line up 10 cubes.",
+    "Join them into a stick.",
+    "Lay it by a rod.",
+    "Compare the lengths."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 10
+    }
+   ],
+   "visual": [
+    "Point to the 10 cubes on the slide.",
+    "Circle them.",
+    "Write how many tens."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 1 ten, the hidden answer, and the tool built the ten."
+ },
+ {
+  "lid": 3298,
+  "set": {
+   "concrete": [
+    "Build 1 ten and 4 ones: 1 rod and 4 cubes.",
+    "Touch the rod: 10.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Draw 1 line and 4 dots.",
+    "Write the digit for the tens.",
+    "Write the digit for the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 14, the hidden answer."
+ },
+ {
+  "lid": 3299,
+  "set": {
+   "concrete": [
+    "Build 41 with rods and cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count the rods.",
+    "Count the cubes."
+   ],
+   "visual": [
+    "Draw 41 with lines and dots.",
+    "Cross out 1 line.",
+    "Draw 10 more dots.",
+    "Count the lines and dots."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 4 tens and 1 one and 3 tens and 11 ones, the hidden answers."
+ },
+ {
+  "lid": 3300,
+  "set": {
+   "concrete": [
+    "Build 43 with rods and cubes.",
+    "Touch each rod and count in 10s.",
+    "Count on the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Count the lines in the picture in 10s.",
+    "Count on the dots.",
+    "Draw 43 with lines and dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 4 tens and 3 ones and the number 43, the hidden answers."
+ },
+ {
+  "lid": 3301,
+  "set": {
+   "concrete": [
+    "Build the number on the slide with rods and cubes.",
+    "Touch each rod and count in 10s.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Draw 5 lines and 6 dots.",
+    "Write the digit for the tens.",
+    "Write the digit for the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 56, the hidden answer."
+ },
+ {
+  "lid": 3302,
+  "set": {
+   "concrete": [
+    "Lay a rod for each group of 10 beads.",
+    "Lay a cube for each bead left over.",
+    "Touch each rod and count in 10s.",
+    "Count on the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a line for each group of 10 beads.",
+    "Draw a dot for each bead left over.",
+    "Count the lines and the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 3 tens and 7 ones and 37, the hidden answers."
+ },
+ {
+  "lid": 3303,
+  "set": {
+   "concrete": [
+    "Build the number on the slide with rods and cubes.",
+    "Touch each rod and count in 10s.",
+    "Count on the cubes."
+   ],
+   "visual": [
+    "Point to the 6 lines on the slide.",
+    "Point to the 4 dots.",
+    "Write the digit for the tens.",
+    "Write the digit for the ones."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 64, the hidden answer."
+ },
+ {
+  "lid": 3304,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools were loaded with 5 tens and 2 ones, the drawing the student must make."
+ },
+ {
+  "lid": 3306,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools were loaded with 5 tens and 0 ones, the hidden answer."
+ },
+ {
+  "lid": 3307,
+  "set": {
+   "concrete": [
+    "Build 47 with rods and cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Count the rods and the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 47 with lines and dots.",
+    "Cross out 1 line.",
+    "Draw 10 more dots.",
+    "Count the lines and the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools gave 7 ones, the first hidden answer."
+ },
+ {
+  "lid": 3311,
+  "set": {
+   "concrete": [
+    "Lay out 6 ten rods. They are the 6 boxes.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 6 sticks.",
+    "Write the 10s under them as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 60, the hidden answer."
+ },
+ {
+  "lid": 3312,
+  "set": {
+   "concrete": [
+    "Lay out 4 hundred flats.",
+    "Count the flats in 100s."
+   ],
+   "visual": [
+    "Point to each flat on the slide.",
+    "Count in 100s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 400, the hidden answer."
+ },
+ {
+  "lid": 3313,
+  "set": {
+   "concrete": [
+    "Lay 10 rods side by side.",
+    "Put them on a hundred flat.",
+    "Check if they cover it exactly."
+   ],
+   "concrete_tool": [
+    {
+     "k": "bundles",
+     "tens": 10,
+     "ones": 0
+    }
+   ],
+   "visual": [
+    "Draw 10 sticks side by side.",
+    "Count the sticks in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card said 10 tens is 100 and the tool loaded 100 as a flat."
+ },
+ {
+  "lid": 3314,
+  "set": {
+   "concrete": [
+    "Build 214 with 2 flats, 1 rod and 4 cubes: the pieces you see.",
+    "Add flats, rods and cubes until you have 327.",
+    "Count the pieces you added."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 113, the hidden answer."
+ },
+ {
+  "lid": 3315,
+  "set": {
+   "concrete": [
+    "Build 200, 70 and 5 with base 10.",
+    "Push them together.",
+    "Count the blocks: 100s, then 10s, then 1s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the parts 200, 70 and 5 on the slide.",
+    "Write the whole in the top circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 275 and the tool was loaded with 275."
+ },
+ {
+  "lid": 3316,
+  "set": {
+   "concrete": [
+    "Build the number on the slide with flats, rods and cubes.",
+    "Count the flats in 100s.",
+    "Count on the rods in 10s.",
+    "Count on the cubes in 1s."
+   ],
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write a digit under each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 431, the hidden answer."
+ },
+ {
+  "lid": 3317,
+  "set": {
+   "visual": [
+    "Draw a place value chart.",
+    "Draw squares, sticks and dots in the columns.",
+    "Write a digit under each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 529, the hidden answer."
+ },
+ {
+  "lid": 3318,
+  "set": {
+   "concrete": [
+    "Put 2 counters of 100 on a place value chart. They are the boxes.",
+    "Put 7 counters of 10. They are the bags.",
+    "Put no counters of 1.",
+    "Read the number."
+   ],
+   "visual": [
+    "Draw an H T O chart.",
+    "Write how many hundreds, tens and ones in the columns."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 270, the hidden answer."
+ },
+ {
+  "lid": 3320,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool was loaded with the whole 527, the hidden answer."
+ },
+ {
+  "lid": 3321,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools were loaded with 540 in blocks, the drawing the student must make."
+ },
+ {
+  "lid": 3323,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool was loaded with 222, the hidden answer."
+ },
+ {
+  "lid": 3325,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools were loaded with 307 in blocks, showing the 0 tens answer."
+ },
+ {
+  "lid": 3326,
+  "set": {
+   "concrete": [
+    "Stand up. Make 4 quarter turns.",
+    "Check which way you face."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 4,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the result of the turn and the tool showed the turn name."
+ },
+ {
+  "lid": 3327,
+  "set": {
+   "concrete": [
+    "Hold a book. Touch each corner.",
+    "Count the corners."
+   ],
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Touch each corner as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 4 corners, the hidden answer."
+ },
+ {
+  "lid": 3328,
+  "set": {
+   "concrete": [
+    "Stand up. Make 2 quarter turns.",
+    "Check which way you face."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the result of the turn and the tool showed the turn name half."
+ },
+ {
+  "lid": 3329,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again: a right-angle checker.",
+    "Put its corner on the angle's corner.",
+    "Line up 1 side of the checker with 1 line.",
+    "Check if the other side fits exactly."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the checker fits, a right angle, the hidden answer."
+ },
+ {
+  "lid": 3330,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again: a right-angle checker.",
+    "Put its corner on the angle's corner.",
+    "Line up 1 side of the checker with 1 line.",
+    "Check if the other side fits exactly."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the angle is smaller, the hidden answer."
+ },
+ {
+  "lid": 3331,
+  "set": {
+   "concrete": [
+    "Hold a card square.",
+    "Test each corner with the right-angle checker.",
+    "Put a sticker on each corner that fits.",
+    "Count the stickers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square"
+    }
+   ],
+   "visual": [
+    "Point to each corner of the square on the slide.",
+    "Mark each square corner with the square symbol.",
+    "Count the symbols."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted 4 right angles and the tools marked every right angle."
+ },
+ {
+  "lid": 3335,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "right triangle"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "right triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools marked the right angle, the hidden answer."
+ },
+ {
+  "lid": 3336,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Draw a circle in quarters.",
+    "Shade 1 quarter.",
+    "Shade 1 more quarter.",
+    "Compare it with a half turn."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool said 2 quarter turns make a half turn, one hidden answer."
+ },
+ {
+  "lid": 3338,
+  "set": {
+   "concrete": [
+    "Set a clock like the one on the slide.",
+    "Look at where the long hand points.",
+    "Look at where the short hand points."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the red long hand.",
+    "Point to the blue short hand.",
+    "Say the number each hand points to."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said to set 4 o'clock, the answer to question 5."
+ },
+ {
+  "lid": 3339,
+  "set": {
+   "concrete": [
+    "Set a clock like the one on the slide.",
+    "Look at where the long hand points.",
+    "Look at where the short hand points."
+   ],
+   "visual": [
+    "Point to the red long hand.",
+    "Say the number it points to.",
+    "Point to the blue short hand.",
+    "Say the number it is just past."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said to set 2:30, the answer to question 6."
+ },
+ {
+  "lid": 3340,
+  "set": {
+   "concrete": [
+    "Hold up 10 fingers.",
+    "Fold down 1.",
+    "Count the fingers still up."
+   ],
+   "visual": [
+    "Draw a number track from 1 to 12.",
+    "Put your finger on 10.",
+    "Step back 1 box.",
+    "Read the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 9, the hidden answer."
+ },
+ {
+  "lid": 3341,
+  "set": {
+   "concrete": [
+    "Set a Roman clock like the one on the slide.",
+    "Look at where the long hand points.",
+    "Look at where the short hand points."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card said to set half past 7, the hidden answer, with two actions on one line."
+ },
+ {
+  "lid": 3342,
+  "set": {
+   "concrete": [
+    "Build II with straws.",
+    "Build V with 2 straws in a V.",
+    "Build X with 2 crossed straws.",
+    "Find each one on a Roman clock."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave 2 straws for II, the first hidden answer."
+ },
+ {
+  "lid": 3343,
+  "set": {
+   "concrete": [
+    "Build VIII with straws: V and 3 straws after it.",
+    "Find VIII on a Roman clock face.",
+    "Read the number beside it."
+   ],
+   "visual": [
+    "Draw V and 3 lines.",
+    "Add 5 and 3."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8, the hidden answer."
+ },
+ {
+  "lid": 3345,
+  "set": {
+   "concrete": [
+    "Build IIII with 4 straws.",
+    "Find 4 on the Roman clock.",
+    "Compare it with your straws."
+   ],
+   "visual": [
+    "Draw V.",
+    "Put I before it.",
+    "Say the number it shows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 = IV, the hidden answer."
+ },
+ {
+  "lid": 3352,
+  "set": {
+   "concrete": [
+    "Make 2 groups of 5 counters.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10, the hidden answer."
+ },
+ {
+  "lid": 3353,
+  "set": {
+   "concrete": [
+    "Put out 3 ten rods.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 3 sticks.",
+    "Write the 10s under them as you count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card counted to 30, the hidden answer, and had an aside in brackets."
+ },
+ {
+  "lid": 3354,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3 equal parts.",
+    "Count the parts."
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Touch each part as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3 parts, the hidden answer."
+ },
+ {
+  "lid": 3355,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes.",
+    "Make 2 towers of 6 cubes for twice.",
+    "Count the cubes in the 2 towers.",
+    "Compare with 8."
+   ],
+   "visual": [
+    "Point to the bar of 6.",
+    "Point to the twice bar: 6 and 6.",
+    "Add the parts.",
+    "Compare with 8."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 12, not 8, the hidden answer."
+ },
+ {
+  "lid": 3358,
+  "set": {
+   "concrete": [
+    "Put 1 rod for Annie: 10.",
+    "Put 3 rods for Ron: 30.",
+    "Line them up at one end.",
+    "Count Ron's extra rods in 10s."
+   ],
+   "visual": [
+    "Draw a bar of 10 for Annie.",
+    "Draw 3 bars of 10 for Ron below it.",
+    "Circle Ron's extra part.",
+    "Count the extra part in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 20 more, the hidden answer."
+ },
+ {
+  "lid": 3366,
+  "set": {
+   "concrete": [
+    "Make 2 pairs of cubes: 4.",
+    "Add 1 pair at a time.",
+    "Count all in 2s each time."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 10.",
+    "Start on 4.",
+    "Jump 2 at a time.",
+    "Write the numbers you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted on to 8 and 10, the hidden answers."
+ },
+ {
+  "lid": 3367,
+  "set": {
+   "concrete": [
+    "Put 3, 3 and 2 counters on 3 paper circles.",
+    "Line up each group in a row.",
+    "Compare the rows."
+   ],
+   "visual": [
+    "Point to each circle on the slide.",
+    "Count the red dots in each: 3, 3, 2.",
+    "Check if every group has the same number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the groups are not equal, the hidden answer."
+ },
+ {
+  "lid": 3368,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count in 5s."
+   ],
+   "visual": [
+    "Draw 3 circles with 5 dots in each.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 15, the hidden answer."
+ },
+ {
+  "lid": 3369,
+  "set": {
+   "concrete": [
+    "Take 30 counters and 5 paper circles.",
+    "Deal 1 counter into each circle, again and again.",
+    "Stop when none are left.",
+    "Count 1 circle."
+   ],
+   "visual": [
+    "Point to 30 above the bar.",
+    "Count the 5 equal parts.",
+    "Find the number for each part so the 5 parts make 30."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 6, the hidden answer."
+ },
+ {
+  "lid": 3370,
+  "set": {
+   "concrete": [
+    "Put 20 counters. They are the children.",
+    "Move 5 counters at a time onto a paper circle.",
+    "Count the circles."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump 5 at a time from 0 to 20.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4 teams, the hidden answer."
+ },
+ {
+  "lid": 3373,
+  "set": {
+   "concrete": [
+    "Build 35: 3 cube sticks of 10 and 5 cubes.",
+    "Snap off 5 cubes at a time onto a paper circle.",
+    "Count the circles."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 35.",
+    "Jump 5 at a time from 0 to 35.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7 groups, the hidden answer."
+ },
+ {
+  "lid": 3374,
+  "set": {
+   "concrete": [
+    "Put 16 counters. They are the stickers.",
+    "Two students are Dana and the friend.",
+    "Deal 1 counter to each, again and again.",
+    "Count each pile."
+   ],
+   "visual": [
+    "Draw a bar with 16 on top.",
+    "Split it into 2 equal parts.",
+    "Find the number for each part so the 2 parts make 16."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 8, the hidden answer."
+ },
+ {
+  "lid": 3381,
+  "set": {
+   "concrete": [
+    "Find the pencil row in the table.",
+    "Read across to the length.",
+    "Measure that many inches on a ruler.",
+    "Cut a paper strip that long: it is as long as the pencil."
+   ],
+   "visual": [
+    "Point to pencil.",
+    "Slide your finger right to the length."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 6, the hidden answer, and had two actions on one line."
+ },
+ {
+  "lid": 3382,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a printed number line, 2 to 7.",
+    "Jump the counter 1 mark at a time.",
+    "Stop where the slide arrow is.",
+    "Read the number under the counter."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 7,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 5,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the red arrow on the number line.",
+    "Count the marks from 2 to the arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 7,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 5,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 5 and the tools marked 5, the hidden answer."
+ },
+ {
+  "lid": 3383,
+  "set": {
+   "concrete": [
+    "Write the 5 numbers on cards: 4, 6, 4, 5, 4.",
+    "Put each card above its number on a desk number line, 3 to 7.",
+    "Count the cards above 4."
+   ],
+   "visual": [
+    "Draw a number line from 3 to 7.",
+    "Draw an X above the number for 4, 6, 4, 5 and 4.",
+    "Count the Xs above 4."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 3, the hidden answer."
+ },
+ {
+  "lid": 3384,
+  "set": {
+   "concrete": [
+    "Put a cube for each X on your desk number line, 1 to 5.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Touch every X once as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7 leaves, the hidden answer."
+ },
+ {
+  "lid": 3385,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 6, 8, 6.",
+    "Put each note above its number on your desk number line, 5 to 9.",
+    "Stack notes on the same number."
+   ],
+   "visual_tool": [
+    {
+     "k": "lineplot",
+     "from": 5,
+     "to": 9,
+     "den": 1,
+     "data": []
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and line plot tool gave the Xs the student must draw."
+ },
+ {
+  "lid": 3386,
+  "set": {
+   "concrete": [
+    "Make the line plot on your desk: a printed line from 3 to 7.",
+    "Put a cube on the line for each X.",
+    "Count the cubes above 5."
+   ],
+   "visual": [
+    "Find 5 on the line.",
+    "Touch each X above it as you count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 3 crayons, the hidden answer, and had two actions on one line."
+ },
+ {
+  "lid": 3387,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 2, 3, 3, 4.",
+    "Put each note above its number on your desk number line, 1 to 5.",
+    "Stack notes on the same number."
+   ],
+   "visual_tool": [
+    {
+     "k": "lineplot",
+     "from": 1,
+     "to": 5,
+     "den": 1,
+     "data": []
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and line plot tool gave the Xs the student must draw."
+ },
+ {
+  "lid": 3388,
+  "set": {
+   "concrete": [
+    "Write each length on a sticky note: 6, 8, 7, 8, 8, 6.",
+    "Put each note above its number on your desk number line, 5 to 9.",
+    "Stack notes on the same number."
+   ],
+   "visual_tool": [
+    {
+     "k": "lineplot",
+     "from": 5,
+     "to": 9,
+     "den": 1,
+     "data": []
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and line plot tool gave the Xs the student must draw."
+ },
+ {
+  "lid": 3389,
+  "set": {
+   "concrete": [
+    "Put a cube for each X on your desk number line, 4 to 8.",
+    "Count the cubes on 7.",
+    "Count the cubes on 5.",
+    "Line up the 2 stacks.",
+    "Count the extra cubes on 7."
+   ],
+   "visual": [
+    "Count the Xs above 7.",
+    "Count the Xs above 5.",
+    "Subtract the smaller count from the bigger count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 2 more, the hidden answer."
+ },
+ {
+  "lid": 3393,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 2,
+     "to": 6,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line tool marked 4, the hidden answer."
+ },
+ {
+  "lid": 3396,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Take away 2 rods.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Mark 45 on a number line.",
+    "Jump back 1 ten.",
+    "Jump back 1 more ten.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       45,
+       35,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 25 and the jump landed on 25, the hidden answer."
+ },
+ {
+  "lid": 3397,
+  "set": {
+   "concrete": [
+    "Cut a 12 cm paper strip.",
+    "Cut a 9 cm paper strip.",
+    "Line up the left ends.",
+    "Find the strip that sticks out."
+   ],
+   "visual": [
+    "Draw 2 bars from the same start.",
+    "Circle the longer bar."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card said 12 cm is longer, the hidden answer."
+ },
+ {
+  "lid": 3398,
+  "set": {
+   "concrete": [
+    "Make a tower of 20 cubes.",
+    "Break off 12 cubes.",
+    "Count the cubes left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 20
+    }
+   ],
+   "visual": [
+    "Point to 20 on top of the bar.",
+    "Point to 12 and the ? below.",
+    "Find 20 − 12."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 8 and the cube tool showed a tower of 8."
+ },
+ {
+  "lid": 3399,
+  "set": {
+   "concrete": [
+    "Cut an 8 cm paper strip for the crayon.",
+    "Cut a 15 cm paper strip for the pencil.",
+    "Line up the left ends.",
+    "Measure the part that sticks out."
+   ],
+   "visual": [
+    "Point to the crayon bar: 8.",
+    "Point to the pencil bar: 15.",
+    "Point to the ? gap.",
+    "Find 15 − 8."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 7 cm, the hidden answer."
+ },
+ {
+  "lid": 3400,
+  "set": {
+   "concrete": [
+    "Cut a 2 inch paper strip for the eraser.",
+    "Cut a 6 inch paper strip for the marker.",
+    "Line up the left ends.",
+    "Measure the part that sticks out."
+   ],
+   "visual": [
+    "Point to the marker: it ends at 6.",
+    "Point to the eraser: it ends at 2.",
+    "Count on from 2 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 1,
+     "labels": [
+      0,
+      2,
+      6
+     ],
+     "jumps": [
+      [
+       2,
+       6,
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 4 inches and the jump was labeled +4, the hidden answer."
+ },
+ {
+  "lid": 3401,
+  "set": {
+   "concrete": [
+    "Put a counter on 17 on a printed number line, 0 to 60.",
+    "Jump 3 to 20.",
+    "Jump 30 to 50.",
+    "Jump 4 to 54.",
+    "Add the jumps."
+   ],
+   "visual": [
+    "Point to the dot at 17 and the flag at 54.",
+    "Draw an open number line from 17 to 54.",
+    "Jump 3, then 30, then 4.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 37 m, the hidden answer."
+ },
+ {
+  "lid": 3402,
+  "set": {
+   "concrete": [
+    "Cut a 47 cm paper strip for Fatima.",
+    "Measure 9 cm from one end and cut it off.",
+    "Measure the rest."
+   ],
+   "visual": [
+    "Point to Fatima's bar: 47.",
+    "Point to the 9 at the end of Fatima's bar.",
+    "Find 47 − 9."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Card stated 38 cm, the hidden answer, and put the 9 on the wrong bar."
+ },
+ {
+  "lid": 3408,
+  "set": {
+   "concrete": [
+    "Put 10 counters on a ten frame.",
+    "Cover 6 of them.",
+    "Count the ones you can see."
+   ],
+   "visual": [
+    "Point to 10 on top of the bar.",
+    "Point to 6 and the ? below.",
+    "Find 10 − 6."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4, the hidden answer."
+ },
+ {
+  "lid": 3409,
+  "set": {
+   "concrete": [
+    "Make 2 piles of counters.",
+    "Push them together.",
+    "Say if you added or took away."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said add, the hidden answer."
+ },
+ {
+  "lid": 3410,
+  "set": {
+   "concrete": [
+    "Build 35 with rods and cubes.",
+    "Add rods until you have 55.",
+    "Count the rods you added in 10s."
+   ],
+   "visual": [
+    "Draw a number line from 35 to 55.",
+    "Jump in 10s from 35 to 55.",
+    "Count the jumps in 10s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 20, the hidden answer."
+ },
+ {
+  "lid": 3411,
+  "set": {
+   "concrete": [
+    "Put 40 dh in play coins: 25, 10 and 5 dh.",
+    "Put a 65 dh price card beside it.",
+    "Add coins to reach 65.",
+    "Count the coins you added."
+   ],
+   "visual": [
+    "Point to Lee's bar: 40.",
+    "Point to the Toy bar: 65.",
+    "Point to the ? gap.",
+    "Find 65 − 40."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 25 dh, the hidden answer."
+ },
+ {
+  "lid": 3412,
+  "set": {
+   "concrete": [
+    "Build 25 with 2 rods and 5 cubes. They are the birds left.",
+    "Build 12 with 1 rod and 2 cubes. They flew away.",
+    "Push them together: all the birds at first.",
+    "Count the rods, then the cubes."
+   ],
+   "visual": [
+    "Point to the ? on top: the birds at first.",
+    "Point to the parts 12 and 25.",
+    "Add the parts to find ?."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 37, the hidden answer."
+ },
+ {
+  "lid": 3414,
+  "set": {
+   "concrete": [
+    "Build 38 with 3 ten rods and 8 cubes.",
+    "Add cubes to make 40.",
+    "Add rods to make 60.",
+    "Count what you added."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card stated 22, the hidden answer, and had two actions on one line."
+ },
+ {
+  "lid": 3415,
+  "set": {
+   "visual": [
+    "Write ? in the top of the bar.",
+    "Write 26 and 48 in the parts below.",
+    "Add the parts to find ?."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 74, the hidden answer."
+ },
+ {
+  "lid": 3423,
+  "set": {
+   "concrete": [
+    "Turn the long hand of a clock once around.",
+    "Count in 5s as it passes each number."
+   ],
+   "visual": [
+    "Draw a clock face.",
+    "Write the 5s around the outside, starting with 5 at the 1."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to 60, the hidden answer."
+ },
+ {
+  "lid": 3424,
+  "set": {
+   "concrete": [
+    "Set a geared clock like the one on the slide.",
+    "Point to the short hand.",
+    "Say the hour it has just passed.",
+    "Count 5s to the long hand."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Count 5s around the face to the long hand.",
+    "Write the minutes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 10:20, the hidden answer."
+ },
+ {
+  "lid": 3425,
+  "set": {
+   "concrete": [
+    "Start a timer.",
+    "Read the seconds when it shows 1 minute."
+   ],
+   "visual": [
+    "Draw a number line from 0 in 10s.",
+    "Mark where the timer is at 1 minute."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said 60 seconds is 1 minute, the hidden answer."
+ },
+ {
+  "lid": 3426,
+  "set": {
+   "concrete": [
+    "Lay out 7 day cards: a week.",
+    "Each card is 24 hours.",
+    "Compare 1 card with all 7 cards."
+   ],
+   "visual": [
+    "Draw a bar of 1 day and a bar of 7 days.",
+    "Compare the bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the week bar is longer, the hidden answer."
+ },
+ {
+  "lid": 3427,
+  "set": {
+   "concrete": [
+    "Set a geared clock.",
+    "Count 5s with the long hand until you reach 40.",
+    "Look at where the short hand is."
+   ],
+   "visual": [
+    "Write the 5s around the clock face.",
+    "Count in 5s to 40.",
+    "Draw the long hand there."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card put the hands on 8 and between 10 and 11, the hidden answer."
+ },
+ {
+  "lid": 3428,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 7:30.",
+    "Turn the long hand 3 quarters of the way around.",
+    "Count the minutes in 5s.",
+    "Read the end time."
+   ],
+   "visual": [
+    "Draw a time line that starts at 7:30.",
+    "Draw a jump of 30 minutes to 8:00.",
+    "Draw a jump of 15 more minutes.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 45 minutes and 8:15, the hidden answers."
+ },
+ {
+  "lid": 3429,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:30.",
+    "Turn the long hand 90 minutes to 5:00. The film ends.",
+    "Turn it on to 6:00.",
+    "Count the minutes."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 60 minutes, the hidden answer."
+ },
+ {
+  "lid": 3431,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 1:30.",
+    "Turn the long hand once around to 2:30: 60 minutes.",
+    "Turn it on to 2:45.",
+    "Count the minutes.",
+    "Add the jumps."
+   ],
+   "visual": [
+    "Draw a time line from 1:30 to 2:45.",
+    "Draw a jump to 2:30.",
+    "Write 60 on it.",
+    "Draw a jump to 2:45.",
+    "Write its minutes.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Split lines that had two actions."
+ },
+ {
+  "lid": 3433,
+  "set": {
+   "concrete": [
+    "Start a timer.",
+    "Say 1 minute at 60 seconds.",
+    "Note when it reaches 150 seconds.",
+    "Keep going to 3 minutes.",
+    "Read the seconds."
+   ],
+   "visual": [
+    "Draw a number line 0 to 180 in 30s.",
+    "Mark 150.",
+    "Count 60 for each minute to mark 3 minutes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Steps were out of order with two actions on a line, and the card gave 180 seconds."
+ },
+ {
+  "lid": 3436,
+  "set": {
+   "concrete": [
+    "Build 50 with 5 rods.",
+    "Take away 3 rods.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Mark 50 on a number line.",
+    "Jump back 1 ten.",
+    "Jump back 2 more tens.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       50,
+       40,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 20 and the jumps landed on 20, the hidden answer."
+ },
+ {
+  "lid": 3437,
+  "set": {
+   "concrete": [
+    "Cut a 14 cm strip and a 19 cm strip.",
+    "Line up the ends on the left.",
+    "Find the strip that does not reach as far."
+   ],
+   "visual": [
+    "Draw 2 bars from the same start: 14 and 19.",
+    "Circle the shorter bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 14 cm is shorter, the hidden answer."
+ },
+ {
+  "lid": 3438,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes and a tower of 10 cubes.",
+    "Stand them side by side.",
+    "Count the cubes in the gap."
+   ],
+   "visual": [
+    "Point to bar A, 6, and bar B, 10, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find 10 − 6."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 4, the hidden answer."
+ },
+ {
+  "lid": 3439,
+  "set": {
+   "concrete": [
+    "Cut a 5 cm strip for the eraser.",
+    "Cut a 12 cm strip for the ruler.",
+    "Line up the ends on the left.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the eraser bar, 5, and the ruler bar, 12, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find 12 − 5."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 7 cm, the hidden answer."
+ },
+ {
+  "lid": 3440,
+  "set": {
+   "concrete": [
+    "Cut a 4 inch strip for the crayon.",
+    "Cut a 6 inch strip for the ribbon.",
+    "Line up the ends on the left.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to A, the ribbon, and B, the crayon, on the ruler.",
+    "Read where each one ends: 6 and 4.",
+    "Jump from 4 to 6 on a number line.",
+    "Count the jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 7,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       4,
+       6,
+       "?"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card stated 2 inches and the jump was labeled +2, the hidden answer."
+ },
+ {
+  "lid": 3441,
+  "set": {
+   "concrete": [
+    "Cut a 40 cm strip for the blue ribbon.",
+    "Cut a 70 cm strip for the green ribbon.",
+    "Line up the ends on the left.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the blue bar, 40, and the green bar, 70, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find 70 − 40."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 30 cm, the hidden answer."
+ },
+ {
+  "lid": 3442,
+  "set": {
+   "concrete": [
+    "Cut a 46 inch strip for Sara's rope.",
+    "Cut an 83 inch strip for Ali's rope.",
+    "Line up the ends on the left.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the Sara bar, 46, and the Ali bar, 83, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find 83 − 46."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 37 inches, the hidden answer."
+ },
+ {
+  "lid": 3443,
+  "set": {
+   "concrete": [
+    "Cut a 64 inch strip for the table.",
+    "Cut off 25 inches.",
+    "Measure the part left: the bench."
+   ],
+   "visual": [
+    "Point to the table bar, 64, on the slide.",
+    "Point to the bench bar and the gap, 25.",
+    "Find 64 − 25."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 39 inches, the hidden answer."
+ },
+ {
+  "lid": 3444,
+  "set": {
+   "concrete": [
+    "Cut a 52 cm strip for the red ribbon.",
+    "Cut a 16 cm strip for the gap.",
+    "Put the 2 strips end to end: the blue ribbon.",
+    "Measure the blue ribbon."
+   ],
+   "visual": [
+    "Point to the red bar, 52, on the slide.",
+    "Point to the gap, 16, after the red bar.",
+    "Find 52 + 16."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card stated 68 cm, the hidden answer."
+ },
+ {
+  "lid": 3447,
+  "set": {
+   "visual": [
+    "Point to the card bar and the poster bar on the slide.",
+    "Write each length in its bar.",
+    "Write 75 − 38 for the gap."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote the bar labels, part of the hidden answer."
+ },
+ {
+  "lid": 3448,
+  "set": {
+   "visual": [
+    "Point to the crayon bar and the pencil bar on the slide.",
+    "Write each length in its bar.",
+    "Write 19 − 9 for the gap."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card wrote the bar labels, part of the hidden answer."
+ }
+]

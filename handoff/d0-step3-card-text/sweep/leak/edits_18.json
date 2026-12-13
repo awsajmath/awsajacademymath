@@ -1,0 +1,2478 @@
+[
+ {
+  "lid": 3647,
+  "set": {
+   "concrete": [
+    "Make a group of 4 counters.",
+    "Add one group at a time: 4, 8, 12.",
+    "Add one more group.",
+    "Say the new total."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump in 4s: 4, 8, 12.",
+    "Make one more jump of 4.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0,
+      4,
+      8,
+      12
+     ],
+     "jumps": [
+      [
+       0,
+       4,
+       "+4"
+      ],
+      [
+       4,
+       8,
+       "+4"
+      ],
+      [
+       8,
+       12,
+       "+4"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 16,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card counted and jumped to the answer 16."
+ },
+ {
+  "lid": 3648,
+  "set": {
+   "concrete": [
+    "Make 6 groups of 2 counters.",
+    "Count in 2s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 2,
+     "total": "?",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave the answer 12."
+ },
+ {
+  "lid": 3649,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 4 counters.",
+    "Count in 4s."
+   ],
+   "visual": [
+    "Point to the 3 rows of 4 counters.",
+    "Circle each row.",
+    "Count in 4s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to the answer 12."
+ },
+ {
+  "lid": 3650,
+  "set": {
+   "concrete": [
+    "Build the array with counters.",
+    "Count the counters in one row.",
+    "Count the counters in one column.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the array.",
+    "Circle each row.",
+    "Circle each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the facts 4 × 6 = 24 the student must write."
+ },
+ {
+  "lid": 3651,
+  "set": {
+   "concrete": [
+    "Take a printed array of 2 rows of 11.",
+    "Count it.",
+    "Put a second copy under it.",
+    "Now it is 4 rows of 11.",
+    "Count all the dots."
+   ],
+   "visual": [
+    "Draw 11 × 2 as 2 rows of 11.",
+    "Draw 2 more rows: 4 rows of 11.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answers 22 and 44."
+ },
+ {
+  "lid": 3652,
+  "set": {
+   "concrete": [
+    "Put out 1 cup for each group.",
+    "Put 4 cubes in each cup.",
+    "Count the cups.",
+    "Count in 4s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 4,
+     "total": "?",
+     "answer": 20
+    }
+   ],
+   "visual": [
+    "Count the circles.",
+    "Count the 4 counters in one circle.",
+    "Count in 4s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the answers 5 groups and 20."
+ },
+ {
+  "lid": 3653,
+  "set": {
+   "concrete": [
+    "Make groups of 4 counters.",
+    "Count on in 4s as you add each group.",
+    "Say the missing numbers."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 32.",
+    "Draw jumps of 4.",
+    "Write the numbers you land on in the empty boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 32,
+     "step": 1,
+     "labels": [
+      0,
+      4,
+      8,
+      16,
+      24
+     ],
+     "marks": [
+      {
+       "at": 12,
+       "show": "?"
+      },
+      {
+       "at": 20,
+       "show": "?"
+      },
+      {
+       "at": 28,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave the missing numbers 12, 20, 28."
+ },
+ {
+  "lid": 3654,
+  "set": {
+   "concrete": [
+    "Build the array with counters.",
+    "Count the counters in one row.",
+    "Count the counters in one column.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Point to the array.",
+    "Circle each row.",
+    "Circle each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the facts 4 × 5 = 20 the student must write."
+ },
+ {
+  "lid": 3655,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 5 counters.",
+    "Turn it: 5 rows of 4.",
+    "Compare the two numbers of counters.",
+    "Build 3 groups of 4 counters.",
+    "Count them.",
+    "Compare with 10."
+   ],
+   "visual": [
+    "Draw a 4 × 5 array.",
+    "Turn the page: it is a 5 × 4 array.",
+    "Draw 15 × 4 and 17 × 4 as 2 bars.",
+    "Compare the lengths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Card gave the signs = and > and 17 is longer."
+ },
+ {
+  "lid": 3662,
+  "set": {
+   "concrete": [
+    "Make 2 cube towers of 8.",
+    "Count in 8s as you touch each tower."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Draw 2 jumps of 8.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted and landed on the answer 16."
+ },
+ {
+  "lid": 3663,
+  "set": {
+   "concrete": [
+    "Take 16 cubes.",
+    "Snap them into towers of 8.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 16.",
+    "Draw jumps of 8.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 2."
+ },
+ {
+  "lid": 3664,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 4 cubes.",
+    "Count in 4s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 16."
+ },
+ {
+  "lid": 3665,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 8. They are the people in the boats.",
+    "Count in 8s as you touch each stick."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 50.",
+    "Draw 5 jumps of 8.",
+    "Read the number you land on."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted and landed on the answer 40."
+ },
+ {
+  "lid": 3666,
+  "set": {
+   "concrete": [
+    "Make 8 cube sticks of 4: 32.",
+    "Join the sticks in pairs.",
+    "Count the new sticks of 8."
+   ],
+   "visual": [
+    "Draw a 4s number line to 32.",
+    "Draw an 8s number line to 32 under it.",
+    "Look for 32 on each line."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4 eights and showed 32 on both lines."
+ },
+ {
+  "lid": 3667,
+  "set": {
+   "concrete": [
+    "Take a printed array of 12 rows of 8: 96.",
+    "Cover 1 row at a time.",
+    "Say the total each time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the missing numbers 72, 64, 56, 48."
+ },
+ {
+  "lid": 3668,
+  "set": {
+   "concrete": [
+    "Make 5 cube sticks of 8.",
+    "Count all the cubes.",
+    "Make more cube sticks of 8 until you have 80 cubes.",
+    "Count all the sticks."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 80 in 8s.",
+    "Count 5 jumps of 8.",
+    "Write the number you land on.",
+    "Count the jumps to 80."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answers 40 and 10."
+ },
+ {
+  "lid": 3669,
+  "set": {
+   "concrete": [
+    "Take a printed array of 9 rows of 8.",
+    "Count it.",
+    "Take a printed array of 64 dots in rows of 8.",
+    "Count the rows.",
+    "Take a printed 6 by 8 array.",
+    "Turn it: 8 by 6."
+   ],
+   "visual": [
+    "Draw a 6 by 8 array of dots.",
+    "Turn the page: it is 8 by 6.",
+    "Compare the number of dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave True, False and True."
+ },
+ {
+  "lid": 3675,
+  "set": {
+   "concrete": [
+    "Take a printed array with rows of 8.",
+    "Count in 8s, 1 row at a time.",
+    "Stop when you pass 60.",
+    "Find the choice that ends a row."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 64 in 8s.",
+    "Circle the choice that lands on a jump."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Card named card numbers the slide does not show."
+ },
+ {
+  "lid": 3677,
+  "set": {
+   "concrete": [
+    "Make 3 towers of 5 cubes.",
+    "Count in 5s: 15.",
+    "Add 1 tower at a time: 20, 25.",
+    "Add 1 more tower.",
+    "Count in 5s again."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Draw jumps of 5 from 15.",
+    "Write the number you land on next."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 35,
+     "step": 5,
+     "labels": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+     ],
+     "jumps": [
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 30,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tools counted to the answer 30."
+ },
+ {
+  "lid": 3678,
+  "set": {
+   "concrete": [
+    "Deal 8 counters onto 2 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Draw a bar of 8 in 2 equal parts.",
+    "Find the number in one part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4."
+ },
+ {
+  "lid": 3679,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again.",
+    "Open it.",
+    "Count the parts."
+   ],
+   "visual": [
+    "Draw a circle with 2 lines across.",
+    "Count the quarters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4."
+ },
+ {
+  "lid": 3680,
+  "set": {
+   "concrete": [
+    "Stand up and face the N wall card.",
+    "Turn to face the E wall card, 1 quarter at a time.",
+    "Count each quarter.",
+    "Say which way you turned."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 1,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual": [
+    "Point to N on the compass.",
+    "Trace the orange arrow to E with a finger.",
+    "Count the quarters you pass.",
+    "Say which way the arrow turns."
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 1,
+     "dir": "clockwise",
+     "around": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and opened tool named the answer: a quarter turn clockwise."
+ },
+ {
+  "lid": 3681,
+  "set": {
+   "concrete": [
+    "Stand up and face the N wall card.",
+    "Make a three-quarter turn counterclockwise: 1 quarter at a time, count each quarter.",
+    "Point to the wall you face."
+   ],
+   "visual": [
+    "Point to N on the compass.",
+    "Trace the orange arrow with a finger.",
+    "Say the letter where it ends."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer E."
+ },
+ {
+  "lid": 3682,
+  "set": {
+   "concrete": [
+    "Face the W wall card.",
+    "Make a quarter turn clockwise: N.",
+    "Make a half turn.",
+    "Say the wall you face."
+   ],
+   "visual": [
+    "Draw a compass with N, E, S and W.",
+    "Draw an arrow from W to N.",
+    "Draw a half turn from N.",
+    "Write the letter where it ends."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer S."
+ },
+ {
+  "lid": 3683,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "clockwise",
+     "around": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a compass.",
+    "Put a dot on N.",
+    "Draw a quarter turn clockwise as an arrow round the circle.",
+    "Read the letter where the arrow ends."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Opened tool already faced the answer E; one line had two actions."
+ },
+ {
+  "lid": 3684,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "right",
+     "turn": 2,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "right",
+     "turn": 2,
+     "dir": "clockwise",
+     "around": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Opened tools named the answer: a half turn."
+ },
+ {
+  "lid": 3686,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise",
+     "around": [
+      "12",
+      "3",
+      "6",
+      "9"
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Opened tool named the answer: a half turn."
+ },
+ {
+  "lid": 3688,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 3,
+     "dir": "clockwise",
+     "around": [
+      "12",
+      "3",
+      "6",
+      "9"
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Opened tool named the answer: a three-quarter turn."
+ },
+ {
+  "lid": 3689,
+  "set": {
+   "concrete": [
+    "Face the N wall card.",
+    "Make 4 quarter turns.",
+    "Say where you face.",
+    "Face N again.",
+    "Make 2 quarter turns.",
+    "Name the turn."
+   ],
+   "concrete_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 4,
+     "dir": "clockwise",
+     "hide": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 4,
+     "dir": "clockwise",
+     "around": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ],
+     "hide": true
+    },
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": 2,
+     "dir": "clockwise",
+     "around": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Opened tools named the turns the student must judge; lines had two actions."
+ },
+ {
+  "lid": 3690,
+  "set": {
+   "concrete": [
+    "Lay a paper strip under the Apple row.",
+    "Lay another strip down the Children column.",
+    "Read the box where the strips cross."
+   ],
+   "concrete_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Children"
+     ],
+     "rows": [
+      "Apple",
+      "Pear"
+     ],
+     "data": [
+      [
+       6
+      ],
+      [
+       4
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Shade the Apple row in one color and the Children column in another.",
+    "Read the box shaded twice."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Children"
+     ],
+     "rows": [
+      "Apple",
+      "Pear"
+     ],
+     "data": [
+      [
+       6
+      ],
+      [
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the answer 6 and the tools lit the answer box."
+ },
+ {
+  "lid": 3691,
+  "set": {
+   "concrete": [
+    "Show 12: a rod and 2 cubes.",
+    "Add 7 cubes.",
+    "Count the tens and ones."
+   ],
+   "visual": [
+    "Draw a number line from 10 to 20.",
+    "Jump 7 from 12.",
+    "Read the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      10,
+      12,
+      20
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave the answer 19."
+ },
+ {
+  "lid": 3692,
+  "set": {
+   "concrete": [
+    "Count out 10 cubes: the total.",
+    "Take away the part we know: 5.",
+    "Count the rest."
+   ],
+   "visual": [
+    "Draw a part-whole model: 10 on top, 5 and ? below.",
+    "Find the missing part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 5."
+ },
+ {
+  "lid": 3693,
+  "set": {
+   "concrete": [
+    "Lay a paper strip under the Blue row.",
+    "Lay another strip down the Girls column.",
+    "Read the box where the strips cross."
+   ],
+   "concrete_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Boys",
+      "Girls"
+     ],
+     "rows": [
+      "Red",
+      "Blue"
+     ],
+     "data": [
+      [
+       4,
+       3
+      ],
+      [
+       2,
+       6
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Shade the Blue row in one color and the Girls column in another.",
+    "Read the box shaded twice."
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Boys",
+      "Girls"
+     ],
+     "rows": [
+      "Red",
+      "Blue"
+     ],
+     "data": [
+      [
+       4,
+       3
+      ],
+      [
+       2,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card gave the answer 6 and the tools lit the answer box."
+ },
+ {
+  "lid": 3694,
+  "set": {
+   "concrete": [
+    "Count out 8 cubes: the total.",
+    "Take away the part we know: 5.",
+    "Count the rest."
+   ],
+   "visual": [
+    "Draw a part-whole model: 8 on top, 5 and ? below.",
+    "Find the missing part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 3."
+ },
+ {
+  "lid": 3695,
+  "set": {
+   "concrete": [
+    "Count out 9 cubes: the Cats total.",
+    "Take away 4 for the boys.",
+    "Count the rest.",
+    "Count out 7 cubes: the Dogs total.",
+    "Take away 4 for the girls.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answers 5 girls and 3 boys."
+ },
+ {
+  "lid": 3698,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Class 1",
+      "Class 2"
+     ],
+     "rows": [
+      "Apple",
+      "Banana"
+     ],
+     "data": [
+      [
+       7,
+       5
+      ],
+      [
+       3,
+       8
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "datatable",
+     "cols": [
+      "Class 1",
+      "Class 2"
+     ],
+     "rows": [
+      "Apple",
+      "Banana"
+     ],
+     "data": [
+      [
+       7,
+       5
+      ],
+      [
+       3,
+       8
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools lit the answer box 8."
+ },
+ {
+  "lid": 3699,
+  "set": {
+   "concrete": [
+    "Make the Apple row with cubes: 7 and 5.",
+    "Join them.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 3701,
+  "set": {
+   "concrete": [
+    "Make the Swim row: 8 cubes and 7 cubes.",
+    "Make the Run row: 3 cubes and 6 cubes.",
+    "Join each row into 1 tower.",
+    "Stand the towers side by side.",
+    "Count the extra cubes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 3702,
+  "set": {
+   "concrete": [
+    "Lay a paper strip down the Girls column.",
+    "Make 3 cubes and 6 cubes.",
+    "Join them.",
+    "Count all the cubes."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 3704,
+  "set": {
+   "concrete": [
+    "Cut the 3 parts out of a paper copy.",
+    "Lay them on top of each other.",
+    "Check if they are the same size."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Point to each part.",
+    "Compare the sizes of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the parts are not equal, the answer."
+ },
+ {
+  "lid": 3705,
+  "set": {
+   "concrete": [
+    "Fold a paper strip to match the parts of the bar.",
+    "Open it.",
+    "Put a counter on every part.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Touch every part as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card folded and counted to the answer 4."
+ },
+ {
+  "lid": 3706,
+  "set": {
+   "concrete": [
+    "Cover a yellow hexagon block with green triangle blocks.",
+    "Count the triangles.",
+    "Lay one triangle on another: the same size."
+   ],
+   "visual": [
+    "Point to the hexagon.",
+    "Touch every part as you count.",
+    "Point to the shaded part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answers 6 and 1 sixth."
+ },
+ {
+  "lid": 3707,
+  "set": {
+   "concrete": [
+    "Fold a paper circle in half, then in half again.",
+    "Open it.",
+    "Put a counter on every part.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Touch every part as you count.",
+    "Say the name of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4 parts, fourths."
+ },
+ {
+  "lid": 3708,
+  "set": {
+   "concrete": [
+    "Cut a printed copy of the bar into its parts.",
+    "Stack the parts: the same size.",
+    "Count the parts."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Touch every part as you count.",
+    "Point to the shaded part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 5 and fifths."
+ },
+ {
+  "lid": 3710,
+  "set": {
+   "concrete": [
+    "Cover the big triangle with green pattern-block triangles.",
+    "Count every small triangle, the middle one too."
+   ],
+   "visual": [
+    "Point to the big triangle.",
+    "Touch every small triangle as you count.",
+    "Point to the shaded part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4 parts."
+ },
+ {
+  "lid": 3711,
+  "set": {
+   "concrete": [
+    "Fold a paper strip to match the parts of the bar.",
+    "Open it.",
+    "Put a counter on every part.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card folded the answer 2 parts before the student counted."
+ },
+ {
+  "lid": 3712,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 6 equal parts.",
+    "Open it.",
+    "Put a counter on every part.",
+    "Count the counters."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Touch every part as you count.",
+    "The number of equal parts is the denominator."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card counted to the answer 6."
+ },
+ {
+  "lid": 3713,
+  "set": {
+   "concrete": [
+    "Fold a paper square to match the square.",
+    "Open it.",
+    "Put a counter on every part.",
+    "Count the counters."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card folded the square into the answer, halves."
+ },
+ {
+  "lid": 3714,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle into 4 equal parts.",
+    "Fold another into 4 equal parts a different way.",
+    "Stack 1 part of each: the same size."
+   ],
+   "visual": [
+    "Draw lines to split one rectangle into 4 equal parts.",
+    "Split the other rectangle into 4 equal parts a different way.",
+    "Shade 1 part of each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the two ways to split the rectangles, the answer."
+ },
+ {
+  "lid": 3715,
+  "set": {
+   "concrete": [
+    "Cut a paper circle to match the circle.",
+    "Color the part that is shaded.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Count all the equal parts.",
+    "Count the shaded parts.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the fraction 1 fourth to write."
+ },
+ {
+  "lid": 3716,
+  "set": {
+   "concrete": [
+    "Fold a strip to match the bar.",
+    "Touch and count each part."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Touch each part as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 6."
+ },
+ {
+  "lid": 3717,
+  "set": {
+   "concrete": [
+    "Cut out the parts of a printed copy of the bar.",
+    "Lay one part on another.",
+    "Check if they are the same size."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Point to each part.",
+    "Compare the sizes of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the parts are not the same size, the answer."
+ },
+ {
+  "lid": 3718,
+  "set": {
+   "concrete": [
+    "Fold a paper strip to match the bar.",
+    "Color the parts that are shaded.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Count all the equal parts.",
+    "Count the shaded parts.",
+    "Say the sentence."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 5 out of 8."
+ },
+ {
+  "lid": 3719,
+  "set": {
+   "concrete": [
+    "Take a printed copy of the circle.",
+    "Color the parts that are shaded.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Count all the equal parts.",
+    "Count the shaded parts.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 2 fifths."
+ },
+ {
+  "lid": 3720,
+  "set": {
+   "concrete": [
+    "Make the grid with square tiles.",
+    "Color the tiles that are shaded.",
+    "Count all the tiles.",
+    "Count the colored tiles."
+   ],
+   "visual": [
+    "Point to the grid.",
+    "Count the squares row by row.",
+    "Count the shaded squares.",
+    "Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4 ninths."
+ },
+ {
+  "lid": 3721,
+  "set": {
+   "concrete": [
+    "Take a printed copy of each shape.",
+    "Count the parts in each shape.",
+    "Read the top number of the fraction.",
+    "Color that many parts in each shape."
+   ],
+   "visual": [
+    "Count the parts in each shape.",
+    "Read the top number of the fraction.",
+    "Shade that many parts in each shape."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card told the student to shade 2 parts, the answer."
+ },
+ {
+  "lid": 3722,
+  "set": {
+   "concrete": [
+    "Make each fraction with fraction strips.",
+    "Count the pieces for each fraction.",
+    "Circle each fraction with more than 1 piece."
+   ],
+   "visual": [
+    "Point to each fraction.",
+    "Point to its top number.",
+    "Circle each fraction with a top number more than 1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Card named cards the slide does not show."
+ },
+ {
+  "lid": 3723,
+  "set": {
+   "concrete": [
+    "Fold a paper strip to match the bar.",
+    "Color the parts that are shaded.",
+    "Count all the parts.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Count all the parts.",
+    "Count the shaded parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 3 eighths."
+ },
+ {
+  "lid": 3728,
+  "set": {
+   "concrete": [
+    "Take a printed copy of the circle.",
+    "Cut out the 3 parts.",
+    "Lay one part on another.",
+    "Check if they match."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Point to each part.",
+    "Compare the sizes of the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the parts are not equal, the answer."
+ },
+ {
+  "lid": 3729,
+  "set": {
+   "concrete": [
+    "Fold a strip to match the bar.",
+    "Count the parts."
+   ],
+   "visual": [
+    "Point to the bar.",
+    "Touch each part as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4."
+ },
+ {
+  "lid": 3730,
+  "set": {
+   "concrete": [
+    "Fold a strip in 2.",
+    "Color 1 part.",
+    "Name the colored part."
+   ],
+   "visual": [
+    "Point to the bar in 2 parts.",
+    "Point to the shaded part.",
+    "Name the shaded part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer a half."
+ },
+ {
+  "lid": 3731,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 3 equal parts.",
+    "Color every part.",
+    "The whole strip is colored: 1 whole."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Count the shaded parts.",
+    "All of the circle is shaded: 1 whole."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 3 thirds."
+ },
+ {
+  "lid": 3732,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into halves.",
+    "Color every part.",
+    "Count the colored parts."
+   ],
+   "visual": [
+    "Point to the circle.",
+    "Count the shaded parts.",
+    "All of the circle is shaded: 1 whole."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 2 halves."
+ },
+ {
+  "lid": 3733,
+  "set": {
+   "concrete": [
+    "Fold a strip into 3 equal parts.",
+    "Color 1 part.",
+    "Count the parts still white."
+   ],
+   "visual": [
+    "Point to the bar in 3 parts.",
+    "Point to the 1 shaded part.",
+    "Count the white parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 2 more thirds."
+ },
+ {
+  "lid": 3734,
+  "set": {
+   "concrete": [
+    "Fold a strip into 4 equal parts.",
+    "Color 3 parts.",
+    "Count the white parts.",
+    "Fold a strip into 2 equal parts.",
+    "Color 1 part.",
+    "Count the white parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answers 1 fourth and 1 half."
+ },
+ {
+  "lid": 3735,
+  "set": {
+   "concrete": [
+    "Take a printed circle in 3 equal parts. It is the pizza.",
+    "Put a counter on 1 part: olives.",
+    "Count the parts with no olives."
+   ],
+   "visual": [
+    "Draw a circle in 3 equal parts.",
+    "Shade 1 part: olives.",
+    "Count the white parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 2."
+ },
+ {
+  "lid": 3741,
+  "set": {
+   "concrete": [
+    "Deal 12 counters onto 4 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Draw 4 circles.",
+    "Share 12 dots into the circles.",
+    "Count the dots in one circle."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 3."
+ },
+ {
+  "lid": 3742,
+  "set": {
+   "concrete": [
+    "Deal 12 counters onto 3 paper plates, 1 at a time.",
+    "Count each plate."
+   ],
+   "visual": [
+    "Point to the 3 plates.",
+    "Touch each plate in turn as you count to 12.",
+    "Count the dots on one plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 4 on each plate."
+ },
+ {
+  "lid": 3744,
+  "set": {
+   "concrete": [
+    "Count out 9 counters: the whole.",
+    "Deal them 1 at a time onto 3 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the 3 plates.",
+    "Count the counters on the circled plate."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 3."
+ },
+ {
+  "lid": 3745,
+  "set": {
+   "concrete": [
+    "Count out 30 counters: the whole.",
+    "Deal them 1 at a time onto 5 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the bar of 30 in 5 equal parts.",
+    "Share 30 into the 5 parts.",
+    "Write the number in one part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answer 6."
+ },
+ {
+  "lid": 3746,
+  "set": {
+   "concrete": [
+    "Share 24 counters onto 3 plates.",
+    "Share 24 counters onto 4 plates.",
+    "Compare 1 plate of each."
+   ],
+   "visual": [
+    "Draw 2 bars of 24.",
+    "Split one bar into 3 equal parts.",
+    "Split the other bar into 4 equal parts.",
+    "Compare 1 part of each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the answers 8 and 6."
+ },
+ {
+  "lid": 3752,
+  "set": {
+   "concrete": [
+    "Share 24 counters onto 3 plates.",
+    "Take 1 plate for Rosie.",
+    "Share 24 counters onto 4 plates.",
+    "Take 1 plate for Amir.",
+    "Put both plates together.",
+    "Count all the counters."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "lid": 3754,
+  "set": {
+   "concrete": [
+    "Watch a timer run for 1 minute.",
+    "Count the seconds."
+   ],
+   "visual": [
+    "Draw a clock face with 12 numbers.",
+    "Count in 5s once round the clock for the seconds."
+   ],
+   "visual_tool": [
+    {
+     "k": "timer"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and double number line gave the answer 60."
+ },
+ {
+  "lid": 3755,
+  "set": {
+   "concrete": [
+    "Run a 1 minute timer.",
+    "Run it 1 more time.",
+    "Add the seconds of the 2 minutes."
+   ],
+   "visual": [
+    "Draw a number line from 0.",
+    "Draw a jump for each minute.",
+    "Read the number at the end."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 150,
+     "step": 10,
+     "labels": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave the answers 60 and 120."
+ },
+ {
+  "lid": 3756,
+  "set": {
+   "visual": [
+    "Draw a bar for 1 hour: 60 minutes.",
+    "Draw a bar for 1 minute.",
+    "Compare the 2 bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the 1 hour bar is longer, the answer."
+ },
+ {
+  "lid": 3757,
+  "set": {
+   "visual": [
+    "Mark each time on a number line: 120, 100, 60.",
+    "Read the letters from left to right."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the order C, B, A."
+ },
+ {
+  "lid": 3758,
+  "set": {
+   "concrete": [
+    "Count 5 seconds out loud.",
+    "Set a geared clock to 7:00.",
+    "Turn the minute hand to 7:05.",
+    "Turn the hands on to 12:00.",
+    "Choose the time that fits a shower."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "7:00"
+    }
+   ],
+   "visual": [
+    "Draw a ladder with 3 steps: seconds, minutes, hours.",
+    "Draw a shower on the step that fits."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and clock gave the answer minutes."
+ },
+ {
+  "lid": 3759,
+  "set": {
+   "concrete": [
+    "Make 1 minute as 60 seconds: 6 rods.",
+    "Make 1 more minute: 6 more rods.",
+    "Make 120 seconds: 12 rods.",
+    "Line them up.",
+    "Compare the lengths."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card said the two are the same, the answer."
+ },
+ {
+  "lid": 3760,
+  "set": {
+   "concrete": [
+    "Build Jo's 70 seconds: 7 rods.",
+    "Build Omar's 92 seconds: 9 rods and 2 cubes.",
+    "Find the shorter time.",
+    "Count the extra blocks."
+   ],
+   "visual": [
+    "Draw a number line from 70 to 92.",
+    "Draw one jump from 70 to 92.",
+    "Find the size of the jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 70,
+     "to": 92,
+     "step": 2,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       92,
+       "?",
+       22
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and number line gave the answers Jo and 22."
+ },
+ {
+  "lid": 3766,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 80,
+     "step": 2,
+     "labels": [
+      0,
+      24,
+      48
+     ],
+     "marks": [
+      70
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line jumps landed on 72 just past 70, showing the answer."
+ },
+ {
+  "lid": 3769,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12
+     ],
+     "jumps": [
+      [
+       0,
+       12,
+       "+12 am"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line jumps landed on the answer 24."
+ },
+ {
+  "lid": 3770,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Day lines labeled 24, the answer on the same Check slide."
+ },
+ {
+  "lid": 3771,
+  "set": {
+   "visual": [
+    "Draw the day line.",
+    "Mark each time on it.",
+    "Left is earlier, right is later."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 3780,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": [
+      0,
+      5,
+      10,
+      20
+     ],
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ]
+     ],
+     "marks": [
+      {
+       "at": 15,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line jumps landed on the labeled answer 15."
+ },
+ {
+  "lid": 3781,
+  "set": {
+   "visual": [
+    "Point to the 5 blue dots on the slide.",
+    "Trace along the dots with a finger.",
+    "Say if your finger went across or down."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card drew an arrow across the dots and called it a row, the answer."
+ },
+ {
+  "lid": 3782,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 5 counters.",
+    "Copy Tiny's picture next to it.",
+    "Compare the last rows.",
+    "Count the counters in the 5 rows of 5."
+   ],
+   "visual": [
+    "Point to each row on the slide.",
+    "Count the dots in each row."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the mistake, unequal rows, and the answer 25."
+ },
+ {
+  "lid": 3783,
+  "set": {
+   "concrete": [
+    "Copy the slide array with counters.",
+    "Slide a ruler across each row.",
+    "Count the rows."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the fact 4 rows of 6."
+ },
+ {
+  "lid": 3784,
+  "set": {
+   "concrete": [
+    "Copy the slide array with counters.",
+    "Slide a ruler down each column.",
+    "Count the columns."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the rows and columns of the fact."
+ },
+ {
+  "lid": 3786,
+  "set": {
+   "concrete": [
+    "Copy Tiny's shape with counters.",
+    "Build 4 rows of 5 counters next to it.",
+    "Compare the two shapes.",
+    "Count all the counters in the 4 rows of 5."
+   ],
+   "visual": [
+    "Look at Tiny's shape.",
+    "Count the dots in each row of the slide picture."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card pointed to the empty middle, the mistake to circle."
+ },
+ {
+  "lid": 3787,
+  "set": {
+   "concrete": [
+    "Lay 4 ten rods in 4 rows: 4 rows of 10.",
+    "Count across the rows in 10s.",
+    "Slide a ruler down each column.",
+    "Count the columns."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the second fact, 10 columns of 4."
+ },
+ {
+  "lid": 3788,
+  "set": {
+   "concrete": [
+    "Copy the slide array with counters.",
+    "Slide a ruler across each row.",
+    "Slide the ruler down each column."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Card gave the total 8."
+ },
+ {
+  "lid": 3809,
+  "set": {
+   "concrete": [
+    "Make the 4 shapes with string.",
+    "Walk a finger around each one.",
+    "Stop at a gap."
+   ],
+   "visual": [
+    "Trace each shape.",
+    "Put a cross on each gap.",
+    "Circle the shapes with no cross."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "lid": 3827,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a tower of 35, the answer."
+ },
+ {
+  "lid": 3829,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      31
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool loaded a tower of 35, the days to find."
+ },
+ {
+  "lid": 3831,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "seqcards",
+     "set": "months",
+     "marker": "February",
+     "count": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Opened calendar showed 29 days, the answer."
+ },
+ {
+  "lid": 3832,
+  "set": {
+   "concrete": [
+    "Make 4 trains of 7 cubes: 4 weeks.",
+    "Count the days in January on a calendar.",
+    "Make a train of that many cubes.",
+    "Line them up side by side.",
+    "Count the extra cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      7,
+      7,
+      7,
+      7
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of 4 equal parts: 1 part is 7 days.",
+    "Find the days in January on a calendar.",
+    "Draw a bar for January under it.",
+    "Compare the bar lengths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave the answers 28 and 31."
+ },
+ {
+  "lid": 3835,
+  "set": {
+   "concrete": [
+    "Make 44 with base 10.",
+    "Put the rods in one pile and the cubes in another.",
+    "Count each pile."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write 44 at the top.",
+    "Count the rods in 10s for one part.",
+    "Count the cubes for the other part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 44,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      40,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Card and tool gave the part 4."
+ },
+ {
+  "lid": 3837,
+  "set": {
+   "concrete": [
+    "Make 77 with 7 ten rods and 7 cubes.",
+    "Make groups of 1 rod and 1 cube.",
+    "Count the groups.",
+    "Make 4 groups of 1 rod and 1 cube.",
+    "Count them in 11s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One line had two actions."
+ },
+ {
+  "lid": 3838,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 11,
+     "total": "?",
+     "answer": 44
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      2,
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools loaded 44, the answer to 4 × 11."
+ },
+ {
+  "lid": 3840,
+  "set": {
+   "concrete": [
+    "Make 55 with 5 ten rods and 5 cubes.",
+    "Make groups of 1 rod and 1 cube.",
+    "Count the groups.",
+    "Do the same with 44."
+   ],
+   "visual": [
+    "Draw a number line in 11s to 55.",
+    "Draw jumps of 11 from 0 to 55.",
+    "Count the jumps."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 55,
+     "step": 11
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Number line drew the 5 jumps to count; one line had two actions."
+ },
+ {
+  "lid": 3842,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a desk number line, 0 to 100.",
+    "Jump the counter 11 at a time.",
+    "Say each number you land on."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 77,
+     "step": 11,
+     "labels": [
+      0,
+      11,
+      33,
+      55
+     ],
+     "marks": [
+      {
+       "at": 22,
+       "show": "?"
+      },
+      {
+       "at": 44,
+       "show": "?"
+      },
+      {
+       "at": 66,
+       "show": "?"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 77.",
+    "Draw jumps of 11.",
+    "Write the missing numbers."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 77,
+     "step": 11,
+     "labels": [
+      0,
+      11,
+      33,
+      55
+     ],
+     "marks": [
+      {
+       "at": 22,
+       "show": "?"
+      },
+      {
+       "at": 44,
+       "show": "?"
+      },
+      {
+       "at": 66,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Lines ended at 66 and tools labeled 22, 44, 66, the answers."
+ },
+ {
+  "lid": 3843,
+  "set": {
+   "concrete": [
+    "Make 11 with 1 ten rod and 1 cube.",
+    "Add 1 rod and 1 cube each time.",
+    "Count the blocks each time.",
+    "Stop at 121.",
+    "Circle each slide number you say."
+   ],
+   "visual": [
+    "Draw 11 jumps of 11 on a line, starting at 0.",
+    "Circle each number from the slide that you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 121,
+     "step": 11,
+     "labels": [
+      0,
+      11
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Card and number line listed the multiples 22 and 121; one line had two actions."
+ },
+ {
+  "lid": 3844,
+  "set": {
+   "concrete": [
+    "Make 11 × 8: 8 bundles of 10 and 8 single straws.",
+    "Make 11 × 10: 10 bundles of 10 and 10 single straws.",
+    "Bundle the 10 single straws into 1 more ten.",
+    "Count each set.",
+    "Compare with the slide."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Place value tool loaded 110, the answer; one line had two actions."
+ }
+]
