@@ -9,7 +9,7 @@
    again = take that jump away); drag along the stick from a mark = the jumps are drawn to where you stop. Under the
    picture: Jumps − / + and Count in − / + (the step, by 1, 0.1 or 1/4 as it is written). Behind the gear: Start − / +,
    Hide all the numbers / Show all the numbers, The middle and the end ("5 × 7 = 35"). Show steps: one jump lit a step
-   with the count so far, to the last ? (or to the end). A mark that is the problem's answer loads as a "?". */
+   with the count so far, the numbers past it blank until the count reaches them, to the last ? (or to the end). A mark that is the problem's answer loads as a "?". */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
@@ -104,7 +104,8 @@
       for (let i = 1; i <= to; i++) {
         const ii = i, ask = asks.includes(i);
         out.push({ say: `${i === 1 ? `Start at ${f0}. ` : ''}+${sv}. ${valText(s, i - 1)} + ${sv} = ${valText(s, i)}${ask ? (s.fa ? `. That is ${i} jumps from ${f0}` : `. ${i} × ${sv} = ${valText(s, i)}`) : ''}`,
-          run: S => { S.cnt = ii; if (S.m[0] === 'q') S.rev.m0 = true; for (let k = 1; k <= ii; k++) { if (S.m[k] === 'off') S.m[k] = 'on'; if (S.m[k] === 'q') S.rev['m' + k] = true; } },
+          // the numbers come one by one (Tim, 12 Dec): the marks past this jump are blank until the count gets there
+          run: S => { S.cnt = ii; if (S.m[0] === 'q') S.rev.m0 = true; for (let k = 1; k <= S.N; k++) { if (k <= ii) { if (S.m[k] === 'off') S.m[k] = 'on'; if (S.m[k] === 'q') S.rev['m' + k] = true; } else if (S.m[k] === 'on') S.m[k] = 'off'; } },
           hi: [`[data-j="${i - 1}"]`, `.cs-sec[data-sec="${i - 1}"]`] });
       }
       return out;
