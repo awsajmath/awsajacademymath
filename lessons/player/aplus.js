@@ -1449,7 +1449,7 @@
         // the bottom bar's own #apViews stays, hidden, so simplebar.js and the keys still press it
         `<div class="ap-rviews" role="group" aria-label="View">` +
         `<button class="ap-ib${view === 'slides' ? ' on' : ''}" type="button" data-rv="slides" aria-pressed="${view === 'slides'}" title="Slides" aria-label="Slides">${ic('slides')}<span>Slides</span></button>` +
-        `<button class="ap-ib${view === 'sheet' ? ' on' : ''}" type="button" data-rv="sheet" aria-pressed="${view === 'sheet'}" ${!hasHtmlSheet && !L.sheet ? 'disabled' : ''} title="Sheet: the student sheet, to write on (S)" aria-label="Sheet">${ic('sheet')}<span>Sheet</span></button></div>` +
+        `<button class="ap-ib${view === 'sheet' ? ' on' : ''}" type="button" data-rv="sheet" aria-pressed="${view === 'sheet'}" ${!hasHtmlSheet && !L.sheet ? 'disabled' : ''} title="PDF: the student sheet here in the player, with the same pens (S)" aria-label="PDF">${ic('sheet')}<span>PDF</span></button></div>` +
         // Full screen at the foot of the rail (Tim, 6 Dec: "at the bottom of the left railing"): the lesson in a new tab, full screen
         `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
         `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
