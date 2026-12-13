@@ -141,6 +141,8 @@ ADD = [
     ('G3', 'g2-divide-by-4', ['3.OA.C.7'], 'after', ('The 2, 4 and 8 times-tables', 'G2'), 'sp', 'P1', 'division facts for 4'),
     ('G3', 'g2-divide-by-8', ['3.OA.C.7'], 'after', 'g2-divide-by-4', 'sp', 'P1', 'division facts for 8'),
     ('G3', 'g2-divide-by-3', ['3.OA.C.7'], 'after', ('Multiples of 3', None), 'sp', 'P1', 'division facts for 3'),
+    ('G3', 'g2-the-4-times-table', ['3.OA.C.7'], 'after', ('The 2, 4 and 8 times-tables', 'G2'), 'spe', 'C5', 'a full day on the 4s (Tim 13 Dec, choice 5 B)'),
+    ('G3', 'g2-the-3-times-table', ['3.OA.C.7'], 'after', ('Multiples of 3', None), 'spe', 'C5', 'a full day on the 3s (Tim 13 Dec, choice 5 B)'),
     # Grade 3, Fractions
     ('G3', 'g2-understand-the-denominators-of-unit-fractions', ['3.NF.A.1'], 'before', ('Understand the numerators of non-unit fractions', 'G2'), 'spe', 'Q18',
      'the unit fraction 1/b and what the denominator counts'),

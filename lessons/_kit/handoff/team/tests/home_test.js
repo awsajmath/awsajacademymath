@@ -367,13 +367,13 @@ async function groupLine(b) {
   const G = Object.assign({}, CLASS, { iv: { strand: '' }, teach: 'group', ivg: { 'multiplication-division-operations': { lv: 'G2', pre: false } } });
   const read = p => p.evaluate(() => { const g = document.querySelector('#maGroup'); if (!g) return null;
     return { text: g.querySelector('.hm-gline').innerText, lag: +g.dataset.lag, unit: g.dataset.groupUnit, dots: [...g.querySelectorAll('[data-dot]')].map(d => d.dataset.dot + (d.classList.contains('d') ? 'd' : '') + (d.classList.contains('c') ? 'c' : '')), open: !!g.querySelector('[data-group-catchup]') }; });
-  // on track: Sunday 18 October (Week 7), day 4 of the Grade 3 Multiplication and Division B unit (10 days; a Grade 2 level
-  // group: 8 lesson days, then its assessment on the unit's 9th day, Thursday 14 January). L8 pacing lock, 13 Dec: this was
+  // on track: Tuesday 20 October (Week 7; 3s and 4s times-tables added 13 Dec moved this unit 2 days), day 4 of the Grade 3 Multiplication and Division B unit (10 days; a Grade 2 level
+  // group: 8 lesson days, then its assessment on the unit's 9th day, Sunday 17 January). L8 pacing lock, 13 Dec: this was
   // the Place Value unit (Sunday 6 December, day 4 of 6); that unit is now 3 lessons, too short for a level and its assessment
-  let { ctx, p } = await withClass(b, G, '2026-10-18T08:00:00');
+  let { ctx, p } = await withClass(b, G, '2026-10-20T08:00:00');
   await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
   let R = await read(p);
-  ok(R && /Grade 2 Intervention: day 4 of 10\. Assessment Thu 14 Jan\. Back with the class Sun 17 Jan\./.test(R.text), 'the one line: ' + (R && R.text));
+  ok(R && /Grade 2 Intervention: day 4 of 10\. Assessment Sun 17 Jan\. Back with the class Mon 18 Jan\./.test(R.text), 'the one line: ' + (R && R.text));
   ok(R.unit === 'G3.OA.2' && R.dots.length === 9 && R.dots[8] === 'a' && R.dots.filter(d => /c/.test(d)).length === 1 && /c/.test(R.dots[3]), '9 day dots, today ringed, the assessment day last ' + R.dots.join(' '));
   ok(!/\brung\b|\btest\b|—/i.test(R.text), 'line wording');
   ok(await p.evaluate(() => { const g = document.querySelector('#maGroup').getBoundingClientRect(), t = document.querySelector('#maToday [data-today=grade]').getBoundingClientRect(); return g.bottom <= t.top && g.height < 130; }), 'a slim line above the Today card');
@@ -408,10 +408,10 @@ async function groupLine(b) {
   ok(!(await p.$('#maGroup')), 'Grade level only: no group line');
   await noErr(p, 'group'); await sideways(p, 'group'); await ctx.close();
   // the assessment day
-  ({ ctx, p } = await withClass(b, G, '2027-01-14T08:00:00'));
+  ({ ctx, p } = await withClass(b, G, '2027-01-17T08:00:00'));
   await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
   R = await read(p);
-  ok(/day 9 of 10/.test(R.text) && /c/.test(R.dots[8]) && /^a/.test(R.dots[8]), 'Thu 14 Jan: day 9, the assessment day ' + R.text);
+  ok(/day 9 of 10/.test(R.text) && /c/.test(R.dots[8]) && /^a/.test(R.dots[8]), 'Sun 17 Jan: day 9, the assessment day ' + R.text);
   if (SHOT) await p.screenshot({ path: SHOT + '/7-group-assessment-day.png' });
   await noErr(p, 'group day 6'); await ctx.close();
 }
