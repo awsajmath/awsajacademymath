@@ -80,7 +80,32 @@
       dens.slice(0, 8).forEach(d => addRow(s, d));
       const sh = cfg.shade && typeof cfg.shade === 'object' && !Array.isArray(cfg.shade) ? cfg.shade : {};
       Object.keys(sh).forEach(k => { const d = int(k, 0); if (d < 1 || d > 100) return; const r = rowOf(s, d) || (s.rows.length < 8 ? addRow(s, d) : null); if (r) r.sh = Array.from({ length: clamp(int(sh[k], 0), 0, d * 12) }, (_, i) => i); });
-      if (Array.isArray(cfg.compare)) { s.cmp = cfg.compare.slice(0, 2).map(frac).filter(Boolean); s.cmp.forEach(f => { const r = rowOf(s, f.d) || (s.rows.length < 8 ? addRow(s, f.d) : null); if (r) r.sh = Array.from({ length: f.n }, (_, i) => i); }); }
+      // a problem that compares, adds or subtracts 2 or more fractions loads ALL of them (M18, the fraction bar's rule, Tim
+      // 8 Dec): one strip per fraction, the same whole, lined up at the left, each shaded to its fraction (3/7 and 6/7 get
+      // a strip each). A set-up's own compare list comes first, else the problem's own fractions
+      const all = Array.isArray(cfg.compare) ? { fr: cfg.compare.map(frac).filter(Boolean), cmp: true } : Object.keys(cfg).some(k => k !== 'k') ? def.allFracs() : null;
+      if (all && all.fr.length >= 2) {
+        const used = new Set();
+        s.cmp = all.cmp ? [] : null;
+        all.fr.slice(0, 6).forEach(f => {
+          if (f.d > 100) return;
+          // a row of that size the set-up shaded to this fraction (or left empty) is used once; else a new strip
+          let r = s.rows.find(x => x.d === f.d && !used.has(x.id) && (!shN(x) || shN(x) === f.n));
+          if (!r) { if (s.rows.length >= 8) return; r = addRow(s, f.d); }
+          used.add(r.id); r.sh = Array.from({ length: Math.min(f.n, f.d * 12) }, (_, i) => i);
+          if (s.cmp) s.cmp.push({ n: f.n, d: f.d, id: r.id });
+        });
+        // a strip the set-up shaded that is none of the problem's fractions is left empty (no stray amounts)
+        s.rows.forEach(x => { if (!used.has(x.id) && x.d > 1) x.sh = []; });
+        // the problem's fractions in its own order, top to bottom, under the 1 whole strip (Strip 1 is the first fraction)
+        const ord = [...used], rest = s.rows.filter(x => !used.has(x.id)), byId = id => s.rows.find(x => x.id === id);
+        s.rows = rest.filter(x => x.d === 1).concat(ord.map(byId), rest.filter(x => x.d > 1));
+        if (s.cmp && s.cmp.length < 2) s.cmp = null;
+        // an add problem (2/3 + 3/4): the fractions also go in the tray, end to end, so the sum can pass 1 whole and its
+        // "?" beside the tray is the answer (tool audit 11 Dec: the wall stopped at 1 whole)
+        if (all.add && !(Array.isArray(cfg.pieces) && cfg.pieces.length)) s.add = true;
+        if (s.add) all.fr.slice(0, 6).forEach(f => { for (let i = 0; i < f.n && s.tray.length < 60; i++) s.tray.push({ id: s.tid++, d: f.d }); });
+      }
       const L = frac(cfg.line);
       if (L) { s.line = fv(L); s.lf = { n: L.n, d: L.d }; }
       (Array.isArray(cfg.pieces) ? cfg.pieces : []).forEach(p => { const f = frac(p); if (!f || f.d > 100) return; for (let i = 0; i < Math.min(f.n, 60); i++) s.tray.push({ id: s.tid++, d: f.d }); });
@@ -89,6 +114,19 @@
       return s;
     },
     fix(ctx) { const s = ctx.s; s.rows = s.rows || []; s.tray = s.tray || []; },
+    // the problem's own fractions, when it compares (greater, less, order, <, >) or adds / subtracts 2 or more of them
+    // (the same reading as the fraction bar's allFracs, PR 38)
+    allFracs() {
+      let t = ''; try { t = TK.textOf(TK.probEl()) || ''; } catch (e) { return null; }
+      const seen = [], fr = [];
+      String(t).replace(/(?:^|[^\d\/])(\d{1,3})\s*\/\s*(\d{1,3})(?![\d\/])/g, (m, n, d) => { const k = n + '/' + d; if (+d >= 1 && +d <= 100 && !seen.includes(k)) { seen.push(k); fr.push({ n: +n, d: +d }); } return m; });
+      if (fr.length < 2) return null;
+      const cmp = /\b(greater|greatest|less|least|smaller|smallest|larger|largest|bigger|biggest|compare|order|more|fewer|same|equal)\b|[<>]/i.test(t);
+      const op = /[+−–]|\badd\b|\bsubtract\b|\bsum\b|\bdifference\b|\btake away\b/i.test(t);
+      if (!cmp && !op) return null;
+      return { fr, cmp: cmp && !op, add: op && /\+|\badd\b|\bsum\b/i.test(t) && !/[−–]|\bsubtract\b|\btake away\b|\bdifference\b/i.test(t) };
+    },
+    hasAnswer: ctx => !!(ctx.s.cmp && ctx.s.cmp.length > 1),
     // the strips that end at the line (not the 1 whole strip, unless the line is at a whole)
     eqRows(s) { return s.line != null && s.line > EPS ? aligned(s, s.line).filter(r => r.d > 1) : []; },
     // every value is on the picture ("?" boxes beside the strips and the tray, the line's place on the Line stepper): no
@@ -138,6 +176,19 @@
     steps(ctx) {
       const s = ctx.s, out = [], al = this.eqRows(s), shd = s.rows.filter(r => r.d > 1 && shN(r) && !al.includes(r)), sm = sumOf(s);
       const on = r => `.fs-p.on[data-part^="${r.id}:"]`, upTo = (r, n) => Array.from({ length: n }, (_, i) => `[data-part="${r.id}:${i}"]`);
+      // compare (M18): shade each fraction on its own strip, one strip a step, then point to the longer shaded part (green)
+      const cm = (s.cmp || []).map(c => Object.assign({ r: s.rows.find(x => x.id === c.id) }, c)).filter(c => c.r);
+      if (cm.length >= 2 && s.line == null) {
+        const nm = c => `${c.n}/${c.d}`, val = cm.map(c => c.n / c.d), mx = Math.max(...val), mn = Math.min(...val);
+        const show = (S, k) => cm.forEach((c, i) => { const r = S.rows.find(x => x.id === c.id); if (r) { r.sh = i <= k ? Array.from({ length: c.n }, (_, j) => j) : []; S.rev['r' + c.id] = i <= k; } });
+        cm.forEach((c, i) => out.push({ say: `Strip ${i + 1}: ${c.d} equal parts. Shade ${c.n} of them: ${nm(c)}.`, run: S => show(S, i), hi: upTo(c.r, c.n) }));
+        const top = cm.filter((c, i) => Math.abs(val[i] - mx) < EPS), two = cm.length === 2;
+        const say = Math.abs(mx - mn) < EPS ? `The shaded parts are the same length, so ${cm.map(nm).join(' = ')}.`
+          : top.length === 1 ? `The ${nm(top[0])} strip has the ${two ? 'longer' : 'longest'} shaded part, so ${nm(top[0])} is ${two ? 'greater' : 'the greatest'}.`
+          : `The longest shaded parts: ${top.map(nm).join(' and ')}.`;
+        out.push({ say, run: S => { show(S, cm.length - 1); top.forEach(c => { for (let j = 0; j < c.n; j++) S.col['p' + c.id + '_' + j] = '#66BB6A'; }); }, hi: top.map(c => upTo(c.r, c.n)).flat() });
+        return out;
+      }
       shd.slice(0, 6).forEach(r => out.push({ say: `The strip of ${P1.partWord(r.d, 2)}: ${shN(r)} parts are shaded. That is ${shN(r)}/${r.d}.`, run: S => { S.rev['r' + r.id] = true; }, hi: on(r) }));
       const at = r => `${Math.round(s.line * r.d)}/${r.d}`;
       const sh0 = al.find(r => Math.abs(shN(r) / r.d - s.line) < EPS), order = sh0 ? [sh0, ...al.filter(r => r !== sh0)] : al.slice();
@@ -147,6 +198,15 @@
       if (s.line == null && shd.length >= 2) {
         const [a, b] = shd, va = shN(a) / a.d, vb = shN(b) / b.d, [x, y] = va >= vb ? [a, b] : [b, a];
         out.push({ say: Math.abs(va - vb) < EPS ? `The shading is the same length: ${shN(a)}/${a.d} = ${shN(b)}/${b.d}.` : `The longer shading is more: ${shN(x)}/${x.d} is more than ${shN(y)}/${y.d}.`, run: () => { }, hi: [on(a), on(b)] });
+      }
+      // an add problem loaded from its fractions (s.add): one step per fraction in the common size (2/3 = 8/12), then the
+      // sum, past 1 whole as a mixed number (17/12 = 1 5/12), the sum's box lit
+      if (sm && s.add && sm.runs.length >= 2) {
+        const L = sm.d, mix = (n, d) => n >= d && n % d ? `${n}/${d} = ${Math.floor(n / d)} ${n % d}/${d}` : n % d ? `${n}/${d}` : `${n}/${d} = ${n / d}`;
+        let k = 0; const parts = sm.runs.map(r => { const ids = s.tray.slice(k, k += r.n).map(p => `[data-tp="${p.id}"] rect`); return { r, ids, m: r.n * L / r.d }; });
+        parts.forEach(({ r, ids, m }) => out.push({ say: r.d === L ? `${r.n}/${r.d} in the tray.` : `${r.n}/${r.d} is the same as ${m}/${L}.`, run: () => { }, hi: ids }));
+        out.push({ say: `${parts.map(x => x.m + '/' + L).join(' + ')} = ${mix(sm.n, L)}.`, run: S => { S.rev.sum = true; }, hi: parts.flatMap(x => x.ids) });
+        return out;
       }
       if (sm) {
         const L = sm.d, rs = sm.runs.length <= 4 && s.tray.length <= 6 ? s.tray.map(p => ({ n: 1, d: p.d, ids: [p.id] })) : (() => { let k = 0; return sm.runs.map(r => ({ n: r.n, d: r.d, ids: s.tray.slice(k, k += r.n).map(p => p.id) })); })();
@@ -195,7 +255,7 @@
         if (r.d > 1 && (atL || shN(r))) {
           g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, bn, r.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
           const other = s.rows.filter(o => o !== r && o.d > 1 && shN(o));
-          if (!atL && s.line == null && other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
+          if (!atL && s.line == null && !s.cmp && !s.add && other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
         }
         g += '</g>';
       });

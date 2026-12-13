@@ -88,6 +88,29 @@
       for (let i = 0; i < 6; i++) b += rect(20 + (i % 2) * 90, 210 + Math.floor(i / 2) * 26, 80, 22, { f: '#e3f0e0', r: 2 }) + txt(60 + (i % 2) * 90, 224 + Math.floor(i / 2) * 26, ['QR 1', 'QR 5', 'QR 10', 'QR 1', 'QR 5', 'QR 10'][i], 6, { b: 1 });
       return svg(b, 'Money: coins and notes (cut out)'); } }
   };
+  /* the printable materials library (PR 42, served as lessons/materials/printables.js since PR 79, Ana's top 15): when it is loaded, these
+     printouts use its true-size A4 pages (cut lines edge to edge, enough for a class); the rest stay drawn here */
+  const PR_MAP = { counters: 'counters', tenframe: 'ten_frames', numberline: 'number_line', numbertrack: 'number_track', partwhole: 'part_whole_mat',
+    hundred: 'hundred_chart', grid: 'grid_paper', pvchart: 'pv_chart', multchart: 'mult_chart', cube: 'cubes', ruler: 'ruler', base10: ['base10_flats', 'base10_rods', 'base10_units'],
+    clock: 'clock', coins: 'coins_notes', fractionbar: 'fraction_pieces' };
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const PR_SRC = HERE ? HERE.replace(/[^/]*$/, '') + '../materials/printables.js' : '';
+  const PRL = () => window.AwsajPrintables;
+  const ready = new Promise(res => {
+    if (PRL() || !PR_SRC) return res();
+    const sc = document.createElement('script'); sc.src = PR_SRC; sc.onload = () => res(); sc.onerror = () => res(); document.head.appendChild(sc);
+    setTimeout(res, 4000);
+  });
+  const prIds = id => { const m = PRL() && PR_MAP[id]; return m ? [].concat(m).filter(p => PRL().ITEMS[p]) : []; };
+  // every A4 page of a printout: [{ svg, land }]
+  function pages(id, L) {
+    L = L || {};
+    const P = PRL(), ids = prIds(id), out = [];
+    ids.forEach(p => { try { P.pages(p, P.variantFor(p, { grade: L.grade, title: L.title, text: L.text || '' })).forEach(svg => out.push({ svg, land: /pr-land/.test(svg.slice(0, 200)) })); } catch (e) { } });
+    if (out.length) return out;
+    return T[id] ? [{ svg: T[id].page(L), land: false }] : [];
+  }
+  const nameOf = id => { const ids = prIds(id); return ids.length === 1 ? PRL().ITEMS[ids[0]].name : T[id].name; };
   const ALIAS = { cubes: 'cube', rod: 'base10', flat: 'base10', pv1: 'base10', pv10: 'base10', pv100: 'base10', pv1000: 'base10', bundles: 'base10',
     array: 'dots', fractionstrips: 'fractionbar', fractionlines: 'fractionbar', money: 'coins', timer: null };
   // tools with no printout: what the teacher gets out instead (the materials list says so)
@@ -96,42 +119,28 @@
   const idOf = t => t in ALIAS ? ALIAS[t] : T[t] ? t : null;
   function forLesson(L) {
     const seen = new Set(), out = [];
-    (L.tools || []).forEach(t => { const id = idOf(t); if (!id || seen.has(id)) return; seen.add(id); out.push({ id, name: T[id].name, per: T[id].per }); });
+    (L.tools || []).forEach(t => { const id = idOf(t); if (!id || seen.has(id)) return; seen.add(id); out.push({ id, name: nameOf(id), per: T[id].per }); });
     return out;
   }
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // the lesson kit page (PR 42/79: lessons/materials/print.html?lesson=<slug>), a full address so it works from the printout
+  const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\/(?:index\.html)?$/) || [])[1] || '';
+  const kitUrl = () => HERE && SLUG ? new URL('../materials/print.html?lesson=' + encodeURIComponent(SLUG), HERE).href : '';
   function listPage(L, more) {
     const rows = [], seen = new Set();
     (L.tools || []).forEach(t => { const id = idOf(t);
-      if (id && !seen.has(id)) { seen.add(id); rows.push([T[id].name, T[id].per, 'Printout: Print > Cards and manipulatives']); }
+      if (id && !seen.has(id)) { seen.add(id); rows.push([nameOf(id), T[id].per, 'Printout: Print > Cards and manipulatives']); }
       else if (!id && REAL[t] && !seen.has(t)) { seen.add(t); rows.push([REAL[t][0].toUpperCase() + REAL[t].slice(1), '1 set per group', 'Real objects']); } });
     (more || []).forEach(r => rows.push(r));
     return `<div class="mp-list"><h1>Materials list</h1><div class="mp-sub">${esc(L.title || '')} · ${esc(L.gradeName || L.grade || '')}</div>
 <table><thead><tr><th></th><th>What</th><th>How many</th><th>Where from</th></tr></thead><tbody>${rows.map(r => `<tr><td class="mp-tick"></td><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table>
-<p class="mp-note">Tick each one when it is ready. The amounts are a guide: change them for your class.</p></div>`;
+<p class="mp-note">Tick each one when it is ready. The amounts are a guide: change them for your class.</p>${kitUrl() ? `<p class="mp-kit">The whole lesson kit (every printout, with copies for your class): <a href="${esc(kitUrl())}" target="_blank" rel="noopener">${esc(kitUrl().replace(/^https?:\/\//, ''))}</a></p>` : ''}</div>`;
   }
   const CSS = `.mp-pg{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden;background:#fff}.mp-pg svg{display:block}
+.mp-pg.mp-land svg{transform:translateX(210mm) rotate(90deg);transform-origin:0 0}
 .mp-list{width:210mm;min-height:297mm;box-sizing:border-box;padding:16mm 16mm;break-after:page;page-break-after:always;background:#fff;font:11pt Lexend,sans-serif;color:#111}
 .mp-list h1{margin:0;font:700 20pt Lexend,sans-serif;color:#1F4E8C}.mp-sub{color:#555;margin:2mm 0 6mm}
 .mp-list table{width:100%;border-collapse:collapse}.mp-list th{text-align:left;border-bottom:2px solid #333;padding:2mm}.mp-list td{border-bottom:1px solid #ccc;padding:3mm 2mm;vertical-align:middle}
-.mp-tick{width:8mm}.mp-tick::before{content:"";display:inline-block;width:5mm;height:5mm;border:1.5px solid #333;border-radius:1mm}.mp-note{color:#555;margin-top:6mm}`;
-  /* Switch-over to the printables library (Tim 13 Dec, "library page where one exists"): when lessons/_kit/materials/printables.js
-     is loaded, these printouts use its pages (A4, true size, dashed cut lines). Bar model, column mat, equal groups, hundredths
-     grids and dot paper keep the pages above. A set of several pages is closed and reopened in its own .mp-pg box; a landscape
-     page is turned to fit the portrait box. */
-  const LIB = { counters: ['counters'], tenframe: ['ten_frames'], numberline: ['number_line'], numbertrack: ['number_track'], partwhole: ['part_whole_mat'],
-    hundred: ['hundred_chart'], grid: ['grid_paper'], pvchart: ['pv_chart'], multchart: ['mult_chart'], fractionbar: ['fraction_pieces'], cube: ['cubes'],
-    ruler: ['ruler'], base10: ['base10_rods', 'base10_units', 'base10_flats'], clock: ['clock'], coins: ['coins_notes'] };
-  const portrait = sv => !/pr-land/.test(sv) ? sv : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" width="210mm" height="297mm"><g transform="translate(210 0) rotate(90)">' +
-    sv.replace(/width="297mm" height="210mm"/, 'width="297" height="210"') + '</g></svg>';
-  function libPages(id, L) {
-    const P = window.AwsajPrintables; if (!P || !LIB[id]) return null;
-    const pages = [];
-    LIB[id].forEach(pid => { const v = P.variantFor(pid, { grade: L.grade, title: L.title }); P.pages(pid, v).forEach(sv => pages.push(portrait(sv))); });
-    return pages.length ? pages.join('</div><div class="mp-pg">') : null;
-  }
-  try { if (!window.AwsajPrintables && document.currentScript) { const sc = document.createElement('script');
-    sc.src = new URL('../_kit/materials/printables.js', document.currentScript.src).href; document.head.appendChild(sc); } } catch (e) { /* old pages stay */ }
-  const pageOf = (id, L) => T[id] ? (libPages(id, L || {}) || T[id].page(L || {})) : '';
-  window.AwsajManip = { forLesson, page: pageOf, lib: id => !!LIB[id], pic: (id, L) => T[id] ? T[id].page(L || {}) : '', listPage, CSS, has: id => !!T[id] };
+.mp-kit{margin-top:3mm;color:#333}.mp-kit a{color:#1F4E8C;word-break:break-all}.mp-tick{width:8mm}.mp-tick::before{content:"";display:inline-block;width:5mm;height:5mm;border:1.5px solid #333;border-radius:1mm}.mp-note{color:#555;margin-top:6mm}`;
+  window.AwsajManip = { ready, pages, kitUrl, lib: id => prIds(id).length > 0, forLesson, page: (id, L) => T[id] ? T[id].page(L || {}) : '', pic: (id, L) => T[id] ? T[id].page(L || {}) : '', listPage, CSS, has: id => !!T[id] };
 })();
