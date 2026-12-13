@@ -556,8 +556,8 @@ def form_version(d, ans, ch, g):
     ann = R2_.annotate_answers({k: d.get(k) for k in ('prompt', 'work', 'a') if d.get(k) is not None})
     an = re.findall(r'data-an="([^"]*)"', str(ann.get('work') or ''))
     if nbox >= 1 and wtxt.count('___') == nbox:                 # read each blank's answer off the answer text by the frame
-        pat = r'\s*'.join(re.escape(x) for x in re.split(r'\s+', wtxt.strip()))
-        pat = pat.replace(re.escape('___'), r'(.+?)')
+        pat = r'[\s,;]*'.join(re.escape(x) for x in re.split(r'\s+', wtxt.strip()))   # a comma or ; between parts is a
+        pat = pat.replace(re.escape('___'), r'([^\s,;·].*?)')                    # separator, never a blank's answer (13 Dec)
         for src in (plain(d.get('a')), ans):
             mm = re.search('^' + pat + r'(?=$|[.;,·(]|\s)', src) or re.search(pat + r'(?=$|[.;,·(]|\s)', src)
             if mm and all(x.strip() for x in mm.groups()):
@@ -565,7 +565,8 @@ def form_version(d, ans, ch, g):
     if nbox >= 2:
         k = iter('abcdefghij')
         frame = re.sub(r'_{3}', lambda m: f'({next(k)}) ___', wtxt)
-        fa = '; '.join(an) if len(an) == nbox else ans
+        an = [x.strip(' ,;·') for x in an]
+        fa = '; '.join(an) if len(an) == nbox and all(an) else ans
         return f'{pr} {frame} Type the answers in order, with a ; between them.', fa, 'text', 'rephrased'
     if nbox == 1:
         fa = an[0] if len(an) == 1 and (d.get('model_boxes') or not re.fullmatch(r'-?[\d,.]+', ans) or an[0] == ans) else ans

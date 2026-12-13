@@ -1694,10 +1694,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2,; 3",
+       "answer": "2; 3",
        "accept": [
-        "2,; 3",
-        "2,, 3"
+        "2; 3",
+        "2, 3"
        ],
        "paper_answer": "(0, 0),",
        "answer_full": "(0, 0), (2, 3), (4, 6), (6, 9). x: add 2, y: add 3.",
@@ -2162,8 +2162,8 @@
   }
  ],
  "dropped": {
-  "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
   "G5_Write_and_interpret_numerical_expressions Exit ticket 1": "answer",
+  "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
   "G5_Write_and_interpret_numerical_expressions You Do 2": "answer"
  }
 }

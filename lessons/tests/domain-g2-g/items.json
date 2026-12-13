@@ -486,10 +486,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "6; 12; 8",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",

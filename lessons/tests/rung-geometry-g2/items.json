@@ -691,10 +691,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "6; 12; 8",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -773,10 +773,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 5",
+       "answer": "8; 5",
        "accept": [
-        "8; ; 5",
-        "8, , 5"
+        "8; 5",
+        "8, 5"
        ],
        "paper_answer": "5 clay balls",
        "answer_full": "8 straws; 5 clay balls",
@@ -814,10 +814,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; ; 4",
+       "answer": "6; 4",
        "accept": [
-        "6; ; 4",
-        "6, , 4"
+        "6; 4",
+        "6, 4"
        ],
        "paper_answer": "4 clay balls",
        "answer_full": "6 straws; 4 clay balls",
@@ -1162,10 +1162,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; , 5",
+       "answer": "5; 5",
        "accept": [
-        "5; , 5",
-        "5, , 5"
+        "5; 5",
+        "5, 5"
        ],
        "paper_answer": "5 sides, 5 vertices",
        "answer_full": "5 sides, 5 vertices",
@@ -1762,10 +1762,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; , 9; , 6",
+       "answer": "5; 9; 6",
        "accept": [
-        "5; , 9; , 6",
-        "5, , 9, , 6"
+        "5; 9; 6",
+        "5, 9, 6"
        ],
        "paper_answer": "5 faces, 9 edges, 6 vertices",
        "answer_full": "5 faces, 9 edges, 6 vertices",
@@ -1803,10 +1803,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; ; 6",
+       "answer": "9; 6",
        "accept": [
-        "9; ; 6",
-        "9, , 6"
+        "9; 6",
+        "9, 6"
        ],
        "paper_answer": "6 clay balls",
        "answer_full": "9 straws; 6 clay balls",
