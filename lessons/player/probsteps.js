@@ -4192,6 +4192,10 @@
     if (all) box.querySelectorAll('.ps-note').forEach(n => { n.classList.remove('ps-was', 'ps-now'); n.setAttribute('role', 'button'); n.tabIndex = 0; n.title = 'See this step big'; });
     box.querySelector('.ps-dots').innerHTML = M > 1 ? Array.from({ length: M }, (_, i) => `<i class="${i === k ? 'ps-on' : ''}"></i>`).join('') : '';
     const say = box.querySelector('.ps-say'); if (say) say.hidden = !say.innerHTML.trim() || !(last || all);
+    // the echo takes room under the steps: keep the big step in view in the (now shorter) scroll area
+    if (say && !say.hidden && !all) { const sc = box.querySelector('.ps-scroll'), bg = box.querySelector('.ps-big');
+      if (sc && bg && bg.offsetParent) { const sr = sc.getBoundingClientRect(), br = bg.getBoundingClientRect(), k = stageScale(sc) || 1;
+        if (br.bottom > sr.bottom) sc.scrollTop += (br.bottom - sr.bottom) / k + 4; else if (br.top < sr.top) sc.scrollTop -= (sr.top - br.top) / k + 4; } }
   }
   // a step's short name before its colon becomes its title ("Ones: 4." gives ONES over "4."; "A: 2 cm by 8 cm = 16." gives
   // A over the math); a long one stays in the sentence
