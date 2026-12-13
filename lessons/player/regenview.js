@@ -268,7 +268,7 @@
         // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
         // circle the picture (choices.style 'picture', strands/compare.js): the things drawn are the choices; no answer
         // row; the key's picture (meta.keyPicture) loops the right one in red
-        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">Teacher check: the drawing matches this clock.</div>' : '') :
+        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
           p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';

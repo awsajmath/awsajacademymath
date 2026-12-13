@@ -212,8 +212,107 @@ def read_dbar(svg):
     return S, [[int(v) if float(v).is_integer() else v for v in row] for row in V]
 
 
+def _key_spans(tq, keys):
+    """the series names in a question ("Grade 5", "home lunch") as {s}, {t} (in the order it names them; low / cap when
+    the question writes them in another case): (template, [series index ...]) or (None, None) when a name repeats"""
+    spans = []
+    for j, k in enumerate(keys):
+        for m in re.finditer(r"(?<![\w-])" + re.escape(k) + r"(?![\w-])", tq, flags=re.I):
+            if not any(not (m.end() <= a or m.start() >= b) for a, b, _ in spans):
+                spans.append((m.start(), m.end(), j))
+    spans.sort()
+    if len(spans) > 2 or len({j for _, _, j in spans}) != len(spans):
+        return None, None
+    out, last, ser = "", 0, []
+    for i, (a, b, j) in enumerate(spans):
+        word, own = tq[a:b], keys[j]
+        case = "low" if word[:1].islower() and own[:1].isupper() else "cap" if word[:1].isupper() and own[:1].islower() else ""
+        out += tq[last:a] + "{" + "st"[i] + case + "}"
+        last = b
+        ser.append(j)
+    return out + tq[last:], ser
+
+
+def _choice_look(work, cats):
+    """the lesson's own answer look for a category question: the category names to circle (circle), a) b) c) d) (list)"""
+    lst = re.findall(r"\b[a-f]\) ([A-Za-z]+)", work)
+    if lst:
+        return "list" if [x.lower() for x in lst] == [c.lower() for c in cats] else None
+    words = work.split()
+    return "circle" if not words or [x.lower() for x in words] == [c.lower() for c in cats] else None
+
+
+def _dbar_more(q, work, S, V):
+    """the double bar questions round 3 adds (L4 round 3, the 6 left): which label has the most of one series (dmost),
+    which label has a difference of g between the series (dgap), how many more on one label than another using both
+    series (both), Mo's claim explained with 3 boxes (mo), drawing the missing series (draw). None: not one of these."""
+    keys, cats = S.get("keys") or [], S["cats"]
+    if len(keys) != 2:
+        return None
+    ql = q.lower()
+    full = [FULL.get(c.lower().rstrip("."), c) for c in cats]
+    S2 = dict(S, full=full) if full != cats else S
+    # draw the bars of one series: "Draw the Class B bars. Class B: Blue 6, Yellow 9, Green 10, Red 7."
+    m = re.fullmatch(r"Draw the (.+?) bars\. (.+?): ((?:[A-Za-z]+ \d+, )*[A-Za-z]+ \d+)\.", q)
+    if m:
+        if m.group(1) != m.group(2) or m.group(1) not in keys:
+            return {}
+        j = keys.index(m.group(1))
+        pairs = [p.rsplit(" ", 1) for p in m.group(3).split(", ")]
+        if [p[0].lower() for p in pairs] != [c.lower() for c in cats] or any(V[j]) or not all(V[1 - j]):
+            return {}
+        vals = [int(p[1]) for p in pairs]
+        if any(v <= 0 or v > S["top"] or v % (S["step"] / 2) for v in vals):
+            return {}
+        return dict(S=S, ask="draw", ser=[j], q="Draw the {s} bars. {s}: {list}.", af="draw", given=vals,
+                    hl=1 if any(v % S["step"] for v in vals) else 0)
+    tq, named = template(q, full)
+    if tq is None:
+        return {}
+    # Mo's claim: "Mo says: “More Grade 5 students chose swimming than Grade 4.” Explain why Mo is wrong." (Grade 4: [] ...)
+    m = re.fullmatch(r"([A-Z][a-z]+) says: “More (.+?) ([a-z]+) chose ([a-z]+) than (.+?)\.” Explain why \1 is wrong\.", q)
+    if m:
+        out, ser = _key_spans(tq, keys)
+        kn = [re.fullmatch(r"(.*?) ?(\d+)", k) for k in keys]
+        if out is None or len(ser) != 2 or len(named) != 1 or not all(kn) or kn[0].group(1) != kn[1].group(1):
+            return {}
+        if re.sub(r"\s+", " ", work).strip() != keys[0] + ": " + keys[1] + ": " + kn[0].group(1) + " has more.":
+            return {}
+        return dict(S=S2, ask="mo", ser=ser, q=out, nm=named, noun=m.group(3), af="box", hl=0)
+    if re.search(r"\b(?:tiny|true|false|draw|fewest|least)\b", ql):
+        return {}
+    # which label has the most of one series: "Which sport did the most Grade 5 students choose? Circle one."
+    if re.match(r"(?:on )?which [a-z]+ ", ql) and re.search(r"\bthe most\b", ql) and "how many" not in ql and not named:
+        out, ser = _key_spans(tq, keys)
+        look = _choice_look(work, cats)
+        if out is None or len(ser) != 1 or not look:
+            return {}
+        return dict(S=S2, ask="dmost", ser=ser, q=out, ch=look, af="pick", hl=0)
+    # which label has a difference of g: "Which sport has a difference of 3 between the grades? Circle one."
+    m = re.search(r"\ba difference of (\d+) between the [a-z]+\b", q)
+    if m and re.match(r"which [a-z]+ ", ql) and not named:
+        out, ser = _key_spans(tq, keys)
+        look = _choice_look(work, cats)
+        if out is None or ser or not look:
+            return {}
+        g = int(m.group(1))
+        return dict(S=S2, ask="dgap", q=out[:m.start(1)] + "{g}" + out[m.end(1):], g=g, ch=look, af="pick",
+                    hl=1 if g % S["step"] else 0)
+    # how many more on one label than another, both series: "How many more students chose football than swimming? Use both grades."
+    m = re.fullmatch(r"How many more ([a-z]+) [a-z]+ \{a\w*\} than \{b\w*\}\? Use both [a-z]+\.", tq)
+    if m and len(named) == 2 and not work:
+        out, ser = _key_spans(tq, keys)
+        if out is None or ser:
+            return {}
+        return dict(S=S2, ask="both", q=tq, nm=named, unit="more " + m.group(1), af="box", hl=0)
+    return None
+
+
 def _dbar_params(q, work, raw, S, V):
     """a double bar chart's question: the label it names ({a}) and the series it names ({s}, {t}, in its order)"""
+    more = _dbar_more(q, work, S, V)
+    if more is not None:
+        return more
     cats = S["cats"]
     full = [FULL.get(c.lower().rstrip("."), c) for c in cats]
     if full == cats:
