@@ -1,0 +1,12 @@
+/* cpa: Make it, See it, Write it chips and the exit-ticket pill (L6; cpa.js). Colors match the Steps stage tags:
+   Make it green (hands-on), See it purple (picture), Write it blue (numbers). */
+.bar .cpa-chips{display:flex;align-items:center;gap:8px;margin:0 auto 0 28px}
+.bar .cpa-chip{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px 0 6px;border:0;border-radius:23px;background:#fff;color:#1d2733;font:700 22px/1 Lexend,sans-serif;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.bar .cpa-chip b{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:#fff;font-size:18px}
+.bar .cpa-make b{background:#2E7D32}.bar .cpa-see b{background:#6A1B9A}.bar .cpa-write b{background:#1565C0}
+.bar .cpa-chip:hover,.bar .cpa-chip:focus-visible{outline:3px solid #FFE08A;outline-offset:1px}
+.bar .cpa-sep{font-style:normal;font-size:26px;opacity:.85}
+.cpa-tickrow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.cpa-pill{display:inline-block;padding:6px 18px;border:3px solid #2E7D32;border-radius:999px;background:#E8F5E9;color:#1B5E20;font:700 20px/1.2 Lexend,sans-serif;white-space:nowrap}
+section > .cpa-pill{position:absolute;right:40px;bottom:24px}
+@media print{.cpa-chips,.cpa-pill{display:none!important}}
