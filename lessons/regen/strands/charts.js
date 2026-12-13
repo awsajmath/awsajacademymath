@@ -48,7 +48,7 @@
   }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function fill(q, names) {
-    return String(q).replace(/\{([abc])(cap|low)?\}/g, function (m, k, c) { var s = names['abc'.indexOf(k)]; return s == null ? m : c === 'cap' ? cap(s) : c === 'low' ? s.charAt(0).toLowerCase() + s.slice(1) : s; });
+    return String(q).replace(/\{([abc])(cap|low)?\}/g, function (m, k, c) { var s = names['abc'.indexOf(k)]; return s == null ? m : c === 'cap' ? cap(s) : c === 'low' && !/^[A-Z]{2}|^[A-Z][a-z]*[A-Z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s; });
   }
   function words(n, one, many) { return n === 1 ? one : many; }
   function list3(xs) { return xs.length <= 2 ? xs.join(' and ') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1]; }

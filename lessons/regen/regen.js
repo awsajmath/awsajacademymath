@@ -328,7 +328,8 @@
     for (; FS > 18; FS--) {
       var we = Math.max(textW(fmt(lo), FS), textW(fmt(hi), FS));
       m = Math.max(44, we / 2 + 8); L = m; R = W - m;
-      if ((R - L) / 2 >= (we + textW(fmt(half), FS)) / 2 + 10) break;
+      // (a clear space between the labels: about two thirds of a digit, so 865,300 865,350 865,400 never run together)
+      if ((R - L) / 2 >= (we + textW(fmt(half), FS)) / 2 + 0.65 * FS) break;
     }
     var X = function (v) { return +(L + (v - lo) / (hi - lo) * (R - L)).toFixed(2); };
     var body = '<line x1="' + (L - 16) + '" y1="' + y + '" x2="' + (R + 16) + '" y2="' + y + '" stroke="#222" stroke-width="3"/>';
