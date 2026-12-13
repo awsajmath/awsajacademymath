@@ -127,7 +127,7 @@ def rtable(names, rows, upto=None, arrows=(), fs=40, cw=118, rh=82, hw=210, ask=
     n = len(rows)
     full = upto is None
     upto = n if upto is None or KEY() else max(1, upto)
-    top = 66 if arrows else 16
+    top = 84 if arrows else 16
     x0 = hw + 10
     b = ""
     cols = (PF[0], PF[1])
@@ -155,15 +155,22 @@ def rtable(names, rows, upto=None, arrows=(), fs=40, cw=118, rh=82, hw=210, ask=
     for (c1, c2, lab) in arrows:
         xa, xb_ = x0 + c1 * cw + cw / 2, x0 + c2 * cw + cw / 2
         for up in (True, False):
-            y = top - 6 if up else yb + 6
-            cy = y - 44 if up else y + 44
-            b += (f'<path d="M{xa:.1f},{y:.1f} Q{(xa + xb_) / 2:.1f},{cy:.1f} {xb_:.1f},{y:.1f}" fill="none" stroke="{ORG}" stroke-width="4"/>'
-                  f'<path d="M{xb_ - 12:.1f},{y + (-10 if up else 10):.1f} L{xb_:.1f},{y:.1f} L{xb_ + 4:.1f},{y + (-14 if up else 14):.1f}" fill="none" stroke="{ORG}" stroke-width="4"/>')
+            sgn = -1 if up else 1
+            y = (top - 8) if up else (yb + 8)             # arrow ends just off the table edge
+            cy = y + sgn * 48                             # the curve's control point
+            mid = (xa + xb_) / 2
+            b += (f'<path d="M{xa:.1f},{y:.1f} Q{mid:.1f},{cy:.1f} {xb_ - 6:.1f},{y + sgn * 6:.1f}" fill="none" stroke="{ORG}" '
+                  f'stroke-width="6" stroke-linecap="round"/>')
+            # a filled arrowhead pointing into the target column
+            hx, hy = xb_, y
+            b += (f'<polygon points="{hx:.1f},{hy:.1f} {hx - 20:.1f},{hy + sgn * 10:.1f} {hx - 6:.1f},{hy + sgn * 22:.1f}" '
+                  f'fill="{ORG}" data-cell="0"/>')
+            ly = (y - 36) if up else (y + 58)            # label just outside the curve's peak (peak = y ± 24)
             if lab.endswith("__"):                         # a write-on × (students fill the number)
-                b += T((xa + xb_) / 2 - 22, (cy + 8 if up else cy + 4), "×", 28, fill=ORG) + _ln((xa + xb_) / 2 + 14, (cy + 10 if up else cy + 6), 40, ORG)
+                b += T(mid - 30, ly, "×", 40, fill=ORG) + _ln(mid + 18, ly + 4, 50, ORG)
             else:
-                b += T((xa + xb_) / 2, (cy + 8 if up else cy + 4), lab, 28, fill=ORG)
-    Ht = yb + (60 if arrows else 12)
+                b += f'<rect x="{mid - 34:.1f}" y="{ly - 28:.1f}" width="68" height="36" rx="8" fill="#fff" data-cell="0"/>' + T(mid, ly + 4, lab, 40, fill=ORG)
+    Ht = yb + (76 if arrows else 12)
     return svg._svg(int(x0 + n * cw + 8), int(Ht), b)
 
 
