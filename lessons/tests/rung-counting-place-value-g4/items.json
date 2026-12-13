@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
  "unit": "RUNG.counting-place-value.G4",
- "name": "Counting and Place Value, Grade 4",
+ "name": "Counting and Place Value",
  "grade": "G4",
  "strand": "Counting and Place Value",
  "slug": "rung-counting-place-value-g4",
@@ -25,95 +25,50 @@
  ],
  "versions": {
   "rung": {
-   "name": "Intervention pathway rung",
+   "name": "Pathway step check",
    "lessons_per_week": 2,
    "lessons": [
     {
      "id": "G4_Numbers_to_10000",
      "title": "Numbers to 10,000",
-     "week": "W01",
+     "week": "W00",
      "codes": [
       "4.NBT.A.2"
      ],
      "tested": true
     },
     {
-     "id": "G4_Numbers_to_100000",
-     "title": "Numbers to 100,000",
-     "week": "W01",
-     "codes": [
-      "4.NBT.A.2"
-     ],
-     "tested": false
-    },
-    {
      "id": "G4_Numbers_to_1000000",
      "title": "Numbers to 1,000,000",
-     "week": "W01",
+     "week": "W00",
      "codes": [
       "4.NBT.A.2"
      ],
-     "tested": false
-    },
-    {
-     "id": "G4_Read_and_write_numbers_to_1000000",
-     "title": "Read and write numbers to 1,000,000",
-     "week": "W01",
-     "codes": [
-      "4.NBT.A.2"
-     ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G4_Powers_of_10",
      "title": "Powers of 10",
-     "week": "W01",
+     "week": "W00",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G4_10_100_1000_10000_100000_more_or_less",
-     "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-     "week": "W02",
-     "codes": [
-      "4.NBT.A.1"
      ],
      "tested": true
     },
     {
      "id": "G4_Partition_numbers_to_1000000",
      "title": "Partition numbers to 1,000,000",
-     "week": "W02",
-     "codes": [
-      "4.NBT.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G4_Number_line_to_1000000",
-     "title": "Number line to 1,000,000",
-     "week": "W02",
+     "week": "W00",
      "codes": [
       "4.NBT.A.2"
      ],
      "tested": true
     },
     {
-     "id": "G4_Compare_and_order_numbers_to_100000",
-     "title": "Compare and order numbers to 100,000",
-     "week": "W02",
-     "codes": [
-      "4.NBT.A.2"
-     ],
-     "tested": false
-    },
-    {
      "id": "G4_Compare_and_order_numbers_to_1000000",
      "title": "Compare and order numbers to 1,000,000",
-     "week": "W03",
+     "week": "W00",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -122,25 +77,7 @@
     {
      "id": "G4_Round_to_nearest_10_100_or_1000",
      "title": "Round to the nearest 10, 100 or 1,000",
-     "week": "W03",
-     "codes": [
-      "4.NBT.A.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Round_within_100000",
-     "title": "Round within 100,000",
-     "week": "W03",
-     "codes": [
-      "4.NBT.A.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Round_within_1000000",
-     "title": "Round within 1,000,000",
-     "week": "W03",
+     "week": "W00",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -149,92 +86,135 @@
     {
      "id": "G4_Place_value_10_times_and_one_tenth",
      "title": "Place value: 10 times and one tenth of a digit's value",
-     "week": "W05",
+     "week": "W00",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.1"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
-     "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-     "week": "W06",
-     "codes": [
-      "4.NBT.A.1",
-      "4.NBT.B.5",
-      "4.NBT.B.6"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung pre 8",
+      "where": "RUNG.counting-place-value.G4 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung post 8",
+      "where": "RUNG.counting-place-value.G4 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Powers_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Powers_of_10 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step pre 13",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Powers of 10\" (G4_Powers_of_10, W01) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step pre 14",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Compare and order numbers to 100,000\" (G4_Compare_and_order_numbers_to_100000, W02) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.counting-place-value.G4 Rung",
-      "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.counting-place-value.G4 Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Powers_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Powers_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step post 13",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step post 14",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 8 of G4_Numbers_to_1000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Numbers_to_1000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G4_Powers_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 8 of G4_Powers_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step postb 13",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 8 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G4 Step postb 14",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 9 of G4_Place_value_10_times_and_one_tenth as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Before",
      "paper": "rung-counting-place-value-g4/rung-pre.pdf",
      "key": "rung-counting-place-value-g4/rung-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 5,
+     "minutes": 14,
      "items": [
       {
        "id": "RUNG_counting-place-value_G4-rung-pre-1",
@@ -242,6 +222,8 @@
        "ccss": [
         "4.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
        "prompt": "Find 3,256 − 100. Circle the place that changes.",
        "form_prompt": "Find 3,256 − 100. Circle the place that changes. 3,256 − 100 = ___ thousands hundreds tens ones",
        "form": "as on paper",
@@ -258,13 +240,15 @@
        "help": "Say: \"Find 3,256 − 100. Circle the place that changes.\" Read the answer line: \"3,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 3,256 − 100. Circle the place that changes.\" Read the answer line: \"3,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "3,256 − 100 = ___ thousands hundreds tens ones",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
-        "week": "W01",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -272,48 +256,55 @@
        "numbers_changed": {
         "1256": "3256",
         "1156": "3156"
-       }
+       },
+       "skill": 1,
+       "step": "g4-numbers-to-10000"
       },
       {
        "id": "RUNG_counting-place-value_G4-rung-pre-2",
        "n": 2,
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "prompt": "The numbers go up by 1,000. Find the mistake. Write the correct number.",
-       "form_prompt": "The numbers go up by 1,000. Find the mistake. Write the correct number. 7,855 · 8,855 · 9,855 · 11,855 It should be ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 4,482 + 1,000 = (a) ___ 4,482 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "10,855",
+       "answer": "5,482; 4,492",
        "accept": [
-        "10,855",
-        "10855"
+        "5,482; 4,492",
+        "5482; 4492",
+        "5,482, 4,492"
        ],
-       "paper_answer": "10,855",
-       "answer_full": "10,855 (not 11,855)",
+       "paper_answer": "4,492",
+       "answer_full": "5,482; 4,492",
        "points": 1,
-       "help": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\" Read the answer line: \"7,855 · 8,855 · 9,855 · 11,855 It should be blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\" Read the answer line: \"7,855 · 8,855 · 9,855 · 11,855 It should be blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"4,482 + 1,000 = blank 4,482 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4,482 + 1,000 = blank 4,482 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4,482 + 1,000 = ___ 4,482 + 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-2.png",
        "source_lesson": {
-        "id": "G4_10_100_1000_10000_100000_more_or_less",
-        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "week": "W02",
-        "problem": "Exit ticket 2",
+        "id": "G4_Numbers_to_10000",
+        "title": "Numbers to 10,000",
+        "url": "/lessons/g4-numbers-to-10000/",
+        "week": "W00",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7875": "7855",
-        "8875": "8855",
-        "9875": "9855",
-        "10875": "10855",
-        "11875": "11855"
-       }
+        "4382": "4482",
+        "4392": "4492",
+        "5382": "5482"
+       },
+       "skill": 1,
+       "step": "g4-numbers-to-10000"
       },
       {
        "id": "RUNG_counting-place-value_G4-rung-pre-3",
@@ -321,36 +312,40 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "What is the value of the 4 in 245,812?",
+       "form_prompt": "What is the value of the 4 in 245,812?",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "54,000",
+       "answer": "40,000",
        "accept": [
-        "54,000",
-        "54000"
+        "40,000",
+        "40000"
        ],
-       "paper_answer": "54,000",
-       "answer_full": "54,000",
+       "paper_answer": "40,000",
+       "answer_full": "40,000",
        "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is the value of the 4 in 245,812?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the value of the 4 in 245,812?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-3.png",
        "source_lesson": {
-        "id": "G4_Number_line_to_1000000",
-        "title": "Number line to 1,000,000",
-        "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
+        "id": "G4_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g4-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "pvc"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53000": "54000"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-numbers-to-1000000"
       },
       {
        "id": "RUNG_counting-place-value_G4-rung-pre-4",
@@ -358,16 +353,232 @@
        "ccss": [
         "4.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the numeral for three hundred thousand, forty-two.",
+       "form_prompt": "Write the numeral for three hundred thousand, forty-two.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300,042",
+       "accept": [
+        "300,042",
+        "300042"
+       ],
+       "paper_answer": "300,042",
+       "answer_full": "300,042",
+       "points": 1,
+       "help": "Say: \"Write the numeral for three hundred thousand, forty-two.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for three hundred thousand, forty-two.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g4-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is one-tenth the size of 830?",
+       "form_prompt": "What is one-tenth the size of 830?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "83",
+       "accept": [
+        "83"
+       ],
+       "paper_answer": "83",
+       "answer_full": "83",
+       "points": 1,
+       "help": "Say: \"What is one-tenth the size of 830?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is one-tenth the size of 830?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "gat"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-powers-of-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "How many tens are in 2,000?",
+       "form_prompt": "How many tens are in 2,000? ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200",
+       "points": 1,
+       "help": "Say: \"How many tens are in 2,000?\" Read the answer line: \"blank tens\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many tens are in 2,000?\" Read the answer line: \"blank tens\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-powers-of-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 50,000 + 800 + 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50,807",
+       "accept": [
+        "50,807",
+        "50807"
+       ],
+       "paper_answer": "50,807",
+       "answer_full": "50,807",
+       "points": 1,
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"50,000 + 800 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"50,000 + 800 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50,000 + 800 + 7 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "500": "800",
+        "70000": "50000",
+        "70509": "50807"
+       },
+       "skill": 4,
+       "step": "g4-partition-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 500,000 + 10,000 + 8,000 + 100 + 9 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "518,109",
+       "accept": [
+        "518,109",
+        "518109"
+       ],
+       "paper_answer": "518,109",
+       "answer_full": "518,109",
+       "points": 1,
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"500,000 + 10,000 + 8,000 + 100 + 9 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"500,000 + 10,000 + 8,000 + 100 + 9 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "500,000 + 10,000 + 8,000 + 100 + 9 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9",
+        "200": "100",
+        "5000": "8000",
+        "600000": "500000",
+        "40000": "10000",
+        "645207": "518109"
+       },
+       "skill": 4,
+       "step": "g4-partition-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
        "prompt": "Order from smallest to greatest: 80,500 · 5,540 · 85,000",
        "form_prompt": "Order from smallest to greatest: 80,500 · 5,540 · 85,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5,540; 80,500; 85,000",
+       "answer": "5; 540; 80",
        "accept": [
-        "5,540; 80,500; 85,000",
-        "5540; 80500; 85000",
-        "5,540, 80,500, 85,000"
+        "5; 540; 80",
+        "5, 540, 80"
        ],
        "paper_answer": "5,540, 80,500, 85,000",
        "answer_full": "5,540, 80,500, 85,000",
@@ -375,13 +586,15 @@
        "help": "Say: \"Order from smallest to greatest: 80,500 · 5,540 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest: 80,500 · 5,540 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
-        "week": "W03",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -390,14 +603,64 @@
         "5550": "5540",
         "50500": "80500",
         "55000": "85000"
-       }
+       },
+       "skill": 5,
+       "step": "g4-compare-and-order-numbers-to-1000000"
       },
       {
-       "id": "RUNG_counting-place-value_G4-rung-pre-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G4-rung-pre-10",
+       "n": 10,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 069; 9; 096",
+       "accept": [
+        "9; 069; 9; 096",
+        "9, 069, 9, 096"
+       ],
+       "paper_answer": "9,069, 9,096, 9,906, 9,960",
+       "answer_full": "9,069, 9,096, 9,906, 9,960",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "num_cards"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7069": "9069",
+        "7096": "9096",
+        "7906": "9906",
+        "7960": "9960"
+       },
+       "skill": 5,
+       "step": "g4-compare-and-order-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-11",
+       "n": 11,
        "ccss": [
         "4.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
        "prompt": "Round 1,752 to the nearest 100.",
        "form_prompt": "Round 1,752 to the nearest 100.",
        "form": "as on paper",
@@ -414,13 +677,15 @@
        "help": "Say: \"Round 1,752 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 1,752 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-11.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W03",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -429,130 +694,148 @@
         "1552": "1752",
         "1500": "1700",
         "1600": "1800"
-       }
+       },
+       "skill": 6,
+       "step": "g4-round-to-the-nearest-10-100-or-1000"
       },
       {
-       "id": "RUNG_counting-place-value_G4-rung-pre-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_G4-rung-pre-12",
+       "n": 12,
        "ccss": [
         "4.NBT.A.3"
        ],
-       "prompt": "Round 36,472.",
-       "form_prompt": "Round 36,472. nearest 100: (a) ___ nearest 1,000: (b) ___ Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 4,378.",
+       "form_prompt": "Round 4,378. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "36,500; 36,000",
+       "answer": "4,380; 4,400; 4,000",
        "accept": [
-        "36,500; 36,000",
-        "36500; 36000",
-        "36,500, 36,000"
+        "4,380; 4,400; 4,000",
+        "4380; 4400; 4000",
+        "4,380, 4,400, 4,000"
        ],
-       "paper_answer": "36,500; 36,000",
-       "answer_full": "36,500; 36,000",
+       "paper_answer": "4,000",
+       "answer_full": "4,380; 4,400; 4,000",
        "points": 1,
-       "help": "Say: \"Round 36,472.\" Read the answer line: \"nearest 100: blank nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 36,472.\" Read the answer line: \"nearest 100: blank nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 4,378.\" Read the answer line: \"to the nearest 10: blank to the nearest 100: blank to the nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 4,378.\" Read the answer line: \"to the nearest 10: blank to the nearest 100: blank to the nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "to the nearest 10: ___ to the nearest 100: ___ to the nearest 1,000: ___",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-12.png",
        "source_lesson": {
-        "id": "G4_Round_within_100000",
-        "title": "Round within 100,000",
-        "url": "/lessons/g4-round-within-100000/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
+        "id": "G4_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "38472": "36472",
-        "38000": "36000",
-        "38500": "36500"
-       }
+        "4368": "4378",
+        "4370": "4380"
+       },
+       "skill": 6,
+       "step": "g4-round-to-the-nearest-10-100-or-1000"
       },
       {
-       "id": "RUNG_counting-place-value_G4-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_counting-place-value_G4-rung-pre-13",
+       "n": 13,
        "ccss": [
-        "4.NBT.A.3"
+        "4.NBT.A.1"
        ],
-       "prompt": "Round 665,210 to the nearest 1,000.",
-       "form_prompt": "Round 665,210 to the nearest 1,000. 665,210 rounds to ___ .",
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
+       "form_prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5,013",
+        "1,452",
+        "3,507"
+       ],
+       "answer": "3,507",
+       "accept": [
+        "3,507",
+        "3507"
+       ],
+       "paper_answer": "3,507",
+       "answer_full": "3,507 (its 5 is 500, one tenth of 5,000)",
+       "points": 1,
+       "help": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5,013 1,452 3,507",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-13.png",
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-pre-14",
+       "n": 14,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is 10 times 80?",
+       "form_prompt": "What is 10 times 80? 10 × 80 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "665,000",
+       "answer": "800",
        "accept": [
-        "665,000",
-        "665000"
+        "800"
        ],
-       "paper_answer": "665,000",
-       "answer_full": "665,000",
+       "paper_answer": "800",
+       "answer_full": "800",
        "points": 1,
-       "help": "Say: \"Round 665,210 to the nearest 1,000.\" Read the answer line: \"665,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 665,210 to the nearest 1,000.\" Read the answer line: \"665,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is 10 times 80?\" Point to the picture. Read the answer line: \"10 × 80 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 times 80?\" Point to the picture. Read the answer line: \"10 × 80 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G4_Round_within_1000000",
-        "title": "Round within 1,000,000",
-        "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "765210": "665210",
-        "765000": "665000"
-       }
-      },
-      {
-       "id": "RUNG_counting-place-value_G4-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "4.NBT.A.1",
-        "4.NBT.B.5"
-       ],
-       "prompt": "Find 3 × 20.",
-       "form_prompt": "Find 3 × 20. 3 × 2 tens = (a) ___ tens 3 × 20 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 60",
-       "accept": [
-        "6; 60",
-        "6, 60"
-       ],
-       "paper_answer": "6 tens; 60",
-       "answer_full": "6 tens; 60",
-       "points": 1,
-       "help": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
+       "answer_line": "10 × 80 = ___",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-pre-8.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-pre-14.png",
        "source_lesson": {
-        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
-        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
-        "problem": "You Do 1",
-        "helper": "counters"
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "pvchart"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
       }
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "After · Form A",
      "paper": "rung-counting-place-value-g4/rung-post.pdf",
      "key": "rung-counting-place-value-g4/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 5,
+     "minutes": 14,
      "items": [
       {
        "id": "RUNG_counting-place-value_G4-rung-post-1",
@@ -560,6 +843,8 @@
        "ccss": [
         "4.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
        "prompt": "Find 4,256 − 100. Circle the place that changes.",
        "form_prompt": "Find 4,256 − 100. Circle the place that changes. 4,256 − 100 = ___ thousands hundreds tens ones",
        "form": "as on paper",
@@ -576,13 +861,15 @@
        "help": "Say: \"Find 4,256 − 100. Circle the place that changes.\" Read the answer line: \"4,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 4,256 − 100. Circle the place that changes.\" Read the answer line: \"4,256 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4,256 − 100 = ___ thousands hundreds tens ones",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-1.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-1.png",
        "source_lesson": {
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
-        "week": "W01",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -590,48 +877,55 @@
        "numbers_changed": {
         "1256": "4256",
         "1156": "4156"
-       }
+       },
+       "skill": 1,
+       "step": "g4-numbers-to-10000"
       },
       {
        "id": "RUNG_counting-place-value_G4-rung-post-2",
        "n": 2,
        "ccss": [
-        "4.NBT.A.1"
+        "4.NBT.A.2"
        ],
-       "prompt": "The numbers go up by 1,000. Find the mistake. Write the correct number.",
-       "form_prompt": "The numbers go up by 1,000. Find the mistake. Write the correct number. 7,675 · 8,675 · 9,675 · 11,675 It should be ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 4,182 + 1,000 = (a) ___ 4,182 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "10,675",
+       "answer": "5,182; 4,192",
        "accept": [
-        "10,675",
-        "10675"
+        "5,182; 4,192",
+        "5182; 4192",
+        "5,182, 4,192"
        ],
-       "paper_answer": "10,675",
-       "answer_full": "10,675 (not 11,675)",
+       "paper_answer": "4,192",
+       "answer_full": "5,182; 4,192",
        "points": 1,
-       "help": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\" Read the answer line: \"7,675 · 8,675 · 9,675 · 11,675 It should be blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The numbers go up by 1,000. Find the mistake. Write the correct number.\" Read the answer line: \"7,675 · 8,675 · 9,675 · 11,675 It should be blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"4,182 + 1,000 = blank 4,182 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"4,182 + 1,000 = blank 4,182 + 10 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "4,182 + 1,000 = ___ 4,182 + 10 = ___",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-2.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-2.png",
        "source_lesson": {
-        "id": "G4_10_100_1000_10000_100000_more_or_less",
-        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "week": "W02",
-        "problem": "Exit ticket 2",
+        "id": "G4_Numbers_to_10000",
+        "title": "Numbers to 10,000",
+        "url": "/lessons/g4-numbers-to-10000/",
+        "week": "W00",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "7875": "7675",
-        "8875": "8675",
-        "9875": "9675",
-        "10875": "10675",
-        "11875": "11675"
-       }
+        "4382": "4182",
+        "4392": "4192",
+        "5382": "5182"
+       },
+       "skill": 1,
+       "step": "g4-numbers-to-10000"
       },
       {
        "id": "RUNG_counting-place-value_G4-rung-post-3",
@@ -639,36 +933,40 @@
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "56,000",
+       "answer": "215,403",
        "accept": [
-        "56,000",
-        "56000"
+        "215,403",
+        "215403"
        ],
-       "paper_answer": "56,000",
-       "answer_full": "56,000",
+       "paper_answer": "215,403",
+       "answer_full": "215,403",
        "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-3.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-3.png",
        "source_lesson": {
-        "id": "G4_Number_line_to_1000000",
-        "title": "Number line to 1,000,000",
-        "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
+        "id": "G4_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g4-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pvc"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "53000": "56000"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-numbers-to-1000000"
       },
       {
        "id": "RUNG_counting-place-value_G4-rung-post-4",
@@ -676,16 +974,232 @@
        "ccss": [
         "4.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write 690,018 in the chart.",
+       "form_prompt": "Write 690,018 in the chart.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 9 0 0 1 8",
+       "accept": [
+        "6 9 0 0 1 8"
+       ],
+       "paper_answer": "6 9 0 0 1 8",
+       "answer_full": "6 9 0 0 1 8",
+       "points": 1,
+       "help": "Say: \"Write 690,018 in the chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 690,018 in the chart.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-4.png",
+       "source_lesson": {
+        "id": "G4_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g4-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. There are (a) ___ hundreds in 2,000. There are (b) ___ hundreds in 5,200. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; 52",
+       "accept": [
+        "20; 52",
+        "20, 52"
+       ],
+       "paper_answer": "52",
+       "answer_full": "20; 52",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"There are blank hundreds in 2,000. There are blank hundreds in 5,200.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"There are blank hundreds in 2,000. There are blank hundreds in 5,200.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "There are ___ hundreds in 2,000. There are ___ hundreds in 5,200.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-5.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-powers-of-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is one-tenth the size of 7,200?",
+       "form_prompt": "What is one-tenth the size of 7,200? one-tenth of 7,200 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "720",
+       "accept": [
+        "720"
+       ],
+       "paper_answer": "720",
+       "answer_full": "720",
+       "points": 1,
+       "help": "Say: \"What is one-tenth the size of 7,200?\" Read the answer line: \"one-tenth of 7,200 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is one-tenth the size of 7,200?\" Read the answer line: \"one-tenth of 7,200 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "one-tenth of 7,200 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-6.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-powers-of-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 90,000 + 800 + 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90,807",
+       "accept": [
+        "90,807",
+        "90807"
+       ],
+       "paper_answer": "90,807",
+       "answer_full": "90,807",
+       "points": 1,
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"90,000 + 800 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"90,000 + 800 + 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90,000 + 800 + 7 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-7.png",
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "500": "800",
+        "70000": "90000",
+        "70509": "90807"
+       },
+       "skill": 4,
+       "step": "g4-partition-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 700,000 + 10,000 + 7,000 + 100 + 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "717,105",
+       "accept": [
+        "717,105",
+        "717105"
+       ],
+       "paper_answer": "717,105",
+       "answer_full": "717,105",
+       "points": 1,
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"700,000 + 10,000 + 7,000 + 100 + 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"700,000 + 10,000 + 7,000 + 100 + 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "700,000 + 10,000 + 7,000 + 100 + 5 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-8.png",
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5",
+        "200": "100",
+        "5000": "7000",
+        "600000": "700000",
+        "40000": "10000",
+        "645207": "717105"
+       },
+       "skill": 4,
+       "step": "g4-partition-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
        "prompt": "Order from smallest to greatest: 60,500 · 5,540 · 65,000",
        "form_prompt": "Order from smallest to greatest: 60,500 · 5,540 · 65,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5,540; 60,500; 65,000",
+       "answer": "5; 540; 60",
        "accept": [
-        "5,540; 60,500; 65,000",
-        "5540; 60500; 65000",
-        "5,540, 60,500, 65,000"
+        "5; 540; 60",
+        "5, 540, 60"
        ],
        "paper_answer": "5,540, 60,500, 65,000",
        "answer_full": "5,540, 60,500, 65,000",
@@ -693,13 +1207,15 @@
        "help": "Say: \"Order from smallest to greatest: 60,500 · 5,540 · 65,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order from smallest to greatest: 60,500 · 5,540 · 65,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G4_Compare_and_order_numbers_to_1000000",
         "title": "Compare and order numbers to 1,000,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
-        "week": "W03",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -708,14 +1224,64 @@
         "5550": "5540",
         "50500": "60500",
         "55000": "65000"
-       }
+       },
+       "skill": 5,
+       "step": "g4-compare-and-order-numbers-to-1000000"
       },
       {
-       "id": "RUNG_counting-place-value_G4-rung-post-5",
-       "n": 5,
+       "id": "RUNG_counting-place-value_G4-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 059; 7; 066",
+       "accept": [
+        "7; 059; 7; 066",
+        "7, 059, 7, 066"
+       ],
+       "paper_answer": "7,059, 7,066, 7,936, 7,950",
+       "answer_full": "7,059, 7,066, 7,936, 7,950",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-10.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "num_cards"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7069": "7059",
+        "7096": "7066",
+        "7906": "7936",
+        "7960": "7950"
+       },
+       "skill": 5,
+       "step": "g4-compare-and-order-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-11",
+       "n": 11,
        "ccss": [
         "4.NBT.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
        "prompt": "Round 4,552 to the nearest 100.",
        "form_prompt": "Round 4,552 to the nearest 100.",
        "form": "as on paper",
@@ -732,13 +1298,15 @@
        "help": "Say: \"Round 4,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Round 4,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-5.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-11.png",
        "source_lesson": {
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W03",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -747,122 +1315,781 @@
         "1552": "4552",
         "1500": "4500",
         "1600": "4600"
-       }
+       },
+       "skill": 6,
+       "step": "g4-round-to-the-nearest-10-100-or-1000"
       },
       {
-       "id": "RUNG_counting-place-value_G4-rung-post-6",
-       "n": 6,
+       "id": "RUNG_counting-place-value_G4-rung-post-12",
+       "n": 12,
        "ccss": [
         "4.NBT.A.3"
        ],
-       "prompt": "Round 37,472.",
-       "form_prompt": "Round 37,472. nearest 100: (a) ___ nearest 1,000: (b) ___ Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 4,268.",
+       "form_prompt": "Round 4,268. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "37,500; 37,000",
+       "answer": "4,270; 4,300; 4,000",
        "accept": [
-        "37,500; 37,000",
-        "37500; 37000",
-        "37,500, 37,000"
+        "4,270; 4,300; 4,000",
+        "4270; 4300; 4000",
+        "4,270, 4,300, 4,000"
        ],
-       "paper_answer": "37,500; 37,000",
-       "answer_full": "37,500; 37,000",
+       "paper_answer": "4,000",
+       "answer_full": "4,270; 4,300; 4,000",
        "points": 1,
-       "help": "Say: \"Round 37,472.\" Read the answer line: \"nearest 100: blank nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 37,472.\" Read the answer line: \"nearest 100: blank nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 4,268.\" Read the answer line: \"to the nearest 10: blank to the nearest 100: blank to the nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 4,268.\" Read the answer line: \"to the nearest 10: blank to the nearest 100: blank to the nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "to the nearest 10: ___ to the nearest 100: ___ to the nearest 1,000: ___",
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-6.png",
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-12.png",
        "source_lesson": {
-        "id": "G4_Round_within_100000",
-        "title": "Round within 100,000",
-        "url": "/lessons/g4-round-within-100000/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "38472": "37472",
-        "38000": "37000",
-        "38500": "37500"
-       }
-      },
-      {
-       "id": "RUNG_counting-place-value_G4-rung-post-7",
-       "n": 7,
-       "ccss": [
-        "4.NBT.A.3"
-       ],
-       "prompt": "Round 865,210 to the nearest 1,000.",
-       "form_prompt": "Round 865,210 to the nearest 1,000. 865,210 rounds to ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "865,000",
-       "accept": [
-        "865,000",
-        "865000"
-       ],
-       "paper_answer": "865,000",
-       "answer_full": "865,000",
-       "points": 1,
-       "help": "Say: \"Round 865,210 to the nearest 1,000.\" Read the answer line: \"865,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 865,210 to the nearest 1,000.\" Read the answer line: \"865,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-7.png",
-       "source_lesson": {
-        "id": "G4_Round_within_1000000",
-        "title": "Round within 1,000,000",
-        "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "765210": "865210",
-        "765000": "865000"
-       }
-      },
-      {
-       "id": "RUNG_counting-place-value_G4-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "4.NBT.A.1",
-        "4.NBT.B.5"
-       ],
-       "prompt": "Find 70 × 60.",
-       "form_prompt": "Find 70 × 60. 7 × 6 = (a) ___ 7 tens × 6 tens = (b) ___ hundreds 70 × 60 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "42; 42; 4,200",
-       "accept": [
-        "42; 42; 4,200",
-        "42; 42; 4200",
-        "42, 42, 4,200"
-       ],
-       "paper_answer": "42; 42 hundreds; 4,200",
-       "answer_full": "42; 42 hundreds; 4,200",
-       "points": 1,
-       "help": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-counting-place-value-g4/paper/RUNG_counting-place-value_G4-rung-post-8.png",
-       "source_lesson": {
-        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
-        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "id": "G4_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": ""
        },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4368": "4268",
+        "4370": "4270",
+        "4400": "4300"
+       },
+       "skill": 6,
+       "step": "g4-round-to-the-nearest-10-100-or-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-13",
+       "n": 13,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is one tenth of 900?",
+       "form_prompt": "What is one tenth of 900? 900 ÷ 10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90"
+       ],
+       "paper_answer": "90",
+       "answer_full": "90",
+       "points": 1,
+       "help": "Say: \"What is one tenth of 900?\" Point to the picture. Read the answer line: \"900 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is one tenth of 900?\" Point to the picture. Read the answer line: \"900 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "900 ÷ 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-13.png",
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "pvchart"
+       },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-post-14",
+       "n": 14,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Write the value of each 6 in 6,600.",
+       "form_prompt": "Write the value of each 6 in 6,600. (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6,000; 600",
+       "accept": [
+        "6,000; 600",
+        "6000; 600",
+        "6,000, 600"
+       ],
+       "paper_answer": "6,000 and 600",
+       "answer_full": "6,000 and 600",
+       "points": 1,
+       "help": "Say: \"Write the value of each 6 in 6,600.\" Point to the picture. Read the answer line: \"blank and blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of each 6 in 6,600.\" Point to the picture. Read the answer line: \"blank and blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ and ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-post-14.png",
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-counting-place-value-g4/rung-postb.pdf",
+     "key": "rung-counting-place-value-g4/rung-postb-key.pdf",
+     "pages": 4,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Find 1,276 − 100. Circle the place that changes.",
+       "form_prompt": "Find 1,276 − 100. Circle the place that changes. 1,276 − 100 = ___ thousands hundreds tens ones",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,176",
+       "accept": [
+        "1,176",
+        "1176"
+       ],
+       "paper_answer": "1,176; the hundreds",
+       "answer_full": "1,176; the hundreds",
+       "points": 1,
+       "help": "Say: \"Find 1,276 − 100. Circle the place that changes.\" Read the answer line: \"1,276 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1,276 − 100. Circle the place that changes.\" Read the answer line: \"1,276 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,276 − 100 = ___ thousands hundreds tens ones",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G4_Numbers_to_10000",
+        "title": "Numbers to 10,000",
+        "url": "/lessons/g4-numbers-to-10000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "1256": "1276",
+        "1156": "1176"
+       },
+       "skill": 1,
+       "step": "g4-numbers-to-10000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 2,382 + 1,000 = (a) ___ 2,382 + 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3,382; 2,392",
+       "accept": [
+        "3,382; 2,392",
+        "3382; 2392",
+        "3,382, 2,392"
+       ],
+       "paper_answer": "2,392",
+       "answer_full": "3,382; 2,392",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"2,382 + 1,000 = blank 2,382 + 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2,382 + 1,000 = ___ 2,382 + 10 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G4_Numbers_to_10000",
+        "title": "Numbers to 10,000",
+        "url": "/lessons/g4-numbers-to-10000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4382": "2382",
+        "4392": "2392",
+        "5382": "3382"
+       },
+       "skill": 1,
+       "step": "g4-numbers-to-10000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Add 2 counters to the hundred thousands. What is the number now?",
+       "form_prompt": "Add 2 counters to the hundred thousands. What is the number now?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "504,521",
+       "accept": [
+        "504,521",
+        "504521"
+       ],
+       "paper_answer": "504,521",
+       "answer_full": "504,521",
+       "points": 1,
+       "help": "Say: \"Add 2 counters to the hundred thousands. What is the number now?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 2 counters to the hundred thousands. What is the number now?\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G4_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g4-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "What is the value of the 4 in 124,306?",
+       "form_prompt": "What is the value of the 4 in 124,306?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 4",
+        "b) 400",
+        "c) 4,000",
+        "d) 40,000"
+       ],
+       "answer": "c) 4,000",
+       "accept": [
+        "c) 4,000",
+        "c) 4000",
+        "c",
+        "4,000"
+       ],
+       "paper_answer": "c) 4,000",
+       "answer_full": "c) 4,000",
+       "points": 1,
+       "help": "Say: \"What is the value of the 4 in 124,306?\" Read the choices: \"a) 4\", \"b) 400\", \"c) 4,000\", \"d) 40,000\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the value of the 4 in 124,306?\" Read the choices: \"a) 4\", \"b) 400\", \"c) 4,000\", \"d) 40,000\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 4 b) 400 c) 4,000 d) 40,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G4_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g4-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g4-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Look at the 5 in 3,452. Which number has a 5 worth 10 times as much? Circle.",
+       "form_prompt": "Look at the 5 in 3,452. Which number has a 5 worth 10 times as much? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 2,561",
+        "b) 4,325",
+        "c) 5,123",
+        "d) 1,205"
+       ],
+       "answer": "a) 2,561",
+       "accept": [
+        "a) 2,561",
+        "a) 2561",
+        "a",
+        "2,561"
+       ],
+       "paper_answer": "a) 2,561",
+       "answer_full": "a) 2,561 (the 5 is worth 500; in 3,452 it is worth 50)",
+       "points": 1,
+       "help": "Say: \"Look at the 5 in 3,452. Which number has a 5 worth 10 times as much? Circle.\" Read the choices: \"a) 2,561\", \"b) 4,325\", \"c) 5,123\", \"d) 1,205\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Look at the 5 in 3,452. Which number has a 5 worth 10 times as much? Circle.\" Read the choices: \"a) 2,561\", \"b) 4,325\", \"c) 5,123\", \"d) 1,205\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 2,561 b) 4,325 c) 5,123 d) 1,205",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W00",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-powers-of-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Circle all the numbers that are 10 times the size of a number in the box: 8, 15, 120.",
+       "form_prompt": "Circle all the numbers that are 10 times the size of a number in the box: 8, 15, 120.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "18",
+        "150",
+        "80",
+        "1,200"
+       ],
+       "answer": "80, 150 and 1,200",
+       "accept": [
+        "80, 150 and 1,200",
+        "80, 150 and 1200"
+       ],
+       "paper_answer": "80, 150 and 1,200",
+       "answer_full": "80, 150 and 1,200",
+       "points": 1,
+       "help": "Say: \"Circle all the numbers that are 10 times the size of a number in the box: 8, 15, 120.\" Read the choices: \"18\", \"150\", \"80\", \"1,200\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the numbers that are 10 times the size of a number in the box: 8, 15, 120.\" Read the choices: \"18\", \"150\", \"80\", \"1,200\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "18 150 80 1,200",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g4-powers-of-10"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 50,000 + 700 + 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50,708",
+       "accept": [
+        "50,708",
+        "50708"
+       ],
+       "paper_answer": "50,708",
+       "answer_full": "50,708",
+       "points": 1,
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"50,000 + 700 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"50,000 + 700 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50,000 + 700 + 8 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "500": "700",
+        "70000": "50000",
+        "70509": "50708"
+       },
+       "skill": 4,
+       "step": "g4-partition-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number in standard form.",
+       "form_prompt": "Write the number in standard form. 900,000 + 10,000 + 8,000 + 100 + 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "918,105",
+       "accept": [
+        "918,105",
+        "918105"
+       ],
+       "paper_answer": "918,105",
+       "answer_full": "918,105",
+       "points": 1,
+       "help": "Say: \"Write the number in standard form.\" Read the answer line: \"900,000 + 10,000 + 8,000 + 100 + 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number in standard form.\" Read the answer line: \"900,000 + 10,000 + 8,000 + 100 + 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "900,000 + 10,000 + 8,000 + 100 + 5 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G4_Partition_numbers_to_1000000",
+        "title": "Partition numbers to 1,000,000",
+        "url": "/lessons/g4-partition-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5",
+        "200": "100",
+        "5000": "8000",
+        "600000": "900000",
+        "40000": "10000",
+        "645207": "918105"
+       },
+       "skill": 4,
+       "step": "g4-partition-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Order from smallest to greatest: 60,500 · 5,530 · 65,000",
+       "form_prompt": "Order from smallest to greatest: 60,500 · 5,530 · 65,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 530; 60",
+       "accept": [
+        "5; 530; 60",
+        "5, 530, 60"
+       ],
+       "paper_answer": "5,530, 60,500, 65,000",
+       "answer_full": "5,530, 60,500, 65,000",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 60,500 · 5,530 · 65,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 60,500 · 5,530 · 65,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5550": "5530",
+        "50500": "60500",
+        "55000": "65000"
+       },
+       "skill": 5,
+       "step": "g4-compare-and-order-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 169; 7; 196",
+       "accept": [
+        "7; 169; 7; 196",
+        "7, 169, 7, 196"
+       ],
+       "paper_answer": "7,169, 7,196, 7,706, 7,760",
+       "answer_full": "7,169, 7,196, 7,706, 7,760",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "num_cards"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7069": "7169",
+        "7096": "7196",
+        "7906": "7706",
+        "7960": "7760"
+       },
+       "skill": 5,
+       "step": "g4-compare-and-order-numbers-to-1000000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-11",
+       "n": 11,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 2,552 to the nearest 100.",
+       "form_prompt": "Round 2,552 to the nearest 100.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2,600",
+       "accept": [
+        "2,600",
+        "2600"
+       ],
+       "paper_answer": "2,600",
+       "answer_full": "2,600",
+       "points": 1,
+       "help": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-11.png",
+       "source_lesson": {
+        "id": "G4_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "rline"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "1552": "2552",
+        "1500": "2500",
+        "1600": "2600"
+       },
+       "skill": 6,
+       "step": "g4-round-to-the-nearest-10-100-or-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-12",
+       "n": 12,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 2,368.",
+       "form_prompt": "Round 2,368. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,370; 2,400; 2,000",
+       "accept": [
+        "2,370; 2,400; 2,000",
+        "2370; 2400; 2000",
+        "2,370, 2,400, 2,000"
+       ],
+       "paper_answer": "2,000",
+       "answer_full": "2,370; 2,400; 2,000",
+       "points": 1,
+       "help": "Say: \"Round 2,368.\" Read the answer line: \"to the nearest 10: blank to the nearest 100: blank to the nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 2,368.\" Read the answer line: \"to the nearest 10: blank to the nearest 100: blank to the nearest 1,000: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "to the nearest 10: ___ to the nearest 100: ___ to the nearest 1,000: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-12.png",
+       "source_lesson": {
+        "id": "G4_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4368": "2368",
+        "4000": "2000",
+        "4370": "2370",
+        "4400": "2400"
+       },
+       "skill": 6,
+       "step": "g4-round-to-the-nearest-10-100-or-1000"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-13",
+       "n": 13,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it.",
+       "form_prompt": "Which number has a 4 worth 10 times the 4 in 8,240? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "4,179",
+        "1,354",
+        "6,412"
+       ],
+       "answer": "6,412",
+       "accept": [
+        "6,412",
+        "6412"
+       ],
+       "paper_answer": "6,412",
+       "answer_full": "6,412 (its 4 is 400, 10 times 40)",
+       "points": 1,
+       "help": "Say: \"Which number has a 4 worth 10 times the 4 in 8,240? Circle it.\" Point to the picture. Read the choices: \"4,179\", \"1,354\", \"6,412\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which number has a 4 worth 10 times the 4 in 8,240? Circle it.\" Point to the picture. Read the choices: \"4,179\", \"1,354\", \"6,412\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4,179 1,354 6,412",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-13.png",
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W00",
+        "problem": "You Do 8",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+      },
+      {
+       "id": "RUNG_counting-place-value_G4-rung-postb-14",
+       "n": 14,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is 4,000 ÷ 400?",
+       "form_prompt": "What is 4,000 ÷ 400? 4,000 ÷ 400 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"What is 4,000 ÷ 400?\" Point to the picture. Read the answer line: \"4,000 ÷ 400 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 4,000 ÷ 400?\" Point to the picture. Read the answer line: \"4,000 ÷ 400 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4,000 ÷ 400 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g4/img/RUNG_counting-place-value_G4-rung-postb-14.png",
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "week": "W00",
+        "problem": "You Do 9",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 7,
+       "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
       }
      ]
     }
@@ -872,157 +2099,83 @@
  "kind": "rung",
  "strand_slug": "counting-place-value",
  "rung": "G4",
- "critical_steps": [
+ "part": "Counting and Place Value",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
   {
+   "skill": 1,
    "step": "g4-numbers-to-10000",
    "title": "Numbers to 10,000",
    "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Numbers_to_10000"
    ]
   },
   {
-   "step": "g4-numbers-to-100000",
-   "title": "Numbers to 100,000",
-   "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Numbers_to_100000"
-   ]
-  },
-  {
+   "skill": 2,
    "step": "g4-numbers-to-1000000",
    "title": "Numbers to 1,000,000",
    "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Numbers_to_1000000"
    ]
   },
   {
-   "step": "g4-read-and-write-numbers-to-1000000",
-   "title": "Read and write numbers to 1,000,000",
-   "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Read_and_write_numbers_to_1000000"
-   ]
-  },
-  {
+   "skill": 3,
    "step": "g4-powers-of-10",
    "title": "Powers of 10",
    "ccss": "4.NBT.A.1, 5.NBT.A.2",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Powers_of_10"
    ]
   },
   {
-   "step": "g4-10-100-1000-10000-100000-more-or-less",
-   "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-   "ccss": "4.NBT.A.1",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_10_100_1000_10000_100000_more_or_less"
-   ]
-  },
-  {
+   "skill": 4,
    "step": "g4-partition-numbers-to-1000000",
    "title": "Partition numbers to 1,000,000",
    "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Partition_numbers_to_1000000"
    ]
   },
   {
-   "step": "g4-number-line-to-1000000",
-   "title": "Number line to 1,000,000",
-   "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Number_line_to_1000000"
-   ]
-  },
-  {
-   "step": "g4-compare-and-order-numbers-to-100000",
-   "title": "Compare and order numbers to 100,000",
-   "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Compare_and_order_numbers_to_100000"
-   ]
-  },
-  {
+   "skill": 5,
    "step": "g4-compare-and-order-numbers-to-1000000",
    "title": "Compare and order numbers to 1,000,000",
    "ccss": "4.NBT.A.2",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Compare_and_order_numbers_to_1000000"
    ]
   },
   {
+   "skill": 6,
    "step": "g4-round-to-the-nearest-10-100-or-1000",
    "title": "Round to the nearest 10, 100 or 1,000",
    "ccss": "4.NBT.A.3",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Round_to_nearest_10_100_or_1000"
    ]
   },
   {
-   "step": "g4-round-within-100000",
-   "title": "Round within 100,000",
-   "ccss": "4.NBT.A.3",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Round_within_100000"
-   ]
-  },
-  {
-   "step": "g4-round-within-1000000",
-   "title": "Round within 1,000,000",
-   "ccss": "4.NBT.A.3",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Round_within_1000000"
-   ]
-  },
-  {
+   "skill": 7,
    "step": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
    "title": "Place value: 10 times and one tenth of a digit's value",
    "ccss": "4.NBT.A.1, 5.NBT.A.1",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G4_Place_value_10_times_and_one_tenth"
    ]
-  },
-  {
-   "step": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
-   "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-   "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G4_Multiply_divide_multiples_of_10_basic_facts"
-   ]
   }
  ],
- "left_out": []
+ "not_used": [],
+ "dropped": {}
 }

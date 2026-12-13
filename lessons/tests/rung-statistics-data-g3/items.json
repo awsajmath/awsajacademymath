@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
  "unit": "RUNG.statistics-data.G3",
- "name": "Statistics and Data, Grade 3",
+ "name": "Statistics and Data",
  "grade": "G3",
  "strand": "Statistics and Data",
  "slug": "rung-statistics-data-g3",
@@ -25,13 +25,22 @@
  ],
  "versions": {
   "rung": {
-   "name": "Intervention pathway rung",
+   "name": "Pathway step check",
    "lessons_per_week": 2,
    "lessons": [
     {
      "id": "G3_Interpret_charts",
      "title": "Interpret charts",
-     "week": "W27",
+     "week": "W00",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Draw_scaled_picture_and_bar_graphs",
+     "title": "Draw scaled picture and bar graphs",
+     "week": "W00",
      "codes": [
       "3.MD.B.3"
      ],
@@ -40,7 +49,7 @@
     {
      "id": "G3_Comparison_sum_and_difference",
      "title": "Comparison, sum and difference",
-     "week": "W27",
+     "week": "W00",
      "codes": [
       "3.MD.B.3"
      ],
@@ -49,65 +58,107 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung pre 1",
+      "where": "RUNG.statistics-data.G3 Step pre 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Interpret_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung pre 2",
+      "where": "RUNG.statistics-data.G3 Step pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Interpret_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung pre 3",
+      "where": "RUNG.statistics-data.G3 Step pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung pre 4",
+      "where": "RUNG.statistics-data.G3 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung post 1",
+      "where": "RUNG.statistics-data.G3 Step post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Interpret_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung post 2",
+      "where": "RUNG.statistics-data.G3 Step post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Interpret_charts as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung post 3",
+      "where": "RUNG.statistics-data.G3 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.statistics-data.G3 Rung post 4",
+      "where": "RUNG.statistics-data.G3 Step post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Draw_scaled_picture_and_bar_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G3 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Comparison_sum_and_difference as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Before",
      "paper": "rung-statistics-data-g3/rung-pre.pdf",
      "key": "rung-statistics-data-g3/rung-pre-key.pdf",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_statistics-data_G3-rung-pre-1",
@@ -115,6 +166,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "1 circle = 2 children. How many children?",
        "form_prompt": "1 circle = 2 children. How many children? ___ children",
        "form": "as on paper",
@@ -130,18 +183,22 @@
        "help": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": "picgraph"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-interpret-charts"
       },
       {
        "id": "RUNG_statistics-data_G3-rung-pre-2",
@@ -149,6 +206,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
        "form": "as on paper",
@@ -165,18 +224,22 @@
        "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "picgraph"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-interpret-charts"
       },
       {
        "id": "RUNG_statistics-data_G3-rung-pre-3",
@@ -184,6 +247,92 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 7 books. Draw the circles for 42 books.",
+       "form_prompt": "1 circle stands for 7 books. Draw the circles for 42 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 7 books. Draw the circles for 42 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 7 books. Draw the circles for 42 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "4": "6",
+        "20": "42"
+       },
+       "skill": 2,
+       "step": "g3-draw-scaled-picture-and-bar-graphs"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Draw the bar for Red: 30. The scale counts in 10s.",
+       "form_prompt": "Draw the bar for Red: 30. The scale counts in 10s. The bar stops at ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture. Read the answer line: \"The bar stops at blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Red: 30. The scale counts in 10s.\" Point to the picture. Read the answer line: \"The bar stops at blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The bar stops at ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-draw-scaled-picture-and-bar-graphs"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many more hours of sun on Wednesday than on Friday?",
        "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
        "form": "as on paper",
@@ -199,25 +348,31 @@
        "help": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more hours",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W27",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": "SUN"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-comparison-sum-and-difference"
       },
       {
-       "id": "RUNG_statistics-data_G3-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_statistics-data_G3-rung-pre-6",
+       "n": 6,
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many hours of sun on Monday and Tuesday in all?",
        "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
        "form": "as on paper",
@@ -233,27 +388,31 @@
        "help": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ hours",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W27",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "SUN"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-comparison-sum-and-difference"
       }
      ]
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "After · Form A",
      "paper": "rung-statistics-data-g3/rung-post.pdf",
      "key": "rung-statistics-data-g3/rung-post-key.pdf",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_statistics-data_G3-rung-post-1",
@@ -261,6 +420,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose apples?",
        "form_prompt": "How many children chose apples? ___ children",
        "form": "as on paper",
@@ -276,18 +437,22 @@
        "help": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-1.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-1.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "picgraph"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-interpret-charts"
       },
       {
        "id": "RUNG_statistics-data_G3-rung-post-2",
@@ -295,6 +460,8 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children walk to school?",
        "form_prompt": "How many children walk to school? ___ children",
        "form": "as on paper",
@@ -310,18 +477,22 @@
        "help": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-2.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-2.png",
        "source_lesson": {
         "id": "G3_Interpret_charts",
         "title": "Interpret charts",
         "url": "/lessons/g3-interpret-charts/",
-        "week": "W27",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "bar_graph"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-interpret-charts"
       },
       {
        "id": "RUNG_statistics-data_G3-rung-post-3",
@@ -329,6 +500,92 @@
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 6 books. Draw the circles for 30 books.",
+       "form_prompt": "1 circle stands for 6 books. Draw the circles for 30 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 6 books. Draw the circles for 30 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 6 books. Draw the circles for 30 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "4": "5",
+        "20": "30"
+       },
+       "skill": 2,
+       "step": "g3-draw-scaled-picture-and-bar-graphs"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Draw the picture graph. 1 circle stands for 2 stickers.",
+       "form_prompt": "Draw the picture graph. 1 circle stands for 2 stickers. Ali: ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 circles",
+       "answer_full": "3 circles. Noor 2 circles.",
+       "points": 1,
+       "help": "Say: \"Draw the picture graph. 1 circle stands for 2 stickers.\" Point to the picture. Read the answer line: \"Ali: blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the picture graph. 1 circle stands for 2 stickers.\" Point to the picture. Read the answer line: \"Ali: blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Ali: ___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-draw-scaled-picture-and-bar-graphs"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many children chose banana?",
        "form_prompt": "How many children chose banana? ___ children",
        "form": "as on paper",
@@ -344,25 +601,31 @@
        "help": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-3.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-5.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W27",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "FRUIT"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-comparison-sum-and-difference"
       },
       {
-       "id": "RUNG_statistics-data_G3-rung-post-4",
-       "n": 4,
+       "id": "RUNG_statistics-data_G3-rung-post-6",
+       "n": 6,
        "ccss": [
         "3.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
        "prompt": "How many more children chose banana than apple?",
        "form_prompt": "How many more children chose banana than apple? ___ more children",
        "form": "as on paper",
@@ -378,18 +641,281 @@
        "help": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-statistics-data-g3/paper/RUNG_statistics-data_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-post-6.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
         "url": "/lessons/g3-comparison-sum-and-difference/",
-        "week": "W27",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "FRUIT"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-comparison-sum-and-difference"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-statistics-data-g3/rung-postb.pdf",
+     "key": "rung-statistics-data-g3/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_G3-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Red has 30 cars. What does 1 circle stand for? Circle.",
+       "form_prompt": "Red has 30 cars. What does 1 circle stand for? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1 car",
+        "b) 5 cars",
+        "c) 10 cars"
+       ],
+       "answer": "c) 10 cars",
+       "accept": [
+        "c) 10 cars",
+        "c",
+        "10 cars"
+       ],
+       "paper_answer": "c) 10 cars",
+       "answer_full": "c) 10 cars",
+       "points": 1,
+       "help": "Say: \"Red has 30 cars. What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Red has 30 cars. What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1 car b) 5 cars c) 10 cars",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-interpret-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "How many books did Sara read?",
+       "form_prompt": "How many books did Sara read? ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-interpret-charts"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "1 circle stands for 4 books. Draw the circles for 12 books.",
+       "form_prompt": "1 circle stands for 4 books. Draw the circles for 12 books. ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle stands for 4 books. Draw the circles for 12 books.\" Point to the picture. Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3",
+        "20": "12"
+       },
+       "skill": 2,
+       "step": "g3-draw-scaled-picture-and-bar-graphs"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Draw the bar for red: 8 votes. The scale counts in 2s.",
+       "form_prompt": "Draw the bar for red: 8 votes. The scale counts in 2s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Draw the bar for red: 8 votes. The scale counts in 2s.\" Point to the picture. Read the answer line: \"The red bar stops at blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for red: 8 votes. The scale counts in 2s.\" Point to the picture. Read the answer line: \"The red bar stops at blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The red bar stops at ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-draw-scaled-picture-and-bar-graphs"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "How many fewer children chose grape than orange?",
+       "form_prompt": "How many fewer children chose grape than orange? ___ fewer children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"How many fewer children chose grape than orange?\" Point to the picture. Read the answer line: \"blank fewer children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many fewer children chose grape than orange?\" Point to the picture. Read the answer line: \"blank fewer children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ fewer children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-comparison-sum-and-difference"
+      },
+      {
+       "id": "RUNG_statistics-data_G3-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.3",
+       "prompt": "Compare apple and orange. Circle.",
+       "form_prompt": "Compare apple and orange. Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": "> (12 is greater than 8)",
+       "points": 1,
+       "help": "Say: \"Compare apple and orange. Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare apple and orange. Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "12 ○ 8 > < =",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g3/img/RUNG_statistics-data_G3-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-comparison-sum-and-difference"
       }
      ]
     }
@@ -399,27 +925,43 @@
  "kind": "rung",
  "strand_slug": "statistics-data",
  "rung": "G3",
- "critical_steps": [
+ "part": "Statistics and Data",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
   {
+   "skill": 1,
    "step": "g3-interpret-charts",
    "title": "Interpret charts",
    "ccss": "3.MD.B.3",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G3_Interpret_charts"
    ]
   },
   {
+   "skill": 2,
+   "step": "g3-draw-scaled-picture-and-bar-graphs",
+   "title": "Draw scaled picture and bar graphs",
+   "ccss": "3.MD.B.3",
+   "role": "key skill",
+   "lessons": [
+    "G3_Draw_scaled_picture_and_bar_graphs"
+   ]
+  },
+  {
+   "skill": 3,
    "step": "g3-comparison-sum-and-difference",
    "title": "Comparison, sum and difference",
    "ccss": "3.MD.B.3",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G3_Comparison_sum_and_difference"
    ]
   }
  ],
- "left_out": []
+ "not_used": [],
+ "dropped": {}
 }

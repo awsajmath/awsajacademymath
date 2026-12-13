@@ -1,17 +1,26 @@
 {
- "about": "Strand assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
- "strand": "Multiplication, Division, Operations",
+ "about": "Placement check (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "strand": "Multiplication and Division",
  "slug": "multiplication-division-operations",
  "pass_mark": 2,
+ "start_below": 3,
+ "stop_missed": 2,
  "grades": [
   "PK",
   "K",
-  "G1",
   "G2",
   "G3",
   "G4",
   "G5"
  ],
+ "first_blocks": {
+  "PK": "Manipulate, compose and decompose (W30)",
+  "K": "Counting & Cardinality (W01)",
+  "G2": "Operations & Algebraic Thinking (W09)",
+  "G3": "Operations & Algebraic Thinking (W01)",
+  "G4": "Number & Operations in Base Ten (W01)",
+  "G5": "Number & Operations in Base Ten (W01)"
+ },
  "normalize": [
   "strip",
   "lowercase",
@@ -25,6 +34,132 @@
   "A": "strand-multiplication-division-operations/A.pdf",
   "B": "strand-multiplication-division-operations/B.pdf"
  },
+ "gate": {
+  "fail": 0,
+  "warn": 20,
+  "findings": [
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.PK Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.PK Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.PK Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Sharing as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.PK Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of PK_Grouping as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.K Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of K_Count_in_10s as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.K Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.K Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of K_Make_doubles as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.K Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.K Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.K Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of K_Make_doubles as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G2 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G2_Multiples_of_2 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G2 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G2_Odd_and_even_numbers as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G2 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G2_Multiples_of_2 as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G2 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G2_Odd_and_even_numbers as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G3 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 3 of G3_The_3_6_and_9_times_tables as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G3 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G3_The_3_6_and_9_times_tables as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G4 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G4_Multiply_2digit_by_2digit_area_model as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G4 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G4_Multiply_2digit_by_2digit_area_model as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G5 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.multiplication-division-operations.G5 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
+   }
+  ]
+ },
  "forms": {
   "A": {
    "name": "Form A",
@@ -34,67 +169,100 @@
      "title": "PK4",
      "items": [
       {
-       "id": "MDO-PK-A1",
+       "id": "STRAND_multiplication-division-operations_PK-rung-A-1",
        "n": 1,
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Count the strawberries.",
-       "form_prompt": "Count the strawberries.",
-       "help": "Count the strawberries. How many strawberries are there?",
-       "kind": "number",
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "no",
        "accept": [
-        "4",
-        "four"
+        "no"
        ],
-       "read_aloud": "Count the strawberries. How many strawberries are there?",
-       "picture": "line_of('strawberry', 4, s=64, gap=16): 4 strawberries in one straight row",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A1.png",
-       "source_lesson": "pk-explore-sharing"
+       "paper_answer": "no",
+       "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_PK-rung-A-1.png",
+       "step": "pk-explore-sharing",
+       "step_title": "Explore sharing",
+       "role": "prerequisite",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "problem": "You Do 2"
+       }
       },
       {
-       "id": "MDO-PK-A2",
+       "id": "STRAND_multiplication-division-operations_PK-rung-A-2",
        "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Share 6 cookies between 2 teddies. How many does each teddy get?",
-       "form_prompt": "There are 6 cookies and 2 plates. How many cookies go on each plate?",
-       "help": "Share 6 cookies between 2 teddies. How many cookies does each teddy get?",
-       "kind": "number",
+       "prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form": "as on paper",
+       "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "4 on each plate",
        "accept": [
-        "3",
-        "three"
+        "4 on each plate"
        ],
-       "read_aloud": "Share 6 cookies between 2 teddies. How many cookies does each teddy get?",
-       "picture": "to_share(6, 2, 'cookie', s=54, ws=96, w=200): 6 cookies in a pile on top, 2 teddies with empty plates below to draw on",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A2.png",
-       "source_lesson": "pk-sharing"
+       "paper_answer": "4 on each plate",
+       "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_PK-rung-A-2.png",
+       "step": "pk-sharing",
+       "step_title": "Sharing",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-PK-A3",
+       "id": "STRAND_multiplication-division-operations_PK-rung-A-3",
        "n": 3,
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Count all the spots on the ladybug.",
-       "form_prompt": "Count all the spots on the ladybug.",
-       "help": "Here is a double. Count all the spots. Double 2 is what?",
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4",
-        "four"
+        "1"
        ],
-       "read_aloud": "Here is a double. Count all the spots. Double 2 is what?",
-       "picture": "_lb(2, 2, s=240): a ladybug with 2 spots on each wing",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A3.png",
-       "source_lesson": "pk-play-with-and-build-doubles"
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_PK-rung-A-3.png",
+       "step": "pk-grouping",
+       "step_title": "Grouping",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "problem": "You Do 1"
+       }
       }
      ]
     },
@@ -103,148 +271,101 @@
      "title": "Kindergarten",
      "items": [
       {
-       "id": "MDO-K-A1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_K-rung-A-1",
+       "n": 4,
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Count in 10s: 20, 30, 40, what comes next?",
-       "form_prompt": "Count in 10s: 20, 30, 40, what comes next?",
-       "help": "Count in 10s with me. 20, 30, 40. What comes next?",
+       "prompt": "Fill the track. Count back in 10s.",
+       "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "50",
+       "answer": "1",
        "accept": [
-        "50",
-        "fifty"
+        "1"
        ],
-       "read_aloud": "Count in 10s with me. 20, 30, 40. What comes next?",
-       "picture": "trk([20, 30, 40, None], cell=50, h=48, fs=24): a big number track, the last box empty",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-A1.png",
-       "source_lesson": "k-count-in-10s"
+       "paper_answer": "30, 20",
+       "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-A-1.png",
+       "step": "k-count-in-10s",
+       "step_title": "Count in 10s",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-K-A2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_K-rung-A-2",
+       "n": 5,
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "How many apples are on the trays?",
-       "form_prompt": "How many apples are on the trays?",
-       "help": "Each tray has 10 apples. Count in 10s. How many apples are there?",
-       "kind": "number",
+       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
+       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
+       "form": "as on paper",
+       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "40",
+       "answer": "Yes",
        "accept": [
-        "40",
-        "forty"
+        "Yes",
+        "yes"
        ],
-       "read_aloud": "Each tray has 10 apples. Count in 10s. How many apples are there?",
-       "picture": "trays(4, 'apple', s=30): 4 trays of 10 apples (2 rows of 5 on each)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-A2.png",
-       "source_lesson": "k-count-in-10s"
+       "paper_answer": "Yes",
+       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-A-2.png",
+       "step": "k-count-in-10s",
+       "step_title": "Count in 10s",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "problem": "Exit ticket 2"
+       }
       },
       {
-       "id": "MDO-K-A3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_K-rung-A-3",
+       "n": 6,
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Draw the same on the empty ten frame to make double 6.",
-       "form_prompt": "There are 6 counters. How many counters will there be after you draw 6 more?",
-       "help": "There are 6 counters. Draw 6 on the empty ten frame. Double 6 is what?",
+       "prompt": "Draw the same again in the box. Complete.",
+       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
+       "form": "as on paper",
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "4",
        "accept": [
-        "12",
-        "twelve",
-        "6 + 6 = 12",
-        "6+6=12"
+        "4"
        ],
-       "read_aloud": "There are 6 counters. Draw 6 on the empty ten frame. Double 6 is what?",
-       "picture": "TF2(6, cell=44): a ten frame with 6 counters beside an empty ten frame",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-A3.png",
-       "source_lesson": "k-make-doubles"
-      }
-     ]
-    },
-    {
-     "grade": "G1",
-     "title": "Grade 1",
-     "items": [
-      {
-       "id": "MDO-G1-A1",
-       "n": 1,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "prompt": "Are the 2 parts equal?",
-       "form_prompt": "Are the 2 parts equal?",
-       "help": "Look at the 2 parts. Are they equal? Yes or no?",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no",
-        "n"
-       ],
-       "read_aloud": "Look at the 2 parts. Are they equal? Yes or no?",
-       "picture": "two_groups(5, 2) with Yes / No to circle: two boxes of counters, one above the other (5 and 2)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-A1.png",
-       "source_lesson": "g1-doubling-and-halving"
-      },
-      {
-       "id": "MDO-G1-A2",
-       "n": 2,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "prompt": "Find double 8.",
-       "form_prompt": "Find double 8.",
-       "help": "Here are 8 counters. Double them. Double 8 is what?",
-       "kind": "number",
-       "choices": [],
-       "answer": "16",
-       "accept": [
-        "16",
-        "sixteen",
-        "8 + 8 = 16",
-        "8+8=16",
-        "8 × 2 = 16",
-        "8 x 2 = 16"
-       ],
-       "read_aloud": "Here are 8 counters. Double them. Double 8 is what?",
-       "picture": "pair(tframes(8), tframes(8, 8), 'double', v=True): 8 counters in a ten frame, arrow labeled double, then 8 and 8 more in 2 ten frames",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-A2.png",
-       "source_lesson": "g1-doubling-and-halving"
-      },
-      {
-       "id": "MDO-G1-A3",
-       "n": 3,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "prompt": "Find half of 12.",
-       "form_prompt": "Find half of 12.",
-       "help": "Here are 12 counters. Share them into the 2 boxes. Half of 12 is what?",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6",
-        "six",
-        "12 ÷ 2 = 6",
-        "12÷2=6"
-       ],
-       "read_aloud": "Here are 12 counters. Share them into the 2 boxes. Half of 12 is what?",
-       "picture": "pair(tframes(12), halves(12, show=False), 'halve', write=True, v=True): 12 counters in ten frames, arrow labeled halve, 2 empty equal boxes to draw in",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-A3.png",
-       "source_lesson": "g1-doubling-and-halving"
+       "paper_answer": "Double 2 is 4",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-A-3.png",
+       "step": "k-make-doubles",
+       "step_title": "Make doubles",
+       "role": "core step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "problem": "Exit ticket 1"
+       }
       }
      ]
     },
@@ -253,78 +374,102 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "MDO-G2-A1",
-       "n": 1,
-       "ccss": [
-        "2.OA.C.3"
-       ],
-       "prompt": "Is 14 odd or even?",
-       "form_prompt": "Is 14 odd or even?",
-       "help": "Is 14 odd or even?",
-       "kind": "choice",
-       "choices": [
-        "Odd",
-        "Even"
-       ],
-       "answer": "Even",
-       "accept": [
-        "Even",
-        "even",
-        "e"
-       ],
-       "read_aloud": "Is 14 odd or even?",
-       "picture": "pairs(14, per_row=8, kind='apple'): 14 apples in rows, spaced so the child can circle pairs",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-A1.png",
-       "source_lesson": "g2-odd-and-even-numbers"
-      },
-      {
-       "id": "MDO-G2-A2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_G2-rung-A-1",
+       "n": 7,
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
-       "form_prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
-       "help": "There are 3 bags. Each bag has 4 oranges. How many oranges are there altogether?",
+       "prompt": "Make 6 equal groups of 5. Draw them.",
+       "form_prompt": "Make 6 equal groups of 5. Draw them. There are ___ altogether.",
+       "form": "as on paper",
+       "help": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "30",
        "accept": [
-        "12",
-        "twelve",
-        "3 × 4 = 12",
-        "4 × 3 = 12",
-        "3 x 4 = 12",
-        "4 x 3 = 12"
+        "30"
        ],
-       "read_aloud": "There are 3 bags. Each bag has 4 oranges. How many oranges are there altogether?",
-       "picture": "bar(4, 3, None, w=330): a bar of 3 equal parts, each labeled 4, with a box for the whole",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-A2.png",
-       "source_lesson": "g2-multiply-by-4"
+       "paper_answer": "5 in each circle",
+       "read_aloud": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G2-rung-A-1.png",
+       "step": "g2-multiplication-equal-groups",
+       "step_title": "Multiplication - equal groups",
+       "role": "prerequisite",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-G2-A3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_G2-rung-A-2",
+       "n": 8,
        "ccss": [
-        "2.NBT.A.2"
+        "2.OA.C.3",
+        "2.OA.C.4"
        ],
-       "prompt": "Use the ten frames to find how many 13 tens are.",
-       "form_prompt": "Each counter is worth 10. There are 13 counters. What is 13 × 10?",
-       "help": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
-       "kind": "number",
+       "prompt": "Count in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count in 2s. Fill in the missing numbers.",
+       "form": "as on paper",
+       "help": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "130",
+       "answer": "8, 10, 14, 16",
        "accept": [
-        "130",
-        "one hundred thirty",
-        "one hundred and thirty",
-        "13 × 10 = 130",
-        "13 x 10 = 130"
+        "8, 10, 14, 16"
        ],
-       "read_aloud": "Each counter is 10. There are 13 tens. How many is that?",
-       "picture": "tf10(13, cell=34): yellow tens counters (each labeled 10), 1 full ten frame and 3 more",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-A3.png",
-       "source_lesson": "g2-multiples-of-10"
+       "paper_answer": "8, 10, 14, 16",
+       "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G2-rung-A-2.png",
+       "step": "g2-multiples-of-2",
+       "step_title": "Multiples of 2",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Multiples_of_2",
+        "title": "Multiples of 2",
+        "url": "/lessons/g2-multiples-of-2/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G2-rung-A-3",
+       "n": 9,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Circle the pairs. Is 15 odd or even?",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 1",
+       "accept": [
+        "7; 1",
+        "7, 1"
+       ],
+       "paper_answer": "15 is odd",
+       "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G2-rung-A-3.png",
+       "step": "g2-odd-and-even-numbers",
+       "step_title": "Odd and even numbers",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "problem": "Exit ticket 1"
+       }
       }
      ]
     },
@@ -333,74 +478,102 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "MDO-G3-A1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_G3-rung-A-1",
+       "n": 10,
        "ccss": [
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
-       "prompt": "Choose the multiple of 3.",
-       "form_prompt": "Choose the multiple of 3.",
-       "help": "Which number is a multiple of 3? 10, 24 or 28?",
-       "kind": "choice",
-       "choices": [
-        "10",
-        "24",
-        "28"
-       ],
-       "answer": "24",
-       "accept": [
-        "24",
-        "twenty-four",
-        "twenty four"
-       ],
-       "read_aloud": "Which number is a multiple of 3? 10, 24 or 28?",
-       "picture": "No picture (the lesson problem has none). Numbers set out as cards to circle: all_of(['10', '24', '28'])",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-A1.png",
-       "source_lesson": "g3-multiples-of-3"
-      },
-      {
-       "id": "MDO-G3-A2",
-       "n": 2,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide 49 by 7.",
-       "form_prompt": "Divide 49 by 7.",
-       "help": "49 divided by 7 equals what?",
+       "prompt": "There are 9 players in a team. How many players are in 6 teams?",
+       "form_prompt": "There are 9 players in a team. How many players are in 6 teams? 6 × 9 = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 9 players in a team. How many players are in 6 teams?\" Read the answer line: \"6 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "54",
        "accept": [
-        "7",
-        "seven"
+        "54"
        ],
-       "read_aloud": "49 divided by 7 equals what?",
-       "picture": "No picture (the lesson problem has none). The sentence with an answer box: frs('49 ÷ 7 = {B}')",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-A2.png",
-       "source_lesson": "g3-7-times-table-and-division-facts"
+       "paper_answer": "54",
+       "read_aloud": "Say: \"There are 9 players in a team. How many players are in 6 teams?\" Read the answer line: \"6 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G3-rung-A-1.png",
+       "step": "g3-multiply-and-divide-by-9",
+       "step_title": "Multiply and divide by 9",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Multiply_and_divide_by_9",
+        "title": "Multiply and divide by 9",
+        "url": "/lessons/g3-multiply-and-divide-by-9/",
+        "problem": "You Do 2"
+       }
       },
       {
-       "id": "MDO-G3-A3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_G3-rung-A-2",
+       "n": 11,
        "ccss": [
-        "3.OA.D.8"
+        "3.OA.C.7",
+        "3.OA.D.9"
        ],
-       "prompt": "Find how many eggs are left from 4 boxes of 7 after 5 are used.",
-       "form_prompt": "Find how many eggs are left after 5 are used.",
-       "help": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
-       "kind": "number",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "23",
+       "answer": "90",
        "accept": [
-        "23",
-        "twenty-three",
-        "twenty three"
+        "90"
        ],
-       "read_aloud": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
-       "picture": "bar([(23, 'n'), (5, '5', G)], whole='4 × 7', w=230, h=60): one bar, the whole labeled 4 × 7, split into n (left) and 5 (used, shaded)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-A3.png",
-       "source_lesson": "g3-two-step-word-problems-with-the-four-operations"
+       "paper_answer": "90",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Read the answer line: \"10 × 6 = blank 10 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G3-rung-A-2.png",
+       "step": "g3-the-3-6-and-9-times-tables",
+       "step_title": "The 3, 6 and 9 times-tables",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_The_3_6_and_9_times_tables",
+        "title": "The 3, 6 and 9 times-tables",
+        "url": "/lessons/g3-the-3-6-and-9-times-tables/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G3-rung-A-3",
+       "n": 12,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "prompt": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?",
+       "form_prompt": "A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ chairs. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 4 = ?",
+       "accept": [
+        "3 × 4 = ?"
+       ],
+       "paper_answer": "3 × 4 = ?",
+       "read_aloud": "Say: \"A room has 3 rows of chairs. Each row has 4 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G3-rung-A-3.png",
+       "step": "g3-one-step-multiplication-and-division-word-problems",
+       "step_title": "One-step multiplication and division word problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "problem": "You Do 4"
+       }
       }
      ]
     },
@@ -409,76 +582,102 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "MDO-G4-A1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_G4-rung-A-1",
+       "n": 13,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Find 1,700 ÷ 100.",
+       "form_prompt": "Find 1,700 ÷ 100. 1,700 ÷ 100 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Find 1,700 ÷ 100.\" Point to the picture. Read the answer line: \"1,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "17",
+       "read_aloud": "Say: \"Find 1,700 ÷ 100.\" Point to the picture. Read the answer line: \"1,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G4-rung-A-1.png",
+       "step": "g4-divide-by-10-100-and-1000",
+       "step_title": "Divide by 10, 100 and 1,000",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Divide_by_10_100_and_1000",
+        "title": "Divide by 10, 100 and 1,000",
+        "url": "/lessons/g4-divide-by-10-100-and-1000/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G4-rung-A-2",
+       "n": 14,
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 4 × 30 in 2 steps.",
-       "form_prompt": "Find 4 × 30 in 2 steps.",
-       "help": "4 times 30. First times 3, then times 10. What is the answer?",
+       "prompt": "Find 26 × 31. Complete the area model.",
+       "form_prompt": "Find 26 × 31. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "help": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "120",
+       "answer": "806",
        "accept": [
-        "120",
-        "one hundred twenty",
-        "one hundred and twenty",
-        "4 × 30 = 120",
-        "4 x 30 = 120"
+        "806"
        ],
-       "read_aloud": "4 times 30. First times 3, then times 10. What is the answer?",
-       "picture": "C(['4', None, None], ['× 3', '× 10']): a chain of 3 boxes with arrows × 3 then × 10",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-A1.png",
-       "source_lesson": "g4-multiples-of-10-100-and-1000"
+       "paper_answer": "600 + 180 + 20 + 6 = 806",
+       "read_aloud": "Say: \"Find 26 × 31. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G4-rung-A-2.png",
+       "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+       "step_title": "Multiply a 2-digit number by a 2-digit number (area model)",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit_area_model",
+        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-G4-A2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_G4-rung-A-3",
+       "n": 15,
        "ccss": [
-        "4.NBT.B.5"
+        "4.OA.A.3"
        ],
-       "prompt": "Multiply 2,316 × 3.",
-       "form_prompt": "Multiply 2,316 × 3.",
-       "help": "2,316 times 3 equals what? Use the column method.",
-       "kind": "number",
-       "choices": [],
-       "answer": "6948",
-       "accept": [
-        "6948",
-        "6,948",
-        "6 948"
-       ],
-       "read_aloud": "2,316 times 3 equals what? Use the column method.",
-       "picture": "shortmult(2316, 3, ans='blank'): 2,316 over × 3 in Th H T O columns, empty answer squares",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-A2.png",
-       "source_lesson": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
-      },
-      {
-       "id": "MDO-G4-A3",
-       "n": 3,
-       "ccss": [
-        "4.NBT.B.6"
-       ],
-       "prompt": "Divide 437 by 3 and write the remainder.",
-       "form_prompt": "Divide 437 by 3 and write the remainder.",
-       "help": "437 divided by 3. Use short division. Write the answer and the remainder.",
+       "prompt": "Find 31 × 99. Use 31 × 100 first.",
+       "form_prompt": "Find 31 × 99. Use 31 × 100 first. 31 × 100 = (a) ___ (b) ___ − 31 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find 31 × 99. Use 31 × 100 first.\" Point to the picture. Read the answer line: \"31 × 100 = blank blank − 31 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "145 r 2",
+       "answer": "3,100; 3,100; 3,069",
        "accept": [
-        "145 r 2",
-        "145 r2",
-        "145r2",
-        "145 R 2",
-        "145 R2",
-        "145R2",
-        "145 remainder 2"
+        "3,100; 3,100; 3,069",
+        "3100; 3100; 3069",
+        "3,100, 3,100, 3,069"
        ],
-       "read_aloud": "437 divided by 3. Use short division. Write the answer and the remainder.",
-       "picture": "B('437', 3): short division bus stop, 437 inside, 3 outside, answer boxes and a remainder box",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-A3.png",
-       "source_lesson": "g4-divide-with-remainders"
+       "paper_answer": "3,100 and 3,100 − 31 = 3,069",
+       "read_aloud": "Say: \"Find 31 × 99. Use 31 × 100 first.\" Point to the picture. Read the answer line: \"31 × 100 = blank blank − 31 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G4-rung-A-3.png",
+       "step": "g4-solve-problems-with-multiplication",
+       "step_title": "Solve problems with multiplication",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "problem": "You Do 1"
+       }
       }
      ]
     },
@@ -487,69 +686,101 @@
      "title": "Grade 5",
      "items": [
       {
-       "id": "MDO-G5-A1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_G5-rung-A-1",
+       "n": 16,
        "ccss": [
         "5.NBT.B.5"
        ],
-       "prompt": "Multiply 24 × 15.",
-       "form_prompt": "Multiply 24 × 15.",
-       "help": "24 times 15 equals what? Use the column method.",
-       "kind": "number",
+       "prompt": "Find 63 × 99. Use 63 × 100, then adjust.",
+       "form_prompt": "Find 63 × 99. Use 63 × 100, then adjust. 63 × 100 = (a) ___ (b) ___ − 63 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find 63 × 99. Use 63 × 100, then adjust.\" Point to the picture. Read the answer line: \"63 × 100 = blank blank − 63 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "360",
+       "answer": "6,237",
        "accept": [
-        "360",
-        "three hundred sixty",
-        "three hundred and sixty"
+        "6,237",
+        "6237"
        ],
-       "read_aloud": "24 times 15 equals what? Use the column method.",
-       "picture": "G(24, 15, n=5): long multiplication grid in place value columns; ones row, tens row with a 0 placeholder, total",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-A1.png",
-       "source_lesson": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+       "paper_answer": "6,237",
+       "read_aloud": "Say: \"Find 63 × 99. Use 63 × 100, then adjust.\" Point to the picture. Read the answer line: \"63 × 100 = blank blank − 63 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G5-rung-A-1.png",
+       "step": "g5-solve-problems-with-multiplication",
+       "step_title": "Solve problems with multiplication",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g5-solve-problems-with-multiplication/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-G5-A2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_G5-rung-A-2",
+       "n": 17,
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Divide 864 by 12.",
-       "form_prompt": "Divide 864 by 12.",
-       "help": "864 divided by 12 equals what? Use long division.",
+       "prompt": "Divide 714 ÷ 42. Use long division.",
+       "form_prompt": "Divide 714 ÷ 42. Use long division.",
+       "form": "as on paper",
+       "help": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "72",
+       "answer": "17",
        "accept": [
-        "72",
-        "seventy-two",
-        "seventy two"
+        "17"
        ],
-       "read_aloud": "864 divided by 12 equals what? Use long division.",
-       "picture": "ldiv(864, 12, show='none'): long division frame with empty rows (the lesson lists the divisor's multiples in the prompt)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-A2.png",
-       "source_lesson": "g5-introduction-to-long-division"
+       "paper_answer": "17",
+       "read_aloud": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G5-rung-A-2.png",
+       "step": "g5-introduction-to-long-division",
+       "step_title": "Introduction to long division",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Introduction_to_long_division",
+        "title": "Introduction to long division",
+        "url": "/lessons/g5-introduction-to-long-division/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-G5-A3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_G5-rung-A-3",
+       "n": 18,
        "ccss": [
-        "5.OA.A.1"
+        "5.NBT.A.2"
        ],
-       "prompt": "Work out 3 + 4 × (6 − 2).",
-       "form_prompt": "Work out 3 + 4 × (6 − 2).",
-       "help": "3 plus 4 times, open parentheses, 6 minus 2, close parentheses. What is the answer?",
+       "prompt": "Follow the arrows. 7.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 7.7 × 10 = ? 7.7 × 10 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Follow the arrows. 7.7 × 10 = ?\" Point to the picture. Read the answer line: \"7.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "19",
+       "answer": "77",
        "accept": [
-        "19",
-        "nineteen"
+        "77"
        ],
-       "read_aloud": "3 plus 4 times, open parentheses, 6 minus 2, close parentheses. What is the answer?",
-       "picture": "No picture (the lesson problem has none). The calculation in a grid cell: cq('Find the value.', '3 + 4 × (6 − 2) =')",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-A3.png",
-       "source_lesson": "g5-consolidation-of-arithmetic"
+       "paper_answer": "77",
+       "read_aloud": "Say: \"Follow the arrows. 7.7 × 10 = ?\" Point to the picture. Read the answer line: \"7.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G5-rung-A-3.png",
+       "step": "g5-multiply-by-10-100-and-1000",
+       "step_title": "Multiply by 10, 100 and 1,000",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
+        "problem": "You Do 1"
+       }
       }
      ]
     }
@@ -563,67 +794,100 @@
      "title": "PK4",
      "items": [
       {
-       "id": "MDO-PK-B1",
+       "id": "STRAND_multiplication-division-operations_PK-rung-B-1",
        "n": 1,
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Count the strawberries.",
-       "form_prompt": "Count the strawberries.",
-       "help": "Count the strawberries. How many strawberries are there?",
-       "kind": "number",
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "no",
        "accept": [
-        "6",
-        "six"
+        "no"
        ],
-       "read_aloud": "Count the strawberries. How many strawberries are there?",
-       "picture": "line_of('strawberry', 6, s=64, gap=16): 6 strawberries in one straight row",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-B1.png",
-       "source_lesson": "pk-explore-sharing"
+       "paper_answer": "no",
+       "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_PK-rung-B-1.png",
+       "step": "pk-explore-sharing",
+       "step_title": "Explore sharing",
+       "role": "prerequisite",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "problem": "You Do 2"
+       }
       },
       {
-       "id": "MDO-PK-B2",
+       "id": "STRAND_multiplication-division-operations_PK-rung-B-2",
        "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Share 4 strawberries between 2 children. How many does each child get?",
-       "form_prompt": "There are 4 strawberries and 2 children. How many strawberries does each child get?",
-       "help": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
-       "kind": "number",
+       "prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form": "as on paper",
+       "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "2 cookies on each plate",
        "accept": [
-        "2",
-        "two"
+        "2 cookies on each plate"
        ],
-       "read_aloud": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
-       "picture": "to_share(4, 2, 'strawberry', who='child', s=50, ws=110, w=190): 4 strawberries in a pile on top, 2 children with empty plates below",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-B2.png",
-       "source_lesson": "pk-explore-sharing"
+       "paper_answer": "2 cookies on each plate",
+       "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_PK-rung-B-2.png",
+       "step": "pk-sharing",
+       "step_title": "Sharing",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MDO-PK-B3",
+       "id": "STRAND_multiplication-division-operations_PK-rung-B-3",
        "n": 3,
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Count all the spots on the ladybug.",
-       "form_prompt": "Count all the spots on the ladybug.",
-       "help": "Here is a double. Count all the spots. Double 4 is what?",
+       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
+       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8",
-        "eight"
+        "1"
        ],
-       "read_aloud": "Here is a double. Count all the spots. Double 4 is what?",
-       "picture": "_lb(4, 4, s=240): a ladybug with 4 spots on each wing",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-B3.png",
-       "source_lesson": "pk-play-with-and-build-doubles"
+       "paper_answer": "3 loops of 2; circle 3",
+       "read_aloud": "Say: \"1. Circle groups of 2. 2. Circle the number of groups.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_PK-rung-B-3.png",
+       "step": "pk-grouping",
+       "step_title": "Grouping",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "problem": "You Do 2"
+       }
       }
      ]
     },
@@ -632,148 +896,103 @@
      "title": "Kindergarten",
      "items": [
       {
-       "id": "MDO-K-B1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_K-rung-B-1",
+       "n": 4,
        "ccss": [
         "K.CC.A.1"
        ],
-       "prompt": "Count in 10s: 0, 10, 20, what comes next?",
-       "form_prompt": "Count in 10s: 0, 10, 20, what comes next?",
-       "help": "Count in 10s with me. 0, 10, 20. What comes next?",
-       "kind": "number",
+       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
+       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
+       "form": "as on paper",
+       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "30",
-       "accept": [
-        "30",
-        "thirty"
-       ],
-       "read_aloud": "Count in 10s with me. 0, 10, 20. What comes next?",
-       "picture": "trk([0, 10, 20, None], cell=50, h=48, fs=24): a big number track, the last box empty",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-B1.png",
-       "source_lesson": "k-count-in-10s"
-      },
-      {
-       "id": "MDO-K-B2",
-       "n": 2,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "prompt": "How many muffins are on the trays?",
-       "form_prompt": "How many muffins are on the trays?",
-       "help": "Each tray has 10 muffins. Count in 10s. How many muffins are there?",
-       "kind": "number",
-       "choices": [],
-       "answer": "50",
-       "accept": [
-        "50",
-        "fifty"
-       ],
-       "read_aloud": "Each tray has 10 muffins. Count in 10s. How many muffins are there?",
-       "picture": "trays(5, 'muffin', s=30, per=2): 5 trays of 10 muffins (2 rows of 5 on each)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-B2.png",
-       "source_lesson": "k-count-in-10s"
-      },
-      {
-       "id": "MDO-K-B3",
-       "n": 3,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Draw the same on the empty ten frame to make double 3.",
-       "form_prompt": "There are 3 counters. How many counters will there be after you draw 3 more?",
-       "help": "There are 3 counters. Draw 3 on the empty ten frame. Double 3 is what?",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6",
-        "six",
-        "3 + 3 = 6",
-        "3+3=6"
-       ],
-       "read_aloud": "There are 3 counters. Draw 3 on the empty ten frame. Double 3 is what?",
-       "picture": "TF2(3, cell=52): a ten frame with 3 counters beside an empty ten frame",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-B3.png",
-       "source_lesson": "k-make-doubles"
-      }
-     ]
-    },
-    {
-     "grade": "G1",
-     "title": "Grade 1",
-     "items": [
-      {
-       "id": "MDO-G1-B1",
-       "n": 1,
-       "ccss": [
-        "1.OA.C.6"
-       ],
-       "prompt": "Are the 2 parts equal?",
-       "form_prompt": "Are the 2 parts equal?",
-       "help": "Look at the 2 parts. Are they equal? Yes or no?",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
        "answer": "Yes",
        "accept": [
         "Yes",
-        "yes",
-        "y"
+        "yes"
        ],
-       "read_aloud": "Look at the 2 parts. Are they equal? Yes or no?",
-       "picture": "two_groups(3, 3) with Yes / No to circle: two boxes of counters, one above the other (3 and 3)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-B1.png",
-       "source_lesson": "g1-doubling-and-halving"
+       "paper_answer": "Yes",
+       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-B-1.png",
+       "step": "k-count-in-10s",
+       "step_title": "Count in 10s",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "problem": "Exit ticket 2"
+       }
       },
       {
-       "id": "MDO-G1-B2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_K-rung-B-2",
+       "n": 5,
        "ccss": [
-        "1.OA.C.6"
+        "K.CC.A.1"
        ],
-       "prompt": "Find double 7.",
-       "form_prompt": "Find double 7.",
-       "help": "Here are 7 counters. Double them. Double 7 is what?",
-       "kind": "number",
+       "prompt": "How many counters?",
+       "form_prompt": "How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "2; 20",
        "accept": [
-        "14",
-        "fourteen",
-        "7 + 7 = 14",
-        "7+7=14",
-        "7 × 2 = 14",
-        "7 x 2 = 14"
+        "2; 20",
+        "2, 20"
        ],
-       "read_aloud": "Here are 7 counters. Double them. Double 7 is what?",
-       "picture": "pair(tframes(7), tframes(7, 7), 'double'): 7 counters in a ten frame, arrow labeled double, then 7 and 7 more in 2 ten frames",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-B2.png",
-       "source_lesson": "g1-doubling-and-halving"
+       "paper_answer": "20 in total",
+       "read_aloud": "Say: \"How many counters?\" Point to the picture. Read the answer line: \"I have blank full ten frames. I have blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-B-2.png",
+       "step": "k-count-in-10s",
+       "step_title": "Count in 10s",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "problem": "You Do 3"
+       }
       },
       {
-       "id": "MDO-G1-B3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_K-rung-B-3",
+       "n": 6,
        "ccss": [
-        "1.OA.C.6"
+        "K.OA.A.1"
        ],
-       "prompt": "Find half of 18.",
-       "form_prompt": "Find half of 18.",
-       "help": "Here are 18 counters. Share them into the 2 boxes. Half of 18 is what?",
-       "kind": "number",
+       "prompt": "Draw the same on the empty ten frame. Complete.",
+       "form_prompt": "Draw the same on the empty ten frame. Complete. 5 + 5 = (a) ___ Double 5 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "10.; 10",
        "accept": [
-        "9",
-        "nine",
-        "18 ÷ 2 = 9",
-        "18÷2=9"
+        "10.; 10",
+        "10., 10"
        ],
-       "read_aloud": "Here are 18 counters. Share them into the 2 boxes. Half of 18 is what?",
-       "picture": "pair(tframes(18), halves(18, r=11, gap=28, show=False), 'halve', write=True): 18 counters in ten frames, arrow labeled halve, 2 empty equal boxes",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-B3.png",
-       "source_lesson": "g1-doubling-and-halving"
+       "paper_answer": "5 + 5 = 10",
+       "read_aloud": "Say: \"Draw the same on the empty ten frame. Complete.\" Point to the picture. Read the answer line: \"5 + 5 = blank Double 5 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_K-rung-B-3.png",
+       "step": "k-make-doubles",
+       "step_title": "Make doubles",
+       "role": "core step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Make_doubles",
+        "title": "Make doubles",
+        "url": "/lessons/k-make-doubles/",
+        "problem": "Exit ticket 2"
+       }
       }
      ]
     },
@@ -782,78 +1001,102 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "MDO-G2-B1",
-       "n": 1,
-       "ccss": [
-        "2.OA.C.3"
-       ],
-       "prompt": "Is 13 odd or even?",
-       "form_prompt": "Is 13 odd or even?",
-       "help": "Is 13 odd or even?",
-       "kind": "choice",
-       "choices": [
-        "Odd",
-        "Even"
-       ],
-       "answer": "Odd",
-       "accept": [
-        "Odd",
-        "odd",
-        "o"
-       ],
-       "read_aloud": "Is 13 odd or even?",
-       "picture": "pairs(13, per_row=8): 13 counters in rows, spaced so the child can circle pairs",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-B1.png",
-       "source_lesson": "g2-odd-and-even-numbers"
-      },
-      {
-       "id": "MDO-G2-B2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_G2-rung-B-1",
+       "n": 7,
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
-       "form_prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
-       "help": "There are 5 bags. Each bag has 4 lemons. How many lemons are there altogether?",
+       "prompt": "Make 5 equal groups of 4. Draw them.",
+       "form_prompt": "Make 5 equal groups of 4. Draw them. There are ___ altogether.",
+       "form": "as on paper",
+       "help": "Say: \"Make 5 equal groups of 4. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
        "answer": "20",
        "accept": [
-        "20",
-        "twenty",
-        "5 × 4 = 20",
-        "4 × 5 = 20",
-        "5 x 4 = 20",
-        "4 x 5 = 20"
+        "20"
        ],
-       "read_aloud": "There are 5 bags. Each bag has 4 lemons. How many lemons are there altogether?",
-       "picture": "bar(4, 5, None, w=330): a bar of 5 equal parts, each labeled 4, with a box for the whole",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-B2.png",
-       "source_lesson": "g2-multiply-by-4"
+       "paper_answer": "4 in each circle",
+       "read_aloud": "Say: \"Make 5 equal groups of 4. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G2-rung-B-1.png",
+       "step": "g2-multiplication-equal-groups",
+       "step_title": "Multiplication - equal groups",
+       "role": "prerequisite",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-G2-B3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_G2-rung-B-2",
+       "n": 8,
        "ccss": [
-        "2.NBT.A.2"
+        "2.OA.C.3",
+        "2.OA.C.4"
        ],
-       "prompt": "Use the ten frames to find how many 21 tens are.",
-       "form_prompt": "Each counter is worth 10. There are 21 counters. What is 21 × 10?",
-       "help": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
-       "kind": "number",
+       "prompt": "Count back in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count back in 2s. Fill in the missing numbers.",
+       "form": "as on paper",
+       "help": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "210",
+       "answer": "14, 10, 8, 4",
        "accept": [
-        "210",
-        "two hundred ten",
-        "two hundred and ten",
-        "21 × 10 = 210",
-        "21 x 10 = 210"
+        "14, 10, 8, 4"
        ],
-       "read_aloud": "Each counter is 10. There are 21 tens. How many is that?",
-       "picture": "tf10(21, cell=30): yellow tens counters (each labeled 10), 2 full ten frames and 1 more",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-B3.png",
-       "source_lesson": "g2-multiples-of-10"
+       "paper_answer": "14, 10, 8, 4",
+       "read_aloud": "Say: \"Count back in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G2-rung-B-2.png",
+       "step": "g2-multiples-of-2",
+       "step_title": "Multiples of 2",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Multiples_of_2",
+        "title": "Multiples of 2",
+        "url": "/lessons/g2-multiples-of-2/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G2-rung-B-3",
+       "n": 9,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Circle the pairs. Is 7 odd or even?",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 1",
+       "accept": [
+        "3; 1",
+        "3, 1"
+       ],
+       "paper_answer": "7 is odd",
+       "read_aloud": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G2-rung-B-3.png",
+       "step": "g2-odd-and-even-numbers",
+       "step_title": "Odd and even numbers",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "problem": "You Do 1"
+       }
       }
      ]
     },
@@ -862,73 +1105,103 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "MDO-G3-B1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_G3-rung-B-1",
+       "n": 10,
        "ccss": [
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
-       "prompt": "Choose the multiple of 3.",
-       "form_prompt": "Choose the multiple of 3.",
-       "help": "Which number is a multiple of 3? 16, 21 or 25?",
-       "kind": "choice",
-       "choices": [
-        "16",
-        "21",
-        "25"
-       ],
-       "answer": "21",
-       "accept": [
-        "21",
-        "twenty-one",
-        "twenty one"
-       ],
-       "read_aloud": "Which number is a multiple of 3? 16, 21 or 25?",
-       "picture": "No picture (the lesson problem has none). Numbers set out as cards to circle: all_of(['16', '21', '25'])",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-B1.png",
-       "source_lesson": "g3-multiples-of-3"
-      },
-      {
-       "id": "MDO-G3-B2",
-       "n": 2,
-       "ccss": [
-        "3.OA.B.6",
-        "3.OA.C.7"
-       ],
-       "prompt": "Divide 54 by 9.",
-       "form_prompt": "Divide 54 by 9.",
-       "help": "54 divided by 9 equals what?",
+       "prompt": "There are 9 players in a team. How many players are in 8 teams?",
+       "form_prompt": "There are 9 players in a team. How many players are in 8 teams? 8 × 9 = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 9 players in a team. How many players are in 8 teams?\" Read the answer line: \"8 × 9 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "72",
        "accept": [
-        "6",
-        "six"
+        "72"
        ],
-       "read_aloud": "54 divided by 9 equals what?",
-       "picture": "No picture (the lesson problem has none). The sentence with an answer box: frs('54 ÷ 9 = {B}')",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-B2.png",
-       "source_lesson": "g3-9-times-table-and-division-facts"
+       "paper_answer": "72",
+       "read_aloud": "Say: \"There are 9 players in a team. How many players are in 8 teams?\" Read the answer line: \"8 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G3-rung-B-1.png",
+       "step": "g3-multiply-and-divide-by-9",
+       "step_title": "Multiply and divide by 9",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Multiply_and_divide_by_9",
+        "title": "Multiply and divide by 9",
+        "url": "/lessons/g3-multiply-and-divide-by-9/",
+        "problem": "You Do 2"
+       }
       },
       {
-       "id": "MDO-G3-B3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_G3-rung-B-2",
+       "n": 11,
        "ccss": [
-        "3.OA.D.8"
+        "3.OA.C.7",
+        "3.OA.D.9"
        ],
-       "prompt": "Find how many apples are left from 3 bags of 8 after 6 are eaten.",
-       "form_prompt": "Find how many apples are left after 6 are eaten.",
-       "help": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
-       "kind": "number",
+       "prompt": "Use 9 × 3 = 27.",
+       "form_prompt": "Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "18",
+       "answer": "54; 81",
        "accept": [
-        "18",
-        "eighteen"
+        "54; 81",
+        "54, 81"
        ],
-       "read_aloud": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
-       "picture": "bar([(18, 'n'), (6, '6', G)], whole='3 × 8', w=230, h=60): one bar, the whole labeled 3 × 8, split into n (left) and 6 (eaten, shaded)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-B3.png",
-       "source_lesson": "g3-two-step-word-problems-with-the-four-operations"
+       "paper_answer": "81",
+       "read_aloud": "Say: \"Use 9 × 3 = 27.\" Read the answer line: \"9 × 6 = blank 9 × 9 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G3-rung-B-2.png",
+       "step": "g3-the-3-6-and-9-times-tables",
+       "step_title": "The 3, 6 and 9 times-tables",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_The_3_6_and_9_times_tables",
+        "title": "The 3, 6 and 9 times-tables",
+        "url": "/lessons/g3-the-3-6-and-9-times-tables/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G3-rung-B-3",
+       "n": 12,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "prompt": "A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?",
+       "form_prompt": "A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ chairs. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 × 7 = ?",
+       "accept": [
+        "6 × 7 = ?"
+       ],
+       "paper_answer": "6 × 7 = ?",
+       "read_aloud": "Say: \"A room has 6 rows of chairs. Each row has 7 chairs. How many chairs are there?\" Point to the picture. Read the answer line: \"Write: blank × blank = blank Solve: There are blank chairs.\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G3-rung-B-3.png",
+       "step": "g3-one-step-multiplication-and-division-word-problems",
+       "step_title": "One-step multiplication and division word problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "problem": "You Do 4"
+       }
       }
      ]
     },
@@ -937,75 +1210,102 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "MDO-G4-B1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_G4-rung-B-1",
+       "n": 13,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Find 5,700 ÷ 100.",
+       "form_prompt": "Find 5,700 ÷ 100. 5,700 ÷ 100 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Find 5,700 ÷ 100.\" Point to the picture. Read the answer line: \"5,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "57",
+       "accept": [
+        "57"
+       ],
+       "paper_answer": "57",
+       "read_aloud": "Say: \"Find 5,700 ÷ 100.\" Point to the picture. Read the answer line: \"5,700 ÷ 100 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G4-rung-B-1.png",
+       "step": "g4-divide-by-10-100-and-1000",
+       "step_title": "Divide by 10, 100 and 1,000",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Divide_by_10_100_and_1000",
+        "title": "Divide by 10, 100 and 1,000",
+        "url": "/lessons/g4-divide-by-10-100-and-1000/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_multiplication-division-operations_G4-rung-B-2",
+       "n": 14,
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 6 × 50 in 2 steps.",
-       "form_prompt": "Find 6 × 50 in 2 steps.",
-       "help": "6 times 50. First times 5, then times 10. What is the answer?",
+       "prompt": "Find 21 × 12. Complete the area model.",
+       "form_prompt": "Find 21 × 12. Complete the area model. Total: ___",
+       "form": "as on paper",
+       "help": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "300",
+       "answer": "252",
        "accept": [
-        "300",
-        "three hundred",
-        "6 × 50 = 300",
-        "6 x 50 = 300"
+        "252"
        ],
-       "read_aloud": "6 times 50. First times 5, then times 10. What is the answer?",
-       "picture": "C(['6', None, None], ['× 5', '× 10']): a chain of 3 boxes with arrows × 5 then × 10",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-B1.png",
-       "source_lesson": "g4-multiples-of-10-100-and-1000"
+       "paper_answer": "200 + 10 + 40 + 2 = 252",
+       "read_aloud": "Say: \"Find 21 × 12. Complete the area model.\" Point to the picture. Read the answer line: \"Total: blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G4-rung-B-2.png",
+       "step": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+       "step_title": "Multiply a 2-digit number by a 2-digit number (area model)",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit_area_model",
+        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MDO-G4-B2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_G4-rung-B-3",
+       "n": 15,
        "ccss": [
-        "4.NBT.B.5"
+        "4.OA.A.3"
        ],
-       "prompt": "Multiply 1,427 × 4.",
-       "form_prompt": "Multiply 1,427 × 4.",
-       "help": "1,427 times 4 equals what? Use the column method.",
-       "kind": "number",
-       "choices": [],
-       "answer": "5708",
-       "accept": [
-        "5708",
-        "5,708",
-        "5 708"
-       ],
-       "read_aloud": "1,427 times 4 equals what? Use the column method.",
-       "picture": "shortmult(1427, 4, ans='blank'): 1,427 over × 4 in Th H T O columns, empty answer squares",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-B2.png",
-       "source_lesson": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
-      },
-      {
-       "id": "MDO-G4-B3",
-       "n": 3,
-       "ccss": [
-        "4.NBT.B.6"
-       ],
-       "prompt": "Divide 586 by 4 and write the remainder.",
-       "form_prompt": "Divide 586 by 4 and write the remainder.",
-       "help": "586 divided by 4. Use short division. Write the answer and the remainder.",
+       "prompt": "Find 11 × 99. Use 11 × 100 first.",
+       "form_prompt": "Find 11 × 99. Use 11 × 100 first. 11 × 100 = (a) ___ (b) ___ − 11 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "146 r 2",
+       "answer": "1,100; 1,100; 1,089",
        "accept": [
-        "146 r 2",
-        "146 r2",
-        "146r2",
-        "146 R 2",
-        "146 R2",
-        "146R2",
-        "146 remainder 2"
+        "1,100; 1,100; 1,089",
+        "1100; 1100; 1089",
+        "1,100, 1,100, 1,089"
        ],
-       "read_aloud": "586 divided by 4. Use short division. Write the answer and the remainder.",
-       "picture": "B('586', 4): short division bus stop, 586 inside, 4 outside, answer boxes and a remainder box",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-B3.png",
-       "source_lesson": "g4-divide-with-remainders"
+       "paper_answer": "1,100 and 1,100 − 11 = 1,089",
+       "read_aloud": "Say: \"Find 11 × 99. Use 11 × 100 first.\" Point to the picture. Read the answer line: \"11 × 100 = blank blank − 11 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G4-rung-B-3.png",
+       "step": "g4-solve-problems-with-multiplication",
+       "step_title": "Solve problems with multiplication",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g4-solve-problems-with-multiplication/",
+        "problem": "You Do 1"
+       }
       }
      ]
     },
@@ -1014,70 +1314,101 @@
      "title": "Grade 5",
      "items": [
       {
-       "id": "MDO-G5-B1",
-       "n": 1,
+       "id": "STRAND_multiplication-division-operations_G5-rung-B-1",
+       "n": 16,
        "ccss": [
         "5.NBT.B.5"
        ],
-       "prompt": "Multiply 32 × 14.",
-       "form_prompt": "Multiply 32 × 14.",
-       "help": "32 times 14 equals what? Use the column method.",
-       "kind": "number",
+       "prompt": "Find 83 × 99. Use 83 × 100, then adjust.",
+       "form_prompt": "Find 83 × 99. Use 83 × 100, then adjust. 83 × 100 = (a) ___ (b) ___ − 83 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "448",
+       "answer": "8,217",
        "accept": [
-        "448",
-        "four hundred forty-eight",
-        "four hundred and forty-eight",
-        "four hundred forty eight"
+        "8,217",
+        "8217"
        ],
-       "read_aloud": "32 times 14 equals what? Use the column method.",
-       "picture": "G(32, 14, n=5): long multiplication grid in place value columns; ones row, tens row with a 0 placeholder, total",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-B1.png",
-       "source_lesson": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+       "paper_answer": "8,217",
+       "read_aloud": "Say: \"Find 83 × 99. Use 83 × 100, then adjust.\" Point to the picture. Read the answer line: \"83 × 100 = blank blank − 83 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G5-rung-B-1.png",
+       "step": "g5-solve-problems-with-multiplication",
+       "step_title": "Solve problems with multiplication",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Solve_problems_with_multiplication",
+        "title": "Solve problems with multiplication",
+        "url": "/lessons/g5-solve-problems-with-multiplication/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MDO-G5-B2",
-       "n": 2,
+       "id": "STRAND_multiplication-division-operations_G5-rung-B-2",
+       "n": 17,
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Divide 756 by 18.",
-       "form_prompt": "Divide 756 by 18.",
-       "help": "756 divided by 18 equals what? Use long division.",
+       "prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
+       "form_prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
+       "form": "as on paper",
+       "help": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "42",
+       "answer": "21",
        "accept": [
-        "42",
-        "forty-two",
-        "forty two"
+        "21"
        ],
-       "read_aloud": "756 divided by 18 equals what? Use long division.",
-       "picture": "ldiv(756, 18, show='none'): long division frame with empty rows (the lesson lists the divisor's multiples in the prompt)",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-B2.png",
-       "source_lesson": "g5-introduction-to-long-division"
+       "paper_answer": "21",
+       "read_aloud": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G5-rung-B-2.png",
+       "step": "g5-introduction-to-long-division",
+       "step_title": "Introduction to long division",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Introduction_to_long_division",
+        "title": "Introduction to long division",
+        "url": "/lessons/g5-introduction-to-long-division/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MDO-G5-B3",
-       "n": 3,
+       "id": "STRAND_multiplication-division-operations_G5-rung-B-3",
+       "n": 18,
        "ccss": [
-        "5.OA.A.1"
+        "5.NBT.A.2"
        ],
-       "prompt": "Work out (5 + 3) × 2 − 4.",
-       "form_prompt": "Work out (5 + 3) × 2 − 4.",
-       "help": "Open parentheses, 5 plus 3, close parentheses, times 2, minus 4. What is the answer?",
+       "prompt": "Follow the arrows. 6.7 × 10 = ?",
+       "form_prompt": "Follow the arrows. 6.7 × 10 = ? 6.7 × 10 = ___",
+       "form": "as on paper",
+       "help": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "67",
        "accept": [
-        "12",
-        "twelve"
+        "67"
        ],
-       "read_aloud": "Open parentheses, 5 plus 3, close parentheses, times 2, minus 4. What is the answer?",
-       "picture": "No picture (the lesson problem has none). The calculation in a grid cell: cq('Find the value.', '(5 + 3) × 2 − 4 =')",
-       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-B3.png",
-       "source_lesson": "g5-consolidation-of-arithmetic"
+       "paper_answer": "67",
+       "read_aloud": "Say: \"Follow the arrows. 6.7 × 10 = ?\" Point to the picture. Read the answer line: \"6.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-multiplication-division-operations/img/STRAND_multiplication-division-operations_G5-rung-B-3.png",
+       "step": "g5-multiply-by-10-100-and-1000",
+       "step_title": "Multiply by 10, 100 and 1,000",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Multiply_by_10_100_and_1000",
+        "title": "Multiply by 10, 100 and 1,000",
+        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
+        "problem": "You Do 1"
+       }
       }
      ]
     }

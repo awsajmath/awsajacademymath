@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
  "unit": "RUNG.geometry.G2",
- "name": "Geometry, Grade 2",
+ "name": "Geometry",
  "grade": "G2",
  "strand": "Geometry",
  "slug": "rung-geometry-g2",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "rung": {
-   "name": "Intervention pathway rung",
+   "name": "Pathway step check",
    "lessons_per_week": 2,
    "lessons": [
     {
      "id": "G2_Measure_and_draw_accurately",
      "title": "Measure and draw accurately",
-     "week": "W23",
+     "week": "W00",
      "codes": [
       "2.MD.A.1",
       "3.MD.B.4"
@@ -41,7 +41,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W28",
+     "week": "W00",
      "codes": [
       "2.G.A.1"
      ],
@@ -50,30 +50,21 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W28",
+     "week": "W00",
      "codes": [],
      "tested": true
     },
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W28",
+     "week": "W00",
      "codes": [],
      "tested": true
     },
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W28",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G2_Right_angles",
-     "title": "Right angles",
-     "week": "W29",
+     "week": "W00",
      "codes": [
       "2.G.A.1"
      ],
@@ -82,7 +73,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W29",
+     "week": "W00",
      "codes": [
       "2.G.A.1"
      ],
@@ -91,137 +82,341 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 20,
+    "warn": 54,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 2",
+      "where": "RUNG.geometry.G2 Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Turns_and_angles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 3",
-      "rule": "ccss",
-      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 3",
-      "rule": "ccss",
-      "msg": "2.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 4",
-      "rule": "ccss",
-      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 4",
-      "rule": "ccss",
-      "msg": "2.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Make_3D_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 2",
+      "where": "RUNG.geometry.G2 Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Turns_and_angles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 3",
-      "rule": "ccss",
-      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 3",
+      "where": "RUNG.geometry.G2 Step pre 5",
       "rule": "ccss",
       "msg": "2.G.A.1: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 3",
+      "where": "RUNG.geometry.G2 Step pre 5",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 6",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 6",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 4",
-      "rule": "ccss",
-      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 4",
+      "where": "RUNG.geometry.G2 Step pre 7",
       "rule": "ccss",
       "msg": "2.G.A.1: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 4",
+      "where": "RUNG.geometry.G2 Step pre 7",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 8",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 8",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 5",
+      "where": "RUNG.geometry.G2 Step pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Make_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step pre 10",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Make_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 6",
+      "where": "RUNG.geometry.G2 Step pre 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G2 Rung post 7",
+      "where": "RUNG.geometry.G2 Step pre 12",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Turns_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Turns_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 5",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 5",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 6",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 6",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 7",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 7",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 8",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 8",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Make_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Make_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step post 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Turns_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G2_Turns_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 5",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 5",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 6",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 6",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 7",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 7",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 8",
+      "rule": "ccss",
+      "msg": "2.G.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 8",
+      "rule": "ccss",
+      "msg": "2.MD.A.1: the lesson has no code; the unit's code"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G2_Make_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Make_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 11",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G2 Step postb 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G2_Draw_polygons as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Before",
      "paper": "rung-geometry-g2/rung-pre.pdf",
      "key": "rung-geometry-g2/rung-pre-key.pdf",
-     "pages": 3,
-     "minutes": 7,
+     "pages": 5,
+     "minutes": 12,
      "items": [
       {
        "id": "RUNG_geometry_G2-rung-pre-1",
@@ -229,14 +424,58 @@
        "ccss": [
         "2.MD.A.1"
        ],
-       "prompt": "Use your ruler. Draw a line 3 cm long.",
-       "form_prompt": "Use your ruler. Draw a line 3 cm long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "How long is the line?",
+       "form_prompt": "How long is the line? ___ cm",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
+       ],
+       "paper_answer": "6 cm",
+       "answer_full": "6 cm",
+       "points": 1,
+       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Measure_and_draw_accurately",
+        "title": "Measure and draw accurately",
+        "url": "/lessons/g2-measure-and-draw-accurately/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "on_ruler"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6"
+       },
+       "skill": 1,
+       "step": "g2-measure-and-draw-accurately"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "Use your ruler. Draw a line 3 cm long.",
+       "form_prompt": "Use your ruler. Draw a line 3 cm long.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a 3 cm line",
+       "accept": [
+        "a 3 cm line"
        ],
        "paper_answer": "a 3 cm line",
        "answer_full": "a 3 cm line",
@@ -244,27 +483,33 @@
        "help": "Say: \"Use your ruler. Draw a line 3 cm long.\" Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Use your ruler. Draw a line 3 cm long.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-1.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W23",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": ""
        },
        "how": "numbers changed",
        "numbers_changed": {
         "5": "3"
-       }
+       },
+       "skill": 1,
+       "step": "g2-measure-and-draw-accurately"
       },
       {
-       "id": "RUNG_geometry_G2-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_geometry_G2-rung-pre-3",
+       "n": 3,
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
        "form": "as on paper",
@@ -286,246 +531,31 @@
        "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-3.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "BIG"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "2.MD.A.1",
-        "2.G.A.1"
-       ],
-       "prompt": "Name the shape. How do you know?",
-       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon; 6",
-       "accept": [
-        "hexagon; 6",
-        "hexagon, 6"
-       ],
-       "paper_answer": "hexagon, 6",
-       "answer_full": "hexagon, 6",
-       "points": 1,
-       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-turns-and-angles"
       },
       {
        "id": "RUNG_geometry_G2-rung-pre-4",
        "n": 4,
        "ccss": [
-        "2.MD.A.1",
         "2.G.A.1"
        ],
-       "prompt": "Count the faces, edges and vertices.",
-       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 12; 8",
-       "accept": [
-        "6; 12; 8",
-        "6, 12, 8"
-       ],
-       "paper_answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
-       "points": 1,
-       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "prompt": "How many straws and clay balls make a square-based pyramid?",
-       "form_prompt": "How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 5",
-       "accept": [
-        "8; 5",
-        "8, 5"
-       ],
-       "paper_answer": "8 straws; 5 clay balls",
-       "answer_full": "8 straws; 5 clay balls",
-       "points": 1,
-       "help": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Make_3D_shapes",
-        "title": "Make 3D shapes",
-        "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "prompt": "Is this a right angle? How do you know?",
-       "form_prompt": "Is this a right angle? How do you know?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
-       "points": 1,
-       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-pre-7",
-       "n": 7,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "prompt": "Draw a rectangle that is not a square.",
-       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Any rectangle with 2 long and 2 short sides",
-       "answer_full": "Any rectangle with 2 long and 2 short sides.",
-       "points": 1,
-       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "rung-geometry-g2/rung-post.pdf",
-     "key": "rung-geometry-g2/rung-post-key.pdf",
-     "pages": 3,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "RUNG_geometry_G2-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "2.MD.A.1"
-       ],
-       "prompt": "Use your ruler. Draw a line 4 cm long.",
-       "form_prompt": "Use your ruler. Draw a line 4 cm long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "a 4 cm line",
-       "answer_full": "a 4 cm line",
-       "points": 1,
-       "help": "Say: \"Use your ruler. Draw a line 4 cm long.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use your ruler. Draw a line 4 cm long.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": false,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-1.png",
-       "source_lesson": {
-        "id": "G2_Measure_and_draw_accurately",
-        "title": "Measure and draw accurately",
-        "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       }
-      },
-      {
-       "id": "RUNG_geometry_G2-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "2.G.A.1"
-       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -547,26 +577,73 @@
        "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-4.png",
        "source_lesson": {
         "id": "G2_Turns_and_angles",
         "title": "Turns and angles",
         "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "BIG"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-turns-and-angles"
       },
       {
-       "id": "RUNG_geometry_G2-rung-post-3",
-       "n": 3,
+       "id": "RUNG_geometry_G2-rung-pre-5",
+       "n": 5,
        "ccss": [
-        "2.MD.A.1",
-        "2.G.A.1"
+        "2.G.A.1",
+        "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Name the shape. How do you know?",
+       "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "hexagon, 6",
+       "accept": [
+        "hexagon, 6"
+       ],
+       "paper_answer": "hexagon, 6",
+       "answer_full": "hexagon, 6",
+       "points": 1,
+       "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ . It has ___ straight sides.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
        "prompt": "Is this shape a triangle? Circle.",
        "form_prompt": "Is this shape a triangle? Circle.",
        "form": "as on paper",
@@ -583,26 +660,74 @@
        "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-6.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W28",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-2d-shapes"
       },
       {
-       "id": "RUNG_geometry_G2-rung-post-4",
-       "n": 4,
+       "id": "RUNG_geometry_G2-rung-pre-7",
+       "n": 7,
        "ccss": [
-        "2.MD.A.1",
-        "2.G.A.1"
+        "2.G.A.1",
+        "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; , 12; , 8",
+       "accept": [
+        "6; , 12; , 8",
+        "6, , 12, , 8"
+       ],
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ faces ___ edges ___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -618,95 +743,153 @@
        "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-8.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-recognise-and-describe-3d-shapes"
       },
       {
-       "id": "RUNG_geometry_G2-rung-post-5",
-       "n": 5,
+       "id": "RUNG_geometry_G2-rung-pre-9",
+       "n": 9,
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "How many straws and clay balls make a square-based pyramid?",
+       "form_prompt": "How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; ; 5",
+       "accept": [
+        "8; ; 5",
+        "8, , 5"
+       ],
+       "paper_answer": "5 clay balls",
+       "answer_full": "8 straws; 5 clay balls",
+       "points": 1,
+       "help": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many straws and clay balls make a square-based pyramid?\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ straws ___ clay balls",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-9.png",
+       "source_lesson": {
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g2-make-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-pre-10",
+       "n": 10,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Count the straws and the clay balls.",
        "form_prompt": "Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 4",
+       "answer": "6; ; 4",
        "accept": [
-        "6; 4",
-        "6, 4"
+        "6; ; 4",
+        "6, , 4"
        ],
-       "paper_answer": "6 straws; 4 clay balls",
+       "paper_answer": "4 clay balls",
        "answer_full": "6 straws; 4 clay balls",
        "points": 1,
        "help": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ straws ___ clay balls",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-10.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W28",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "skeleton"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g2-make-3d-shapes"
       },
       {
-       "id": "RUNG_geometry_G2-rung-post-6",
-       "n": 6,
+       "id": "RUNG_geometry_G2-rung-pre-11",
+       "n": 11,
        "ccss": [
         "2.G.A.1"
        ],
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
-       "form": "as on paper",
-       "kind": "text",
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Draw a rectangle that is not a square.",
+       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Yes",
+       "answer": "1",
        "accept": [
-        "Yes",
-        "yes"
+        "1"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "Any rectangle with 2 long and 2 short sides",
+       "answer_full": "Any rectangle with 2 long and 2 short sides.",
        "points": 1,
-       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-11.png",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W29",
-        "problem": "You Do 1",
-        "helper": "BIG"
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "dotpaper"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g2-draw-polygons"
       },
       {
-       "id": "RUNG_geometry_G2-rung-post-7",
-       "n": 7,
+       "id": "RUNG_geometry_G2-rung-pre-12",
+       "n": 12,
        "ccss": [
         "2.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
        "prompt": "Write the name of the shape.",
        "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
@@ -722,18 +905,1051 @@
        "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g2/paper/RUNG_geometry_G2-rung-post-7.png",
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-pre-12.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g2-draw-polygons"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-geometry-g2/rung-post.pdf",
+     "key": "rung-geometry-g2/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 12,
+     "items": [
+      {
+       "id": "RUNG_geometry_G2-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "How long is the line?",
+       "form_prompt": "How long is the line? ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm",
+       "answer_full": "5 cm",
+       "points": 1,
+       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-1.png",
+       "source_lesson": {
+        "id": "G2_Measure_and_draw_accurately",
+        "title": "Measure and draw accurately",
+        "url": "/lessons/g2-measure-and-draw-accurately/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "on_ruler"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "skill": 1,
+       "step": "g2-measure-and-draw-accurately"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "Use your ruler. Draw a line 4 cm long.",
+       "form_prompt": "Use your ruler. Draw a line 4 cm long.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a 4 cm line",
+       "accept": [
+        "a 4 cm line"
+       ],
+       "paper_answer": "a 4 cm line",
+       "answer_full": "a 4 cm line",
+       "points": 1,
+       "help": "Say: \"Use your ruler. Draw a line 4 cm long.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use your ruler. Draw a line 4 cm long.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Measure_and_draw_accurately",
+        "title": "Measure and draw accurately",
+        "url": "/lessons/g2-measure-and-draw-accurately/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4"
+       },
+       "skill": 1,
+       "step": "g2-measure-and-draw-accurately"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Circle the size of the turn.",
+       "form_prompt": "Circle the size of the turn.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) quarter turn",
+        "b) half turn",
+        "c) full turn"
+       ],
+       "answer": "b) half turn",
+       "accept": [
+        "b) half turn",
+        "b",
+        "half turn"
+       ],
+       "paper_answer": "b) half turn",
+       "answer_full": "b) half turn",
+       "points": 1,
+       "help": "Say: \"Circle the size of the turn.\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the size of the turn.\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) quarter turn b) half turn c) full turn",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-3.png",
+       "source_lesson": {
+        "id": "G2_Turns_and_angles",
+        "title": "Turns and angles",
+        "url": "/lessons/g2-turns-and-angles/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "BIG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-turns-and-angles"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.",
+       "form_prompt": "Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "N",
+        "E",
+        "S",
+        "W"
+       ],
+       "answer": "E",
+       "accept": [
+        "E",
+        "e"
+       ],
+       "paper_answer": "E",
+       "answer_full": "E",
+       "points": 1,
+       "help": "Say: \"Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.\" Read the choices: \"N\", \"E\", \"S\", \"W\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.\" Read the choices: \"N\", \"E\", \"S\", \"W\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "N E S W",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-4.png",
+       "source_lesson": {
+        "id": "G2_Turns_and_angles",
+        "title": "Turns and angles",
+        "url": "/lessons/g2-turns-and-angles/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-turns-and-angles"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "triangle",
+       "accept": [
+        "triangle"
+       ],
+       "paper_answer": "triangle",
+       "answer_full": "triangle",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Count the sides and vertices.",
+       "form_prompt": "Count the sides and vertices. (a) ___ sides (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; , 5",
+       "accept": [
+        "5; , 5",
+        "5, , 5"
+       ],
+       "paper_answer": "5 sides, 5 vertices",
+       "answer_full": "5 sides, 5 vertices",
+       "points": 1,
+       "help": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ sides ___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-6.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-7.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ flat faces",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-8.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-9",
+       "n": 9,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "How many cubes make this shape?",
+       "form_prompt": "How many cubes make this shape? ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"How many cubes make this shape?\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes make this shape?\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-9.png",
+       "source_lesson": {
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "cubes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g2-make-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Circle the kit for a cube.",
+       "form_prompt": "Circle the kit for a cube.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 8 straws, 5 balls",
+        "b) 12 straws, 8 balls",
+        "c) 6 straws, 4 balls"
+       ],
+       "answer": "b) 12 straws, 8 balls",
+       "accept": [
+        "b) 12 straws, 8 balls",
+        "b",
+        "12 straws, 8 balls"
+       ],
+       "paper_answer": "b) 12 straws, 8 balls",
+       "answer_full": "b) 12 straws, 8 balls",
+       "points": 1,
+       "help": "Say: \"Circle the kit for a cube.\" Point to the picture. Read the choices: \"a) 8 straws, 5 balls\", \"b) 12 straws, 8 balls\", \"c) 6 straws, 4 balls\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the kit for a cube.\" Point to the picture. Read the choices: \"a) 8 straws, 5 balls\", \"b) 12 straws, 8 balls\", \"c) 6 straws, 4 balls\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 8 straws, 5 balls b) 12 straws, 8 balls c) 6 straws, 4 balls",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-10.png",
+       "source_lesson": {
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g2-make-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-11",
+       "n": 11,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Draw the last side. Make a triangle.",
+       "form_prompt": "Draw the last side. Make a triangle. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "top",
+       "accept": [
+        "top"
+       ],
+       "paper_answer": "Join the top vertex to the bottom left vertex",
+       "answer_full": "Join the top vertex to the bottom left vertex.",
+       "points": 1,
+       "help": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-11.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-post-12",
+       "n": 12,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-post-12.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g2-draw-polygons"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-geometry-g2/rung-postb.pdf",
+     "key": "rung-geometry-g2/rung-postb-key.pdf",
+     "pages": 5,
+     "minutes": 12,
+     "items": [
+      {
+       "id": "RUNG_geometry_G2-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "How long is the line?",
+       "form_prompt": "How long is the line? ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 cm",
+       "answer_full": "8 cm",
+       "points": 1,
+       "help": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How long is the line?\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G2_Measure_and_draw_accurately",
+        "title": "Measure and draw accurately",
+        "url": "/lessons/g2-measure-and-draw-accurately/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "on_ruler"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8"
+       },
+       "skill": 1,
+       "step": "g2-measure-and-draw-accurately"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "Use your ruler. Draw a line 6 cm long.",
+       "form_prompt": "Use your ruler. Draw a line 6 cm long.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a 6 cm line",
+       "accept": [
+        "a 6 cm line"
+       ],
+       "paper_answer": "a 6 cm line",
+       "answer_full": "a 6 cm line",
+       "points": 1,
+       "help": "Say: \"Use your ruler. Draw a line 6 cm long.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use your ruler. Draw a line 6 cm long.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Measure_and_draw_accurately",
+        "title": "Measure and draw accurately",
+        "url": "/lessons/g2-measure-and-draw-accurately/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       },
+       "skill": 1,
+       "step": "g2-measure-and-draw-accurately"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "The minute hand turns from 12 to 6. Circle the turn.",
+       "form_prompt": "The minute hand turns from 12 to 6. Circle the turn.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) quarter turn clockwise",
+        "b) half turn clockwise",
+        "c) full turn clockwise"
+       ],
+       "answer": "b) half turn clockwise",
+       "accept": [
+        "b) half turn clockwise",
+        "b",
+        "half turn clockwise"
+       ],
+       "paper_answer": "b) half turn clockwise",
+       "answer_full": "b) half turn clockwise",
+       "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 6. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) full turn clockwise\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 12 to 6. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) full turn clockwise\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) full turn clockwise",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G2_Turns_and_angles",
+        "title": "Turns and angles",
+        "url": "/lessons/g2-turns-and-angles/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "BIG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-turns-and-angles"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. True. False (2 quarter turns make a half turn).",
+       "points": 1,
+       "help": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 quarter turns make 1 full turn. True False After a full turn you face the same way. True False 2 quarter turns make a three-quarter turn. True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G2_Turns_and_angles",
+        "title": "Turns and angles",
+        "url": "/lessons/g2-turns-and-angles/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g2-turns-and-angles"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Write the name of each shape.",
+       "form_prompt": "Write the name of each shape. A is a (a) ___ . B is a (b) ___ . C is a (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A square, B pentagon, C hexagon",
+       "accept": [
+        "A square, B pentagon, C hexagon",
+        "a square, b pentagon, c hexagon"
+       ],
+       "paper_answer": "A square, B pentagon, C hexagon",
+       "answer_full": "A square, B pentagon, C hexagon",
+       "points": 1,
+       "help": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A is a ___ . B is a ___ . C is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "shape_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g2-recognise-and-describe-2d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) A",
+        "b) B",
+        "c) C"
+       ],
+       "answer": "b) B",
+       "accept": [
+        "b) B",
+        "b",
+        "B",
+        "b) b"
+       ],
+       "paper_answer": "b) B",
+       "answer_full": "b) B",
+       "points": 1,
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) A b) B c) C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "solids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "2.G.A.1",
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1 · 2.MD.A.1",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; , 9; , 6",
+       "accept": [
+        "5; , 9; , 6",
+        "5, , 9, , 6"
+       ],
+       "paper_answer": "5 faces, 9 edges, 6 vertices",
+       "answer_full": "5 faces, 9 edges, 6 vertices",
+       "points": 1,
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ faces ___ edges ___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g2-recognise-and-describe-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-9",
+       "n": 9,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Count the straws and the clay balls.",
+       "form_prompt": "Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; ; 6",
+       "accept": [
+        "9; ; 6",
+        "9, , 6"
+       ],
+       "paper_answer": "6 clay balls",
+       "answer_full": "9 straws; 6 clay balls",
+       "points": 1,
+       "help": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws and the clay balls.\" Point to the picture. Read the answer line: \"blank straws blank clay balls\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ straws ___ clay balls",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-9.png",
+       "source_lesson": {
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "skeleton"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g2-make-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "How many cubes make this shape?",
+       "form_prompt": "How many cubes make this shape? ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"How many cubes make this shape?\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many cubes make this shape?\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G2_Make_3D_shapes",
+        "title": "Make 3D shapes",
+        "url": "/lessons/g2-make-3d-shapes/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "cubes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g2-make-3d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-11",
+       "n": 11,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Draw a triangle.",
+       "form_prompt": "Draw a triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Any 3 dots, not in a line, joined with 3 straight sides",
+       "answer_full": "Any 3 dots, not in a line, joined with 3 straight sides.",
+       "points": 1,
+       "help": "Say: \"Draw a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-11.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g2-draw-polygons"
+      },
+      {
+       "id": "RUNG_geometry_G2-rung-postb-12",
+       "n": 12,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.G.A.1",
+       "prompt": "Draw a square. Each side is 2 squares long.",
+       "form_prompt": "Draw a square. Each side is 2 squares long. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A 2 by 2 square",
+       "answer_full": "A 2 by 2 square.",
+       "points": 1,
+       "help": "Say: \"Draw a square. Each side is 2 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a square. Each side is 2 squares long.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-g2/img/RUNG_geometry_G2-rung-postb-12.png",
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 6,
+       "step": "g2-draw-polygons"
       }
      ]
     }
@@ -743,77 +1959,73 @@
  "kind": "rung",
  "strand_slug": "geometry",
  "rung": "G2",
- "critical_steps": [
+ "part": "Geometry",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
   {
+   "skill": 1,
    "step": "g2-measure-and-draw-accurately",
    "title": "Measure and draw accurately",
    "ccss": "2.MD.A.1, 3.MD.B.4",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G2_Measure_and_draw_accurately"
    ]
   },
   {
+   "skill": 2,
    "step": "g2-turns-and-angles",
    "title": "Turns and angles",
    "ccss": "2.G.A.1",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G2_Turns_and_angles"
    ]
   },
   {
+   "skill": 3,
    "step": "g2-recognise-and-describe-2d-shapes",
    "title": "Recognize and describe 2D shapes",
    "ccss": "",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G2_Recognise_and_describe_2D_shapes"
    ]
   },
   {
+   "skill": 4,
    "step": "g2-recognise-and-describe-3d-shapes",
    "title": "Recognize and describe 3D shapes",
    "ccss": "",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G2_Recognise_and_describe_3D_shapes"
    ]
   },
   {
+   "skill": 5,
    "step": "g2-make-3d-shapes",
    "title": "Make 3D shapes",
    "ccss": "2.G.A.1",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G2_Make_3D_shapes"
    ]
   },
   {
-   "step": "g2-right-angles",
-   "title": "Right angles",
-   "ccss": "2.G.A.1",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G2_Right_angles"
-   ]
-  },
-  {
+   "skill": 6,
    "step": "g2-draw-polygons",
    "title": "Draw polygons",
    "ccss": "2.G.A.1",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G2_Draw_polygons"
    ]
   }
  ],
- "left_out": []
+ "not_used": [],
+ "dropped": {}
 }

@@ -7469,1282 +7469,1048 @@
   ]
  },
  "rung_tests": {
-  "about": "Intervention pathway rung assessments: per strand and grade rung, pre and post, only from the rung's critical path. Built by lessons/_kit/render_rung_test.py.",
-  "generated": "2026-12-04",
+  "about": "Pathway step checks (rung assessments): per strand and grade step, pre (optional), post Form A, post Form B (files post_B), 2 items per key skill; exit bar 80% and every key skill 1 of 2. Built by lessons/_kit/render_rung_test.py.",
+  "generated": "2026-12-13",
   "rungs": [
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "PK",
     "items": "rung-counting-place-value-pk/items.json",
-    "critical_steps": [
+    "key_skills": [
      "pk-match-objects",
-     "pk-identify-a-set",
-     "pk-sort-objects-to-a-type",
-     "pk-create-sorting-rules",
      "pk-compare-amounts",
      "pk-find-1-2-and-3",
-     "pk-subitise-1-2-and-3",
-     "pk-represent-1-2-and-3",
-     "pk-1-more",
-     "pk-1-less",
-     "pk-composition-of-1-2-and-3",
-     "pk-find-4-and-5",
-     "pk-subitise-4-and-5",
-     "pk-represent-4-and-5",
-     "pk-composition-of-4-and-5",
-     "pk-composition-of-1-5",
-     "pk-introduce-zero",
-     "pk-find-0-to-5",
-     "pk-subitise-0-to-5",
-     "pk-represent-0-to-5",
-     "pk-composition",
-     "pk-conceptual-subitising-to-5",
-     "pk-find-6-7-and-8",
-     "pk-represent-6-7-and-8",
-     "pk-composition-of-6-7-and-8",
-     "pk-make-pairs-odd-and-even",
-     "pk-double-to-8-find-a-double",
-     "pk-double-to-8-make-a-double",
-     "pk-combine-2-groups",
-     "pk-find-9-and-10",
-     "pk-compare-numbers-to-10",
-     "pk-represent-9-and-10",
-     "pk-conceptual-subitising-to-10",
-     "pk-composition-to-10",
-     "pk-bonds-to-10-2-parts",
-     "pk-make-arrangements-of-10",
-     "pk-bonds-to-10-3-parts",
-     "pk-build-numbers-beyond-10-10-13",
-     "pk-continue-patterns-beyond-10-10-13",
-     "pk-build-numbers-beyond-10-14-20",
-     "pk-continue-patterns-beyond-10-14-20",
-     "pk-verbal-counting-beyond-20",
-     "pk-verbal-counting-patterns"
+     "pk-subitise-1-2-and-3"
     ],
-    "lessons": [
-     "PK_Match_objects",
-     "PK_Identify_a_set",
-     "PK_Sort_objects_to_a_type",
-     "PK_Create_sorting_rules",
-     "PK_Compare_amounts",
-     "PK_Find_1_2_and_3",
-     "PK_Subitise_1_2_and_3",
-     "PK_Represent_1_2_and_3",
-     "PK_1_more",
-     "PK_1_less",
-     "PK_Composition_of_1_2_and_3",
-     "PK_Find_4_and_5",
-     "PK_Subitise_4_and_5",
-     "PK_Represent_4_and_5",
-     "PK_Composition_of_4_and_5",
-     "PK_Composition_of_1_5",
-     "PK_Introduce_zero",
-     "PK_Find_0_to_5",
-     "PK_Subitise_0_to_5",
-     "PK_Represent_0_to_5",
-     "PK_Composition",
-     "PK_Conceptual_subitising_to_5",
-     "PK_Find_6_7_and_8",
-     "PK_Represent_6_7_and_8",
-     "PK_Composition_of_6_7_and_8",
-     "PK_Make_pairs_odd_and_even",
-     "PK_Double_to_8_find_a_double",
-     "PK_Double_to_8_make_a_double",
-     "PK_Combine_2_groups",
-     "PK_Find_9_and_10",
-     "PK_Compare_numbers_to_10",
-     "PK_Represent_9_and_10",
-     "PK_Conceptual_subitising_to_10",
-     "PK_Composition_to_10",
-     "PK_Bonds_to_10_2_parts",
-     "PK_Make_arrangements_of_10",
-     "PK_Bonds_to_10_3_parts",
-     "PK_Build_numbers_beyond_10_10_13",
-     "PK_Continue_patterns_beyond_10_10_13",
-     "PK_Build_numbers_beyond_10_14_20",
-     "PK_Continue_patterns_beyond_10_14_20",
-     "PK_Verbal_counting_beyond_20",
-     "PK_Verbal_counting_patterns"
-    ],
+    "questions": 8,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-pk/rung-pre.pdf",
-      "key": "rung-counting-place-value-pk/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-pk/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-pk/rung-postb.pdf",
+      "key": "rung-counting-place-value-pk/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-pk/rung-post.pdf",
-      "key": "rung-counting-place-value-pk/rung-post-key.pdf",
-      "items": 8,
-      "pages": 2
+      "key": "rung-counting-place-value-pk/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "K",
     "items": "rung-counting-place-value-k/items.json",
-    "critical_steps": [
+    "key_skills": [
      "k-count-objects",
      "k-count-objects-from-a-larger-group",
      "k-represent-objects",
-     "k-count-on-from-any-number",
-     "k-1-more",
      "k-count-backwards-within-10",
-     "k-1-less",
-     "k-fewer-more-same",
-     "k-less-than-greater-than-equal-to",
-     "k-compare-numbers",
-     "k-order-objects-and-numbers",
-     "k-count-within-20",
-     "k-1-more-and-1-less",
-     "k-estimate-on-a-number-line-to-20",
-     "k-compare-numbers-to-20",
-     "k-order-numbers-to-20",
-     "k-count-from-20-to-50",
-     "k-20-30-40-and-50",
-     "k-estimate-on-a-number-line-to-50",
-     "k-1-more-1-less",
-     "k-count-from-50-to-100",
-     "k-tens-to-100",
-     "k-understand-10",
-     "k-understand-11-12-and-13",
-     "k-understand-14-15-and-16",
-     "k-understand-17-18-and-19",
-     "k-understand-20",
-     "k-count-by-making-groups-of-tens",
-     "k-groups-of-tens-and-ones",
-     "k-partition-into-tens-and-ones",
-     "k-sort-objects"
+     "k-less-than-greater-than-equal-to"
     ],
-    "lessons": [
-     "K_Count_objects",
-     "K_Count_objects_from_a_larger_group",
-     "K_Represent_objects",
-     "K_Count_on_from_any_number",
-     "K_1_more",
-     "K_Count_backwards_within_10",
-     "K_1_less",
-     "K_Fewer_more_same",
-     "K_Less_than_greater_than_equal_to",
-     "K_Compare_numbers",
-     "K_Order_objects_and_numbers",
-     "K_Count_within_20",
-     "K_1_more_and_1_less",
-     "K_Estimate_on_a_number_line_to_20",
-     "K_Compare_numbers_to_20",
-     "K_Order_numbers_to_20",
-     "K_Count_from_20_to_50",
-     "K_20_30_40_and_50",
-     "K_Estimate_on_a_number_line_to_50",
-     "K_1_more_1_less",
-     "K_Count_from_50_to_100",
-     "K_Tens_to_100",
-     "K_Understand_10",
-     "K_Understand_11_12_and_13",
-     "K_Understand_14_15_and_16",
-     "K_Understand_17_18_and_19",
-     "K_Understand_20",
-     "K_Count_by_making_groups_of_tens",
-     "K_Groups_of_tens_and_ones",
-     "K_Partition_into_tens_and_ones",
-     "K_Sort_objects"
-    ],
+    "questions": 10,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-k/rung-pre.pdf",
-      "key": "rung-counting-place-value-k/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-k/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-k/rung-postb.pdf",
+      "key": "rung-counting-place-value-k/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-k/rung-post.pdf",
-      "key": "rung-counting-place-value-k/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-k/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 4,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "G1",
     "items": "rung-counting-place-value-g1/items.json",
-    "critical_steps": [
-     "g1-flexibly-partition-numbers-to-100",
-     "g1-write-numbers-to-100-in-expanded-form",
-     "g1-10s-on-the-number-line-to-100",
-     "g1-estimate-numbers-on-a-number-line",
+    "key_skills": [
      "g1-compare-objects",
      "g1-compare-numbers",
-     "g1-count-on-to-120",
-     "g1-order-objects-and-numbers",
-     "g1-count-in-2s-5s-and-10s"
+     "g1-order-objects-and-numbers"
     ],
-    "lessons": [
-     "G1_Flexibly_partition_numbers_to_100",
-     "G1_Write_numbers_to_100_in_expanded_form",
-     "G1_10s_on_the_number_line_to_100",
-     "G1_Estimate_numbers_on_a_number_line",
-     "G1_Compare_objects",
-     "G1_Compare_numbers",
-     "G1_Count_on_to_120",
-     "G1_Order_objects_and_numbers",
-     "G1_Count_in_2s_5s_and_10s"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-g1/rung-pre.pdf",
-      "key": "rung-counting-place-value-g1/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-g1/rung-postb.pdf",
+      "key": "rung-counting-place-value-g1/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-g1/rung-post.pdf",
-      "key": "rung-counting-place-value-g1/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-g1/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "G2",
     "items": "rung-counting-place-value-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-represent-numbers-to-100",
-     "g2-partition-numbers-to-100",
      "g2-hundreds",
-     "g2-represent-numbers-to-1000",
      "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
-     "g2-partition-numbers-to-1000",
      "g2-flexible-partitioning-of-numbers-to-1000",
-     "g2-hundreds-tens-and-ones",
-     "g2-count-in-50s",
      "g2-number-line-to-100",
-     "g2-number-line-to-1000",
-     "g2-estimate-on-a-number-line-to-1000"
+     "g2-number-line-to-1000"
     ],
-    "lessons": [
-     "G2_Represent_numbers_to_100",
-     "G2_Partition_numbers_to_100",
-     "G2_Hundreds",
-     "G2_Represent_numbers_to_1000",
-     "G2_Read_write_numbers_to_1000",
-     "G2_Partition_numbers_to_1000",
-     "G2_Flexible_partitioning_of_numbers_to_1000",
-     "G2_Hundreds_tens_and_ones",
-     "G2_Count_in_50s",
-     "G2_Number_line_to_100",
-     "G2_Number_line_to_1000",
-     "G2_Estimate_on_a_number_line_to_1000"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-g2/rung-pre.pdf",
-      "key": "rung-counting-place-value-g2/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-g2/rung-postb.pdf",
+      "key": "rung-counting-place-value-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-g2/rung-post.pdf",
-      "key": "rung-counting-place-value-g2/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 3,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "G3",
     "items": "rung-counting-place-value-g3/items.json",
-    "critical_steps": [
-     "g3-partition-numbers-to-1000",
-     "g3-number-line-to-1000",
+    "key_skills": [
      "g3-round-to-the-nearest-10",
      "g3-round-to-the-nearest-100",
      "g3-round-to-the-nearest-10-100-or-1000"
     ],
-    "lessons": [
-     "G3_Partition_numbers_to_1000",
-     "G3_Number_line_to_1000",
-     "G3_Round_to_the_nearest_10",
-     "G3_Round_to_the_nearest_100",
-     "G3_Round_to_nearest_10_100_or_1000"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-g3/rung-pre.pdf",
-      "key": "rung-counting-place-value-g3/rung-pre-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-counting-place-value-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-g3/rung-postb.pdf",
+      "key": "rung-counting-place-value-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-g3/rung-post.pdf",
-      "key": "rung-counting-place-value-g3/rung-post-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-counting-place-value-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 3,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "G4",
     "items": "rung-counting-place-value-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g4-numbers-to-10000",
-     "g4-numbers-to-100000",
      "g4-numbers-to-1000000",
-     "g4-read-and-write-numbers-to-1000000",
      "g4-powers-of-10",
-     "g4-10-100-1000-10000-100000-more-or-less",
      "g4-partition-numbers-to-1000000",
-     "g4-number-line-to-1000000",
-     "g4-compare-and-order-numbers-to-100000",
      "g4-compare-and-order-numbers-to-1000000",
      "g4-round-to-the-nearest-10-100-or-1000",
-     "g4-round-within-100000",
-     "g4-round-within-1000000",
-     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
-     "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+     "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
     ],
-    "lessons": [
-     "G4_Numbers_to_10000",
-     "G4_Numbers_to_100000",
-     "G4_Numbers_to_1000000",
-     "G4_Read_and_write_numbers_to_1000000",
-     "G4_Powers_of_10",
-     "G4_10_100_1000_10000_100000_more_or_less",
-     "G4_Partition_numbers_to_1000000",
-     "G4_Number_line_to_1000000",
-     "G4_Compare_and_order_numbers_to_100000",
-     "G4_Compare_and_order_numbers_to_1000000",
-     "G4_Round_to_nearest_10_100_or_1000",
-     "G4_Round_within_100000",
-     "G4_Round_within_1000000",
-     "G4_Place_value_10_times_and_one_tenth",
-     "G4_Multiply_divide_multiples_of_10_basic_facts"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-g4/rung-pre.pdf",
-      "key": "rung-counting-place-value-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-g4/rung-postb.pdf",
+      "key": "rung-counting-place-value-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-g4/rung-post.pdf",
-      "key": "rung-counting-place-value-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-counting-place-value-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 5,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "counting-place-value",
+    "strand_slug": "counting-place-value",
     "strand_name": "Counting and Place Value",
+    "part": "Counting and Place Value",
     "grade": "G5",
     "items": "rung-counting-place-value-g5/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g5-numbers-to-1000000",
      "g5-numbers-to-10000000",
      "g5-read-and-write-numbers-to-10000000",
      "g5-powers-of-10",
      "g5-number-line-to-10000000"
     ],
-    "lessons": [
-     "G5_Numbers_to_1000000",
-     "G5_Numbers_to_10000000",
-     "G5_Read_and_write_numbers_to_10000000",
-     "G5_Powers_of_10",
-     "G5_Number_line_to_10000000"
-    ],
+    "questions": 10,
     "files": {
      "pre": {
       "paper": "rung-counting-place-value-g5/rung-pre.pdf",
-      "key": "rung-counting-place-value-g5/rung-pre-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-counting-place-value-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-counting-place-value-g5/rung-postb.pdf",
+      "key": "rung-counting-place-value-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-counting-place-value-g5/rung-post.pdf",
-      "key": "rung-counting-place-value-g5/rung-post-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-counting-place-value-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "addition-subtraction",
+    "strand_slug": "addition-subtraction",
     "strand_name": "Addition and Subtraction",
+    "part": "Addition and Subtraction",
     "grade": "PK",
     "items": "rung-addition-subtraction-pk/items.json",
-    "critical_steps": [
+    "key_skills": [
      "pk-add-more",
      "pk-how-many-did-i-add",
-     "pk-take-away",
      "pk-how-many-did-i-take-away"
     ],
-    "lessons": [
-     "PK_Add_more",
-     "PK_How_many_did_I_add",
-     "PK_Take_away",
-     "PK_How_many_did_I_take_away"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-addition-subtraction-pk/rung-pre.pdf",
-      "key": "rung-addition-subtraction-pk/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 3
+      "key": "rung-addition-subtraction-pk/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-addition-subtraction-pk/rung-postb.pdf",
+      "key": "rung-addition-subtraction-pk/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-addition-subtraction-pk/rung-post.pdf",
-      "key": "rung-addition-subtraction-pk/rung-post-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-addition-subtraction-pk/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "addition-subtraction",
+    "strand_slug": "addition-subtraction",
     "strand_name": "Addition and Subtraction",
+    "part": "Addition and Subtraction",
     "grade": "K",
     "items": "rung-addition-subtraction-k/items.json",
-    "critical_steps": [
+    "key_skills": [
      "k-number-bonds-to-10",
-     "k-fact-families-the-eight-facts",
-     "k-subtraction-on-a-number-line",
      "k-add-and-subtract-within-5-written-vertically-column-form",
-     "k-add-or-subtract-1-or-2",
-     "k-add-by-counting-on-within-20",
-     "k-doubles",
-     "k-subtraction-finding-the-difference",
-     "k-missing-number-problems"
+     "k-add-or-subtract-1-or-2"
     ],
-    "lessons": [
-     "K_Number_bonds_to_10",
-     "K_Fact_families_the_eight_facts",
-     "K_Subtraction_on_a_number_line",
-     "K_Add_subtract_within_5_column",
-     "K_Add_or_subtract_1_or_2",
-     "K_Add_by_counting_on_within_20",
-     "K_Doubles",
-     "K_Subtraction_finding_the_difference",
-     "K_Missing_number_problems"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-addition-subtraction-k/rung-pre.pdf",
-      "key": "rung-addition-subtraction-k/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 4
+      "key": "rung-addition-subtraction-k/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-addition-subtraction-k/rung-postb.pdf",
+      "key": "rung-addition-subtraction-k/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-addition-subtraction-k/rung-post.pdf",
-      "key": "rung-addition-subtraction-k/rung-post-key.pdf",
-      "items": 8,
-      "pages": 4
+      "key": "rung-addition-subtraction-k/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 3,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "addition-subtraction",
+    "strand_slug": "addition-subtraction",
     "strand_name": "Addition and Subtraction",
+    "part": "Addition and Subtraction",
     "grade": "G1",
     "items": "rung-addition-subtraction-g1/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g1-bonds-to-10",
      "g1-fact-families-addition-and-subtraction-bonds-within-20",
-     "g1-related-facts",
      "g1-add-and-subtract-1s",
-     "g1-add-by-making-10",
-     "g1-add-three-1-digit-numbers",
      "g1-solve-one-step-word-problems-within-20-using-bar-models",
-     "g1-subtract-across-10",
-     "g1-missing-number-problems",
-     "g1-bonds-to-100-tens",
      "g1-add-to-the-next-10",
-     "g1-add-across-a-10",
-     "g1-10-more-10-less",
-     "g1-add-and-subtract-10s",
-     "g1-add-two-2-digit-numbers-not-across-a-10",
-     "g1-add-two-2-digit-numbers-across-a-10",
-     "g1-mixed-addition-and-subtraction"
+     "g1-10-more-10-less"
     ],
-    "lessons": [
-     "G1_Bonds_to_10",
-     "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-     "G1_Related_facts",
-     "G1_Add_and_subtract_1s",
-     "G1_Add_by_making_10",
-     "G1_Add_three_1digit_numbers",
-     "G1_Word_problems_within_20_bar_models",
-     "G1_Subtract_across_10",
-     "G1_Missing_number_problems",
-     "G1_Bonds_to_100_tens",
-     "G1_Add_to_the_next_10",
-     "G1_Add_across_a_10",
-     "G1_10_more_10_less",
-     "G1_Add_and_subtract_10s",
-     "G1_Add_two_2digit_not_across_10",
-     "G1_Add_two_2digit_across_10",
-     "G1_Mixed_addition_and_subtraction"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-addition-subtraction-g1/rung-pre.pdf",
-      "key": "rung-addition-subtraction-g1/rung-pre-key.pdf",
-      "items": 9,
-      "pages": 3
+      "key": "rung-addition-subtraction-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-addition-subtraction-g1/rung-postb.pdf",
+      "key": "rung-addition-subtraction-g1/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-addition-subtraction-g1/rung-post.pdf",
-      "key": "rung-addition-subtraction-g1/rung-post-key.pdf",
-      "items": 9,
-      "pages": 3
+      "key": "rung-addition-subtraction-g1/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 6,
+     "post": 6,
+     "postb": 6
     }
    },
    {
     "kind": "rung",
     "strand": "addition-subtraction",
+    "strand_slug": "addition-subtraction",
     "strand_name": "Addition and Subtraction",
+    "part": "Addition and Subtraction",
     "grade": "G2",
     "items": "rung-addition-subtraction-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-add-and-subtract-1s",
-     "g2-add-and-subtract-10s",
      "g2-add-and-subtract-100s",
-     "g2-spot-the-pattern",
-     "g2-add-1s-across-a-10",
      "g2-add-10s-across-a-100",
-     "g2-subtract-1s-across-a-10",
-     "g2-subtract-10s-across-a-100",
-     "g2-make-connections",
-     "g2-add-two-numbers-no-exchange",
-     "g2-subtract-two-numbers-no-exchange",
      "g2-add-two-numbers-across-a-10",
-     "g2-add-two-numbers-across-a-100",
-     "g2-subtract-two-numbers-across-a-10",
-     "g2-subtract-two-numbers-across-a-100",
-     "g2-add-2-digit-and-3-digit-numbers",
-     "g2-subtract-a-2-digit-number-from-a-3-digit-number",
      "g2-complements-to-100",
-     "g2-estimate-answers",
-     "g2-inverse-operations",
-     "g2-make-decisions",
-     "g2-add-up-to-four-two-digit-numbers",
      "g2-apply-number-bonds-within-10"
     ],
-    "lessons": [
-     "G2_Add_and_subtract_1s",
-     "G2_Add_and_subtract_10s",
-     "G2_Add_and_subtract_100s",
-     "G2_Spot_the_pattern",
-     "G2_Add_1s_across_a_10",
-     "G2_Add_10s_across_a_100",
-     "G2_Subtract_1s_across_a_10",
-     "G2_Subtract_10s_across_a_100",
-     "G2_Make_connections",
-     "G2_Add_two_numbers_no_exchange",
-     "G2_Subtract_two_numbers_no_exchange",
-     "G2_Add_two_numbers_across_a_10",
-     "G2_Add_two_numbers_across_a_100",
-     "G2_Subtract_two_numbers_across_a_10",
-     "G2_Subtract_two_numbers_across_a_100",
-     "G2_Add_2digit_and_3digit_numbers",
-     "G2_Subtract_2digit_from_3digit",
-     "G2_Complements_to_100",
-     "G2_Estimate_answers",
-     "G2_Inverse_operations",
-     "G2_Make_decisions",
-     "G2_Add_up_to_four_two_digit_numbers",
-     "G2_Apply_number_bonds_within_10"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-addition-subtraction-g2/rung-pre.pdf",
-      "key": "rung-addition-subtraction-g2/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-addition-subtraction-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-addition-subtraction-g2/rung-postb.pdf",
+      "key": "rung-addition-subtraction-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-addition-subtraction-g2/rung-post.pdf",
-      "key": "rung-addition-subtraction-g2/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-addition-subtraction-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 6,
+     "postb": 5
     }
    },
    {
     "kind": "rung",
     "strand": "addition-subtraction",
+    "strand_slug": "addition-subtraction",
     "strand_name": "Addition and Subtraction",
+    "part": "Addition and Subtraction",
     "grade": "G3",
     "items": "rung-addition-subtraction-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-add-two-4-digit-numbers-one-exchange",
      "g3-add-two-4-digit-numbers-more-than-one-exchange",
      "g3-subtract-two-4-digit-numbers-one-exchange",
      "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
      "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
     ],
-    "lessons": [
-     "G3_Add_two_4digit_numbers_one_exchange",
-     "G3_Add_two_4digit_numbers_more_than_one_exchange",
-     "G3_Subtract_two_4digit_numbers_one_exchange",
-     "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
-     "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models"
-    ],
+    "questions": 10,
     "files": {
      "pre": {
       "paper": "rung-addition-subtraction-g3/rung-pre.pdf",
-      "key": "rung-addition-subtraction-g3/rung-pre-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-addition-subtraction-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-addition-subtraction-g3/rung-postb.pdf",
+      "key": "rung-addition-subtraction-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-addition-subtraction-g3/rung-post.pdf",
-      "key": "rung-addition-subtraction-g3/rung-post-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-addition-subtraction-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 3,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "addition-subtraction",
+    "strand_slug": "addition-subtraction",
     "strand_name": "Addition and Subtraction",
+    "part": "Addition and Subtraction",
     "grade": "G4",
     "items": "rung-addition-subtraction-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g4-mental-strategies",
      "g4-add-whole-numbers-with-more-than-four-digits",
-     "g4-subtract-whole-numbers-with-more-than-four-digits",
      "g4-round-to-check-answers",
      "g4-inverse-operations-addition-and-subtraction",
      "g4-multi-step-addition-and-subtraction-problems",
      "g4-compare-calculations",
      "g4-find-missing-numbers"
     ],
-    "lessons": [
-     "G4_Mental_strategies",
-     "G4_Add_whole_numbers_more_than_four_digits",
-     "G4_Subtract_whole_numbers_more_than_four_digits",
-     "G4_Round_to_check_answers",
-     "G4_Inverse_operations_add_sub",
-     "G4_Multi_step_addition_and_subtraction_problems",
-     "G4_Compare_calculations",
-     "G4_Find_missing_numbers"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-addition-subtraction-g4/rung-pre.pdf",
-      "key": "rung-addition-subtraction-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-addition-subtraction-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-addition-subtraction-g4/rung-postb.pdf",
+      "key": "rung-addition-subtraction-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-addition-subtraction-g4/rung-post.pdf",
-      "key": "rung-addition-subtraction-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-addition-subtraction-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
     "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
     "grade": "PK",
     "items": "rung-multiplication-division-operations-pk/items.json",
-    "critical_steps": [
+    "key_skills": [
      "pk-explore-sharing",
      "pk-sharing",
-     "pk-explore-grouping",
-     "pk-grouping",
-     "pk-even-and-odd-sharing"
+     "pk-grouping"
     ],
-    "lessons": [
-     "PK_Explore_sharing",
-     "PK_Sharing",
-     "PK_Explore_grouping",
-     "PK_Grouping",
-     "PK_Even_and_odd_sharing"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-pk/rung-pre.pdf",
-      "key": "rung-multiplication-division-operations-pk/rung-pre-key.pdf",
-      "items": 5,
-      "pages": 3
+      "key": "rung-multiplication-division-operations-pk/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-pk/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-pk/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-multiplication-division-operations-pk/rung-post.pdf",
-      "key": "rung-multiplication-division-operations-pk/rung-post-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-multiplication-division-operations-pk/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
     "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
     "grade": "K",
     "items": "rung-multiplication-division-operations-k/items.json",
-    "critical_steps": [
+    "key_skills": [
      "k-count-in-10s"
     ],
-    "lessons": [
-     "K_Count_in_10s"
-    ],
+    "questions": 2,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-k/rung-pre.pdf",
-      "key": "rung-multiplication-division-operations-k/rung-pre-key.pdf",
-      "items": 3,
-      "pages": 2
+      "key": "rung-multiplication-division-operations-k/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-k/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-k/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-multiplication-division-operations-k/rung-post.pdf",
-      "key": "rung-multiplication-division-operations-k/rung-post-key.pdf",
-      "items": 3,
-      "pages": 2
+      "key": "rung-multiplication-division-operations-k/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 1,
+     "post": 1,
+     "postb": 1
     }
    },
    {
     "kind": "rung",
     "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
     "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
     "grade": "G2",
     "items": "rung-multiplication-division-operations-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-multiplication-equal-groups",
-     "g2-multiples-of-10",
      "g2-multiples-of-2",
-     "g2-the-3-times-table",
-     "g2-the-4-times-table",
-     "g2-odd-and-even-numbers",
-     "g2-reasoning-about-multiplication"
+     "g2-odd-and-even-numbers"
     ],
-    "lessons": [
-     "G2_Multiplication_equal_groups",
-     "G2_Multiples_of_10",
-     "G2_Multiples_of_2",
-     "G2_The_3_times_table",
-     "G2_The_4_times_table",
-     "G2_Odd_and_even_numbers",
-     "G2_Reasoning_about_multiplication"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-g2/rung-pre.pdf",
-      "key": "rung-multiplication-division-operations-g2/rung-pre-key.pdf",
-      "items": 7,
-      "pages": 3
+      "key": "rung-multiplication-division-operations-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-g2/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-multiplication-division-operations-g2/rung-post.pdf",
-      "key": "rung-multiplication-division-operations-g2/rung-post-key.pdf",
-      "items": 7,
-      "pages": 3
+      "key": "rung-multiplication-division-operations-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 3,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
     "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
     "grade": "G3",
     "items": "rung-multiplication-division-operations-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-multiples-of-3",
      "g3-multiply-and-divide-by-6",
      "g3-6-times-table-and-division-facts",
-     "g3-multiply-and-divide-by-9",
      "g3-9-times-table-and-division-facts",
-     "g3-the-3-6-and-9-times-tables",
-     "g3-multiply-and-divide-by-7",
      "g3-7-times-table-and-division-facts",
-     "g3-11-times-table-and-division-facts",
      "g3-12-times-table-and-division-facts",
-     "g3-correspondence-problems",
-     "g3-multiply-by-10"
+     "g3-one-step-multiplication-and-division-word-problems"
     ],
-    "lessons": [
-     "G3_Multiples_of_3",
-     "G3_Multiply_and_divide_by_6",
-     "G3_6_times_table_and_division_facts",
-     "G3_Multiply_and_divide_by_9",
-     "G3_9_times_table_and_division_facts",
-     "G3_The_3_6_and_9_times_tables",
-     "G3_Multiply_and_divide_by_7",
-     "G3_7_times_table_and_division_facts",
-     "G3_11_times_table_and_division_facts",
-     "G3_12_times_table_and_division_facts",
-     "G3_Correspondence_problems",
-     "G3_Multiply_by_10"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-g3/rung-pre.pdf",
-      "key": "rung-multiplication-division-operations-g3/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-multiplication-division-operations-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-g3/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-multiplication-division-operations-g3/rung-post.pdf",
-      "key": "rung-multiplication-division-operations-g3/rung-post-key.pdf",
-      "items": 8,
-      "pages": 2
+      "key": "rung-multiplication-division-operations-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 5,
+     "postb": 6
     }
    },
    {
     "kind": "rung",
     "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
     "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
     "grade": "G4",
     "items": "rung-multiplication-division-operations-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g4-multiply-by-10-100-and-1000",
      "g4-divide-by-10-100-and-1000",
      "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-     "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
      "g4-multiply-a-2-digit-number-by-a-2-digit-number",
-     "g4-short-division",
-     "g4-divide-a-4-digit-number-by-a-1-digit-number",
-     "g4-divide-with-remainders",
-     "g4-factors",
-     "g4-prime-numbers",
      "g4-multiplicative-comparison-times-as-many",
      "g4-solve-problems-with-multiplication",
      "g4-solve-problems-with-multiplication-and-division"
     ],
-    "lessons": [
-     "G4_Multiply_by_10_100_and_1000",
-     "G4_Divide_by_10_100_and_1000",
-     "G4_Multiply_up_to_4digit_by_1digit",
-     "G4_Multiply_2digit_by_2digit_area_model",
-     "G4_Multiply_2digit_by_2digit",
-     "G4_Short_division",
-     "G4_Divide_4digit_by_1digit",
-     "G4_Divide_with_remainders",
-     "G4_Factors",
-     "G4_Prime_numbers",
-     "G4_Multiplicative_comparison_times_as_many",
-     "G4_Solve_problems_with_multiplication",
-     "G4_Solve_problems_mult_and_div"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-g4/rung-pre.pdf",
-      "key": "rung-multiplication-division-operations-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 4
+      "key": "rung-multiplication-division-operations-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-g4/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-multiplication-division-operations-g4/rung-post.pdf",
-      "key": "rung-multiplication-division-operations-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-multiplication-division-operations-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 6,
+     "postb": 6
     }
    },
    {
     "kind": "rung",
     "strand": "multiplication-division-operations",
+    "strand_slug": "multiplication-division-operations",
     "strand_name": "Multiplication and Division",
+    "part": "Multiplication and Division",
     "grade": "G5",
     "items": "rung-multiplication-division-operations-g5/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
-     "g5-solve-problems-with-multiplication",
      "g5-short-division",
      "g5-division-using-factors",
-     "g5-introduction-to-long-division",
      "g5-long-division-with-remainders",
-     "g5-solve-problems-with-division",
      "g5-reason-from-known-facts",
      "g5-multiply-by-10-100-and-1000",
-     "g5-divide-by-10-100-and-1000",
      "g5-mental-calculations-and-estimation"
     ],
-    "lessons": [
-     "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
-     "G5_Solve_problems_with_multiplication",
-     "G5_Short_division",
-     "G5_Division_using_factors",
-     "G5_Introduction_to_long_division",
-     "G5_Long_division_with_remainders",
-     "G5_Solve_problems_with_division",
-     "G5_Reason_from_known_facts",
-     "G5_Multiply_by_10_100_and_1000",
-     "G5_Divide_by_10_100_and_1000",
-     "G5_Mental_calculations_and_estimation"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-multiplication-division-operations-g5/rung-pre.pdf",
-      "key": "rung-multiplication-division-operations-g5/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-multiplication-division-operations-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-multiplication-division-operations-g5/rung-postb.pdf",
+      "key": "rung-multiplication-division-operations-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-multiplication-division-operations-g5/rung-post.pdf",
-      "key": "rung-multiplication-division-operations-g5/rung-post-key.pdf",
-      "items": 8,
-      "pages": 2
+      "key": "rung-multiplication-division-operations-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "fractions-decimals-percentages",
+    "strand_slug": "fractions-decimals-percentages",
     "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Fractions, Decimals and Percentages",
+    "grade": "K",
+    "items": "rung-fractions-decimals-percentages-k/items.json",
+    "key_skills": [
+     "k-equal-parts"
+    ],
+    "questions": 2,
+    "files": {
+     "pre": {
+      "paper": "rung-fractions-decimals-percentages-k/rung-pre.pdf",
+      "key": "rung-fractions-decimals-percentages-k/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-fractions-decimals-percentages-k/rung-postb.pdf",
+      "key": "rung-fractions-decimals-percentages-k/rung-postb-key.pdf"
+     },
+     "post": {
+      "paper": "rung-fractions-decimals-percentages-k/rung-post.pdf",
+      "key": "rung-fractions-decimals-percentages-k/rung-post-key.pdf"
+     }
+    },
+    "pages": {
+     "pre": 1,
+     "post": 1,
+     "postb": 1
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "fractions-decimals-percentages",
+    "strand_slug": "fractions-decimals-percentages",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Fractions, Decimals and Percentages",
     "grade": "G1",
     "items": "rung-fractions-decimals-percentages-g1/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g1-introduction-to-parts-and-whole",
      "g1-equal-and-unequal-parts",
-     "g1-recognise-a-half",
      "g1-find-a-half",
-     "g1-recognise-a-quarter",
      "g1-find-a-quarter",
      "g1-find-the-whole",
-     "g1-unit-fractions",
      "g1-recognise-three-quarters"
     ],
-    "lessons": [
-     "G1_Introduction_to_parts_and_whole",
-     "G1_Equal_and_unequal_parts",
-     "G1_Recognise_a_half",
-     "G1_Find_a_half",
-     "G1_Recognise_a_quarter",
-     "G1_Find_a_quarter",
-     "G1_Find_the_whole",
-     "G1_Unit_fractions",
-     "G1_Recognise_three_quarters"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-fractions-decimals-percentages-g1/rung-pre.pdf",
-      "key": "rung-fractions-decimals-percentages-g1/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 4
+      "key": "rung-fractions-decimals-percentages-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-fractions-decimals-percentages-g1/rung-postb.pdf",
+      "key": "rung-fractions-decimals-percentages-g1/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-fractions-decimals-percentages-g1/rung-post.pdf",
-      "key": "rung-fractions-decimals-percentages-g1/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-fractions-decimals-percentages-g1/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "fractions-decimals-percentages",
+    "strand_slug": "fractions-decimals-percentages",
     "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Fractions, Decimals and Percentages",
     "grade": "G2",
     "items": "rung-fractions-decimals-percentages-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
      "g2-understand-the-whole"
     ],
-    "lessons": [
-     "G2_Partition_rectangle_rows_columns_squares",
-     "G2_Understand_the_whole"
-    ],
+    "questions": 4,
     "files": {
      "pre": {
       "paper": "rung-fractions-decimals-percentages-g2/rung-pre.pdf",
-      "key": "rung-fractions-decimals-percentages-g2/rung-pre-key.pdf",
-      "items": 4,
-      "pages": 2
+      "key": "rung-fractions-decimals-percentages-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-fractions-decimals-percentages-g2/rung-postb.pdf",
+      "key": "rung-fractions-decimals-percentages-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-fractions-decimals-percentages-g2/rung-post.pdf",
-      "key": "rung-fractions-decimals-percentages-g2/rung-post-key.pdf",
-      "items": 4,
-      "pages": 2
+      "key": "rung-fractions-decimals-percentages-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "fractions-decimals-percentages",
+    "strand_slug": "fractions-decimals-percentages",
     "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Fractions, Decimals and Percentages",
     "grade": "G3",
     "items": "rung-fractions-decimals-percentages-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-understand-the-whole",
      "g3-understand-improper-fractions",
-     "g3-equivalent-fractions-on-a-number-line",
-     "g3-equivalent-fraction-families",
-     "g3-fractions-on-a-number-line"
+     "g3-equivalent-fractions-on-a-number-line"
     ],
-    "lessons": [
-     "G3_Understand_the_whole",
-     "G3_Understand_improper_fractions",
-     "G3_Equivalent_fractions_on_a_number_line",
-     "G3_Equivalent_fraction_families",
-     "G3_Fractions_on_a_number_line"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-fractions-decimals-percentages-g3/rung-pre.pdf",
-      "key": "rung-fractions-decimals-percentages-g3/rung-pre-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-fractions-decimals-percentages-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-fractions-decimals-percentages-g3/rung-postb.pdf",
+      "key": "rung-fractions-decimals-percentages-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-fractions-decimals-percentages-g3/rung-post.pdf",
-      "key": "rung-fractions-decimals-percentages-g3/rung-post-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-fractions-decimals-percentages-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "fractions-decimals-percentages",
+    "strand_slug": "fractions-decimals-percentages",
     "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Fractions",
     "grade": "G4",
     "items": "rung-fractions-decimals-percentages-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g4-find-fractions-equivalent-to-a-unit-fraction",
-     "g4-find-fractions-equivalent-to-a-non-unit-fraction",
      "g4-recognise-equivalent-fractions",
      "g4-convert-improper-fractions-to-mixed-numbers",
-     "g4-convert-mixed-numbers-to-improper-fractions",
      "g4-compare-fractions-less-than-1",
      "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
-     "g4-order-fractions-less-than-1",
      "g4-compare-and-order-fractions-greater-than-1",
-     "g4-add-and-subtract-fractions-with-the-same-denominator",
-     "g4-add-fractions-within-1",
-     "g4-add-fractions-with-total-greater-than-1",
-     "g4-add-to-a-mixed-number",
-     "g4-add-two-mixed-numbers",
-     "g4-subtract-fractions",
-     "g4-subtract-from-a-mixed-number",
-     "g4-subtract-from-a-mixed-number-breaking-the-whole",
-     "g4-subtract-two-mixed-numbers",
-     "g4-equivalent-fractions-and-decimals",
-     "g4-thousandths-as-decimals",
-     "g4-thousandths-on-a-place-value-chart",
-     "g4-round-to-1-decimal-place"
+     "g4-add-fractions-with-total-greater-than-1"
     ],
-    "lessons": [
-     "G4_Equivalent_to_a_unit_fraction",
-     "G4_Equivalent_to_a_non_unit_fraction",
-     "G4_Recognise_equivalent_fractions",
-     "G4_Convert_improper_fractions_to_mixed_numbers",
-     "G4_Convert_mixed_numbers_to_improper_fractions",
-     "G4_Compare_fractions_less_than_1",
-     "G4_Decompose_a_fraction",
-     "G4_Order_fractions_less_than_1",
-     "G4_Compare_and_order_fractions_greater_than_1",
-     "G4_Add_subtract_fractions_same_denominator",
-     "G4_Add_fractions_within_1",
-     "G4_Add_fractions_with_total_greater_than_1",
-     "G4_Add_to_a_mixed_number",
-     "G4_Add_two_mixed_numbers",
-     "G4_Subtract_fractions",
-     "G4_Subtract_from_a_mixed_number",
-     "G4_Subtract_from_a_mixed_number_breaking_the_whole",
-     "G4_Subtract_two_mixed_numbers",
-     "G4_Equivalent_fractions_and_decimals",
-     "G4_Thousandths_as_decimals",
-     "G4_Thousandths_on_a_place_value_chart",
-     "G4_Round_to_1_decimal_place"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-fractions-decimals-percentages-g4/rung-pre.pdf",
-      "key": "rung-fractions-decimals-percentages-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-fractions-decimals-percentages-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-fractions-decimals-percentages-g4/rung-postb.pdf",
+      "key": "rung-fractions-decimals-percentages-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-fractions-decimals-percentages-g4/rung-post.pdf",
-      "key": "rung-fractions-decimals-percentages-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-fractions-decimals-percentages-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 4,
+     "postb": 4
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "decimals-percents",
+    "strand_slug": "decimals-percents",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Decimals and Percents",
+    "grade": "G4",
+    "items": "rung-decimals-percents-g4/items.json",
+    "key_skills": [
+     "g4-decimals-up-to-2-decimal-places",
+     "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+     "g4-equivalent-fractions-and-decimals"
+    ],
+    "questions": 6,
+    "files": {
+     "pre": {
+      "paper": "rung-decimals-percents-g4/rung-pre.pdf",
+      "key": "rung-decimals-percents-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-decimals-percents-g4/rung-postb.pdf",
+      "key": "rung-decimals-percents-g4/rung-postb-key.pdf"
+     },
+     "post": {
+      "paper": "rung-decimals-percents-g4/rung-post.pdf",
+      "key": "rung-decimals-percents-g4/rung-post-key.pdf"
+     }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "fractions-decimals-percentages",
+    "strand_slug": "fractions-decimals-percentages",
     "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Fractions",
     "grade": "G5",
     "items": "rung-fractions-decimals-percentages-g5/items.json",
-    "critical_steps": [
-     "g5-place-value-within-1",
-     "g5-place-value-integers-and-decimals",
-     "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
-     "g5-round-decimals",
-     "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
-     "g5-add-and-subtract-decimals",
-     "g5-divide-by-a-decimal",
-     "g5-multiply-decimals-by-decimals",
-     "g5-multiply-decimals-by-integers",
-     "g5-divide-decimals-by-integers",
-     "g5-multiply-and-divide-decimals-in-context",
+    "key_skills": [
      "g5-divide-any-fraction-by-an-integer",
      "g5-mixed-questions-with-fractions",
-     "g5-decimal-and-fraction-equivalents",
      "g5-fractions-as-division"
     ],
-    "lessons": [
-     "G5_Place_value_within_1",
-     "G5_Place_value_integers_and_decimals",
-     "G5_Compare_digit_values",
-     "G5_Round_decimals",
-     "G5_Powers_of_10_with_exponents",
-     "G5_Add_and_subtract_decimals",
-     "G5_Divide_by_a_decimal",
-     "G5_Multiply_decimals_by_decimals",
-     "G5_Multiply_decimals_by_integers",
-     "G5_Divide_decimals_by_integers",
-     "G5_Multiply_and_divide_decimals_in_context",
-     "G5_Divide_any_fraction_by_an_integer",
-     "G5_Mixed_questions_with_fractions",
-     "G5_Decimal_and_fraction_equivalents",
-     "G5_Fractions_as_division"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-fractions-decimals-percentages-g5/rung-pre.pdf",
-      "key": "rung-fractions-decimals-percentages-g5/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-fractions-decimals-percentages-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-fractions-decimals-percentages-g5/rung-postb.pdf",
+      "key": "rung-fractions-decimals-percentages-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-fractions-decimals-percentages-g5/rung-post.pdf",
-      "key": "rung-fractions-decimals-percentages-g5/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-fractions-decimals-percentages-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 3
+    }
+   },
+   {
+    "kind": "rung",
+    "strand": "decimals-percents",
+    "strand_slug": "decimals-percents",
+    "strand_name": "Fractions, Decimals and Percentages",
+    "part": "Decimals and Percents",
+    "grade": "G5",
+    "items": "rung-decimals-percents-g5/items.json",
+    "key_skills": [
+     "g5-place-value-within-1",
+     "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+     "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+     "g5-add-and-subtract-decimals",
+     "g5-multiply-decimals-by-decimals",
+     "g5-divide-decimals-by-integers",
+     "g5-decimal-and-fraction-equivalents"
+    ],
+    "questions": 14,
+    "files": {
+     "pre": {
+      "paper": "rung-decimals-percents-g5/rung-pre.pdf",
+      "key": "rung-decimals-percents-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-decimals-percents-g5/rung-postb.pdf",
+      "key": "rung-decimals-percents-g5/rung-postb-key.pdf"
+     },
+     "post": {
+      "paper": "rung-decimals-percents-g5/rung-post.pdf",
+      "key": "rung-decimals-percents-g5/rung-post-key.pdf"
+     }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 5,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "PK",
     "items": "rung-measurement-pk/items.json",
-    "critical_steps": [
+    "key_skills": [
      "pk-compare-size",
-     "pk-compare-mass",
-     "pk-compare-capacity",
-     "pk-explore-simple-patterns",
-     "pk-compare-mass-spring",
-     "pk-copy-and-continue-simple-patterns",
-     "pk-find-a-balance",
+     "pk-my-day-and-night",
      "pk-explore-capacity",
-     "pk-explore-length",
-     "pk-compare-length",
-     "pk-compare-height"
+     "pk-compare-length"
     ],
-    "lessons": [
-     "PK_Compare_size",
-     "PK_Compare_mass",
-     "PK_Compare_capacity",
-     "PK_Explore_simple_patterns",
-     "PK_Compare_mass_spring",
-     "PK_Copy_and_continue_simple_patterns",
-     "PK_Find_a_balance",
-     "PK_Explore_capacity",
-     "PK_Explore_length",
-     "PK_Compare_length",
-     "PK_Compare_height"
-    ],
+    "questions": 8,
     "files": {
      "pre": {
       "paper": "rung-measurement-pk/rung-pre.pdf",
-      "key": "rung-measurement-pk/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 3
+      "key": "rung-measurement-pk/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-pk/rung-postb.pdf",
+      "key": "rung-measurement-pk/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-pk/rung-post.pdf",
-      "key": "rung-measurement-pk/rung-post-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-measurement-pk/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 3,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "K",
     "items": "rung-measurement-k/items.json",
-    "critical_steps": [
-     "k-sort-into-categories-count-each-group-and-find-the-total",
+    "key_skills": [
      "k-compare-lengths-and-heights",
-     "k-heavier-and-lighter",
      "k-measure-mass",
-     "k-compare-mass",
      "k-full-and-empty",
-     "k-compare-volume",
-     "k-measure-capacity",
-     "k-months-of-the-year"
+     "k-measure-capacity"
     ],
-    "lessons": [
-     "K_Sort_count_find_total",
-     "K_Compare_lengths_and_heights",
-     "K_Heavier_and_lighter",
-     "K_Measure_mass",
-     "K_Compare_mass",
-     "K_Full_and_empty",
-     "K_Compare_volume",
-     "K_Measure_capacity",
-     "K_Months_of_the_year"
-    ],
+    "questions": 8,
     "files": {
      "pre": {
       "paper": "rung-measurement-k/rung-pre.pdf",
-      "key": "rung-measurement-k/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 4
+      "key": "rung-measurement-k/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-k/rung-postb.pdf",
+      "key": "rung-measurement-k/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-k/rung-post.pdf",
-      "key": "rung-measurement-k/rung-post-key.pdf",
-      "items": 8,
-      "pages": 4
+      "key": "rung-measurement-k/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 2,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "G1",
     "items": "rung-measurement-g1/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g1-measure-in-centimetres",
      "g1-compare-lengths-and-heights",
      "g1-order-lengths-and-heights",
@@ -8752,825 +8518,732 @@
      "g1-hours-in-a-day",
      "g1-minutes-in-an-hour"
     ],
-    "lessons": [
-     "G1_Measure_in_centimetres",
-     "G1_Compare_lengths_and_heights",
-     "G1_Order_lengths_and_heights",
-     "G1_Oclock_and_half_past",
-     "G1_Hours_in_a_day",
-     "G1_Minutes_in_an_hour"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-measurement-g1/rung-pre.pdf",
-      "key": "rung-measurement-g1/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 3
+      "key": "rung-measurement-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-g1/rung-postb.pdf",
+      "key": "rung-measurement-g1/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-g1/rung-post.pdf",
-      "key": "rung-measurement-g1/rung-post-key.pdf",
-      "items": 6,
-      "pages": 3
+      "key": "rung-measurement-g1/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "G2",
     "items": "rung-measurement-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
      "g2-measure-in-metres-and-centimetres",
-     "g2-measure-in-millimetres",
-     "g2-measure-in-centimetres-and-millimetres",
      "g2-metres-centimetres-and-millimetres",
-     "g2-compare-lengths",
      "g2-add-lengths",
-     "g2-subtract-lengths",
-     "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
-     "g2-show-measurement-data-on-a-line-plot",
-     "g2-solve-longer-by-problems-using-bar-models",
-     "g2-solve-shorter-by-problems-using-bar-models",
      "g2-pounds-and-pence-us-dollars-cents",
-     "g2-convert-pounds-and-pence-us-dollars-cents",
-     "g2-add-money-us-dollars-cents",
-     "g2-subtract-money-us-dollars-cents",
-     "g2-find-change-us-dollars-cents",
-     "g2-read-time-on-a-digital-clock",
-     "g2-years-months-and-days",
-     "g2-days-and-hours",
-     "g2-minutes-and-seconds"
+     "g2-convert-pounds-and-pence-us-dollars-cents"
     ],
-    "lessons": [
-     "G2_Add_and_subtract_on_a_number_line",
-     "G2_Measure_in_metres_and_centimetres",
-     "G2_Measure_in_millimetres",
-     "G2_Measure_in_centimetres_and_millimetres",
-     "G2_Metres_centimetres_and_millimetres",
-     "G2_Compare_lengths",
-     "G2_Add_lengths",
-     "G2_Subtract_lengths",
-     "G2_Measure_set_of_objects_nearest_unit",
-     "G2_Show_measurement_data_on_a_line_plot",
-     "G2_Solve_longer_by_problems_bar_models",
-     "G2_Solve_shorter_by_problems_bar_models",
-     "G2_Pounds_and_pence",
-     "G2_Convert_pounds_and_pence",
-     "G2_Add_money",
-     "G2_Subtract_money",
-     "G2_Find_change",
-     "G2_Read_time_on_a_digital_clock",
-     "G2_Years_months_and_days",
-     "G2_Days_and_hours",
-     "G2_Minutes_and_seconds"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-measurement-g2/rung-pre.pdf",
-      "key": "rung-measurement-g2/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-g2/rung-postb.pdf",
+      "key": "rung-measurement-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-g2/rung-post.pdf",
-      "key": "rung-measurement-g2/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "G3",
     "items": "rung-measurement-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-partition-shapes-into-equal-areas",
      "g3-what-is-area",
-     "g3-count-squares",
-     "g3-make-shapes",
-     "g3-perimeter-of-polygons",
      "g3-years-months-weeks-and-days",
      "g3-hours-minutes-and-seconds",
-     "g3-convert-between-analogue-and-digital-times",
      "g3-convert-to-the-24-hour-clock",
-     "g3-convert-from-the-24-hour-clock",
      "g3-measure-to-the-half-and-quarter-inch",
-     "g3-build-a-line-plot-from-inch-measurements",
-     "g3-convert-between-pounds-and-pence",
-     "g3-calculate-with-money-us-dollars-cents",
-     "g3-solve-problems-with-money-us-dollars-cents"
+     "g3-build-a-line-plot-from-inch-measurements"
     ],
-    "lessons": [
-     "G3_Partition_shapes_into_equal_areas",
-     "G3_What_is_area",
-     "G3_Count_squares",
-     "G3_Make_shapes",
-     "G3_Perimeter_of_polygons",
-     "G3_Years_months_weeks_and_days",
-     "G3_Hours_minutes_and_seconds",
-     "G3_Convert_between_analogue_and_digital_times",
-     "G3_Convert_to_the_24_hour_clock",
-     "G3_Convert_from_the_24_hour_clock",
-     "G3_Measure_to_the_half_and_quarter_inch",
-     "G3_Build_a_line_plot_from_inch_measurements",
-     "G3_Convert_between_pounds_and_pence",
-     "G3_Calculate_with_money",
-     "G3_Solve_problems_with_money"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-measurement-g3/rung-pre.pdf",
-      "key": "rung-measurement-g3/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-g3/rung-postb.pdf",
+      "key": "rung-measurement-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-g3/rung-post.pdf",
-      "key": "rung-measurement-g3/rung-post-key.pdf",
-      "items": 8,
-      "pages": 2
+      "key": "rung-measurement-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "G4",
     "items": "rung-measurement-g4/items.json",
-    "critical_steps": [
-     "g4-line-plots-with-fractions",
+    "key_skills": [
      "g4-kilograms-and-kilometres",
      "g4-millimetres-and-millilitres",
-     "g4-customary-capacity-cups-pints-quarts-and-gallons",
      "g4-convert-units-of-length",
      "g4-convert-units-of-time",
      "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
      "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-     "g4-convert-between-metric-and-imperial-units",
-     "g4-calculate-with-timetables",
-     "g4-estimate-capacity"
+     "g4-calculate-with-timetables"
     ],
-    "lessons": [
-     "G4_Line_plots_with_fractions",
-     "G4_Kilograms_and_kilometres",
-     "G4_Millimetres_and_millilitres",
-     "G4_Customary_capacity",
-     "G4_Convert_units_of_length",
-     "G4_Convert_units_of_time",
-     "G4_Customary_length_and_weight",
-     "G4_Measurement_word_problems",
-     "G4_Convert_between_metric_and_imperial_units",
-     "G4_Calculate_with_timetables",
-     "G4_Estimate_capacity"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-measurement-g4/rung-pre.pdf",
-      "key": "rung-measurement-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-g4/rung-postb.pdf",
+      "key": "rung-measurement-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-g4/rung-post.pdf",
-      "key": "rung-measurement-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "measurement",
+    "strand_slug": "measurement",
     "strand_name": "Measurement",
+    "part": "Measurement",
     "grade": "G5",
     "items": "rung-measurement-g5/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g5-metric-measures",
      "g5-convert-metric-measures",
-     "g5-calculate-with-metric-measures",
      "g5-convert-customary-units-of-length-inches-feet-yards-miles",
      "g5-miles-and-kilometres",
-     "g5-imperial-measures",
-     "g5-volume-counting-cubes",
+     "g5-convert-customary-units-of-weight-and-capacity",
      "g5-volume-of-a-cuboid",
      "g5-volume-of-composite-solids"
     ],
-    "lessons": [
-     "G5_Metric_measures",
-     "G5_Convert_metric_measures",
-     "G5_Calculate_with_metric_measures",
-     "G5_Convert_customary_units_of_length",
-     "G5_Miles_and_kilometres",
-     "G5_Imperial_measures",
-     "G5_Volume_counting_cubes",
-     "G5_Volume_of_a_cuboid",
-     "G5_Volume_of_composite_solids"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-measurement-g5/rung-pre.pdf",
-      "key": "rung-measurement-g5/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-measurement-g5/rung-postb.pdf",
+      "key": "rung-measurement-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-measurement-g5/rung-post.pdf",
-      "key": "rung-measurement-g5/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-measurement-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 4,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "PK",
     "items": "rung-geometry-pk/items.json",
-    "critical_steps": [
+    "key_skills": [
+     "pk-explore-simple-patterns",
+     "pk-copy-and-continue-simple-patterns",
      "pk-identify-and-name-circles-and-triangles",
-     "pk-shapes-in-the-environment",
-     "pk-describe-position",
-     "pk-identify-and-name-shapes-with-4-sides",
-     "pk-combine-shapes-with-4-sides",
-     "pk-my-day-and-night",
-     "pk-recognise-and-name-3-d-shapes",
-     "pk-use-3-d-shapes-for-tasks",
-     "pk-copy-and-continue-patterns",
-     "pk-manipulate-shapes",
-     "pk-compose-shapes",
-     "pk-explain-shape-arrangements",
-     "pk-decompose-shapes",
-     "pk-identify-units-of-repeating-patterns",
-     "pk-replicate-and-build-scenes-and-constructions",
-     "pk-describe-positions"
+     "pk-describe-position"
     ],
-    "lessons": [
-     "PK_Identify_and_name_circles_and_triangles",
-     "PK_Shapes_in_the_environment",
-     "PK_Describe_position",
-     "PK_Identify_and_name_shapes_with_4_sides",
-     "PK_Combine_shapes_with_4_sides",
-     "PK_My_day_and_night",
-     "PK_Recognise_and_name_3_D_shapes",
-     "PK_Use_3_D_shapes_for_tasks",
-     "PK_Copy_and_continue_patterns",
-     "PK_Manipulate_shapes",
-     "PK_Compose_shapes",
-     "PK_Explain_shape_arrangements",
-     "PK_Decompose_shapes",
-     "PK_Identify_units_of_repeating_patterns",
-     "PK_Replicate_and_build_scenes_and_constructions",
-     "PK_Describe_positions"
-    ],
+    "questions": 8,
     "files": {
      "pre": {
       "paper": "rung-geometry-pk/rung-pre.pdf",
-      "key": "rung-geometry-pk/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 3
+      "key": "rung-geometry-pk/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-pk/rung-postb.pdf",
+      "key": "rung-geometry-pk/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-pk/rung-post.pdf",
-      "key": "rung-geometry-pk/rung-post-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-geometry-pk/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "K",
     "items": "rung-geometry-k/items.json",
-    "critical_steps": [
+    "key_skills": [
      "k-describe-turns",
      "k-describe-position-left-and-right",
      "k-describe-position-forwards-and-backwards",
-     "k-describe-position-above-and-below",
-     "k-build-and-draw-shapes",
-     "k-sort-2d-shapes",
-     "k-patterns-with-2d-and-3d-shapes"
+     "k-describe-position-above-and-below"
     ],
-    "lessons": [
-     "K_Describe_turns",
-     "K_Describe_position_left_and_right",
-     "K_Describe_position_forwards_and_backwards",
-     "K_Describe_position_above_and_below",
-     "K_Build_and_draw_shapes",
-     "K_Sort_2D_shapes",
-     "K_Patterns_with_2D_and_3D_shapes"
-    ],
+    "questions": 8,
     "files": {
      "pre": {
       "paper": "rung-geometry-k/rung-pre.pdf",
-      "key": "rung-geometry-k/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-geometry-k/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-k/rung-postb.pdf",
+      "key": "rung-geometry-k/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-k/rung-post.pdf",
-      "key": "rung-geometry-k/rung-post-key.pdf",
-      "items": 7,
-      "pages": 3
+      "key": "rung-geometry-k/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 4
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "G1",
     "items": "rung-geometry-g1/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g1-count-sides-on-2d-shapes",
-     "g1-count-vertices-on-2d-shapes",
      "g1-draw-2d-shapes",
-     "g1-sort-2d-shapes",
      "g1-count-faces-on-3d-shapes",
-     "g1-recognise-2d-and-3d-shapes",
-     "g1-count-edges-on-3d-shapes",
      "g1-count-vertices-on-3d-shapes",
-     "g1-sort-3d-shapes",
      "g1-compose-and-recompose-shapes",
-     "g1-describe-turns",
-     "g1-describe-movement-and-turns",
      "g1-shape-patterns-with-turns"
     ],
-    "lessons": [
-     "G1_Count_sides_on_2D_shapes",
-     "G1_Count_vertices_on_2D_shapes",
-     "G1_Draw_2D_shapes",
-     "G1_Sort_2D_shapes",
-     "G1_Count_faces_on_3D_shapes",
-     "G1_Recognise_2D_and_3D_shapes",
-     "G1_Count_edges_on_3D_shapes",
-     "G1_Count_vertices_on_3D_shapes",
-     "G1_Sort_3D_shapes",
-     "G1_Compose_and_recompose_shapes",
-     "G1_Describe_turns",
-     "G1_Describe_movement_and_turns",
-     "G1_Shape_patterns_with_turns"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-geometry-g1/rung-pre.pdf",
-      "key": "rung-geometry-g1/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-geometry-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-g1/rung-postb.pdf",
+      "key": "rung-geometry-g1/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-g1/rung-post.pdf",
-      "key": "rung-geometry-g1/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-geometry-g1/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 6,
+     "post": 5,
+     "postb": 6
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "G2",
     "items": "rung-geometry-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-measure-and-draw-accurately",
      "g2-turns-and-angles",
      "g2-recognise-and-describe-2d-shapes",
      "g2-recognise-and-describe-3d-shapes",
      "g2-make-3d-shapes",
-     "g2-right-angles",
      "g2-draw-polygons"
     ],
-    "lessons": [
-     "G2_Measure_and_draw_accurately",
-     "G2_Turns_and_angles",
-     "G2_Recognise_and_describe_2D_shapes",
-     "G2_Recognise_and_describe_3D_shapes",
-     "G2_Make_3D_shapes",
-     "G2_Right_angles",
-     "G2_Draw_polygons"
-    ],
+    "questions": 12,
     "files": {
      "pre": {
       "paper": "rung-geometry-g2/rung-pre.pdf",
-      "key": "rung-geometry-g2/rung-pre-key.pdf",
-      "items": 7,
-      "pages": 3
+      "key": "rung-geometry-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-g2/rung-postb.pdf",
+      "key": "rung-geometry-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-g2/rung-post.pdf",
-      "key": "rung-geometry-g2/rung-post-key.pdf",
-      "items": 7,
-      "pages": 3
+      "key": "rung-geometry-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 5,
+     "post": 3,
+     "postb": 5
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "G3",
     "items": "rung-geometry-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-polygons",
      "g3-triangles",
      "g3-quadrilaterals"
     ],
-    "lessons": [
-     "G3_Polygons",
-     "G3_Triangles",
-     "G3_Quadrilaterals"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-geometry-g3/rung-pre.pdf",
-      "key": "rung-geometry-g3/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-geometry-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-g3/rung-postb.pdf",
+      "key": "rung-geometry-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-g3/rung-post.pdf",
-      "key": "rung-geometry-g3/rung-post-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-geometry-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "G4",
     "items": "rung-geometry-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g4-points-lines-line-segments-and-rays",
-     "g4-understand-and-use-degrees",
      "g4-classify-angles",
-     "g4-measure-angles-up-to-180",
      "g4-draw-lines-and-angles-accurately",
      "g4-regular-and-irregular-polygons",
-     "g4-estimate-angles",
      "g4-lengths-and-angles-in-shapes"
     ],
-    "lessons": [
-     "G4_Points_lines_line_segments_and_rays",
-     "G4_Understand_and_use_degrees",
-     "G4_Classify_angles",
-     "G4_Measure_angles_up_to_180",
-     "G4_Draw_lines_and_angles_accurately",
-     "G4_Regular_and_irregular_polygons",
-     "G4_Estimate_angles",
-     "G4_Lengths_and_angles_in_shapes"
-    ],
+    "questions": 10,
     "files": {
      "pre": {
       "paper": "rung-geometry-g4/rung-pre.pdf",
-      "key": "rung-geometry-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-geometry-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-g4/rung-postb.pdf",
+      "key": "rung-geometry-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-g4/rung-post.pdf",
-      "key": "rung-geometry-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-geometry-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 3,
+     "postb": 3
     }
    },
    {
     "kind": "rung",
     "strand": "geometry",
+    "strand_slug": "geometry",
     "strand_name": "Geometry",
+    "part": "Geometry",
     "grade": "G5",
     "items": "rung-geometry-g5/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g5-the-first-quadrant",
-     "g5-draw-shapes-accurately",
+     "g5-measure-and-classify-angles",
      "g5-classify-two-dimensional-figures-in-a-hierarchy"
     ],
-    "lessons": [
-     "G5_The_first_quadrant",
-     "G5_Draw_shapes_accurately",
-     "G5_Classify_two_dimensional_figures_in_a_hierarchy"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-geometry-g5/rung-pre.pdf",
-      "key": "rung-geometry-g5/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-geometry-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-geometry-g5/rung-postb.pdf",
+      "key": "rung-geometry-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-geometry-g5/rung-post.pdf",
-      "key": "rung-geometry-g5/rung-post-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-geometry-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "statistics-data",
+    "strand_slug": "statistics-data",
     "strand_name": "Statistics and Data",
+    "part": "Statistics and Data",
     "grade": "G1",
     "items": "rung-statistics-data-g1/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g1-make-tally-charts",
-     "g1-block-diagrams",
      "g1-draw-pictograms-1-1",
      "g1-interpret-pictograms-1-1"
     ],
-    "lessons": [
-     "G1_Make_tally_charts",
-     "G1_Block_diagrams",
-     "G1_Draw_pictograms_1_1",
-     "G1_Interpret_pictograms_1_1"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-statistics-data-g1/rung-pre.pdf",
-      "key": "rung-statistics-data-g1/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-statistics-data-g1/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-statistics-data-g1/rung-postb.pdf",
+      "key": "rung-statistics-data-g1/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-statistics-data-g1/rung-post.pdf",
-      "key": "rung-statistics-data-g1/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-statistics-data-g1/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "statistics-data",
+    "strand_slug": "statistics-data",
     "strand_name": "Statistics and Data",
+    "part": "Statistics and Data",
     "grade": "G2",
     "items": "rung-statistics-data-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-interpret-pictograms",
-     "g2-draw-pictograms",
      "g2-interpret-bar-charts",
-     "g2-draw-bar-charts",
-     "g2-two-way-tables"
+     "g2-draw-bar-charts"
     ],
-    "lessons": [
-     "G2_Interpret_pictograms",
-     "G2_Draw_pictograms",
-     "G2_Interpret_bar_charts",
-     "G2_Draw_bar_charts",
-     "G2_Two_way_tables"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-statistics-data-g2/rung-pre.pdf",
-      "key": "rung-statistics-data-g2/rung-pre-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-statistics-data-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-statistics-data-g2/rung-postb.pdf",
+      "key": "rung-statistics-data-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-statistics-data-g2/rung-post.pdf",
-      "key": "rung-statistics-data-g2/rung-post-key.pdf",
-      "items": 5,
-      "pages": 2
+      "key": "rung-statistics-data-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "statistics-data",
+    "strand_slug": "statistics-data",
     "strand_name": "Statistics and Data",
+    "part": "Statistics and Data",
     "grade": "G3",
     "items": "rung-statistics-data-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-interpret-charts",
+     "g3-draw-scaled-picture-and-bar-graphs",
      "g3-comparison-sum-and-difference"
     ],
-    "lessons": [
-     "G3_Interpret_charts",
-     "G3_Comparison_sum_and_difference"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-statistics-data-g3/rung-pre.pdf",
-      "key": "rung-statistics-data-g3/rung-pre-key.pdf",
-      "items": 4,
-      "pages": 1
+      "key": "rung-statistics-data-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-statistics-data-g3/rung-postb.pdf",
+      "key": "rung-statistics-data-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-statistics-data-g3/rung-post.pdf",
-      "key": "rung-statistics-data-g3/rung-post-key.pdf",
-      "items": 4,
-      "pages": 1
+      "key": "rung-statistics-data-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "statistics-data",
+    "strand_slug": "statistics-data",
     "strand_name": "Statistics and Data",
+    "part": "Statistics and Data",
     "grade": "G4",
     "items": "rung-statistics-data-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g4-read-and-interpret-tables",
      "g4-read-and-interpret-timetables",
-     "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
      "g4-two-way-tables"
     ],
-    "lessons": [
-     "G4_Read_and_interpret_tables",
-     "G4_Read_and_interpret_timetables",
-     "G4_Angles_are_additive",
-     "G4_Two_way_tables"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-statistics-data-g4/rung-pre.pdf",
-      "key": "rung-statistics-data-g4/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-statistics-data-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-statistics-data-g4/rung-postb.pdf",
+      "key": "rung-statistics-data-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-statistics-data-g4/rung-post.pdf",
-      "key": "rung-statistics-data-g4/rung-post-key.pdf",
-      "items": 8,
-      "pages": 2
+      "key": "rung-statistics-data-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 3,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "statistics-data",
+    "strand_slug": "statistics-data",
     "strand_name": "Statistics and Data",
+    "part": "Statistics and Data",
     "grade": "G5",
     "items": "rung-statistics-data-g5/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g5-the-mean",
      "g5-line-graphs"
     ],
-    "lessons": [
-     "G5_The_mean",
-     "G5_Line_graphs"
-    ],
+    "questions": 4,
     "files": {
      "pre": {
       "paper": "rung-statistics-data-g5/rung-pre.pdf",
-      "key": "rung-statistics-data-g5/rung-pre-key.pdf",
-      "items": 4,
-      "pages": 2
+      "key": "rung-statistics-data-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-statistics-data-g5/rung-postb.pdf",
+      "key": "rung-statistics-data-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-statistics-data-g5/rung-post.pdf",
-      "key": "rung-statistics-data-g5/rung-post-key.pdf",
-      "items": 4,
-      "pages": 1
+      "key": "rung-statistics-data-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 1,
+     "postb": 1
     }
    },
    {
     "kind": "rung",
     "strand": "operations-algebra",
+    "strand_slug": "operations-algebra",
     "strand_name": "Operations and Algebra",
+    "part": "Operations and Algebra",
     "grade": "G2",
     "items": "rung-operations-algebra-g2/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g2-solve-one-step-word-problems-using-bar-models",
      "g2-solve-two-step-word-problems-identifying-both-operations"
     ],
-    "lessons": [
-     "G2_One_step_word_problems_bar_models",
-     "G2_Two_step_word_problems"
-    ],
+    "questions": 4,
     "files": {
      "pre": {
       "paper": "rung-operations-algebra-g2/rung-pre.pdf",
-      "key": "rung-operations-algebra-g2/rung-pre-key.pdf",
-      "items": 4,
-      "pages": 3
+      "key": "rung-operations-algebra-g2/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-operations-algebra-g2/rung-postb.pdf",
+      "key": "rung-operations-algebra-g2/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-operations-algebra-g2/rung-post.pdf",
-      "key": "rung-operations-algebra-g2/rung-post-key.pdf",
-      "items": 4,
-      "pages": 2
+      "key": "rung-operations-algebra-g2/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "operations-algebra",
+    "strand_slug": "operations-algebra",
     "strand_name": "Operations and Algebra",
+    "part": "Operations and Algebra",
     "grade": "G3",
     "items": "rung-operations-algebra-g3/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g3-patterns-on-the-multiplication-table",
      "g3-properties-of-multiplication-commutative-identity-and-distributive",
      "g3-two-step-word-problems-with-the-four-operations"
     ],
-    "lessons": [
-     "G3_Patterns_on_the_multiplication_table",
-     "G3_Properties_of_multiplication",
-     "G3_Two_step_word_problems_with_the_four_operations"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-operations-algebra-g3/rung-pre.pdf",
-      "key": "rung-operations-algebra-g3/rung-pre-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-operations-algebra-g3/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-operations-algebra-g3/rung-postb.pdf",
+      "key": "rung-operations-algebra-g3/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-operations-algebra-g3/rung-post.pdf",
-      "key": "rung-operations-algebra-g3/rung-post-key.pdf",
-      "items": 6,
-      "pages": 2
+      "key": "rung-operations-algebra-g3/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "operations-algebra",
+    "strand_slug": "operations-algebra",
     "strand_name": "Operations and Algebra",
+    "part": "Operations and Algebra",
     "grade": "G4",
     "items": "rung-operations-algebra-g4/items.json",
-    "critical_steps": [
+    "key_skills": [
+     "g4-extend-growing-shape-patterns",
      "g4-follow-a-given-rule-to-extend-a-number-pattern",
      "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
     ],
-    "lessons": [
-     "G4_Follow_a_given_rule_to_extend_a_number_pattern",
-     "G4_Divide_and_interpret_the_remainder"
-    ],
+    "questions": 6,
     "files": {
      "pre": {
       "paper": "rung-operations-algebra-g4/rung-pre.pdf",
-      "key": "rung-operations-algebra-g4/rung-pre-key.pdf",
-      "items": 4,
-      "pages": 2
+      "key": "rung-operations-algebra-g4/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-operations-algebra-g4/rung-postb.pdf",
+      "key": "rung-operations-algebra-g4/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-operations-algebra-g4/rung-post.pdf",
-      "key": "rung-operations-algebra-g4/rung-post-key.pdf",
-      "items": 4,
-      "pages": 1
+      "key": "rung-operations-algebra-g4/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 2,
+     "post": 2,
+     "postb": 2
     }
    },
    {
     "kind": "rung",
     "strand": "operations-algebra",
+    "strand_slug": "operations-algebra",
     "strand_name": "Operations and Algebra",
+    "part": "Operations and Algebra",
     "grade": "G5",
     "items": "rung-operations-algebra-g5/items.json",
-    "critical_steps": [
+    "key_skills": [
      "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
-     "g5-solve-multi-step-problems",
-     "g5-order-of-operations",
      "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
-     "g5-1-step-function-machines",
      "g5-form-ordered-pairs-from-corresponding-terms",
      "g5-generate-two-sequences-using-two-different-rules",
-     "g5-2-step-function-machines",
-     "g5-consolidation-of-arithmetic",
      "g5-end-of-year-investigation-projects",
      "g5-problem-solving-across-strands",
      "g5-reasoning-tasks"
     ],
-    "lessons": [
-     "G5_Evaluate_expressions_with_brackets",
-     "G5_Solve_multi_step_problems",
-     "G5_Order_of_operations",
-     "G5_Write_and_interpret_numerical_expressions",
-     "G5_1_step_function_machines",
-     "G5_Form_ordered_pairs",
-     "G5_Generate_two_sequences",
-     "G5_2_step_function_machines",
-     "G5_Consolidation_of_arithmetic",
-     "G5_Endofyear_investigation_projects",
-     "G5_Problem_solving_across_strands",
-     "G5_Reasoning_tasks"
-    ],
+    "questions": 14,
     "files": {
      "pre": {
       "paper": "rung-operations-algebra-g5/rung-pre.pdf",
-      "key": "rung-operations-algebra-g5/rung-pre-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-operations-algebra-g5/rung-pre-key.pdf"
+     },
+     "post_B": {
+      "paper": "rung-operations-algebra-g5/rung-postb.pdf",
+      "key": "rung-operations-algebra-g5/rung-postb-key.pdf"
      },
      "post": {
       "paper": "rung-operations-algebra-g5/rung-post.pdf",
-      "key": "rung-operations-algebra-g5/rung-post-key.pdf",
-      "items": 8,
-      "pages": 3
+      "key": "rung-operations-algebra-g5/rung-post-key.pdf"
      }
+    },
+    "pages": {
+     "pre": 4,
+     "post": 4,
+     "postb": 4
     }
    }
   ],
@@ -9581,16 +9254,49 @@
  },
  "strand_tests": {
   "layout_by_strand": {
-   "measurement": "1 PASS, 1 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "counting-place-value": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "addition-subtraction": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "multiplication-division-operations": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "fractions-decimals-percentages": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "geometry": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs",
-   "statistics-data": "0 PASS, 2 WARN only, 0 FAIL of 2 printed tests and rungs"
+   "measurement": {
+    "pages": 6,
+    "fail": [],
+    "warn": 4
+   },
+   "counting-place-value": {
+    "pages": 6,
+    "fail": [],
+    "warn": 6
+   },
+   "addition-subtraction": {
+    "pages": 7,
+    "fail": [],
+    "warn": 5
+   },
+   "multiplication-division-operations": {
+    "pages": 6,
+    "fail": [],
+    "warn": 6
+   },
+   "fractions-decimals-percentages": {
+    "pages": 6,
+    "fail": [],
+    "warn": 1
+   },
+   "geometry": {
+    "pages": 6,
+    "fail": [],
+    "warn": 3
+   },
+   "statistics-data": {
+    "pages": 6,
+    "fail": [],
+    "warn": 2
+   },
+   "operations-algebra": {
+    "pages": 5,
+    "fail": [],
+    "warn": 5
+   }
   },
-  "about": "Strand tests (placement), one per strand, Forms A and B (alternate them from unit to unit), PK4 to Grade 5, 3 items per grade. Built by lessons/_kit/render_strand_test.py from lessons/_kit/tests/strand_items.json. units: the Strand Map units of each strand by grade (units.json), for the unit test links on the Intervention strand pages.",
-  "generated": "2026-11-29",
+  "about": "Placement checks (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, 3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each strand by grade (units.json), for the unit assessment links on the pathway pages.",
+  "generated": "2026-12-13",
   "units": {
    "counting-place-value": {
     "PK": [
@@ -9720,8 +9426,7 @@
    },
    "multiplication-division-operations": {
     "PK": [
-     "PK.CC.8",
-     "PK.G.7"
+     "PK.CC.8"
     ],
     "K": [
      "K.OA.3"
@@ -9742,7 +9447,23 @@
      "G4.OA.1"
     ],
     "G5": [
-     "G5.NBT.2",
+     "G5.NBT.2"
+    ]
+   },
+   "operations-algebra": {
+    "PK": [
+     "PK.G.7"
+    ],
+    "G2": [
+     "G2.OA.4"
+    ],
+    "G3": [
+     "G3.OA.4"
+    ],
+    "G4": [
+     "G4.OA.3"
+    ],
+    "G5": [
      "G5.OA.2",
      "G5.OA.1",
      "G5.OA.3"
@@ -9797,134 +9518,217 @@
     "slug": "counting-place-value",
     "strand": "Counting and Place Value",
     "files": {
+     "A_pages": 6,
      "A": "strand-counting-place-value/A.pdf",
      "A_key": "strand-counting-place-value/A-key.pdf",
      "A_html": "strand-counting-place-value/A.html",
      "A_key_html": "strand-counting-place-value/A-key.html",
-     "A_pages": 7,
+     "B_pages": 6,
      "B": "strand-counting-place-value/B.pdf",
      "B_key": "strand-counting-place-value/B-key.pdf",
      "B_html": "strand-counting-place-value/B.html",
      "B_key_html": "strand-counting-place-value/B-key.html",
-     "B_pages": 7,
      "images": "strand-counting-place-value/img/",
-     "image_count": 40,
+     "image_count": 38,
      "items": "strand-counting-place-value/items.json"
-    }
+    },
+    "grades": [
+     "PK",
+     "K",
+     "G1",
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
    },
    {
     "slug": "addition-subtraction",
     "strand": "Addition and Subtraction",
     "files": {
+     "A_pages": 7,
      "A": "strand-addition-subtraction/A.pdf",
      "A_key": "strand-addition-subtraction/A-key.pdf",
      "A_html": "strand-addition-subtraction/A.html",
      "A_key_html": "strand-addition-subtraction/A-key.html",
-     "A_pages": 6,
+     "B_pages": 7,
      "B": "strand-addition-subtraction/B.pdf",
      "B_key": "strand-addition-subtraction/B-key.pdf",
      "B_html": "strand-addition-subtraction/B.html",
      "B_key_html": "strand-addition-subtraction/B-key.html",
-     "B_pages": 6,
      "images": "strand-addition-subtraction/img/",
-     "image_count": 34,
+     "image_count": 36,
      "items": "strand-addition-subtraction/items.json"
-    }
+    },
+    "grades": [
+     "PK",
+     "K",
+     "G1",
+     "G2",
+     "G3",
+     "G4"
+    ]
    },
    {
     "slug": "multiplication-division-operations",
-    "strand": "Multiplication, Division, Operations",
+    "strand": "Multiplication and Division",
     "files": {
+     "A_pages": 7,
      "A": "strand-multiplication-division-operations/A.pdf",
      "A_key": "strand-multiplication-division-operations/A-key.pdf",
      "A_html": "strand-multiplication-division-operations/A.html",
      "A_key_html": "strand-multiplication-division-operations/A-key.html",
-     "A_pages": 7,
+     "B_pages": 6,
      "B": "strand-multiplication-division-operations/B.pdf",
      "B_key": "strand-multiplication-division-operations/B-key.pdf",
      "B_html": "strand-multiplication-division-operations/B.html",
      "B_key_html": "strand-multiplication-division-operations/B-key.html",
-     "B_pages": 7,
      "images": "strand-multiplication-division-operations/img/",
      "image_count": 36,
      "items": "strand-multiplication-division-operations/items.json"
-    }
+    },
+    "grades": [
+     "PK",
+     "K",
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
    },
    {
     "slug": "fractions-decimals-percentages",
     "strand": "Fractions, Decimals and Percentages",
     "files": {
+     "A_pages": 7,
      "A": "strand-fractions-decimals-percentages/A.pdf",
      "A_key": "strand-fractions-decimals-percentages/A-key.pdf",
      "A_html": "strand-fractions-decimals-percentages/A.html",
      "A_key_html": "strand-fractions-decimals-percentages/A-key.html",
-     "A_pages": 8,
+     "B_pages": 6,
      "B": "strand-fractions-decimals-percentages/B.pdf",
      "B_key": "strand-fractions-decimals-percentages/B-key.pdf",
      "B_html": "strand-fractions-decimals-percentages/B.html",
      "B_key_html": "strand-fractions-decimals-percentages/B-key.html",
-     "B_pages": 8,
      "images": "strand-fractions-decimals-percentages/img/",
-     "image_count": 42,
+     "image_count": 35,
      "items": "strand-fractions-decimals-percentages/items.json"
-    }
+    },
+    "grades": [
+     "K",
+     "G1",
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
    },
    {
     "slug": "measurement",
     "strand": "Measurement",
     "files": {
+     "A_pages": 6,
      "A": "strand-measurement/A.pdf",
      "A_key": "strand-measurement/A-key.pdf",
      "A_html": "strand-measurement/A.html",
      "A_key_html": "strand-measurement/A-key.html",
-     "A_pages": 7,
+     "B_pages": 6,
      "B": "strand-measurement/B.pdf",
      "B_key": "strand-measurement/B-key.pdf",
      "B_html": "strand-measurement/B.html",
      "B_key_html": "strand-measurement/B-key.html",
-     "B_pages": 7,
      "images": "strand-measurement/img/",
      "image_count": 42,
      "items": "strand-measurement/items.json"
-    }
+    },
+    "grades": [
+     "PK",
+     "K",
+     "G1",
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
    },
    {
     "slug": "geometry",
     "strand": "Geometry",
     "files": {
+     "A_pages": 8,
      "A": "strand-geometry/A.pdf",
      "A_key": "strand-geometry/A-key.pdf",
      "A_html": "strand-geometry/A.html",
      "A_key_html": "strand-geometry/A-key.html",
-     "A_pages": 7,
+     "B_pages": 6,
      "B": "strand-geometry/B.pdf",
      "B_key": "strand-geometry/B-key.pdf",
      "B_html": "strand-geometry/B.html",
      "B_key_html": "strand-geometry/B-key.html",
-     "B_pages": 7,
      "images": "strand-geometry/img/",
-     "image_count": 42,
+     "image_count": 40,
      "items": "strand-geometry/items.json"
-    }
+    },
+    "grades": [
+     "PK",
+     "K",
+     "G1",
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
    },
    {
     "slug": "statistics-data",
     "strand": "Statistics and Data",
     "files": {
+     "A_pages": 6,
      "A": "strand-statistics-data/A.pdf",
      "A_key": "strand-statistics-data/A-key.pdf",
      "A_html": "strand-statistics-data/A.html",
      "A_key_html": "strand-statistics-data/A-key.html",
-     "A_pages": 8,
+     "B_pages": 6,
      "B": "strand-statistics-data/B.pdf",
      "B_key": "strand-statistics-data/B-key.pdf",
      "B_html": "strand-statistics-data/B.html",
      "B_key_html": "strand-statistics-data/B-key.html",
-     "B_pages": 8,
      "images": "strand-statistics-data/img/",
-     "image_count": 42,
+     "image_count": 30,
      "items": "strand-statistics-data/items.json"
-    }
+    },
+    "grades": [
+     "G1",
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
+   },
+   {
+    "slug": "operations-algebra",
+    "strand": "Operations and Algebra",
+    "files": {
+     "A_pages": 5,
+     "A": "strand-operations-algebra/A.pdf",
+     "A_key": "strand-operations-algebra/A-key.pdf",
+     "A_html": "strand-operations-algebra/A.html",
+     "A_key_html": "strand-operations-algebra/A-key.html",
+     "B_pages": 5,
+     "B": "strand-operations-algebra/B.pdf",
+     "B_key": "strand-operations-algebra/B-key.pdf",
+     "B_html": "strand-operations-algebra/B.html",
+     "B_key_html": "strand-operations-algebra/B-key.html",
+     "images": "strand-operations-algebra/img/",
+     "image_count": 22,
+     "items": "strand-operations-algebra/items.json"
+    },
+    "grades": [
+     "G2",
+     "G3",
+     "G4",
+     "G5"
+    ]
    }
   ]
  }
