@@ -20,6 +20,10 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     const tag = `${slug} ${lay} ${mf}`;
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
+    // the live site reads parts.json from the lesson's one file (databundles.js): without its parts, the read goes on to
+    // the per-lesson path and the mock below
+    await p.route('**/lessons/bundles/*.json', async r => { const res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
+      const j = await res.json(); delete j['papers/parts']; r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); });
     await p.route('**/lessons/papers/*/parts.json', r => mf === 'none' ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ contentType: 'application/json', body: JSON.stringify(manifest(slug, mf === 'today')) }));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
     const st = await p.evaluate(() => {

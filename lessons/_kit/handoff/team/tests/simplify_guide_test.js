@@ -65,6 +65,10 @@ async function run(b, base, ap) {
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
   const HAND = { slug: 'pk-compare-mass', slides: [{ n: 5, say: 'Hand say line.', ask: 'Hand ask line?', look_for: { right: 'Hand right.', mistake: 'Hand mistake.' } }] };
   // pk-compare-mass: a test file with slide 5 only (the made lines are checked on slides 9 and 2); G3: the real lessons/guide3 file
+  // the live site reads the Guide lines from the lesson's one file (databundles.js): without its guide3 part, the read
+  // goes on to the per-lesson path and the mock below
+  await ctx.route(/\/lessons\/bundles\/pk-compare-mass\.json/, async r => { const res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
+    const j = await res.json(); delete j.guide3; r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); });
   await ctx.route(/\/lessons\/guide3\/pk-compare-mass\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(HAND) }));
   const pg = await ctx.newPage(); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
