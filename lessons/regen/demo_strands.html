@@ -248,7 +248,7 @@ function problemHTML(p, opts) {
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
     // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
-    (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="keynote">Teacher check: the drawing matches this clock.</div>' : '') :
+    (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
       p.choices && p.choices.style === 'picture' ? '' /* circle the picture (compare.js): the key picture loops it */ : p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
