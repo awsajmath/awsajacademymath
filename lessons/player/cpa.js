@@ -162,6 +162,7 @@
     const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'Next step';
     const of = box.querySelector('.ps-of'); if (of) of.textContent = `Step ${i + 1} of ${N}`;
     const say = box.querySelector('.ps-say'); if (say) say.hidden = true;
+    const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;   // All steps comes after the answer (Write it)
     box.dataset.step = String(i + 1);
     foldBtn(st, show);
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
