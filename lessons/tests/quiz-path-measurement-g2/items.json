@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
@@ -402,6 +403,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-measure-in-centimetres-and-millimetres",
@@ -421,7 +423,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -446,10 +448,28 @@
         "where": "quiz-path-measurement-g2 W02 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -686,7 +706,7 @@
         "helper": "colc"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "35": "25",
         "48": "68",
@@ -705,45 +725,38 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Complete the column addition. The lengths are in cm.",
-       "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
-       "form": "rephrased",
+       "prompt": "Find the total. Convert first.",
+       "form_prompt": "Find the total. Convert first. 50 mm + 8 cm = ___ cm",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "93",
+       "answer": "13",
        "accept": [
-        "93"
+        "13"
        ],
-       "paper_answer": "93 cm",
-       "answer_full": "93 cm",
+       "paper_answer": "13 cm",
+       "answer_full": "13 cm (50 mm = 5 cm)",
        "points": 1,
-       "help": "Complete the column addition. The lengths are in cm.",
-       "read_aloud": "Complete the column addition. The lengths are in cm.",
+       "help": "Find the total. Convert first.",
+       "read_aloud": "Find the total. Convert first.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "50 mm + 8 cm = ___ cm",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g2/w02.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Add_lengths",
         "title": "Add lengths",
         "url": "/lessons/g2-add-lengths/",
         "slug": "g2-add-lengths",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "colc"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "35": "15",
-        "48": "78",
-        "83": "93"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -763,6 +776,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-subtract-lengths",
@@ -810,7 +824,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -869,22 +883,22 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Subtract. Convert first.",
-       "form_prompt": "Subtract. Convert first. 5 cm − 20 mm = ___ cm",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference.",
+       "form_prompt": "A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference. 3 m 60 cm = (a) ___ cm (b) ___ cm − 125 cm = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "235 cm",
        "accept": [
-        "3"
+        "235 cm"
        ],
-       "paper_answer": "3 cm",
-       "answer_full": "3 cm (20 mm = 2 cm)",
+       "paper_answer": "235 cm",
+       "answer_full": "360 cm. 360 − 125 = 235 cm (2 m and 35 cm).",
        "points": 1,
-       "help": "Subtract. Convert first.",
-       "read_aloud": "Subtract. Convert first.",
+       "help": "A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference.",
+       "read_aloud": "A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference.",
        "model_boxes": false,
-       "answer_line": "5 cm − 20 mm = ___ cm",
+       "answer_line": "3 m 60 cm = ___ cm ___ cm − 125 cm = ___ cm",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -895,7 +909,7 @@
         "url": "/lessons/g2-subtract-lengths/",
         "slug": "g2-subtract-lengths",
         "week": "Week 3",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1119,6 +1133,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
@@ -1375,54 +1390,6 @@
        "ccss": [
         "2.MD.D.9"
        ],
-       "prompt": "Count the crayons that are 5 inches long.",
-       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 crayons",
-       "answer_full": "3 crayons",
-       "points": 1,
-       "help": "Count the crayons that are 5 inches long. How many crayons?",
-       "read_aloud": "Count the crayons that are 5 inches long. How many crayons?",
-       "model_boxes": false,
-       "answer_line": "___ crayons",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g2/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "slug": "g2-show-measurement-data-on-a-line-plot",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "line_plot"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g2-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.D.9"
-       ],
        "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
        "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
        "form": "as on paper",
@@ -1445,7 +1412,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g2/w04.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G2_Show_measurement_data_on_a_line_plot",
@@ -1454,6 +1421,54 @@
         "slug": "g2-show-measurement-data-on-a-line-plot",
         "week": "Week 4",
         "problem": "You Do 2",
+        "helper": "line_plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "Count the sticks that are 6 inches long.",
+       "form_prompt": "Count the sticks that are 6 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Count the sticks that are 6 inches long. How many sticks?",
+       "read_aloud": "Count the sticks that are 6 inches long. How many sticks?",
+       "model_boxes": false,
+       "answer_line": "___ sticks",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "slug": "g2-show-measurement-data-on-a-line-plot",
+        "week": "Week 4",
+        "problem": "You Do 3",
         "helper": "line_plot"
        },
        "how": "as in the lesson, no number to change",
@@ -1478,6 +1493,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-solve-longer-by-problems-using-bar-models",
@@ -1835,6 +1851,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
@@ -1854,7 +1871,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -1864,21 +1881,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g2 W06 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-measurement-g2 W06 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g2 W06 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1891,22 +1896,10 @@
         "where": "quiz-path-measurement-g2 W06 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g2 W06 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-g2 W06 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1917,41 +1910,38 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "How much money? Write it 2 ways.",
-       "form_prompt": "How much money? Write it 2 ways. (a) ___ dh QR (b) ___ and (c) ___ dh Type the answers in order, with a ; between them.",
+       "prompt": "Convert 645 dh to riyals and dirhams.",
+       "form_prompt": "Convert 645 dh to riyals and dirhams. 645 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "160; 1; 60",
+       "answer": "6; 45",
        "accept": [
-        "160; 1; 60",
-        "160, 1, 60"
+        "6; 45",
+        "6, 45"
        ],
-       "paper_answer": "160 dh = QR 1 and 60 dh",
-       "answer_full": "160 dh = QR 1 and 60 dh",
+       "paper_answer": "QR 6 and 45 dh",
+       "answer_full": "QR 6 and 45 dh",
        "points": 1,
-       "help": "How much money? Write it 2 ways. How many dh?",
-       "read_aloud": "How much money? Write it 2 ways. How many dh?",
+       "help": "Convert 645 dh to riyals and dirhams.",
+       "read_aloud": "Convert 645 dh to riyals and dirhams.",
        "model_boxes": false,
-       "answer_line": "___ dh QR ___ and ___ dh",
+       "answer_line": "645 dh = QR ___ and ___ dh",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-g2/w06.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Convert_pounds_and_pence",
         "title": "Convert riyals and dirhams",
         "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
         "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
         "week": "Week 6",
-        "problem": "You Do 3",
-        "helper": "C"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1996,7 +1986,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2011,23 +2001,23 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Add the money.",
-       "form_prompt": "Add the money. QR 4 and 25 dh + QR 2 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh",
+       "form_prompt": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6; 55",
+       "answer": "True",
        "accept": [
-        "6; 55",
-        "6, 55"
+        "True",
+        "true"
        ],
-       "paper_answer": "QR 6 and 55 dh",
-       "answer_full": "QR 6 and 55 dh",
+       "paper_answer": "True",
+       "answer_full": "True. QR 3 and 90 dh.",
        "points": 1,
-       "help": "Add the money.",
-       "read_aloud": "Add the money.",
+       "help": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh.",
+       "read_aloud": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh.",
        "model_boxes": false,
-       "answer_line": "QR 4 and 25 dh + QR 2 and 30 dh = QR ___ and ___ dh",
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2038,7 +2028,7 @@
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "slug": "g2-add-money-us-dollars-cents",
         "week": "Week 6",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -2057,23 +2047,27 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Add the money.",
-       "form_prompt": "Add the money. QR 5 and 10 dh + QR 3 and 45 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 55",
-       "accept": [
-        "8; 55",
-        "8, 55"
+       "prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form_prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "QR 2 and 50 dh",
+        "QR 3",
+        "QR 2"
        ],
-       "paper_answer": "QR 8 and 55 dh",
-       "answer_full": "QR 8 and 55 dh",
+       "answer": "QR 3",
+       "accept": [
+        "QR 3",
+        "qr 3"
+       ],
+       "paper_answer": "QR 3",
+       "answer_full": "QR 3",
        "points": 1,
-       "help": "Add the money.",
-       "read_aloud": "Add the money.",
+       "help": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total. Is it QR 2 and 50 dh, QR 3 or QR 2?",
+       "read_aloud": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total. Is it QR 2 and 50 dh, QR 3 or QR 2?",
        "model_boxes": false,
-       "answer_line": "QR 5 and 10 dh + QR 3 and 45 dh = QR ___ and ___ dh",
+       "answer_line": "QR 2 and 50 dh QR 3 QR 2",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2084,11 +2078,11 @@
         "url": "/lessons/g2-add-money-us-dollars-cents/",
         "slug": "g2-add-money-us-dollars-cents",
         "week": "Week 6",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2103,45 +2097,46 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Subtract the money.",
-       "form_prompt": "Subtract the money. QR 5 and 70 dh − QR 3 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract in columns. 95 dh − 27 dh",
+       "form_prompt": "Subtract in columns. 95 dh − 27 dh",
+       "form": "as on paper",
+       "kind": "money",
        "choices": [],
-       "answer": "2; 40",
+       "answer": "68 dh",
        "accept": [
-        "2; 40",
-        "2, 40"
+        "68 dh",
+        "68",
+        "68 dirhams"
        ],
-       "paper_answer": "QR 2 and 40 dh",
-       "answer_full": "QR 2 and 40 dh",
+       "paper_answer": "68 dh",
+       "answer_full": "68 dh",
        "points": 1,
-       "help": "Subtract the money.",
-       "read_aloud": "Subtract the money.",
+       "help": "Subtract in columns. 95 dh − 27 dh.",
+       "read_aloud": "Subtract in columns. 95 dh − 27 dh.",
        "model_boxes": false,
-       "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w06.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
         "slug": "g2-subtract-money-us-dollars-cents",
         "week": "Week 6",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3",
-        "7": "5",
-        "40": "30",
-        "90": "70",
-        "3": "2",
-        "50": "40"
+        "37": "27",
+        "85": "95",
+        "48": "68"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2156,44 +2151,46 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "Subtract the money.",
-       "form_prompt": "Subtract the money. QR 5 and 80 dh − QR 3 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract in columns. 95 dh − 17 dh",
+       "form_prompt": "Subtract in columns. 95 dh − 17 dh",
+       "form": "as on paper",
+       "kind": "money",
        "choices": [],
-       "answer": "2; 50",
+       "answer": "78 dh",
        "accept": [
-        "2; 50",
-        "2, 50"
+        "78 dh",
+        "78",
+        "78 dirhams"
        ],
-       "paper_answer": "QR 2 and 50 dh",
-       "answer_full": "QR 2 and 50 dh",
+       "paper_answer": "78 dh",
+       "answer_full": "78 dh",
        "points": 1,
-       "help": "Subtract the money.",
-       "read_aloud": "Subtract the money.",
+       "help": "Subtract in columns. 95 dh − 17 dh.",
+       "read_aloud": "Subtract in columns. 95 dh − 17 dh.",
        "model_boxes": false,
-       "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w06.html",
+        "cell": "youdo-5"
+       },
        "source_lesson": {
         "id": "G2_Subtract_money",
         "title": "Subtract money (riyals and dirhams)",
         "url": "/lessons/g2-subtract-money-us-dollars-cents/",
         "slug": "g2-subtract-money-us-dollars-cents",
         "week": "Week 6",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3",
-        "7": "5",
-        "40": "30",
-        "90": "80",
-        "3": "2"
+        "37": "17",
+        "85": "95",
+        "48": "78"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2211,10 +2208,18 @@
      "html": "quiz-path-measurement-g2/w07.html",
      "key_html": "quiz-path-measurement-g2/w07-key.html",
      "pages": 2,
-     "minutes": 9,
-     "merged_weeks": [],
+     "minutes": 12,
+     "merged_weeks": [
+      8
+     ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
+      {
+       "slug": "g2-find-change-us-dollars-cents",
+       "id": "G2_Find_change",
+       "title": "Find change (riyals and dirhams)"
+      },
       {
        "slug": "g2-tell-the-time-to-5-minutes",
        "id": "G2_Tell_the_time_to_5_minutes",
@@ -2233,28 +2238,135 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g2 W07 5",
+        "where": "quiz-path-measurement-g2 W07",
+        "rule": "count",
+        "msg": "8 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W07 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-path-measurement-g2 W07 6",
+        "where": "quiz-path-measurement-g2 W07 8",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-path-measurement-g2-w07-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "form_prompt": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "form": "as on paper",
+       "kind": "money",
+       "choices": [],
+       "answer": "85 dh",
+       "accept": [
+        "85 dh",
+        "85",
+        "85 dirhams"
+       ],
+       "paper_answer": "85 dh",
+       "answer_full": "85 dh",
+       "points": 1,
+       "help": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "read_aloud": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
+        "slug": "g2-find-change-us-dollars-cents",
+        "week": "Week 7",
+        "problem": "You Do 3",
+        "helper": "col_sum"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "35": "15",
+        "65": "85"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "A cap costs QR 8. You pay QR 10. How much change?",
+       "form_prompt": "A cap costs QR 8. You pay QR 10. How much change? QR 10 − QR 8 = QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "QR 2",
+       "answer_full": "QR 2",
+       "points": 1,
+       "help": "A cap costs QR 8. You pay QR 10. How much change?",
+       "read_aloud": "A cap costs QR 8. You pay QR 10. How much change?",
+       "model_boxes": false,
+       "answer_line": "QR 10 − QR 8 = QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
+        "slug": "g2-find-change-us-dollars-cents",
+        "week": "Week 7",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "6": "8",
+        "4": "2"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2281,7 +2393,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g2/w07.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
@@ -2304,8 +2416,8 @@
        }
       },
       {
-       "id": "quiz-path-measurement-g2-w07-2",
-       "n": 2,
+       "id": "quiz-path-measurement-g2-w07-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2332,7 +2444,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g2/w07.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G2_Tell_the_time_to_5_minutes",
@@ -2355,8 +2467,59 @@
        }
       },
       {
-       "id": "quiz-path-measurement-g2-w07-3",
-       "n": 3,
+       "id": "quiz-path-measurement-g2-w07-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 30",
+       "accept": [
+        "4; 30",
+        "4, 30"
+       ],
+       "paper_answer": "4:30",
+       "answer_full": "4:30",
+       "points": 1,
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "Week 7",
+        "problem": "You Do 2",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2384,7 +2547,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g2/w07.html",
-        "cell": "youdo-2"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
@@ -2406,97 +2569,49 @@
        }
       },
       {
-       "id": "quiz-path-measurement-g2-w07-4",
-       "n": 4,
+       "id": "quiz-path-measurement-g2-w07-7",
+       "n": 7,
        "section": "week",
        "review_of": null,
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Write the time on the digital clock.",
-       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10; 30",
-       "accept": [
-        "10; 30",
-        "10, 30"
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "8:15 p.m.",
+        "8:15 a.m."
        ],
-       "paper_answer": "10:30",
-       "answer_full": "10:30",
+       "answer": "8:15 p.m",
+       "accept": [
+        "8:15 p.m"
+       ],
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
        "points": 1,
-       "help": "Write the time on the digital clock.",
-       "read_aloud": "Write the time on the digital clock.",
+       "help": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "read_aloud": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "8:15 p.m. 8:15 a.m.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-g2/w07.html",
-        "cell": "youdo-3"
+        "cell": "youdo-6"
        },
-       "source_lesson": {
-        "id": "G2_Read_time_on_a_digital_clock",
-        "title": "Read time on a digital clock",
-        "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "slug": "g2-read-time-on-a-digital-clock",
-        "week": "Week 7",
-        "problem": "You Do 5",
-        "helper": "clock"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "50": "30"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-g2-w07-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "You eat breakfast at 8:00. Circle a.m. or p.m.",
-       "form_prompt": "You eat breakfast at 8:00. Circle a.m. or p.m.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a.m.",
-        "p.m."
-       ],
-       "answer": "a.m",
-       "accept": [
-        "a.m"
-       ],
-       "paper_answer": "a.m",
-       "answer_full": "a.m.",
-       "points": 1,
-       "help": "You eat breakfast at 8:00. Circle a.m. or p.m. Is it a.m. or p.m.?",
-       "read_aloud": "You eat breakfast at 8:00. Circle a.m. or p.m. Is it a.m. or p.m.?",
-       "model_boxes": false,
-       "answer_line": "8:00 a.m. p.m.",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
         "slug": "g2-use-am-and-pm",
         "week": "Week 7",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
+        "problem": "You Do 2",
+        "helper": "sky"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -2505,46 +2620,46 @@
        }
       },
       {
-       "id": "quiz-path-measurement-g2-w07-6",
-       "n": 6,
+       "id": "quiz-path-measurement-g2-w07-8",
+       "n": 8,
        "section": "week",
        "review_of": null,
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Circle the earlier time.",
-       "form_prompt": "Circle the earlier time.",
+       "prompt": "School starts in the morning. Write a.m. or p.m.",
+       "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2:00 p.m.",
-        "10:00 a.m."
-       ],
-       "answer": "10:00 a.m",
+       "kind": "text",
+       "choices": [],
+       "answer": "a.m",
        "accept": [
-        "10:00 a.m"
+        "a.m"
        ],
-       "paper_answer": "10:00 a.m",
-       "answer_full": "10:00 a.m.",
+       "paper_answer": "a.m",
+       "answer_full": "a.m.",
        "points": 1,
-       "help": "Circle the earlier time. Is it 2:00 p.m. or 10:00 a.m.?",
-       "read_aloud": "Circle the earlier time. Is it 2:00 p.m. or 10:00 a.m.?",
+       "help": "School starts in the morning. Write a.m. or p.m.",
+       "read_aloud": "School starts in the morning. Write a.m. or p.m.",
        "model_boxes": false,
-       "answer_line": "2:00 p.m. 10:00 a.m.",
+       "answer_line": "7:30 ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-7"
+       },
        "source_lesson": {
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
         "slug": "g2-use-am-and-pm",
         "week": "Week 7",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 3",
+        "helper": "dclock"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -2567,10 +2682,5 @@
   "g2-minutes-and-seconds",
   "g2-units-of-time"
  ],
- "left_out": [
-  {
-   "lesson": "g2-find-change-us-dollars-cents",
-   "why": "no problem that makes a quiz item"
-  }
- ]
+ "left_out": []
 }

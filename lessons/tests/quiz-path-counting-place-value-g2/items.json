@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-represent-numbers-to-100",
@@ -402,6 +403,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-represent-numbers-to-1000",
@@ -769,6 +771,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-hundreds-tens-and-ones",
@@ -1111,6 +1114,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-number-line-to-1000",
@@ -1125,17 +1129,23 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 1,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-path-counting-place-value-g2 W04 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 7
+      "layout_warn": 8
      },
      "items": [
       {
@@ -1300,59 +1310,6 @@
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
-       "prompt": "Find halfway between 700 and 900.",
-       "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "800",
-       "accept": [
-        "800"
-       ],
-       "paper_answer": "800",
-       "answer_full": "800",
-       "points": 1,
-       "help": "Find halfway between 700 and 900. What is halfway?",
-       "read_aloud": "Find halfway between 700 and 900. What is halfway?",
-       "model_boxes": false,
-       "answer_line": "Halfway is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g2/w04.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Estimate_on_a_number_line_to_1000",
-        "title": "Estimate on a number line to 1,000",
-        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "slug": "g2-estimate-on-a-number-line-to-1000",
-        "week": "Week 4",
-        "problem": "You Do 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "600": "700",
-        "800": "900",
-        "700": "800"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g2-w04-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
        "prompt": "Circle the closer number.",
        "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
        "form": "rephrased",
@@ -1374,7 +1331,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-g2/w04.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
@@ -1398,6 +1355,59 @@
        }
       },
       {
+       "id": "quiz-path-counting-place-value-g2-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Circle the closer number.",
+       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200 (the arrow is at 220)",
+       "points": 1,
+       "help": "Circle the closer number.",
+       "read_aloud": "Circle the closer number.",
+       "model_boxes": false,
+       "answer_line": "The arrow is closer to 200 / 300",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "slug": "g2-estimate-on-a-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "You Do 4",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "300": "200",
+        "320": "220",
+        "400": "300"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
        "id": "quiz-path-counting-place-value-g2-w04-6",
        "n": 6,
        "section": "week",
@@ -1406,22 +1416,23 @@
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
-       "prompt": "Find halfway between 500 and 700.",
-       "form_prompt": "Find halfway between 500 and 700. Halfway is ___",
+       "prompt": "Estimate where 250 belongs. Draw an arrow.",
+       "form_prompt": "Estimate where 250 belongs. Draw an arrow.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "600",
+       "answer": "Less than halfway: halfway between 0 and 500",
        "accept": [
-        "600"
+        "Less than halfway: halfway between 0 and 500",
+        "less than halfway: halfway between 0 and 500"
        ],
-       "paper_answer": "600",
-       "answer_full": "600",
+       "paper_answer": "Less than halfway: halfway between 0 and 500",
+       "answer_full": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",
        "points": 1,
-       "help": "Find halfway between 500 and 700. What is halfway?",
-       "read_aloud": "Find halfway between 500 and 700. What is halfway?",
+       "help": "Estimate where 250 belongs. Draw an arrow.",
+       "read_aloud": "Estimate where 250 belongs. Draw an arrow.",
        "model_boxes": false,
-       "answer_line": "Halfway is ___",
+       "answer_line": "250 is more / less than halfway.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1435,16 +1446,12 @@
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
         "slug": "g2-estimate-on-a-number-line-to-1000",
         "week": "Week 4",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 2",
         "helper": "nl"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "600": "500",
-        "800": "700",
-        "700": "600"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

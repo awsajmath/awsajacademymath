@@ -590,6 +590,10 @@ def one(f, fc, hops=None, pdf=False, tops=None):
         page, sp = space(sized, doc0, sizes, share=False)
         doc = render(page, base, fc)
         ov = overflow(doc)
+    if cell_over(doc) and not onplan:     # the room shared over the row ran a cell with a longer prompt out of its box (re-audit 13 Dec,
+        p2, sp2 = space(sized, doc0, sizes, share=False)   # G2 MD exam Q4 line at half size): spacers only, before any picture shrinks
+        d2 = render(p2, base, fc)
+        if not cell_over(d2) and not overflow(d2): page, sp, doc, ov = p2, sp2, d2, []
     for _ in range(4):                    # a cell whose answer row ran out of it: its pictures shrink by the overflow
         co = cell_over(doc)
         if not co or not sizes: break

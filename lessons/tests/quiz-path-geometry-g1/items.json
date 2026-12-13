@@ -30,10 +30,11 @@
      "key": "quiz-path-geometry-g1/w01-key.pdf",
      "html": "quiz-path-geometry-g1/w01.html",
      "key_html": "quiz-path-geometry-g1/w01-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-count-sides-on-2d-shapes",
@@ -93,7 +94,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 6
+      "layout_warn": 0
      },
      "items": [
       {
@@ -200,23 +201,24 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Count the vertices. Write the name.",
-       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "5; 3",
        "accept": [
-        "6"
+        "5; 3",
+        "5, 3"
        ],
-       "paper_answer": "A hexagon has 6 vertices",
-       "answer_full": "A hexagon has 6 vertices.",
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A triangle has 3 vertices.",
        "points": 1,
-       "help": "Count the vertices. Write the name.",
-       "read_aloud": "Count the vertices. Write the name.",
+       "help": "Count the vertices.",
+       "read_aloud": "Count the vertices.",
        "model_boxes": false,
-       "answer_line": "A ________ has ___ vertices.",
-       "scoring": "auto",
+       "answer_line": "A pentagon has ___ vertices. A triangle has ___ vertices.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -229,8 +231,8 @@
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "slug": "g1-count-vertices-on-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "pic"
+        "problem": "You Do 1",
+        "helper": "replace"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -248,22 +250,22 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Mark each vertex. Count the vertices.",
-       "form_prompt": "Mark each vertex. Count the vertices. It has ___ vertices.",
+       "prompt": "Count the vertices. Write the name.",
+       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "4",
        "accept": [
-        "8"
+        "4"
        ],
-       "paper_answer": "8 vertices",
-       "answer_full": "8 vertices",
+       "paper_answer": "A square has 4 vertices",
+       "answer_full": "A square has 4 vertices.",
        "points": 1,
-       "help": "Mark each vertex. Count the vertices.",
-       "read_aloud": "Mark each vertex. Count the vertices.",
+       "help": "Count the vertices. Write the name.",
+       "read_aloud": "Count the vertices. Write the name.",
        "model_boxes": false,
-       "answer_line": "It has ___ vertices.",
+       "answer_line": "A ________ has ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -277,7 +279,7 @@
         "url": "/lessons/g1-count-vertices-on-2d-shapes/",
         "slug": "g1-count-vertices-on-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
@@ -296,22 +298,22 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Write the sorting rule.",
-       "form_prompt": "Write the sorting rule.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Sort: triangles and pentagons.",
+       "form_prompt": "Sort: triangles and pentagons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "squares and circles",
+       "answer": "1",
        "accept": [
-        "squares and circles"
+        "1"
        ],
-       "paper_answer": "squares and circles",
-       "answer_full": "squares and circles",
+       "paper_answer": "triangles: A, D, F",
+       "answer_full": "triangles: A, D, F · pentagons: B, C, E",
        "points": 1,
-       "help": "Write the sorting rule.",
-       "read_aloud": "Write the sorting rule.",
+       "help": "Sort: triangles and pentagons.",
+       "read_aloud": "Sort: triangles and pentagons.",
        "model_boxes": false,
-       "answer_line": "________ and ________",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -325,8 +327,8 @@
         "url": "/lessons/g1-sort-2d-shapes/",
         "slug": "g1-sort-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 3",
-        "helper": "hp"
+        "problem": "You Do 1",
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -344,22 +346,22 @@
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Kay sorted these. Is Kay right? Circle.",
-       "form_prompt": "Kay sorted these. Is Kay right? Circle. Yes No One shape has ___ sides.",
-       "form": "as on paper",
+       "prompt": "Sort: 4 sides or not 4 sides.",
+       "form_prompt": "Sort: 4 sides or not 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. The kite has 4 sides, so it is not in the 3 sides group.",
+       "paper_answer": "4 sides: A, C, E",
+       "answer_full": "4 sides: A, C, E · not 4 sides: B, D, F",
        "points": 1,
-       "help": "Kay sorted these. Is Kay right? Circle.",
-       "read_aloud": "Kay sorted these. Is Kay right? Circle.",
+       "help": "Sort: 4 sides or not 4 sides.",
+       "read_aloud": "Sort: 4 sides or not 4 sides.",
        "model_boxes": false,
-       "answer_line": "Yes No One shape has ___ sides.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -373,8 +375,8 @@
         "url": "/lessons/g1-sort-2d-shapes/",
         "slug": "g1-sort-2d-shapes",
         "week": "Week 1",
-        "problem": "You Do 4",
-        "helper": "hp"
+        "problem": "You Do 2",
+        "helper": "sortpic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -394,12 +396,13 @@
      "key": "quiz-path-geometry-g1/w02-key.pdf",
      "html": "quiz-path-geometry-g1/w02.html",
      "key_html": "quiz-path-geometry-g1/w02-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 12,
      "merged_weeks": [
       3
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g1-make-patterns-with-2d-and-3d-shapes",
@@ -482,7 +485,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -530,7 +533,7 @@
         "helper": "strip"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -545,26 +548,25 @@
        "ccss": [
         "K.G.A.2"
        ],
-       "prompt": "Find the missing shape. Circle its name.",
-       "form_prompt": "Find the missing shape. Circle its name.",
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
         "sphere",
-        "cylinder",
-        "cone"
+        "cube"
        ],
-       "answer": "sphere",
+       "answer": "cube",
        "accept": [
-        "sphere"
+        "cube"
        ],
-       "paper_answer": "sphere",
-       "answer_full": "sphere",
+       "paper_answer": "cube",
+       "answer_full": "cube",
        "points": 1,
-       "help": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
-       "read_aloud": "Find the missing shape. Circle its name. Is it sphere, cylinder or cone?",
+       "help": "What is the next shape? Circle its name. Is it sphere or cube?",
+       "read_aloud": "What is the next shape? Circle its name. Is it sphere or cube?",
        "model_boxes": false,
-       "answer_line": "sphere cylinder cone",
+       "answer_line": "sphere cube",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -578,11 +580,11 @@
         "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
         "slug": "g1-make-patterns-with-2d-and-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "strip"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -696,8 +698,8 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle 2 words.",
+       "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -705,13 +707,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "above",
-       "answer_full": "above",
+       "paper_answer": "book and can",
+       "answer_full": "book and can",
        "points": 1,
-       "help": "Circle the word.",
-       "read_aloud": "Circle the word.",
+       "help": "Circle 2 words.",
+       "read_aloud": "Circle 2 words.",
        "model_boxes": false,
-       "answer_line": "The cat is above below the dog.",
+       "answer_line": "The ball is between the ___ and the ___. book ball can",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -725,8 +727,8 @@
         "url": "/lessons/g1-language-of-position/",
         "slug": "g1-language-of-position",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "shelf"
+        "problem": "Exit ticket 2",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -744,22 +746,22 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Look at the cat. Circle the word.",
-       "form_prompt": "Look at the cat. Circle the word.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the thing to the left of the ball.",
+       "form_prompt": "Circle the thing to the left of the ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "below",
+       "answer": "1",
        "accept": [
-        "below"
+        "1"
        ],
-       "paper_answer": "below",
-       "answer_full": "below",
+       "paper_answer": "the apple",
+       "answer_full": "the apple",
        "points": 1,
-       "help": "Look at the cat. Circle the word.",
-       "read_aloud": "Look at the cat. Circle the word.",
+       "help": "Circle the thing to the left of the ball.",
+       "read_aloud": "Circle the thing to the left of the ball.",
        "model_boxes": false,
-       "answer_line": "The cat is below behind the table.",
+       "answer_line": "apple car",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -773,8 +775,8 @@
         "url": "/lessons/g1-language-of-position/",
         "slug": "g1-language-of-position",
         "week": "Week 2",
-        "problem": "You Do 5",
-        "helper": "table_scene"
+        "problem": "You Do 1",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -792,35 +794,43 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "True or false? A full turn ends where it started.",
-       "form_prompt": "True or false? A full turn ends where it started.",
+       "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
+       "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "True",
-       "accept": [
-        "True",
-        "true"
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
        ],
-       "paper_answer": "True",
-       "answer_full": "True",
+       "answer": "C",
+       "accept": [
+        "C",
+        "c"
+       ],
+       "paper_answer": "C",
+       "answer_full": "C (down)",
        "points": 1,
-       "help": "True or false? A full turn ends where it started.",
-       "read_aloud": "True or false? A full turn ends where it started.",
+       "help": "The arrow points up. It does a half turn. Circle the arrow after. Is it A, B, C or D?",
+       "read_aloud": "The arrow points up. It does a half turn. Circle the arrow after. Is it A, B, C or D?",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "A B C D",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g1/w02.html",
+        "cell": "youdo-6"
+       },
        "source_lesson": {
         "id": "G1_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/g1-describe-turns/",
         "slug": "g1-describe-turns",
         "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "facing_row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -838,25 +848,26 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence.",
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "half turn clockwise",
-        "quarter turn clockwise"
+        "full",
+        "half",
+        "quarter"
        ],
-       "answer": "a quarter turn clockwise",
+       "answer": "half",
        "accept": [
-        "a quarter turn clockwise"
+        "half"
        ],
-       "paper_answer": "a quarter turn clockwise",
-       "answer_full": "a quarter turn clockwise",
+       "paper_answer": "half",
+       "answer_full": "half",
        "points": 1,
-       "help": "Complete the sentence.",
-       "read_aloud": "Complete the sentence.",
+       "help": "Circle the turn. Is it full, half or quarter?",
+       "read_aloud": "Circle the turn. Is it full, half or quarter?",
        "model_boxes": false,
-       "answer_line": "half turn clockwise quarter turn clockwise",
+       "answer_line": "It is a ___ turn. full half quarter",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -870,8 +881,8 @@
         "url": "/lessons/g1-describe-turns/",
         "slug": "g1-describe-turns",
         "week": "Week 2",
-        "problem": "You Do 4",
-        "helper": "ba"
+        "problem": "You Do 1",
+        "helper": "before_after"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

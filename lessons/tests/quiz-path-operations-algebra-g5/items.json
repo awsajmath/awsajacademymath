@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
@@ -404,6 +405,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-1-step-function-machines",

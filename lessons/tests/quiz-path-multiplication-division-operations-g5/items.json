@@ -34,6 +34,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-add-and-subtract-integers",
@@ -53,7 +54,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -66,12 +67,6 @@
         "where": "quiz-path-multiplication-division-operations-g5 W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g5 W01 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -159,7 +154,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -375,6 +370,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-short-division",
@@ -753,6 +749,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-long-division-with-remainders",
@@ -1126,6 +1123,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-divide-by-10-100-and-1000",
@@ -1140,20 +1138,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 1,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g5 W04 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g5 W04 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g5 W04 6",
@@ -1162,7 +1148,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
@@ -1334,6 +1320,108 @@
        "ccss": [
         "4.OA.B.4"
        ],
+       "prompt": "List the factors of 43. Is 43 prime? Circle Yes or No.",
+       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 43",
+       "accept": [
+        "1; 43",
+        "1, 43"
+       ],
+       "paper_answer": "1, 43",
+       "answer_full": "1, 43. Yes, 43 is prime.",
+       "points": 1,
+       "help": "List the factors of 43. Is 43 prime? Circle Yes or No.",
+       "read_aloud": "List the factors of 43. Is 43 prime? Circle Yes or No.",
+       "model_boxes": false,
+       "answer_line": "Factors: ___ ___ Yes No",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w04.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Primes_to_100",
+        "title": "Primes to 100",
+        "url": "/lessons/g5-primes-to-100/",
+        "slug": "g5-primes-to-100",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": "arrays"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "13": "43"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.B.4"
+       ],
+       "prompt": "List the factors of 23. Is 23 prime? Circle Yes or No.",
+       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 23",
+       "accept": [
+        "1; 23",
+        "1, 23"
+       ],
+       "paper_answer": "1, 23",
+       "answer_full": "1, 23. Yes, 23 is prime.",
+       "points": 1,
+       "help": "List the factors of 23. Is 23 prime? Circle Yes or No.",
+       "read_aloud": "List the factors of 23. Is 23 prime? Circle Yes or No.",
+       "model_boxes": false,
+       "answer_line": "Factors: ___ ___ Yes No",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g5/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Primes_to_100",
+        "title": "Primes to 100",
+        "url": "/lessons/g5-primes-to-100/",
+        "slug": "g5-primes-to-100",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": "arrays"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "13": "23"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g5-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.OA.B.4"
+       ],
        "prompt": "Write the prime factors of 30. Use a factor tree.",
        "form_prompt": "Write the prime factors of 30. Use a factor tree. 30 = (a) ___ × (b) ___ × (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1356,103 +1444,6 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-g5/w04.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G5_Primes_to_100",
-        "title": "Primes to 100",
-        "url": "/lessons/g5-primes-to-100/",
-        "slug": "g5-primes-to-100",
-        "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": "factor_tree"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g5-w04-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Cross out the numbers that are not prime.",
-       "form_prompt": "Cross out the numbers that are not prime. Primes: (a) ___ (b) ___ (c) ___ (d) ___ (e) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "31; 37; 41; 43; 47",
-       "accept": [
-        "31; 37; 41; 43; 47",
-        "31, 37, 41, 43, 47"
-       ],
-       "paper_answer": "31, 37, 41, 43, 47",
-       "answer_full": "31, 37, 41, 43, 47",
-       "points": 1,
-       "help": "Cross out the numbers that are not prime.",
-       "read_aloud": "Cross out the numbers that are not prime.",
-       "model_boxes": false,
-       "answer_line": "Primes: ___ ___ ___ ___ ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g5/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G5_Primes_to_100",
-        "title": "Primes to 100",
-        "url": "/lessons/g5-primes-to-100/",
-        "slug": "g5-primes-to-100",
-        "week": "Week 4",
-        "problem": "You Do 5",
-        "helper": "grid100"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g5-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.OA.B.4"
-       ],
-       "prompt": "Complete the factor tree for 45.",
-       "form_prompt": "Complete the factor tree for 45. 45 = (a) ___ × (b) ___ × (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "45 → 9 × 5 → 3 × 3 × 5",
-       "accept": [
-        "45 → 9 × 5 → 3 × 3 × 5"
-       ],
-       "paper_answer": "45 → 9 × 5 → 3 × 3 × 5",
-       "answer_full": "45 → 9 × 5 → 3 × 3 × 5.",
-       "points": 1,
-       "help": "Complete the factor tree for 45. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete the factor tree for 45. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "45 = ___ × ___ × ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g5/w04.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -1461,7 +1452,7 @@
         "url": "/lessons/g5-primes-to-100/",
         "slug": "g5-primes-to-100",
         "week": "Week 4",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 2",
         "helper": "factor_tree"
        },
        "how": "as in the lesson, no number to change",

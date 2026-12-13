@@ -34,6 +34,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-numbers-to-1000000",
@@ -308,6 +309,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-number-line-to-10000000",
@@ -623,6 +625,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
@@ -1091,6 +1094,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-division-using-factors",
@@ -1481,6 +1485,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-solve-problems-with-division",
@@ -1858,6 +1863,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
@@ -2235,6 +2241,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
@@ -2280,7 +2287,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2348,12 +2355,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6.15",
+       "answer": "1.44",
        "accept": [
-        "6.15"
+        "1.44"
        ],
-       "paper_answer": "6.15",
-       "answer_full": "6.15",
+       "paper_answer": "1.44",
+       "answer_full": "1.44",
        "points": 1,
        "help": "Subtract in columns.",
        "read_aloud": "Subtract in columns.",
@@ -2372,15 +2379,15 @@
         "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
         "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
         "week": "W07",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "colsub"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2.18": "1.18",
-        "7.43": "7.33",
-        "5.25": "6.15"
+        "3.42": "5.42",
+        "5.86": "6.86",
+        "2.44": "1.44"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2661,6 +2668,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
@@ -3107,6 +3115,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multiply-and-divide-decimals-in-context",
@@ -3389,6 +3398,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-read-and-plot-coordinates",
@@ -3455,21 +3465,21 @@
        "ccss": [
         "5.G.A.1"
        ],
-       "prompt": "Find the point at (7, 2). Write its letter.",
-       "form_prompt": "Find the point at (7, 2). Write its letter.",
+       "prompt": "Write 2 more points on the line through A and B.",
+       "form_prompt": "Write 2 more points on the line through A and B.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "Q",
+       "answer": "Any",
        "accept": [
-        "Q",
-        "q"
+        "Any",
+        "any"
        ],
-       "paper_answer": "Q",
-       "answer_full": "Q",
+       "paper_answer": "Any",
+       "answer_full": "Any (x, 5), for example (6, 5) and (9, 5).",
        "points": 1,
-       "help": "Find the point at (7, 2). Write its letter.",
-       "read_aloud": "Find the point at (7, 2). Write its letter.",
+       "help": "Write 2 more points on the line through A and B.",
+       "read_aloud": "Write 2 more points on the line through A and B.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3485,7 +3495,7 @@
         "url": "/lessons/g4-read-and-plot-coordinates/",
         "slug": "g4-read-and-plot-coordinates",
         "week": "W10",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
@@ -3613,6 +3623,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-the-first-quadrant",
@@ -3775,21 +3786,20 @@
        "ccss": [
         "5.G.A.1"
        ],
-       "prompt": "Write 2 more points on the line through A and B.",
-       "form_prompt": "Write 2 more points on the line through A and B.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Plot the 3 points. Join them. Write the next point.",
+       "form_prompt": "Plot the 3 points. Join them. Write the next point. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Any",
+       "answer": "1",
        "accept": [
-        "Any",
-        "any"
+        "1"
        ],
-       "paper_answer": "Any",
-       "answer_full": "Any (x, 5), for example (6, 5) and (9, 5).",
+       "paper_answer": "A straight line",
+       "answer_full": "A straight line. Next: (7, 8).",
        "points": 1,
-       "help": "Write 2 more points on the line through A and B.",
-       "read_aloud": "Write 2 more points on the line through A and B.",
+       "help": "Plot the 3 points. Join them. Write the next point.",
+       "read_aloud": "Plot the 3 points. Join them. Write the next point.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3805,7 +3815,7 @@
         "url": "/lessons/g4-read-and-plot-coordinates/",
         "slug": "g4-read-and-plot-coordinates",
         "week": "W10",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
@@ -3886,6 +3896,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-add-and-subtract-simple-fractions",
@@ -3998,20 +4009,21 @@
        "ccss": [
         "5.G.A.1"
        ],
-       "prompt": "Plot the 3 points. Join them. Write the next point.",
-       "form_prompt": "Plot the 3 points. Join them. Write the next point. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
+       "form_prompt": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "D",
        "accept": [
-        "1"
+        "D",
+        "d"
        ],
-       "paper_answer": "A straight line",
-       "answer_full": "A straight line. Next: (7, 8).",
+       "paper_answer": "D",
+       "answer_full": "D (1, 5)",
        "points": 1,
-       "help": "Plot the 3 points. Join them. Write the next point.",
-       "read_aloud": "Plot the 3 points. Join them. Write the next point.",
+       "help": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
+       "read_aloud": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4027,7 +4039,7 @@
         "url": "/lessons/g4-read-and-plot-coordinates/",
         "slug": "g4-read-and-plot-coordinates",
         "week": "W10",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
@@ -4108,6 +4120,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-add-and-subtract-any-two-fractions",
@@ -4453,6 +4466,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-multi-step-problems",
@@ -4517,7 +4531,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4576,22 +4590,29 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "5 1/4",
-       "accept": [
-        "5 1/4"
+       "kind": "choice",
+       "choices": [
+        "a) 4 1/2",
+        "b) 3/24",
+        "c) 18/24",
+        "d) 3 1/4"
        ],
-       "paper_answer": "5 1/4",
-       "answer_full": "5 1/4",
+       "answer": "a) 4 1/2",
+       "accept": [
+        "a) 4 1/2",
+        "a",
+        "4 1/2"
+       ],
+       "paper_answer": "a) 4 1/2",
+       "answer_full": "a) 4 1/2 (18/4 = 4 2/4 = 4 1/2)",
        "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
+       "help": "Circle the answer. Is it a) 4 1/2, b) 3/24, c) 18/24 or d) 3 1/4?",
+       "read_aloud": "Circle the answer. Is it a) 4 1/2, b) 3/24, c) 18/24 or d) 3 1/4?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) 4 1/2 b) 3/24 c) 18/24 d) 3 1/4",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4605,8 +4626,8 @@
         "url": "/lessons/g5-multiply-fractions-by-integers/",
         "slug": "g5-multiply-fractions-by-integers",
         "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "problem": "You Do 4",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4782,21 +4803,21 @@
        "ccss": [
         "5.G.A.1"
        ],
-       "prompt": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
-       "form_prompt": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
+       "prompt": "Write 2 more points on the line through A and B.",
+       "form_prompt": "Write 2 more points on the line through A and B.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "D",
+       "answer": "Any",
        "accept": [
-        "D",
-        "d"
+        "Any",
+        "any"
        ],
-       "paper_answer": "D",
-       "answer_full": "D (1, 5)",
+       "paper_answer": "Any",
+       "answer_full": "Any (x, 5), for example (6, 5) and (9, 5).",
        "points": 1,
-       "help": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
-       "read_aloud": "3 vertices of a square are plotted. Plot the 4th vertex. Write it.",
+       "help": "Write 2 more points on the line through A and B.",
+       "read_aloud": "Write 2 more points on the line through A and B.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4812,7 +4833,7 @@
         "url": "/lessons/g4-read-and-plot-coordinates/",
         "slug": "g4-read-and-plot-coordinates",
         "week": "W10",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
@@ -4837,6 +4858,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
@@ -5214,6 +5236,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-fraction-of-an-amount",
@@ -5540,6 +5563,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-decimal-and-fraction-equivalents",
@@ -5594,7 +5618,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -5806,6 +5830,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-metric-measures",
@@ -6137,6 +6162,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-miles-and-kilometres",
@@ -6484,6 +6510,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-cubic-centimetres",
@@ -6703,6 +6730,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-volume-counting-cubes",
@@ -6972,6 +7000,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-volume-of-composite-solids",
@@ -7204,6 +7233,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-the-mean",
@@ -7478,6 +7508,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-line-graphs",
@@ -7757,6 +7788,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
@@ -7986,6 +8018,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-order-of-operations",
@@ -8271,6 +8304,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
@@ -8644,6 +8678,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-form-ordered-pairs-from-corresponding-terms",
@@ -8925,6 +8960,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
@@ -9302,6 +9338,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
@@ -9628,6 +9665,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-and-divide-decimals-missing-values",
@@ -9854,6 +9892,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-consolidation-of-arithmetic",

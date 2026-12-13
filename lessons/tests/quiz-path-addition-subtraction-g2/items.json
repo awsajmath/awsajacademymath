@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-add-and-subtract-1s",
@@ -399,6 +400,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-add-1s-across-a-10",
@@ -541,58 +543,6 @@
        "ccss": [
         "2.NBT.B.5"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 83 − 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "79",
-       "accept": [
-        "79"
-       ],
-       "paper_answer": "79",
-       "answer_full": "79",
-       "points": 1,
-       "help": "Complete. What is 83 minus 4?",
-       "read_aloud": "Complete. What is 83 minus 4?",
-       "model_boxes": false,
-       "answer_line": "83 − 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g2/w02.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Subtract_1s_across_a_10",
-        "title": "Subtract 1s across a 10",
-        "url": "/lessons/g2-subtract-1s-across-a-10/",
-        "slug": "g2-subtract-1s-across-a-10",
-        "week": "Week 2",
-        "problem": "You Do 1",
-        "helper": "J"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "4",
-        "63": "83",
-        "58": "79"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g2-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.B.5"
-       ],
        "prompt": "Complete the jumps.",
        "form_prompt": "Complete the jumps. 381 − 3 = ___",
        "form": "as on paper",
@@ -614,7 +564,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-addition-subtraction-g2/w02.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G2_Subtract_1s_across_a_10",
@@ -632,6 +582,59 @@
         "371": "381",
         "3": "2",
         "367": "378"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g2-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "prompt": "Complete the jumps.",
+       "form_prompt": "Complete the jumps. 381 − 5 = ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "−1, −4",
+       "accept": [
+        "−1, −4"
+       ],
+       "paper_answer": "−1, −4",
+       "answer_full": "−1, −4. 376.",
+       "points": 1,
+       "help": "Complete the jumps. What is 381 minus 5?",
+       "read_aloud": "Complete the jumps. What is 381 minus 5?",
+       "model_boxes": false,
+       "answer_line": "381 − 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g2/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "slug": "g2-subtract-1s-across-a-10",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "J"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "5",
+        "371": "381",
+        "3": "4",
+        "367": "376"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -753,6 +756,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-subtract-two-numbers-no-exchange",
@@ -1103,6 +1107,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-add-2-digit-and-3-digit-numbers",
@@ -1467,6 +1472,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-add-up-to-four-two-digit-numbers",

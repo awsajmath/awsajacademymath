@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-compare-size",
@@ -53,7 +54,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 10,
       "findings": [
        {
         "level": "WARN",
@@ -87,6 +88,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-path-measurement-pk W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-measurement-pk W01 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -111,7 +118,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -251,7 +258,7 @@
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -323,8 +330,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the brick; “It went down",
-       "answer_full": "the brick; “It went down. It is lower.”",
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (its side is lower)",
        "points": 1,
        "help": "Circle the heavier object.",
        "read_aloud": "Circle the heavier object.",
@@ -343,7 +350,7 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -362,8 +369,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the lighter object.",
+       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -371,11 +378,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the bucket",
-       "answer_full": "the bucket (its side is lower)",
+       "paper_answer": "the teddy",
+       "answer_full": "the teddy (its side is higher)",
        "points": 1,
-       "help": "Circle the heavier object.",
-       "read_aloud": "Circle the heavier object.",
+       "help": "Circle the lighter object.",
+       "read_aloud": "Circle the lighter object.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -391,7 +398,7 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "Week 1",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -416,6 +423,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-explore-capacity",

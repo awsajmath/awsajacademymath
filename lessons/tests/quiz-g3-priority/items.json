@@ -34,6 +34,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-multiplication-equal-groups",
@@ -361,6 +362,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-link-multiplication-and-division",
@@ -788,6 +790,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-the-2-4-and-8-times-tables",
@@ -1228,6 +1231,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-multiply-and-divide-by-6",
@@ -1612,6 +1616,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-the-3-6-and-9-times-tables",
@@ -1981,6 +1986,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-12-times-table-and-division-facts",
@@ -2266,23 +2272,29 @@
        "ccss": [
         "3.OA.A.4"
        ],
-       "prompt": "Find the missing numbers.",
-       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "70; 45",
-       "accept": [
-        "70; 45",
-        "70, 45"
+       "prompt": "Circle all the factors of 8.",
+       "form_prompt": "Circle all the factors of 8.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "8",
+        "5",
+        "2",
+        "4",
+        "1",
+        "3"
        ],
-       "paper_answer": "45",
-       "answer_full": "70 · 45",
+       "answer": "1, 2, 4 and 8",
+       "accept": [
+        "1, 2, 4 and 8"
+       ],
+       "paper_answer": "1, 2, 4 and 8",
+       "answer_full": "1, 2, 4 and 8",
        "points": 1,
-       "help": "Find the missing numbers. What number is missing in box divided by 7 equals 10? What number is missing in box divided by 9 equals 5?",
-       "read_aloud": "Find the missing numbers. What number is missing in box divided by 7 equals 10? What number is missing in box divided by 9 equals 5?",
+       "help": "Circle all the factors of 8.",
+       "read_aloud": "Circle all the factors of 8.",
        "model_boxes": false,
-       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
+       "answer_line": "8 5 2 4 1 3",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2293,10 +2305,10 @@
         "url": "/lessons/g3-factor-pairs/",
         "slug": "g3-factor-pairs",
         "week": "W06",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -2418,6 +2430,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-use-factor-pairs",
@@ -2432,7 +2445,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -2454,12 +2467,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W07 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g3-priority W07 3",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
@@ -2472,7 +2479,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2483,23 +2490,23 @@
        "ccss": [
         "3.OA.B.5"
        ],
-       "prompt": "Find the missing numbers.",
-       "form_prompt": "Find the missing numbers. 3 × (a) ___ = 18 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
+       "prompt": "Find 8 × 6. Split 6 into 3 × 2.",
+       "form_prompt": "Find 8 × 6. Split 6 into 3 × 2. 8 × 3 = (a) ___ (b) ___ × 2 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 45",
+       "answer": "2; 4; 24; 48",
        "accept": [
-        "6; 45",
-        "6, 45"
+        "2; 4; 24; 48",
+        "2, 4, 24, 48"
        ],
-       "paper_answer": "45",
-       "answer_full": "6; 45",
+       "paper_answer": "48",
+       "answer_full": "8 × 3 = 24; 24 × 2 = 48, so 8 × 6 = 48",
        "points": 1,
-       "help": "Find the missing numbers. What number is missing in 3 times box equals 18? What number is missing in box divided by 9 equals 5?",
-       "read_aloud": "Find the missing numbers. What number is missing in 3 times box equals 18? What number is missing in box divided by 9 equals 5?",
+       "help": "Find 8 × 6. Split 6 into 3 × 2. What is 8 times 3? What numbers are missing in the number sentence?",
+       "read_aloud": "Find 8 × 6. Split 6 into 3 × 2. What is 8 times 3? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "3 × ___ = 18 ___ ÷ 9 = 5",
+       "answer_line": "8 × 3 = ___ ___ × 2 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2510,7 +2517,7 @@
         "url": "/lessons/g3-use-factor-pairs/",
         "slug": "g3-use-factor-pairs",
         "week": "W07",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -2530,41 +2537,42 @@
         "3.OA.A.3",
         "3.OA.D.8"
        ],
-       "prompt": "2 shirts. 2 caps. How many combinations?",
-       "form_prompt": "2 shirts. 2 caps. How many combinations? 2 × 2 = ___",
+       "prompt": "5 shirts. 4 caps. How many combinations?",
+       "form_prompt": "5 shirts. 4 caps. How many combinations? 5 × 4 = ___ combinations",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "20",
        "accept": [
-        "4"
+        "20"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "20",
+       "answer_full": "20",
        "points": 1,
-       "help": "2 shirts. 2 caps. How many combinations? What is 2 times 2?",
-       "read_aloud": "2 shirts. 2 caps. How many combinations? What is 2 times 2?",
+       "help": "5 shirts. 4 caps. How many combinations?",
+       "read_aloud": "5 shirts. 4 caps. How many combinations?",
        "model_boxes": false,
-       "answer_line": "2 × 2 = ___",
+       "answer_line": "5 × 4 = ___ combinations",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w07.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
         "url": "/lessons/g3-correspondence-problems/",
         "slug": "g3-correspondence-problems",
         "week": "W07",
-        "problem": "You Do 1",
-        "helper": "sets"
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2693,6 +2701,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-partition-shapes-into-equal-areas",
@@ -3145,6 +3154,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-compare-and-order-non-unit-fractions",
@@ -3595,6 +3605,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-round-to-the-nearest-10",
@@ -3762,23 +3773,22 @@
        "ccss": [
         "3.OA.A.4"
        ],
-       "prompt": "Find the missing numbers.",
-       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "70; 45",
+       "answer": "6",
        "accept": [
-        "70; 45",
-        "70, 45"
+        "6"
        ],
-       "paper_answer": "45",
-       "answer_full": "70 · 45",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Find the missing numbers. What number is missing in box divided by 7 equals 10? What number is missing in box divided by 9 equals 5?",
-       "read_aloud": "Find the missing numbers. What number is missing in box divided by 7 equals 10? What number is missing in box divided by 9 equals 5?",
+       "help": "Find the missing number. What number is missing in 3 times box equals 18?",
+       "read_aloud": "Find the missing number. What number is missing in 3 times box equals 18?",
        "model_boxes": false,
-       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
+       "answer_line": "3 × ___ = 18",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3789,7 +3799,7 @@
         "url": "/lessons/g3-factor-pairs/",
         "slug": "g3-factor-pairs",
         "week": "W06",
-        "problem": "You Do 4",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -3814,6 +3824,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-round-to-the-nearest-100",
@@ -3823,7 +3834,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -3848,16 +3859,10 @@
         "where": "quiz-g3-priority W11 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W11 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -3982,8 +3987,8 @@
         "3.OA.A.3",
         "3.OA.D.8"
        ],
-       "prompt": "Count the combinations.",
-       "form_prompt": "Count the combinations. 2 × 5 = ___",
+       "prompt": "5 shirts. 2 caps. How many combinations?",
+       "form_prompt": "5 shirts. 2 caps. How many combinations? 5 × 2 = ___ combinations",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -3994,29 +3999,30 @@
        "paper_answer": "10",
        "answer_full": "10",
        "points": 1,
-       "help": "Count the combinations. What is 2 times 5?",
-       "read_aloud": "Count the combinations. What is 2 times 5?",
+       "help": "5 shirts. 2 caps. How many combinations?",
+       "read_aloud": "5 shirts. 2 caps. How many combinations?",
        "model_boxes": false,
-       "answer_line": "2 × 5 = ___",
+       "answer_line": "5 × 2 = ___ combinations",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w11.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Correspondence_problems",
         "title": "Correspondence problems",
         "url": "/lessons/g3-correspondence-problems/",
         "slug": "g3-correspondence-problems",
         "week": "W07",
-        "problem": "You Do 2",
-        "helper": "combo_table"
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "3": "2",
+        "4": "5",
+        "12": "10"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4036,6 +4042,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-round-to-the-nearest-10-100-or-1000",
@@ -4137,22 +4144,22 @@
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round 27 to the nearest 10.",
-       "form_prompt": "Round 27 to the nearest 10. 27 rounds to ___",
+       "prompt": "Round 45 to the nearest 10.",
+       "form_prompt": "Round 45 to the nearest 10. 45 rounds to ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "50",
        "accept": [
-        "30"
+        "50"
        ],
-       "paper_answer": "30",
-       "answer_full": "30",
+       "paper_answer": "50",
+       "answer_full": "50 (a 5 goes to the next ten)",
        "points": 1,
-       "help": "Round 27 to the nearest 10.",
-       "read_aloud": "Round 27 to the nearest 10.",
+       "help": "Round 45 to the nearest 10.",
+       "read_aloud": "Round 45 to the nearest 10.",
        "model_boxes": false,
-       "answer_line": "27 rounds to ___",
+       "answer_line": "45 rounds to ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4166,7 +4173,7 @@
         "url": "/lessons/g3-round-to-the-nearest-10/",
         "slug": "g3-round-to-the-nearest-10",
         "week": "W10",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "rline"
        },
        "how": "as in the lesson, no number to change",
@@ -4245,6 +4252,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-add-two-4-digit-numbers-one-exchange",
@@ -4460,6 +4468,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
@@ -4620,37 +4629,35 @@
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round 23 to the nearest 10.",
-       "form_prompt": "Round 23 to the nearest 10. 23 rounds to ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Round each number to the nearest 10. Write it in the box.",
+       "form_prompt": "Round each number to the nearest 10. Write it in the box. 34 → (a) ___ 145 → (b) ___ 898 → (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "20",
+       "answer": "30 ·; 150 ·; 900",
        "accept": [
-        "20"
+        "30 ·; 150 ·; 900",
+        "30 ·, 150 ·, 900"
        ],
-       "paper_answer": "20",
-       "answer_full": "20",
+       "paper_answer": "34 → 30",
+       "answer_full": "34 → 30 · 145 → 150 · 898 → 900",
        "points": 1,
-       "help": "Round 23 to the nearest 10.",
-       "read_aloud": "Round 23 to the nearest 10.",
+       "help": "Round each number to the nearest 10. Write it in the box.",
+       "read_aloud": "Round each number to the nearest 10. Write it in the box.",
        "model_boxes": false,
-       "answer_line": "23 rounds to ___",
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "34 → ___ 145 → ___ 898 → ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w14.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Round_to_the_nearest_10",
         "title": "Round to the nearest 10",
         "url": "/lessons/g3-round-to-the-nearest-10/",
         "slug": "g3-round-to-the-nearest-10",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "rline"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4674,6 +4681,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
@@ -4943,6 +4951,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
@@ -5157,6 +5166,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-multiply-by-10",
@@ -5210,44 +5220,41 @@
        "ccss": [
         "3.NBT.A.3"
        ],
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
+       "prompt": "Work out 20 × 5.",
+       "form_prompt": "Work out 20 × 5. 20 × 5 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "420",
+       "answer": "100",
        "accept": [
-        "420"
+        "100"
        ],
-       "paper_answer": "420",
-       "answer_full": "420",
+       "paper_answer": "100",
+       "answer_full": "100",
        "points": 1,
-       "help": "Multiply.",
-       "read_aloud": "Multiply.",
+       "help": "Work out 20 × 5. What is 20 times 5?",
+       "read_aloud": "Work out 20 × 5. What is 20 times 5?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "20 × 5 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w17.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
         "slug": "g3-multiply-by-10",
         "week": "W17",
-        "problem": "You Do 4",
-        "helper": "vcol"
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "5": "6",
-        "60": "70",
-        "300": "420"
+        "4": "5",
+        "50": "20",
+        "200": "100"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5422,6 +5429,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
@@ -5794,6 +5802,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-compare-areas",
@@ -6073,6 +6082,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-distributive-and-additive-area",
@@ -6192,20 +6202,20 @@
        "ccss": [
         "3.MD.D.8"
        ],
-       "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. Perimeter = ___ cm",
+       "prompt": "Each side is 4 cm. Find the perimeter.",
+       "form_prompt": "Each side is 4 cm. Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "16",
        "accept": [
-        "8"
+        "16"
        ],
-       "paper_answer": "8 cm",
-       "answer_full": "8 cm",
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm (4 + 4 + 4 + 4)",
        "points": 1,
-       "help": "Find the perimeter.",
-       "read_aloud": "Find the perimeter.",
+       "help": "Each side is 4 cm. Find the perimeter.",
+       "read_aloud": "Each side is 4 cm. Find the perimeter.",
        "model_boxes": false,
        "answer_line": "Perimeter = ___ cm",
        "scoring": "auto",
@@ -6221,8 +6231,8 @@
         "url": "/lessons/g2-what-is-perimeter/",
         "slug": "g2-what-is-perimeter",
         "week": "W20",
-        "problem": "You Do 2",
-        "helper": "grid_shape"
+        "problem": "Exit ticket 1",
+        "helper": "rect_lab"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6448,6 +6458,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-perimeter-of-rectilinear-shapes",
@@ -6477,7 +6488,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -6488,6 +6499,12 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W21 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W21 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -6612,22 +6629,22 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "Write the number the arrow points to.",
-       "form_prompt": "Write the number the arrow points to.",
+       "prompt": "Find what each interval is worth.",
+       "form_prompt": "Find what each interval is worth. Each interval is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "20",
        "accept": [
-        "30"
+        "20"
        ],
-       "paper_answer": "30",
-       "answer_full": "30",
+       "paper_answer": "20",
+       "answer_full": "20",
        "points": 1,
-       "help": "Write the number the arrow points to. What number is missing in box?",
-       "read_aloud": "Write the number the arrow points to. What number is missing in box?",
+       "help": "Find what each interval is worth. What is each interval?",
+       "read_aloud": "Find what each interval is worth. What is each interval?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Each interval is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6641,15 +6658,12 @@
         "url": "/lessons/g2-use-scales/",
         "slug": "g2-use-scales",
         "week": "W21",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "nline"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "3",
-        "40": "30"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6872,6 +6886,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
@@ -6891,7 +6906,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -6902,12 +6917,6 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W22 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W22 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -7034,22 +7043,23 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "Find the total volume of water.",
-       "form_prompt": "Find the total volume of water. 30 mL + 50 mL = ___ mL",
+       "prompt": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
+       "form_prompt": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "measure",
        "choices": [],
-       "answer": "80",
+       "answer": "97 mL",
        "accept": [
-        "80"
+        "97 mL",
+        "97"
        ],
-       "paper_answer": "80 mL",
-       "answer_full": "80 mL",
+       "paper_answer": "97 mL",
+       "answer_full": "97 mL",
        "points": 1,
-       "help": "Find the total volume of water.",
-       "read_aloud": "Find the total volume of water.",
+       "help": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
+       "read_aloud": "A jug has 75 mL. Ali adds 22 mL. Add in columns.",
        "model_boxes": false,
-       "answer_line": "30 mL + 50 mL = ___ mL",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7063,12 +7073,16 @@
         "url": "/lessons/g1-four-operations-with-volume-and-capacity/",
         "slug": "g1-four-operations-with-volume-and-capacity",
         "week": "W22",
-        "problem": "You Do 1",
-        "helper": "bk"
+        "problem": "You Do 4",
+        "helper": "col_sum"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "32": "22",
+        "45": "75",
+        "77": "97"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7190,10 +7204,11 @@
      "key": "quiz-g3-priority/w23-key.pdf",
      "html": "quiz-g3-priority/w23.html",
      "key_html": "quiz-g3-priority/w23-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-calculate-with-money-us-dollars-cents",
@@ -7213,20 +7228,14 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W23",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W23",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g3-priority W23",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -7236,18 +7245,73 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W23 3",
+        "where": "quiz-g3-priority W23 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W23 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 5
      },
      "items": [
       {
        "id": "quiz-g3-priority-w23-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "Subtract in columns. 845 dh − 378 dh",
+       "form_prompt": "Subtract in columns. 845 dh − 378 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 67",
+       "accept": [
+        "4; 67",
+        "4, 67"
+       ],
+       "paper_answer": "467 dh = QR 4 and 67 dh",
+       "answer_full": "467 dh = QR 4 and 67 dh",
+       "points": 1,
+       "help": "Subtract in columns. 845 dh − 378 dh.",
+       "read_aloud": "Subtract in columns. 845 dh − 378 dh.",
+       "model_boxes": false,
+       "answer_line": "= QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w23.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Calculate_with_money",
+        "title": "Calculate with money (US: dollars & cents)",
+        "url": "/lessons/g3-calculate-with-money-us-dollars-cents/",
+        "slug": "g3-calculate-with-money-us-dollars-cents",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-priority-w23-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7291,8 +7355,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w23-2",
-       "n": 2,
+       "id": "quiz-g3-priority-w23-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 22,
@@ -7323,7 +7387,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w23.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
@@ -7345,8 +7409,8 @@
        }
       },
       {
-       "id": "quiz-g3-priority-w23-3",
-       "n": 3,
+       "id": "quiz-g3-priority-w23-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -7379,7 +7443,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g3-priority/w23.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G3_Area_as_multiplication",
@@ -7412,6 +7476,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-hours-minutes-and-seconds",
@@ -7421,7 +7486,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -7444,12 +7509,6 @@
        {
         "level": "WARN",
         "where": "quiz-g3-priority W24 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W24 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -7521,22 +7580,23 @@
        "ccss": [
         "3.MD.A.2"
        ],
-       "prompt": "How much more water is in A than in B?",
-       "form_prompt": "How much more water is in A than in B? 70 mL − 20 mL = ___ mL",
+       "prompt": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
+       "form_prompt": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "measure",
        "choices": [],
-       "answer": "50",
+       "answer": "97 mL",
        "accept": [
-        "50"
+        "97 mL",
+        "97"
        ],
-       "paper_answer": "50 mL",
-       "answer_full": "50 mL",
+       "paper_answer": "97 mL",
+       "answer_full": "97 mL",
        "points": 1,
-       "help": "How much more water is in A than in B?",
-       "read_aloud": "How much more water is in A than in B?",
+       "help": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
+       "read_aloud": "A jug has 55 mL. Ali adds 42 mL. Add in columns.",
        "model_boxes": false,
-       "answer_line": "70 mL − 20 mL = ___ mL",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7550,12 +7610,16 @@
         "url": "/lessons/g1-four-operations-with-volume-and-capacity/",
         "slug": "g1-four-operations-with-volume-and-capacity",
         "week": "W22",
-        "problem": "You Do 2",
-        "helper": "bk"
+        "problem": "You Do 4",
+        "helper": "col_sum"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "32": "42",
+        "45": "55",
+        "77": "97"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7629,6 +7693,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-tell-the-time-to-the-minute",
@@ -7789,21 +7854,21 @@
         "3.MD.A.1"
        ],
        "prompt": "Find the duration.",
-       "form_prompt": "Find the duration. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Find the duration. ___ minutes",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "45",
        "accept": [
-        "1"
+        "45"
        ],
-       "paper_answer": "30",
-       "answer_full": "30",
+       "paper_answer": "45",
+       "answer_full": "45",
        "points": 1,
-       "help": "Find the duration.",
-       "read_aloud": "Find the duration.",
+       "help": "Find the duration. How many minutes?",
+       "read_aloud": "Find the duration. How many minutes?",
        "model_boxes": false,
-       "answer_line": "From 6:00 to 6:30 is ___ minutes.",
+       "answer_line": "___ minutes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7817,8 +7882,8 @@
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
         "slug": "g2-hours-and-minutes-use-start-and-end-times",
         "week": "W25",
-        "problem": "You Do 1",
-        "helper": "se_clocks"
+        "problem": "You Do 2",
+        "helper": "se_digital"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7999,6 +8064,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-interpret-charts",
@@ -8322,6 +8388,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-measure-to-the-half-and-quarter-inch",
@@ -8591,6 +8658,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-polygons",
@@ -8867,6 +8935,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-quadrilaterals",
@@ -9193,6 +9262,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",

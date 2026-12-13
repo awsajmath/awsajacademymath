@@ -4,10 +4,10 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **759 quizzes, 3780 questions** (2596 on the week's lessons, 1184 review).
-- Numbers changed: 852; the lesson problem as printed (no number to change): 2928.
-- Problem source: 3226 use a lesson problem no other assessment uses; 74 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 480 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4252 WARN. Layout (check_test_layout.py): 0 FAIL, 1332 WARN.
+- **760 quizzes, 3787 questions** (2601 on the week's lessons, 1186 review).
+- Numbers changed: 867; the lesson problem as printed (no number to change): 2920.
+- Problem source: 3258 use a lesson problem no other assessment uses; 46 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 483 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4248 WARN. Layout (check_test_layout.py): 0 FAIL, 1335 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -16,8 +16,8 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
 | K | 29 quizzes, 140 q | 30 quizzes, 137 q | 30 quizzes, 128 q |
 | G1 | 24 quizzes, 114 q | 25 quizzes, 111 q | 24 quizzes, 103 q |
-| G2 | 29 quizzes, 145 q | 29 quizzes, 135 q | 29 quizzes, 127 q |
-| G3 | 30 quizzes, 155 q | 30 quizzes, 144 q | 28 quizzes, 130 q |
+| G2 | 29 quizzes, 146 q | 29 quizzes, 136 q | 29 quizzes, 128 q |
+| G3 | 30 quizzes, 157 q | 30 quizzes, 145 q | 29 quizzes, 133 q |
 | G4 | 31 quizzes, 185 q | 30 quizzes, 174 q | 30 quizzes, 165 q |
 | G5 | 32 quizzes, 153 q | 32 quizzes, 144 q | 29 quizzes, 122 q |
 
@@ -28,8 +28,8 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 | Counting and Place Value | 38 | 231 | PK (13), K (9), G1 (4), G2 (4), G3 (2), G4 (4), G5 (2) |
 | Addition and Subtraction | 20 | 120 | PK (1), K (6), G1 (4), G2 (5), G3 (2), G4 (2) |
 | Multiplication and Division | 18 | 111 | PK (1), K (1), G2 (3), G3 (4), G4 (5), G5 (4) |
-| Fractions, Decimals and Percentages | 22 | 130 | K (1), G1 (3), G2 (1), G3 (1), G4 (7), G5 (9) |
-| Measurement | 25 | 149 | PK (2), K (2), G1 (2), G2 (7), G3 (5), G4 (4), G5 (3) |
+| Fractions, Decimals and Percentages | 22 | 126 | K (1), G1 (3), G2 (1), G3 (1), G4 (7), G5 (9) |
+| Measurement | 25 | 151 | PK (2), K (2), G1 (2), G2 (7), G3 (5), G4 (4), G5 (3) |
 | Geometry | 12 | 80 | PK (2), K (2), G1 (2), G2 (1), G3 (1), G4 (3), G5 (1) |
 | Statistics and Data | 5 | 30 | G1 (1), G2 (1), G3 (1), G4 (1), G5 (1) |
 | Operations and Algebra | 5 | 34 | G2 (1), G3 (1), G4 (1), G5 (2) |
@@ -54,13 +54,13 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-g1-priority` w25: took in week(s) 33
 - `quiz-g1-essential` w13: took in week(s) 14
 - `quiz-g1-essential` w25: took in week(s) 32
-- `quiz-g3-essential` w22: took in week(s) 23
 - `quiz-path-counting-place-value-g4` w04: took in week(s) 5
 - `quiz-path-counting-place-value-g5` w02: took in week(s) 3
 - `quiz-path-addition-subtraction-g1` w04: took in week(s) 5
 - `quiz-path-multiplication-division-operations-g2` w03: took in week(s) 4
 - `quiz-path-multiplication-division-operations-g3` w04: took in week(s) 5
 - `quiz-path-fractions-decimals-percentages-g3` w01: took in week(s) 2
+- `quiz-path-measurement-g2` w07: took in week(s) 8
 - `quiz-path-geometry-pk` w02: took in week(s) 3
 - `quiz-path-geometry-k` w02: took in week(s) 3
 - `quiz-path-geometry-g1` w02: took in week(s) 3
@@ -102,7 +102,6 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-path-measurement-k`: k-days-of-the-week (no problem that makes a quiz item)
 - `quiz-path-measurement-k`: optional steps not used: 6
 - `quiz-path-measurement-g1`: optional steps not used: 3
-- `quiz-path-measurement-g2`: g2-find-change-us-dollars-cents (no problem that makes a quiz item)
 - `quiz-path-measurement-g2`: optional steps not used: 5
 - `quiz-path-measurement-g3`: optional steps not used: 14
 - `quiz-path-measurement-g4`: optional steps not used: 6

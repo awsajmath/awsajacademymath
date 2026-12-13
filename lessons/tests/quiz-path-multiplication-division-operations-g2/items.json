@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-multiplication-equal-groups",
@@ -392,6 +393,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-multiples-of-2",
@@ -451,7 +453,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 6
+      "layout_warn": 2
      },
      "items": [
       {
@@ -558,6 +560,55 @@
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "prompt": "Count in 10s. Fill in the missing numbers.",
+       "form_prompt": "Count in 10s. Fill in the missing numbers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "30, 50, 60, 80",
+       "accept": [
+        "30, 50, 60, 80"
+       ],
+       "paper_answer": "30, 50, 60, 80",
+       "answer_full": "30, 50, 60, 80",
+       "points": 1,
+       "help": "Count in 10s. Fill in the missing numbers.",
+       "read_aloud": "Count in 10s. Fill in the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiples_of_5_and_10",
+        "title": "Multiples of 5 and 10",
+        "url": "/lessons/g2-multiples-of-5-and-10/",
+        "slug": "g2-multiples-of-5-and-10",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "track4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g2-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2",
+        "2.OA.C.4"
+       ],
        "prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
        "form_prompt": "Is 90 a multiple of 5? Is it a multiple of 10? How do you know?",
        "form": "as on paper",
@@ -602,56 +653,6 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g2-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.2",
-        "2.OA.C.4"
-       ],
-       "prompt": "Circle the multiples of 5: 45, 52, 70, 63.",
-       "form_prompt": "Circle the multiples of 5: 45, 52, 70, 63. (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "45; 70",
-       "accept": [
-        "45; 70",
-        "45, 70"
-       ],
-       "paper_answer": "45 and 70",
-       "answer_full": "45 and 70",
-       "points": 1,
-       "help": "Circle the multiples of 5: 45, 52, 70, 63.",
-       "read_aloud": "Circle the multiples of 5: 45, 52, 70, 63.",
-       "model_boxes": false,
-       "answer_line": "___ and ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g2/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Multiples_of_5_and_10",
-        "title": "Multiples of 5 and 10",
-        "url": "/lessons/g2-multiples-of-5-and-10/",
-        "slug": "g2-multiples-of-5-and-10",
-        "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-path-multiplication-division-operations-g2-w02-5",
        "n": 5,
        "section": "week",
@@ -659,23 +660,23 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. (a) ___ groups of 3 (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "There are 4 equal groups of 3. Write the addition and the multiplication.",
+       "form_prompt": "There are 4 equal groups of 3. Write the addition and the multiplication. 3 + 3 + 3 + 3 = (a) ___ (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; . 2; 6",
+       "answer": "1; 2 · 4; 12",
        "accept": [
-        "2; . 2; 6",
-        "2, . 2, 6"
+        "1; 2 · 4; 12",
+        "1, 2 · 4, 12"
        ],
-       "paper_answer": "6",
-       "answer_full": "2 groups of 3. 2 × 3 = 6",
+       "paper_answer": "12",
+       "answer_full": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12",
        "points": 1,
-       "help": "Complete. What numbers are missing in the number sentence?",
-       "read_aloud": "Complete. What numbers are missing in the number sentence?",
+       "help": "There are 4 equal groups of 3. Write the addition and the multiplication. What is 3 plus 3 plus 3 plus 3? What numbers are missing in the number sentence?",
+       "read_aloud": "There are 4 equal groups of 3. Write the addition and the multiplication. What is 3 plus 3 plus 3 plus 3? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "___ groups of 3 ___ × 3 = ___",
+       "answer_line": "3 + 3 + 3 + 3 = ___ ___ × 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -689,7 +690,7 @@
         "url": "/lessons/g2-multiply-by-3/",
         "slug": "g2-multiply-by-3",
         "week": "Week 2",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
@@ -708,22 +709,22 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Count in 3s. Write the missing numbers.",
-       "form_prompt": "Count in 3s. Write the missing numbers.",
+       "prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
+       "form_prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3. 6 × 3 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9, 15, 18, 24",
+       "answer": "18",
        "accept": [
-        "9, 15, 18, 24"
+        "18"
        ],
-       "paper_answer": "9, 15, 18, 24",
-       "answer_full": "9, 15, 18, 24",
+       "paper_answer": "9, 12, 15, 18",
+       "answer_full": "9, 12, 15, 18 · 6 × 3 = 18",
        "points": 1,
-       "help": "Count in 3s. Write the missing numbers.",
-       "read_aloud": "Count in 3s. Write the missing numbers.",
+       "help": "Count in 3s. Write the missing numbers. Then complete 6 × 3. What is 6 times 3?",
+       "read_aloud": "Count in 3s. Write the missing numbers. Then complete 6 × 3. What is 6 times 3?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "6 × 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -737,8 +738,8 @@
         "url": "/lessons/g2-multiply-by-3/",
         "slug": "g2-multiply-by-3",
         "week": "Week 2",
-        "problem": "You Do 2",
-        "helper": "track4"
+        "problem": "Exit ticket 2",
+        "helper": "jumps"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -764,6 +765,7 @@
       4
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g2-the-3-times-table",
@@ -852,7 +854,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -961,23 +963,23 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. (a) ___ boxes (b) ___ in each box (c) ___ in total Type the answers in order, with a ; between them.",
+       "prompt": "An array has 4 rows of 5. Write two × facts.",
+       "form_prompt": "An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; 4; 20",
+       "answer": "4; 5; 2; 0, 5; 4; 20",
        "accept": [
-        "5; 4; 20",
-        "5, 4, 20"
+        "4; 5; 2; 0, 5; 4; 20",
+        "4, 5, 2, 0, 5, 4, 20"
        ],
-       "paper_answer": "20",
-       "answer_full": "5 · 4 · 20",
+       "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
+       "answer_full": "4 × 5 = 20, 5 × 4 = 20",
        "points": 1,
-       "help": "Complete. How many boxes? How many in each box?",
-       "read_aloud": "Complete. How many boxes? How many in each box?",
+       "help": "An array has 4 rows of 5. Write two × facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "An array has 4 rows of 5. Write two × facts. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "___ boxes ___ in each box ___ in total",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -991,8 +993,8 @@
         "url": "/lessons/g2-multiply-by-4/",
         "slug": "g2-multiply-by-4",
         "week": "Week 3",
-        "problem": "You Do 1",
-        "helper": "groups"
+        "problem": "Exit ticket 1",
+        "helper": "array"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1010,23 +1012,22 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "4 towers of 3 cubes. How many cubes?",
-       "form_prompt": "4 towers of 3 cubes. How many cubes? 3 + 3 + 3 + 3 = (a) ___ 4 × 3 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Double it twice to find 6 × 4.",
+       "form_prompt": "Double it twice to find 6 × 4. 6 × 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "12; 12",
+       "answer": "24",
        "accept": [
-        "12; 12",
-        "12, 12"
+        "24"
        ],
-       "paper_answer": "12",
-       "answer_full": "12 · 12",
+       "paper_answer": "6 → 12 → 24",
+       "answer_full": "6 → 12 → 24. 6 × 4 = 24",
        "points": 1,
-       "help": "4 towers of 3 cubes. How many cubes? What is 3 plus 3 plus 3 plus 3? What is 4 times 3?",
-       "read_aloud": "4 towers of 3 cubes. How many cubes? What is 3 plus 3 plus 3 plus 3? What is 4 times 3?",
+       "help": "Double it twice to find 6 × 4. What is 6 times 4?",
+       "read_aloud": "Double it twice to find 6 × 4. What is 6 times 4?",
        "model_boxes": false,
-       "answer_line": "3 + 3 + 3 + 3 = ___ 4 × 3 = ___",
+       "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1040,8 +1041,8 @@
         "url": "/lessons/g2-multiply-by-4/",
         "slug": "g2-multiply-by-4",
         "week": "Week 3",
-        "problem": "You Do 2",
-        "helper": "roomy"
+        "problem": "Exit ticket 2",
+        "helper": "dd"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1059,23 +1060,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Count in 4s. Fill in the missing numbers.",
-       "form_prompt": "Count in 4s. Fill in the missing numbers.",
-       "form": "as on paper",
+       "prompt": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact.",
+       "form_prompt": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12, 20, 28",
+       "answer": "4; 7; 2; 8 (or 7 × 4 = 28) · 28; 4; 7",
        "accept": [
-        "12, 20, 28"
+        "4; 7; 2; 8 (or 7 × 4 = 28) · 28; 4; 7",
+        "4, 7, 2, 8 (or 7 × 4 = 28) · 28, 4, 7"
        ],
-       "paper_answer": "12, 20, 28",
-       "answer_full": "12, 20, 28",
+       "paper_answer": "4 × 7 = 28",
+       "answer_full": "4 × 7 = 28 (or 7 × 4 = 28) · 28 ÷ 4 = 7 (or 28 ÷ 7 = 4)",
        "points": 1,
-       "help": "Count in 4s. Fill in the missing numbers.",
-       "read_aloud": "Count in 4s. Fill in the missing numbers.",
+       "help": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Here is an array: 4 rows of 7. Write a × fact and a ÷ fact. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
-       "scoring": "auto",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1088,8 +1090,8 @@
         "url": "/lessons/g2-the-4-times-table/",
         "slug": "g2-the-4-times-table",
         "week": "Week 3",
-        "problem": "You Do 2",
-        "helper": "track4"
+        "problem": "Exit ticket 1",
+        "helper": "array"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1107,35 +1109,38 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Use doubling to find 8 × 4.",
-       "form_prompt": "Use doubling to find 8 × 4. 8 × 2 = (a) ___ Double it: 8 × 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Count the groups. Complete.",
+       "form_prompt": "Count the groups. Complete. (a) ___ groups of 4 = (b) ___ (c) ___ × 4 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "16; 32",
+       "answer": "5; 2; 0. 5; 20",
        "accept": [
-        "16; 32",
-        "16, 32"
+        "5; 2; 0. 5; 20",
+        "5, 2, 0. 5, 20"
        ],
-       "paper_answer": "8 × 2 = 16, so 8 × 4 = 32",
-       "answer_full": "8 × 2 = 16, so 8 × 4 = 32",
+       "paper_answer": "20",
+       "answer_full": "5 groups of 4 = 20. 5 × 4 = 20",
        "points": 1,
-       "help": "Use doubling to find 8 × 4. What is 8 times 2?",
-       "read_aloud": "Use doubling to find 8 × 4. What is 8 times 2?",
+       "help": "Count the groups. Complete. What numbers are missing in the number sentence?",
+       "read_aloud": "Count the groups. Complete. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "8 × 2 = ___ Double it: 8 × 4 = ___",
+       "answer_line": "___ groups of 4 = ___ ___ × 4 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g2/w03.html",
+        "cell": "youdo-5"
+       },
        "source_lesson": {
         "id": "G2_The_4_times_table",
         "title": "The 4 times-table",
         "url": "/lessons/g2-the-4-times-table/",
         "slug": "g2-the-4-times-table",
         "week": "Week 3",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "groups"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

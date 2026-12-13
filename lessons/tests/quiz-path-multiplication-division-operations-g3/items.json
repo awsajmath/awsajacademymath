@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-multiples-of-3",
@@ -398,6 +399,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-multiply-and-divide-by-9",
@@ -756,6 +758,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-7-times-table-and-division-facts",
@@ -1130,6 +1133,7 @@
       5
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-one-step-multiplication-and-division-word-problems",
@@ -1200,7 +1204,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1315,52 +1319,6 @@
        "ccss": [
         "3.OA.A.4"
        ],
-       "prompt": "Find the missing numbers.",
-       "form_prompt": "Find the missing numbers. (a) ___ ÷ 7 = 10 (b) ___ ÷ 9 = 5 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "70; 45",
-       "accept": [
-        "70; 45",
-        "70, 45"
-       ],
-       "paper_answer": "45",
-       "answer_full": "70 · 45",
-       "points": 1,
-       "help": "Find the missing numbers. What number is missing in box divided by 7 equals 10? What number is missing in box divided by 9 equals 5?",
-       "read_aloud": "Find the missing numbers. What number is missing in box divided by 7 equals 10? What number is missing in box divided by 9 equals 5?",
-       "model_boxes": false,
-       "answer_line": "___ ÷ 7 = 10 ___ ÷ 9 = 5",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Factor_pairs",
-        "title": "Factor pairs",
-        "url": "/lessons/g3-factor-pairs/",
-        "slug": "g3-factor-pairs",
-        "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.OA.A.4"
-       ],
        "prompt": "Circle all the factors of 8.",
        "form_prompt": "Circle all the factors of 8.",
        "form": "as on paper",
@@ -1398,7 +1356,52 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.4"
+       ],
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Find the missing number. What number is missing in 3 times box equals 18?",
+       "read_aloud": "Find the missing number. What number is missing in 3 times box equals 18?",
+       "model_boxes": false,
+       "answer_line": "3 × ___ = 18",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
+        "slug": "g3-factor-pairs",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1408,58 +1411,6 @@
       {
        "id": "quiz-path-multiplication-division-operations-g3-w04-5",
        "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NBT.A.3"
-       ],
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "420",
-       "accept": [
-        "420"
-       ],
-       "paper_answer": "420",
-       "answer_full": "420",
-       "points": 1,
-       "help": "Multiply.",
-       "read_aloud": "Multiply.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-multiplication-division-operations-g3/w04.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G3_Multiply_by_10",
-        "title": "Multiply by 10",
-        "url": "/lessons/g3-multiply-by-10/",
-        "slug": "g3-multiply-by-10",
-        "week": "Week 4",
-        "problem": "You Do 4",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "6",
-        "60": "70",
-        "300": "420"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-multiplication-division-operations-g3-w04-6",
-       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1500,6 +1451,55 @@
         "4": "5",
         "50": "20",
         "200": "100"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g3-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.3"
+       ],
+       "prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read? ___ pages",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "480",
+       "accept": [
+        "480"
+       ],
+       "paper_answer": "480 pages",
+       "answer_full": "480 pages",
+       "points": 1,
+       "help": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "read_aloud": "Omar reads 8 books. Each book has 60 pages. How many pages does Omar read?",
+       "model_boxes": false,
+       "answer_line": "___ pages",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "slug": "g3-multiply-by-10",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "8",
+        "40": "60",
+        "280": "480"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

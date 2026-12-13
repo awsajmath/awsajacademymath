@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-numbers-to-1000000",
@@ -402,6 +403,7 @@
       3
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g5-powers-of-10",

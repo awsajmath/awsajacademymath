@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-describe-position-left-and-right",
@@ -424,6 +425,7 @@
       3
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-recognise-and-name-3d-shapes",
@@ -506,7 +508,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -518,8 +520,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Circle all the pyramids.",
-       "form_prompt": "Circle all the pyramids. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the cone.",
+       "form_prompt": "Circle the cone. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -527,11 +529,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Circle all the pyramids.",
-       "read_aloud": "Circle all the pyramids.",
+       "help": "Circle the cone.",
+       "read_aloud": "Circle the cone.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -547,7 +549,7 @@
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
         "slug": "k-recognise-and-name-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 5",
+        "problem": "You Do 2",
         "helper": "row3"
        },
        "how": "as in the lesson, no number to change",
@@ -567,8 +569,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
-       "prompt": "Draw a line to match.",
-       "form_prompt": "Draw a line to match. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color the flat shapes blue. Color the solid shapes red.",
+       "form_prompt": "Color the flat shapes blue. Color the solid shapes red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -576,11 +578,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to dice, cone to hat, sphere to ball",
-       "answer_full": "cube to dice, cone to hat, sphere to ball",
+       "paper_answer": "blue: A, C, E",
+       "answer_full": "blue: A, C, E (flat) · red: B, D, F (solid)",
        "points": 1,
-       "help": "Draw a line to match.",
-       "read_aloud": "Draw a line to match.",
+       "help": "Color the flat shapes blue. Color the solid shapes red.",
+       "read_aloud": "Color the flat shapes blue. Color the solid shapes red.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -596,8 +598,8 @@
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
         "slug": "k-recognise-and-name-3d-shapes",
         "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": "match3"
+        "problem": "You Do 4",
+        "helper": "mixrow"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -812,22 +814,25 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "prompt": "Count the squares in the big square.",
-       "form_prompt": "Count the squares in the big square.",
+       "prompt": "Circle the shape the 2 rectangles make.",
+       "form_prompt": "Circle the shape the 2 rectangles make.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "square",
+        "circle"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (one rectangle on top of the other)",
        "points": 1,
-       "help": "Count the squares in the big square. What number is missing in box?",
-       "read_aloud": "Count the squares in the big square. What number is missing in box?",
+       "help": "Circle the shape the 2 rectangles make. Is it square or circle?",
+       "read_aloud": "Circle the shape the 2 rectangles make. Is it square or circle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "square circle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -841,8 +846,8 @@
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "slug": "k-compose-shapes-from-smaller-shapes",
         "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "tiles"
+        "problem": "You Do 1",
+        "helper": "stacked_q"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -860,20 +865,20 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "prompt": "Count the triangles in the big triangle.",
-       "form_prompt": "Count the triangles in the big triangle.",
+       "prompt": "Count the triangles in the square.",
+       "form_prompt": "Count the triangles in the square.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "2",
        "accept": [
-        "4"
+        "2"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Count the triangles in the big triangle. What number is missing in box?",
-       "read_aloud": "Count the triangles in the big triangle. What number is missing in box?",
+       "help": "Count the triangles in the square. What number is missing in box?",
+       "read_aloud": "Count the triangles in the square. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -889,7 +894,7 @@
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
         "slug": "k-compose-shapes-from-smaller-shapes",
         "week": "Week 2",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "tiles"
        },
        "how": "as in the lesson, no number to change",

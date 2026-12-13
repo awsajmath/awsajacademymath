@@ -1079,11 +1079,40 @@ def _tens_ones_words(d):
     return dict(d, work=re.sub(r'\d+ tens \d+ ones', one, str(d.get('work', ''))))
 
 
+def _jump_line(d):
+    """G2 Add and subtract on a number line "Find 86 − 34. Draw the jumps back.": the line was drawn 60 to 90 in the
+    lesson, so the answer 52 was off it (re-audit 13 Dec, G2 MD exam Q4). The line runs from the ten below the smaller
+    of the start and the answer to the ten above the larger, with the dot on the start."""
+    m = re.search(r'Find (\d+) ([+−-]) (\d+)', str(d.get('prompt', '')))
+    mod = sys.modules.get('defs.g2_add_subtract_number_line')
+    if not m or mod is None: return d
+    x, y = int(m.group(1)), int(m.group(3)); z = x + y if m.group(2) == '+' else x - y
+    lo, hi = min(x, z) // 10 * 10, -(-max(x, z) // 10) * 10
+    if hi - lo < 30: hi = lo + 30
+    if x == hi: hi += 10
+    return dict(d, svg=mod.half_line(lo, hi, x))
+
+
+def _arrow_boxes(d):
+    """G2 Number line to 100 "What numbers are the arrows pointing to?": the only box was "Each interval is worth", so
+    the 3 numbers the question asks for had nowhere to go (re-audit 13 Dec, CPV placement G2 Q12). A box for each arrow
+    comes first, in the order of the key, then the interval box."""
+    if not str(d.get('prompt', '')).startswith('What numbers are the arrows pointing to'): return d
+    nl = sys.modules.get('defs._g2_numberline'); L = sys.modules.get('lessons')
+    if nl is None or L is None or 'Each interval is worth' not in str(d.get('work', '')): return d
+    if str(d.get('work', '')).count(L.BOX) != 1: return d
+    return dict(d, work=nl.frame(f'The arrows point to {L.BOX}, {L.BOX} and {L.BOX}.') + d['work'])
+
+
 # the key (or picture) of a problem that the number changer cannot follow: rebuilt from the new numbers
 ANSWER_FIX = {
     ('G4_Cubic_centimetres', 'Exit ticket 2'): _cubes_example,
     ('G1_Make_equal_groups', 'Exit ticket 2'): _plates_for_groups,
     ('G1_Compare_objects', 'Exit ticket 1'): _tens_ones_words,
+    **{('G2_Number_line_to_100', f'You Do {k}'): _arrow_boxes for k in range(1, 13)},
+    **{('G2_Number_line_to_100', f'Exit ticket {k}'): _arrow_boxes for k in (1, 2)},
+    **{('G2_Add_and_subtract_on_a_number_line', lab): _jump_line for lab in
+       ['Exit ticket 1', 'Exit ticket 2'] + [f'You Do {k}' for k in range(1, 13)] + [f'We Do {k}' for k in range(1, 6)]},
 }
 
 

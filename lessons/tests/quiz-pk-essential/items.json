@@ -34,6 +34,13 @@
      "minutes": 2,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-match-objects",
+       "title": "Match objects",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-match-objects",
@@ -48,7 +55,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -73,6 +80,12 @@
         "where": "quiz-pk-essential W01 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -120,7 +133,7 @@
         "helper": "mixed"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -141,6 +154,7 @@
      "minutes": 3,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-compare-amounts",
@@ -150,7 +164,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -193,6 +207,12 @@
         "where": "quiz-pk-essential W02 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -259,8 +279,8 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "prompt": "Circle the cars.",
-       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+       "prompt": "Circle all the acorns.",
+       "form_prompt": "Circle all the acorns. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -268,11 +288,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "the 3 cars",
-       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "paper_answer": "the 3 acorns",
+       "answer_full": "the 3 acorns",
        "points": 1,
-       "help": "Circle the cars.",
-       "read_aloud": "Circle the cars.",
+       "help": "Circle all the acorns.",
+       "read_aloud": "Circle all the acorns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -288,11 +308,11 @@
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "slug": "pk-sort-objects-to-a-type",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "mixed"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -309,10 +329,17 @@
      "key": "quiz-pk-essential/w03-key.pdf",
      "html": "quiz-pk-essential/w03.html",
      "key_html": "quiz-pk-essential/w03-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-explore-simple-patterns",
+       "title": "Explore simple patterns",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-compare-size",
@@ -327,7 +354,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -376,10 +403,16 @@
         "where": "quiz-pk-essential W03 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W03 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -494,8 +527,8 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "prompt": "Circle the cars.",
-       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+       "prompt": "Circle all the star buttons.",
+       "form_prompt": "Circle all the star buttons. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -503,11 +536,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "the 3 cars",
-       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "paper_answer": "the 3 star buttons",
+       "answer_full": "the 3 star buttons",
        "points": 1,
-       "help": "Circle the cars.",
-       "read_aloud": "Circle the cars.",
+       "help": "Circle all the star buttons.",
+       "read_aloud": "Circle all the star buttons.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -523,11 +556,11 @@
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "slug": "pk-sort-objects-to-a-type",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "mixed"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -544,10 +577,17 @@
      "key": "quiz-pk-essential/w04-key.pdf",
      "html": "quiz-pk-essential/w04.html",
      "key_html": "quiz-pk-essential/w04-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-copy-and-continue-simple-patterns",
+       "title": "Copy and continue simple patterns",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-copy-and-continue-simple-patterns",
@@ -567,7 +607,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 10,
       "findings": [
        {
         "level": "WARN",
@@ -622,10 +662,16 @@
         "where": "quiz-pk-essential W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W04 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -789,20 +835,20 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "prompt": "Circle the cars.",
-       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "prompt": "Match each one to its hoop. Draw a line.",
+       "form_prompt": "Match each one to its hoop. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "the 3 cars",
-       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "paper_answer": "leaves to the leaf hoop, stones to the stone hoop",
+       "answer_full": "leaves to the leaf hoop, stones to the stone hoop",
        "points": 1,
-       "help": "Circle the cars.",
-       "read_aloud": "Circle the cars.",
+       "help": "Match each one to its hoop. Draw a line.",
+       "read_aloud": "Match each one to its hoop. Draw a line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -818,11 +864,11 @@
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "slug": "pk-sort-objects-to-a-type",
         "week": "W01",
-        "problem": "Exit ticket 1",
-        "helper": "mixed"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -843,6 +889,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-represent-1-2-and-3",
@@ -857,7 +904,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -900,6 +947,12 @@
         "where": "quiz-pk-essential W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-pk-essential W05 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1068,8 +1121,8 @@
        "ccss": [
         "K.MD.B.3"
        ],
-       "prompt": "Circle the cars.",
-       "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+       "prompt": "Circle all the acorns.",
+       "form_prompt": "Circle all the acorns. How many do you circle? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1077,11 +1130,11 @@
        "accept": [
         "3"
        ],
-       "paper_answer": "the 3 cars",
-       "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+       "paper_answer": "the 3 acorns",
+       "answer_full": "the 3 acorns",
        "points": 1,
-       "help": "Circle the cars.",
-       "read_aloud": "Circle the cars.",
+       "help": "Circle all the acorns.",
+       "read_aloud": "Circle all the acorns.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1097,11 +1150,11 @@
         "url": "/lessons/pk-sort-objects-to-a-type/",
         "slug": "pk-sort-objects-to-a-type",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "mixed"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1122,6 +1175,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-1-less",
@@ -1193,7 +1247,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1204,20 +1258,20 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "1 car drives away. How many cars now? Circle the number.",
-       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
-       "form": "as on paper",
+       "prompt": "Match each group to 1 less.",
+       "form_prompt": "Match each group to 1 less. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "5 frogs to 4 frogs; 3 frogs to 2 frogs",
+       "answer_full": "5 frogs to 4 frogs; 3 frogs to 2 frogs",
        "points": 1,
-       "help": "1 car drives away. How many cars now? Circle the number.",
-       "read_aloud": "1 car drives away. How many cars now? Circle the number.",
+       "help": "Match each group to 1 less.",
+       "read_aloud": "Match each group to 1 less.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1233,8 +1287,8 @@
         "url": "/lessons/pk-1-less/",
         "slug": "pk-1-less",
         "week": "W06",
-        "problem": "You Do 2",
-        "helper": "_w"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1252,20 +1306,20 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Color the counters red and yellow.",
-       "form_prompt": "Color the counters red and yellow. How many do you color? Type the number.",
-       "form": "rephrased",
+       "prompt": "Count all the apples. Circle the number.",
+       "form_prompt": "Count all the apples. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
        "answer": "3",
        "accept": [
         "3"
        ],
-       "paper_answer": "any split of 3 into red and yellow, e.g",
-       "answer_full": "any split of 3 into red and yellow, e.g. 2 red and 1 yellow",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Color the counters red and yellow.",
-       "read_aloud": "Color the counters red and yellow.",
+       "help": "Count all the apples. Circle the number.",
+       "read_aloud": "Count all the apples. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1281,8 +1335,8 @@
         "url": "/lessons/pk-composition-of-1-2-and-3/",
         "slug": "pk-composition-of-1-2-and-3",
         "week": "W06",
-        "problem": "You Do 5",
-        "helper": "row"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1460,6 +1514,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-describe-position",
@@ -1798,6 +1853,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-represent-4-and-5",
@@ -2024,6 +2080,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-composition-of-4-and-5",
@@ -2083,7 +2140,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2094,20 +2151,20 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "The whole is 4. Draw the frogs in the pool.",
-       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Color the five frame red and yellow.",
+       "form_prompt": "Color the five frame red and yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 frogs drawn in the pool",
+       "answer": "1",
        "accept": [
-        "2 frogs drawn in the pool"
+        "1"
        ],
-       "paper_answer": "2 frogs drawn in the pool",
-       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
+       "paper_answer": "any 2 parts of 5, e.g",
+       "answer_full": "any 2 parts of 5, e.g. 3 red and 2 yellow",
        "points": 1,
-       "help": "The whole is 4. Draw the frogs in the pool.",
-       "read_aloud": "The whole is 4. Draw the frogs in the pool.",
+       "help": "Color the five frame red and yellow.",
+       "read_aloud": "Color the five frame red and yellow.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2123,8 +2180,8 @@
         "url": "/lessons/pk-composition-of-4-and-5/",
         "slug": "pk-composition-of-4-and-5",
         "week": "W09",
-        "problem": "You Do 4",
-        "helper": "_w"
+        "problem": "You Do 5",
+        "helper": "ff"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2243,20 +2300,20 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Color 4 boxes. Leave 1 gap.",
-       "form_prompt": "Color 4 boxes. Leave 1 gap. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "How many camels? Circle the number.",
+       "form_prompt": "How many camels? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "4",
        "accept": [
-        "left"
+        "4"
        ],
-       "paper_answer": "4 boxes colored, 1 box left white",
-       "answer_full": "4 boxes colored, 1 box left white",
+       "paper_answer": "4",
+       "answer_full": "4 (the 4 circled)",
        "points": 1,
-       "help": "Color 4 boxes. Leave 1 gap.",
-       "read_aloud": "Color 4 boxes. Leave 1 gap.",
+       "help": "How many camels? Circle the number.",
+       "read_aloud": "How many camels? Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2272,7 +2329,7 @@
         "url": "/lessons/pk-represent-4-and-5/",
         "slug": "pk-represent-4-and-5",
         "week": "W08",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -2349,6 +2406,13 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-my-day-and-night",
+       "title": "My day and night",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-my-day-and-night",
@@ -2634,6 +2698,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-subitise-0-to-5",
@@ -2913,6 +2978,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-composition",
@@ -3187,6 +3253,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-compare-mass-spring",
@@ -3272,8 +3339,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the brick; “It went down",
-       "answer_full": "the brick; “It went down. It is lower.”",
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (its side is lower)",
        "points": 1,
        "help": "Circle the heavier object.",
        "read_aloud": "Circle the heavier object.",
@@ -3292,7 +3359,7 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "W13",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 1",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -3518,6 +3585,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-represent-6-7-and-8",
@@ -3579,20 +3647,20 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Match the plate to the ten frame.",
-       "form_prompt": "Match the plate to the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Color 7. Fill the top row first.",
+       "form_prompt": "Color 7. Fill the top row first. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "top",
        "accept": [
-        "1"
+        "top"
        ],
-       "paper_answer": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
-       "answer_full": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
+       "paper_answer": "the top row",
+       "answer_full": "the top row (5) and 2 in the bottom row colored",
        "points": 1,
-       "help": "Match the plate to the ten frame.",
-       "read_aloud": "Match the plate to the ten frame.",
+       "help": "Color 7. Fill the top row first.",
+       "read_aloud": "Color 7. Fill the top row first.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3608,8 +3676,8 @@
         "url": "/lessons/pk-represent-6-7-and-8/",
         "slug": "pk-represent-6-7-and-8",
         "week": "W16",
-        "problem": "You Do 5",
-        "helper": "match"
+        "problem": "You Do 1",
+        "helper": "tenframe"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3631,8 +3699,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the lighter object.",
+       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3640,11 +3708,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the bucket",
-       "answer_full": "the bucket (its side is lower)",
+       "paper_answer": "the teddy",
+       "answer_full": "the teddy (its side is higher)",
        "points": 1,
-       "help": "Circle the heavier object.",
-       "read_aloud": "Circle the heavier object.",
+       "help": "Circle the lighter object.",
+       "read_aloud": "Circle the lighter object.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3660,7 +3728,7 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "W13",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -3737,6 +3805,13 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-make-pairs-odd-and-even",
+       "title": "Make pairs-odd and even",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-composition-of-6-7-and-8",
@@ -3907,8 +3982,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the lighter object.",
-       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3916,11 +3991,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the teddy",
-       "answer_full": "the teddy (its side is higher)",
+       "paper_answer": "the shell",
+       "answer_full": "the shell (its side is lower)",
        "points": 1,
-       "help": "Circle the lighter object.",
-       "read_aloud": "Circle the lighter object.",
+       "help": "Circle the heavier object.",
+       "read_aloud": "Circle the heavier object.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3936,7 +4011,7 @@
         "url": "/lessons/pk-compare-mass-spring/",
         "slug": "pk-compare-mass-spring",
         "week": "W13",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
@@ -3961,6 +4036,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-double-to-8-find-a-double",
@@ -4080,20 +4156,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "2 here and 1 here. Circle how many in all.",
-       "form_prompt": "2 here and 1 here. Circle how many in all.",
+       "prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "form_prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "1 fish drawn in the box: 5 in all",
        "accept": [
-        "3"
+        "1 fish drawn in the box: 5 in all"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "1 fish drawn in the box: 5 in all",
+       "answer_full": "1 fish drawn in the box: 5 in all",
        "points": 1,
-       "help": "2 here and 1 here. Circle how many in all.",
-       "read_aloud": "2 here and 1 here. Circle how many in all.",
+       "help": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "read_aloud": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4109,15 +4185,15 @@
         "url": "/lessons/pk-combine-2-groups/",
         "slug": "pk-combine-2-groups",
         "week": "W18",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "_w"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "2",
-        "5": "3",
-        "6": "4"
+        "5": "4",
+        "6": "5",
+        "7": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4186,20 +4262,20 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Match the plate to the ten frame.",
-       "form_prompt": "Match the plate to the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Color 7. Fill the top row first.",
+       "form_prompt": "Color 7. Fill the top row first. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "top",
        "accept": [
-        "1"
+        "top"
        ],
-       "paper_answer": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
-       "answer_full": "the plate of 8 to the ten frame of 8; the plate of 6 to the ten frame of 6",
+       "paper_answer": "the top row",
+       "answer_full": "the top row (5) and 2 in the bottom row colored",
        "points": 1,
-       "help": "Match the plate to the ten frame.",
-       "read_aloud": "Match the plate to the ten frame.",
+       "help": "Color 7. Fill the top row first.",
+       "read_aloud": "Color 7. Fill the top row first.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4215,8 +4291,8 @@
         "url": "/lessons/pk-represent-6-7-and-8/",
         "slug": "pk-represent-6-7-and-8",
         "week": "W16",
-        "problem": "You Do 5",
-        "helper": "match"
+        "problem": "You Do 1",
+        "helper": "tenframe"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4292,6 +4368,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-compare-height",
@@ -4523,6 +4600,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-find-9-and-10",
@@ -4681,20 +4759,20 @@
         "K.OA.A.1",
         "K.OA.A.2"
        ],
-       "prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "form_prompt": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "prompt": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "form_prompt": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 fish drawn in the box: 5 in all",
+       "answer": "1 fish drawn in the box: 4 in all",
        "accept": [
-        "1 fish drawn in the box: 5 in all"
+        "1 fish drawn in the box: 4 in all"
        ],
-       "paper_answer": "1 fish drawn in the box: 5 in all",
-       "answer_full": "1 fish drawn in the box: 5 in all",
+       "paper_answer": "1 fish drawn in the box: 4 in all",
+       "answer_full": "1 fish drawn in the box: 4 in all",
        "points": 1,
-       "help": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
-       "read_aloud": "4 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "help": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
+       "read_aloud": "3 fish here. Draw 1 fish in the box. Circle how many in all.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4716,9 +4794,9 @@
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "5": "4",
-        "6": "5",
-        "7": "6"
+        "5": "3",
+        "6": "4",
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4792,6 +4870,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-represent-9-and-10",
@@ -4858,8 +4937,8 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Draw 9 counters on the ten frame.",
-       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Match each picture to its number.",
+       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -4867,11 +4946,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "9 counters: the top row full",
-       "answer_full": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+       "paper_answer": "ten frame to 10; fingers to 9",
+       "answer_full": "ten frame to 10; fingers to 9",
        "points": 1,
-       "help": "Draw 9 counters on the ten frame.",
-       "read_aloud": "Draw 9 counters on the ten frame.",
+       "help": "Match each picture to its number.",
+       "read_aloud": "Match each picture to its number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4887,8 +4966,8 @@
         "url": "/lessons/pk-represent-9-and-10/",
         "slug": "pk-represent-9-and-10",
         "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "tenframe"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5063,10 +5142,11 @@
      "key": "quiz-pk-essential/w23-key.pdf",
      "html": "quiz-pk-essential/w23.html",
      "key_html": "quiz-pk-essential/w23-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-composition-to-10",
@@ -5187,8 +5267,8 @@
         "K.OA.A.3",
         "K.OA.A.4"
        ],
-       "prompt": "8 and ___ make 10. Write the part.",
-       "form_prompt": "8 and ___ make 10. Write the part.",
+       "prompt": "Count the gaps. Circle the number.",
+       "form_prompt": "Count the gaps. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5197,10 +5277,10 @@
         "2"
        ],
        "paper_answer": "2",
-       "answer_full": "2. 8 and 2 make 10.",
+       "answer_full": "2",
        "points": 1,
-       "help": "8 and make 10. Write the part.",
-       "read_aloud": "8 and make 10. Write the part.",
+       "help": "Count the gaps. Circle the number.",
+       "read_aloud": "Count the gaps. Circle the number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5216,8 +5296,8 @@
         "url": "/lessons/pk-bonds-to-10-2-parts/",
         "slug": "pk-bonds-to-10-2-parts",
         "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "side"
+        "problem": "You Do 4",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5240,20 +5320,20 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Match each picture to its number.",
-       "form_prompt": "Match each picture to its number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Circle the bead string that shows 9.",
+       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "bottom",
        "accept": [
-        "1"
+        "bottom"
        ],
-       "paper_answer": "ten frame to 10; fingers to 9",
-       "answer_full": "ten frame to 10; fingers to 9",
+       "paper_answer": "the bottom bead string",
+       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
        "points": 1,
-       "help": "Match each picture to its number.",
-       "read_aloud": "Match each picture to its number.",
+       "help": "Circle the bead string that shows 9.",
+       "read_aloud": "Circle the bead string that shows 9.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5269,8 +5349,8 @@
         "url": "/lessons/pk-represent-9-and-10/",
         "slug": "pk-represent-9-and-10",
         "week": "W21",
-        "problem": "You Do 5",
-        "helper": "match"
+        "problem": "You Do 6",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5342,12 +5422,19 @@
      "key": "quiz-pk-essential/w24-key.pdf",
      "html": "quiz-pk-essential/w24.html",
      "key_html": "quiz-pk-essential/w24-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [
       25
      ],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-copy-and-continue-patterns",
+       "title": "Copy and continue patterns",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-make-arrangements-of-10",
@@ -5527,20 +5614,20 @@
         "K.CC.A.3",
         "K.CC.B.5"
        ],
-       "prompt": "Draw 9 counters on the ten frame.",
-       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Circle the bead string that shows 9.",
+       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "bottom",
        "accept": [
-        "1"
+        "bottom"
        ],
-       "paper_answer": "9 counters: the top row full",
-       "answer_full": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+       "paper_answer": "the bottom bead string",
+       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
        "points": 1,
-       "help": "Draw 9 counters on the ten frame.",
-       "read_aloud": "Draw 9 counters on the ten frame.",
+       "help": "Circle the bead string that shows 9.",
+       "read_aloud": "Circle the bead string that shows 9.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5556,8 +5643,8 @@
         "url": "/lessons/pk-represent-9-and-10/",
         "slug": "pk-represent-9-and-10",
         "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "tenframe"
+        "problem": "You Do 6",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5634,6 +5721,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-build-numbers-beyond-10-10-13",
@@ -5903,20 +5991,20 @@
         "K.OA.A.3",
         "K.OA.A.4"
        ],
-       "prompt": "Count the gaps. Circle the number.",
-       "form_prompt": "Count the gaps. Circle the number.",
-       "form": "as on paper",
+       "prompt": "Match the parts that make 10.",
+       "form_prompt": "Match the parts that make 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "7 to 3; 4 to 6",
+       "answer_full": "7 to 3; 4 to 6",
        "points": 1,
-       "help": "Count the gaps. Circle the number.",
-       "read_aloud": "Count the gaps. Circle the number.",
+       "help": "Match the parts that make 10.",
+       "read_aloud": "Match the parts that make 10.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5932,8 +6020,8 @@
         "url": "/lessons/pk-bonds-to-10-2-parts/",
         "slug": "pk-bonds-to-10-2-parts",
         "week": "W23",
-        "problem": "You Do 4",
-        "helper": "_w"
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5957,6 +6045,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-continue-patterns-beyond-10-14-20",
@@ -6285,6 +6374,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-add-more",
@@ -6633,6 +6723,7 @@
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-compose-shapes",
@@ -6861,6 +6952,13 @@
       32
      ],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-sharing",
+       "title": "Sharing",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-decompose-shapes",
@@ -7099,6 +7197,13 @@
       34
      ],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-identify-units-of-repeating-patterns",
+       "title": "Identify units of repeating patterns",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-grouping",
@@ -7343,6 +7448,18 @@
       39
      ],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "pk-deepen-understanding",
+       "title": "Deepen understanding",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      },
+      {
+       "slug": "pk-patterns-and-relationships",
+       "title": "Patterns and relationships",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "pk-describe-positions",

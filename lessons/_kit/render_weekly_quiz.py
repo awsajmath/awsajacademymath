@@ -315,7 +315,7 @@ def take(Q, le, in_quiz):
     for allow in (0, 1, 2):
         for i in range(len(vs)):
             P, d, info = vs[(n0 + i) % len(vs)]
-            if sig(d) in in_quiz: continue
+            if sig(d) in in_quiz or isig(d) in in_quiz: continue   # never the same question twice in a quiz (audit 2)
             if allow == 0 and ((le.id, P.label) in ex['src'] or isig(d) in ex['sig']): continue
             if allow == 1 and isig(d) in ex['sig']: continue
             _USED[k] = n0 + i + 1
@@ -358,19 +358,43 @@ def review_pick(Q, n, k, exclude):
     return out
 
 
+def bare_prompt(it):
+    """a problem that is only a number sentence ("9 + 2 + 1 =") gets a short prompt on the student page (audit 2)."""
+    if RU.plain(it.get('prompt') or '').strip(): return
+    w = RU.plain(it.get('work') or '').strip()
+    if w and re.fullmatch(r'[\d,./\s+−×÷=<>()_-]+', w) and re.search(r'[+−×÷]', w):
+        ops = set(re.findall(r'[+−×÷]', w))
+        it['prompt'] = {frozenset('+'): 'Add.', frozenset('−'): 'Subtract.', frozenset('×'): 'Multiply.', frozenset('÷'): 'Divide.'}.get(frozenset(ops), 'Work it out.')
+
+
+def why_out(le):
+    """why a lesson of the week has no question on its quiz, in words for the teacher key."""
+    codes = [c for c in le.l.codes if RU.CODE_RE.match(c)]
+    if not RU.item_codes(le.l, le.g, le.uid):
+        if codes: return f'Its CCSS code ({", ".join(codes[:2])}) is above {gname(le.g)}, so a quiz question would be off grade.'
+        return 'It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question.'
+    return 'None of its lesson problems works as a written quiz question.'
+
+
 def build_quiz(Q, n):
     """the items of one quiz (week n)."""
     g = Q['grade']
     ls = [x for x in Q['weeks'][n] if usable(x)]
+    miss = [(x, why_out(x)) for x in Q['weeks'][n] if not usable(x)]
     its, seen = [], set()
 
     def add(le, section, gap=None):
-        got = take(Q, le, seen)
-        if not got: return False
-        P, d, info = got
-        seen.add(sig(d))
-        it = RU.make_item(le.uid, Q['tr'], f'w{n:02d}', len(its) + 1, le.l, P, d, info, g, n)
+        for _try in range(12):
+            got = take(Q, le, seen)
+            if not got: return False
+            P, d, info = got
+            seen.add(sig(d)); seen.add(isig(d))
+            it = RU.make_item(le.uid, Q['tr'], f'w{n:02d}', len(its) + 1, le.l, P, d, info, g, n)
+            v = 'V|' + sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line'))
+            if v not in seen: seen.add(v); break             # the same words and answer as a question already on this quiz: try another
+        else: return False
         fix_words(it)
+        bare_prompt(it)
         it['read_aloud'] = say_line(it)
         ex = existing()
         reuse = ('same question as another assessment' if isig(d) in ex['sig'] else
@@ -406,6 +430,16 @@ def build_quiz(Q, n):
             for le, gap in more:
                 if sum(1 for it in its if it['section'] == 'review') >= REVIEW_N: break
                 add(le, 'review', gap)
+    got = {it['slug'] for it in its if it['section'] == 'week'}
+    for x in ls:
+        if x.slug in got: continue
+        if x.slug in (Q['sampled'].get(n) or []): miss.append((x, 'This week has more new lessons than fit on one quiz.'))
+        else: miss.append((x, 'Its lesson problems are already on this quiz, so it has no question of its own.'))
+    if Q['kind'] == 'grade':
+        mw = set([n] + (Q['merged'].get(n) or []))
+        miss += [(None, s, why) for s, w, why in Q['left'] if w in mw]
+    Q.setdefault('missing', {})[n] = [dict(slug=m[1], title=m[1], why='The lesson is not on the site yet.') if m[0] is None else
+                                      dict(slug=m[0].slug, title=m[0].l.title, why=m[1]) for m in miss]
     for i, it in enumerate(its, 1):
         it['n'] = i
         it['id'] = f'{Q["folder"]}-w{n:02d}-{i}'
@@ -495,6 +529,8 @@ def gate(Q, n, its):
         if not before: add('WARN', name, 'review', 'nothing taught before this week in this pacing: no review')
         if len(its) < TARGET.get(g, 7) - 1: add('WARN', name, 'count', f'{len(its)} questions (aim {TARGET.get(g, 7)})')
     if len({sig(it) for it in its}) != len(its): add('FAIL', name, 'repeat', 'the same question twice')
+    vis = [sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line')) for it in its]
+    if len(set(vis)) != len(vis): add('FAIL', name, 'repeat', 'the same question twice (same words and answer, choices in another order)')
     LID = {x.id: x for x in Q['timeline']}
     for it in its:
         w = f'{name} {it["n"]}'
@@ -763,7 +799,7 @@ NX_CSS = ('table.nx { width: 100%; border-collapse: collapse; table-layout: fixe
           'table.nx th { background: #2e7d4f; color: #fff; font: 700 8.5pt Lexend, sans-serif; text-align: left; padding: 1.2mm 1.5mm; } '
           'table.nx td { border-bottom: 0.8px solid #c9d3de; padding: 1.2mm 1.5mm; vertical-align: top; } table.nx tr { break-inside: avoid; } '
           'h2.nx { font: 700 11pt Lexend, sans-serif; color: #2e7d4f; margin: 4mm 0 0; } .sec { font: 700 7.5pt Lexend, sans-serif; color: #fff; '
-          'border-radius: 1.5mm; padding: 0.2mm 1.4mm; } ')
+          'border-radius: 1.5mm; padding: 0.2mm 1.4mm; } h2.nx { break-after: avoid; } ')
 
 
 def when_text(Q, it):
@@ -816,7 +852,18 @@ def notes_html(Q, n, its):
     return (f'<style>{NX_CSS}</style><h1>{title}<small>answers, accepted forms, CCSS, source lessons, read-aloud</small></h1>'
             f'{lead}<table class="kt">{head}{"".join(rows)}</table>'
             f'<h2 class="nx">What to do next</h2><table class="nx"><tr><th style="width:16mm">Questions</th><th style="width:62mm">Lesson</th>'
-            f'<th>A few students miss it</th><th style="width:70mm">Most of the class misses it</th></tr>{"".join(nx)}</table>')
+            f'<th>A few students miss it</th><th style="width:70mm">Most of the class misses it</th></tr>{"".join(nx)}</table>'
+            + missing_html(Q, n))
+
+
+def missing_html(Q, n):
+    """the week's lessons that have no question on this quiz, and why (teacher key only; audit 2)."""
+    ms = (Q.get('missing') or {}).get(n) or []
+    if not ms: return ''
+    rows = ''.join(f'<tr><td><a href="../../{H.escape(m["slug"])}/">{H.escape(m["title"])}</a></td><td>{H.escape(m["why"])}</td>'
+                   f'<td>Check it in class with the lesson\'s own exit ticket.</td></tr>' for m in ms)
+    return (f'<h2 class="nx">Lessons this week with no quiz question</h2><table class="nx"><tr><th style="width:62mm">Lesson</th>'
+            f'<th>Why</th><th style="width:62mm">What to do</th></tr>{rows}</table>')
 
 
 # ------------------------------------------------------------------ files
@@ -886,7 +933,7 @@ def write_items(Q, built):
         fk = f'w{n:02d}'
         v['forms'][fk] = dict(name=f'Week {n} quiz', week=n, subtitle=subtitle(Q, n), paper=f'{sl}/{fk}.pdf', key=f'{sl}/{fk}-key.pdf',
                               html=f'{sl}/{fk}.html', key_html=f'{sl}/{fk}-key.html', pages=pages, minutes=round(len(its) * 1.5),
-                              merged_weeks=Q['merged'].get(n, []), sampled_out=Q['sampled'].get(n, []),
+                              merged_weeks=Q['merged'].get(n, []), sampled_out=Q['sampled'].get(n, []), left_out=(Q.get('missing') or {}).get(n, []),
                               lessons=[dict(slug=x.slug, id=x.id, title=x.l.title) for x in Q['weeks'][n]],
                               gate=dict(fail=sum(f['level'] == 'FAIL' for f in F), warn=sum(f['level'] == 'WARN' for f in F), findings=F,
                                         layout_fail=sum(f['level'] == 'FAIL' for f in L), layout_warn=sum(f['level'] == 'WARN' for f in L)),

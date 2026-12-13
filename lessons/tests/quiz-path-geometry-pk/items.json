@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-identify-and-name-circles-and-triangles",
@@ -438,6 +439,7 @@
       3
      ],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "pk-recognise-and-name-3-d-shapes",

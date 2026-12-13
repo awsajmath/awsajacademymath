@@ -34,6 +34,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-thousands",
@@ -308,6 +309,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-powers-of-10",
@@ -736,6 +738,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-compare-and-order-numbers-to-1000000",
@@ -1057,6 +1060,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-mental-strategies",
@@ -1388,6 +1392,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-round-to-check-answers",
@@ -1717,6 +1722,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-by-10-100-and-1000",
@@ -1785,43 +1791,44 @@
        "ccss": [
         "4.NBT.A.1"
        ],
-       "prompt": "Find 45 × 10.",
-       "form_prompt": "Find 45 × 10. 45 × 10 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "450",
+       "answer": "80; 800; 8,000",
        "accept": [
-        "450"
+        "80; 800; 8,000",
+        "80; 800; 8000",
+        "80, 800, 8,000"
        ],
-       "paper_answer": "450",
-       "answer_full": "450",
+       "paper_answer": "80, 800 and 8,000",
+       "answer_full": "80, 800 and 8,000",
        "points": 1,
-       "help": "Find 45 × 10. What is 45 times 10?",
-       "read_aloud": "Find 45 × 10. What is 45 times 10?",
+       "help": "Complete. What is 8 times 10? What is 8 times 100?",
+       "read_aloud": "Complete. What is 8 times 10? What is 8 times 100?",
        "model_boxes": false,
-       "answer_line": "45 × 10 = ___",
+       "answer_line": "8 × 10 = ___ 8 × 100 = ___ 8 × 1,000 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w06.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Multiply_by_10_100_and_1000",
         "title": "Multiply by 10, 100 and 1,000",
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
         "slug": "g4-multiply-by-10-100-and-1000",
         "week": "W06",
-        "problem": "You Do 1",
-        "helper": "chart"
+        "problem": "You Do 2",
+        "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "25": "45",
-        "250": "450"
+        "7": "8",
+        "70": "80",
+        "700": "800",
+        "7000": "8000"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2152,6 +2159,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
@@ -2181,7 +2189,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -2218,6 +2226,12 @@
         "where": "quiz-g4-essential W07 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W07 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -2468,7 +2482,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2592,6 +2606,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-short-division",
@@ -2861,23 +2876,23 @@
         "4.NBT.A.1"
        ],
        "prompt": "Complete.",
-       "form_prompt": "Complete. 8 × 10 = (a) ___ 8 × 100 = (b) ___ 8 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Complete. 57 × 10 = (a) ___ 57 × 100 = (b) ___ 57 × 1,000 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80; 800; 8,000",
+       "answer": "570; 5,700; 57,000",
        "accept": [
-        "80; 800; 8,000",
-        "80; 800; 8000",
-        "80, 800, 8,000"
+        "570; 5,700; 57,000",
+        "570; 5700; 57000",
+        "570, 5,700, 57,000"
        ],
-       "paper_answer": "80, 800 and 8,000",
-       "answer_full": "80, 800 and 8,000",
+       "paper_answer": "570, 5,700 and 57,000",
+       "answer_full": "570, 5,700 and 57,000",
        "points": 1,
-       "help": "Complete. What is 8 times 10? What is 8 times 100?",
-       "read_aloud": "Complete. What is 8 times 10? What is 8 times 100?",
+       "help": "Complete. What is 57 times 10? What is 57 times 100?",
+       "read_aloud": "Complete. What is 57 times 10? What is 57 times 100?",
        "model_boxes": false,
-       "answer_line": "8 × 10 = ___ 8 × 100 = ___ 8 × 1,000 = ___",
+       "answer_line": "57 × 10 = ___ 57 × 100 = ___ 57 × 1,000 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2888,16 +2903,16 @@
         "url": "/lessons/g4-multiply-by-10-100-and-1000/",
         "slug": "g4-multiply-by-10-100-and-1000",
         "week": "W06",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "7": "8",
-        "70": "80",
-        "700": "800",
-        "7000": "8000"
+        "47": "57",
+        "470": "570",
+        "4700": "5700",
+        "47000": "57000"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2968,6 +2983,13 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g4-multiples",
+       "title": "Multiples",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "g4-multiples",
@@ -3353,6 +3375,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
@@ -3670,6 +3693,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
@@ -3751,7 +3775,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3955,20 +3979,20 @@
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 2 1/4 to an improper fraction.",
-       "form_prompt": "Convert 2 1/4 to an improper fraction.",
+       "prompt": "Convert 2 3/4 to an improper fraction.",
+       "form_prompt": "Convert 2 3/4 to an improper fraction.",
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
-       "answer": "9/4",
+       "answer": "11/4",
        "accept": [
-        "9/4"
+        "11/4"
        ],
-       "paper_answer": "9/4",
-       "answer_full": "9/4",
+       "paper_answer": "11/4",
+       "answer_full": "11/4",
        "points": 1,
-       "help": "Convert 2 1/4 to an improper fraction.",
-       "read_aloud": "Convert 2 1/4 to an improper fraction.",
+       "help": "Convert 2 3/4 to an improper fraction.",
+       "read_aloud": "Convert 2 3/4 to an improper fraction.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3984,8 +4008,8 @@
         "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
         "slug": "g4-convert-mixed-numbers-to-improper-fractions",
         "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "row"
+        "problem": "You Do 1",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4115,6 +4139,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-compare-fractions-less-than-1",
@@ -4492,6 +4517,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-add-fractions-within-1",
@@ -4531,12 +4557,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g4-essential W13 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g4-essential W13 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -4564,6 +4584,12 @@
         "where": "quiz-g4-essential W13 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4623,7 +4649,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4816,7 +4842,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4943,6 +4969,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-subtract-fractions",
@@ -4962,7 +4989,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -4975,12 +5002,6 @@
         "where": "quiz-g4-essential W14 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W14 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5062,7 +5083,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5289,6 +5310,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
@@ -5570,20 +5592,20 @@
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 2 3/4 to an improper fraction.",
-       "form_prompt": "Convert 2 3/4 to an improper fraction.",
+       "prompt": "Convert 2 3/8 to an improper fraction.",
+       "form_prompt": "Convert 2 3/8 to an improper fraction.",
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
-       "answer": "11/4",
+       "answer": "19/8",
        "accept": [
-        "11/4"
+        "19/8"
        ],
-       "paper_answer": "11/4",
-       "answer_full": "11/4",
+       "paper_answer": "19/8",
+       "answer_full": "19/8",
        "points": 1,
-       "help": "Convert 2 3/4 to an improper fraction.",
-       "read_aloud": "Convert 2 3/4 to an improper fraction.",
+       "help": "Convert 2 3/8 to an improper fraction.",
+       "read_aloud": "Convert 2 3/8 to an improper fraction.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5599,7 +5621,7 @@
         "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
         "slug": "g4-convert-mixed-numbers-to-improper-fractions",
         "week": "W11",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -5624,6 +5646,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-fraction-of-an-amount",
@@ -5653,7 +5676,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -5678,12 +5701,6 @@
         "where": "quiz-g4-essential W16 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W16 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5987,7 +6004,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6060,6 +6077,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-equivalent-fractions-and-decimals-tenths",
@@ -6388,6 +6406,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-equivalent-fractions-and-decimals-hundredths",
@@ -6723,6 +6742,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-hundredths-as-decimals",
@@ -7042,6 +7062,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-order-decimals",
@@ -7358,6 +7379,7 @@
      "minutes": 10,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-understand-angles-as-turns",
@@ -7794,6 +7816,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-draw-lines-and-angles-accurately",
@@ -8173,6 +8196,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-perimeter-of-rectangles",
@@ -8445,6 +8469,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-area-of-compound-shapes",
@@ -8778,6 +8803,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-line-plots-with-fractions",
@@ -8797,7 +8823,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -8808,12 +8834,6 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W27 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W27 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -8897,21 +8917,21 @@
         "4.MD.C.7"
        ],
        "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 90 − 30 = ___",
+       "form_prompt": "Find the missing angle. 170 − 90 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "80",
        "accept": [
-        "60"
+        "80"
        ],
-       "paper_answer": "60°",
-       "answer_full": "60°",
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "help": "Find the missing angle. What is 90 minus 30?",
-       "read_aloud": "Find the missing angle. What is 90 minus 30?",
+       "help": "Find the missing angle. What is 170 minus 90?",
+       "read_aloud": "Find the missing angle. What is 170 minus 90?",
        "model_boxes": false,
-       "answer_line": "90 − 30 = ___",
+       "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8925,12 +8945,15 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "W27",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "A"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "60": "80",
+        "150": "170"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9108,6 +9131,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-calculate-angles-on-a-straight-line",
@@ -9489,6 +9513,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-convert-units-of-length",
@@ -9760,6 +9785,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
@@ -10037,6 +10063,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
@@ -10427,6 +10454,7 @@
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",

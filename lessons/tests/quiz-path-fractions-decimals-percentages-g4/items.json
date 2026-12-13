@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
@@ -405,6 +406,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-convert-mixed-numbers-to-improper-fractions",
@@ -475,54 +477,6 @@
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 2 1/4 to an improper fraction.",
-       "form_prompt": "Convert 2 1/4 to an improper fraction.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "9/4",
-       "accept": [
-        "9/4"
-       ],
-       "paper_answer": "9/4",
-       "answer_full": "9/4",
-       "points": 1,
-       "help": "Convert 2 1/4 to an improper fraction.",
-       "read_aloud": "Convert 2 1/4 to an improper fraction.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g4/w02.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Convert_mixed_numbers_to_improper_fractions",
-        "title": "Convert mixed numbers to improper fractions",
-        "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "slug": "g4-convert-mixed-numbers-to-improper-fractions",
-        "week": "Week 2",
-        "problem": "Exit ticket 1",
-        "helper": "row"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g4-w02-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NF.B.3"
-       ],
        "prompt": "Convert 2 3/4 to an improper fraction.",
        "form_prompt": "Convert 2 3/4 to an improper fraction.",
        "form": "as on paper",
@@ -544,7 +498,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-fractions-decimals-percentages-g4/w02.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Convert_mixed_numbers_to_improper_fractions",
@@ -553,6 +507,54 @@
         "slug": "g4-convert-mixed-numbers-to-improper-fractions",
         "week": "Week 2",
         "problem": "You Do 1",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g4-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "prompt": "Convert 2 3/8 to an improper fraction.",
+       "form_prompt": "Convert 2 3/8 to an improper fraction.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "19/8",
+       "accept": [
+        "19/8"
+       ],
+       "paper_answer": "19/8",
+       "answer_full": "19/8",
+       "points": 1,
+       "help": "Convert 2 3/8 to an improper fraction.",
+       "read_aloud": "Convert 2 3/8 to an improper fraction.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g4/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Convert_mixed_numbers_to_improper_fractions",
+        "title": "Convert mixed numbers to improper fractions",
+        "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
+        "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+        "week": "Week 2",
+        "problem": "You Do 2",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -772,6 +774,7 @@
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-order-fractions-less-than-1",
@@ -791,7 +794,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -828,12 +831,6 @@
         "where": "quiz-path-fractions-decimals-percentages-g4 W03 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g4 W03 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1073,7 +1070,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1091,9 +1088,10 @@
      "html": "quiz-path-fractions-decimals-percentages-g4/w04.html",
      "key_html": "quiz-path-fractions-decimals-percentages-g4/w04-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-add-fractions-with-total-greater-than-1",
@@ -1113,10 +1111,16 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 11,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g4 W04",
+        "rule": "count",
+        "msg": "5 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g4 W04 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -1147,43 +1151,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g4 W04 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g4 W04 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g4 W04 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-path-fractions-decimals-percentages-g4 W04 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g4 W04 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-fractions-decimals-percentages-g4 W04 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1327,7 +1307,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1373,7 +1353,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1431,58 +1411,6 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      },
-      {
-       "id": "quiz-path-fractions-decimals-percentages-g4-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NF.B.3"
-       ],
-       "prompt": "Find 4 5/6 − 2. Circle the answer.",
-       "form_prompt": "Find 4 5/6 − 2. Circle the answer.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 3/6",
-        "2 5/6",
-        "4 3/6"
-       ],
-       "answer": "2 5/6",
-       "accept": [
-        "2 5/6"
-       ],
-       "paper_answer": "2 5/6",
-       "answer_full": "2 5/6",
-       "points": 1,
-       "help": "Find 4 5/6 − 2. Circle the answer. Is it 2 3/6, 2 5/6 or 4 3/6?",
-       "read_aloud": "Find 4 5/6 − 2. Circle the answer. Is it 2 3/6, 2 5/6 or 4 3/6?",
-       "model_boxes": false,
-       "answer_line": "2 3/6 2 5/6 4 3/6",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-fractions-decimals-percentages-g4/w04.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G4_Subtract_from_a_mixed_number",
-        "title": "Subtract from a mixed number",
-        "url": "/lessons/g4-subtract-from-a-mixed-number/",
-        "slug": "g4-subtract-from-a-mixed-number",
-        "week": "Week 4",
-        "problem": "You Do 3",
-        "helper": "E"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
       }
      ]
     },
@@ -1498,6 +1426,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
@@ -1864,6 +1793,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-fraction-of-an-amount",
@@ -2220,6 +2150,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-equivalent-fractions-and-decimals-hundredths",

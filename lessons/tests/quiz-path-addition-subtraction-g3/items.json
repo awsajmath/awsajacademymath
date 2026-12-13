@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-add-two-4-digit-numbers-one-exchange",
@@ -286,52 +287,6 @@
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? Circle one.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "True",
-       "accept": [
-        "True",
-        "true"
-       ],
-       "paper_answer": "True",
-       "answer_full": "True",
-       "points": 1,
-       "help": "True or false? Circle one.",
-       "read_aloud": "True or false? Circle one.",
-       "model_boxes": false,
-       "answer_line": "436 − 218 = 218 True False",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
-        "title": "Subtract two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g3-w01-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "3.NBT.A.2"
-       ],
        "prompt": "Work out.",
        "form_prompt": "Work out.",
        "form": "as on paper",
@@ -368,6 +323,56 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g3-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
+       "form_prompt": "Filip says 467 − 148 = 321. Circle the right answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "319",
+        "615",
+        "329",
+        "321"
+       ],
+       "answer": "319",
+       "accept": [
+        "319"
+       ],
+       "paper_answer": "319",
+       "answer_full": "319",
+       "points": 1,
+       "help": "Filip says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
+       "read_aloud": "Filip says 467 − 148 = 321. Circle the right answer. Is it 319, 615, 329 or 321?",
+       "model_boxes": false,
+       "answer_line": "319 615 329 321",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ]
     },
@@ -383,6 +388,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",

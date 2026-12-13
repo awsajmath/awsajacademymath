@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-represent-numbers-to-1000",
@@ -81,7 +82,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
@@ -93,20 +94,20 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown. The number is ___",
+       "prompt": "Count the candies.",
+       "form_prompt": "Count the candies. The number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "417",
+       "answer": "243",
        "accept": [
-        "417"
+        "243"
        ],
-       "paper_answer": "417",
-       "answer_full": "417",
+       "paper_answer": "243",
+       "answer_full": "243",
        "points": 1,
-       "help": "Write the number shown. What is the number?",
-       "read_aloud": "Write the number shown. What is the number?",
+       "help": "Count the candies. What is the number?",
+       "read_aloud": "Count the candies. What is the number?",
        "model_boxes": false,
        "answer_line": "The number is ___",
        "scoring": "auto",
@@ -122,8 +123,8 @@
         "url": "/lessons/g3-represent-numbers-to-1000/",
         "slug": "g3-represent-numbers-to-1000",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "pv_counters"
+        "problem": "You Do 1",
+        "helper": "objects_hto"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -142,34 +143,37 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.",
-       "form_prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number. The number is ___",
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "306",
+       "answer": "236",
        "accept": [
-        "306"
+        "236"
        ],
-       "paper_answer": "306",
-       "answer_full": "306",
+       "paper_answer": "2 hundreds, 3 tens, 6 ones",
+       "answer_full": "2 hundreds, 3 tens, 6 ones. 236.",
        "points": 1,
-       "help": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number. What is the number?",
-       "read_aloud": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number. What is the number?",
+       "help": "Write the number shown. What is the number?",
+       "read_aloud": "Write the number shown. What is the number?",
        "model_boxes": false,
        "answer_line": "The number is ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g3/w01.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G3_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
         "url": "/lessons/g3-represent-numbers-to-1000/",
         "slug": "g3-represent-numbers-to-1000",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "base10_hto"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -188,20 +192,20 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Write the number shown. Partition it.",
-       "form_prompt": "Write the number shown. Partition it.",
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "216 = 200 + 10 + 6",
+       "answer": "364 = 300 + 60 + 4",
        "accept": [
-        "216 = 200 + 10 + 6"
+        "364 = 300 + 60 + 4"
        ],
-       "paper_answer": "216 = 200 + 10 + 6",
-       "answer_full": "216 = 200 + 10 + 6",
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
        "points": 1,
-       "help": "Write the number shown. Partition it.",
-       "read_aloud": "Write the number shown. Partition it.",
+       "help": "Partition 364.",
+       "read_aloud": "Partition 364.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -217,8 +221,8 @@
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
-        "problem": "You Do 5",
-        "helper": "pv_counters"
+        "problem": "You Do 1",
+        "helper": "base10_hto"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -237,20 +241,20 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Partition 486.",
-       "form_prompt": "Partition 486.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "486 = 400 + 80 + 6",
+       "answer": "1",
        "accept": [
-        "486 = 400 + 80 + 6"
+        "1"
        ],
-       "paper_answer": "486 = 400 + 80 + 6",
-       "answer_full": "486 = 400 + 80 + 6",
+       "paper_answer": "491 = 400 + 90 + 1",
+       "answer_full": "491 = 400 + 90 + 1",
        "points": 1,
-       "help": "Partition 486.",
-       "read_aloud": "Partition 486.",
+       "help": "Complete the part-whole model.",
+       "read_aloud": "Complete the part-whole model.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -266,8 +270,8 @@
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "part_whole"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -411,6 +415,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g3-round-to-the-nearest-100",

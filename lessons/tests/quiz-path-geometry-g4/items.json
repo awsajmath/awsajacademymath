@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-points-lines-line-segments-and-rays",
@@ -403,6 +404,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-measure-angles-up-to-180",
@@ -759,6 +761,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-lines-of-symmetry",
@@ -778,7 +781,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -789,18 +792,6 @@
        {
         "level": "WARN",
         "where": "quiz-path-geometry-g4 W03 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-g4 W03 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-geometry-g4 W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -939,21 +930,21 @@
         "4.MD.C.7"
        ],
        "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 90 − 30 = ___",
+       "form_prompt": "Find the missing angle. 170 − 90 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "80",
        "accept": [
-        "60"
+        "80"
        ],
-       "paper_answer": "60°",
-       "answer_full": "60°",
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "help": "Find the missing angle. What is 90 minus 30?",
-       "read_aloud": "Find the missing angle. What is 90 minus 30?",
+       "help": "Find the missing angle. What is 170 minus 90?",
+       "read_aloud": "Find the missing angle. What is 170 minus 90?",
        "model_boxes": false,
-       "answer_line": "90 − 30 = ___",
+       "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -967,12 +958,15 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "Week 3",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": "A"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "60": "80",
+        "150": "170"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -986,22 +980,22 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the whole angle.",
-       "form_prompt": "Find the whole angle. 20 + 60 = ___",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 160 − 90 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "80",
+       "answer": "70",
        "accept": [
-        "80"
+        "70"
        ],
-       "paper_answer": "80°",
-       "answer_full": "80°",
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "help": "Find the whole angle. What is 20 plus 60?",
-       "read_aloud": "Find the whole angle. What is 20 plus 60?",
+       "help": "Find the missing angle. What is 160 minus 90?",
+       "read_aloud": "Find the missing angle. What is 160 minus 90?",
        "model_boxes": false,
-       "answer_line": "20 + 60 = ___",
+       "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1015,12 +1009,15 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "Week 3",
-        "problem": "You Do 1",
+        "problem": "You Do 4",
         "helper": "A"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "60": "70",
+        "150": "160"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

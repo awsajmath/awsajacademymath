@@ -38,6 +38,7 @@ PER_GRADE = 3
 SCALE = 'G3'                       # one type size for the whole booklet (every grade section is in one document)
 PAGE_CAP, DESIGN_PAGES = 12, 9
 LABEL = {'A': 'pre', 'B': 'post'}
+YOUNG = {'PK', 'K', 'G1', 'G2'}     # bare sums keep the lesson's answer boxes: no written-method grid for the youngest
 
 
 # ------------------------------------------------------------------ plan
@@ -80,6 +81,7 @@ def plan_grade(s, r, drop=()):
         for f, (d, info, P) in zip('AB', vs):
             it = RR.itemize(R['uid'], f, len(forms[f]) + 1, l, d, info, P)
             it.update(step=st['step'], step_title=st['title'], role=role)
+            if g in YOUNG and not it.get('calc'): it['calc'] = False   # K-G2: answer boxes, not a grid (re-audit 13 Dec, Add/Sub G1 Q7)
             forms[f].append(it)
     ls = list({it['lesson']: l for (st, (l, vs)), _ in pr for it in [dict(lesson=l.L['id'])]}.values())
     return dict(R=R, grade=g, forms=forms, by={TR: ls}, lessons=ls)
@@ -204,7 +206,7 @@ def notes(s, grades, form):
     for G in grades:
         for it in G['forms'][form]:
             acc = ' · '.join(H.escape(a) for a in it['accept'])
-            link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
+            link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(RR.RDE.show_title(it["lesson_title"]))}</a>'
             rows.append(f'<tr><td class="n">{it["n"]}</td><td>{G["grade"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
                         f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td><td>{link}<br><span style="color:#555">'
                         f'{H.escape(it["source"])}, {H.escape(it["how"])}</span></td><td>{H.escape(it["read_aloud"])}</td></tr>')

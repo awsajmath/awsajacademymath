@@ -34,6 +34,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
@@ -306,22 +307,25 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "The scale is level. Circle the words.",
-       "form_prompt": "The scale is level. Circle the words.",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "the same",
-       "accept": [
-        "the same"
+       "kind": "choice",
+       "choices": [
+        "clip",
+        "book"
        ],
-       "paper_answer": "the same",
-       "answer_full": "the same",
+       "answer": "the book",
+       "accept": [
+        "the book"
+       ],
+       "paper_answer": "the book",
+       "answer_full": "the book",
        "points": 1,
-       "help": "The scale is level. Circle the words.",
-       "read_aloud": "The scale is level. Circle the words.",
+       "help": "Circle the heavier one. Is it clip or book?",
+       "read_aloud": "Circle the heavier one. Is it clip or book?",
        "model_boxes": false,
-       "answer_line": "the same not the same",
+       "answer_line": "clip book",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -335,10 +339,10 @@
         "url": "/lessons/k-heavier-and-lighter/",
         "slug": "k-heavier-and-lighter",
         "week": "Week 1",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "balance"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -355,22 +359,25 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "spoon",
+        "bucket"
        ],
-       "paper_answer": "heavier",
-       "answer_full": "heavier",
+       "answer": "the spoon",
+       "accept": [
+        "the spoon"
+       ],
+       "paper_answer": "the spoon",
+       "answer_full": "the spoon",
        "points": 1,
-       "help": "Circle the word.",
-       "read_aloud": "Circle the word.",
+       "help": "Circle the lighter one. Is it spoon or bucket?",
+       "read_aloud": "Circle the lighter one. Is it spoon or bucket?",
        "model_boxes": false,
-       "answer_line": "The car is heavier lighter than the ball.",
+       "answer_line": "spoon bucket",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -384,10 +391,10 @@
         "url": "/lessons/k-heavier-and-lighter/",
         "slug": "k-heavier-and-lighter",
         "week": "Week 1",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "balance"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -409,6 +416,7 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
+     "left_out": [],
      "lessons": [
       {
        "slug": "k-compare-mass",
@@ -423,14 +431,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-measurement-k W02 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-measurement-k W02 4",
@@ -462,23 +464,22 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "form_prompt": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "False",
+       "answer": "5",
        "accept": [
-        "False",
-        "false"
+        "5"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. The balloon is 1 cube; the ball is 3 cubes.",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
-       "read_aloud": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
+       "help": "Count the cubes. How many cubes?",
+       "read_aloud": "Count the cubes. How many cubes?",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -492,13 +493,13 @@
         "url": "/lessons/k-compare-mass/",
         "slug": "k-compare-mass",
         "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": "pair"
+        "problem": "You Do 3",
+        "helper": "cube_scale"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3"
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -524,7 +525,7 @@
         "false"
        ],
        "paper_answer": "False",
-       "answer_full": "False. The balloon is 1 cube; the ball is 2 cubes.",
+       "answer_full": "False. The balloon is 1 cube; the ball is 3 cubes.",
        "points": 1,
        "help": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
        "read_aloud": "Tiny says: “The balloon is heavier. It is bigger.” Circle True or False.",
@@ -549,7 +550,7 @@
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "2"
+        "4": "3"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -564,25 +565,22 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "The ball is ___ than the book. Circle the word.",
-       "form_prompt": "The ball is ___ than the book. Circle the word.",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "heavier",
-        "lighter"
-       ],
-       "answer": "lighter",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
        "accept": [
-        "lighter"
+        "6"
        ],
-       "paper_answer": "lighter",
-       "answer_full": "lighter",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "The ball is than the book. Circle the word. Is it heavier or lighter?",
-       "read_aloud": "The ball is than the book. Circle the word. Is it heavier or lighter?",
+       "help": "Count the cubes. How many cubes?",
+       "read_aloud": "Count the cubes. How many cubes?",
        "model_boxes": false,
-       "answer_line": "heavier lighter",
+       "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -596,8 +594,62 @@
         "url": "/lessons/k-compare-mass/",
         "slug": "k-compare-mass",
         "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "cube_scale"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Circle the container with the greater capacity. Is it A or B?",
+       "read_aloud": "Circle the container with the greater capacity. Is it A or B?",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "slug": "k-compare-capacity",
+        "week": "Week 2",
         "problem": "Exit ticket 1",
-        "helper": "scales_ab"
+        "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -608,8 +660,60 @@
        }
       },
       {
-       "id": "quiz-path-measurement-k-w02-4",
-       "n": 4,
+       "id": "quiz-path-measurement-k-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the container with the greater capacity.",
+       "form_prompt": "Circle the container with the greater capacity.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Circle the container with the greater capacity. Is it A or B?",
+       "read_aloud": "Circle the container with the greater capacity. Is it A or B?",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-k/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "slug": "k-compare-capacity",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "holds_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-k-w02-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -640,99 +744,6 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-measurement-k/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Compare_capacity",
-        "title": "Compare capacity",
-        "url": "/lessons/k-compare-capacity/",
-        "slug": "k-compare-capacity",
-        "week": "Week 2",
-        "problem": "You Do 3",
-        "helper": "holds_row"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-k-w02-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 7 cups ___ 2 cups",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
-       ],
-       "paper_answer": ">",
-       "answer_full": ">",
-       "points": 1,
-       "help": "Write <, > or =.",
-       "read_aloud": "Write <, > or =.",
-       "model_boxes": false,
-       "answer_line": "7 cups ___ 2 cups",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "K_Compare_capacity",
-        "title": "Compare capacity",
-        "url": "/lessons/k-compare-capacity/",
-        "slug": "k-compare-capacity",
-        "week": "Week 2",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-measurement-k-w02-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 6",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "<",
-       "answer_full": "<",
-       "points": 1,
-       "help": "Count the cups. Write <, > or =. What number is missing in 3 box 6?",
-       "read_aloud": "Count the cups. Write <, > or =. What number is missing in 3 box 6?",
-       "model_boxes": false,
-       "answer_line": "3 ___ 6",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-measurement-k/w02.html",
         "cell": "youdo-5"
        },
        "source_lesson": {
@@ -741,7 +752,7 @@
         "url": "/lessons/k-compare-capacity/",
         "slug": "k-compare-capacity",
         "week": "Week 2",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
