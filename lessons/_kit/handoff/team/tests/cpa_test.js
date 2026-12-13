@@ -41,7 +41,17 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
   s = await st(); ok(s.stage === 'see' && s.pre === nM + nS, `Next runs Make it, then See it (${s.stage} ${s.pre})`);
   await p.evaluate(() => window.AwsajSteps.next()); await wait(600);
   s = await st(); ok(s.stage === 'write' && s.step === 1 && s.preTotal === nM + nS, `then Write it step 1 (${s.stage} ${s.step})`);
-  ok((await p.$eval('.ps-prog', e => e.textContent).catch(() => '')).includes(`Step ${nM + nS + 1} of ${nM + nS + s.total}`), 'the count runs on from Make it and See it');
+  ok((await p.$eval('.ps-prog', e => e.textContent).catch(() => '')).includes(`Step ${nM + nS + 1} of ${nM + nS + s.total + 1}`), 'the count runs on from Make it and See it (and counts Know it)');
+  for (let i = 1; i < s.total; i++) { await p.evaluate(() => window.AwsajSteps.next()); await wait(200); }
+  await p.evaluate(() => window.AwsajSteps.next()); await wait(400);
+  const kn = await st(); ok(kn.stage === 'know' && kn.view === 'step', `after the last Write it step: Know it (${kn.stage})`);
+  ok(await p.$eval('.ps-head .cpa-know.cpa-now', e => !!e).catch(() => false), 'the Know it chip is marked');
+  ok(await p.$eval('.ps-big .cpa-t-know', e => !!e).catch(() => false), 'the step is tagged KNOW IT');
+  await p.evaluate(() => window.AwsajSteps.next()); await wait(400); ok((await st()).view === 'all', 'Next after Know it: all the steps');
+  await p.evaluate(() => window.AwsajSteps.back()); await wait(300); ok((await st()).stage === 'know', 'Back from all the steps: Know it');
+  await p.evaluate(() => window.AwsajSteps.back()); await wait(300); s = await st(); ok(s.stage === 'write' && s.step === s.total, 'Back from Know it: the last Write it step');
+  for (let i = 1; i < s.total; i++) { await p.evaluate(() => window.AwsajSteps.back()); await wait(150); }
+  s = await st();
   await p.evaluate(() => window.AwsajSteps.back()); await wait(400);
   s = await st(); ok(s.stage === 'see' && s.pre === nM + nS, `Back from Write it step 1 goes to the last See it step (${s.stage} ${s.pre})`);
   await p.evaluate(() => window.AwsajSteps.go(2)); await wait(500);
