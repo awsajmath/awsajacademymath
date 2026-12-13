@@ -73,6 +73,23 @@ def money(amount_dirhams, grade, short=False):
     return f'{n:,} dirham' + ('' if n == 1 else 's')
 
 
+# dirham coins (Ana 13 Dec, "improved coins", same as the printables library): copper 1, 5, 10 dh; silver 25, 50 dh; an inner
+# ring; the value big with "dh" under it (Grade 4 and up: the riyal decimal "0.25"). Plain value coins, not copies of real coins.
+COIN_C = {1: '#eab98a', 5: '#eab98a', 10: '#eab98a', 25: '#dfe3e8', 50: '#dfe3e8'}
+
+
+def _coin(cx, cy, r, v, label):
+    f = COIN_C.get(v, '#e6e6e6')
+    t = lambda yy, s, sz, b=True: (f'<text x="{cx}" y="{yy:.1f}" font-size="{sz:.1f}" font-family="Andika" font-weight="{700 if b else 400}" '
+                                     f'text-anchor="middle" fill="#1b1b1b">{s}</text>')
+    out = (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{f}" stroke="#1b1b1b" stroke-width="{max(1.2, r * 0.06):.1f}"/>'
+           f'<circle cx="{cx}" cy="{cy}" r="{r * 0.82:.1f}" fill="#ffffff" fill-opacity=".45" stroke="#1b1b1b" stroke-width="{max(0.6, r * 0.025):.2f}"/>')
+    if str(label).endswith(' dh'):
+        n = str(label)[:-3]
+        return out + t(cy + r * 0.2, n, r * (0.78 if len(n) < 2 else 0.66)) + t(cy + r * 0.58, 'dh', r * 0.36, False)
+    return out + t(cy + r * 0.19, label, r * 0.55)
+
+
 def coin_label(v, grade=None):
     """The text on a coin: K to G3 whole dirhams ("25 dh"); from Grade 4 riyal decimals ("0.25") (Tim, 24 and 27 Nov)."""
     return f'{v / 100:.2f}' if grade is not None and _gnum(grade) >= 4 else f'{v} dh'
@@ -90,8 +107,7 @@ def coins_svg(groups, gap=14, sep=34, grade=None):
                 w, h = 92, 50
                 parts.append(_note(x, (H - h) / 2, v // 100, w, h)); x += w + gap; continue
             r = _COIN.get(v, 30)
-            parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{COIN_FILL}" stroke="#333" stroke-width="2"/>'
-                         f'<text x="{x + r}" y="{H / 2 + 5.5}" font-size="15" font-family="Andika" font-weight="700" text-anchor="middle">{coin_label(v, grade)}</text>')
+            parts.append(_coin(x + r, H / 2, r, v, coin_label(v, grade)))
             x += 2 * r + gap
         x += sep - gap if gi < len(groups) - 1 else -gap
     W = x + 6
