@@ -1,0 +1,10 @@
+Items checked: 141
+Items changed: 101
+Counts per kind:
+  math: 30
+  picture: 24
+  steps: 24
+  floor: 2
+  k_picture: 0
+  tool: 50
+  wording: 39

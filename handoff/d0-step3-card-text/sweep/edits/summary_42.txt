@@ -1,0 +1,9 @@
+Items checked: 160
+Items changed: 151
+math: 40
+picture: 84
+steps: 77
+floor: 0
+k_picture: 0
+tool: 69
+wording: 46

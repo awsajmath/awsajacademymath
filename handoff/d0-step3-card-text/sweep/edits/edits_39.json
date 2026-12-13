@@ -1,0 +1,4224 @@
+[
+ {
+  "id": 5684,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Count around the clock in 5s to the 7: 35."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording: around, and use the slide clock."
+ },
+ {
+  "id": 5685,
+  "set": {
+   "visual": [
+    "Find 56 on a hundred chart.",
+    "Move up 2 rows: 36."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US term hundred chart; find, not draw."
+ },
+ {
+  "id": 5686,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Count 5s around the face to the long hand.",
+    "Circle 35 at the 7."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Now says Circle; uses the slide clock."
+ },
+ {
+  "id": 5687,
+  "set": {
+   "visual": [
+    "Draw a bar of 30 in 2 equal parts.",
+    "Write 15 in each part."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Second line made an action."
+ },
+ {
+  "id": 5688,
+  "set": {
+   "concrete": [
+    "Turn the long hand of a clock once around.",
+    "Count the 5s: 5, 10 ... 60."
+   ],
+   "visual": [
+    "Draw a clock face.",
+    "Write 5, 10 ... 60 around the outside."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording: around."
+ },
+ {
+  "id": 5689,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Count 5s around the face to the long hand.",
+    "Circle 20 at the 4."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Now says Circle; uses the slide clock."
+ },
+ {
+  "id": 5691,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:06.",
+    "Turn the long hand 4 minutes to 3:10.",
+    "Turn it 30 minutes to 3:40.",
+    "Turn it 5 minutes to 3:45. Add the jumps."
+   ],
+   "visual": [
+    "Point to the time line on the slide.",
+    "Point to each jump: +4, +30, +5.",
+    "Add the jumps: 39 minutes."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the time line; jumps named plainly."
+ },
+ {
+  "id": 5692,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 4:10.",
+    "Turn the long hand once around: 60 minutes, 5:10.",
+    "Turn it 10 more minutes: 5:20."
+   ],
+   "visual": [
+    "Draw a time line that starts at 4:10.",
+    "Draw a jump of 60 minutes to 5:10.",
+    "Draw a jump of 10 minutes to 5:20."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps now add 70 minutes to find the end time."
+ },
+ {
+  "id": 5693,
+  "set": {
+   "concrete": [
+    "Time 45 seconds on a timer.",
+    "Time 1 minute on the timer.",
+    "Turn the long hand of a clock a quarter of the way around: 15 minutes."
+   ],
+   "visual": [
+    "Draw a clock face for 1 hour.",
+    "Shade a quarter of it: 15 minutes.",
+    "Write 45 seconds and 60 seconds under it.",
+    "Order: 45 seconds, 1 minute, quarter of an hour, 1 hour."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "One action a line; visual made a picture step."
+ },
+ {
+  "id": 5694,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 12:25.",
+    "Turn the long hand 5 minutes to 12:30.",
+    "Turn it 20 more minutes to 12:50."
+   ],
+   "visual": [
+    "Point to the time line on the slide.",
+    "Split the +25 jump: 5 to 12:30.",
+    "Then jump 20 to 12:50."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the time line; jumps named plainly."
+ },
+ {
+  "id": 5695,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 10:20.",
+    "Turn the long hand 10 minutes to 10:30.",
+    "Turn it 25 more minutes to 10:55. Add the jumps."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Jumps named plainly."
+ },
+ {
+  "id": 5696,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:45.",
+    "Turn the long hand 50 minutes for homework: 4:35.",
+    "Turn it on to 5:15 for TV.",
+    "Count the TV jumps: 25 and 15."
+   ],
+   "visual": [
+    "Point to the bar on the slide: 3:45 to 5:15.",
+    "Write 90 minutes for the whole bar.",
+    "Take away homework 50. The rest is TV: 40."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the bar; brackets removed."
+ },
+ {
+  "id": 5697,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:20.",
+    "Turn the long hand 30 minutes, from the 4 to the 10.",
+    "Read the time: 3:50."
+   ],
+   "visual": [
+    "Point to the first clock on the slide: 3:20.",
+    "Count 6 jumps of 5 from the 4 to the 10.",
+    "Draw the long hand on the 10 in the second clock."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Uses the slide clocks; steps add 30 minutes."
+ },
+ {
+  "id": 5699,
+  "set": {
+   "concrete": [
+    "Set a geared clock.",
+    "Turn the long hand to the 8: 40 minutes.",
+    "Move the short hand past 10, toward 11."
+   ],
+   "visual": [
+    "Write the 5s around the clock face.",
+    "Count to 40: the 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Brackets removed; US wording around."
+ },
+ {
+  "id": 5700,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 7:30.",
+    "Turn the long hand 3 quarters of the way around: 45 minutes.",
+    "Read the end time: 8:15."
+   ],
+   "visual": [
+    "Draw a time line that starts at 7:30.",
+    "Draw a jump of 30 minutes to 8:00.",
+    "Draw a jump of 15 minutes to 8:15."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps now add 45 minutes to find the end time."
+ },
+ {
+  "id": 5701,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 3:30.",
+    "Turn the long hand 90 minutes to 5:00. The film ends.",
+    "Turn it on to 6:00: 60 minutes of homework."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines made hands-on actions."
+ },
+ {
+  "id": 5702,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 9:45.",
+    "Turn the long hand 15 minutes to 10:00.",
+    "Turn it 15 more minutes.",
+    "Read the end time."
+   ],
+   "visual": [
+    "Draw a time line that starts at 9:45.",
+    "Draw a jump of 15 minutes to 10:00.",
+    "Draw a jump of 15 more minutes.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit slide: no longer gives the end time away."
+ },
+ {
+  "id": 5703,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 1:30.",
+    "Turn the long hand once around to 2:30: 60 minutes.",
+    "Turn it on to 2:45. Count the minutes.",
+    "Add the jumps."
+   ],
+   "visual": [
+    "Draw a time line from 1:30 to 2:45.",
+    "Draw a jump to 2:30. Write 60.",
+    "Draw a jump to 2:45. Write its minutes.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Jumps named plainly."
+ },
+ {
+  "id": 5704,
+  "set": {
+   "concrete": [
+    "Set a geared clock to 2:15.",
+    "Turn the long hand 15 minutes to 2:30.",
+    "Turn it 15 more minutes.",
+    "Read the end time."
+   ],
+   "visual": [
+    "Draw a time line that starts at 2:15.",
+    "Draw a jump of 15 minutes to 2:30.",
+    "Draw a jump of 15 more minutes.",
+    "Write the end time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: no longer gives the end time away."
+ },
+ {
+  "id": 5705,
+  "set": {
+   "concrete": [
+    "Start a timer.",
+    "Say 1 minute at 60 seconds.",
+    "Keep going to 3 minutes. Read the seconds.",
+    "Stop at 150 seconds on the way."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: no longer states which is longer."
+ },
+ {
+  "id": 5706,
+  "set": {
+   "concrete": [
+    "Turn the long hand of a clock once around: 60 minutes.",
+    "Turn it 2 more 5s: 10 minutes.",
+    "Count the minutes."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts.",
+    "Write 60 in one part and 10 in the other.",
+    "Add the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: answer removed; brackets removed."
+ },
+ {
+  "id": 5707,
+  "set": {
+   "concrete": [
+    "Lay 6 cards in a row for 6 half hours, 10:30 to 1:30.",
+    "Put QR 12 on the first 2 cards: the first hour.",
+    "Put QR 5 on each of the other 4 cards."
+   ],
+   "visual": [
+    "Draw 6 boxes for 6 half hours.",
+    "Write QR 12 over the first 2 boxes.",
+    "Write QR 5 in each other box.",
+    "Add the money."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: total removed; brackets removed."
+ },
+ {
+  "id": 5708,
+  "set": {
+   "visual": [
+    "Point to the 50 dh and the 25 dh coins on the slide.",
+    "Jump on a number line to 50, then to 75."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide shows the coins; one action a line."
+ },
+ {
+  "id": 5709,
+  "set": {
+   "concrete": [
+    "Lay out 6 rods.",
+    "Count in 10s: 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw 6 sticks for 6 tens.",
+    "Write 10, 20 ... 60 under them."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool opens rods only; one action a line."
+ },
+ {
+  "id": 5710,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 600
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Write 100, 200 ... under the marks.",
+    "Read the number at the arrow: 600."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tool opens hundred counters; slide already shows the line."
+ },
+ {
+  "id": 5711,
+  "set": {
+   "concrete": [
+    "Build 85: 8 rods and 5 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 rods and 7 cubes.",
+    "Count what is left: 48."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 85,
+     "b": 37,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 8 sticks and 5 dots.",
+    "Change 1 stick into 10 dots.",
+    "Cross out 3 sticks and 7 dots.",
+    "Count what is left: 48."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool opens rods only; visual now takes away 37."
+ },
+ {
+  "id": 5712,
+  "set": {
+   "concrete": [
+    "Build 50 with 5 rods.",
+    "Take away 3 rods.",
+    "Count what is left: 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       50,
+       40,
+       "−10"
+      ],
+      [
+       40,
+       30,
+       "−10"
+      ],
+      [
+       30,
+       20,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool now opens rods and shows 3 jumps of 10."
+ },
+ {
+  "id": 5713,
+  "set": {
+   "concrete": [
+    "Cut a 14 cm strip and a 19 cm strip.",
+    "Line up the ends on the left.",
+    "Find the strip that does not reach as far: 14 cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "14 cm",
+       "value": 14
+      },
+      {
+       "label": "19 cm",
+       "value": 19
+      }
+     ],
+     "unit": "cm"
+    }
+   ],
+   "visual": [
+    "Draw 2 bars from the same start: 14 and 19.",
+    "Circle the shorter bar: 14 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "14 cm",
+       "value": 14
+      },
+      {
+       "label": "19 cm",
+       "value": 19
+      }
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools show the 2 lengths, not a gap the slide does not ask for."
+ },
+ {
+  "id": 5714,
+  "set": {
+   "concrete": [
+    "Make a tower of 6 cubes and a tower of 10 cubes.",
+    "Stand them side by side.",
+    "Count the cubes in the gap: 4."
+   ],
+   "visual": [
+    "Point to bar A, 6, and bar B, 10, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find the gap: 10 − 6 = 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "A",
+       "value": 6
+      },
+      {
+       "label": "B",
+       "value": 10
+      }
+     ],
+     "diff": "?",
+     "answer": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars."
+ },
+ {
+  "id": 5715,
+  "set": {
+   "concrete": [
+    "Cut an 11 cm strip for the crayon.",
+    "Cut an 18 cm strip for the pencil.",
+    "Line up the ends on the left.",
+    "Measure the gap: 7 cm."
+   ],
+   "visual": [
+    "Point to the crayon bar, 11, and the pencil bar, 18, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find the gap: 18 − 11 = 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "crayon",
+       "value": 11
+      },
+      {
+       "label": "pencil",
+       "value": 18
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 7
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars; brackets removed."
+ },
+ {
+  "id": 5718,
+  "set": {
+   "concrete": [
+    "Cut a 27 cm strip for Hamad's ribbon.",
+    "Cut a 43 cm strip for Mariam's ribbon.",
+    "Line up the ends on the left.",
+    "Measure the gap: 16 cm."
+   ],
+   "visual": [
+    "Point to the Hamad bar, 27, and the Mariam bar, 43, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find the gap: 43 − 27 = 16."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Hamad’s ribbon",
+       "value": 27
+      },
+      {
+       "label": "Mariam’s ribbon",
+       "value": 43
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 16
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars; brackets removed."
+ },
+ {
+  "id": 5722,
+  "set": {
+   "concrete": [
+    "Cut a 5 cm strip for the eraser.",
+    "Cut a 12 cm strip for the ruler.",
+    "Line up the ends on the left.",
+    "Measure the gap: 7 cm."
+   ],
+   "visual": [
+    "Point to the eraser bar, 5, and the ruler bar, 12, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find the gap: 12 − 5 = 7."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "eraser",
+       "value": 5
+      },
+      {
+       "label": "ruler",
+       "value": 12
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 7
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars; brackets removed."
+ },
+ {
+  "id": 5724,
+  "set": {
+   "concrete": [
+    "Cut a 40 cm strip for the blue ribbon.",
+    "Cut a 70 cm strip for the green ribbon.",
+    "Line up the ends on the left.",
+    "Measure the gap: 30 cm."
+   ],
+   "visual": [
+    "Point to the blue bar, 40, and the green bar, 70, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find the gap: 70 − 40 = 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "blue ribbon",
+       "value": 40
+      },
+      {
+       "label": "green ribbon",
+       "value": 70
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 30
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars; brackets removed."
+ },
+ {
+  "id": 5725,
+  "set": {
+   "concrete": [
+    "Cut a 46 inch strip for Sara's rope.",
+    "Cut an 83 inch strip for Ali's rope.",
+    "Line up the ends on the left.",
+    "Measure the gap: 37 inches."
+   ],
+   "visual": [
+    "Point to the Sara bar, 46, and the Ali bar, 83, on the slide.",
+    "Point to the gap with the red ?.",
+    "Find the gap: 83 − 46 = 37."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Sara’s rope",
+       "value": 46
+      },
+      {
+       "label": "Ali’s rope",
+       "value": 83
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 37
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars; brackets removed."
+ },
+ {
+  "id": 5728,
+  "set": {
+   "concrete": [
+    "Cut a 36 inch strip for the black rope.",
+    "Cut a 71 inch strip for the white rope.",
+    "Line up the ends on the left.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the black bar, 36, and the white bar, 71, on the slide.",
+    "Point to the gap with the red ?.",
+    "Write 71 − 36 for the gap."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "black rope",
+       "value": 36
+      },
+      {
+       "label": "white rope",
+       "value": 71
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 35
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit: answer removed; slide shows the bars; tool opens the bars."
+ },
+ {
+  "id": 5721,
+  "set": {
+   "concrete": [
+    "Cut a 55 cm strip for the strip.",
+    "Cut a 90 cm strip for the board.",
+    "Line up the ends on the left.",
+    "Measure the gap: 35 cm."
+   ],
+   "visual": [
+    "Point to the strip bar and the board bar on the slide.",
+    "Write 55 in the strip bar and 90 in the board bar.",
+    "Find the gap: 90 − 55 = 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "strip",
+       "value": 55
+      },
+      {
+       "label": "board",
+       "value": 90
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 35
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the empty bars; tool opens the bars; brackets removed."
+ },
+ {
+  "id": 5730,
+  "set": {
+   "concrete": [
+    "Cut a 38 cm strip for the card.",
+    "Cut a 75 cm strip for the poster.",
+    "Line up the ends on the left.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the card bar and the poster bar on the slide.",
+    "Write 38 in the card bar and 75 in the poster bar.",
+    "Write 75 − 38 for the gap."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "card",
+       "value": 38
+      },
+      {
+       "label": "poster",
+       "value": 75
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 37
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answer removed; slide shows the bars; tool opens the bars."
+ },
+ {
+  "id": 5731,
+  "set": {
+   "concrete": [
+    "Cut strips of 9 cm, 19 cm and 14 cm.",
+    "Put the 14 cm marker strip away.",
+    "Line up the crayon strip, 9, and the pencil strip, 19.",
+    "Measure the gap."
+   ],
+   "visual": [
+    "Point to the crayon bar and the pencil bar on the slide.",
+    "Write 9 in the crayon bar and 19 in the pencil bar.",
+    "Write 19 − 9 for the gap."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "crayon",
+       "value": 9
+      },
+      {
+       "label": "pencil",
+       "value": 19
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answer removed; slide shows the bars; tool opens the bars."
+ },
+ {
+  "id": 5717,
+  "set": {
+   "concrete": [
+    "Cut a 3 inch strip for the crayon.",
+    "Cut an 8 inch strip for the straw.",
+    "Line up the ends on the left.",
+    "Measure the gap: 5 inches."
+   ],
+   "visual": [
+    "Point to A, the straw, and B, the crayon, on the ruler.",
+    "Read where each one ends: 8 and 3.",
+    "Jump from 3 to 8 on a number line: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 9,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       3,
+       8,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the ruler; number line now matches it; brackets removed."
+ },
+ {
+  "id": 5719,
+  "set": {
+   "concrete": [
+    "Cut a 3 inch strip for the eraser.",
+    "Cut a 7 inch strip for the pencil.",
+    "Line up the ends on the left.",
+    "Measure the gap: 4 inches."
+   ],
+   "visual": [
+    "Point to A, the pencil, and B, the eraser, on the ruler.",
+    "Read where each one ends: 7 and 3.",
+    "Jump from 3 to 7 on a number line: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 8,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       3,
+       7,
+       "+4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the ruler; number line now matches it; brackets removed."
+ },
+ {
+  "id": 5723,
+  "set": {
+   "concrete": [
+    "Cut a 4 inch strip for the crayon.",
+    "Cut a 6 inch strip for the ribbon.",
+    "Line up the ends on the left.",
+    "Measure the gap: 2 inches."
+   ],
+   "visual": [
+    "Point to A, the ribbon, and B, the crayon, on the ruler.",
+    "Read where each one ends: 6 and 4.",
+    "Jump from 4 to 6 on a number line: 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 7,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       4,
+       6,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the ruler; number line now matches it; brackets removed."
+ },
+ {
+  "id": 5716,
+  "set": {
+   "concrete": [
+    "Cut a 40 inch strip for the rope.",
+    "Cut off 12 inches.",
+    "Measure the part left. It is the string: 28 inches."
+   ],
+   "visual": [
+    "Point to the rope bar, 40, on the slide.",
+    "Point to the string bar and the gap, 12.",
+    "Find the string: 40 − 12 = 28."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "string",
+       "value": "?"
+      },
+      {
+       "label": "rope",
+       "value": 40
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 28
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars."
+ },
+ {
+  "id": 5720,
+  "set": {
+   "concrete": [
+    "Cut a 35 cm strip for the stick.",
+    "Cut off 14 cm.",
+    "Measure the part left. It is the straw: 21 cm."
+   ],
+   "visual": [
+    "Point to the stick bar, 35, on the slide.",
+    "Point to the straw bar and the gap, 14.",
+    "Find the straw: 35 − 14 = 21."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "straw",
+       "value": "?"
+      },
+      {
+       "label": "stick",
+       "value": 35
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 21
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars."
+ },
+ {
+  "id": 5726,
+  "set": {
+   "concrete": [
+    "Cut a 64 inch strip for the table.",
+    "Cut off 25 inches.",
+    "Measure the part left. It is the bench: 39 inches."
+   ],
+   "visual": [
+    "Point to the table bar, 64, on the slide.",
+    "Point to the bench bar and the gap, 25.",
+    "Find the bench: 64 − 25 = 39."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "bench",
+       "value": "?"
+      },
+      {
+       "label": "table",
+       "value": 64
+      }
+     ],
+     "diff": "?",
+     "unit": "inches",
+     "answer": 39
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars."
+ },
+ {
+  "id": 5729,
+  "set": {
+   "concrete": [
+    "Cut a 58 cm strip for the stick.",
+    "Cut off 24 cm.",
+    "Measure the part left. It is the straw."
+   ],
+   "visual": [
+    "Point to the stick bar, 58, on the slide.",
+    "Point to the straw bar and the gap, 24.",
+    "Write 58 − 24 for the straw."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "straw",
+       "value": "?"
+      },
+      {
+       "label": "stick",
+       "value": 58
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 34
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit: answer removed; slide shows the bars; tool opens the bars."
+ },
+ {
+  "id": 5727,
+  "set": {
+   "concrete": [
+    "Cut a 52 cm strip for the red ribbon.",
+    "Cut a 16 cm strip for the gap.",
+    "Put the 2 strips end to end: the blue ribbon.",
+    "Measure the blue ribbon: 68 cm."
+   ],
+   "visual": [
+    "Point to the red bar, 52, on the slide.",
+    "Point to the gap, 16, after the red bar.",
+    "Find the blue bar: 52 + 16 = 68."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "red",
+       "value": 52
+      },
+      {
+       "label": "blue",
+       "value": "?"
+      }
+     ],
+     "diff": "?",
+     "unit": "cm",
+     "answer": 68
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the bars; tool now opens the bars."
+ },
+ {
+  "id": 5753,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 30,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line in 10s from 40 to 70.",
+    "Draw 3 jumps of 10: 50, 60, 70."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       70,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools now match rods and the number line; visual made a picture step."
+ },
+ {
+  "id": 5754,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 52,
+     "b": 4,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 50 to 60.",
+    "Jump 4 from 52 to 56."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool opens rods and cubes only; visual made a drawing step."
+ },
+ {
+  "id": 5755,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 90,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the whole, 90, and the part, 30, on the slide.",
+    "Write the other part in the empty circle: 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 90,
+     "parts": [
+      30,
+      "?"
+     ],
+     "answer": 60
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows a part-whole model, not a bar; tools match the steps."
+ },
+ {
+  "id": 5756,
+  "set": {
+   "visual": [
+    "Point to the 25 dh, 25 dh and 10 dh coins on the slide.",
+    "Write 25, 50, 60 under the coins."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Uses the slide coins; tool opens the coins."
+ },
+ {
+  "id": 5757,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "b": 40,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 100 in 10s.",
+    "Start at 20. Jump 4 tens to 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       20,
+       30,
+       "+10"
+      ],
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools now match rods and the 0 to 100 line."
+ },
+ {
+  "id": 5758,
+  "set": {
+   "concrete": [
+    "Lay out 8 hundred flats.",
+    "Take away 3 flats.",
+    "Count what is left: 500."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 800,
+     "b": 300,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 1,000 in 100s.",
+    "Start at 800. Jump back 300 to 500."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": "all",
+     "jumps": [
+      [
+       800,
+       500,
+       "−300"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools now match flats and the 0 to 1,000 line."
+ },
+ {
+  "id": 5759,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 20,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Start at 50. Jump 2 tens: 60, 70."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool opens rods only; visual made a drawing step."
+ },
+ {
+  "id": 5760,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 444
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide: 4 hundreds, 4 tens, 4 ones.",
+    "Draw 2 more ones: 446.",
+    "Draw 2 more tens instead: 464.",
+    "Draw 2 more hundreds instead: 644."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the chart; tool opens counters only."
+ },
+ {
+  "id": 5761,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 666
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide: 6 hundreds, 6 tens, 6 ones.",
+    "Cross out 2 ones: 664.",
+    "Cross out 2 tens instead: 646.",
+    "Cross out 2 hundreds instead: 466."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the chart; tool opens counters only."
+ },
+ {
+  "id": 5767,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 222
+    }
+   ],
+   "visual": [
+    "Point to the chart on the slide: 2 hundreds, 2 tens, 2 ones.",
+    "Draw 6 more ones: 228.",
+    "Draw 6 more tens instead: 282.",
+    "Draw 6 more hundreds instead: 822."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the chart; tool opens counters only."
+ },
+ {
+  "id": 5762,
+  "set": {
+   "concrete": [
+    "Build 231 with place value counters.",
+    "Add 5 tens counters for + 50.",
+    "Read the number: 281."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 231
+    }
+   ],
+   "visual": [
+    "Point to the machine on the slide: IN 231, then + 50.",
+    "Change only the tens digit: 281."
+   ],
+   "visual_tool": [
+    {
+     "k": "functionmachine",
+     "input": 231,
+     "rules": [
+      "+ 50"
+     ],
+     "output": "?",
+     "answer": 281
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the machine; tools match the steps."
+ },
+ {
+  "id": 5764,
+  "set": {
+   "concrete": [
+    "Build 317 with place value counters.",
+    "Add 5 tens counters for + 50.",
+    "Read the number: 367."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 317
+    }
+   ],
+   "visual": [
+    "Point to the machine on the slide: IN 317, then + 50.",
+    "Change only the tens digit: 367."
+   ],
+   "visual_tool": [
+    {
+     "k": "functionmachine",
+     "input": 317,
+     "rules": [
+      "+ 50"
+     ],
+     "output": "?",
+     "answer": 367
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the machine; tools match the steps."
+ },
+ {
+  "id": 5765,
+  "set": {
+   "concrete": [
+    "Build 895 with place value counters.",
+    "The machine added 50. Take away 5 tens.",
+    "Read the number: 845."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 895
+    }
+   ],
+   "visual": [
+    "Point to the machine on the slide: + 50, then OUT 895.",
+    "Draw an arrow back from OUT to IN.",
+    "Write − 50 on the arrow: 895 − 50 = 845."
+   ],
+   "visual_tool": [
+    {
+     "k": "functionmachine",
+     "input": "?",
+     "rules": [
+      "+ 50"
+     ],
+     "output": 895,
+     "answer": 845
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the machine; tools match the steps."
+ },
+ {
+  "id": 5763,
+  "set": {
+   "concrete": [
+    "Build 315 with place value counters.",
+    "Add 2 tens counters: 335.",
+    "Point to the column that changed: tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 315
+    }
+   ],
+   "visual": [
+    "Write 315 and 335 in an H, T, O chart.",
+    "Circle the digit that is different."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool opens counters only; one action a line."
+ },
+ {
+  "id": 5766,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 748,
+     "b": 20,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 748 and 20 in the columns on the slide.",
+    "Subtract the ones: 8 − 0 = 8.",
+    "Subtract the tens: 4 − 2 = 2.",
+    "Write the 7 hundreds: 728."
+   ],
+   "visual_tool": [
+    {
+     "k": "column",
+     "op": "-",
+     "a": 748,
+     "b": 20,
+     "mode": "steps"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the columns; tools match the steps."
+ },
+ {
+  "id": 5768,
+  "set": {
+   "concrete": [
+    "Build 238 with place value counters.",
+    "Add 5 hundreds counters: 738.",
+    "Take 2 ones from 729 to make 727.",
+    "Take 2 tens from 429 to make 409."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 238
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action a line; tool opens counters only."
+ },
+ {
+  "id": 5769,
+  "set": {
+   "concrete": [
+    "Build 482 with place value counters.",
+    "Add 3 hundreds counters: 782.",
+    "Take away 2 tens counters: 762.",
+    "Add 7 ones counters: 769."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 482
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "functionmachine",
+     "input": 482,
+     "rules": [
+      "+ 300",
+      "− 20",
+      "+ 7"
+     ],
+     "output": "?",
+     "answer": 769
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "One action a line; tools match counters and the chain."
+ },
+ {
+  "id": 5770,
+  "set": {
+   "concrete": [
+    "Build 452 with place value counters.",
+    "Add 3 tens counters: 482.",
+    "Point to the column that changed."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 452
+    }
+   ],
+   "visual": [
+    "Write 452 and 482 in an H, T, O chart.",
+    "Circle the digit that is different."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Exit: answer removed; tool opens counters only."
+ },
+ {
+  "id": 5771,
+  "set": {
+   "concrete": [
+    "Build 495 with place value counters.",
+    "The machine added 50. Take away 5 tens.",
+    "Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 495
+    }
+   ],
+   "visual": [
+    "Point to the machine on the slide: + 50, then OUT 495.",
+    "Draw an arrow back from OUT to IN.",
+    "Write − 50 on the arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "functionmachine",
+     "input": "?",
+     "rules": [
+      "+ 50"
+     ],
+     "output": 495,
+     "answer": 445
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit: answer removed; slide shows the machine; tools match."
+ },
+ {
+  "id": 5772,
+  "set": {
+   "concrete": [
+    "Build 777 with place value counters.",
+    "Take away 4 ones. Read the number.",
+    "Put them back. Take away 4 tens. Read the number.",
+    "Put them back. Take away 4 hundreds. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 777
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; tool opens counters only."
+ },
+ {
+  "id": 5773,
+  "set": {
+   "concrete": [
+    "Build 405 with base 10 blocks.",
+    "Add 3 rods.",
+    "Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 405,
+     "b": 30,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 405 and 30 in the columns on the slide.",
+    "Add the ones, then the tens, then the hundreds."
+   ],
+   "visual_tool": [
+    {
+     "k": "column",
+     "op": "+",
+     "a": 405,
+     "b": 30,
+     "mode": "manual"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: answer removed; slide shows the columns; tools match."
+ },
+ {
+  "id": 5774,
+  "set": {
+   "concrete": [
+    "Build 352 with place value counters.",
+    "Add 3 tens. See which column changes.",
+    "Put them back. Add 3 ones, then 3 hundreds.",
+    "Build 614. Add 5 tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 352
+    }
+   ],
+   "visual": [
+    "Write each sum in an H, T, O chart.",
+    "Circle the sums where only the tens digit changes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "Question removed from a step; tool opens counters only."
+ },
+ {
+  "id": 5775,
+  "set": {
+   "concrete": [
+    "Build 548 with place value counters.",
+    "Add 3 tens counters.",
+    "Read the number. Compare it to 848."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 548
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "column",
+     "op": "+",
+     "a": 548,
+     "b": 30,
+     "mode": "manual"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answer removed; tools match counters and columns."
+ },
+ {
+  "id": 5776,
+  "set": {
+   "concrete": [
+    "Build 476 with place value counters.",
+    "Add 2 hundreds. Read the number.",
+    "Add 2 tens. Read the number.",
+    "Add 2 ones. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": 476
+    }
+   ],
+   "visual": [
+    "Point to the machine on the slide.",
+    "Write the number after each box of the machine."
+   ],
+   "visual_tool": [
+    {
+     "k": "functionmachine",
+     "input": 476,
+     "rules": [
+      "+ 200",
+      "+ 20",
+      "+ 2"
+     ],
+     "output": "?",
+     "answer": 698
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; tools match."
+ },
+ {
+  "id": 5778,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "b": 50,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 30 to 90.",
+    "Start at 38. Jump 5 tens to 88."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 90,
+     "step": 10,
+     "labels": [
+      38,
+      88
+     ],
+     "jumps": [
+      [
+       38,
+       48,
+       "+10"
+      ],
+      [
+       48,
+       58,
+       "+10"
+      ],
+      [
+       58,
+       68,
+       "+10"
+      ],
+      [
+       68,
+       78,
+       "+10"
+      ],
+      [
+       78,
+       88,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool opens rods only; brackets removed."
+ },
+ {
+  "id": 5780,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 90,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 60,
+     "to": 90,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       90,
+       80,
+       "−10"
+      ],
+      [
+       80,
+       70,
+       "−10"
+      ],
+      [
+       70,
+       60,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools now open rods and jumps of 10."
+ },
+ {
+  "id": 5781,
+  "set": {
+   "concrete": [
+    "Build 320 with 3 flats and 2 rods.",
+    "Take away 1 rod: 310.",
+    "Take away 1 rod: 300.",
+    "Exchange a flat for 10 rods. Take away 1: 290."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 320,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the track on the slide: 320, 310.",
+    "Write the next 2 numbers in the empty boxes: 300, 290."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 320,
+     "to": 290,
+     "hide": [
+      300,
+      290
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows a number track; tools match the steps."
+ },
+ {
+  "id": 5782,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "b": 40,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a bar of 100 split into 40 and ?.",
+    "Write 60 in the ? part: 40 and 60 make 100."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 100,
+     "parts": [
+      40,
+      "?"
+     ],
+     "answer": 60
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools now match rods and the bar."
+ },
+ {
+  "id": 5783,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 80,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide: 80 and 30.",
+    "Write the other part in the empty circle: 50."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the part-whole model; concrete tool opens rods."
+ },
+ {
+  "id": 5784,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 330,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool opens base 10 blocks only."
+ },
+ {
+  "id": 5789,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 728,
+     "b": 50,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool opens base 10 blocks only."
+ },
+ {
+  "id": 5792,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 520,
+     "b": 70,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool opens base 10 blocks only."
+ },
+ {
+  "id": 5785,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 430,
+     "b": 80,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide: 430, 400, 350.",
+    "Point to the jump back of 30 to 400.",
+    "Point to the jump back of 50 to 350."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the line and jumps; tool opens blocks only."
+ },
+ {
+  "id": 5786,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 247,
+     "b": 70,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 247 on the line on the slide.",
+    "Draw a jump back of 40 to 207.",
+    "Draw a jump back of 30 to 177."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the line to fill in; tool opens blocks only."
+ },
+ {
+  "id": 5787,
+  "set": {
+   "concrete": [
+    "Build 420 with 4 flats and 2 rods.",
+    "Try to take away 5 rods.",
+    "There are not enough rods, so it crosses a hundred.",
+    "Do the same for 450, 610 and 380."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 420,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Write the tens digit of each first number.",
+    "Write the tens to take under it.",
+    "Circle the ones where we take more tens."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Question removed; now says Circle; tools match the steps."
+ },
+ {
+  "id": 5788,
+  "set": {
+   "concrete": [
+    "Build 530 with 5 flats and 3 rods.",
+    "Take away 3 rods: 500.",
+    "Exchange a flat for 10 rods. Take away 3 more: 470.",
+    "Count the rods taken: 6 tens, 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 530,
+     "b": 60,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the 2 jumps on the slide: −30 and −30.",
+    "Add the jumps: 60."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Uses the slide jumps; one action a line; tool opens blocks only."
+ },
+ {
+  "id": 5790,
+  "set": {
+   "concrete": [
+    "Build 520 with 5 flats and 2 rods.",
+    "Take away 2 rods, one at a time: 510, 500.",
+    "Exchange a flat for 10 rods.",
+    "Take away 1 rod: 490."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 520,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the track on the slide: 520, 510, 500.",
+    "Count back 10 more.",
+    "Circle the next number: 490."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 520,
+     "to": 490,
+     "hide": [
+      490
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows a track; tools match the steps."
+ },
+ {
+  "id": 5791,
+  "set": {
+   "concrete": [
+    "Build 615: 6 flats, 1 rod, 5 cubes.",
+    "Take away 1 rod: 605.",
+    "Exchange 1 flat for 10 rods. Take away 4 more rods: 565."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 615,
+     "b": 50,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 615 on the number line on the slide.",
+    "Draw a jump back of 10 to 605.",
+    "Draw a jump back of 40 to 565."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the line; tool opens blocks only; 1 rod fixed."
+ },
+ {
+  "id": 5793,
+  "set": {
+   "concrete": [
+    "Build 436: 4 flats, 3 rods, 6 cubes.",
+    "Take away 3 rods.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 4 more rods. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 436,
+     "b": 70,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 436 on the number line on the slide.",
+    "Jump back 30 to the hundred.",
+    "Jump back 40 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 366,
+     "to": 436,
+     "labels": [
+      436
+     ],
+     "jumps": [
+      [
+       436,
+       406,
+       "−30"
+      ],
+      [
+       406,
+       366,
+       "−40"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit: answers removed; uses the slide line; tool opens blocks only."
+ },
+ {
+  "id": 5794,
+  "set": {
+   "concrete": [
+    "Build 340: 3 flats, 4 rods.",
+    "Take away 4 rods.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 2 more rods. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 340,
+     "b": 60,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 340 on the number line on the slide.",
+    "Jump back 40 to the hundred.",
+    "Jump back 20 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 280,
+     "to": 340,
+     "labels": [
+      340
+     ],
+     "jumps": [
+      [
+       340,
+       300,
+       "−40"
+      ],
+      [
+       300,
+       280,
+       "−20"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; uses the slide line."
+ },
+ {
+  "id": 5795,
+  "set": {
+   "concrete": [
+    "Build 210: 2 flats, 1 rod.",
+    "Take away 1 rod.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 2 more rods. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 210,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw an empty number line with 210.",
+    "Jump back 10 to the hundred.",
+    "Jump back 20 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 180,
+     "to": 210,
+     "labels": [
+      210
+     ],
+     "jumps": [
+      [
+       210,
+       200,
+       "−10"
+      ],
+      [
+       200,
+       180,
+       "−20"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answers removed; tool opens blocks only."
+ },
+ {
+  "id": 5799,
+  "set": {
+   "concrete": [
+    "Build 260: 2 flats, 6 rods.",
+    "Take away 6 rods.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 3 more rods. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 260,
+     "b": 90,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw an empty number line with 260.",
+    "Jump back 60 to the hundred.",
+    "Jump back 30 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 170,
+     "to": 260,
+     "labels": [
+      260
+     ],
+     "jumps": [
+      [
+       260,
+       200,
+       "−60"
+      ],
+      [
+       200,
+       170,
+       "−30"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; tool opens blocks only."
+ },
+ {
+  "id": 5796,
+  "set": {
+   "concrete": [
+    "Build 403: 4 flats, 0 rods, 3 cubes.",
+    "There are no rods. Exchange 1 flat for 10 rods.",
+    "Take away 2 rods. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 403,
+     "b": 20,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 383 to 403.",
+    "Jump back 10 twice from 403.",
+    "Look where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 383,
+     "to": 403,
+     "step": 10,
+     "labels": [
+      383,
+      403
+     ],
+     "jumps": [
+      [
+       403,
+       393,
+       "−10"
+      ],
+      [
+       393,
+       383,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: result no longer stated; tool opens blocks only."
+ },
+ {
+  "id": 5797,
+  "set": {
+   "concrete": [
+    "Build 462: 4 flats, 6 rods, 2 cubes.",
+    "Add 6 rods for 60.",
+    "Exchange 10 rods for 1 flat.",
+    "Read the tens digit."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 462,
+     "b": 60,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw an empty number line with 462.",
+    "Jump forward 60 in tens.",
+    "Write the number you land on.",
+    "Read its tens digit."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 462,
+     "to": 522,
+     "labels": [
+      462
+     ],
+     "jumps": [
+      [
+       462,
+       522,
+       "+60"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: missing digit no longer shown; work back with + 60."
+ },
+ {
+  "id": 5798,
+  "set": {
+   "concrete": [
+    "Build 325 with 3 flats, 2 rods and 5 cubes.",
+    "Exchange 1 flat for 10 rods.",
+    "Take away 4 rods for Sunday.",
+    "Take away 5 rods for Monday. Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 325,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw an empty number line with 325.",
+    "Jump back 40 for Sunday.",
+    "Jump back 50 for Monday.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 235,
+     "to": 325,
+     "labels": [
+      325
+     ],
+     "jumps": [
+      [
+       325,
+       285,
+       "−40"
+      ],
+      [
+       285,
+       235,
+       "−50"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answers removed; tool no longer uses 90; brackets removed."
+ },
+ {
+  "id": 5800,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 counters.",
+    "Take 3 counters off.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw 10 dots.",
+    "Cross out 3 dots.",
+    "Count the dots left."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now shows 10 dots to cross out; one action a line."
+ },
+ {
+  "id": 5801,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 76,
+     "b": 4,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 7 sticks and 6 dots.",
+    "Cross out 4 dots.",
+    "Count what is left: 72."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool opens blocks only; one action a line."
+ },
+ {
+  "id": 5802,
+  "set": {
+   "concrete": [
+    "Build 520: 5 flats, 2 rods.",
+    "Move the 5 flats away.",
+    "Count the rods left: 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 520,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model: 520 and 500.",
+    "Write the other part: 20."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Question removed; concrete tool opens blocks only."
+ },
+ {
+  "id": 5803,
+  "set": {
+   "concrete": [
+    "Lay out five 10 dh coins.",
+    "Take away 2 coins.",
+    "Count what is left in 10s: 30 dh."
+   ],
+   "visual": [
+    "Draw 5 coins of 10 dh.",
+    "Cross out 2 coins.",
+    "Count the rest in 10s: 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual tool now shows the coins; one action a line."
+ },
+ {
+  "id": 5804,
+  "set": {
+   "concrete": [
+    "Build 36: 3 rods, 6 cubes.",
+    "Take away all 6 cubes.",
+    "Count what is left: 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "b": 6,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw 3 sticks and 6 dots.",
+    "Cross out the 6 dots.",
+    "Count what is left: 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools now open 36 as tens and ones; question removed."
+ },
+ {
+  "id": 5805,
+  "set": {
+   "concrete": [
+    "Make a tower of 8 cubes.",
+    "Break off 5 cubes.",
+    "Count the cubes left: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 8
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool opens one tower of 8; question removed."
+ },
+ {
+  "id": 5806,
+  "set": {
+   "concrete": [
+    "Make 50 with 5 rods.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 cubes.",
+    "Count what is left: 47."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 3,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 45 to 50.",
+    "Jump back 3 from 50 to 47."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 45,
+     "to": 50,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       50,
+       47,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools match blocks and the jump; one action a line."
+ },
+ {
+  "id": 5807,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "b": 5,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the ten frames on the slide: 32 counters.",
+    "Point to the 2 crossed-out counters in the last frame: 30.",
+    "Point to the 3 crossed-out counters in the frame before it: 27."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 32,
+     "frames": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows ten frames, not a line; tools match."
+ },
+ {
+  "id": 5809,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "b": 7,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the ten frames on the slide: 43 counters.",
+    "Point to the 3 crossed-out counters in the last frame: 40.",
+    "Point to the 4 crossed-out counters in the frame before it: 36."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 43,
+     "frames": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows ten frames, not a line; tools match."
+ },
+ {
+  "id": 5808,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 245,
+     "b": 8,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide: 245, 240, 237.",
+    "Point to the jump back of 5 to 240.",
+    "Point to the jump back of 3 to 237."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the line and jumps; tool opens blocks only."
+ },
+ {
+  "id": 5810,
+  "set": {
+   "concrete": [
+    "Build 341 with base 10: 3 flats, 4 rods, 1 cube.",
+    "Take away the 1 cube: 340.",
+    "Exchange 1 rod for 10 cubes. Take away 4 more: 336."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 341,
+     "b": 5,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 341 on the number line on the slide.",
+    "Write −1 in the small jump box. Write 340.",
+    "Write −4 in the big jump box. Write 336."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the line to complete; tool opens blocks only; 1 cube fixed."
+ },
+ {
+  "id": 5811,
+  "set": {
+   "concrete": [
+    "Put out the ones of each with cubes: 5, 3, 8, 2.",
+    "Try to take away 8, 5, 7 and 6 cubes.",
+    "Where there are not enough cubes, it crosses a 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Write the ones digit and the number we take.",
+    "Circle the ones that are less."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Now says Circle; question removed; tools match."
+ },
+ {
+  "id": 5812,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 63,
+     "b": 5,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to the jump back of 3 from 63 to 60.",
+    "Point to the jump back of 2 to 58."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 58,
+     "to": 63,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       63,
+       60,
+       "−3"
+      ],
+      [
+       60,
+       58,
+       "−2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the line and jumps; tools match."
+ },
+ {
+  "id": 5813,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 526,
+     "b": 9,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 526 on the number line on the slide.",
+    "Write −6 in the big jump box. Write 520.",
+    "Write −3 in the small jump box. Write 517."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 517,
+     "to": 526,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       526,
+       520,
+       "−6"
+      ],
+      [
+       520,
+       517,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the line to complete; tools match."
+ },
+ {
+  "id": 5814,
+  "set": {
+   "concrete": [
+    "Make 72 dh: 50 dh, 10 dh, 10 dh, 1 dh, 1 dh.",
+    "Exchange a 10 dh coin for ten 1 dh coins.",
+    "Pay 5 dh. Count what is left: 67 dh.",
+    "Pay 4 dh. Count what is left: 63 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      10,
+      10,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool now opens the coins; one action a line."
+ },
+ {
+  "id": 5815,
+  "set": {
+   "concrete": [
+    "Build 452 with base 10: 4 flats, 5 rods, 2 cubes.",
+    "Take away the 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 4 more cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 452,
+     "b": 6,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 452 on the number line on the slide.",
+    "Draw a jump back of 2 to the ten.",
+    "Draw a jump back of 4 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 446,
+     "to": 452,
+     "step": 1,
+     "labels": [
+      452
+     ],
+     "jumps": [
+      [
+       452,
+       450,
+       "−2"
+      ],
+      [
+       450,
+       446,
+       "−4"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit: answers removed; uses the slide line; tool opens blocks only."
+ },
+ {
+  "id": 5816,
+  "set": {
+   "concrete": [
+    "Build 24 with base 10: 2 rods, 4 cubes.",
+    "Take away the 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 more cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 24,
+     "b": 6,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the ten frames on the slide: 24 counters.",
+    "Point to the 4 crossed-out counters in the last frame.",
+    "Point to the 2 crossed-out counters in the frame before it.",
+    "Count the counters left."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 24,
+     "frames": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; slide shows ten frames."
+ },
+ {
+  "id": 5817,
+  "set": {
+   "concrete": [
+    "Build 371 with base 10: 3 flats, 7 rods, 1 cube.",
+    "Take away the 1 cube.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 371,
+     "b": 4,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 371 on the number line on the slide.",
+    "Draw a jump back of 1 to the ten.",
+    "Draw a jump back of 3 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 367,
+     "to": 371,
+     "step": 1,
+     "labels": [
+      371
+     ],
+     "jumps": [
+      [
+       371,
+       370,
+       "−1"
+      ],
+      [
+       370,
+       367,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answers removed; uses the slide line; 1 cube fixed."
+ },
+ {
+  "id": 5818,
+  "set": {
+   "concrete": [
+    "Build 254 with base 10: 2 flats, 5 rods, 4 cubes.",
+    "Take away the 4 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 254,
+     "b": 7,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line that ends at 254.",
+    "Jump back 4 to the ten.",
+    "Jump back 3 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 247,
+     "to": 254,
+     "step": 1,
+     "labels": [
+      254
+     ],
+     "jumps": [
+      [
+       254,
+       250,
+       "−4"
+      ],
+      [
+       250,
+       247,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; tool opens blocks only."
+ },
+ {
+  "id": 5819,
+  "set": {
+   "concrete": [
+    "Build 95 with base 10: 9 rods, 5 cubes.",
+    "Take away the 5 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 3 more cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 95,
+     "b": 8,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line that ends at 95.",
+    "Jump back 5 to the ten.",
+    "Jump back 3 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 87,
+     "to": 95,
+     "step": 1,
+     "labels": [
+      95
+     ],
+     "jumps": [
+      [
+       95,
+       90,
+       "−5"
+      ],
+      [
+       90,
+       87,
+       "−3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; tool opens blocks only."
+ },
+ {
+  "id": 5820,
+  "set": {
+   "concrete": [
+    "Build 561 with base 10: 5 flats, 6 rods, 1 cube.",
+    "Take away the 1 cube.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 2 more cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 561,
+     "b": 3,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line that ends at 561.",
+    "Jump back 1 to the ten.",
+    "Jump back 2 more.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 558,
+     "to": 561,
+     "step": 1,
+     "labels": [
+      561
+     ],
+     "jumps": [
+      [
+       561,
+       560,
+       "−1"
+      ],
+      [
+       560,
+       558,
+       "−2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: answers removed; tool opens blocks only; 1 cube fixed."
+ },
+ {
+  "id": 5821,
+  "set": {
+   "concrete": [
+    "Build 561 with base 10.",
+    "Take away 3 cubes. Exchange a rod if you need to. Read the number.",
+    "Build 238 with base 10.",
+    "Take away 7 cubes. Read the number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 561,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 238,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line that ends at 561. Jump back 3.",
+    "Draw a number line that ends at 238. Jump back 7.",
+    "Compare where you land with each fact."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 558,
+     "to": 561,
+     "step": 1,
+     "labels": [
+      561
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 231,
+     "to": 238,
+     "step": 1,
+     "labels": [
+      238
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Question slide: answers removed; tools cover both facts."
+ },
+ {
+  "id": 5732,
+  "set": {
+   "visual": [
+    "Draw 6 circles.",
+    "Draw 2 dots in each circle.",
+    "Count in 2s: 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 2,
+     "total": "?",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Now says circles; tool now shows 6 groups of 2."
+ },
+ {
+  "id": 5733,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "b": 10,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Find 46 on a hundred chart.",
+    "Move down 1 row: 56."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool now starts at 46 and adds 10; US term hundred chart."
+ },
+ {
+  "id": 5734,
+  "set": {
+   "visual": [
+    "Point to the 50 dh, 10 dh, 10 dh and 5 dh coins on the slide.",
+    "Write 50, 60, 70, 75 under the coins."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      10,
+      10,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Uses the slide coins; tool opens the coins."
+ },
+ {
+  "id": 5735,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4,
+     "shade": 0,
+     "line": true
+    }
+   ],
+   "visual": [
+    "Point to the 2 rectangles on the slide.",
+    "Count the parts in each rectangle: 3 and 4.",
+    "Circle the rectangle with 4 equal parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rectangles; tools match the steps."
+ },
+ {
+  "id": 5736,
+  "set": {
+   "concrete": [
+    "Make 40 with 4 rods.",
+    "Make 25 with 2 rods and 5 cubes.",
+    "Push them together: 6 rods, 5 cubes. 65."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "b": 25,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide: 40 and 25 below the ?.",
+    "Add the parts: 40 + 25 = 65."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide shows the bar; concrete tool opens rods and cubes."
+ },
+ {
+  "id": 5737,
+  "set": {
+   "concrete": [
+    "Put out a group of counters.",
+    "Take some counters away.",
+    "Look: fewer are left, so we subtract."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw a bar for the whole group.",
+    "Cut off the part that went away.",
+    "The part left is smaller, so we subtract."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "The slide has no numbers; removed the made-up 10 and 4."
+ },
+ {
+  "id": 5738,
+  "set": {
+   "concrete": [
+    "Make 70 with 7 rods.",
+    "Take rods away until 4 rods are left.",
+    "Count the rods you took: 3 rods, 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "b": 30,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 40 to 70.",
+    "Jump back in tens from 70 to 40.",
+    "Count the jumps: 3 tens, 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       70,
+       60,
+       "−10"
+      ],
+      [
+       60,
+       50,
+       "−10"
+      ],
+      [
+       50,
+       40,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools now open rods and a 40 to 70 line."
+ },
+ {
+  "id": 5740,
+  "set": {
+   "concrete": [
+    "Give Mia 50 dh: four 10 dh coins and two 5 dh coins.",
+    "Pay 15 dh and 20 dh: 35 dh spent.",
+    "Count what is left: 15 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      10,
+      10,
+      5,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the Step 1 bar on the slide: 15 and 20.",
+    "Find the whole: 35.",
+    "Point to the Step 2 bar: 50 is 35 and ?.",
+    "Find the ?: 15."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Coins can now pay 15 and 20; visual uses the slide bars."
+ },
+ {
+  "id": 5741,
+  "set": {
+   "concrete": [
+    "Build 45 with 4 rods and 5 cubes. They are the apples.",
+    "Take away 18 for the morning: now 27.",
+    "Take away 12 for the afternoon: now 15."
+   ],
+   "visual": [
+    "Draw a bar of 45.",
+    "Cut off 18 for the morning: 27 left.",
+    "Cut off 12 for the afternoon: 15 left.",
+    "Circle − for step 1 and − for step 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a picture step; story objects named as blocks."
+ },
+ {
+  "id": 5742,
+  "set": {
+   "concrete": [
+    "Build 32 with 3 rods and 2 cubes. They are the red beads.",
+    "Add 26 for the blue beads: now 58.",
+    "Take away 20 for Kim: now 38."
+   ],
+   "visual": [
+    "Draw a bar with parts 32 and 26.",
+    "Write the whole: 58.",
+    "Draw a bar of 58. Cut off 20: 38 left.",
+    "Circle + for step 1 and − for step 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a picture step; story objects named as blocks."
+ },
+ {
+  "id": 5743,
+  "set": {
+   "visual": [
+    "Point to the Step 1 bars on the slide: Ben 24, Sam 24 and 13 more.",
+    "Find Sam: 24 + 13 = 37.",
+    "Point to the Step 2 bar: 24 and Sam's 37.",
+    "Add both: 24 + 37 = 61."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bars."
+ },
+ {
+  "id": 5744,
+  "set": {
+   "concrete": [
+    "Build 36 with 3 rods and 6 cubes. They are the shells.",
+    "Add 17 for the shells Jo finds: now 53.",
+    "Take away 20 for the shells Jo gives: now 33."
+   ],
+   "visual": [
+    "Draw a bar with parts 36 and 17.",
+    "Write the whole: 53.",
+    "Draw a bar of 53. Cut off 20: 33 left.",
+    "Circle + for step 1 and − for step 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual is now a picture step; story objects named as blocks."
+ },
+ {
+  "id": 5745,
+  "set": {
+   "concrete": [
+    "Build 21 with 2 rods and 1 cube. They are the boys.",
+    "Add 14 for the girls: now 35.",
+    "Take away 10 for the children who leave: now 25."
+   ],
+   "visual": [
+    "Point to the Step 1 bar on the slide: 21 and 14.",
+    "Find the whole: 35.",
+    "Write 35 on top of the Step 2 bar.",
+    "Find the ? next to 10: 25."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide already shows the bars; story objects named as blocks."
+ },
+ {
+  "id": 5746,
+  "set": {
+   "concrete": [
+    "Build 30 with 3 rods. They are the hats.",
+    "Add 2 rods for the 20 more. The number gets bigger: +.",
+    "Take away 15 for the hats sold. The number gets smaller: −."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 20,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a bar with parts 30 and 20: 50.",
+    "Draw a bar of 50. Cut off 15.",
+    "Circle + then −."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Tool opens rods; brackets removed; visual is a picture step."
+ },
+ {
+  "id": 5747,
+  "set": {
+   "concrete": [
+    "Build Tom: 18 with 1 rod and 8 cubes.",
+    "Build Kim: 18 and 9 more, 2 rods and 7 cubes.",
+    "Put both together. Trade 10 cubes for a rod: 45."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 18,
+     "b": 27,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to Tom's bar on the slide: 18 and 9 more.",
+    "Find Kim: 18 + 9 = 27.",
+    "Add both: 18 + 27 = 45."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "45 loose cubes changed to rods; slide already shows the bars."
+ },
+ {
+  "id": 5748,
+  "set": {
+   "visual": [
+    "Draw a bar of 90.",
+    "Cut off 38 and 27 for the people.",
+    "Find the part left: 90 − 65 = 25."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual made a drawing step, one action a line."
+ },
+ {
+  "id": 5749,
+  "set": {
+   "concrete": [
+    "Build 46 with 4 rods and 6 cubes. They are the books.",
+    "Take away 18 for the books taken.",
+    "Add 25 for the books put back.",
+    "Count the books now."
+   ],
+   "visual": [
+    "Draw a bar of 46.",
+    "Cut off 18 for the books taken.",
+    "Add a part of 25 for the books put back.",
+    "Write the number sentence for each step."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit: answers removed; visual is a picture step."
+ },
+ {
+  "id": 5750,
+  "set": {
+   "concrete": [
+    "Build 62 with 6 rods and 2 cubes. They are the people.",
+    "Take away 25 for the people who get off.",
+    "Add 14 for the people who get on.",
+    "Count the people. Compare with 51."
+   ],
+   "visual": [
+    "Draw a bar of 62.",
+    "Cut off 25 for the people who get off.",
+    "Add a part of 14 for the people who get on.",
+    "Find the total. Compare with 51."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: answers removed; visual is a picture step."
+ },
+ {
+  "id": 5751,
+  "set": {
+   "concrete": [
+    "Build 41 with 4 rods and 1 cube. They are the birds now.",
+    "Add 2 rods for the 20 that flew away.",
+    "Take away 16 for the 16 that came.",
+    "Count the birds at first."
+   ],
+   "visual": [
+    "Draw an empty number line with 41.",
+    "Jump forward 20.",
+    "Jump back 16.",
+    "Write the number you land on."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "open": true,
+     "from": 41,
+     "to": 61,
+     "labels": [
+      41
+     ],
+     "jumps": [
+      [
+       41,
+       61,
+       "+20"
+      ],
+      [
+       61,
+       45,
+       "−16"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed; line uses only problem numbers."
+ },
+ {
+  "id": 5752,
+  "set": {
+   "concrete": [
+    "Build Sara: 34 with 3 rods and 4 cubes.",
+    "Build Amy: 34 and 15 more.",
+    "Put both together. Count the beads."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 15,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw a bar of 34 for Sara.",
+    "Draw a bar for Amy: 34 and 15 more.",
+    "Find Amy's beads.",
+    "Add both bars."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "Sara",
+       "value": 34
+      },
+      {
+       "label": "Amy",
+       "value": "?"
+      }
+     ],
+     "diff": 15,
+     "unit": "beads"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: answers removed from steps and tools."
+ }
+]
