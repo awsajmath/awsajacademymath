@@ -107,8 +107,10 @@ OFF_GRADE = {
     'G1_Recognise_a_half': {'You Do 3', 'Exit ticket 1'},       # writes 1/2 (notation is 3.NF.A.1)
     'G1_Recognise_three_quarters': {'You Do 6', 'Exit ticket 1'},   # writes 3/4
     'G1_Add_and_subtract_1s': {'You Do 4'},                     # column subtraction (2.NBT.B.5)
+    'G2_Measure_in_millimetres': None,                          # millimeters (4.MD.A.1; Grade 2 uses cm and m)
     'G2_Interpret_pictograms': {'Exit ticket 1', 'You Do 2', 'You Do 3', 'You Do 4', 'You Do 5'},  # scaled keys (3.MD.B.3)
     'G4_Subtract_fractions': None,                              # unlike denominators (5.NF.A.1)
+    'G4_Millimetres_and_millilitres': {'You Do 6', 'You Do 8', 'Exit ticket 2'},    # decimal answers (5.MD.A.1)
     'G5_The_mean': None,                                        # mean (6.SP.B.5)
     'G5_Calculate_angles': None,                                # 4.MD.C.7, not a Grade 5 standard
     'G5_Measure_and_classify_angles': None,                     # 4.MD.C.5 and 4.MD.C.6, not a Grade 5 standard
