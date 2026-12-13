@@ -1,0 +1,3034 @@
+[
+ {
+  "id": 11215,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Pattern blocks have no circle; tool now shows the 3 shapes."
+ },
+ {
+  "id": 11216,
+  "set": {
+   "visual": [
+    "Point to 14 and 11 on the slide.",
+    "Find 11 and 14 on the number track.",
+    "11 comes first. Circle 11."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording"
+  ],
+  "why": "K visual now points to the slide and uses Uses Circle for the action."
+ },
+ {
+  "id": 11218,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows 4 pairs of dots as the step says."
+ },
+ {
+  "id": 11221,
+  "set": {
+   "concrete": [
+    "Count out 8 counters. They are the balls.",
+    "Put 2 in each hoop until none are left.",
+    "Count the hoops: 4."
+   ],
+   "visual": [
+    "Point to the 8 yellow balls on the slide.",
+    "Point to each red circle. Each circle has 2 balls.",
+    "Count the circles: 4."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "picture"
+  ],
+  "why": "Balls become counters, no bracket aside, slide circles called circles."
+ },
+ {
+  "id": 11222,
+  "set": {
+   "visual": [
+    "Point to the 6 children on the slide.",
+    "Circle 3 children, then the next 3.",
+    "Count the circles: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle for the action."
+ },
+ {
+  "id": 11223,
+  "set": {
+   "concrete": [
+    "Count out 8 counters. They are the apples.",
+    "Put 4 in each hoop until none are left.",
+    "Count the hoops: 2."
+   ],
+   "visual": [
+    "Point to the 8 apples on the slide.",
+    "Circle 4 apples, then the next 4.",
+    "Count the circles: 2."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Apples become counters, no bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11224,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Put 2 in each hoop until none are left.",
+    "Count the hoops: 6."
+   ],
+   "visual": [
+    "Point to the 12 red counters on the slide.",
+    "Point to each red circle. Each circle has 2.",
+    "Count the circles: 6. Circle True."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside; slide circles called circles."
+ },
+ {
+  "id": 11225,
+  "set": {
+   "concrete": [
+    "Count out 20 counters.",
+    "Put 5 in each hoop until none are left.",
+    "Count the hoops: 4."
+   ],
+   "visual": [
+    "Point to each red counter on the slide. Count: 20.",
+    "Circle 5, then the next 5.",
+    "Count the circles: 4."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "No bracket aside, names the red counters, uses Circle for the action."
+ },
+ {
+  "id": 11226,
+  "set": {
+   "concrete": [
+    "Count out 6 counters. They are the cookies.",
+    "Put 2 in each hoop until none are left.",
+    "Count the hoops: 3."
+   ],
+   "visual": [
+    "Point to the 6 cookies on the slide.",
+    "Circle 2 cookies, then the next 2.",
+    "Count the circles: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Cookies become counters, no bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11227,
+  "set": {
+   "concrete": [
+    "Put 3 counters on each of 3 plates. They are the apples.",
+    "Touch each plate and count: 1, 2, 3."
+   ],
+   "visual": [
+    "Point to each red circle on the slide.",
+    "Count the circles: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "picture"
+  ],
+  "why": "Apples become counters; slide already circles the groups."
+ },
+ {
+  "id": 11228,
+  "set": {
+   "concrete": [
+    "Count out 10 counters. They are the stars.",
+    "Put 5 in each hoop until none are left.",
+    "Count the hoops: 2."
+   ],
+   "visual": [
+    "Point to the 10 yellow stars on the slide.",
+    "Circle 5 stars, then the next 5.",
+    "Count the circles: 2."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Stars become counters, no bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11230,
+  "set": {
+   "concrete": [
+    "Count out 12 counters. They are the candies.",
+    "Put 3 in each hoop until none are left.",
+    "Count the hoops: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "group",
+     "total": 12,
+     "each": 3,
+     "item": "candies",
+     "plate": "hoop",
+     "answer": 4
+    }
+   ],
+   "visual": [
+    "Point to the 12 candies on the slide.",
+    "Circle 3 candies, then the next 3.",
+    "Count the circles: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": "?",
+     "each": 3,
+     "total": 12,
+     "answer": 4,
+     "item": "candies"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "US word candies in tools, no bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11231,
+  "set": {
+   "concrete": [
+    "Count out 10 counters.",
+    "Put 2 in each hoop until none are left.",
+    "Count the hoops: 5."
+   ],
+   "visual": [
+    "Point to the 10 red counters on the slide.",
+    "Circle 2, then the next 2.",
+    "Count the circles: 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11232,
+  "set": {
+   "concrete": [
+    "Count out 15 counters.",
+    "Put 5 in each hoop until none are left.",
+    "Count the hoops."
+   ],
+   "visual": [
+    "Point to the 15 red counters on the slide.",
+    "Circle 5, then the next 5.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit answer is hidden, so no answer and no bracket aside; uses Circle for the action."
+ },
+ {
+  "id": 11233,
+  "set": {
+   "concrete": [
+    "Fill 2 ten frames with counters.",
+    "Each full frame is a group of 10.",
+    "Count the frames."
+   ],
+   "visual": [
+    "Point to the 20 red counters on the slide.",
+    "Circle 10, then the next 10.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer is hidden; uses Circle for the action."
+ },
+ {
+  "id": 11234,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Put 2 in each hoop until none are left.",
+    "Count the hoops."
+   ],
+   "visual": [
+    "Point to the 8 red counters on the slide.",
+    "Circle 2, then the next 2.",
+    "Count the circles. Circle True or False."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer is hidden; no bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11235,
+  "set": {
+   "concrete": [
+    "Fill 3 ten frames with counters.",
+    "Each full frame is a group of 10.",
+    "Count the frames."
+   ],
+   "visual": [
+    "Point to the 30 red counters on the slide.",
+    "Circle 10, then the next 10.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer is hidden; no bracket aside, uses Circle for the action."
+ },
+ {
+  "id": 11236,
+  "set": {
+   "visual": [
+    "Point to each red cube on the slide.",
+    "Count: 1 to 7. Say 7."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual now points to the 7 red cubes on the slide."
+ },
+ {
+  "id": 11237,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Touch each side: 1, 2, 3, 4."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Pattern blocks have no circle; K visual points to the slide square."
+ },
+ {
+  "id": 11238,
+  "set": {
+   "concrete": [
+    "Build 15: a ten stick and 5 cubes.",
+    "Build 18: a ten stick and 8 cubes.",
+    "Stand them side by side: 18 is taller."
+   ],
+   "visual": [
+    "Point to 15 and 18 on the slide.",
+    "Find 15 and 18 on the number track.",
+    "18 comes later. Circle 18."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "k_picture"
+  ],
+  "why": "33 loose cubes is too many; use ten sticks. K visual points to the slide."
+ },
+ {
+  "id": 11239,
+  "set": {
+   "visual": [
+    "Point to 67, 68, 69 on the slide.",
+    "Find 69 on the hundred chart.",
+    "Step to the next square: 70."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording"
+  ],
+  "why": "K visual points to the slide; US word hundred chart."
+ },
+ {
+  "id": 11240,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 8,
+     "kind": "candy",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed stars; the slide shows candies."
+ },
+ {
+  "id": 11241,
+  "set": {
+   "concrete": [
+    "Put 3 counters on each of 2 plates.",
+    "Line up each plate's counters in a row.",
+    "The rows are the same length: equal."
+   ],
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count each plate: 3 and 3.",
+    "Match the counters one to one. None left over: equal."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "k_picture",
+   "wording"
+  ],
+  "why": "Visual was writing numbers; now points to the slide plates and matches the tool."
+ },
+ {
+  "id": 11242,
+  "set": {
+   "visual": [
+    "Put 4 red dots and 4 yellow dots on a ten frame.",
+    "Count all: 8."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual step now names the ten frame the tool shows."
+ },
+ {
+  "id": 11243,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 8 counters in a pile. They are the candies.",
+    "Give 1 to each of the 2 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates: 4. Check the other plate: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "share",
+     "total": 8,
+     "groups": 2,
+     "item": "candy",
+     "plate": "plate",
+     "answer": 4
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": "?",
+     "total": 8,
+     "answer": 4,
+     "item": "candies"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "US word candy in tools; one other plate."
+ },
+ {
+  "id": 11244,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "share",
+     "total": 6,
+     "groups": 3,
+     "item": "counter",
+     "plate": "plate",
+     "answer": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed hoops; the step uses plates."
+ },
+ {
+  "id": 11245,
+  "set": {
+   "concrete": [
+    "Put 3, 2 and 3 counters on 3 plates. They are the apples.",
+    "Line up each plate's counters in a row.",
+    "One row is short: not equal."
+   ],
+   "visual": [
+    "Point to the 3 plates on the slide.",
+    "Count the apples on each plate: 3, 2, 3.",
+    "Not all the same: No."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "mode": "fair",
+     "start": [
+      3,
+      2,
+      3
+     ],
+     "total": 8,
+     "groups": 3,
+     "item": "apple"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "k_picture",
+   "tool"
+  ],
+  "why": "Apples become counters; visual points to the slide plates; visual tool shows the 3, 2, 3 plates."
+ },
+ {
+  "id": 11246,
+  "set": {
+   "concrete": [
+    "Put 5 plates. They are the 5 children.",
+    "Put 10 counters in a pile. They are the apples.",
+    "Give 1 to each plate. Keep going until none are left.",
+    "Count 1 plate: 2. Check the others: 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Story children and apples become plates and counters."
+ },
+ {
+  "id": 11247,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 12 counters in a pile. They are the cookies.",
+    "Give 1 to each of the 2 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates: 6. Check the other plate: 6."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Cookies become counters; one other plate."
+ },
+ {
+  "id": 11248,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 4 counters in a pile. They are the cookies.",
+    "Give 1 to each of the 2 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates: 2. Check the other plate: 2."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Cookies become counters; one other plate."
+ },
+ {
+  "id": 11249,
+  "set": {
+   "concrete": [
+    "Put 2 paper plates and 6 counters in a pile. They are the stars.",
+    "Give 1 to each of the 2 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count 1 of the plates: 3. Check the other plate: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Stars become counters; one other plate."
+ },
+ {
+  "id": 11250,
+  "set": {
+   "concrete": [
+    "Put 2 counters on each of 3 plates. They are the balls.",
+    "Line up each plate's counters in a row.",
+    "The rows are the same length: equal."
+   ],
+   "visual": [
+    "Point to the 3 plates on the slide.",
+    "Count the balls on each plate: 2, 2, 2.",
+    "All the same: Yes."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "k_picture"
+  ],
+  "why": "Balls become counters; visual points to the slide plates."
+ },
+ {
+  "id": 11251,
+  "set": {
+   "concrete": [
+    "Put 3 paper plates and 12 counters in a pile.",
+    "Give 1 to each of the 3 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count the counters on each plate."
+   ],
+   "visual": [
+    "Point to the 12 red counters and the 3 plates on the slide.",
+    "Cross off 1 counter and draw 1 dot on each plate. Do it again.",
+    "Stop when all 12 are crossed off. Count 1 plate."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit answer is hidden; slide shows counters and 3 plates."
+ },
+ {
+  "id": 11252,
+  "set": {
+   "concrete": [
+    "Put 10 counters on 2 plates, the same as the slide.",
+    "Count the counters on 1 plate.",
+    "Count the other plate. Both are the same."
+   ],
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count the red counters on 1 plate.",
+    "Count the other plate."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture"
+  ],
+  "why": "Extra Practice answer is hidden; visual points to the slide plates."
+ },
+ {
+  "id": 11253,
+  "set": {
+   "concrete": [
+    "Put 3 paper plates and 9 counters in a pile. They are the stars.",
+    "Give 1 to each of the 3 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count the counters on 1 plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "share",
+     "total": 9,
+     "groups": 3,
+     "item": "star",
+     "plate": "plate",
+     "answer": 3
+    }
+   ],
+   "visual": [
+    "Point to the 9 stars and the 3 plates on the slide.",
+    "Cross off 1 star and draw 1 dot on each plate. Do it again.",
+    "Stop when all 9 are crossed off. Count 1 plate."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; tool shows plates as the step says."
+ },
+ {
+  "id": 11254,
+  "set": {
+   "concrete": [
+    "Put 4 paper plates and 8 counters in a pile.",
+    "Give 1 to each of the 4 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 4 empty plates on the slide.",
+    "Draw 1 dot on each plate. Do it again.",
+    "Stop at 8 dots. Count 1 plate.",
+    "Circle the answer."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11255,
+  "set": {
+   "concrete": [
+    "Put 5 paper boxes and 20 counters in a pile. They are the balls.",
+    "Give 1 to each of the 5 boxes: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count the counters in 1 box."
+   ],
+   "visual": [
+    "Point to the 20 balls and the 5 empty boxes on the slide.",
+    "Cross off 1 ball and draw 1 dot in each box. Do it again.",
+    "Stop when all 20 are crossed off. Count 1 box."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11256,
+  "set": {
+   "concrete": [
+    "Put 6 and 4 counters on 2 plates.",
+    "Line them up side by side.",
+    "Move 1 counter at a time until the rows match."
+   ],
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count the red counters on each plate: 6 and 4.",
+    "Draw 10 dots shared into 2 equal groups."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture"
+  ],
+  "why": "Extra Practice answers are hidden; visual points to the slide plates."
+ },
+ {
+  "id": 11257,
+  "set": {
+   "concrete": [
+    "Put 5 paper plates and 15 counters in a pile.",
+    "Give 1 to each of the 5 plates: “one for you, one for you”.",
+    "Keep going until none are left.",
+    "Count the counters on 1 plate."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "mode": "share",
+     "total": 15,
+     "groups": 5,
+     "item": "counter",
+     "plate": "plate",
+     "answer": 3
+    }
+   ],
+   "visual": [
+    "Point to the 15 red counters and the 5 plates on the slide.",
+    "Cross off 1 counter for each plate. Do it again.",
+    "Stop when all 15 are crossed off. Count 1 plate."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; slide shows counters and 5 empty plates."
+ },
+ {
+  "id": 11259,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes, like the slide.",
+    "Count the cubes: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 3
+    }
+   ],
+   "visual": [
+    "Point to the level scale on the slide.",
+    "Point to each red cube on the scale. Count: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "apple"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A real apple will not balance exactly 3 cubes; build the slide's cubes and read the slide's scale; tools now match."
+ },
+ {
+  "id": 11262,
+  "set": {
+   "visual": [
+    "Point to the glass on the slide.",
+    "Point to the top of the water. It is at the top: full."
+   ],
+   "visual_tool": [
+    {
+     "k": "jug",
+     "scale": false,
+     "jugs": [
+      1.0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No question in the step; tool shows the 1 glass the slide shows."
+ },
+ {
+  "id": 11264,
+  "set": {
+   "visual": [
+    "Point to the bucket and the cup on the slide.",
+    "Circle the one that holds more: the bucket."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle for the action."
+ },
+ {
+  "id": 11268,
+  "set": {
+   "concrete": [
+    "Pour 3 half cups into a jug.",
+    "Look: the jug is not full.",
+    "Now pour full cups until it is full."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No question in the step."
+ },
+ {
+  "id": 11271,
+  "set": {
+   "concrete": [
+    "Fill a cup to the top with rice or water.",
+    "Pour it into the pot. Drop 1 cube in a dish.",
+    "Repeat until the pot is full. Count the cubes: 5."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Cube dish is not the pot being filled."
+ },
+ {
+  "id": 11273,
+  "set": {
+   "concrete": [
+    "Put 2 cups by 1 glass and 2 cups by a second glass.",
+    "Count all the cups."
+   ],
+   "visual": [
+    "Point to the 1 glass and the 2 cups on the slide.",
+    "Count the cups: 2. They fill 1 glass.",
+    "2 glasses need 2 and 2 more. Count on from 2."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit answer is hidden."
+ },
+ {
+  "id": 11274,
+  "set": {
+   "concrete": [
+    "Fill a cup to the top with rice or water.",
+    "Pour it into the tall glass. Drop 1 cube in a dish.",
+    "Repeat until the tall glass is full. Count the cubes."
+   ],
+   "visual": [
+    "Point to the tall glass and the cups on the slide.",
+    "Check each cup is full to the top.",
+    "Point to each cup as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11275,
+  "set": {
+   "concrete": [
+    "Fill a cup to the top with rice or water.",
+    "Pour it into the bucket. Drop 1 cube in a dish.",
+    "Repeat until the bucket is full. Count the cubes."
+   ],
+   "visual": [
+    "Point to the bucket and the cups on the slide.",
+    "Check each cup is full to the top.",
+    "Point to each cup as you count."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11276,
+  "set": {
+   "concrete": [
+    "Put 3 cups by 1 bottle and 3 cups by a second bottle.",
+    "Count all the cups."
+   ],
+   "visual": [
+    "Point to the 1 bottle and the 3 cups on the slide.",
+    "Count the cups: 3. They fill 1 bottle.",
+    "2 bottles need 3 and 3 more. Count on from 3."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11277,
+  "set": {
+   "visual": [
+    "Point to the top of each cup on the slide.",
+    "Circle the rows where every cup is full."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer is hidden; Uses Circle for the action."
+ },
+ {
+  "id": 11278,
+  "set": {
+   "visual": [
+    "Point to the 4 cups on the slide.",
+    "Look at the top of each cup.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11279,
+  "set": {
+   "concrete": [
+    "Put 5 cups by each of 3 jugs.",
+    "Count all the cups in 5s."
+   ],
+   "visual": [
+    "Draw 3 jugs with 5 cups under each.",
+    "Count the cups in 5s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11280,
+  "set": {
+   "concrete": [
+    "Build a tower of 9 cubes for A.",
+    "Build a tower of 4 cubes for B.",
+    "Stand them side by side."
+   ],
+   "visual": [
+    "Point to the cups for A and for B on the slide.",
+    "Match them 1 to 1.",
+    "Circle the one with cups left over."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11281,
+  "set": {
+   "visual": [
+    "Point to each star on the slide.",
+    "Count: 1 to 7."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual now points to the 7 stars on the slide."
+ },
+ {
+  "id": 11282,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "square",
+      "triangle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Touch each side: 4 sides.",
+    "4 same sides: the square."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Pattern blocks have no circle; K visual points to the slide square."
+ },
+ {
+  "id": 11283,
+  "set": {
+   "visual": [
+    "Draw 4 dots. Then draw 3 more dots.",
+    "Count all the dots: 1 to 7. 4 and 3 more is 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Removed a line that is not a step."
+ },
+ {
+  "id": 11284,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 20,
+     "labels": "all"
+    }
+   ],
+   "visual": [
+    "Point to 20 and 19 on the slide.",
+    "Look at the jumps back on the number line: 20, 19.",
+    "1 more jump back: 18."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 15,
+     "to": 20,
+     "labels": "all",
+     "jumps": [
+      [
+       20,
+       19,
+       "-1"
+      ],
+      [
+       19,
+       18,
+       "-1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "k_picture"
+  ],
+  "why": "Concrete tool now opens the desk number line 15 to 20; visual points to the slide numbers."
+ },
+ {
+  "id": 11285,
+  "set": {
+   "visual": [
+    "Put a finger at the start of both pencils on the slide.",
+    "Find the tip that goes further.",
+    "Circle that pencil."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No question in the step."
+ },
+ {
+  "id": 11286,
+  "set": {
+   "visual": [
+    "Point to each cube in the cube train on the slide.",
+    "Count: 1 to 6."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual points to the cube train on the slide."
+ },
+ {
+  "id": 11287,
+  "set": {
+   "visual": [
+    "Point to 6 and 7 on the slide.",
+    "Find 6 and 7 on the number line.",
+    "The next number is 8."
+   ]
+  },
+  "kinds": [
+   "k_picture"
+  ],
+  "why": "K visual points to the slide numbers first."
+ },
+ {
+  "id": 11288,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip 8 cm long. It is the pencil.",
+    "Slide it so the start touches 0.",
+    "Read the number at the end: 8.",
+    "Check with 8 cubes in a line: they fit from 0 to 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 8,
+     "object": "pencil"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket; visual tool now shows the ruler the step reads."
+ },
+ {
+  "id": 11289,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 2,
+     "end": 6,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the start of the blue line on the slide: 2.",
+    "Count the cm from 2 to 6: 4.",
+    "It is not 6 cm. Circle No."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 2,
+     "end": 6,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Visual points to the blue line start on the slide; tools match the steps."
+ },
+ {
+  "id": 11290,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip 6 cm long. It is the crayon.",
+    "Slide it so the start touches 0.",
+    "Read the number at the end: 6.",
+    "Check with 6 cubes in a line: they fit from 0 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 8,
+     "start": 0,
+     "end": 6,
+     "object": "crayon"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket; visual tool now shows the slide ruler."
+ },
+ {
+  "id": 11291,
+  "set": {
+   "visual": [
+    "Point to green line A. Read the end: 7 cm.",
+    "Point to red line B. Read the end: 10 cm.",
+    "10 is greater than 7. Circle B."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 11,
+     "start": 0,
+     "end": 7,
+     "object": "ribbon"
+    },
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 11,
+     "start": 0,
+     "end": 10,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual points to lines A and B on the slide; rulers match the slide."
+ },
+ {
+  "id": 11292,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip a bit longer than 5 cm.",
+    "Slide it so the start touches 0.",
+    "The end is between 5 and 6: nearer 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 7,
+     "start": 0,
+     "end": 5.3,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Put a finger on 0 under the start.",
+    "Follow the dashed line from the end down to the ruler.",
+    "The end is nearer 5. Write about 5 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 7,
+     "start": 0,
+     "end": 5.3,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket; tools match the step and the slide ruler."
+ },
+ {
+  "id": 11293,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "items": [
+      {
+       "name": "A",
+       "len": 7,
+       "color": "green"
+      },
+      {
+       "name": "B",
+       "len": 10,
+       "color": "red"
+      },
+      {
+       "name": "6",
+       "len": 6,
+       "color": "blue"
+      },
+      {
+       "name": "8",
+       "len": 8,
+       "color": "blue"
+      },
+      {
+       "name": "11",
+       "len": 11,
+       "color": "blue"
+      }
+     ],
+     "units": true
+    }
+   ],
+   "visual": [
+    "Point to the end of the green line: 7.",
+    "Point to the end of the red line: 10.",
+    "Find 6, 8 and 11 on the number line.",
+    "Only 8 is between 7 and 10. Circle 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "marks": [
+      6,
+      7,
+      8,
+      10,
+      11
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Visual points to the slide lines, uses Circle for the action; tools hold the strips used."
+ },
+ {
+  "id": 11294,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip 4 cm long. It is the marker.",
+    "Slide it so the start touches 0.",
+    "Read the number at the end: 4.",
+    "Check with 4 cubes in a line: they fit from 0 to 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 6,
+     "start": 0,
+     "end": 4,
+     "object": "marker"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket; visual tool now shows the slide ruler."
+ },
+ {
+  "id": 11295,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip 3 cm long. It is the eraser.",
+    "Slide it so the start touches 0.",
+    "Read the number at the end: 3.",
+    "Check with 3 cubes in a line: they fit from 0 to 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 5,
+     "start": 0,
+     "end": 3,
+     "object": "eraser"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket; visual tool now shows the slide ruler."
+ },
+ {
+  "id": 11296,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip 9 cm long. It is the ribbon.",
+    "Slide it so the start touches 0.",
+    "Read the number at the end: 9.",
+    "Check with 9 cubes in a line: they fit from 0 to 9."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 10,
+     "start": 0,
+     "end": 9,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "No bracket; visual tool now shows the slide ruler."
+ },
+ {
+  "id": 11297,
+  "set": {
+   "concrete": [
+    "Build a tower of 7 cubes. Each cube is 1 cm.",
+    "Stand a real ruler next to it. 0 is at the bottom.",
+    "Read the number at the top: 7."
+   ],
+   "visual": [
+    "Put a finger on 0 at the bottom.",
+    "Follow the dashed line from the top across to the ruler.",
+    "Read the number: 7. Write 7 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "items": [
+      {
+       "name": "tower",
+       "len": 7
+      }
+     ],
+     "unit": "cubes",
+     "units": true
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "No bracket; the slide ruler stands up for a height."
+ },
+ {
+  "id": 11298,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a paper strip 11 cm long. It is the straw.",
+    "Slide it so the start touches 0.",
+    "Read the number at the end.",
+    "Check with cubes in a line from 0 to the end."
+   ],
+   "visual": [
+    "Put a finger on 0 under the start.",
+    "Follow the dashed line from the end down to the ruler.",
+    "Read the number. Write it with cm."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 11,
+     "object": "straw"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 11,
+     "object": "straw"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit answer is hidden; no bracket; visual tool shows the ruler."
+ },
+ {
+  "id": 11299,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 6 cm and 11 cm.",
+    "Line up the starts.",
+    "Find the strip that sticks out."
+   ],
+   "visual": [
+    "Point to green ribbon A. Read the number at the end.",
+    "Point to red ribbon B. Read the number at the end.",
+    "Circle the longer ribbon."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 12,
+     "start": 0,
+     "end": 6,
+     "object": "ribbon"
+    },
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 12,
+     "start": 0,
+     "end": 11,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; visual points to the slide ribbons; rulers match the slide."
+ },
+ {
+  "id": 11300,
+  "set": {
+   "concrete": [
+    "Give a real ruler and a glue stick.",
+    "Slide it so the start touches 0.",
+    "Find the 2 marks the end is between."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 9,
+     "start": 0,
+     "end": 7.2,
+     "object": "glue stick"
+    }
+   ],
+   "visual": [
+    "Put a finger on 0 under the start.",
+    "Follow the dashed line from the end down to the ruler.",
+    "Find the nearer number. Write about that many cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 9,
+     "start": 0,
+     "end": 7.2,
+     "object": "glue stick"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; no bracket; tools match the steps."
+ },
+ {
+  "id": 11301,
+  "set": {
+   "concrete": [
+    "Put a paper strip on a ruler from 1 to 10.",
+    "Slide it so its start touches 0.",
+    "Read the number at the end now."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 11,
+     "start": 1,
+     "end": 10,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the start of the purple strip on the slide: 1.",
+    "Count the cm from 1 to 10.",
+    "Circle True or False."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 11,
+     "start": 1,
+     "end": 10,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; visual points to the slide strip; tools match."
+ },
+ {
+  "id": 11302,
+  "set": {
+   "concrete": [
+    "Build a tower of 9 cubes and a tower of 5 cubes.",
+    "Build towers of 4, 7 and 10 cubes.",
+    "Stand each one next to the 2 towers."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      9,
+      5
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Mo's tower: 9 cm. Point to Ron's tower: 5 cm.",
+    "Find 4, 7 and 10 on the number line.",
+    "Circle the number between 5 and 9."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; uses Circle for the action."
+ },
+ {
+  "id": 11303,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips: 5 cm and 8 cm.",
+    "Line up the starts.",
+    "Find the strip that sticks out."
+   ],
+   "visual": [
+    "Point to green line A. Read the number at the end.",
+    "Point to red line B. Read the number at the end.",
+    "Circle the longer line."
+   ],
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 9,
+     "start": 0,
+     "end": 5,
+     "object": "ribbon"
+    },
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 9,
+     "start": 0,
+     "end": 8,
+     "object": "ribbon"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; visual points to the slide lines; rulers match."
+ },
+ {
+  "id": 11305,
+  "set": {
+   "concrete": [
+    "Hold a square, a triangle and a circle block.",
+    "Run a finger around each. Count the sides."
+   ],
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Pattern blocks have no circle; US word around."
+ },
+ {
+  "id": 11306,
+  "set": {
+   "concrete": [
+    "Fill a ten frame. Put 5 more counters: 15.",
+    "Add 1 more counter.",
+    "Count on: 16."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 15,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Point to 15 on the slide.",
+    "Find 15 on the number track.",
+    "Jump 1 forward: 16."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "k_picture",
+   "tool"
+  ],
+  "why": "No bracket; K visual points to the slide; tool shows 15."
+ },
+ {
+  "id": 11309,
+  "set": {
+   "visual": [
+    "Put a finger on the start of both red ribbons on the slide.",
+    "Circle the one that goes further."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "units": false,
+     "items": [
+      {
+       "name": "top ribbon",
+       "len": 10,
+       "color": "red"
+      },
+      {
+       "name": "bottom ribbon",
+       "len": 6,
+       "color": "red"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "uses Circle for the action; both slide ribbons are red."
+ },
+ {
+  "id": 11310,
+  "set": {
+   "visual": [
+    "Point to the 2 towers on the slide.",
+    "Circle the tower with the higher top."
+   ],
+   "visual_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "height",
+     "units": false,
+     "items": [
+      {
+       "name": "left tower",
+       "len": 3,
+       "color": "blue"
+      },
+      {
+       "name": "right tower",
+       "len": 6,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "uses Circle for the action; both slide towers are blue."
+ },
+ {
+  "id": 11311,
+  "set": {
+   "concrete": [
+    "Give a paper strip 6 cubes long. It is the pencil.",
+    "Put the first cube level with its end.",
+    "Lay cubes end to end, no gaps. Count: 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real pencil will not be exactly 6 cubes; use a strip cut to 6 cubes."
+ },
+ {
+  "id": 11312,
+  "set": {
+   "concrete": [
+    "Give a paper strip 3 paper clips long. It is the pencil.",
+    "Lay paper clips end to end under it. Count: 3.",
+    "Lay cubes under it too. There are more cubes than clips."
+   ],
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "clips",
+     "units": true,
+     "items": [
+      {
+       "name": "pencil",
+       "len": 3,
+       "color": "green"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A real pencil will not be exactly 3 clips; tool now shows the clips."
+ },
+ {
+  "id": 11313,
+  "set": {
+   "concrete": [
+    "Give a paper strip 4 cubes long. It is the ribbon.",
+    "Put the first cube level with its end.",
+    "Lay cubes end to end, no gaps. Count: 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real ribbon will not be exactly 4 cubes; use a strip cut to 4 cubes."
+ },
+ {
+  "id": 11314,
+  "set": {
+   "concrete": [
+    "Lay a cube, a paper clip and a block under a paper strip.",
+    "See: they are not the same size.",
+    "Now lay only cubes, no gaps. Count them."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No question in the step."
+ },
+ {
+  "id": 11316,
+  "set": {
+   "concrete": [
+    "Lay 7 cubes in a row.",
+    "Lay a paper strip 5 cubes long. Start it at cube 3, like the slide.",
+    "Move the strip so its end is level with the first cube.",
+    "Count the cubes under it: 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real pen will not be exactly 5 cubes; use a strip cut to 5 cubes."
+ },
+ {
+  "id": 11317,
+  "set": {
+   "concrete": [
+    "Give a paper strip 4 cubes long. It is the crayon.",
+    "Put the first cube level with its end.",
+    "Lay cubes end to end, no gaps. Count: 4."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real crayon will not be exactly 4 cubes; use a strip cut to 4 cubes."
+ },
+ {
+  "id": 11318,
+  "set": {
+   "concrete": [
+    "Give a paper strip 7 cubes long. It is the straw.",
+    "Put the first cube level with its end.",
+    "Lay cubes end to end, no gaps. Count: 7."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real straw will not be exactly 7 cubes; use a strip cut to 7 cubes."
+ },
+ {
+  "id": 11319,
+  "set": {
+   "concrete": [
+    "Give a paper strip 5 cubes long. It is the ribbon.",
+    "Put the first cube level with its end.",
+    "Lay cubes end to end, no gaps. Count: 5."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real ribbon will not be exactly 5 cubes; use a strip cut to 5 cubes."
+ },
+ {
+  "id": 11320,
+  "set": {
+   "concrete": [
+    "Give a paper strip 2 paper clips long. It is the pen.",
+    "Put the first paper clip level with its end.",
+    "Lay paper clips end to end, no gaps. Count: 2."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real pen will not be exactly 2 clips; use a strip cut to 2 clips."
+ },
+ {
+  "id": 11321,
+  "set": {
+   "concrete": [
+    "Give a paper strip 5 cubes long. It is the pencil.",
+    "Put the first cube level with its end.",
+    "Lay cubes end to end, no gaps. Count them."
+   ],
+   "visual": [
+    "Point to the pencil on the slide.",
+    "Point to each cube under it. Count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Exit answer is hidden; use a strip cut to the slide length."
+ },
+ {
+  "id": 11322,
+  "set": {
+   "concrete": [
+    "Lay 3 cubes under a paper strip. It is the crayon.",
+    "Lay 6 cubes under another strip. It is the straw.",
+    "Line up the start ends."
+   ],
+   "visual": [
+    "Point to the cubes under the crayon on the slide. Count them.",
+    "Point to the cubes under the straw. Count them.",
+    "Circle the longer one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer is hidden; uses Circle for the action."
+ },
+ {
+  "id": 11323,
+  "set": {
+   "concrete": [
+    "Lay 5 cubes with gaps under a paper strip.",
+    "Push them together.",
+    "Fill the strip with cubes, no gaps. Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Point to the gaps between the cubes on the slide.",
+    "Count the cubes.",
+    "Circle Yes or No."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; tools no longer show it."
+ },
+ {
+  "id": 11324,
+  "set": {
+   "concrete": [
+    "Lay 3 paper clips in a row.",
+    "Lay 3 cubes in a row next to them, from one start.",
+    "Compare the 2 rows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "clips",
+     "units": true,
+     "items": [
+      {
+       "name": "car",
+       "len": 3,
+       "color": "green"
+      }
+     ]
+    },
+    {
+     "k": "unitmeasure",
+     "mode": "length",
+     "unit": "cubes",
+     "units": true,
+     "items": [
+      {
+       "name": "crayon",
+       "len": 3,
+       "color": "purple"
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 3 clips under the car on the slide.",
+    "Point to the 3 cubes under the crayon.",
+    "Compare a clip and a cube. Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; concrete tool now shows the clips and cubes."
+ },
+ {
+  "id": 11326,
+  "set": {
+   "concrete": [
+    "Lay 6 cubes in a row, like the slide.",
+    "Lay a paper strip as long as the slide pen, level with the first cube.",
+    "Count the cubes under the strip."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 6
+    }
+   ],
+   "visual": [
+    "Point to the start of the pen and the first cube on the slide.",
+    "They are not level. Count the cubes under the pen.",
+    "Circle Yes or No."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; concrete tool no longer shows it."
+ },
+ {
+  "id": 11328,
+  "set": {
+   "visual": [
+    "Point to 16, 17, 18 on the slide.",
+    "Point to the empty box after 18.",
+    "Say 19."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 16,
+     "to": 19,
+     "hide": [
+      19
+     ],
+     "marker": 18
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual points to the number track on the slide; tool matches it."
+ },
+ {
+  "id": 11329,
+  "set": {
+   "concrete": [
+    "Hold an apple in one hand and a leaf in the other.",
+    "Put them on a balance: the apple side goes down."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete step now names the apple and leaf the tool shows; visual tool did not show the slide objects."
+ },
+ {
+  "id": 11331,
+  "set": {
+   "concrete": [
+    "Hold a book in one hand and a cube in the other.",
+    "Put them in the 2 pans of a balance scale.",
+    "The book side goes down: the book is heavier."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "book"
+     ],
+     "right": [
+      "cube"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool tipped with a teddy; concrete now uses a book and a cube as the tool shows."
+ },
+ {
+  "id": 11332,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool now shows the level balance the step points to."
+ },
+ {
+  "id": 11334,
+  "set": {
+   "concrete": [
+    "Put 3 cubes in a small bag. It is the apple.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes: 3."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "A real apple will not be exactly 3 cubes; a bag of 3 cubes is; no bracket."
+ },
+ {
+  "id": 11335,
+  "set": {
+   "concrete": [
+    "Put 9 cubes in a small bag. It is the bottle.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes: 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "A real bottle will not be exactly 9 cubes; tool tipped instead of level."
+ },
+ {
+  "id": 11336,
+  "set": {
+   "concrete": [
+    "Put 6 cubes in a small bag. It is the book.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes: 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "book"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "A real book will not be exactly 6 cubes; tool tipped instead of level."
+ },
+ {
+  "id": 11337,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "apple"
+     ],
+     "right": [
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a 3 not in the problem; now the slide's balance."
+ },
+ {
+  "id": 11338,
+  "set": {
+   "concrete": [
+    "Put 5 cubes in a small bag. It is the car.",
+    "Put the bag in one pan.",
+    "Put 5 cubes in the other pan, counting 1 to 5.",
+    "Check: the pans are level."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "A real toy car will not be exactly 5 cubes; a bag of 5 cubes is."
+ },
+ {
+  "id": 11339,
+  "set": {
+   "concrete": [
+    "Build a tower of 2 cubes for the pencil.",
+    "Build a tower of 7 cubes for the book.",
+    "Stand them side by side. The book tower is taller: heavier."
+   ],
+   "visual": [
+    "Point to scale A. Count the cubes: 2.",
+    "Point to scale B. Count the cubes: 7.",
+    "7 is more. Circle the book."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording",
+   "steps"
+  ],
+  "why": "K visual points to the slide scales; uses Circle for the action."
+ },
+ {
+  "id": 11340,
+  "set": {
+   "concrete": [
+    "Put 4 cubes in a small bag. It is the bottle.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "A real bottle will not be exactly 4 cubes; tool tipped instead of level."
+ },
+ {
+  "id": 11341,
+  "set": {
+   "concrete": [
+    "Put 2 cubes in a small bag. It is the ball.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes: 2."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "A real ball will not be exactly 2 cubes; no bracket."
+ },
+ {
+  "id": 11342,
+  "set": {
+   "concrete": [
+    "Put 8 cubes in a small bag. It is the melon.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "A real melon will not be exactly 8 cubes; tool tipped instead of level."
+ },
+ {
+  "id": 11343,
+  "set": {
+   "concrete": [
+    "Put 3 cubes in a small bag. It is the pencil.",
+    "Put the bag in one pan.",
+    "Put 3 cubes in the other pan, counting 1 to 3.",
+    "Check: the pans are level."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "A real pencil will not be exactly 3 cubes; tool tipped instead of level."
+ },
+ {
+  "id": 11344,
+  "set": {
+   "concrete": [
+    "Put a book in one pan. It is the bag.",
+    "Put 5 cubes in the other pan.",
+    "The book side goes down: it is heavier.",
+    "Add more cubes until the pans are level."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "book"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool tipped the wrong way; a book is surely heavier than 5 cubes."
+ },
+ {
+  "id": 11345,
+  "set": {
+   "concrete": [
+    "Put the cubes for the can in a small bag.",
+    "Put the bag in one pan of a balance scale.",
+    "Add cubes to the other pan, 1 at a time, until the pans are level.",
+    "Count the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the scale on the slide. The beam is flat: level.",
+    "Level means the same mass.",
+    "Point to each cube as you count."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "Exit answer is hidden; a bag of cubes gives an exact mass; tool was not level."
+ },
+ {
+  "id": 11346,
+  "set": {
+   "concrete": [
+    "Build a tower of 3 cubes for the apple.",
+    "Build a tower of 6 cubes for the can.",
+    "Stand them side by side."
+   ],
+   "visual": [
+    "Point to scale A. Count the cubes.",
+    "Point to scale B. Count the cubes.",
+    "Circle the one with more cubes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "k_picture"
+  ],
+  "why": "Extra Practice answer is hidden; visual points to the slide scales."
+ },
+ {
+  "id": 11347,
+  "set": {
+   "concrete": [
+    "Put 4 cubes in a small bag. Put it in one pan.",
+    "Put 4 cubes in the other pan. See: level.",
+    "Add 1 more cube. See: it tips.",
+    "Only a level scale shows the mass."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    },
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each scale on the slide.",
+    "Find the scales that are level.",
+    "Circle them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "steps"
+  ],
+  "why": "Extra Practice answer is hidden; tools now show a level and a tipped scale."
+ },
+ {
+  "id": 11348,
+  "set": {
+   "concrete": [
+    "Put 7 cubes in a small bag. It is the book.",
+    "Balance it with 7 cubes: level.",
+    "Take away 2 cubes.",
+    "Watch which side goes down."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 7 cubes on the slide. Cross out 2: 5 left.",
+    "Circle the side that goes down."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; a bag of 7 cubes balances 7 cubes exactly."
+ },
+ {
+  "id": 11349,
+  "set": {
+   "concrete": [
+    "Put a book in one pan. It is the ball.",
+    "Put 4 cubes in the other pan.",
+    "See: the ball side goes down."
+   ],
+   "concrete_tool": [
+    {
+     "k": "scale",
+     "mode": "balance",
+     "left": [
+      "book"
+     ],
+     "right": [
+      "cube",
+      "cube",
+      "cube",
+      "cube"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the yellow ball on the slide. Its side is down.",
+    "Point to the 4 red cubes on the up side.",
+    "Circle Yes or No."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer is hidden; tool tipped the wrong way."
+ },
+ {
+  "id": 11350,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 8
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Slide shows 8 counters on a ten frame; visual tool now matches."
+ },
+ {
+  "id": 11351,
+  "set": {
+   "visual": [
+    "Put a finger on the start of both lines on the slide.",
+    "Circle the one that goes further."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Uses Circle for the action."
+ },
+ {
+  "id": 11352,
+  "set": {
+   "visual": [
+    "Point to 40, 50, 60 on the slide.",
+    "Find 40, 50, 60 on the hundred chart.",
+    "Point to the next one down: 70."
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording"
+  ],
+  "why": "K visual points to the slide numbers; US word hundred chart."
+ },
+ {
+  "id": 11354,
+  "set": {
+   "visual": [
+    "Point to the 6 red counters on the slide.",
+    "Cover 1 counter with your finger.",
+    "Count the rest: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red",
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording",
+   "tool"
+  ],
+  "why": "K visual points to the 6 red counters on the slide; uses Circle."
+ },
+ {
+  "id": 11358,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "marks": [
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the circled 3 on the slide's number line.",
+    "Follow the red jumps to the circled 9.",
+    "Count the jumps: 6."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete tool now opens a desk number line; visual names the circled numbers and red jumps on the slide."
+ },
+ {
+  "id": 11359,
+  "set": {
+   "visual": [
+    "Point to the 3 frogs on the slide.",
+    "Look at the ten frame: 3 red counters.",
+    "Add yellow counters, counting on: 4, 5, 6, 7, 8.",
+    "Count the yellow counters: 5."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Visual is now a picture step on the ten frame the tool shows."
+ },
+ {
+  "id": 11361,
+  "set": {
+   "visual": [
+    "Point to the 9 in the top circle.",
+    "Point to the 5 red counters in one part.",
+    "Count on from 5 to 9: 4.",
+    "14 is bigger than 9. Circle False."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 9,
+     "parts": [
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "wording",
+   "tool"
+  ],
+  "why": "K visual points to the slide part-whole model; uses Circle."
+ },
+ {
+  "id": 11365,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "marks": [
+      4
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now opens a desk number line."
+ },
+ {
+  "id": 11366,
+  "set": {
+   "visual": [
+    "Point to 5 on the slide's number line.",
+    "Jump your finger forward 2: 6, 7.",
+    "You land on 7. Write 7 − 2 = 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "marks": [
+      5
+     ],
+     "jumps": [
+      [
+       5,
+       6,
+       ""
+      ],
+      [
+       6,
+       7,
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "k_picture",
+   "tool"
+  ],
+  "why": "K visual uses the slide's number line."
+ },
+ {
+  "id": 11367,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on your desk number line, 0 to 10.",
+    "Move it to 9. Count the jumps."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 10,
+     "labels": "all",
+     "marks": [
+      2
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 2 on the slide's number line.",
+    "Jump your finger to 9. Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer is hidden; concrete tool opens a desk number line."
+ },
+ {
+  "id": 11368,
+  "set": {
+   "concrete": [
+    "Put 8 counters on a ten frame.",
+    "Fill the frame. Count the counters you add."
+   ],
+   "visual": [
+    "Draw a ten frame with 8 dots.",
+    "Count the empty squares."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice answer is hidden."
+ },
+ {
+  "id": 11369,
+  "set": {
+   "concrete": [
+    "Put 9 counters. They are the birds.",
+    "Take some away until 7 are left.",
+    "Count the ones you took."
+   ],
+   "visual": [
+    "Point to the 9 birds on the slide.",
+    "Cross out birds until 7 are left.",
+    "Count the crossed out birds."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice answer is hidden; slide birds are not crossed out yet."
+ }
+]
