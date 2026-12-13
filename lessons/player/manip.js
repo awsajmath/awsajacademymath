@@ -91,7 +91,7 @@
   /* the printable materials library (PR 42, served as lessons/materials/printables.js since PR 79, Ana's top 15): when it is loaded, these
      printouts use its true-size A4 pages (cut lines edge to edge, enough for a class); the rest stay drawn here */
   const PR_MAP = { counters: 'counters', tenframe: 'ten_frames', numberline: 'number_line', numbertrack: 'number_track', partwhole: 'part_whole_mat',
-    hundred: 'hundred_chart', grid: 'grid_paper', pvchart: 'pv_chart', cube: 'cubes', ruler: 'ruler', base10: ['base10_flats', 'base10_rods', 'base10_units'],
+    hundred: 'hundred_chart', grid: 'grid_paper', pvchart: 'pv_chart', multchart: 'mult_chart', cube: 'cubes', ruler: 'ruler', base10: ['base10_flats', 'base10_rods', 'base10_units'],
     clock: 'clock', coins: 'coins_notes', fractionbar: 'fraction_pieces' };
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const PR_SRC = HERE ? HERE.replace(/[^/]*$/, '') + '../materials/printables.js' : '';
@@ -142,5 +142,5 @@
 .mp-list h1{margin:0;font:700 20pt Lexend,sans-serif;color:#1F4E8C}.mp-sub{color:#555;margin:2mm 0 6mm}
 .mp-list table{width:100%;border-collapse:collapse}.mp-list th{text-align:left;border-bottom:2px solid #333;padding:2mm}.mp-list td{border-bottom:1px solid #ccc;padding:3mm 2mm;vertical-align:middle}
 .mp-kit{margin-top:3mm;color:#333}.mp-kit a{color:#1F4E8C;word-break:break-all}.mp-tick{width:8mm}.mp-tick::before{content:"";display:inline-block;width:5mm;height:5mm;border:1.5px solid #333;border-radius:1mm}.mp-note{color:#555;margin-top:6mm}`;
-  window.AwsajManip = { ready, pages, kitUrl, forLesson, page: (id, L) => T[id] ? T[id].page(L || {}) : '', pic: (id, L) => T[id] ? T[id].page(L || {}) : '', listPage, CSS, has: id => !!T[id] };
+  window.AwsajManip = { ready, pages, kitUrl, lib: id => prIds(id).length > 0, forLesson, page: (id, L) => T[id] ? T[id].page(L || {}) : '', pic: (id, L) => T[id] ? T[id].page(L || {}) : '', listPage, CSS, has: id => !!T[id] };
 })();
