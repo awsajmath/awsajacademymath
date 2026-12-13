@@ -1,0 +1,1902 @@
+[
+ {
+  "id": 3667,
+  "set": {
+   "visual": [
+    "Draw 4 rows of 5 dots.",
+    "Count in 5s: 5, 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Drawn groups did not match the array tool."
+ },
+ {
+  "id": 3668,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short hand: just past 4.",
+    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "4:25"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the clock; tool now the clock."
+ },
+ {
+  "id": 3669,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 63,
+     "b": 28,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Bundles tool did not match rods and cubes."
+ },
+ {
+  "id": 3670,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Draw a door.",
+    "Draw 2 meter sticks beside it.",
+    "Use the table: 2 m = 200 cm."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A 30 cm ruler is not a meter stick; table step named."
+ },
+ {
+  "id": 3671,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Conversion table did not match the 7 drawn boxes."
+ },
+ {
+  "id": 3672,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Number line tool did not match the drawn clock face."
+ },
+ {
+  "id": 3673,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 24,
+     "b": 24,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Bundles tool did not match rods and cubes."
+ },
+ {
+  "id": 3674,
+  "set": {
+   "concrete": [
+    "Turn the hour hand on a geared clock from 12 midnight.",
+    "Go around once: 12 a.m. hours.",
+    "Go around again: 12 p.m. hours.",
+    "12 + 12 = 24 hours."
+   ],
+   "visual": [
+    "Point to the day line on the slide.",
+    "Point to the a.m. part: 12 hours.",
+    "Point to the p.m. part: 12 hours.",
+    "12 + 12 = 24."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ],
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the day line; tool now 0 to 24; bracket aside removed."
+ },
+ {
+  "id": 3675,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 24,
+     "b": 24,
+     "op": "+"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "equal",
+     "groups": 2,
+     "each": 24,
+     "total": "?",
+     "unit": "hours",
+     "answer": 48
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools swapped to match base 10 and the drawn bars."
+ },
+ {
+  "id": 3677,
+  "set": {
+   "concrete": [
+    "Make 48 with base 10. That is 2 days.",
+    "Add 24 more: 2 rods, 4 cubes.",
+    "8 + 4 = 12 ones: exchange 10 for a rod.",
+    "7 tens and 2 ones: 72."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside removed."
+ },
+ {
+  "id": 3678,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Clock and number line tools did not match the picture cards."
+ },
+ {
+  "id": 3679,
+  "set": {
+   "concrete": [
+    "Turn the hour hand on a geared clock from 12 midnight.",
+    "Go around once: 12 a.m. hours.",
+    "Go around again: 12 p.m. hours.",
+    "12 + 12 = 24 hours."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ],
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Bracket asides removed; day line tool now covers 24 hours."
+ },
+ {
+  "id": 3680,
+  "set": {
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "A 0 to 12 line cannot show 11 a.m. and 11 p.m."
+ },
+ {
+  "id": 3681,
+  "set": {
+   "concrete": [
+    "Turn the hour hand on a geared clock from 12 midnight.",
+    "Go around once: 12 a.m. hours.",
+    "Go around again: 12 p.m. hours.",
+    "12 + 12 = 24 hours."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12,
+      24
+     ],
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket asides removed; day line tool now covers 24 hours."
+ },
+ {
+  "id": 3684,
+  "set": {
+   "concrete": [
+    "Turn the hour hand on a geared clock from 12 midnight.",
+    "Go around once: 12 hours.",
+    "Go around again: 12 more hours.",
+    "Add the hours."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ],
+   "visual": [
+    "Draw the day line: an a.m. half and a p.m. half.",
+    "Write 12 on each half.",
+    "Draw 1 box for each day of the week.",
+    "Count the boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12
+     ],
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit is a question slide; steps gave the answers; tools now match the clock."
+ },
+ {
+  "id": 3685,
+  "set": {
+   "concrete": [
+    "Make 24 with 2 ten rods and 4 cubes. That is 1 day.",
+    "Add 24 more for each day, 3 times.",
+    "Trade 10 cubes for 1 rod when you have 10.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw 4 bars of 24.",
+    "Add the bars one at a time."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3686,
+  "set": {
+   "concrete": [
+    "Turn the hour hand on a geared clock from 12 midnight.",
+    "Go around once: 12 hours.",
+    "Go around again: 12 more hours.",
+    "Add the hours."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Write 12 on each half.",
+    "Add the 2 halves."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12
+     ],
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps and tools gave the answer."
+ },
+ {
+  "id": 3687,
+  "set": {
+   "concrete": [
+    "Make 24 two times with base 10.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw 2 bars of 24.",
+    "Add the 2 bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3688,
+  "set": {
+   "concrete": [
+    "Make 24 with 2 cube sticks of 10 and 4 cubes.",
+    "Make 30 with 3 cube sticks of 10.",
+    "Compare the 2 towers."
+   ],
+   "visual": [
+    "Draw a bar of 24 and a bar of 30.",
+    "Compare the 2 bars."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave the answer; 54 loose cubes now cube sticks."
+ },
+ {
+  "id": 3689,
+  "set": {
+   "concrete": [
+    "Turn the hour hand on a geared clock around 2 times.",
+    "Count the hours.",
+    "Count the days in 1 week on a calendar.",
+    "Check each fact."
+   ],
+   "concrete_tool": [
+    {
+     "k": "clock",
+     "time": "12:00"
+    }
+   ],
+   "visual": [
+    "Draw the day line.",
+    "Write the hours on each half.",
+    "Draw 1 box for each day of the week.",
+    "Cross out each fact that does not match."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 24,
+     "step": 1,
+     "labels": [
+      0,
+      12
+     ],
+     "marks": [
+      12
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tools gave the true facts; tool now the clock."
+ },
+ {
+  "id": 3690,
+  "set": {
+   "concrete": [
+    "Make 24 two times with base 10.",
+    "Count the rods and cubes.",
+    "Compare with Tiny's number."
+   ],
+   "visual": [
+    "Draw 2 bars of 24.",
+    "Add the 2 bars."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3695,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 30. Jump in 3s.",
+    "Circle the numbers you land on."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3698,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 30 and 12.",
+    "Divide each part by 3: 10 and 4.",
+    "Add: 10 + 4 = 14."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it."
+ },
+ {
+  "id": 3699,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 30 and 21.",
+    "Divide each part by 3: 10 and 7.",
+    "Add: 10 + 7 = 17."
+   ],
+   "concrete": [
+    "Show 51: 5 ten rods and 1 cube.",
+    "Share the rods into 3 groups. If a rod is left, exchange it for 10 cubes.",
+    "Now the parts are 30 and 21. Share them: 10 and 7 in each group.",
+    "Count 1 group: 17."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it. Fixed 1 cube."
+ },
+ {
+  "id": 3700,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 80 and 16.",
+    "Divide each part by 4: 20 and 4.",
+    "Add: 20 + 4 = 24."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it."
+ },
+ {
+  "id": 3701,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 30 and 18.",
+    "Divide each part by 3: 10 and 6.",
+    "Add: 10 + 6 = 16."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it."
+ },
+ {
+  "id": 3702,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Find the missing part: 72 − 40 = 32.",
+    "Divide each part by 4: 10 and 8.",
+    "Add: 10 + 8 = 18."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it."
+ },
+ {
+  "id": 3703,
+  "set": {
+   "visual": [
+    "Write each pair.",
+    "Circle the parts in the 3 times table.",
+    "Both circled: 30 and 24."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3705,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 30 and 15.",
+    "Divide each part by 3: 10 and 5.",
+    "Add: 10 + 5 = 15."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it."
+ },
+ {
+  "id": 3706,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 40 and 16.",
+    "Divide each part by 4: 10 and 4.",
+    "Add: 10 + 4 = 14."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model, so point to it."
+ },
+ {
+  "id": 3707,
+  "set": {
+   "visual": [
+    "Write each pair.",
+    "Circle the parts in the 4 times table.",
+    "Both circled: it works."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3709,
+  "set": {
+   "concrete": [
+    "Show 81: 8 ten rods and 1 cube.",
+    "Share the rods into 3 groups. If a rod is left, exchange it for 10 cubes.",
+    "Share the cubes into the 3 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write 2 multiples of 3 in the empty circles.",
+    "Divide each part by 3.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit is a question slide; steps gave the answer; the slide shows the model."
+ },
+ {
+  "id": 3710,
+  "set": {
+   "concrete": [
+    "Show 38: 3 ten rods and 8 cubes.",
+    "Share the rods into 2 groups. If a rod is left, exchange it for 10 cubes.",
+    "Share the cubes into the 2 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Find the missing part: 38 − 20.",
+    "Divide each part by 2.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer; the slide shows the model."
+ },
+ {
+  "id": 3711,
+  "set": {
+   "concrete": [
+    "Show 57: 5 ten rods and 7 cubes.",
+    "Share the rods into 3 groups. If a rod is left, exchange it for 10 cubes.",
+    "Share the cubes into the 3 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Draw a part-whole model: 57 into 30 and 27.",
+    "Write ÷ 3 under each part.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3712,
+  "set": {
+   "concrete": [
+    "Show 75: 7 ten rods and 5 cubes. They are the crayons.",
+    "Share the rods into 5 groups. If a rod is left, exchange it for 10 cubes.",
+    "Share the cubes into the 5 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Draw a part-whole model: 75 into 50 and 25.",
+    "Write ÷ 5 under each part.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3713,
+  "set": {
+   "concrete": [
+    "Show 75: 7 ten rods and 5 cubes.",
+    "Share the rods into 3 groups. If a rod is left, exchange it for 10 cubes.",
+    "Count the cubes now. That is the second part.",
+    "Share the cubes into the 3 groups."
+   ],
+   "visual": [
+    "Draw a part-whole model for 75.",
+    "Write 2 multiples of 3 in the parts.",
+    "Write ÷ 3 under each part.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3714,
+  "set": {
+   "concrete": [
+    "Show 60 and 27 with rods and cubes.",
+    "Share 60 into 3 groups.",
+    "Share 27 into 3 groups.",
+    "Look for cubes left over."
+   ],
+   "visual": [
+    "Draw a part-whole model: 87 into 60 and 27.",
+    "Count in 3s to 60 and to 27.",
+    "Circle each part you land on."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer. Used the word Circle."
+ },
+ {
+  "id": 3742,
+  "set": {
+   "visual": [
+    "Point to the dashed circles on the slide.",
+    "Touch each circle of 4 and count: 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows 5 dashed circles of 4; Used the word Circle."
+ },
+ {
+  "id": 3745,
+  "set": {
+   "visual": [
+    "Point to the 2 circles of 4 red dots.",
+    "Point to the 1 blue dot outside.",
+    "1 is the remainder."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the groups; point to them; Used the word Circle."
+ },
+ {
+  "id": 3746,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Count the jumps of 3: 8 jumps land on 24.",
+    "From 24 to 25 is 1: the remainder."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line with jumps."
+ },
+ {
+  "id": 3747,
+  "set": {
+   "visual": [
+    "Point to the Tens and Ones chart.",
+    "Point to 1 ten and 1 one in each row: 11.",
+    "Point to the 3 ones left over."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the Tens and Ones chart."
+ },
+ {
+  "id": 3748,
+  "set": {
+   "visual": [
+    "Point to the 3 circles of 5 red dots.",
+    "Point to the 2 blue dots outside.",
+    "2 is the remainder."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the groups; point to them; Used the word Circle."
+ },
+ {
+  "id": 3749,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Draw jumps of 4 from 0: 5 jumps land on 20.",
+    "From 20 to 22 is 2: the remainder."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line; students draw the jumps on it."
+ },
+ {
+  "id": 3750,
+  "set": {
+   "visual": [
+    "Draw 23 dots.",
+    "Circle groups of 5: 4 circles.",
+    "3 dots outside: 4 r 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle; one action a line."
+ },
+ {
+  "id": 3751,
+  "set": {
+   "visual": [
+    "Draw groups of 4.",
+    "Draw 1, 3 and 5 dots beside them.",
+    "Circle 4 of the 5 dots: they make a group."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3752,
+  "set": {
+   "visual": [
+    "Point to the 4 circles of 3 red dots.",
+    "Point to the 2 blue dots outside.",
+    "2 is the remainder."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the groups; point to them; Used the word Circle."
+ },
+ {
+  "id": 3754,
+  "set": {
+   "concrete": [
+    "Make 34 with 3 cube sticks of 10 and 4 cubes.",
+    "Break them into towers of 4 cubes: 8 towers.",
+    "Count the cubes left over: 2. That is the remainder.",
+    "6 left over is too many: they make 1 more tower."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "34 loose counters is too many; cube sticks used."
+ },
+ {
+  "id": 3755,
+  "set": {
+   "concrete": [
+    "Count out 26 counters.",
+    "Fill cups with 4 counters each.",
+    "Count the full cups.",
+    "Count the counters outside. That is the remainder."
+   ],
+   "visual": [
+    "Draw a number line 0 to 26.",
+    "Jump 4 at a time from 0.",
+    "Count the jumps.",
+    "Count on to 26: that is the remainder."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3756,
+  "set": {
+   "concrete": [
+    "Count out 23 counters.",
+    "Fill cups with 5 counters each.",
+    "Count the full cups.",
+    "Count the counters outside. That is the remainder."
+   ],
+   "visual": [
+    "Draw 23 dots.",
+    "Circle groups of 5.",
+    "Count the dots outside.",
+    "Compare the dots outside with 5."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit is a question slide; steps gave the answer; Used the word Circle."
+ },
+ {
+  "id": 3757,
+  "set": {
+   "concrete": [
+    "Count out 19 counters.",
+    "Fill cups with 4 counters each.",
+    "Count the full cups.",
+    "Count the counters outside. That is the remainder."
+   ],
+   "visual": [
+    "Point to the circles of 4 red dots.",
+    "Count the circles.",
+    "Count the blue dots outside. That is the remainder."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide; steps gave the answer; the slide already shows the circled groups."
+ },
+ {
+  "id": 3758,
+  "set": {
+   "concrete": [
+    "Count out 20 counters.",
+    "Fill cups with 3 counters each.",
+    "Count the full cups.",
+    "Count the counters outside. That is the remainder."
+   ],
+   "visual": [
+    "Point to the jumps on the number line.",
+    "Count the jumps of 3.",
+    "Count on from the last jump to 20. That is the remainder."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide; steps gave the answer; the slide already shows the jumps."
+ },
+ {
+  "id": 3759,
+  "set": {
+   "concrete": [
+    "Give 1, 3, 4 and 5 counters.",
+    "Try to fill a cup of 4 with each.",
+    "Find the ones that fill a cup."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide; the step gave the answer."
+ },
+ {
+  "id": 3760,
+  "set": {
+   "concrete": [
+    "Count out 29 counters. They are the dates.",
+    "Put 3 counters in each cup. The cups are the bags.",
+    "Count the full cups.",
+    "Count the counters left over."
+   ],
+   "visual": [
+    "Draw bags of 3 dots.",
+    "Count in 3s as you draw.",
+    "Stop before you pass 29.",
+    "Count the bags and the dates left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide; steps gave the answer; bracket asides removed."
+ },
+ {
+  "id": 3761,
+  "set": {
+   "concrete": [
+    "Make 6 cups of 5 counters.",
+    "Put 2 more counters outside.",
+    "Count all the counters."
+   ],
+   "visual": [
+    "Draw 6 circles with 5 dots in each.",
+    "Draw 2 dots outside.",
+    "Count all the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide; steps gave the answer; Used the word Circle."
+ },
+ {
+  "id": 3722,
+  "set": {
+   "concrete": [
+    "Build 39 with base 10: 3 rods and 9 cubes.",
+    "Share the rods into 3 groups: 1 in each.",
+    "Share the cubes: 3 in each.",
+    "Count 1 group: 1 ten and 3 ones = 13."
+   ],
+   "visual": [
+    "Point to the Tens and Ones chart on the slide.",
+    "Point to 1 ten in each row.",
+    "Point to 3 ones in each row.",
+    "Read 1 row: 13."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the filled chart; fixed 1 ten."
+ },
+ {
+  "id": 3723,
+  "set": {
+   "concrete": [
+    "Build 84 with base 10: 8 rods and 4 cubes.",
+    "Share the rods into 4 groups: 2 in each.",
+    "Share the cubes: 1 in each.",
+    "Count 1 group: 2 tens and 1 one = 21."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 80 and 4.",
+    "Divide each part by 4: 20 and 1.",
+    "Add: 20 + 1 = 21."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows a part-whole model, so point to it; fixed 1 ten / 1 one."
+ },
+ {
+  "id": 3724,
+  "set": {
+   "concrete": [
+    "Build 36 with base 10: 3 rods and 6 cubes.",
+    "Share the rods into 3 groups: 1 in each.",
+    "Share the cubes: 2 in each.",
+    "Count 1 group: 1 ten and 2 ones = 12."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 30 and 6.",
+    "Divide each part by 3: 10 and 2.",
+    "Add: 10 + 2 = 12."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows a part-whole model, so point to it; fixed 1 ten / 1 one."
+ },
+ {
+  "id": 3725,
+  "set": {
+   "concrete": [
+    "Build 48 with base 10: 4 rods and 8 cubes.",
+    "Share the rods into 4 groups: 1 in each.",
+    "Share the cubes: 2 in each.",
+    "Count 1 group: 1 ten and 2 ones = 12."
+   ],
+   "visual": [
+    "Point to the Tens and Ones chart on the slide.",
+    "Draw 1 ten in each row.",
+    "Draw 2 ones in each row.",
+    "Read 1 row: 12."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the empty chart to draw in; fixed 1 ten."
+ },
+ {
+  "id": 3726,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 60 and 6.",
+    "Divide each part by 2: 30 and 3.",
+    "Add: 30 + 3 = 33."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows a part-whole model, so point to it."
+ },
+ {
+  "id": 3729,
+  "set": {
+   "visual": [
+    "Point to the Tens and Ones chart on the slide.",
+    "Point to the 3 tens in each row.",
+    "Point to the 4 ones in each row.",
+    "Read 1 row: 34."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the filled chart."
+ },
+ {
+  "id": 3730,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 60 and 9.",
+    "Divide each part by 3: 20 and 3.",
+    "Add: 20 + 3 = 23."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows a part-whole model, so point to it."
+ },
+ {
+  "id": 3732,
+  "set": {
+   "concrete": [
+    "Build 63 with base 10: 6 rods and 3 cubes.",
+    "Share the rods into 3 groups: 2 in each.",
+    "Share the cubes: 1 in each.",
+    "Count 1 group: 2 tens and 1 one = 21."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Fixed 1 one."
+ },
+ {
+  "id": 3733,
+  "set": {
+   "concrete": [
+    "Build 64 with base 10: 6 rods and 4 cubes.",
+    "Share the rods into 2 groups.",
+    "Share the cubes into the 2 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Point to the parts: 60 and 4.",
+    "Divide each part by 2. Write the answers in the boxes.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Exit is a question slide; steps gave the answer; the slide shows the model."
+ },
+ {
+  "id": 3734,
+  "set": {
+   "concrete": [
+    "Build 86 with base 10: 8 rods and 6 cubes.",
+    "Share the rods into 2 groups.",
+    "Share the cubes into the 2 groups.",
+    "Count 1 group."
+   ],
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write the tens and the ones of 86 in the empty circles.",
+    "Divide each part by 2.",
+    "Add the 2 answers."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide; steps gave the answer; the slide shows the model."
+ },
+ {
+  "id": 3735,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Share it into equal groups.",
+    "Look for 1 rod and 1 cube in each group."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question from a step."
+ },
+ {
+  "id": 3736,
+  "set": {
+   "concrete": [
+    "Build 88 with rods and cubes.",
+    "Share 88 into 4 groups.",
+    "Build 66 and share it into 3 groups.",
+    "Compare 1 group from each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide; steps gave the answer."
+ },
+ {
+  "id": 3737,
+  "set": {
+   "concrete": [
+    "Build 64 with rods and cubes.",
+    "Share it into 2 groups.",
+    "Say which pieces you share first."
+   ],
+   "visual": [
+    "Draw a Tens and Ones chart with 2 rows.",
+    "Share 64 into the 2 rows.",
+    "Say which column you fill first."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide; steps gave the answer."
+ },
+ {
+  "id": 3785,
+  "set": {
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count the dots on 1 plate: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows 2 plates of 5 dots."
+ },
+ {
+  "id": 3789,
+  "set": {
+   "visual": [
+    "Point to the boxes 4, 8, 12 on the slide.",
+    "Count on 4 more from 12.",
+    "Write 16 in the empty box."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the boxes 4, 8, 12 and an empty box."
+ },
+ {
+  "id": 3791,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Count the cakes on 1 plate: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows 4 plates of 3 cakes."
+ },
+ {
+  "id": 3792,
+  "set": {
+   "visual": [
+    "Point to the 16 dots on the slide.",
+    "Circle groups of 4 dots.",
+    "Count the circles: 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows 16 dots to circle in groups of 4."
+ },
+ {
+  "id": 3793,
+  "set": {
+   "visual": [
+    "Point to the array: 8 rows of 4.",
+    "Count the rows: 8.",
+    "8 × 4 = 32, so 32 ÷ 4 = 8."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 8 by 4 array."
+ },
+ {
+  "id": 3794,
+  "set": {
+   "visual": [
+    "Point to the 4 bags on the slide.",
+    "Draw 24 dots in the bags, 1 at a time.",
+    "Count 1 bag: 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows 4 empty bags to draw in."
+ },
+ {
+  "id": 3795,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Point to the first jump back from 20 to 16.",
+    "Draw jumps of 4 back to 0.",
+    "Count the jumps: 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the number line with the first jump back from 20."
+ },
+ {
+  "id": 3797,
+  "set": {
+   "visual": [
+    "Draw 10 dots.",
+    "Circle 4, then 4 more.",
+    "2 dots are left."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3799,
+  "set": {
+   "visual": [
+    "Find each on the multiplication chart, column 4.",
+    "Look for 18 in the 4 column: it is not there."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question from a step."
+ },
+ {
+  "id": 3800,
+  "set": {
+   "concrete": [
+    "Make 44: 4 ten rods and 4 cubes.",
+    "Put 1 rod and 1 cube on each of 4 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Draw a bar of 44 in 4 equal parts.",
+    "Share the tens and ones into the parts.",
+    "Read 1 part."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3801,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Deal 1 to each of 4 plates, round and round.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Draw 8 dots on the plates, 1 at a time.",
+    "Count 1 plate."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer. The slide shows the 4 plates."
+ },
+ {
+  "id": 3802,
+  "set": {
+   "concrete": [
+    "Count out 28 counters.",
+    "Deal 1 to each of 4 plates, round and round.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the bar of 28 on the slide.",
+    "Point to the 4 equal parts.",
+    "Share 28 into the parts. Write the number in each part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer. The slide shows the bar."
+ },
+ {
+  "id": 3803,
+  "set": {
+   "concrete": [
+    "Count out 28 counters.",
+    "Push them into groups of 4.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Draw jumps of 4 from 0 to 28.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3804,
+  "set": {
+   "concrete": [
+    "Take 4 ten rods: 40.",
+    "Put 1 rod on each of 4 plates.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Draw a bar of 40 in 4 equal parts.",
+    "Share 40 into the parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3805,
+  "set": {
+   "concrete": [
+    "Put 20 counters. They are the stickers.",
+    "Put 12 more counters.",
+    "Deal all the counters into 4 rows.",
+    "Count 1 row."
+   ],
+   "visual": [
+    "Draw a bar: 20 and 12.",
+    "Draw a bar of the total in 4 equal parts.",
+    "Write the number in each part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer. Story objects now counters."
+ },
+ {
+  "id": 3806,
+  "set": {
+   "concrete": [
+    "Put 32 counters in 2 equal rows.",
+    "Count 1 row.",
+    "Split that row into 2 equal parts.",
+    "Count 1 part."
+   ],
+   "visual": [
+    "Draw a bar of 32.",
+    "Cut it in half. Write the half.",
+    "Cut 1 half in half again. Write the number."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3762,
+  "set": {
+   "visual": [
+    "Draw 4 circles of 5 dots.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3763,
+  "set": {
+   "visual": [
+    "Point to the boxes 3, 6, 12 on the slide.",
+    "Count on 3 each time to fill the empty boxes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the boxes 3, 6, 12."
+ },
+ {
+  "id": 3766,
+  "set": {
+   "visual": [
+    "Draw 6 circles of 3 dots.",
+    "Count in 3s under each circle."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3767,
+  "set": {
+   "concrete": [
+    "Make towers of 3 cubes: 3, 6, 9, 12, 15.",
+    "Try to build 14 and 10 with towers of 3. They do not work."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question from a step."
+ },
+ {
+  "id": 3768,
+  "set": {
+   "concrete": [
+    "Take 12 cubes.",
+    "Make towers of 3.",
+    "Count the towers: 4."
+   ],
+   "visual": [
+    "Point to the 4 red circles on the slide.",
+    "Count the circles: 4.",
+    "12 ÷ 3 = 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows 4 red circles of 3 cubes; bracket aside removed."
+ },
+ {
+  "id": 3769,
+  "set": {
+   "concrete": [
+    "Put 6 counters. They are the children.",
+    "Put out a mat with 3 parts.",
+    "Give 1 to each part, again and again.",
+    "Count 1 part: 2."
+   ],
+   "visual": [
+    "Point to the 3 circles on the slide.",
+    "Count the dots in 1 circle: 2.",
+    "6 ÷ 3 = 2."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows 3 teams of 2; bracket aside removed."
+ },
+ {
+  "id": 3770,
+  "set": {
+   "concrete": [
+    "Put 21 cubes. They are the cakes.",
+    "Make towers of 3.",
+    "Count the towers: 7."
+   ],
+   "visual": [
+    "Point to the 7 red circles on the slide.",
+    "Count the circles: 7.",
+    "21 ÷ 3 = 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows 7 circles of 3 cakes; bracket aside removed."
+ },
+ {
+  "id": 3771,
+  "set": {
+   "concrete": [
+    "Put 24 cubes. They are the tarts.",
+    "Make towers of 3.",
+    "Count the towers: 8."
+   ],
+   "visual": [
+    "Point to the jumps of 3 on the slide.",
+    "Count the jumps: 8.",
+    "24 ÷ 3 = 8."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the jumps of 3; bracket aside removed."
+ },
+ {
+  "id": 3772,
+  "set": {
+   "concrete": [
+    "Take 18 cubes.",
+    "Make towers of 3.",
+    "Count the towers: 6."
+   ],
+   "visual": [
+    "Point to the 18 dots on the slide.",
+    "Circle groups of 3 dots.",
+    "Count the circles: 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows 18 dots to circle; bracket aside removed."
+ },
+ {
+  "id": 3773,
+  "set": {
+   "concrete": [
+    "Take 30 counters and a mat with 3 parts.",
+    "Give 1 to each part, again and again.",
+    "Count 1 part: 10."
+   ],
+   "visual": [
+    "Point to the bar of 30 on the slide.",
+    "Point to the 3 equal parts.",
+    "Write 10 in each part. 30 ÷ 3 = 10."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the bar of 30 in 3 parts; bracket aside removed."
+ },
+ {
+  "id": 3775,
+  "set": {
+   "concrete": [
+    "Put 15 counters. They are the pencils.",
+    "Put out a mat with 3 parts.",
+    "Give 1 to each part, again and again.",
+    "Count 1 part: 5."
+   ],
+   "visual": [
+    "Point to the 3 pots on the slide.",
+    "Draw 15 pencils in the pots, 1 at a time.",
+    "Count 1 pot: 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows the 3 pots to draw in; bracket aside removed."
+ },
+ {
+  "id": 3776,
+  "set": {
+   "concrete": [
+    "Put 27 cubes. They are the cakes.",
+    "Make towers of 3.",
+    "Count the towers: 9."
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Draw jumps of 3 from 0 to 27.",
+    "Count the jumps: 9."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide shows the number line to draw jumps on; bracket aside removed."
+ },
+ {
+  "id": 3777,
+  "set": {
+   "visual": [
+    "Draw 15 dots.",
+    "Circle groups of 3: 5 circles.",
+    "Write 15 ÷ 3 = 5, not 12."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Used the word Circle."
+ },
+ {
+  "id": 3778,
+  "set": {
+   "concrete": [
+    "Put 21 counters. They are the balloons.",
+    "Put out a mat with 3 parts.",
+    "Give 1 to each part, again and again.",
+    "Count 1 part."
+   ],
+   "visual": [
+    "Draw 3 circles.",
+    "Draw 1 dot in each circle in turn until you have 21 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit is a question slide; steps gave the answer; bracket aside removed."
+ },
+ {
+  "id": 3779,
+  "set": {
+   "concrete": [
+    "Take 30 cubes.",
+    "Make towers of 3.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a number line 0 to 30.",
+    "Jump in 3s.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit is a question slide; steps gave the answer; bracket aside removed."
+ },
+ {
+  "id": 3780,
+  "set": {
+   "concrete": [
+    "Take 12 cubes.",
+    "Make towers of 3.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Point to the red circles on the slide.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide; steps gave the answer; bracket asides removed. The slide shows the circled groups."
+ },
+ {
+  "id": 3781,
+  "set": {
+   "concrete": [
+    "Take 9 cubes.",
+    "Make towers of 3.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a number line 0 to 9.",
+    "Jump in 3s.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide; steps gave the answer; bracket asides removed."
+ },
+ {
+  "id": 3782,
+  "set": {
+   "concrete": [
+    "Take 24 cubes.",
+    "Make towers of 3.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a number line 0 to 24.",
+    "Jump in 3s.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide; steps gave the answer; bracket asides removed."
+ },
+ {
+  "id": 3783,
+  "set": {
+   "concrete": [
+    "Take 15 red cubes. They are the boys.",
+    "Take 12 blue cubes. They are the girls.",
+    "Make towers of 3.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a bar model: 15 and 12.",
+    "Draw a number line from 0 to the total.",
+    "Jump in 3s. Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide; steps gave the answer."
+ }
+]

@@ -1,0 +1,2366 @@
+[
+ {
+  "id": 1672,
+  "set": {
+   "concrete": [
+    "Two students hold up 4 hands of 5 fingers.",
+    "Count in 5s: 5, 10, 15, 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket aside."
+ },
+ {
+  "id": 1675,
+  "set": {
+   "visual": [
+    "Point to the top row of 5 counters.",
+    "Count on along the bottom row: 6, 7, 8, 9, 10."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows 2 rows of 5 counters; point to them instead of drawing a ten frame."
+ },
+ {
+  "id": 1677,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Put 5 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to each of the 3 plates.",
+    "Touch the 5 counters on 1 plate.",
+    "Say: \"3 equal groups of 5.\""
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 3 plates of 5; point instead of drawing; one action per line."
+ },
+ {
+  "id": 1678,
+  "set": {
+   "visual": [
+    "Point to picture A. Count the plates: 3.",
+    "Point to picture B. Count the plates: 5.",
+    "Circle picture B: 5 groups of 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows A and B already; point to them."
+ },
+ {
+  "id": 1679,
+  "set": {
+   "visual": [
+    "Circle 3 dots, then the next 3.",
+    "Count the circles: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word circle for the groups."
+ },
+ {
+  "id": 1680,
+  "set": {
+   "concrete": [
+    "Put out 2 dice.",
+    "Put 4 counters on each dice.",
+    "Count the dice.",
+    "Count the counters on 1 dice."
+   ],
+   "visual": [
+    "Point to each of the 2 dice.",
+    "Touch the 4 dots on 1 dice.",
+    "Say: \"2 equal groups of 4.\""
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows 2 dice; point to them instead of drawing circles; one action per line."
+ },
+ {
+  "id": 1681,
+  "set": {
+   "concrete": [
+    "Put out 4 plates.",
+    "Put 2 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 4 empty circles.",
+    "Draw 2 dots in each circle.",
+    "Say: \"4 equal groups of 2.\""
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 4 empty circles; draw dots in them; one action per line."
+ },
+ {
+  "id": 1682,
+  "set": {
+   "visual": [
+    "Point to each plate and count the counters.",
+    "Write the number under each plate: 4, 4, 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 1683,
+  "set": {
+   "visual": [
+    "Point to each red circle: 3 groups.",
+    "Count the dots in 1 circle: 10."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 3 circled rows of 10; point to them."
+ },
+ {
+  "id": 1684,
+  "set": {
+   "concrete": [
+    "Put out 5 plates.",
+    "Put 2 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to each plate and count the plates.",
+    "Touch the counters on 1 plate and count them.",
+    "Say the sentence."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 5 plates of 2; point instead of drawing; one action per line."
+ },
+ {
+  "id": 1686,
+  "set": {
+   "concrete": [
+    "Put out 4 cups. They are the bags.",
+    "Put 5 cubes in each cup. They are the dates.",
+    "Count in 5s: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Draw 4 circles. They are the bags.",
+    "Draw 5 dots in each circle.",
+    "Jump in 5s on a number line to 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word circle and no bracket aside."
+ },
+ {
+  "id": 1687,
+  "set": {
+   "concrete": [
+    "Put out 5 plates.",
+    "Put 4 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to each plate and count the plates.",
+    "Touch the counters on 1 plate and count them.",
+    "Write the numbers in the sentence."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit slide shows the plates and is a question slide; point instead of drawing and do not give the answer."
+ },
+ {
+  "id": 1688,
+  "set": {
+   "concrete": [
+    "Put out 2 hoops.",
+    "Put 5 counters in each hoop.",
+    "Count the hoops.",
+    "Count the counters in 1 hoop."
+   ],
+   "visual": [
+    "Point to each red circle and count the circles.",
+    "Count the dots in 1 circle.",
+    "Write the numbers in the sentence."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows 2 circled rows; point to them, do not give the answer, use hoops not rings."
+ },
+ {
+  "id": 1689,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Put 4 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 3 empty circles.",
+    "Draw 4 dots in each circle.",
+    "Say: \"3 equal groups of 4.\""
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 3 empty circles; draw dots in them; one action per line."
+ },
+ {
+  "id": 1690,
+  "set": {
+   "concrete": [
+    "Put out 10 counters.",
+    "Move 2 at a time onto a plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Circle 2 dots at a time.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give 5; use the word circle."
+ },
+ {
+  "id": 1691,
+  "set": {
+   "concrete": [
+    "Build plates of 4, 2 and 3 counters.",
+    "Move 1 counter from the plate of 4 to the plate of 2.",
+    "Count each plate again."
+   ],
+   "visual": [
+    "Point to each plate and count: 4, 2, 3.",
+    "Draw an arrow to move 1 dot to the plate of 2.",
+    "Count each plate again."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Slide shows the plates; point to them and do not give the finished answer on a question slide."
+ },
+ {
+  "id": 1692,
+  "set": {
+   "visual": [
+    "Point to picture A and count the plates.",
+    "Point to picture B and count the plates.",
+    "Count the counters on 1 plate in each picture."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows A and B; point to them."
+ },
+ {
+  "id": 1693,
+  "set": {
+   "concrete": [
+    "Put out 2 plates.",
+    "Put 6 counters on each plate.",
+    "Count the plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 2 empty circles.",
+    "Draw 6 dots in each circle.",
+    "Say: \"2 equal groups of 6.\""
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 2 empty circles; draw dots in them; one action per line."
+ },
+ {
+  "id": 1630,
+  "set": {
+   "visual": [
+    "Point to each blue circle.",
+    "Count the circles: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already circles the 3 groups of 2; point to them."
+ },
+ {
+  "id": 1631,
+  "set": {
+   "concrete": [
+    "Count out 10 counters. They are the apples.",
+    "Push 2 together to make a plate. Then 2 more.",
+    "Stop when none are left.",
+    "Count the plates: 5."
+   ],
+   "visual": [
+    "Point to each blue circle: 2 apples.",
+    "Count the circles: 5.",
+    "Write 10 ÷ 2 = 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Apples become counters; slide already circles the pairs, so point to them."
+ },
+ {
+  "id": 1632,
+  "set": {
+   "visual": [
+    "Point to each red jump.",
+    "Number each jump: 1, 2, 3.",
+    "3 jumps, so 30 ÷ 10 = 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 jumps; point to them instead of drawing."
+ },
+ {
+  "id": 1633,
+  "set": {
+   "concrete": [
+    "Count out 15 counters.",
+    "Push 3 together to make a group. Then 3 more.",
+    "Stop when none are left.",
+    "Count the groups: 5."
+   ],
+   "visual": [
+    "Circle 3 dots at a time on the slide.",
+    "Count the circles: 5.",
+    "Write 15 ÷ 3 = 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 15 dots; circle on them."
+ },
+ {
+  "id": 1634,
+  "set": {
+   "concrete": [
+    "Count out 20 counters.",
+    "Push 5 together to make a group. Then 5 more.",
+    "Stop when none are left.",
+    "Count the groups: 4."
+   ],
+   "visual": [
+    "Circle 5 dots at a time on the slide.",
+    "Count the circles: 4.",
+    "Write 20 ÷ 5 = 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 20 dots; circle on them."
+ },
+ {
+  "id": 1637,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Push 2 together to make a group. Then 2 more.",
+    "Stop when none are left.",
+    "Count the groups: 6."
+   ],
+   "visual": [
+    "Circle 2 dots at a time on the slide.",
+    "Count the circles: 6.",
+    "Write 12 ÷ 2 = 6."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 12 dots; circle on them."
+ },
+ {
+  "id": 1638,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Push 4 together to make a group. Then 4 more.",
+    "Stop when none are left.",
+    "Count the groups: 3."
+   ],
+   "visual": [
+    "Point to each blue circle.",
+    "Count the dots in 1 circle: 4.",
+    "Count the circles: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already circles 3 groups of 4; point to them."
+ },
+ {
+  "id": 1641,
+  "set": {
+   "concrete": [
+    "Count out 12 counters. They are the apples.",
+    "Push 2 together to make a plate. Then 2 more.",
+    "Stop when none are left.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Circle 2 dots at a time on the slide.",
+    "Count the circles.",
+    "Write the number of plates."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Exit is a question slide; apples become counters; circle the slide dots, no answer."
+ },
+ {
+  "id": 1642,
+  "set": {
+   "concrete": [
+    "Count out 18 counters.",
+    "Push 3 together to make a group. Then 3 more.",
+    "Stop when none are left.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Circle 3 dots at a time on the slide.",
+    "Count the circles.",
+    "Write the numbers in the boxes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide: no answer; circle the slide dots."
+ },
+ {
+  "id": 1643,
+  "set": {
+   "concrete": [
+    "Count out 24 counters. They are the pencils.",
+    "Push 2 together to make a pot. Then 2 more.",
+    "Stop when none are left.",
+    "Count the pots."
+   ],
+   "visual": [
+    "Circle 2 dots at a time on the slide.",
+    "Count the circles.",
+    "Write the numbers in the boxes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: no answer; pencils become counters; circle the slide dots."
+ },
+ {
+  "id": 1644,
+  "set": {
+   "concrete": [
+    "Build 35: 3 cube sticks of 10 and 5 cubes.",
+    "Break them into sticks of 5.",
+    "Count the sticks."
+   ],
+   "visual": [
+    "Draw 35 dots in rows of 5.",
+    "Circle each row of 5.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give 7; use the word circle."
+ },
+ {
+  "id": 1645,
+  "set": {
+   "concrete": [
+    "Count out 10 red and 10 blue cubes: 20.",
+    "Build towers of 5.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw a bar: 10 and 10 make 20.",
+    "Draw 20 dots.",
+    "Circle groups of 5 and count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give 4; use the word circle."
+ },
+ {
+  "id": 1646,
+  "set": {
+   "concrete": [
+    "Count out 20 counters.",
+    "Push 4 together to make a group. Then 4 more.",
+    "Stop when none are left.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Draw 20 dots.",
+    "Circle 4 dots at a time.",
+    "Count the circles."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give 5; use the word circle."
+ },
+ {
+  "id": 1652,
+  "set": {
+   "visual": [
+    "Point to each plate: 3 dots.",
+    "Count the plates: 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 4 plates of 3; point to them."
+ },
+ {
+  "id": 1653,
+  "set": {
+   "visual": [
+    "Point to the yellow ten rod.",
+    "Count the cubes in the rod: 10."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows a ten rod; point to it instead of drawing."
+ },
+ {
+  "id": 1654,
+  "set": {
+   "concrete": [
+    "Put out 3 plates and 15 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate: 5."
+   ],
+   "visual": [
+    "Point to each of the 3 plates.",
+    "Count the counters on 1 plate: 5.",
+    "Write 15 ÷ 3 = 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 3 plates of 5; point instead of drawing; one action per line."
+ },
+ {
+  "id": 1655,
+  "set": {
+   "visual": [
+    "Point to the bar of 12 and its 4 parts.",
+    "Try 3: 3, 6, 9, 12.",
+    "Write 3 in each part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 12 in 4 parts; point to it instead of drawing."
+ },
+ {
+  "id": 1656,
+  "set": {
+   "concrete": [
+    "Put out 4 plates and 20 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate: 5."
+   ],
+   "visual": [
+    "Point to the 4 empty circles.",
+    "Draw 1 dot in each circle, around and around, until 20 dots.",
+    "Count the dots in 1 circle: 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 4 empty circles; draw dots in them; one action per line."
+ },
+ {
+  "id": 1657,
+  "set": {
+   "visual": [
+    "Point to the 6 yellow ten rods.",
+    "Circle the rods in 3 equal groups.",
+    "2 tens in each: 20."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 6 ten rods; point to them."
+ },
+ {
+  "id": 1658,
+  "set": {
+   "visual": [
+    "Point to the 2 rows of dots.",
+    "Count the dots in 1 row: 9.",
+    "9 is not 8: false."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows 18 dots in 2 rows of 9; use them instead of drawing."
+ },
+ {
+  "id": 1659,
+  "set": {
+   "concrete": [
+    "Put out 12 counters for the dates and 3 plates.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate: 4."
+   ],
+   "visual": [
+    "Point to the 3 empty circles. They are the friends.",
+    "Draw 1 dot in each circle, around and around, until 12 dots.",
+    "Count the dots in 1 circle: 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Dates and friends become counters and plates; slide shows 3 empty circles to draw in."
+ },
+ {
+  "id": 1660,
+  "set": {
+   "concrete": [
+    "Put out 4 plates and 8 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate: 2."
+   ],
+   "visual": [
+    "Point to each of the 4 plates.",
+    "Count the counters on 1 plate: 2."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 4 plates of 2; point instead of drawing; one action per line."
+ },
+ {
+  "id": 1661,
+  "set": {
+   "concrete": [
+    "Put out 2 plates and 10 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate: 5."
+   ],
+   "visual": [
+    "Point to each of the 2 plates.",
+    "Count the counters on 1 plate: 5.",
+    "Write 10 ÷ 2 = 5."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 2 plates of 5; point instead of drawing; one action per line."
+ },
+ {
+  "id": 1662,
+  "set": {
+   "concrete": [
+    "Put out 3 plates and 9 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate: 3."
+   ],
+   "visual": [
+    "Point to the 3 empty circles.",
+    "Draw 1 dot in each circle, around and around, until 9 dots.",
+    "Count the dots in 1 circle: 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 3 empty circles; draw dots in them; one action per line."
+ },
+ {
+  "id": 1663,
+  "set": {
+   "visual": [
+    "Point to the bar of 20 and its 5 parts.",
+    "Try 4: 4, 8, 12, 16, 20.",
+    "Write 4 in each part."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the bar of 20 in 5 parts; point to it instead of drawing."
+ },
+ {
+  "id": 1664,
+  "set": {
+   "visual": [
+    "Point to the 4 yellow ten rods.",
+    "Circle the rods in 2 equal groups.",
+    "2 tens in each: 20."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 4 ten rods; point to them, no bracket."
+ },
+ {
+  "id": 1665,
+  "set": {
+   "concrete": [
+    "Put out 3 plates and 18 counters.",
+    "Deal 1 counter to each plate, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Point to the 3 empty circles.",
+    "Draw 1 dot in each circle, around and around, until 18 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit is a question slide; draw in the 3 empty circles and do not give 6."
+ },
+ {
+  "id": 1666,
+  "set": {
+   "concrete": [
+    "Build A with counters on 3 plates.",
+    "Build C with counters on 3 plates.",
+    "Count the counters on each plate."
+   ],
+   "visual": [
+    "Write the number on each plate under A and C.",
+    "Point to the numbers in bar B.",
+    "Look for 3 groups that are the same."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Question slide: do not give the answer; B is already a bar with numbers."
+ },
+ {
+  "id": 1667,
+  "set": {
+   "concrete": [
+    "Put out 15 counters for the pencils and 5 cups.",
+    "Deal 1 counter to each cup, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 cup."
+   ],
+   "visual": [
+    "Point to the 5 empty circles. They are the pots.",
+    "Draw 1 dot in each circle, around and around, until 15 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: no answer; pencils become counters; draw in the 5 empty circles."
+ },
+ {
+  "id": 1668,
+  "set": {
+   "concrete": [
+    "Make 2 piles of 10 counters: 20.",
+    "Deal all 20 onto 4 plates.",
+    "Count the counters on 1 plate."
+   ],
+   "visual": [
+    "Draw a bar: 10 and 10 make 20.",
+    "Draw 4 circles and deal 20 dots."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: do not give 5."
+ },
+ {
+  "id": 1669,
+  "set": {
+   "concrete": [
+    "Put out 30 counters for the flowers and 5 cups.",
+    "Deal 1 counter to each cup, then go around again.",
+    "Stop when no counters are left.",
+    "Count the counters on 1 cup."
+   ],
+   "visual": [
+    "Draw 5 circles. They are the vases.",
+    "Draw 1 dot in each circle, around and around, until 30 dots.",
+    "Count the dots in 1 circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Question slide: do not give 6; flowers become counters."
+ },
+ {
+  "id": 1694,
+  "set": {
+   "concrete": [
+    "Fill a ten frame with 10 counters.",
+    "Take 4 counters off.",
+    "Count the counters left: 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "One action per line; the tool needs only 1 ten frame of 10."
+ },
+ {
+  "id": 1695,
+  "set": {
+   "concrete": [
+    "Put a counter on 14 on a desk number line.",
+    "Jump the counter 2 to 16.",
+    "Jump 2 more to 18."
+   ],
+   "visual": [
+    "Find 14 on a hundred chart.",
+    "Shade 16, then 18: 2 more each time."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Text and tools named different materials; steps now name the number line and hundred chart the tools open."
+ },
+ {
+  "id": 1696,
+  "set": {
+   "visual": [
+    "Draw 2 bundles of 10 sticks and 6 single sticks.",
+    "Count: 10, 20, then 21 to 26."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Visual was writing digits, not a picture, and did not match the bundles tool."
+ },
+ {
+  "id": 1697,
+  "set": {
+   "concrete": [
+    "Build 32 with 3 rods and 2 cubes.",
+    "Add 4 more rods.",
+    "Count in 10s from 32: 42, 52, 62, 72."
+   ],
+   "visual": [
+    "Find 32 on a hundred chart.",
+    "Go down 4 rows: 72."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line. US word: hundred chart, not hundred square."
+ },
+ {
+  "id": 1698,
+  "set": {
+   "visual": [
+    "Point to A: a flat triangle.",
+    "Point to B: a solid pyramid.",
+    "Trace around A with a finger: 2D is flat."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Point to the slide's A and B; US around, not round."
+ },
+ {
+  "id": 1699,
+  "set": {
+   "visual": [
+    "Point to A, B and C on the slide.",
+    "Find the one with a round base and 1 point: B."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows A, B and C; point to them instead of drawing."
+ },
+ {
+  "id": 1700,
+  "set": {
+   "concrete": [
+    "Act it out: arm up, arm down, up, down.",
+    "Say the next move: up."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw arrows: up, down, up, down.",
+    "Circle each up, down pair."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Patternmaker shows colors, not arm moves; no question in a step; Circle not Loop."
+ },
+ {
+  "id": 1701,
+  "set": {
+   "concrete": [
+    "Lay out square, circle, square, circle, square with card shapes.",
+    "Say it aloud: square, circle, square, circle, square.",
+    "Circle the part that repeats: square, circle.",
+    "Put a circle next."
+   ],
+   "visual": [
+    "Point to each shape on the slide and say its name.",
+    "Circle the first square and circle: the repeating part.",
+    "Draw a circle in the ? box."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes",
+     "blanks": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the shapes; point to them; visual tool showed claps, not shapes."
+ },
+ {
+  "id": 1702,
+  "set": {
+   "concrete": [
+    "Lay out cone, cuboid, pyramid, cone, cuboid, pyramid, cone with solids.",
+    "Say it aloud as you touch each one.",
+    "Circle the part that repeats: cone, cuboid, pyramid.",
+    "Put a cuboid next."
+   ],
+   "visual": [
+    "Point to each solid on the slide and say its name.",
+    "Circle each cone, cuboid, pyramid group.",
+    "Point to the ? box: a cuboid comes next."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the solids; point to them."
+ },
+ {
+  "id": 1703,
+  "set": {
+   "visual": [
+    "Point to the numbers 1 to 6 under the shapes.",
+    "Point to number 4: a yellow cube."
+   ],
+   "visual_tool": [
+    {
+     "k": "numbertrack",
+     "from": 1,
+     "to": 6,
+     "marker": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already numbers the shapes 1 to 6; point to the numbers."
+ },
+ {
+  "id": 1704,
+  "set": {
+   "concrete": [
+    "Lay out rectangle, square, triangle, rectangle, square, triangle, rectangle with card shapes.",
+    "Say it aloud as you touch each one.",
+    "Circle the part that repeats.",
+    "Put a square, then a triangle, next."
+   ],
+   "visual": [
+    "Point to each shape on the slide and say its name.",
+    "Circle each rectangle, square, triangle group.",
+    "Draw a square, then a triangle, in the ? boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes",
+     "blanks": 2
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the shapes; point to them; geoboard did not match the text."
+ },
+ {
+  "id": 1706,
+  "set": {
+   "concrete": [
+    "Lay out big, small, small, big, small, small paper circles.",
+    "Say it aloud: big, small, small, big, small, small.",
+    "Circle the part that repeats.",
+    "Put a big circle next."
+   ],
+   "concrete_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABB",
+     "items": "shapes"
+    }
+   ],
+   "visual": [
+    "Point to each circle on the slide and say big or small.",
+    "Circle each big, small, small group.",
+    "Point to the ? box: a big circle comes next."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABB",
+     "items": "shapes",
+     "blanks": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the circles; point to them; fix tool value and claps tool."
+ },
+ {
+  "id": 1707,
+  "set": {
+   "concrete": [
+    "Lay out circle, rectangle, circle, rectangle, circle with card shapes.",
+    "Say it aloud as you touch each one.",
+    "Circle the part that repeats.",
+    "Put a rectangle next."
+   ],
+   "visual": [
+    "Point to each shape and say its name.",
+    "Circle each circle, rectangle pair.",
+    "Draw a rectangle in the ? box."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes",
+     "blanks": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Pattern is shown on the slide; point to it; visual tool showed claps."
+ },
+ {
+  "id": 1709,
+  "set": {
+   "visual": [
+    "Point to shapes 1 to 4: hexagon, circle, hexagon, circle.",
+    "Draw the pattern on to the 10th shape.",
+    "Write 5 to 10 under the new shapes."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already numbers shapes 1 to 4."
+ },
+ {
+  "id": 1710,
+  "set": {
+   "concrete": [
+    "Lay out circle, triangle, square, circle, triangle, square with card shapes.",
+    "Say it aloud as you touch each one.",
+    "Circle the part that repeats.",
+    "Put the shape that comes next."
+   ],
+   "visual": [
+    "Point to each shape on the slide and say its name.",
+    "Circle each circle, triangle, square group.",
+    "Draw the next shape in the ? box."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "shapes",
+     "blanks": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Exit is a question slide: no answer; point to the shapes; visual tool showed claps."
+ },
+ {
+  "id": 1711,
+  "set": {
+   "concrete": [
+    "Lay out cone, cuboid, pyramid, cone, cuboid, pyramid with solids.",
+    "Keep the pattern going to 10 solids.",
+    "Touch and count to the 10th solid."
+   ],
+   "visual": [
+    "Write 1 to 6 under the solids on the slide.",
+    "Draw 4 more shapes in the pattern.",
+    "Write 7 to 10 under them."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit is a question slide: do not give cone; slide shows 6 unnumbered solids."
+ },
+ {
+  "id": 1712,
+  "set": {
+   "concrete": [
+    "Lay out cube, sphere, cube, sphere with solids.",
+    "Say it aloud as you touch each one.",
+    "Circle the part that repeats.",
+    "Put the solid that comes next."
+   ],
+   "visual": [
+    "Point to each solid on the slide and say its name.",
+    "Circle each cube, sphere pair.",
+    "Point to the ? box and say the next solid."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Question slide: do not give cube; point to the slide."
+ },
+ {
+  "id": 1713,
+  "set": {
+   "concrete": [
+    "Lay out triangle, triangle, square, triangle, triangle, square with card shapes.",
+    "Say it aloud as you touch each one.",
+    "Find where it starts again.",
+    "Put a loop of string around the part that repeats."
+   ],
+   "visual": [
+    "Point to each shape on the slide and say its name.",
+    "Find where the pattern starts again.",
+    "Circle the part that repeats."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AAB",
+     "items": "shapes"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: do not give the repeating part; point to the slide; visual tool showed claps."
+ },
+ {
+  "id": 1714,
+  "set": {
+   "concrete": [
+    "Lay out 5 card triangles: up, down, up, down, up.",
+    "Say it aloud: up, down, up, down, up.",
+    "Turn 1 more triangle to make the next one."
+   ],
+   "concrete_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "AB",
+     "items": "shapes"
+    }
+   ],
+   "visual": [
+    "Point to each green triangle and say up or down.",
+    "Circle each up, down pair.",
+    "Draw the next triangle in the ? box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: no answer; one turned card cannot make the pattern; point to the slide; fix tool value."
+ },
+ {
+  "id": 1715,
+  "set": {
+   "concrete": [
+    "Lay out red, blue, yellow, red, blue, yellow, red cubes.",
+    "Say the colors aloud as you touch each one.",
+    "Circle the part that repeats.",
+    "Put the cube that comes next."
+   ],
+   "visual": [
+    "Point to each square on the slide and say its color.",
+    "Circle each red, blue, yellow group.",
+    "Point to the ? box and say the next color."
+   ],
+   "visual_tool": [
+    {
+     "k": "patternmaker",
+     "pattern": "ABC",
+     "items": "colors",
+     "blanks": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: do not give blue; point to the slide; visual tool showed claps."
+ },
+ {
+  "id": 1716,
+  "set": {
+   "visual": [
+    "Write the names under each row.",
+    "Circle the repeating part in each row."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle, not Loop."
+ },
+ {
+  "id": 1717,
+  "set": {
+   "visual": [
+    "Shade every 2nd number on a hundred chart: 2, 4, 6, 8, 10."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: hundred chart, not 100 square."
+ },
+ {
+  "id": 1718,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ],
+   "visual": [
+    "Point to the circle: 2 equal parts.",
+    "Point to the 1 shaded part: 1 half."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractioncircles",
+     "den": 2,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows a circle cut in half; tools showed a strip and a bar; point to the slide circle."
+ },
+ {
+  "id": 1719,
+  "set": {
+   "visual": [
+    "Draw 4 bundles of 10 sticks and 7 single sticks.",
+    "Count: 10, 20, 30, 40, then 41 to 47."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual drew lines and dots but the tool opens bundles of sticks."
+ },
+ {
+  "id": 1720,
+  "set": {
+   "concrete": [
+    "Lay 3 ten rods.",
+    "Add 2 more ten rods.",
+    "Count in 10s: 10, 20, 30, 40, 50."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 20,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 50,
+     "step": 10,
+     "labels": "all",
+     "jumps": [
+      [
+       30,
+       40,
+       "+10"
+      ],
+      [
+       40,
+       50,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete names rods but the tool was a number line; visual jumps did not match the text."
+ },
+ {
+  "id": 1721,
+  "set": {
+   "concrete_tool": null,
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 25,
+     "step": 5,
+     "labels": "all",
+     "jumps": [
+      [
+       0,
+       5,
+       "+5"
+      ],
+      [
+       5,
+       10,
+       "+5"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ],
+      [
+       15,
+       20,
+       "+5"
+      ],
+      [
+       20,
+       25,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete is hands, not a number line; visual line went to 30 with no jumps."
+ },
+ {
+  "id": 1722,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 10,
+     "count2": 2,
+     "frames": 2
+    }
+   ],
+   "visual": [
+    "Draw 1 ten rod and 2 cubes.",
+    "Count: 10, 11, 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 12,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual named a ten stick but the tool opened ten frames; base10 now matches."
+ },
+ {
+  "id": 1723,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "circle",
+      "circle",
+      "square",
+      "square",
+      "square",
+      "circle"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each yellow circle on the slide.",
+    "Cross off each circle as you count it."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "circle",
+      "circle",
+      "circle",
+      "square",
+      "square",
+      "square",
+      "circle"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows 4 yellow circles and 3 blue squares; tools showed balls and cubes."
+ },
+ {
+  "id": 1724,
+  "set": {
+   "concrete": [
+    "Lay a tower of 5 cubes on the gate.",
+    "Lay 1 cube on each of the other 3 marks.",
+    "Count the tower: 5.",
+    "Count on the single cubes: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Circle the gate and write 5 by it.",
+    "Count in 5s, then count on the single marks: 8."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Cubes text now has a cubes tool; no brackets."
+ },
+ {
+  "id": 1725,
+  "set": {
+   "visual": [
+    "Draw 4 marks and a 5th mark across: 1 gate.",
+    "Draw a second gate the same way.",
+    "Draw 2 single marks.",
+    "Count in 5s to check: 5, 10, 11, 12."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual steps contradicted each other; one action per line."
+ },
+ {
+  "id": 1726,
+  "set": {
+   "concrete": [
+    "Make the slide's shapes with shape tiles.",
+    "Sort the tiles into piles, one pile for each shape.",
+    "Draw 1 mark for each tile, with a gate on every 5th.",
+    "Write each total."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "counts": [
+      5,
+      7,
+      3
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Tiles now match the slide; one action per line; visual tool showed stars for triangles."
+ },
+ {
+  "id": 1727,
+  "set": {
+   "concrete": [
+    "Lay a tower of 5 cubes on each gate.",
+    "Lay 1 cube on each of the other 2 marks.",
+    "Count the towers in 5s: 5, 10, 15.",
+    "Count on the single cubes: 17."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      5,
+      5,
+      1,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Circle each gate and write 5 by it.",
+    "Count in 5s, then count on the single marks: 17."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Cubes text now has a cubes tool; no brackets."
+ },
+ {
+  "id": 1728,
+  "set": {
+   "visual": [
+    "Draw 4 marks and a 5th mark across: 1 gate.",
+    "Draw 1 single mark.",
+    "Count in 5s to check: 5, 6."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual steps contradicted each other; one action per line."
+ },
+ {
+  "id": 1729,
+  "set": {
+   "concrete": [
+    "Make the slide's shapes with shape tiles.",
+    "Sort the tiles into piles, one pile for each shape.",
+    "Draw 1 mark for each tile, with a gate on every 5th.",
+    "Write each total."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "square",
+      "triangle",
+      "circle"
+     ],
+     "counts": [
+      6,
+      8,
+      4
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Tiles now match the slide; one action per line; visual tool showed stars for triangles."
+ },
+ {
+  "id": 1730,
+  "set": {
+   "concrete": [
+    "Build a tower of 8 cubes for the triangles.",
+    "Build a tower of 6 cubes for the squares.",
+    "Stand them side by side.",
+    "The taller tower is more: triangles."
+   ],
+   "visual": [
+    "Point to the square row and the triangle row.",
+    "Point to the totals: 6 and 8.",
+    "The longer row is more: triangles."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the tally chart; point to it; no bracket asides."
+ },
+ {
+  "id": 1731,
+  "set": {
+   "concrete": [
+    "Lay a tower of 5 cubes on the gate.",
+    "Lay 1 cube on each of the other 4 marks.",
+    "Count the tower: 5.",
+    "Count on the single cubes: 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Circle the gate and write 5 by it.",
+    "Count in 5s, then count on the single marks: 9."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Cubes text now has a cubes tool; no brackets."
+ },
+ {
+  "id": 1732,
+  "set": {
+   "concrete": [
+    "Lay 1 cube on each apple mark and each pear mark.",
+    "Count each row of cubes in 5s.",
+    "Make 8 cubes into a tower of 5 and 3 left.",
+    "Draw 1 gate and 3 marks for banana."
+   ],
+   "visual": [
+    "Circle each gate in the chart and write 5 by it.",
+    "Count in 5s and on."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete lines were not one hands-on action each."
+ },
+ {
+  "id": 1733,
+  "set": {
+   "concrete": [
+    "Make the slide's shapes with shape tiles.",
+    "Sort the tiles into piles, one pile for each shape.",
+    "Draw 1 mark for each tile, with a gate on every 5th.",
+    "Write each total."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "cats": [
+      "star",
+      "circle"
+     ],
+     "counts": [
+      9,
+      5
+     ],
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "One action per line; visual tool showed balls for circles."
+ },
+ {
+  "id": 1734,
+  "set": {
+   "concrete": [
+    "Count out 14 cubes.",
+    "Make towers of 5.",
+    "Count the towers and the cubes left.",
+    "Draw 1 gate for each tower and 1 mark for each cube left."
+   ],
+   "visual": [
+    "Draw 4 marks and a 5th mark across: 1 gate.",
+    "Keep drawing marks and gates until you have 14 marks.",
+    "Count in 5s to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 14
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide: do not give 2 gates and 4 marks. Tool no longer shows the finished towers."
+ },
+ {
+  "id": 1735,
+  "set": {
+   "concrete": [
+    "Count out 7 cubes.",
+    "Make towers of 5.",
+    "Count the towers and the cubes left.",
+    "Draw 1 gate for each tower and 1 mark for each cube left."
+   ],
+   "visual": [
+    "Draw 4 marks and a 5th mark across: 1 gate.",
+    "Keep drawing marks and gates until you have 7 marks.",
+    "Count in 5s to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: do not give 1 gate and 2 marks. Tool no longer shows the finished towers."
+ },
+ {
+  "id": 1736,
+  "set": {
+   "concrete": [
+    "Count out 13 cubes.",
+    "Make towers of 5.",
+    "Count the towers and the cubes left.",
+    "Draw 1 gate for each tower and 1 mark for each cube left."
+   ],
+   "visual": [
+    "Draw 4 marks and a 5th mark across: 1 gate.",
+    "Keep drawing marks and gates until you have 13 marks.",
+    "Count in 5s to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 13
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Question slide: do not give 2 gates and 3 marks. Tool no longer shows the finished towers."
+ },
+ {
+  "id": 1737,
+  "set": {
+   "concrete": [
+    "Build cube towers of 6, 8 and 4.",
+    "Snap them into 1 long train.",
+    "Count all the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: parts 6, 8, 4.",
+    "Add 6 and 4 first to make 10.",
+    "Then add 8."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: do not give 18."
+ },
+ {
+  "id": 1738,
+  "set": {
+   "concrete": [
+    "Build a tower of 6 cubes for the squares.",
+    "Build a tower of 4 cubes for the circles.",
+    "Stand them side by side.",
+    "Count the extra cubes."
+   ],
+   "visual": [
+    "Draw a bar of 6 and a bar of 4 lined up.",
+    "Shade the part of the 6 bar that sticks out.",
+    "Count the shaded part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "squares",
+       "value": 6
+      },
+      {
+       "label": "circles",
+       "value": 4
+      }
+     ],
+     "diff": "?"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: no answer; no brackets; visual text now names the bars the tool shows."
+ },
+ {
+  "id": 1739,
+  "set": {
+   "concrete": [
+    "Lay 5 cubes on the gate.",
+    "Lay 1 cube on the extra mark.",
+    "Count all the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Circle the gate and write 5 by it.",
+    "Count on 1 more for the single mark."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 6,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: do not give 6; tools now match cubes and tally marks."
+ },
+ {
+  "id": 1740,
+  "set": {
+   "concrete": [
+    "Lay a tower of 5 cubes on each gate.",
+    "Lay 1 cube on the other mark.",
+    "Count the towers in 5s: 5, 10.",
+    "Count on the single cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      5,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Circle each gate and write 5 by it.",
+    "Count in 5s, then count on the single marks."
+   ],
+   "visual_tool": [
+    {
+     "k": "tally",
+     "n": 11,
+     "hide": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Question slide: do not give 11; cubes tool; total hidden."
+ },
+ {
+  "id": 1742,
+  "set": {
+   "concrete": [
+    "Lay a QR 10 and a QR 5 play bill.",
+    "Count on: 10, 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: bill, not note."
+ },
+ {
+  "id": 1743,
+  "set": {
+   "visual": [
+    "Shade every 2nd number on a hundred chart from 12 to 20."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: hundred chart, not 100 square."
+ },
+ {
+  "id": 1744,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Build 54: 5 rods and 4 cubes.",
+    "Compare the rods first: 5 rods is more."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "No bracket asides; one action per line."
+ },
+ {
+  "id": 1745,
+  "set": {
+   "visual": [
+    "Point to the coin on the slide.",
+    "Read the number on it: 25 dh."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 25 dh coin; point to it instead of drawing."
+ },
+ {
+  "id": 1747,
+  "set": {
+   "visual": [
+    "Point to the whole, 20, and the part, 10.",
+    "Write 10 in the empty circle: 10 + 10 = 20."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model; point to it instead of drawing."
+ },
+ {
+  "id": 1748,
+  "set": {
+   "concrete": [
+    "Build A with 6 coins of 10 dh.",
+    "Build B with a 50 dh coin and a 10 dh coin.",
+    "Count A in 10s: 60.",
+    "Count B: 50, 60."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 1750,
+  "set": {
+   "concrete": [
+    "Build each set with play coins.",
+    "Count A: 25, 30.",
+    "Count B: 10, 20, 25.",
+    "Count C: 10, 20, 21."
+   ],
+   "visual": [
+    "Write the running total under each coin.",
+    "Circle the set that ends on 30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 1751,
+  "set": {
+   "concrete": [
+    "Put one QR 10 bill on the table.",
+    "Lay QR 5 bills next to it, counting in 5s: 5, 10.",
+    "Stop at 10: 2 bills."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US word: bills, not notes."
+ },
+ {
+  "id": 1753,
+  "set": {
+   "concrete": [
+    "Put 5 coins of 1 dh in one hand.",
+    "Put 2 coins of 25 dh in the other hand.",
+    "Count each: 5 dh and 50 dh.",
+    "2 coins are worth more: false."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "One action per line."
+ },
+ {
+  "id": 1756,
+  "set": {
+   "concrete": [
+    "Lay 2 coins of 25 dh and 3 coins of 10 dh.",
+    "Count them: 25, 50, 60, 70, 80.",
+    "Swap them for 50 dh, 25 dh and 5 dh coins.",
+    "Count: 50, 75, 80."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete had no hands-on build step."
+ },
+ {
+  "id": 1757,
+  "set": {
+   "concrete": [
+    "Make 70 dh with 50 dh, 10 dh and 10 dh play coins.",
+    "Swap one coin for smaller coins of the same value.",
+    "Count the new coins to check: 70."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide: do not give a new way."
+ },
+ {
+  "id": 1758,
+  "set": {
+   "concrete": [
+    "Build each set with play coins.",
+    "Count each set on, greatest coin first.",
+    "Find the set that makes 20 dh."
+   ],
+   "visual": [
+    "Write the running total under each coin.",
+    "Circle the set that ends on 20."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give the totals or the set."
+ },
+ {
+  "id": 1759,
+  "set": {
+   "concrete": [
+    "Put one QR 50 bill on the table.",
+    "Lay QR 10 bills next to it, counting in 10s.",
+    "Stop at 50.",
+    "Count the QR 10 bills."
+   ],
+   "visual": [
+    "Draw a bar of 50.",
+    "Split it into parts of 10.",
+    "Count the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give 5; bills, not notes."
+ },
+ {
+  "id": 1760,
+  "set": {
+   "concrete": [
+    "Build each choice with play coins.",
+    "Count each choice on.",
+    "Find the one that is not 40 dh."
+   ],
+   "visual": [
+    "Draw the coins for each choice.",
+    "Write the total under each one."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Question slide: do not give the totals; visual is now a picture step."
+ },
+ {
+  "id": 1761,
+  "set": {
+   "concrete": [
+    "Put out play bills of QR 10, QR 5 and QR 1.",
+    "Make QR 15 one way.",
+    "Make QR 15 another way."
+   ],
+   "visual": [
+    "Draw 2 bars of 15.",
+    "Split each bar a different way."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give both ways; bills, not notes."
+ },
+ {
+  "id": 1762,
+  "set": {
+   "concrete": [
+    "Give Ali 5 play coins that are all the same.",
+    "Give Sara 2 play coins that are all the same.",
+    "Count both and swap coins until they match."
+   ],
+   "visual": [
+    "Draw 2 bars the same length.",
+    "Split one bar into 5 equal parts and one into 2 equal parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Question slide: do not give the coins."
+ },
+ {
+  "id": 1763,
+  "set": {
+   "concrete": [
+    "Build each set with play coins.",
+    "Count each set on, greatest coin first.",
+    "Find the set that makes 50 dh."
+   ],
+   "visual": [
+    "Write the running total under each coin.",
+    "Circle the set that ends on 50."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Question slide: do not give the totals or the set."
+ }
+]

@@ -1,0 +1,2805 @@
+[
+ {
+  "id": 3966,
+  "set": {
+   "concrete": [
+    "Put out 3 rods.",
+    "Count in 10s: 10, 20, 30."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line with two actions."
+ },
+ {
+  "id": 3967,
+  "set": {
+   "concrete": [
+    "Set a clock to 4:00.",
+    "Move the long hand to the 6.",
+    "Read the time: half past 4."
+   ],
+   "visual": [
+    "Point to the long hand on the 6.",
+    "Point to the short hand between 4 and 5.",
+    "Trace the half of the clock the long hand has passed."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Split concrete; visual now points to the clock on the slide."
+ },
+ {
+  "id": 3968,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Build 38: 3 rods and 8 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count: 83."
+   ],
+   "visual": [
+    "Draw 45 and 38 as sticks and dots.",
+    "Circle 10 dots. They make 1 ten.",
+    "Count the tens and ones: 83."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Wording now says Circle; concrete split into one action per line."
+ },
+ {
+  "id": 3969,
+  "set": {
+   "concrete": [
+    "Lay 6 straws to make a hexagon.",
+    "Count the straws: 6."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete needed 2 to 4 lines."
+ },
+ {
+  "id": 3970,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again: 4 parts.",
+    "Write 0 at the start.",
+    "Count the parts: 1 fourth, 2 fourths, 3 fourths."
+   ],
+   "visual": [
+    "Point to 0, 1 fourth, 3 fourths and 1 on the line.",
+    "Point to the empty box between 1 fourth and 3 fourths.",
+    "Count the jumps from 0 to the box."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Split concrete; the slide already shows the number line, so point to it."
+ },
+ {
+  "id": 3971,
+  "set": {
+   "concrete": [
+    "Fold a paper strip into 4 equal parts.",
+    "Color all 4 parts.",
+    "The whole strip is colored: 1 whole."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete needed 2 to 4 one-action lines."
+ },
+ {
+  "id": 3972,
+  "set": {
+   "concrete": [
+    "Fold one strip into 2 parts. Color 1 part.",
+    "Fold a same-length strip into 4 parts. Color 2 parts.",
+    "Lay them one above the other.",
+    "The colored lengths are the same."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete lines had several actions."
+ },
+ {
+  "id": 3973,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips the same length.",
+    "Fold one into 2 parts and the other into 4 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 1 of 2: it is 2 of 4."
+   ],
+   "visual": [
+    "Point to the halves line and the fourths line.",
+    "Trace the orange dashed line down from 1 half.",
+    "Point to the fourth it lands on: 2 fourths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete steps were out of order; the slide shows the lines, so point and trace."
+ },
+ {
+  "id": 3974,
+  "set": {
+   "visual": [
+    "Point to the thirds line and the ninths line.",
+    "Trace the orange dashed lines down from 1 third and 2 thirds.",
+    "Read the ninths they land on: 3 ninths and 6 ninths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows both lines with orange dashed lines, so point and trace."
+ },
+ {
+  "id": 3975,
+  "set": {
+   "visual": [
+    "Point to the fifths line and the tenths line.",
+    "Trace the orange dashed line down from 1 fifth.",
+    "Point to the tenth it lands on: 2 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows both lines, so point and trace."
+ },
+ {
+  "id": 3976,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips the same length.",
+    "Fold one into 4 parts and the other into 8 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 1 of 4: it is 2 of 8."
+   ],
+   "visual": [
+    "Point to the fourths line and the eighths line.",
+    "Trace the orange dashed line down from 1 fourth.",
+    "Point to the eighth it lands on: 2 eighths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete steps were out of order; the slide shows the lines."
+ },
+ {
+  "id": 3977,
+  "set": {
+   "visual": [
+    "Point to the halves line and the tenths line.",
+    "Lay a ruler straight down from 1 half.",
+    "Read the tenth under the ruler: 5 tenths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows both lines, so point to them."
+ },
+ {
+  "id": 3978,
+  "set": {
+   "visual": [
+    "Point to the tenths line and the fifths line.",
+    "Lay a ruler straight down from 4 tenths.",
+    "Read the fifth under the ruler: 2 fifths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows both lines, so point to them."
+ },
+ {
+  "id": 3979,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips the same length.",
+    "Fold one into 3 parts and the other into 6 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 1 of 3: it is 2 of 6."
+   ],
+   "visual": [
+    "Point to the thirds line and the sixths line.",
+    "Lay a ruler straight down from 1 third.",
+    "Point to the mark under the ruler: 2 sixths."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete steps were out of order; the slide shows the lines."
+ },
+ {
+  "id": 3980,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips the same length.",
+    "Fold one into 2 parts and the other into 6 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 1 of 2. Count the sixths to it."
+   ],
+   "visual": [
+    "Point to the halves line and the sixths line.",
+    "Trace the orange dashed line down from 1 half.",
+    "Count the sixths from 0 to where it lands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete gave away the You Do answer; the slide shows the lines."
+ },
+ {
+  "id": 3981,
+  "set": {
+   "concrete": [
+    "Take the printed fifths and tenths strips.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the line under 3 of 5. Count the tenths to it."
+   ],
+   "visual": [
+    "Point to the fifths line and the tenths line.",
+    "Lay a ruler straight down from 3 fifths.",
+    "Count the tenths from 0 to the ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave away the You Do answer; the slide shows the lines."
+ },
+ {
+  "id": 3982,
+  "set": {
+   "concrete": [
+    "Cut a short strip and a long strip.",
+    "Fold each strip in half.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Look at where the halves and the ends are."
+   ],
+   "visual": [
+    "Point to the 0 on each of Tiny's lines.",
+    "Point to the 1 on each line.",
+    "Look if the two 1s line up."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "math"
+  ],
+  "why": "Concrete had two actions per line and hinted the answer; the slide shows Tiny's lines."
+ },
+ {
+  "id": 3983,
+  "set": {
+   "concrete": [
+    "Cut 4 paper strips the same length.",
+    "Fold them into 2, 4, 6 and 8 equal parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the folds under 1 half."
+   ],
+   "visual": [
+    "Point to the 4 number lines.",
+    "Lay a ruler straight down from 1 half.",
+    "Read the mark on each line under the ruler."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete steps were out of order; the slide shows the 4 lines."
+ },
+ {
+  "id": 3984,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips the same length.",
+    "Fold one into 4 parts and the other into 8 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 3 of 4. Count the eighths to it."
+   ],
+   "visual": [
+    "Point to the fourths line and the eighths line.",
+    "Trace the orange dashed line down from 3 fourths.",
+    "Count the eighths from 0 to where it lands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete gave away the hidden answer; the slide shows the lines."
+ },
+ {
+  "id": 3985,
+  "set": {
+   "concrete": [
+    "Cut 2 paper strips the same length.",
+    "Fold one into 6 parts and the other into 3 parts.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the fold under 4 of 6. Count the thirds to it."
+   ],
+   "visual": [
+    "Point to the sixths line and the thirds line.",
+    "Lay a ruler straight down from 4 sixths.",
+    "Count the thirds from 0 to the ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete gave away the hidden answer; the slide shows the lines."
+ },
+ {
+  "id": 3986,
+  "set": {
+   "concrete": [
+    "Take the printed sixths and twelfths strips.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the line under 5 of 6. Count the twelfths to it."
+   ],
+   "visual": [
+    "Point to the sixths line and the twelfths line.",
+    "Lay a ruler straight down from 5 sixths.",
+    "Count the twelfths from 0 to the ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave away the hidden answer; the slide shows the lines."
+ },
+ {
+  "id": 3987,
+  "set": {
+   "concrete": [
+    "Take the printed thirds, sixths and ninths strips.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Find the lines under 2 thirds. Count the sixths and the ninths."
+   ],
+   "visual": [
+    "Point to the 3 number lines.",
+    "Lay a ruler straight down from 2 thirds.",
+    "Read the marks under the ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave away the hidden answer; the slide shows the 3 lines."
+ },
+ {
+  "id": 3988,
+  "set": {
+   "concrete": [
+    "Cut a short strip and a long strip.",
+    "Fold each strip in half.",
+    "Lay them one above the other, 0 ends lined up.",
+    "Now try 2 strips the same length."
+   ],
+   "visual": [
+    "Point to the 0 on each line.",
+    "Point to the 1 on each line.",
+    "Lay a ruler straight down from 1 to 1."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete lines had two actions; the slide shows the 2 lines."
+ },
+ {
+  "id": 3992,
+  "set": {
+   "concrete": [
+    "Lay 3 rods: 30.",
+    "Add 1 rod at a time: 40, 50.",
+    "Add 1 more rod: 60."
+   ],
+   "visual": [
+    "Draw a number line in 10s.",
+    "Jump from 50 to 60."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line; visual line was not a sentence."
+ },
+ {
+  "id": 3995,
+  "set": {
+   "concrete": [
+    "Build 52 with 5 rods and 2 cubes.",
+    "Move the 5 rods aside: 50.",
+    "Count what is left: 2."
+   ],
+   "visual": [
+    "Draw 5 sticks and 2 dots.",
+    "Circle the sticks: 50.",
+    "Count the dots left: 2."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Wording now says Circle; aside in brackets removed."
+ },
+ {
+  "id": 3996,
+  "set": {
+   "concrete": [
+    "Lay 8 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s: 80 mm.",
+    "Check on a ruler: 8 cm is at 80 mm."
+   ],
+   "visual": [
+    "Point to the blue line on the cm ruler. It ends at 8.",
+    "Point to the blue line on the mm ruler. It ends at 80.",
+    "Write 8 cm = 80 mm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows both rulers, so point to them."
+ },
+ {
+  "id": 3997,
+  "set": {
+   "concrete": [
+    "Lay 4 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s: 40 mm.",
+    "Check on a ruler: 4 cm is at 40 mm."
+   ],
+   "visual": [
+    "Point to 4 on the cm line.",
+    "Point to the mm number under it: 40.",
+    "Write 4 cm = 40 mm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows the double number line."
+ },
+ {
+  "id": 3998,
+  "set": {
+   "concrete": [
+    "Build 52 mm: 5 rods and 2 cubes.",
+    "Each rod is 1 cm: 5 cm.",
+    "Each cube is 1 mm: 2 mm."
+   ],
+   "visual": [
+    "Point to the part-whole model: 52, 50 and 2.",
+    "Write 5 cm under the 50.",
+    "Write 52 mm = 5 cm 2 mm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows the part-whole model."
+ },
+ {
+  "id": 3999,
+  "set": {
+   "concrete": [
+    "Lay 3 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s: 30 mm.",
+    "Check on a ruler: 3 cm is at 30 mm."
+   ],
+   "visual": [
+    "Point to each 1 cm bar.",
+    "Read the 10 mm under each bar.",
+    "Count in 10s: 10, 20, 30."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows the 3 bars."
+ },
+ {
+  "id": 4000,
+  "set": {
+   "concrete": [
+    "Build 20 mm: 2 rods.",
+    "Each rod is 1 cm: 2 cm.",
+    "No cubes are left."
+   ],
+   "visual": [
+    "Point to 20 on the mm line.",
+    "Point to the cm number above it: 2.",
+    "Write 20 mm = 2 cm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows the double number line."
+ },
+ {
+  "id": 4001,
+  "set": {
+   "concrete": [
+    "Lay 5 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count in 10s: 50 mm.",
+    "Add 3 single cubes: 53 mm."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Aside in brackets removed."
+ },
+ {
+  "id": 4002,
+  "set": {
+   "concrete": [
+    "Build 72 mm: 7 rods and 2 cubes.",
+    "Each rod is 1 cm: 7 cm, not 70 cm.",
+    "Show 70 cm on a meter stick. It is far too long."
+   ],
+   "visual": [
+    "Draw a part-whole model: 72, 70 and 2.",
+    "Write 7 cm under the 70.",
+    "Write 72 mm = 7 cm 2 mm."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Real 70 cm length made concrete; visual now draws a picture."
+ },
+ {
+  "id": 4003,
+  "set": {
+   "concrete": [
+    "Lay 6 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Point to the green line on the mm ruler.",
+    "Point to where the line ends.",
+    "Read the number under the end."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Steps gave away the You Do answer; the slide shows the mm ruler."
+ },
+ {
+  "id": 4004,
+  "set": {
+   "concrete": [
+    "Lay 7 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s.",
+    "Add 5 single cubes. Count on in 1s."
+   ],
+   "visual": [
+    "Draw 7 bars. Write 10 mm under each.",
+    "Draw 5 small marks after the bars.",
+    "Count the bars in 10s, then the marks in 1s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the You Do answer; aside in brackets removed."
+ },
+ {
+  "id": 4005,
+  "set": {
+   "concrete": [
+    "Lay 5 rods to show 5 cm.",
+    "Build 4 cm 10 mm: 4 rods and 10 cubes.",
+    "Build 5 mm: 5 cubes.",
+    "Lay each one next to the 5 rods."
+   ],
+   "visual": [
+    "Draw a 5 cm bar split into 5 parts of 10 mm.",
+    "Write each card in mm.",
+    "Circle the cards that make the same length as the bar."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the You Do answer."
+ },
+ {
+  "id": 4006,
+  "set": {
+   "concrete": [
+    "Lay 7 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 7 bars.",
+    "Write 10 mm under each bar.",
+    "Count the bars in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the Exit answer; aside in brackets removed."
+ },
+ {
+  "id": 4007,
+  "set": {
+   "concrete": [
+    "Build 64 mm: 6 rods and 4 cubes.",
+    "Each rod is 1 cm. Count the rods.",
+    "Each cube is 1 mm. Count the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model for 64.",
+    "Split 64 into tens and ones.",
+    "Change the tens to cm."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the Exit answer; aside in brackets removed."
+ },
+ {
+  "id": 4008,
+  "set": {
+   "concrete": [
+    "Lay 9 rods in a row.",
+    "Each rod stands for 1 cm, which is 10 mm.",
+    "Count the rods in 10s."
+   ],
+   "visual": [
+    "Draw 9 bars.",
+    "Write 10 mm under each bar.",
+    "Count the bars in 10s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the hidden answer; aside in brackets removed."
+ },
+ {
+  "id": 4009,
+  "set": {
+   "concrete": [
+    "Build 40 mm: 4 rods.",
+    "Each rod is 1 cm.",
+    "Count the rods."
+   ],
+   "visual": [
+    "Draw 4 bars of 10 mm.",
+    "Write 1 cm on each bar.",
+    "Count the bars."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "steps"
+  ],
+  "why": "Steps gave away the hidden answer; visual was not a picture step."
+ },
+ {
+  "id": 4010,
+  "set": {
+   "concrete": [
+    "Build 38 mm: 3 rods and 8 cubes.",
+    "Each rod is 1 cm. Count the rods.",
+    "Each cube is 1 mm. Count the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model for 38.",
+    "Split 38 into tens and ones.",
+    "Change the tens to cm."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the hidden answer; aside in brackets removed."
+ },
+ {
+  "id": 4011,
+  "set": {
+   "concrete": [
+    "Build 4 cm 6 mm: 4 rods and 6 cubes.",
+    "Count the rods in 10s. Count on the cubes.",
+    "Compare your number with 406."
+   ],
+   "visual": [
+    "Draw a part-whole model: 4 cm and 6 mm.",
+    "Write each part in mm.",
+    "Add the parts. Compare with 406."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer."
+ },
+ {
+  "id": 4012,
+  "set": {
+   "concrete": [
+    "Measure and cut a 9 cm strip. It is the pencil.",
+    "Measure and cut a 65 mm strip. It is the crayon.",
+    "Lay them side by side on a ruler, ends lined up.",
+    "Count the mm from 65 to 90."
+   ],
+   "visual": [
+    "Draw a bar of 90 mm for the pencil.",
+    "Draw a bar of 65 mm under it.",
+    "Mark the difference with ?.",
+    "Draw jumps on a number line from 65 to 90."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave away the hidden answer; strips need measuring first."
+ },
+ {
+  "id": 4018,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 145 and 100.",
+    "Point to the empty part.",
+    "Write 145 − 100 = 45 in it."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the part-whole model, so point to it."
+ },
+ {
+  "id": 4020,
+  "set": {
+   "concrete": [
+    "Lay 3 meter sticks end to end.",
+    "Count in 100s, one stick at a time."
+   ],
+   "visual": [
+    "Point to each 1 m bar.",
+    "Read the 100 cm on each bar.",
+    "Count in 100s: 100, 200, 300."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows the 3 bars."
+ },
+ {
+  "id": 4021,
+  "set": {
+   "visual": [
+    "Point to the double number line: m on top, cm below.",
+    "Find 700 on the cm line.",
+    "Read the m above it: 7."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the double number line, so point to it."
+ },
+ {
+  "id": 4022,
+  "set": {
+   "concrete": [
+    "Build 316: 3 flats, 1 rod and 6 cubes.",
+    "Each flat is 100 cm, or 1 m: 3 m.",
+    "The rod and cubes are 16 cm."
+   ],
+   "visual": [
+    "Point to the part-whole model: 316, 300 and 16.",
+    "Write 3 m under the 300.",
+    "Write 316 cm = 3 m 16 cm."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Name the base 10 pieces; the slide shows the part-whole model."
+ },
+ {
+  "id": 4023,
+  "set": {
+   "concrete": [
+    "Lay 4 meter sticks end to end.",
+    "Count in 100s, one stick at a time."
+   ],
+   "visual": [
+    "Point to each 1 m bar.",
+    "Read the 100 cm on each bar.",
+    "Count in 100s: 100, 200, 300, 400."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Aside in brackets removed; the slide shows the 4 bars."
+ },
+ {
+  "id": 4024,
+  "set": {
+   "concrete": [
+    "Lay a meter stick: 100 cm.",
+    "Fold a 100 cm strip in half: 50 cm.",
+    "Lay the half after the meter stick.",
+    "Count: 100, then 50 more."
+   ],
+   "visual": [
+    "Point to the 1 m bar: 100 cm.",
+    "Point to the half bar: 50 cm.",
+    "Add: 100 + 50."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete line had two actions; the slide shows the bars."
+ },
+ {
+  "id": 4025,
+  "set": {
+   "visual": [
+    "Point to the part-whole model: 200 and 45.",
+    "Join the parts: 200 + 45.",
+    "Write 245 cm."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the part-whole model, so point to it."
+ },
+ {
+  "id": 4026,
+  "set": {
+   "concrete": [
+    "Lay 5 meter sticks end to end.",
+    "Count in 100s, one stick at a time."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Aside in brackets removed."
+ },
+ {
+  "id": 4027,
+  "set": {
+   "concrete": [
+    "Lay 5 meter sticks end to end.",
+    "Count the sticks in 100s.",
+    "Say the cm at 2 m and at 4 m."
+   ],
+   "visual": [
+    "Point to the double number line.",
+    "Point to the gaps under 2 m and 4 m.",
+    "Count in 100s from 0 to each gap."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave away the You Do answers; the slide shows the double number line."
+ },
+ {
+  "id": 4028,
+  "set": {
+   "concrete": [
+    "Lay 6 meter sticks end to end.",
+    "Count in 100s, one stick at a time."
+   ],
+   "visual": [
+    "Draw 6 bars.",
+    "Write 100 cm on each bar.",
+    "Count the bars in 100s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Visual gave away the You Do answer; aside in brackets removed."
+ },
+ {
+  "id": 4029,
+  "set": {
+   "visual": [
+    "Draw a part-whole model: 4 m and 20 cm.",
+    "Write 4 m as cm.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Visual gave away the You Do answer."
+ },
+ {
+  "id": 4030,
+  "set": {
+   "visual": [
+    "Draw 2 bars of 100 cm to show 2 m.",
+    "Write each card in cm.",
+    "Circle the cards that make 200 cm."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Wording now says Circle; visual now draws a picture."
+ },
+ {
+  "id": 4031,
+  "set": {
+   "concrete": [
+    "Lay 9 meter sticks end to end.",
+    "Count in 100s, one stick at a time."
+   ],
+   "visual": [
+    "Draw 9 bars.",
+    "Write 100 cm on each bar.",
+    "Count the bars in 100s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Visual gave away the Exit answer; aside in brackets removed."
+ },
+ {
+  "id": 4032,
+  "set": {
+   "concrete": [
+    "Build 265: 2 flats, 6 rods and 5 cubes.",
+    "Each flat is 100 cm, or 1 m. Count the flats.",
+    "Count the rods and cubes in cm."
+   ],
+   "visual": [
+    "Draw a part-whole model for 265.",
+    "Split it into hundreds and the rest.",
+    "Change the hundreds to m."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Exit answer."
+ },
+ {
+  "id": 4033,
+  "set": {
+   "concrete": [
+    "Lay 100 cm strips along a 500 cm line.",
+    "Count the strips."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave away the hidden answer."
+ },
+ {
+  "id": 4034,
+  "set": {
+   "concrete": [
+    "Build 380: 3 flats and 8 rods.",
+    "Each flat is 100 cm, or 1 m. Count the flats.",
+    "Count the rods in 10s for the cm."
+   ],
+   "visual": [
+    "Draw a part-whole model for 380.",
+    "Split it into hundreds and the rest.",
+    "Change the hundreds to m."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer."
+ },
+ {
+  "id": 4035,
+  "set": {
+   "concrete": [
+    "Lay a meter stick: 100 cm.",
+    "Lay a 5 cm strip after it.",
+    "Count on from 100. Compare with 150."
+   ],
+   "visual": [
+    "Draw a part-whole model: 1 m and 5 cm.",
+    "Write 1 m as cm.",
+    "Add the parts. Compare with 150."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the hidden answer."
+ },
+ {
+  "id": 4036,
+  "set": {
+   "concrete": [
+    "Measure a string 3 m long with 3 meter sticks. It is the rope.",
+    "Measure 120 cm and cut it off.",
+    "Measure the string that is left."
+   ],
+   "visual": [
+    "Draw a bar of 300 cm.",
+    "Mark 120 cm cut off.",
+    "Label the rest ?."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave away the hidden answer."
+ },
+ {
+  "id": 4037,
+  "set": {
+   "concrete": [
+    "Make 2 towers of 8 cubes.",
+    "Count all the cubes: 16."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line with two actions."
+ },
+ {
+  "id": 4038,
+  "set": {
+   "concrete": [
+    "Set a clock to 11:00.",
+    "Move the long hand to the 1.",
+    "Count 5 minutes past 11."
+   ],
+   "visual": [
+    "Point to the short hand near the 11.",
+    "Point to the long hand on the 1.",
+    "Write 5 by the 1."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Split concrete; the slide shows the clock, so point to it."
+ },
+ {
+  "id": 4039,
+  "set": {
+   "concrete": [
+    "Put out 3 flats and 4 flats.",
+    "Count the flats in 100s: 700."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line with two actions."
+ },
+ {
+  "id": 4040,
+  "set": {
+   "concrete": [
+    "Put a 500 g weight and a 100 g weight on a kitchen scale.",
+    "Read where the pointer points: 600 g."
+   ],
+   "visual": [
+    "Point to the pointer on the dial.",
+    "Count in 100s from 0 to the pointer."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "A random bag is not exactly 600 g; the slide shows the dial."
+ },
+ {
+  "id": 4042,
+  "set": {
+   "concrete": [
+    "Put out 10 hundreds counters: 1,000.",
+    "Share them into 2 equal groups.",
+    "Count one group: 5 hundreds, 500."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "1,000 uses place value counters, not loose flats."
+ },
+ {
+  "id": 4045,
+  "set": {
+   "visual": [
+    "Point to the 10 small weights.",
+    "Count them in 100s: 100, 200 ... 1,000."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the 10 small weights, so point to them."
+ },
+ {
+  "id": 4047,
+  "set": {
+   "concrete": [
+    "Put 650 g of rice on a kitchen scale.",
+    "Add rice until it shows 1,000 g.",
+    "Count on from 650 to 1,000: 350 g added."
+   ],
+   "visual": [
+    "Point to the 650 part of the bar.",
+    "Point to the ? part.",
+    "Count on from 650 to 700, then in 100s to 1,000."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket aside and question removed; the slide shows the bar."
+ },
+ {
+  "id": 4048,
+  "set": {
+   "concrete": [
+    "Pour 1 kg of rice into 2 bags.",
+    "Make the bags balance on a balance scale.",
+    "Weigh one bag: 500 g."
+   ],
+   "visual": [
+    "Point to the 1,000 g bar.",
+    "Point to the 2 equal parts: 500 and 500."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete line had two actions; the slide shows the split bar."
+ },
+ {
+  "id": 4049,
+  "set": {
+   "concrete": [
+    "Pour 1 kg of rice into 4 bags.",
+    "Make the bags balance, 2 at a time, on a balance scale.",
+    "Weigh one bag: 250 g."
+   ],
+   "visual": [
+    "Point to the 1,000 g bar.",
+    "Point to the 4 equal parts: 250 each."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete line had two actions; the slide shows the split bar."
+ },
+ {
+  "id": 4050,
+  "set": {
+   "concrete": [
+    "Hold a 1 kg bag in one hand.",
+    "Hold a 1 g paper clip in the other hand.",
+    "Feel the difference: 1 kg is 1,000 g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete needed 2 to 4 one-action lines."
+ },
+ {
+  "id": 4052,
+  "set": {
+   "concrete": [
+    "Put a 200 g, a 200 g and a 100 g weight on a scale.",
+    "Read the scale.",
+    "Add 100 g weights until it shows 1,000 g.",
+    "Count the weights you added in 100s."
+   ],
+   "visual": [
+    "Point to the 3 weights: 200 g, 200 g and 100 g.",
+    "Draw a 1,000 g bar.",
+    "Shade the 3 weights on the bar.",
+    "Mark the part that is left with ?."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "picture"
+  ],
+  "why": "Concrete gave away the You Do answer; visual asked a question."
+ },
+ {
+  "id": 4053,
+  "set": {
+   "concrete": [
+    "Put 750 g of rice on a kitchen scale.",
+    "Add rice until it shows 1,000 g.",
+    "Count on from 750 to 1,000 on the dial."
+   ],
+   "visual": [
+    "Point to the red pointer on the dial.",
+    "Count in 100s to the pointer: 750 g.",
+    "Count on from 750 to 1,000."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "picture"
+  ],
+  "why": "Concrete gave away the You Do answer and a scale cannot be set; the slide shows the dial."
+ },
+ {
+  "id": 4054,
+  "set": {
+   "concrete": [
+    "Put 400 g of rice on a kitchen scale.",
+    "Add rice until it shows 1,000 g.",
+    "Count on from 400 to 1,000 on the dial."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Concrete gave away the Exit answer and had a bracket aside."
+ },
+ {
+  "id": 4055,
+  "set": {
+   "concrete": [
+    "Put the 2 weights of 500 g on a scale.",
+    "Read the scale.",
+    "Compare it with 1 kg."
+   ],
+   "visual": [
+    "Point to the 2 weights of 500 g.",
+    "Draw a 1,000 g bar.",
+    "Shade 500, then 500 more."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Concrete gave away the hidden answer and was one line."
+ },
+ {
+  "id": 4056,
+  "set": {
+   "concrete": [
+    "Build each pair with weights on a scale.",
+    "Read the scale for each pair.",
+    "Circle the pairs that show 1,000 g."
+   ],
+   "visual": [
+    "Draw a 1,000 g bar for each pair.",
+    "Shade the 2 parts.",
+    "Circle the bars that are full."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "Concrete was one line with a question; visual was not a picture step."
+ },
+ {
+  "id": 4057,
+  "set": {
+   "concrete": [
+    "Put 300 g of rice on a kitchen scale. It is the dates.",
+    "Add 450 g more rice.",
+    "Add rice until it shows 1,000 g.",
+    "Count on from your reading to 1,000."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave away the hidden answer."
+ },
+ {
+  "id": 4058,
+  "set": {
+   "concrete": [
+    "Pour 1 kg of rice into 2 bags that balance.",
+    "Weigh one bag.",
+    "Pour 1 kg of rice into 4 bags that balance.",
+    "Weigh one bag."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave away the hidden answers."
+ },
+ {
+  "id": 4059,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Jump from 8 to 10.",
+    "Jump from 10 to 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       15,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a part-whole model for a number line step."
+ },
+ {
+  "id": 4061,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 325,
+     "b": 352,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 235,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool showed one number and a pvchart; now base 10 for all 3 numbers."
+ },
+ {
+  "id": 4062,
+  "set": {
+   "concrete": [
+    "Make towers of 5 cubes.",
+    "Lay out 7 towers: count in 5s to 35.",
+    "Add 1 tower at a time: 40, 45, 50."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line."
+ },
+ {
+  "id": 4063,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 300,
+     "b": 500,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete names flats, so the tool opens base 10."
+ },
+ {
+  "id": 4065,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 700,
+     "b": 200,
+     "op": "-"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete names flats, so the tool opens base 10."
+ },
+ {
+  "id": 4066,
+  "set": {
+   "concrete": [
+    "Make 119 and 486 with base 10.",
+    "119 is about 1 flat: 100.",
+    "486 is nearly 5 flats: 500.",
+    "Count the flats: 6. About 600."
+   ],
+   "visual": [
+    "Point to the arrow at 119 and the red 150.",
+    "Point to the arrow at 486 and the red 450.",
+    "Write the close hundreds: 100 + 500 = 600."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Bracket asides removed; the slide shows both lines."
+ },
+ {
+  "id": 4067,
+  "set": {
+   "visual": [
+    "Draw a line from 300 to 600.",
+    "Mark 530 for the estimate.",
+    "Mark 327 for Tiny's answer.",
+    "See that they are far apart."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides removed."
+ },
+ {
+  "id": 4071,
+  "set": {
+   "concrete": [
+    "Make 195 with base 10: nearly 2 flats.",
+    "Make 308: just over 3 flats.",
+    "Count the flats you rounded to."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 195,
+     "b": 308,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the arrow at 195 and the red 150.",
+    "Point to the arrow at 308 and the red 350.",
+    "Write the closest hundred for each number."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps gave away the You Do answer; concrete tool now base 10; the slide shows the lines."
+ },
+ {
+  "id": 4072,
+  "set": {
+   "concrete": [
+    "Put counters on 486, 219 and 651 on desk number lines.",
+    "Put a counter on each halfway: 450, 250, 650.",
+    "Look if each number is before or past halfway."
+   ]
+  },
+  "kinds": [
+   "floor",
+   "wording"
+  ],
+  "why": "No floor walk on You Do; bracket aside removed."
+ },
+ {
+  "id": 4073,
+  "set": {
+   "concrete": [
+    "Make 705 with base 10: 7 flats and 5 cubes.",
+    "194 is nearly 2 flats: take away 2 flats.",
+    "Count the flats that are left.",
+    "Now take away 194 exactly."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 705,
+     "b": 194,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Draw lines 700 to 800 and 100 to 200.",
+    "Mark 705 and 194.",
+    "Write the closest hundred for each."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave away the You Do answer; concrete tool now base 10."
+ },
+ {
+  "id": 4074,
+  "set": {
+   "concrete": [
+    "Fill a jug to 813 ml.",
+    "Pour out about 500 ml.",
+    "Read the jug: about 300 ml is left.",
+    "It is too close to tell: subtract 813 − 495 exactly."
+   ],
+   "visual": [
+    "Draw a bar: 813 split into 495 and ?.",
+    "Write the estimate: 800 − 500.",
+    "Find the ? part exactly. Compare it with 300."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps gave away the You Do answer; bracket aside removed."
+ },
+ {
+  "id": 4075,
+  "set": {
+   "concrete": [
+    "Make 806 and 291 with base 10.",
+    "806 is about 8 flats. 291 is about 3 flats.",
+    "Take away 3 flats from 8 flats. Count the flats."
+   ],
+   "visual": [
+    "Draw lines 800 to 900 and 200 to 300.",
+    "Mark 806 and 291.",
+    "Write the closest hundred for each."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave away the Exit answer."
+ },
+ {
+  "id": 4076,
+  "set": {
+   "concrete": [
+    "Put out 4 play coins of 50 dh: 200 dh.",
+    "Write price tags: 135 dh and 78 dh.",
+    "Round the prices to tens and add them.",
+    "Compare the total with 200 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      50,
+      50,
+      50
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of 200 dh.",
+    "Draw bars for 135 dh and 78 dh under it.",
+    "Compare the lengths."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide uses dirhams, not QR notes; steps and tool gave away the answer."
+ },
+ {
+  "id": 4077,
+  "set": {
+   "concrete": [
+    "Make 492 with base 10: nearly 5 flats.",
+    "Make 39: nearly 4 rods.",
+    "Count 5 flats and 4 rods for the estimate.",
+    "Add exactly with base 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 492,
+     "b": 39,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw lines 400 to 500 and 30 to 40.",
+    "Mark 492 and 39.",
+    "Write the closest hundred and the closest ten."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 400,
+     "to": 500,
+     "step": 10,
+     "labels": [
+      400,
+      450,
+      500
+     ],
+     "marks": [
+      492
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 40,
+     "step": 1,
+     "labels": [
+      30,
+      35,
+      40
+     ],
+     "marks": [
+      39
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave away the hidden answer; tools now match the steps."
+ },
+ {
+  "id": 4078,
+  "set": {
+   "concrete": [
+    "Put 15 counters in 2 ten frames.",
+    "Take away 5.",
+    "Take away 1 more: 9."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Concrete was one line with two actions."
+ },
+ {
+  "id": 4079,
+  "set": {
+   "concrete": [
+    "Put out 2 play coins of 25 dh.",
+    "Put out 4 play coins of 10 dh.",
+    "Count each group: 50 dh and 40 dh."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      25,
+      10,
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 coins of 25 dh.",
+    "Point to the 4 coins of 10 dh.",
+    "Write the total under each group."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete tool showed one group only; visual tool was a number line the text does not use."
+ },
+ {
+  "id": 4080,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 4 counters.",
+    "Count in 4s: 4, 8, 12."
+   ],
+   "visual": [
+    "Point to each row of 4 dots.",
+    "Count the rows: 3.",
+    "Count in 4s: 4, 8, 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 3,
+     "cols": 4,
+     "showTotal": true
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the dots, so point to them; visual tool now the array."
+ },
+ {
+  "id": 4082,
+  "set": {
+   "concrete": [
+    "Put 10 cubes in a pile.",
+    "Share them onto 2 plates, one at a time.",
+    "Count one plate: 5."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 10,
+     "groups": 2,
+     "mode": "share",
+     "answer": 5
+    }
+   ],
+   "visual": [
+    "Draw a bar of 10. Split it into 2 equal parts.",
+    "Draw a line from 0 to 10. Mark the middle: 5."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete tool was a number line for a cube share; visual text now names both tools."
+ },
+ {
+  "id": 4083,
+  "set": {
+   "concrete": [
+    "Put out 10 rods: 100.",
+    "Share them onto 2 plates.",
+    "Count one plate in 10s: 50."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual": [
+    "Draw a line from 0 to 100.",
+    "Mark the middle: 50."
+   ],
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 100,
+     "n": 50,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 50,
+       "show": "?",
+       "answer": 50
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete tool did not show rods; numberline setup used a key not in the list."
+ },
+ {
+  "id": 4084,
+  "set": {
+   "concrete": [
+    "Put out 1 thousands counter: 1,000.",
+    "Exchange it for 10 hundreds counters.",
+    "Share them onto 2 plates.",
+    "Count one plate in 100s: 500."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "1,000"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 500,
+       "show": "?",
+       "answer": 500
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "1,000 uses place value counters; tools matched to the text."
+ },
+ {
+  "id": 4085,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      100,
+      200,
+      500,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 450,
+       "show": "?",
+       "answer": 450
+      },
+      {
+       "at": 850,
+       "show": "?",
+       "answer": 850
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each orange arrow on the line.",
+    "Circle the 2 hundreds each arrow is between.",
+    "Find the halfway point of each pair."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      100,
+      200,
+      500,
+      800,
+      900,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 450,
+       "show": "?",
+       "answer": 450
+      },
+      {
+       "at": 850,
+       "show": "?",
+       "answer": 850
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Wording now says Circle; the slide shows the line; answers moved into marks."
+ },
+ {
+  "id": 4086,
+  "set": {
+   "concrete": [
+    "Put a counter on 25 on your desk number line, 0 to 50.",
+    "Move it 5 more: 30.",
+    "30 is a little past halfway."
+   ],
+   "visual": [
+    "Point to the red 25 in the middle of the line.",
+    "Draw an arrow just right of 25 for 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 50,
+     "n": 25,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 5,
+     "labels": [
+      0,
+      25,
+      50
+     ],
+     "marks": [
+      25,
+      {
+       "at": 30,
+       "show": "?",
+       "answer": 30
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete now uses the desk number line the tool opens; the slide shows the line."
+ },
+ {
+  "id": 4087,
+  "set": {
+   "concrete": [
+    "Put a counter on 600 on your desk number line, 600 to 700.",
+    "Move it 5 jumps of 10.",
+    "It is halfway: 650."
+   ],
+   "visual": [
+    "Point to the orange arrow on the line.",
+    "Point to the marks for 600 and 700 on each side of it.",
+    "Write the halfway number in the box."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete now uses the desk number line the tool opens; the slide shows the line."
+ },
+ {
+  "id": 4088,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      110,
+      150,
+      200
+     ],
+     "marks": [
+      {
+       "at": 120,
+       "show": "?",
+       "answer": 120
+      },
+      {
+       "at": 185,
+       "show": "?",
+       "answer": 185
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 100 on the line.",
+    "Count the marks in 10s to each arrow.",
+    "Write the numbers in the boxes."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      110,
+      150,
+      200
+     ],
+     "marks": [
+      {
+       "at": 120,
+       "show": "?",
+       "answer": 120
+      },
+      {
+       "at": 185,
+       "show": "?",
+       "answer": 185
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual now points to the slide line; answers moved into marks."
+ },
+ {
+  "id": 4089,
+  "set": {
+   "visual": [
+    "Point to 225, 250 and 275 on the line.",
+    "Draw an arrow for each number near the closest mark."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line, so point to it."
+ },
+ {
+  "id": 4090,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?",
+       "answer": 50
+      },
+      {
+       "at": 350,
+       "show": "?",
+       "answer": 350
+      },
+      {
+       "at": 750,
+       "show": "?",
+       "answer": 750
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each orange arrow.",
+    "Count the marks in 100s to each arrow.",
+    "Find the middle of the 2 marks."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 50,
+       "show": "?",
+       "answer": 50
+      },
+      {
+       "at": 350,
+       "show": "?",
+       "answer": 350
+      },
+      {
+       "at": 750,
+       "show": "?",
+       "answer": 750
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide shows the line; answers moved into marks."
+ },
+ {
+  "id": 4091,
+  "set": {
+   "visual": [
+    "Point to the red 500 in the middle.",
+    "Point left of 500 for 300.",
+    "Point right of 500 for 800."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide shows the line with 500 marked, so point to it."
+ },
+ {
+  "id": 4092,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 600,
+     "to": 800,
+     "n": 700,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 600,
+     "to": 800,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 700,
+       "show": "?",
+       "answer": 700
+      }
+     ]
+    }
+   ],
+   "concrete": [
+    "Put a counter on 600 on your desk number line.",
+    "Put a counter on 800.",
+    "Move both counters in, one step at a time, until they meet."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 600,
+     "to": 800,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 700,
+       "show": "?",
+       "answer": 700
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 600 and 800 at the ends.",
+    "Point to the red mark in the middle.",
+    "Write the halfway number in the box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps gave away the You Do answer; tools matched to the text."
+ },
+ {
+  "id": 4093,
+  "set": {
+   "concrete": [
+    "Put a counter on 200 on your desk number line.",
+    "Put a counter on 400.",
+    "Move both counters in, one step at a time, until they meet."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 400,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 300,
+       "show": "?",
+       "answer": 300
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 200 and 400 at the ends.",
+    "Point to the red mark in the middle.",
+    "Write the halfway number in the box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps gave away the You Do answer; concrete tool matched to the text."
+ },
+ {
+  "id": 4094,
+  "set": {
+   "concrete": [
+    "Put a counter on 100 on your desk number line.",
+    "Put a counter on 200.",
+    "Move both counters in, one step at a time, until they meet."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 150,
+       "show": "?",
+       "answer": 150
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 100 and 200 at the ends.",
+    "Point to the red mark in the middle.",
+    "Write the halfway number in the box."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps gave away the You Do answer; concrete tool matched to the text."
+ },
+ {
+  "id": 4095,
+  "set": {
+   "concrete": [
+    "Put a counter on 934 on your desk number line, 900 to 1,000.",
+    "Put a counter on halfway, 950.",
+    "Look at which end 934 is nearer to."
+   ],
+   "visual": [
+    "Point to the arrow at 934.",
+    "Point to the red mark at 950.",
+    "Point to the end nearer to 934."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave away the Exit answer; the slide shows the line."
+ },
+ {
+  "id": 4096,
+  "set": {
+   "concrete": [
+    "Put a counter on the arrow on your desk number line, 300 to 400.",
+    "Count the marks from the counter to 300.",
+    "Count the marks from the counter to 400."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      400
+     ],
+     "marks": [
+      320
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the orange arrow.",
+    "Count the marks from the arrow to 300.",
+    "Count the marks from the arrow to 400."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      400
+     ],
+     "marks": [
+      320
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Concrete gave away the counts; tool labels now match the slide."
+ },
+ {
+  "id": 4097,
+  "set": {
+   "concrete": [
+    "Put a counter on 500 on your desk number line, 0 to 1,000.",
+    "Put a counter on 99, then on 501.",
+    "Look which side of 500 each one is."
+   ],
+   "visual": [
+    "Point to the red 500 in the middle.",
+    "Point to where 99 goes.",
+    "Point to where 501 goes."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Question removed; the slide shows the line with 500."
+ },
+ {
+  "id": 4098,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      350,
+      400
+     ],
+     "marks": [
+      {
+       "at": 315,
+       "show": "?",
+       "answer": 315
+      },
+      {
+       "at": 355,
+       "show": "?",
+       "answer": 355
+      },
+      {
+       "at": 385,
+       "show": "?",
+       "answer": 385
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 300, 350 and 400 on the line.",
+    "Count the marks in 10s to each arrow.",
+    "Write a number for each arrow."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      350,
+      400
+     ],
+     "marks": [
+      {
+       "at": 315,
+       "show": "?",
+       "answer": 315
+      },
+      {
+       "at": 355,
+       "show": "?",
+       "answer": 355
+      },
+      {
+       "at": 385,
+       "show": "?",
+       "answer": 385
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Visual now points to the slide line; answers moved into marks."
+ },
+ {
+  "id": 4099,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half, then in half again.",
+    "Write 0 and 1,000 at the ends.",
+    "Write 500 on the middle fold.",
+    "Put counters for 200, 400 and 900 near the closest fold."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Point to the 3 marks between 0 and 1,000.",
+    "Write the number at each mark.",
+    "Draw arrows for 200, 400 and 900."
+   ],
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 250,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 250,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 250,
+       "show": "?",
+       "answer": 250
+      },
+      {
+       "at": 750,
+       "show": "?",
+       "answer": 750
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete tool showed the answer positions; tools matched to the text."
+ },
+ {
+  "id": 4100,
+  "set": {
+   "visual": [
+    "Point to 500, 550 and 600 on the line.",
+    "Draw an arrow for each number near the closest mark."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Visual gave away the hidden answer; the slide shows the line."
+ },
+ {
+  "id": 4101,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      200
+     ],
+     "marks": [
+      {
+       "at": 109,
+       "show": "?",
+       "answer": 109
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Tiny's arrow at 109.",
+    "Point to 100 and 200 at the ends.",
+    "Draw a better arrow for 109."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 100,
+     "to": 200,
+     "step": 10,
+     "labels": [
+      100,
+      200
+     ],
+     "marks": [
+      {
+       "at": 109,
+       "show": "?",
+       "answer": 109
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide line has no inner marks; tool labels and answer key fixed."
+ },
+ {
+  "id": 4102,
+  "set": {
+   "concrete": [
+    "Take 2 desk number lines: 0 to 1,000 and 0 to 500.",
+    "Put a counter where Huda's arrow is on the long line.",
+    "Read the number it is near.",
+    "Put a counter on the same number on the short line."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 100,
+     "labels": "ends",
+     "marks": [
+      {
+       "at": 400,
+       "show": "?",
+       "answer": 400
+      }
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Huda's arrow on the 0 to 1,000 line.",
+    "Point to halfway, 500, on that line.",
+    "Draw an arrow for the same number on the 0 to 500 line."
+   ],
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 400,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 500,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 400,
+       "show": "?",
+       "answer": 400
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Steps and tool gave away the hidden answer; visual now points to the lines."
+ },
+ {
+  "id": 4103,
+  "set": {
+   "concrete": [
+    "Fold a 0 to 1,000 strip in half: 500.",
+    "Fold it in half again.",
+    "Find the fold between 0 and 500."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4
+    }
+   ],
+   "visual": [
+    "Point to 0, 500 and 1,000 on the line.",
+    "Find the middle of 0 and 500.",
+    "Draw an arrow there for 250."
+   ],
+   "visual_tool": [
+    {
+     "k": "estimateline",
+     "from": 0,
+     "to": 1000,
+     "n": 250,
+     "half": true,
+     "ticks": "none"
+    },
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 1000,
+     "step": 250,
+     "labels": [
+      0,
+      500,
+      1000
+     ],
+     "marks": [
+      {
+       "at": 250,
+       "show": "?",
+       "answer": 250
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "picture"
+  ],
+  "why": "Tool showed the answer; concrete was one line; the slide shows the line."
+ }
+]

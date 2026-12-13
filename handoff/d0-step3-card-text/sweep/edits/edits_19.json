@@ -1,0 +1,2906 @@
+[
+ {
+  "id": 2805,
+  "set": {
+   "concrete": [
+    "Give a pattern-block hexagon.",
+    "Put a craft stick on each side.",
+    "Count the sticks: 6."
+   ],
+   "visual": [
+    "Point to the hexagon on the slide.",
+    "Touch each side as you count: 1 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "hexagon",
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows the hexagon; geoboard tool did not match; lolly stick is not US."
+ },
+ {
+  "id": 2807,
+  "set": {
+   "concrete": [
+    "Lay 9 rods of 10 in a line.",
+    "Touch each rod and count in 10s: 10, 20 ... 90."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 9
+    }
+   ],
+   "visual": [
+    "Point to the number line on the slide.",
+    "Jump 10 at a time from 0 to the arrow.",
+    "The arrow is on 90."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 100,
+     "step": 10,
+     "labels": "all",
+     "marks": [
+      {
+       "at": 90,
+       "show": "?"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the number line; tools were swapped against the steps."
+ },
+ {
+  "id": 2808,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "triangle",
+     "parts": 4,
+     "cut": "triangle"
+    }
+   ],
+   "visual": [
+    "Point to the big triangle on the slide.",
+    "Touch each small triangle as you count: 1, 2, 3, 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "triangle",
+     "parts": 4,
+     "cut": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the triangle; tools showed a rectangle and a plain triangle."
+ },
+ {
+  "id": 2809,
+  "set": {
+   "visual": [
+    "Point to the 2 boxes of red dots on the slide.",
+    "Count the dots in one box: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 10,
+     "layout": "domino",
+     "parts": [
+      5,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 10 dots in 2 boxes."
+ },
+ {
+  "id": 2810,
+  "set": {
+   "concrete": [
+    "Cut a paper rectangle into 1 small part and 1 big part.",
+    "Put one part on top of the other.",
+    "They do not match: not equal."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ],
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Point to the small part.",
+    "Point to the big part: not the same size."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the unequal rectangle; tools showed equal halves."
+ },
+ {
+  "id": 2811,
+  "set": {
+   "concrete": [
+    "Cut a paper triangle into 4 equal triangles.",
+    "Shade the top part.",
+    "Count all the parts: 4.",
+    "Count the shaded part: 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "triangle",
+     "parts": 4,
+     "cut": "triangle",
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Asides in brackets and a strip tool for a triangle."
+ },
+ {
+  "id": 2812,
+  "set": {
+   "visual": [
+    "Point to the tower of 3 boxes on the slide.",
+    "Point to the 1 blue box.",
+    "Write 1 over 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the tower of 3 boxes."
+ },
+ {
+  "id": 2813,
+  "set": {
+   "concrete": [
+    "Fold 3 paper strips: halves, thirds, fourths.",
+    "Shade 1 part of each.",
+    "Lay them side by side.",
+    "Point to the smallest shaded part."
+   ],
+   "concrete_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      2,
+      3,
+      4
+     ],
+     "shade": {
+      "2": 1,
+      "3": 1,
+      "4": 1
+     }
+    }
+   ],
+   "visual": [
+    "Point to bars A, B and C on the slide.",
+    "Count the parts in each bar: 2, 3, 4.",
+    "Point to the smallest blue part: C."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionstrips",
+     "dens": [
+      2,
+      3,
+      4
+     ],
+     "shade": {
+      "2": 1,
+      "3": 1,
+      "4": 1
+     }
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide shows bars A, B, C; tools showed only halves; question in step."
+ },
+ {
+  "id": 2814,
+  "set": {
+   "concrete": [
+    "Put 3 counters in a row. They are the balls.",
+    "Put a loop of string around 1 counter.",
+    "Count all: 3. Count inside the loop: 1."
+   ],
+   "visual": [
+    "Point to the 3 balls on the slide.",
+    "Point to the circled ball.",
+    "Write 1 over 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "kind": "ball",
+     "n": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the circled ball; the word ring and bracket aside."
+ },
+ {
+  "id": 2815,
+  "set": {
+   "concrete": [
+    "Fold a paper circle into 4 equal parts.",
+    "Shade 2 parts.",
+    "Count the shaded parts: 2, not 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "shade": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Strip tool for a paper circle; question in step."
+ },
+ {
+  "id": 2816,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Strip tool for a paper circle."
+ },
+ {
+  "id": 2817,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Draw 1 line through the middle.",
+    "Shade 1 part.",
+    "Write 1 over 2."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide shows the square; strip and bar tools did not match."
+ },
+ {
+  "id": 2818,
+  "set": {
+   "concrete_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Strip tool did not match the paper kite."
+ },
+ {
+  "id": 2819,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a row. They are the apples.",
+    "Put a loop of string around 1 counter.",
+    "Count all: 4. Count inside the loop: 1."
+   ],
+   "visual": [
+    "Draw 4 circles. They are the apples.",
+    "Draw a circle around 1.",
+    "Write 1 over 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "kind": "apple",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "the word ring; bar tool did not match drawn apples."
+ },
+ {
+  "id": 2821,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Draw a square.",
+    "Draw 1 line down and 1 line across the middle.",
+    "Shade 1 part.",
+    "Write 1 over 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Strip tool for a paper square; two actions on one line."
+ },
+ {
+  "id": 2822,
+  "set": {
+   "concrete": [
+    "Cut a paper circle into 3 equal parts.",
+    "Shade 1 part.",
+    "Count all: 3. Shaded: 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 3,
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Draw a bar of 3 parts.",
+    "Shade 1 part.",
+    "Write the shaded parts on top and all the parts below."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer was given away; strip tool for a paper circle."
+ },
+ {
+  "id": 2823,
+  "set": {
+   "concrete": [
+    "Make a train of 5 cubes: 1 blue, 4 white.",
+    "Count all: 5.",
+    "Count blue: 1."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count all the parts: 5.",
+    "Count the blue part: 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 5,
+     "shaded": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Gave the hidden answer; slide already shows the bar; tools swapped."
+ },
+ {
+  "id": 2825,
+  "set": {
+   "visual": [
+    "Point to the 3 groups on the slide.",
+    "Point to the circled group.",
+    "Count the groups: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 2,
+     "total": 6,
+     "item": "balls"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the groups; the word ring; gave the hidden answer."
+ },
+ {
+  "id": 2826,
+  "set": {
+   "concrete": [
+    "Make a train of 3 cubes: 2 blue, 1 white.",
+    "Count the blue cubes: 2.",
+    "Count all the cubes: 3."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "n": 3
+    }
+   ],
+   "visual": [
+    "Point to the bar on the slide.",
+    "Count the blue parts: 2.",
+    "Count all the parts: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "fractionbar",
+     "den": 3,
+     "shaded": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the bar; tools swapped; hinted the hidden answer."
+ },
+ {
+  "id": 2827,
+  "set": {
+   "visual": [
+    "Draw a bar for each card.",
+    "Shade the top number of parts.",
+    "Circle the cards with 1 part shaded."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2918,
+  "set": {
+   "visual": [
+    "Draw a number line 8 to 14.",
+    "Jump +1 from 9 to 10.",
+    "Jump +3 from 10 to 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 8,
+     "to": 14,
+     "jumps": [
+      [
+       9,
+       10,
+       "+1"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool line did not match 8 to 14; two actions on one line."
+ },
+ {
+  "id": 2919,
+  "set": {
+   "visual": [
+    "Draw a number line 6 to 16.",
+    "Jump back 5 from 15 to 10.",
+    "Jump back 2 from 10 to 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "id": 2920,
+  "set": {
+   "visual": [
+    "Draw 4 sticks and 7 dots.",
+    "Count the sticks: 10, 20, 30, 40.",
+    "Count on the dots: 41 to 47."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Several actions on one line."
+ },
+ {
+  "id": 2921,
+  "set": {
+   "concrete": [
+    "Line up 4 rods: 40.",
+    "Add 1 rod at a time: 50, 60, 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool showed sticks, not rods; two actions on one line."
+ },
+ {
+  "id": 2922,
+  "set": {
+   "concrete": [
+    "Put 9 counters on a ten frame.",
+    "Find the word card that says nine.",
+    "Copy the word."
+   ],
+   "visual": [
+    "Draw a ten frame with 9 dots.",
+    "Count the dots: 9.",
+    "Find 9 on the word bank card: nine."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 9
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Tools did not match cubes and the word bank, which is not on this slide."
+ },
+ {
+  "id": 2923,
+  "set": {
+   "visual": [
+    "Draw 1 stick and 7 dots.",
+    "Count: 10, 11 to 17.",
+    "Write the teen word: seventeen."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Number track step was not a picture and did not match the bundles tool."
+ },
+ {
+  "id": 2926,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write the word under each part: eighty, three.",
+    "Join the words with a hyphen: eighty-three."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 2928,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 54,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed sticks, not rods and cubes."
+ },
+ {
+  "id": 2930,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write the word under each part: thirty, nine.",
+    "Join the words with a hyphen: thirty-nine."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 2931,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 48,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the cubes on the slide.",
+    "Circle each full row of 10.",
+    "Count the circles in 10s: 10, 20, 30, 40.",
+    "Count on the single cubes: 41 to 48."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "the word ring; tools showed sticks and a hundred chart."
+ },
+ {
+  "id": 2932,
+  "set": {
+   "concrete": [
+    "Build 29: 2 bundles of 10 sticks and 9 sticks.",
+    "Add 1 more stick: 10 loose sticks.",
+    "Bundle the 10 sticks: 3 tens.",
+    "3 tens is thirty, not twenty-ten."
+   ],
+   "visual": [
+    "Find 29 on a hundred chart.",
+    "Point to the next square: 30."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Steps named cubes but the tool shows sticks; two sentences on one line."
+ },
+ {
+  "id": 2933,
+  "set": {
+   "visual": [
+    "Draw 7 sticks for 7 tens.",
+    "Write the word under the sticks: seventy.",
+    "Check the word in the word bank."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Said each part when there is one part."
+ },
+ {
+  "id": 2934,
+  "set": {
+   "concrete": [
+    "Build 21: 2 rods and 1 cube.",
+    "Put the word card twenty on the rods.",
+    "Put the word card one on the cube.",
+    "Slide the cards together with a hyphen: twenty-one."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "1 cubes is not correct English."
+ },
+ {
+  "id": 2935,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 62,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed sticks, not rods and cubes."
+ },
+ {
+  "id": 2936,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 10 like the full rows.",
+    "Put single cubes like the short row.",
+    "Count the sticks in 10s, then count on the cubes.",
+    "Find the tens word and the ones word in the word bank."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 53,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the cubes on the slide.",
+    "Circle each full row of 10.",
+    "Count the circles in 10s, then count on the single cubes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit answer was given away; slide already shows the cubes."
+ },
+ {
+  "id": 2937,
+  "set": {
+   "concrete": [
+    "Find sixty and four in the word bank.",
+    "Build 6 rods and 4 cubes.",
+    "Put a digit card under the rods and one under the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 64,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 6 sticks for sixty.",
+    "Draw 4 dots for four.",
+    "Count the sticks in 10s, then count on the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2938,
+  "set": {
+   "concrete": [
+    "Make 3 cube sticks of 10 like the full rows.",
+    "Put 6 single cubes like the short row.",
+    "Count the sticks in 10s, then count on the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 36,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the cubes on the slide.",
+    "Circle each full row of 10.",
+    "Count the circles in 10s, then count on the single cubes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; the word ring; tools did not match."
+ },
+ {
+  "id": 2939,
+  "set": {
+   "concrete": [
+    "Build 87: 8 rods and 7 cubes.",
+    "Find the word card for 8 tens and put it on the rods.",
+    "Find the word card for 7 ones and put it on the cubes.",
+    "Slide the 2 cards together with a hyphen."
+   ],
+   "visual": [
+    "Draw a part-whole model: 87, 80 and 7.",
+    "Write the word bank word under each part.",
+    "Join the 2 words with a hyphen."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2940,
+  "set": {
+   "concrete": [
+    "Find forty and two in the word bank.",
+    "Build 4 rods and 2 cubes.",
+    "Put a digit card under the rods and one under the cubes.",
+    "Find the same numeral in a), b) or c)."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 42,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 4 sticks for forty.",
+    "Draw 2 dots for two.",
+    "Count the sticks in 10s, then count on the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2941,
+  "set": {
+   "concrete": [
+    "Put out the cards forty, fourty, twenty, twoty.",
+    "Check each card against the word bank, letter by letter.",
+    "Circle the cards that match the word bank."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 4 sticks. Write the word bank word for 40 under them.",
+    "Draw 2 sticks. Write the word bank word for 20 under them.",
+    "Check each slide word against your words."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; visual was not a picture step; tool did not fit."
+ },
+ {
+  "id": 2942,
+  "set": {
+   "concrete": [
+    "Build 57: 5 rods and 7 cubes.",
+    "Find the word card for 5 tens and put it on the rods.",
+    "Find the word card for 7 ones and put it on the cubes.",
+    "Put the 2 cards next to Tiny's word and compare."
+   ],
+   "visual": [
+    "Draw a part-whole model: 57, 50 and 7.",
+    "Write the word bank word under each part.",
+    "Join the 2 words with a hyphen."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2943,
+  "set": {
+   "concrete": [
+    "Find ninety and one in the word bank.",
+    "Build 9 rods and 1 cube.",
+    "Put a digit card under the rods and one under the cube."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 91,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 9 sticks for ninety.",
+    "Draw 1 dot for one.",
+    "Count the sticks in 10s, then count on the dot."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 9,
+     "ones": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; 1 cubes."
+ },
+ {
+  "id": 2828,
+  "set": {
+   "visual": [
+    "Draw a number line 8 to 13.",
+    "Jump +2 from 8 to 10.",
+    "Jump +3 from 10 to 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 8,
+     "to": 13,
+     "jumps": [
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool line did not match 8 to 13; two actions on one line."
+ },
+ {
+  "id": 2829,
+  "set": {
+   "visual": [
+    "Point to the 3 rods on the slide.",
+    "Point to the 4 cubes.",
+    "Write 3 under Tens and 4 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes; tool showed counters."
+ },
+ {
+  "id": 2830,
+  "set": {
+   "visual": [
+    "Draw 2 ten frames: 10 dots and 5 dots.",
+    "Cross out 4 dots.",
+    "Count the dots left: 11."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "id": 2831,
+  "set": {
+   "concrete": [
+    "Line up 3 rods: 10, 20, 30.",
+    "Add 1 more rod: 40."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Said ten rods for 3; tool showed sticks, not rods."
+ },
+ {
+  "id": 2832,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 6
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed counters, not the sketch."
+ },
+ {
+  "id": 2833,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed counters, not the sketch."
+ },
+ {
+  "id": 2834,
+  "set": {
+   "concrete": [
+    "Line up 5 rods: 50.",
+    "Add 1 more rod: 60.",
+    "Add 1 more rod: 70."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 7
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool showed a hundred chart, not rods; several actions on one line."
+ },
+ {
+  "id": 2835,
+  "set": {
+   "visual": [
+    "Point to the 5 rods in the Tens column.",
+    "Point to the 3 cubes in the Ones column.",
+    "Write 5 under Tens and 3 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 53,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes in the chart."
+ },
+ {
+  "id": 2836,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put 2 rods under Tens.",
+    "Put 5 cubes under Ones.",
+    "Count: 10, 20, then 21 to 25."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 2,
+     "ones": 5
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had a drawing step; tool showed counters."
+ },
+ {
+  "id": 2837,
+  "set": {
+   "visual": [
+    "Point to the 4 rods in the Tens column.",
+    "Point to the empty Ones column.",
+    "Write 4 under Tens and 0 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 4 rods in the chart."
+ },
+ {
+  "id": 2838,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 3 rods in the Tens column.",
+    "Point to the 8 cubes in the Ones column.",
+    "Write 3 under Tens and 8 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes; tools did not match."
+ },
+ {
+  "id": 2839,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed counters, not the sketch."
+ },
+ {
+  "id": 2840,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put 4 rods under Tens.",
+    "Put 7 cubes under Ones.",
+    "Count: 10, 20, 30, 40, then 41 to 47."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 7
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete had a drawing step; tool showed counters."
+ },
+ {
+  "id": 2841,
+  "set": {
+   "visual": [
+    "Point to the 7 rods in the Tens column.",
+    "Point to the 5 cubes in the Ones column.",
+    "Write 7 under Tens and 5 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 75,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes in the chart."
+ },
+ {
+  "id": 2842,
+  "set": {
+   "visual": [
+    "Point to the 6 rods in the Tens column.",
+    "Point to the 2 cubes in the Ones column.",
+    "Write 6 under Tens and 2 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 62,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes in the chart."
+ },
+ {
+  "id": 2843,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put 7 rods under Tens.",
+    "Put 1 cube under Ones.",
+    "Put a digit card under each column: 7 and 1. The number is 71."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 71,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 7 rods in the Tens column.",
+    "Point to the 1 cube in the Ones column.",
+    "Write 7 under Tens and 1 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 71,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the blocks; tools did not match; 1 cubes."
+ },
+ {
+  "id": 2844,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 29,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 rods in the Tens column.",
+    "Point to the 9 cubes in the Ones column.",
+    "Write 2 under Tens and 9 under Ones."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 29,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the rods and cubes; tools did not match."
+ },
+ {
+  "id": 2845,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Build the slide's rods under Tens.",
+    "Build the slide's cubes under Ones.",
+    "Put a digit card under each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 47,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the rods in the Tens column.",
+    "Count the rods in 10s.",
+    "Point to the cubes in the Ones column.",
+    "Count on the cubes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit answer was given away; slide already shows the blocks."
+ },
+ {
+  "id": 2846,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put no rods under Tens.",
+    "Put 9 cubes under Ones.",
+    "Put a digit card under each column: 0 and 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 9,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 0,
+     "ones": 9
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; tool showed counters."
+ },
+ {
+  "id": 2847,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Build 36 with rods and cubes.",
+    "Count the rods in 10s and the cubes in 1s to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 36,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw the rods as sticks in Tens.",
+    "Draw the cubes as dots in Ones.",
+    "Count in 10s and 1s to check."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the drawing that is the answer; concrete had a drawing step."
+ },
+ {
+  "id": 2848,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put 9 rods under Tens.",
+    "Put 4 cubes under Ones.",
+    "Put a digit card under each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 94,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Sketch 9 sticks in Tens and 4 dots in Ones.",
+    "Write the digit for each column under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 9,
+     "ones": 4
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; tool showed counters."
+ },
+ {
+  "id": 2849,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put 8 rods under Tens.",
+    "Put 1 cube under Ones.",
+    "Put a digit card under each column. Find that number in a), b) or c)."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 81,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Sketch 8 sticks in Tens and 1 dot in Ones.",
+    "Write the digit for each column under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 8,
+     "ones": 1
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; 1 cubes; tool showed counters."
+ },
+ {
+  "id": 2850,
+  "set": {
+   "concrete": [
+    "Build 64: 6 rods and 4 cubes.",
+    "Build 40: 4 rods and no cubes.",
+    "Build 3 tens and 5 ones.",
+    "Put digit cards under each one and check each sentence."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 64,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    },
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 35,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Sketch 64 in a Tens | Ones chart.",
+    "Sketch 40 in a Tens | Ones chart.",
+    "Sketch 3 tens and 5 ones in a Tens | Ones chart."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 4
+    },
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 0
+    },
+    {
+     "k": "bundles",
+     "tens": 3,
+     "ones": 5
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answers; tools showed only 35."
+ },
+ {
+  "id": 2851,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Build 60 with rods.",
+    "Put a digit card under each column."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 60,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Sketch 60 as sticks in a Tens | Ones chart.",
+    "Write the digit for each column under it."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 0
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; tool showed counters."
+ },
+ {
+  "id": 2852,
+  "set": {
+   "concrete": [
+    "Put a Tens | Ones mat on the desk.",
+    "Put 6 rods under Tens.",
+    "Put 3 cubes under Ones.",
+    "Put a digit card under each column. Compare with Tiny's number."
+   ],
+   "visual": [
+    "Sketch 6 sticks in Tens and 3 dots in Ones.",
+    "Write the digit for each column under it.",
+    "Compare with Tiny's 63."
+   ],
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 6,
+     "ones": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; tool showed counters."
+ },
+ {
+  "id": 2856,
+  "set": {
+   "visual": [
+    "Draw a number line in tens.",
+    "Start at 30.",
+    "Jump +10 four times: 40, 50, 60, 70."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Several actions on one line."
+ },
+ {
+  "id": 2858,
+  "set": {
+   "visual": [
+    "Point to the 3 circles on the slide.",
+    "Count the dots in 2s: 2, 4, 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 groups of 2."
+ },
+ {
+  "id": 2859,
+  "set": {
+   "visual": [
+    "Point to the 5 blue dots on the slide.",
+    "Trace across them with your finger: a row."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the dots; several actions on one line."
+ },
+ {
+  "id": 2860,
+  "set": {
+   "visual": [
+    "Point to the 3 rows of apples on the slide.",
+    "Trace across each row with your finger.",
+    "Count in 5s: 5, 10, 15."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the apples; the word ring."
+ },
+ {
+  "id": 2861,
+  "set": {
+   "visual": [
+    "Point to the 5 columns of apples on the slide.",
+    "Trace down each column with your finger.",
+    "Count in 3s: 3, 6, 9, 12, 15."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the apples; the word ring."
+ },
+ {
+  "id": 2862,
+  "set": {
+   "visual": [
+    "Point to the 2 rows of stars on the slide.",
+    "Trace across each row with your finger.",
+    "Count in 6s: 6, 12."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the stars; the word ring."
+ },
+ {
+  "id": 2863,
+  "set": {
+   "visual": [
+    "Point to the green dots on the slide.",
+    "Trace across each row: 3 rows of 4.",
+    "Trace down each column: 4 columns of 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the array; the word ring."
+ },
+ {
+  "id": 2864,
+  "set": {
+   "concrete": [
+    "Put out 5 rows of 3 counters.",
+    "Loop each row: 5 rows, 3 in each.",
+    "Add the rows: 3 + 3 + 3 + 3 + 3 = 15."
+   ],
+   "visual": [
+    "Draw 5 rows of 3 dots on grid paper.",
+    "Circle each row.",
+    "Count in 3s to 15."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "the word ring; concrete line had a drawing step."
+ },
+ {
+  "id": 2865,
+  "set": {
+   "concrete": [
+    "Put out 7 rows of 3 counters.",
+    "Loop each row: 7 rows, 3 in each.",
+    "Add the rows: 3 + 3 + 3 + 3 + 3 + 3 + 3 = 21."
+   ],
+   "visual": [
+    "Draw 7 rows of 3 dots on grid paper.",
+    "Circle each row.",
+    "Count in 3s to 21."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "the word ring; concrete line had a drawing step."
+ },
+ {
+  "id": 2866,
+  "set": {
+   "visual": [
+    "Draw 2 rows of 5 dots on grid paper.",
+    "Circle each row.",
+    "Count in 5s to 10."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "the word ring."
+ },
+ {
+  "id": 2867,
+  "set": {
+   "visual": [
+    "Draw 2 rows of 4 dots on grid paper.",
+    "Circle each column.",
+    "Count in 2s to 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "the word ring."
+ },
+ {
+  "id": 2868,
+  "set": {
+   "visual": [
+    "Draw 2 rows of 9 dots on grid paper.",
+    "Circle each row.",
+    "Count in 9s to 18."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "the word ring."
+ },
+ {
+  "id": 2869,
+  "set": {
+   "visual": [
+    "Draw 3 rows of 4 dots.",
+    "Cross out 2 dots.",
+    "Count the rest."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "id": 2870,
+  "set": {
+   "concrete": [
+    "Build 3 rows of 6 counters.",
+    "Loop each row: 3 rows, 6 in each.",
+    "Add the rows: 6 + 6 + 6."
+   ],
+   "visual": [
+    "Point to the 3 rows of counters on the slide.",
+    "Trace across each row with your finger.",
+    "Count in 6s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit answer was given away; slide already shows the array; the word ring."
+ },
+ {
+  "id": 2871,
+  "set": {
+   "concrete": [
+    "Build 2 rows of 3 counters. They are the eggs.",
+    "Loop each row: 2 rows, 3 in each.",
+    "Add the rows: 3 + 3."
+   ],
+   "visual": [
+    "Point to the 2 rows of eggs on the slide.",
+    "Trace across each row with your finger.",
+    "Count in 3s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the eggs; the word ring."
+ },
+ {
+  "id": 2872,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 3 counters.",
+    "Loop each row.",
+    "Count the rows and the counters in each row."
+   ],
+   "visual": [
+    "Point to the green dots on the slide.",
+    "Trace across each row with your finger.",
+    "Count the rows and the dots in each row."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; slide already shows the array; the word ring."
+ },
+ {
+  "id": 2873,
+  "set": {
+   "concrete": [
+    "Put 1 row of 2 counters for each 2 in the addition.",
+    "Count the rows.",
+    "Count all the counters to check: 6."
+   ],
+   "visual": [
+    "Draw 1 row of 2 dots for each 2.",
+    "Circle each row.",
+    "Count all the dots to check: 6."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Gave away the array that is the answer; the word ring; drawing in concrete."
+ },
+ {
+  "id": 2874,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 5 counters.",
+    "Loop each row: 4 rows, 5 in each.",
+    "Add the rows: 5 + 5 + 5 + 5."
+   ],
+   "visual": [
+    "Point to the red dots on the slide.",
+    "Trace across each row: 4 rows of 5.",
+    "Trace down each column: 5 columns of 4."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Gave away the hidden total; slide already shows the array; the word ring."
+ },
+ {
+  "id": 2875,
+  "set": {
+   "concrete": [
+    "Build 4 rows of 2 counters.",
+    "Turn the mat: now 2 rows of 4.",
+    "Build 2 rows of 5 and compare with 5 + 5.",
+    "Build 3 rows of 3 and count them."
+   ],
+   "visual": [
+    "Draw an array for each fact.",
+    "Count the dots in each array."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; several actions on one line."
+ },
+ {
+  "id": 2895,
+  "set": {
+   "visual": [
+    "Draw a number line 8 to 13.",
+    "Jump +2 from 8 to 10.",
+    "Jump +3 from 10 to 13."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 8,
+     "to": 13,
+     "jumps": [
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       13,
+       "+3"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool line did not match 8 to 13; two actions on one line."
+ },
+ {
+  "id": 2896,
+  "set": {
+   "visual": [
+    "Draw a number line 6 to 14.",
+    "Jump back 4 from 14 to 10.",
+    "Jump back 2 from 10 to 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "id": 2901,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed sticks, not rods."
+ },
+ {
+  "id": 2903,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 64,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed sticks, not rods and cubes."
+ },
+ {
+  "id": 2904,
+  "set": {
+   "concrete": [
+    "Build 81: 8 rods and 1 cube.",
+    "Slide the rods to one side and count in 10s: 10, 20, 30, 40, 50, 60, 70, 80.",
+    "Slide the cube to the other side: 1.",
+    "81 = 80 + 1."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "1 cubes is not correct English."
+ },
+ {
+  "id": 2905,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write 40 in one part and 4 in the other.",
+    "Write 44 = 40 + 4."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 2908,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 42,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tool showed sticks, not rods and cubes."
+ },
+ {
+  "id": 2909,
+  "set": {
+   "visual": [
+    "Point to the part-whole model on the slide.",
+    "Write 20 in one part and 9 in the other.",
+    "Write 29 = 20 + 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the part-whole model."
+ },
+ {
+  "id": 2910,
+  "set": {
+   "concrete": [
+    "Build 68: 6 rods and 8 cubes.",
+    "Slide the rods to one side and count in 10s.",
+    "Slide the cubes to the other side and count them.",
+    "Write the value of the rods and the value of the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 68 at the top.",
+    "Write the value of the tens in one part.",
+    "Write the value of the ones in the other part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 68,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      60,
+      8
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer was given away."
+ },
+ {
+  "id": 2911,
+  "set": {
+   "concrete": [
+    "Build 7 + 60: 6 rods and 7 cubes.",
+    "Count the rods in 10s, then count on the cubes.",
+    "Compare your number with 76."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 7,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model with parts 60 and 7.",
+    "Join the parts to find the whole.",
+    "Compare it with 76."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      7
+     ],
+     "answer": 67
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit answer was given away."
+ },
+ {
+  "id": 2912,
+  "set": {
+   "concrete": [
+    "Build 60 + 7: 6 rods and 7 cubes.",
+    "Count the rods in 10s: 10 to 60.",
+    "Count on the cubes from 60."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 7,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a part-whole model with parts 60 and 7.",
+    "Join the parts to find the whole."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      7
+     ],
+     "answer": 67
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2913,
+  "set": {
+   "concrete": [
+    "Build 52: 5 rods and 2 cubes.",
+    "Slide the rods to one side and count in 10s.",
+    "Slide the cubes to the other side and count them.",
+    "Write the value of the rods and the value of the cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 52 at the top.",
+    "Write the value of the tens in one part.",
+    "Write the value of the ones in the other part."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 52,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      50,
+      2
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2914,
+  "set": {
+   "concrete": [
+    "Build 47 with rods and cubes.",
+    "Count the rods in 10s.",
+    "Count on the cubes.",
+    "Write the value of the rods and the value of the cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": "?",
+     "answer": 47,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a stick for each rod and a dot for each cube.",
+    "Draw a part-whole model: 47 at the top.",
+    "Write the value of the tens and the ones in the parts."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 47,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      40,
+      7
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer; concrete line had two actions and a drawing."
+ },
+ {
+  "id": 2915,
+  "set": {
+   "concrete": [
+    "Build 58: 5 rods and 8 cubes.",
+    "Build each choice: 50 + 8, 5 + 8, 8 + 50, 80 + 5.",
+    "Compare each one with 58.",
+    "Circle the ones that match."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer in a question."
+ },
+ {
+  "id": 2917,
+  "set": {
+   "concrete": [
+    "Build 93: 9 rods and 3 cubes.",
+    "Slide the rods to one side and count in 10s.",
+    "Slide the cubes to the other side and count them.",
+    "Find the choice that matches the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 93 at the top.",
+    "Write the value of the tens and the ones in the parts.",
+    "Find the choice that matches."
+   ],
+   "visual_tool": [
+    {
+     "k": "partwhole",
+     "whole": 93,
+     "parts": [
+      "?",
+      "?"
+     ],
+     "answers": [
+      90,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Gave away the hidden answer."
+ },
+ {
+  "id": 2876,
+  "set": {
+   "visual": [
+    "Draw a number line 6 to 14.",
+    "Jump +3 from 7 to 10.",
+    "Jump +3 from 10 to 13."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "id": 2877,
+  "set": {
+   "visual": [
+    "Point to the hexagon on the slide.",
+    "Touch each side as you count: 1 to 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Named a drawing; the slide shows the hexagon."
+ },
+ {
+  "id": 2878,
+  "set": {
+   "visual": [
+    "Draw a number line in tens.",
+    "Start at 50.",
+    "Jump back 10 two times: 40, 30."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Several actions on one line."
+ },
+ {
+  "id": 2879,
+  "set": {
+   "concrete": [
+    "Put 4 pairs of counters in a line.",
+    "Count the pairs in 2s: 2, 4, 6, 8."
+   ],
+   "visual": [
+    "Draw a number line 0 to 10.",
+    "Jump 2 each time: 2, 4, 6, 8."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "No count of counters given; two actions on one line."
+ },
+ {
+  "id": 2880,
+  "set": {
+   "concrete": [
+    "Hold a pencil straight up and down, like the edge of the door.",
+    "Hold it next to the line on the slide: it goes the same way."
+   ],
+   "visual": [
+    "Point to the line on the slide.",
+    "Trace it from top to bottom with your finger.",
+    "It goes straight up and down: vertical."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the line; question in a step."
+ },
+ {
+  "id": 2881,
+  "set": {
+   "visual": [
+    "Point to the red line on the triangle.",
+    "Point to the left half, then the right half.",
+    "The 2 halves are the same shape."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Mirror step was not a picture step."
+ },
+ {
+  "id": 2883,
+  "set": {
+   "concrete": [
+    "Make the half rectangle on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg 2 squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half rectangle on the slide.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the grid and half shape; long lines with two actions."
+ },
+ {
+  "id": 2884,
+  "set": {
+   "concrete": [
+    "Make the half triangle on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg 2 squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half triangle on the slide.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the grid and half shape; long lines with two actions."
+ },
+ {
+  "id": 2885,
+  "set": {
+   "concrete": [
+    "Make the half shape on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg 1 or 2 squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half shape on the slide.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the grid and half shape; long lines with two actions."
+ },
+ {
+  "id": 2886,
+  "set": {
+   "concrete": [
+    "Cut 2 paper triangles like Tiny's halves.",
+    "Stand a mirror on the line next to one triangle.",
+    "Look: the reflection leans the other way.",
+    "Tiny copied the half, so the answer is No."
+   ],
+   "visual": [
+    "Point to Tiny's 2 halves on the slide.",
+    "Trace the slanted side of each half.",
+    "Both slants lean the same way: a copy, not a reflection."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture"
+  ],
+  "why": "Pattern blocks have no such triangle; visual folded the slide picture."
+ },
+ {
+  "id": 2887,
+  "set": {
+   "concrete": [
+    "Cut out the 5 shapes on paper.",
+    "Try to fold each one so the halves match.",
+    "Put a check mark on each shape whose halves land on top."
+   ],
+   "visual": [
+    "Point to each shape on the slide.",
+    "Trace a line down the middle with your finger.",
+    "Circle the shapes where both sides match."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Questions in steps; slide already shows the shapes."
+ },
+ {
+  "id": 2888,
+  "set": {
+   "visual": [
+    "Point to each shape on the slide.",
+    "Find the middle of the top and the bottom.",
+    "Join them with a ruler."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Two actions on one line."
+ },
+ {
+  "id": 2889,
+  "set": {
+   "concrete": [
+    "Make the half triangle on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg 1 square from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half triangle on the page.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Long lines with two actions."
+ },
+ {
+  "id": 2890,
+  "set": {
+   "concrete": [
+    "Make the half arrow on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg 2 or 1 squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half arrow on the page.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Long lines with two actions."
+ },
+ {
+  "id": 2891,
+  "set": {
+   "concrete": [
+    "Make the half house shape on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half house shape on the slide.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Exit answer distances given; slide already shows the half shape."
+ },
+ {
+  "id": 2892,
+  "set": {
+   "concrete": [
+    "Make the half trapezoid on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half trapezoid on the slide.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Hidden answer distances given; slide already shows the half shape."
+ },
+ {
+  "id": 2893,
+  "set": {
+   "concrete": [
+    "Make the half I shape on a geoboard with a band.",
+    "Lay a ruler on the pegs as the line.",
+    "Stand a small mirror on the ruler and look in it.",
+    "Stretch a second band to match: each peg the same number of squares from the line."
+   ],
+   "visual": [
+    "Point to a vertex of the half I shape on the slide.",
+    "Count the squares from it to the red line.",
+    "Mark a dot the same number of squares on the other side.",
+    "Join the dots with a ruler."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Hidden answer distances given; slide already shows the half shape."
+ },
+ {
+  "id": 2894,
+  "set": {
+   "concrete": [
+    "Put a dot 2 squares from a line on squared paper.",
+    "Stand a mirror on the line.",
+    "Count the squares from the line to the mirror dot."
+   ],
+   "visual": [
+    "Draw a line and a dot 2 squares from it.",
+    "Draw the partner dot on the other side.",
+    "Count the squares to each dot."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Gave away the hidden answer; two actions on one line."
+ }
+]

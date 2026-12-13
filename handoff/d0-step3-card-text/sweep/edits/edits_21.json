@@ -1,0 +1,3164 @@
+[
+ {
+  "id": 3087,
+  "set": {
+   "visual": [
+    "Point to the jug on the slide.",
+    "Count up the marks in 100s.",
+    "Circle the mark at the top of the water: 400."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the jug, so point to it; Circle not Ring."
+ },
+ {
+  "id": 3092,
+  "set": {
+   "visual": [
+    "Point to the bar: 1 L = 1,000 mL.",
+    "Point to the 310 mL part.",
+    "Count on from 310 to 1,000: 690."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the 1,000 mL bar with the 310 mL part."
+ },
+ {
+  "id": 3093,
+  "set": {
+   "visual": [
+    "Point to jug A at 450 mL and jug B at 250 mL.",
+    "Draw a bar with 2 parts: 450 and 250.",
+    "Write the whole: 700."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual step was a number sentence, not a picture."
+ },
+ {
+  "id": 3095,
+  "set": {
+   "concrete": [
+    "Put 2 liter bottles beside a cup of 300 mL.",
+    "Count: 2 liters and 300 mL.",
+    "Say: that is much more than 302 mL."
+   ],
+   "visual": [
+    "Draw 2 big bars. Label each 1 L.",
+    "Draw 1 small bar. Label it 300 mL.",
+    "Write: 2 L 300 mL."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed a question line and a bracket aside."
+ },
+ {
+  "id": 3101,
+  "set": {
+   "concrete": [
+    "Put 2 liter bottles and 1 more liter bottle.",
+    "Count the liters.",
+    "Pour 600 mL and 300 mL into 1 jug.",
+    "Read the mL."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write the liters in one part and the mL in the other."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3102,
+  "set": {
+   "concrete": [
+    "Fill a jug to 1,000 mL.",
+    "Pour out 450 mL.",
+    "Read the level."
+   ],
+   "visual": [
+    "Draw a bar of 1,000 mL.",
+    "Cut off 450.",
+    "Count on from 450 to 1,000."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3103,
+  "set": {
+   "concrete": [
+    "Put 1 liter bottle and 3 more liter bottles.",
+    "Count the liters.",
+    "Pour 200 mL and 500 mL into 1 jug.",
+    "Read the mL."
+   ],
+   "visual": [
+    "Draw a part-whole model.",
+    "Write the liters in one part and the mL in the other."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3104,
+  "set": {
+   "concrete": [
+    "Fill a jug to 1,000 mL.",
+    "Pour out 250 mL.",
+    "Read the level."
+   ],
+   "visual": [
+    "Draw a bar of 4 parts, 250 mL each.",
+    "Cross out 1 part.",
+    "Count the parts left in 250s."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3105,
+  "set": {
+   "concrete": [
+    "Put 5 liter bottles.",
+    "Take 2 bottles away.",
+    "Fill a jug to 800 mL.",
+    "Pour out 300 mL."
+   ],
+   "visual": [
+    "Draw a bar: 5 L 800 mL.",
+    "Mark the used part: 2 L 300 mL.",
+    "Find the rest."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer and joined 2 actions."
+ },
+ {
+  "id": 3106,
+  "set": {
+   "concrete": [
+    "Pour each pair into an empty 1 L jug.",
+    "Check if the water reaches 1,000 mL.",
+    "Circle each pair that reaches 1,000 mL."
+   ],
+   "visual": [
+    "Draw a 1,000 bar for each pair.",
+    "Write the 2 parts in it.",
+    "Add the 2 parts.",
+    "Circle each pair that makes 1,000."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed questions from the steps."
+ },
+ {
+  "id": 3108,
+  "set": {
+   "visual": [
+    "Point to the dial on the slide.",
+    "Count 100, 200 ... 600 to the pointer."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the dial, so point to it."
+ },
+ {
+  "id": 3109,
+  "set": {
+   "concrete": [
+    "Turn a clock's minute hand once around.",
+    "Count in 5s at each number: 5, 10 ... 60."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "US wording: around, not round."
+ },
+ {
+  "id": 3110,
+  "set": {
+   "visual": [
+    "Draw 3 circles with 5 dots each.",
+    "Count in 5s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circles, not rings."
+ },
+ {
+  "id": 3113,
+  "set": {
+   "concrete": [
+    "Put a 1 kg bag of rice on one pan.",
+    "Put ten 100 g weights on the other pan.",
+    "See the pans balance.",
+    "Count in 100s to 1,000 g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Holding the bag does not balance a scale; put it on a pan."
+ },
+ {
+  "id": 3116,
+  "set": {
+   "concrete": [
+    "Put a 200 g weight on the scale. It is the glass.",
+    "Add 100 g weights until the scale shows 500 g.",
+    "Count the 100 g weights: 3. That is 300 g of juice."
+   ],
+   "visual": [
+    "Draw a bar: whole 500 g.",
+    "Mark one part 200 g for the glass.",
+    "The other part is the juice: 300 g."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "A real glass will not weigh 200 g; use weights. Removed brackets."
+ },
+ {
+  "id": 3119,
+  "set": {
+   "visual": [
+    "Draw 10 boxes of 100 g in a row.",
+    "Circle all 10: 1,000 g = 1 kg.",
+    "5 kg + 1 kg = 6 kg."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Circle, not Ring."
+ },
+ {
+  "id": 3121,
+  "set": {
+   "concrete": [
+    "Put 4 cubes, 2 cubes and 1 cube in a line.",
+    "Each cube is 1 kg.",
+    "Count all the cubes: 7."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket aside."
+ },
+ {
+  "id": 3123,
+  "set": {
+   "concrete": [
+    "Put 2 kg 400 g of weights for the apples.",
+    "Add 1 kg 300 g of weights for the dates.",
+    "Take away 500 g from the apples.",
+    "Count the weights left: 3 kg 200 g."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Real boxes will not weigh these masses; use weights."
+ },
+ {
+  "id": 3124,
+  "set": {
+   "concrete": [
+    "Put 2 kg and 1 kg weights together.",
+    "Put 300 g and 500 g weights together.",
+    "Count the kg, then the g."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3125,
+  "set": {
+   "concrete": [
+    "Put 200 g on one pan and 500 g on the other.",
+    "Add 100 g weights to the 200 g pan until it balances.",
+    "Count the 100 g weights."
+   ],
+   "visual": [
+    "Draw a number line 0 to 600.",
+    "Jump from 200 to 500 in 100s.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Exit is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3126,
+  "set": {
+   "concrete": [
+    "Make 164: 1 flat, 6 rods, 4 cubes.",
+    "Exchange 1 rod for 10 cubes. Take away 6 cubes.",
+    "Exchange the flat for 10 rods. Take away 9 rods.",
+    "Count what is left."
+   ],
+   "visual": [
+    "Draw a number line 96 to 164.",
+    "Jump 4 to 100. Jump 64 to 164.",
+    "Add the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer and joined actions."
+ },
+ {
+  "id": 3127,
+  "set": {
+   "concrete": [
+    "Put 15 cubes. Each cube is 1 kg.",
+    "Take away 11 cubes.",
+    "Make 960 with 9 flats and 6 rods.",
+    "Take away 2 flats and 6 rods."
+   ],
+   "visual": [
+    "Draw a bar: whole 15 kg 960 g, part 11 kg 260 g.",
+    "Subtract the kg.",
+    "Subtract the g."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer; removed brackets."
+ },
+ {
+  "id": 3128,
+  "set": {
+   "concrete": [
+    "Put 3 kg and 1 kg weights together.",
+    "Put 200 g and 600 g weights together.",
+    "Count the kg and the g.",
+    "Find that mass in the choices."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3129,
+  "set": {
+   "concrete": [
+    "Put a 1 kg weight on one pan.",
+    "Balance it with ten 100 g weights.",
+    "Take away 4 of the 100 g weights.",
+    "Count the grams left."
+   ],
+   "visual": [
+    "Draw a number line 0 to 1,000 g.",
+    "Start at 1,000. Jump back 400.",
+    "Look where you land."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer."
+ },
+ {
+  "id": 3130,
+  "set": {
+   "visual": [
+    "Draw 6 rows of 2 dots.",
+    "Count in 2s: 12."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool is an array, so the step now draws rows of dots."
+ },
+ {
+  "id": 3131,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the long hand: it is on 12.",
+    "Circle 9 o'clock."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "9:00"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "The slide shows one clock; point to it. Tool was a number line; Circle not Ring."
+ },
+ {
+  "id": 3132,
+  "set": {
+   "concrete": [
+    "Fold a paper strip in half.",
+    "Fold it in half again: 4 parts.",
+    "Open it. Color the 2 parts on one side of the middle fold."
+   ],
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "strip",
+     "parts": 4,
+     "shade": 2,
+     "line": true
+    }
+   ],
+   "visual": [
+    "Point to the bar of 4 parts on the slide.",
+    "Draw a line down the middle.",
+    "Color the 2 parts on one side."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Folding steps were muddled, the slide already shows the 4-part bar, and the fraction circles tool was not named."
+ },
+ {
+  "id": 3133,
+  "set": {
+   "visual": [
+    "Draw a 4 by 4 array.",
+    "Count in 4s, one row at a time: 16."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Counting the rows gives 4, not 16."
+ },
+ {
+  "id": 3134,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 44,
+     "b": 10,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the bundles tool; the step uses rods and cubes."
+ },
+ {
+  "id": 3135,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "b": 3,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool; the step uses rods and cubes."
+ },
+ {
+  "id": 3136,
+  "set": {
+   "visual": [
+    "Point to 37 on the number line on the slide.",
+    "Point to the +1 jump.",
+    "Read where it lands: 38."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 35,
+     "to": 40,
+     "labels": "all",
+     "marks": [
+      37
+     ],
+     "jumps": [
+      [
+       37,
+       38,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the line and the +1 jump; tool was a hundred chart."
+ },
+ {
+  "id": 3137,
+  "set": {
+   "concrete": [
+    "Build 34: 3 rods and 4 cubes.",
+    "Add 2 rods: 44, 54.",
+    "Add 3 cubes: 55, 56, 57."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 23,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 34 on the line.",
+    "Point to the 2 big jumps of 10: 44, 54.",
+    "Point to the 3 small jumps of 1: 55, 56, 57."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 60,
+     "labels": [
+      30,
+      34,
+      40,
+      50,
+      60
+     ],
+     "marks": [
+      34
+     ],
+     "jumps": [
+      [
+       34,
+       44,
+       "+10"
+      ],
+      [
+       44,
+       54,
+       "+10"
+      ],
+      [
+       54,
+       55,
+       "+1"
+      ],
+      [
+       55,
+       56,
+       "+1"
+      ],
+      [
+       56,
+       57,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the jumps; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3138,
+  "set": {
+   "concrete": [
+    "Build 68: 6 rods and 8 cubes.",
+    "Take away 2 rods: 58, 48.",
+    "Take away 5 cubes: 47, 46, 45, 44, 43."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 68,
+     "b": 25,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 68 on the line.",
+    "Point to the 2 big jumps back: 58, 48.",
+    "Point to the 5 small jumps back: 47 to 43."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "labels": [
+      40,
+      50,
+      60,
+      68,
+      70
+     ],
+     "marks": [
+      68
+     ],
+     "jumps": [
+      [
+       68,
+       58,
+       "−10"
+      ],
+      [
+       58,
+       48,
+       "−10"
+      ],
+      [
+       48,
+       47,
+       "−1"
+      ],
+      [
+       47,
+       46,
+       "−1"
+      ],
+      [
+       46,
+       45,
+       "−1"
+      ],
+      [
+       45,
+       44,
+       "−1"
+      ],
+      [
+       44,
+       43,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the jumps back; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3139,
+  "set": {
+   "concrete": [
+    "Build 41: 4 rods and 1 cube.",
+    "Add 2 rods: 51, 61.",
+    "Add 3 cubes: 62, 63, 64."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 41,
+     "b": 23,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 41 on the line.",
+    "Draw 2 jumps of 10.",
+    "Draw 3 jumps of 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "labels": [
+      40,
+      41,
+      50,
+      60,
+      70
+     ],
+     "marks": [
+      41
+     ],
+     "jumps": [
+      [
+       41,
+       51,
+       "+10"
+      ],
+      [
+       51,
+       61,
+       "+10"
+      ],
+      [
+       61,
+       62,
+       "+1"
+      ],
+      [
+       62,
+       63,
+       "+1"
+      ],
+      [
+       63,
+       64,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the line from 41; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3140,
+  "set": {
+   "concrete": [
+    "Build 74: 7 rods and 4 cubes.",
+    "Take away 1 rod: 64.",
+    "Take away 2 cubes: 63, 62."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 74,
+     "b": 12,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 74 on the line.",
+    "Draw 1 jump back of 10.",
+    "Draw 2 jumps back of 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "labels": [
+      50,
+      60,
+      70,
+      74,
+      80
+     ],
+     "marks": [
+      74
+     ],
+     "jumps": [
+      [
+       74,
+       64,
+       "−10"
+      ],
+      [
+       64,
+       63,
+       "−1"
+      ],
+      [
+       63,
+       62,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the line from 74; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3141,
+  "set": {
+   "concrete": [
+    "Build 57: 5 rods and 7 cubes.",
+    "Take away 2 rods for the 2 big jumps.",
+    "Take away 2 cubes for the 2 small jumps.",
+    "Count what is left: 35."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 57,
+     "b": 22,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to the 2 big jumps back: 2 tens.",
+    "Point to the 2 small jumps back: 2 ones.",
+    "Write 57 − 22 = 35."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 60,
+     "labels": [
+      30,
+      40,
+      50,
+      57,
+      60
+     ],
+     "marks": [
+      57
+     ],
+     "jumps": [
+      [
+       57,
+       47,
+       "−10"
+      ],
+      [
+       47,
+       37,
+       "−10"
+      ],
+      [
+       37,
+       36,
+       "−1"
+      ],
+      [
+       36,
+       35,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split joined actions; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3142,
+  "set": {
+   "concrete": [
+    "Make 52 riyals with play bills: 5 tens and 2 ones.",
+    "Add 2 ten-riyal bills.",
+    "Count: 62, 72."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      1,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Point to 52 on the line.",
+    "Draw 2 jumps of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "labels": [
+      50,
+      52,
+      60,
+      70,
+      80
+     ],
+     "marks": [
+      52
+     ],
+     "jumps": [
+      [
+       52,
+       62,
+       "+10"
+      ],
+      [
+       62,
+       72,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bills not notes; tool now shows 52 riyals; the slide already shows the line."
+ },
+ {
+  "id": 3143,
+  "set": {
+   "concrete": [
+    "Build 32: 3 rods and 2 cubes.",
+    "Add 2 rods: 42, 52."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 32,
+     "b": 20,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 32 on the line.",
+    "Point to the 2 jumps of 10: 42, 52."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 60,
+     "labels": [
+      30,
+      32,
+      40,
+      50,
+      60
+     ],
+     "marks": [
+      32
+     ],
+     "jumps": [
+      [
+       32,
+       42,
+       "+10"
+      ],
+      [
+       42,
+       52,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the 2 jumps; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3144,
+  "set": {
+   "concrete": [
+    "Build 14: 1 rod and 4 cubes.",
+    "Add 2 rods: 24, 34."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 14,
+     "b": 20,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 14 on the line.",
+    "Draw 2 jumps of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 10,
+     "to": 40,
+     "labels": [
+      10,
+      14,
+      20,
+      30,
+      40
+     ],
+     "marks": [
+      14
+     ],
+     "jumps": [
+      [
+       14,
+       24,
+       "+10"
+      ],
+      [
+       24,
+       34,
+       "+10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the line from 14; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3145,
+  "set": {
+   "concrete": [
+    "Build 23: 2 rods and 3 cubes.",
+    "Add 3 rods for the 3 big jumps.",
+    "Add 2 cubes for the 2 small jumps.",
+    "Count: 55."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 23,
+     "b": 32,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the 3 big jumps of 10.",
+    "Point to the 2 small jumps of 1.",
+    "Write 23 + 32 = 55."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 60,
+     "labels": [
+      20,
+      23,
+      30,
+      40,
+      50,
+      60
+     ],
+     "marks": [
+      23
+     ],
+     "jumps": [
+      [
+       23,
+       33,
+       "+10"
+      ],
+      [
+       33,
+       43,
+       "+10"
+      ],
+      [
+       43,
+       53,
+       "+10"
+      ],
+      [
+       53,
+       54,
+       "+1"
+      ],
+      [
+       54,
+       55,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Split joined actions; removed bundles and the unlisted answer key."
+ },
+ {
+  "id": 3146,
+  "set": {
+   "concrete": [
+    "Put a counter on 65 on your desk number line, 50 to 80.",
+    "Move back 1 jump of 10: 55.",
+    "Move back 3 jumps of 1: 54, 53, 52."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "labels": [
+      50,
+      60,
+      65,
+      70,
+      80
+     ],
+     "marks": [
+      65
+     ],
+     "jumps": [
+      [
+       65,
+       55,
+       "−10"
+      ],
+      [
+       55,
+       54,
+       "−1"
+      ],
+      [
+       54,
+       53,
+       "−1"
+      ],
+      [
+       53,
+       52,
+       "−1"
+      ]
+     ]
+    }
+   ],
+   "visual": [
+    "Point to Sam's jumps on the slide: they go forward.",
+    "Draw the jumps back from 65."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 80,
+     "labels": [
+      50,
+      60,
+      65,
+      70,
+      80
+     ],
+     "marks": [
+      65
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "floor",
+   "picture",
+   "tool"
+  ],
+  "why": "No floor walk on You Do; point to Sam's jumps; visual tool was a hundred chart."
+ },
+ {
+  "id": 3147,
+  "set": {
+   "concrete": [
+    "Build 43: 4 rods and 3 cubes.",
+    "Add 2 rods.",
+    "Add 5 cubes.",
+    "Count what you have."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "b": 25,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 43 on the line.",
+    "Draw 2 jumps of 10.",
+    "Draw 5 jumps of 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 40,
+     "to": 70,
+     "step": 1,
+     "labels": [
+      40,
+      43,
+      70
+     ],
+     "jumps": [
+      [
+       43,
+       53,
+       "+10"
+      ],
+      [
+       53,
+       63,
+       "+10"
+      ],
+      [
+       63,
+       64,
+       "+1"
+      ],
+      [
+       64,
+       65,
+       "+1"
+      ],
+      [
+       65,
+       66,
+       "+1"
+      ],
+      [
+       66,
+       67,
+       "+1"
+      ],
+      [
+       67,
+       68,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit is a question slide; steps and tool label gave 68; the slide already shows the line."
+ },
+ {
+  "id": 3148,
+  "set": {
+   "concrete": [
+    "Build 86: 8 rods and 6 cubes.",
+    "Take away 3 rods.",
+    "Take away 4 cubes.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 86,
+     "b": 34,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 86 on the line.",
+    "Draw 3 jumps back of 10.",
+    "Draw 4 jumps back of 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 90,
+     "step": 1,
+     "labels": [
+      50,
+      86,
+      90
+     ],
+     "jumps": [
+      [
+       86,
+       76,
+       "−10"
+      ],
+      [
+       76,
+       66,
+       "−10"
+      ],
+      [
+       66,
+       56,
+       "−10"
+      ],
+      [
+       56,
+       55,
+       "−1"
+      ],
+      [
+       55,
+       54,
+       "−1"
+      ],
+      [
+       54,
+       53,
+       "−1"
+      ],
+      [
+       53,
+       52,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Exit is a question slide; steps and tool label gave 52; the slide already shows the line."
+ },
+ {
+  "id": 3149,
+  "set": {
+   "concrete": [
+    "Build 56: 5 rods and 6 cubes.",
+    "Take away 2 rods.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 56,
+     "b": 20,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 56 on the line.",
+    "Draw 2 jumps back of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 60,
+     "labels": [
+      30,
+      40,
+      50,
+      56,
+      60
+     ],
+     "marks": [
+      56
+     ],
+     "jumps": [
+      [
+       56,
+       46,
+       "−10"
+      ],
+      [
+       46,
+       36,
+       "−10"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps gave 36; the slide already shows the line."
+ },
+ {
+  "id": 3150,
+  "set": {
+   "concrete": [
+    "Build 37: 3 rods and 7 cubes.",
+    "Add 2 rods.",
+    "Add 2 cubes.",
+    "Count what you have."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 37,
+     "b": 22,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 37 on the line.",
+    "Draw 2 jumps of 10.",
+    "Draw 2 jumps of 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 60,
+     "labels": [
+      30,
+      37,
+      40,
+      50,
+      60
+     ],
+     "marks": [
+      37
+     ],
+     "jumps": [
+      [
+       37,
+       47,
+       "+10"
+      ],
+      [
+       47,
+       57,
+       "+10"
+      ],
+      [
+       57,
+       58,
+       "+1"
+      ],
+      [
+       58,
+       59,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps gave 59; the slide already shows the line."
+ },
+ {
+  "id": 3151,
+  "set": {
+   "concrete": [
+    "Build 49: 4 rods and 9 cubes.",
+    "Take away 2 rods.",
+    "Take away 1 cube.",
+    "Count what is left."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 49,
+     "b": 21,
+     "op": "-"
+    }
+   ],
+   "visual": [
+    "Point to 49 on the line.",
+    "Draw 2 jumps back of 10.",
+    "Draw 1 jump back of 1."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 20,
+     "to": 50,
+     "labels": [
+      20,
+      30,
+      40,
+      49,
+      50
+     ],
+     "marks": [
+      49
+     ],
+     "jumps": [
+      [
+       49,
+       39,
+       "−10"
+      ],
+      [
+       39,
+       29,
+       "−10"
+      ],
+      [
+       29,
+       28,
+       "−1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps gave 28; the slide already shows the line."
+ },
+ {
+  "id": 3152,
+  "set": {
+   "concrete": [
+    "Build 38: 3 rods and 8 cubes.",
+    "Add 2 rods.",
+    "Add 5 cubes. Trade 10 cubes for 1 rod.",
+    "Count what you have."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 38,
+     "b": 25,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to 38 on the line.",
+    "Draw 2 jumps of 10.",
+    "Draw 5 jumps of 1, past 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 30,
+     "to": 70,
+     "labels": [
+      30,
+      38,
+      40,
+      50,
+      60,
+      70
+     ],
+     "marks": [
+      38
+     ],
+     "jumps": [
+      [
+       38,
+       48,
+       "+10"
+      ],
+      [
+       48,
+       58,
+       "+10"
+      ],
+      [
+       58,
+       59,
+       "+1"
+      ],
+      [
+       59,
+       60,
+       "+1"
+      ],
+      [
+       60,
+       61,
+       "+1"
+      ],
+      [
+       61,
+       62,
+       "+1"
+      ],
+      [
+       62,
+       63,
+       "+1"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps gave 63; the slide already shows the line."
+ },
+ {
+  "id": 3156,
+  "set": {
+   "concrete": [
+    "Set a real clock to 8:45.",
+    "Move the long hand around in 5s: 5, 10 ... 45."
+   ],
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the long hand.",
+    "Count in 5s to the long hand: 5, 10 ... 45."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the clock; around, not round."
+ },
+ {
+  "id": 3157,
+  "set": {
+   "concrete": [
+    "Put 2 counters. They are the apples.",
+    "Put 4 more counters.",
+    "Count them all: 6 apples."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; story objects become counters."
+ },
+ {
+  "id": 3160,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 7 equal parts.",
+    "Cover 1 part with yellow cubes.",
+    "Cover 2 more parts with blue cubes.",
+    "Count all the covered parts: 3 sevenths."
+   ],
+   "visual": [
+    "Point to the bar: 7 equal parts.",
+    "Point to the 1 yellow part and the 2 blue parts.",
+    "Count the colored parts: 3. Write 3 over 7."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the shaded bar; fixed 1 parts."
+ },
+ {
+  "id": 3161,
+  "set": {
+   "visual": [
+    "Point to the bar: 7 parts.",
+    "Point to the 2 yellow parts and the 4 blue parts: 6 sevenths.",
+    "Compare with Tiny's 6 over 14."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the shaded bar."
+ },
+ {
+  "id": 3162,
+  "set": {
+   "visual": [
+    "Point to the bar: 9 equal parts.",
+    "Point to the 2 yellow parts and the 4 blue parts.",
+    "Count the colored parts: 6. Write 6 over 9."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the shaded bar."
+ },
+ {
+  "id": 3163,
+  "set": {
+   "visual": [
+    "Point to the 2 parts: 2 fifths and 1 fifth.",
+    "Add the numerators: 2 + 1 = 3.",
+    "Write 3 fifths in the whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model."
+ },
+ {
+  "id": 3164,
+  "set": {
+   "visual": [
+    "Point to the line: 8 equal parts from 0 to 1.",
+    "Point to the jump of 3 eighths.",
+    "Point to the jump of 4 more: it lands on 7 eighths."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the line and the jumps."
+ },
+ {
+  "id": 3165,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 12 equal parts.",
+    "Cover 5 parts with yellow cubes. They are Noor's pizza.",
+    "Cover 1 more part with a blue cube. It is Sara's pizza.",
+    "Count all the covered parts: 6 twelfths."
+   ],
+   "visual": [
+    "Point to the bar: 12 equal parts.",
+    "Point to the 5 yellow parts and the 1 blue part.",
+    "Count the colored parts: 6. Write 6 over 12."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the shaded bar; fixed 1 more parts."
+ },
+ {
+  "id": 3166,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 3 equal parts.",
+    "Cover 1 part with a yellow cube.",
+    "Cover 1 more part with a blue cube.",
+    "Count all the covered parts: 2 thirds."
+   ],
+   "visual": [
+    "Point to the bar: 3 equal parts.",
+    "Point to the yellow part and the blue part.",
+    "Count the colored parts: 2. Write 2 over 3."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "The slide already shows the shaded bar; fixed 1 parts."
+ },
+ {
+  "id": 3167,
+  "set": {
+   "visual": [
+    "Point to the 2 parts: 4 ninths and 3 ninths.",
+    "Add the numerators: 4 + 3 = 7.",
+    "Write 7 ninths in the whole."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the part-whole model."
+ },
+ {
+  "id": 3169,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 8 equal parts.",
+    "Cover 5 parts with yellow cubes.",
+    "Cover 2 more parts with blue cubes.",
+    "Count all the covered parts."
+   ],
+   "visual": [
+    "Draw a bar with 8 equal parts.",
+    "Shade 5, then 2 more in a new color.",
+    "Count the shaded parts. Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Exit is a question slide; steps gave 7 eighths; fixed wording."
+ },
+ {
+  "id": 3170,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 5 equal parts.",
+    "Cover 1 part with a yellow cube.",
+    "Cover 2 more parts with blue cubes.",
+    "Count all the covered parts."
+   ],
+   "visual": [
+    "Point to the bar: 5 equal parts.",
+    "Point to the 1 yellow part and the 2 blue parts.",
+    "Count the colored parts. Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer; the slide shows the bar."
+ },
+ {
+  "id": 3171,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 6 equal parts.",
+    "Cover 1 part with a yellow cube.",
+    "Cover 4 more parts with blue cubes.",
+    "Count all the covered parts."
+   ],
+   "visual": [
+    "Point to the bar of 6 parts on the slide.",
+    "Shade 1 part, then 4 more in a new color.",
+    "Count the shaded parts. Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer; the slide shows the blank bar."
+ },
+ {
+  "id": 3172,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 4 equal parts.",
+    "Cover 1 part with a yellow cube.",
+    "Cover 2 more parts with blue cubes.",
+    "Count all the covered parts."
+   ],
+   "visual": [
+    "Draw a bar with 4 equal parts.",
+    "Shade 1, then 2 more in a new color.",
+    "Count the shaded parts. Circle the matching answer."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer; fixed 1 parts."
+ },
+ {
+  "id": 3173,
+  "set": {
+   "visual": [
+    "Point to the line: 10 equal parts from 0 to 1.",
+    "Point to the jump of 2 tenths.",
+    "Point to the jump of 5 more tenths.",
+    "Read where it lands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide; step gave 7 tenths; the slide already shows the jumps."
+ },
+ {
+  "id": 3174,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 7 equal parts.",
+    "Cover 2 parts, then 3, then 1 in 3 colors.",
+    "Count all the covered parts."
+   ],
+   "visual": [
+    "Point to the bar: 7 equal parts.",
+    "Point to the 2 yellow, 3 blue and 1 green parts.",
+    "Count the colored parts. Write the fraction."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer; the slide shows the bar."
+ },
+ {
+  "id": 3175,
+  "set": {
+   "concrete": [
+    "Take a fraction strip cut into 5 equal parts.",
+    "Cover 2 parts, then 1 more.",
+    "Count the covered parts and all the parts."
+   ],
+   "visual": [
+    "Draw a 5-part bar.",
+    "Shade 2 parts, then 1 more.",
+    "Count the shaded parts and all the parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave the answer and had a question."
+ },
+ {
+  "id": 3176,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "doublenumberline",
+     "top": {
+      "from": 0,
+      "to": 2,
+      "step": 1,
+      "label": "m"
+     },
+     "bottom": {
+      "from": 0,
+      "to": 200,
+      "step": 100,
+      "label": "cm"
+     },
+     "pairs": [
+      [
+       1,
+       100
+      ],
+      [
+       2,
+       200
+      ]
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 200,
+     "parts": [
+      100,
+      100
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools did not match the meter sticks and the 2 bars."
+ },
+ {
+  "id": 3178,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 47,
+     "b": 30,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the bundles tool; the step uses rods and cubes."
+ },
+ {
+  "id": 3180,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 1,
+     "object": "ribbon",
+     "length": 5,
+     "mm": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool was a conversion table; the step draws 1 cm with 10 small marks."
+ },
+ {
+  "id": 3181,
+  "set": {
+   "concrete": [
+    "Lay 10 ten rods along a meter stick.",
+    "Count in 10s: 10, 20 ... 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "countingstick",
+     "step": 10
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "10 cm rulers are not common; rods are 10 cm. Tools now match the steps."
+ },
+ {
+  "id": 3182,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 53,
+     "b": 18,
+     "op": "+"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 53,
+     "b": 18,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools were sticks with the answer and a column grid; the steps use base 10."
+ },
+ {
+  "id": 3183,
+  "set": {
+   "concrete": [
+    "Build 53: 5 rods and 3 cubes.",
+    "Build 18: 1 rod and 8 cubes.",
+    "Put the cubes together. Trade 10 cubes for 1 rod.",
+    "Count: 7 rods and 1 cube is 71."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 53,
+     "b": 18,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Real boxes are not 53 cm and 18 cm; build the numbers with base 10."
+ },
+ {
+  "id": 3184,
+  "set": {
+   "visual": [
+    "Point to the bar: 20 mm and 10 cm.",
+    "Write 20 mm = 2 cm under the 20 mm part.",
+    "Add: 2 cm + 10 cm = 12 cm."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "The slide already shows the bar of 20 mm and 10 cm."
+ },
+ {
+  "id": 3186,
+  "set": {
+   "concrete": [
+    "Build 36 and 47 with rods and cubes.",
+    "Put the 13 cubes together. Trade 10 cubes for 1 rod.",
+    "Count: 8 rods and 3 cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 36,
+     "b": 47,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Point to the ones column: 6 and 7.",
+    "Draw 13 dots. Circle 10 of them.",
+    "Write the 1 ten under the tens column."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "The slide already shows the column chart; tool was sticks with the answer."
+ },
+ {
+  "id": 3187,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 60,
+     "start": 0,
+     "end": 52,
+     "object": "strips"
+    }
+   ],
+   "visual": [
+    "Draw 3 bars end to end: 23, 17 and 12.",
+    "Circle 23 and 17: 40.",
+    "Add 12 to 40."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool now shows the strips on a ruler; circle, not loop."
+ },
+ {
+  "id": 3188,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 15,
+     "start": 0,
+     "end": 12,
+     "object": "ribbon",
+     "mm": true
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool now shows the strips on a ruler."
+ },
+ {
+  "id": 3189,
+  "set": {
+   "concrete": [
+    "Build 34 and 25 with rods and cubes.",
+    "Count the rods: 5 tens. Count the cubes: 9 ones."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 25,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw sticks and dots for 34 and 25.",
+    "Count the sticks, then the dots: 59 cm."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 34,
+     "b": 25,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools did not match base 10 and the sticks and dots drawing."
+ },
+ {
+  "id": 3190,
+  "set": {
+   "concrete": [
+    "Build 48 and 35 with rods and cubes.",
+    "Put the 13 cubes together. Trade 10 cubes for 1 rod.",
+    "Count: 8 rods and 3 cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 48,
+     "b": 35,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was sticks with the answer; the step uses base 10."
+ },
+ {
+  "id": 3193,
+  "set": {
+   "concrete": [
+    "Lay a 54 cm strip on a meter stick.",
+    "Lay a 72 cm strip after it.",
+    "Read how far past 1 m it goes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 150,
+     "start": 0,
+     "end": 54,
+     "object": "strips"
+    }
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: 54 cm and 72 cm.",
+    "Add the parts.",
+    "Split the whole into 100 cm and the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      54,
+      72
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide; steps and tools gave 126 cm."
+ },
+ {
+  "id": 3194,
+  "set": {
+   "concrete": [
+    "Find 50 mm on a ruler. Read the cm.",
+    "Lay an 8 cm strip after it.",
+    "Read where the strip ends."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 5,
+     "object": "ribbon",
+     "length": 15,
+     "mm": true
+    }
+   ],
+   "visual": [
+    "Draw a ruler line. Mark 50 mm.",
+    "Jump on 8 cm.",
+    "Read where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 15,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit is a question slide; steps and tool gave 13 cm; visual tool now a line."
+ },
+ {
+  "id": 3195,
+  "set": {
+   "concrete": [
+    "Lay a 26 cm ribbon on a ruler.",
+    "Lay a 14 cm ribbon after it.",
+    "Read where the ribbons end."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 50,
+     "start": 0,
+     "end": 26,
+     "object": "ribbon"
+    }
+   ],
+   "visual": [
+    "Point to the bar: 26 cm and 14 cm.",
+    "Point to the question mark over the whole.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; step gave 40 cm; the slide shows the bar; tool now a ruler."
+ },
+ {
+  "id": 3196,
+  "set": {
+   "concrete": [
+    "Find 40 mm on a ruler. Read the cm.",
+    "Lay a 5 cm strip after it.",
+    "Read where the strip ends."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "start": 0,
+     "end": 4,
+     "object": "ribbon",
+     "length": 12,
+     "mm": true
+    }
+   ],
+   "visual": [
+    "Draw a ruler line. Mark 40 mm.",
+    "Jump on 5 cm.",
+    "Read where you land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 12,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps and tool gave 9 cm; visual tool now a line."
+ },
+ {
+  "id": 3197,
+  "set": {
+   "concrete": [
+    "Lay a 60 cm strip on a meter stick.",
+    "Lay a 50 cm strip after it.",
+    "Read how far past 1 m it goes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 120,
+     "start": 0,
+     "end": 60,
+     "object": "strips"
+    }
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: 60 cm and 50 cm.",
+    "Add the parts.",
+    "Split the whole into 100 cm and the rest."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      60,
+      50
+     ],
+     "unit": "cm"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps and tools gave 110 cm."
+ },
+ {
+  "id": 3198,
+  "set": {
+   "concrete": [
+    "Cut 3 red paper strips, each 9 cm.",
+    "Cut 2 blue paper strips, each 12 cm.",
+    "Lay all 5 strips end to end.",
+    "Measure the whole with a ruler."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Draw 5 bars end to end. Label each one.",
+    "Circle the red bars, then the blue bars.",
+    "Add each group, then add both."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Extra Practice is a question slide; steps gave totals; sticks become paper strips; circle, not loop."
+ },
+ {
+  "id": 3199,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 60,
+     "b": 30,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool; the step uses rods."
+ },
+ {
+  "id": 3200,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 384,
+     "b": 348,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw both numbers on place value charts.",
+    "Circle the tens: 8 and 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "pvchart",
+     "digits": "384"
+    },
+    {
+     "k": "pvchart",
+     "digits": "348"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tools now show both numbers in the named materials; Circle not Ring."
+ },
+ {
+  "id": 3201,
+  "set": {
+   "concrete": [
+    "Put out 2 coins of 25 dh and 1 coin of 10 dh.",
+    "Count from the biggest: 25, 50, 60."
+   ],
+   "visual": [
+    "Draw the 3 coins in a row, biggest first.",
+    "Write the running total under each coin: 25, 50, 60."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      25,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "There are no bills in this problem; visual tool now shows the coins."
+ },
+ {
+  "id": 3202,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 40,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Removed the place value chart tool; the step uses rods."
+ },
+ {
+  "id": 3203,
+  "set": {
+   "concrete": [
+    "Put out a 50 dh, a 25 dh and a 10 dh coin.",
+    "Count from the biggest: 50, 75, 85."
+   ],
+   "visual": [
+    "Point to the 3 coins on the slide, biggest first.",
+    "Count on: 50, 75, 85."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      50,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "There are no bills in this problem; the slide shows the 3 coins."
+ },
+ {
+  "id": 3204,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "coins": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 100 in 10s.",
+    "Jump +30 from 50.",
+    "Land on 80."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool showed a 50 dh coin, not 5 coins of 10 dh; visual step was muddled."
+ },
+ {
+  "id": 3205,
+  "set": {
+   "concrete": [
+    "Put down 4 QR 1 bills.",
+    "Add 3 more bills.",
+    "Count on from 4: 5, 6, 7."
+   ],
+   "visual": [
+    "Draw 4 bills and 3 bills.",
+    "Count them all."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bills, not notes; visual tool now shows the bills."
+ },
+ {
+  "id": 3206,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 20 dh with play bills and coins.",
+    "Make QR 2 and 15 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 2 and 20 dh and QR 2 and 15 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3207,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 50 dh and QR 7 and 50 dh with play bills and coins.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams.",
+    "Trade 100 dh for a QR 1 bill."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 2 and 50 dh and QR 7 and 50 dh.",
+    "Add the riyals, then the dirhams.",
+    "Trade 100 dh for QR 1.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3208,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 12 dh with play bills and coins.",
+    "Make QR 5 and 20 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 3 and 12 dh and QR 5 and 20 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3209,
+  "set": {
+   "concrete": [
+    "Make QR 6 and 30 dh with play bills and coins.",
+    "Make QR 1 and 41 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 6 and 30 dh and QR 1 and 41 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5,
+      1,
+      1
+     ],
+     "coins": [
+      10,
+      10,
+      10,
+      25,
+      10,
+      5,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows; coins now make each amount."
+ },
+ {
+  "id": 3210,
+  "set": {
+   "concrete": [
+    "Make QR 6 and 55 dh with play bills and coins.",
+    "Make QR 2 and 25 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 6 and 55 dh and QR 2 and 25 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3211,
+  "set": {
+   "concrete": [
+    "Make QR 4 and 50 dh and QR 5 and 75 dh with play bills and coins.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams.",
+    "Trade 100 dh for a QR 1 bill."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 4 and 50 dh and QR 5 and 75 dh.",
+    "Add the riyals, then the dirhams.",
+    "Trade 100 dh for QR 1.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3212,
+  "set": {
+   "concrete": [
+    "Sort: bills in one pile, coins in another.",
+    "Count the bills in riyals.",
+    "Count the coins from the biggest: 25, 50, 60, 65, 66."
+   ],
+   "visual": [
+    "Draw the bills and coins in a row, biggest first.",
+    "Write the running total under each coin."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1
+     ],
+     "coins": [
+      25,
+      25,
+      10,
+      5,
+      1
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bills, not notes; visual tool now shows the bills and coins."
+ },
+ {
+  "id": 3213,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 50 dh with play bills and coins.",
+    "Make QR 3 and 40 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Point to the bar: QR 2 and 50 dh and QR 3 and 40 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total at the top of the bar."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      50,
+      25,
+      10,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows; the slide already shows the bar; bills now make each amount."
+ },
+ {
+  "id": 3214,
+  "set": {
+   "concrete": [
+    "Make QR 6 with play bills. It is Eva's money.",
+    "Make 2 prices with play bills and coins.",
+    "Put the 2 prices together.",
+    "Check that they cost QR 6 or less."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5,
+      1
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of QR 6.",
+    "Draw 2 prices end to end under it.",
+    "Check that they are not longer than QR 6."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bills, not notes; removed questions; there are no QR 2 or QR 3 bills; the dirham line did not match."
+ },
+ {
+  "id": 3215,
+  "set": {
+   "concrete": [
+    "Make QR 4 and 25 dh with play bills and coins.",
+    "Make QR 2 and 30 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 4 and 25 dh and QR 2 and 30 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      25,
+      25,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows; tool now makes each amount."
+ },
+ {
+  "id": 3216,
+  "set": {
+   "concrete": [
+    "Make QR 3 and 20 dh with play bills and coins.",
+    "Make QR 2 and 40 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 3 and 20 dh and QR 2 and 40 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      10,
+      10,
+      25,
+      10,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps",
+   "tool"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows; tool now makes each amount."
+ },
+ {
+  "id": 3217,
+  "set": {
+   "concrete": [
+    "Make QR 5 and 10 dh with play bills and coins.",
+    "Make QR 3 and 45 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 5 and 10 dh and QR 3 and 45 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3218,
+  "set": {
+   "concrete": [
+    "Make QR 1 and 50 dh and QR 1 and 50 dh with play bills and coins.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams.",
+    "Trade 100 dh for a QR 1 bill."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 1 and 50 dh and QR 1 and 50 dh.",
+    "Add the riyals, then the dirhams.",
+    "Trade 100 dh for QR 1.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3219,
+  "set": {
+   "concrete": [
+    "Make QR 2 and 60 dh with play bills and coins.",
+    "Make QR 1 and 30 dh under it.",
+    "Push the bills together. Count the riyals.",
+    "Push the coins together. Count the dirhams."
+   ],
+   "visual": [
+    "Draw a bar with 2 parts: QR 2 and 60 dh and QR 1 and 30 dh.",
+    "Add the riyals, then the dirhams.",
+    "Write the total over the whole bar."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bills, not notes; the visual step now draws the bar the tool shows."
+ },
+ {
+  "id": 3220,
+  "set": {
+   "concrete": [
+    "Make QR 7 and 75 dh with play bills and coins.",
+    "Make QR 1 and 75 dh beside it.",
+    "Put them together. Trade 100 dh for a QR 1 bill.",
+    "Put QR 10 beside it. Check which is more."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5,
+      1,
+      1,
+      1
+     ],
+     "coins": [
+      50,
+      25,
+      50,
+      25
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a bar of QR 10.",
+    "Draw the total of the 2 prices under it.",
+    "Compare the 2 bars."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": "?",
+     "parts": [
+      "QR 7 and 75 dh",
+      "QR 1 and 75 dh"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps and tool gave QR 9 and 50 dh; there is no QR 7 bill."
+ },
+ {
+  "id": 3221,
+  "set": {
+   "concrete": [
+    "Sort: bills in one pile, coins in another.",
+    "Count the bills in riyals.",
+    "Count the coins from the biggest."
+   ],
+   "visual": [
+    "Point to the QR 5 bill on the slide.",
+    "Point to each coin, biggest first.",
+    "Count on the dirhams."
+   ],
+   "visual_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5
+     ],
+     "coins": [
+      50,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice is a question slide; steps gave 85; the slide shows the bill and coins."
+ }
+]

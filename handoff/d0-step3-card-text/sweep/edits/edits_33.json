@@ -1,0 +1,3791 @@
+[
+ {
+  "id": 4820,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 63,
+     "b": 20,
+     "op": "+"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Extra bundles tool did not match the rods and cubes step."
+ },
+ {
+  "id": 4821,
+  "set": {
+   "concrete": [
+    "Put out 6 plates.",
+    "Put 2 cubes on each plate.",
+    "Count in 2s: 2, 4, 6, 8, 10, 12."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step now names the plates that the equal groups tool shows."
+ },
+ {
+  "id": 4823,
+  "set": {
+   "visual": [
+    "Draw a clock with the long hand on 6.",
+    "Shade the half from 12 to 6.",
+    "Write 7:30."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "7:30"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed a fraction circle, not the clock the step draws."
+ },
+ {
+  "id": 4825,
+  "set": {
+   "concrete": [
+    "Lay 5 rods in a line.",
+    "Touch each rod and count in tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 50.",
+    "Jump 10 each time.",
+    "Write a number at each jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 10,
+     "labels": [
+      0,
+      10,
+      20,
+      40
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools did not match rods and the drawn number line; one action per line."
+ },
+ {
+  "id": 4826,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 10,
+     "op": "show"
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "grid",
+     "cols": 10,
+     "rows": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Bundles tools did not match the rod and cubes or the drawn rod."
+ },
+ {
+  "id": 4827,
+  "set": {
+   "visual": [
+    "Point to the 3 egg boxes.",
+    "Count the eggs in 1 box: 10.",
+    "Count the boxes in tens: 10, 20, 30."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 30,
+     "frames": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 3 egg boxes; point to them, ten frame tool fits."
+ },
+ {
+  "id": 4828,
+  "set": {
+   "concrete": [
+    "Put 16 tens counters on 2 ten frames.",
+    "Count the full frames: 100.",
+    "Count the 6 more tens: 60.",
+    "16 tens is 160."
+   ],
+   "visual": [
+    "Draw 16 sticks for 16 tens.",
+    "Circle each group of 10 sticks: 100.",
+    "Count the hundreds, then the tens: 160."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket asides and the wrong circle word; one action per line."
+ },
+ {
+  "id": 4832,
+  "set": {
+   "concrete": [
+    "Put 18 tens counters on 2 ten frames.",
+    "Count the full frames: 100.",
+    "Count the 8 more tens: 80.",
+    "18 tens is 180."
+   ],
+   "visual": [
+    "Draw 18 sticks for 18 tens.",
+    "Circle each group of 10 sticks: 100.",
+    "Count the hundreds, then the tens: 180."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket asides and the wrong circle word; one action per line."
+ },
+ {
+  "id": 4835,
+  "set": {
+   "concrete": [
+    "Put 27 tens counters on 3 ten frames.",
+    "Count the full frames: 100, 200.",
+    "Count the 7 more tens: 70.",
+    "27 tens is 270."
+   ],
+   "visual": [
+    "Draw 27 sticks for 27 tens.",
+    "Circle each group of 10 sticks: 100.",
+    "Count the hundreds, then the tens: 270."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket asides and the wrong circle word; one action per line."
+ },
+ {
+  "id": 4837,
+  "set": {
+   "concrete": [
+    "Put 24 tens counters on 3 ten frames.",
+    "Count the full frames: 100, 200.",
+    "Count on the 4 more tens."
+   ],
+   "visual": [
+    "Point to the 3 ten frames on the slide.",
+    "Circle each full frame: 100.",
+    "Count the hundreds, then the tens."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Removed asides and the wrong circle word; Exit slide answer no longer given."
+ },
+ {
+  "id": 4841,
+  "set": {
+   "concrete": [
+    "Put 4 hundreds counters. They are 40 tens.",
+    "Put 2 tens counters.",
+    "Count the hundreds, then the tens."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pvchart",
+     "digits": "420",
+     "cols": [
+      "H",
+      "T",
+      "O"
+     ],
+     "show": "hidden"
+    }
+   ],
+   "visual": [
+    "Draw 42 sticks for 42 tens.",
+    "Circle each group of 10 sticks.",
+    "Count the circles in hundreds, then the tens."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "math",
+   "tool"
+  ],
+  "why": "42 loose counters is too many; asides removed; Extra Practice answer hidden."
+ },
+ {
+  "id": 4829,
+  "set": {
+   "concrete": [
+    "Build 30 with rods and cubes.",
+    "Build 501 with flats, rods and cubes.",
+    "No loose cubes means a multiple of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 501,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Circle the last digit of each number.",
+    "A 0 at the end means a multiple of 10.",
+    "Sort the numbers into the 2 groups."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      1,
+      30,
+      501,
+      200,
+      89,
+      90
+     ],
+     "groups": [
+      "multiple of 10",
+      "not a multiple of 10"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need flats; tools now match; Circle wording fixed."
+ },
+ {
+  "id": 4839,
+  "set": {
+   "concrete": [
+    "Build 50 with rods and cubes.",
+    "Build 243 with flats, rods and cubes.",
+    "No loose cubes means a multiple of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "b": 243,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Underline the last digit of each number.",
+    "A 0 at the end means a multiple of 10.",
+    "Circle the multiples of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      50,
+      65,
+      700,
+      120,
+      243,
+      510,
+      91,
+      302
+     ],
+     "groups": [
+      "multiple of 10",
+      "not a multiple of 10"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need flats; tools now match; Circle wording fixed."
+ },
+ {
+  "id": 4843,
+  "set": {
+   "concrete": [
+    "Build 70 with rods and cubes.",
+    "Build 806 with flats, rods and cubes.",
+    "No loose cubes means a multiple of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 70,
+     "b": 806,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Underline the last digit of each number.",
+    "A 0 at the end means a multiple of 10.",
+    "Circle the multiples of 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      70,
+      55,
+      300,
+      806
+     ],
+     "groups": [
+      "multiple of 10",
+      "not a multiple of 10"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "3-digit numbers need flats; tools now match; Circle wording fixed."
+ },
+ {
+  "id": 4830,
+  "set": {
+   "concrete": [
+    "Build 50: 5 rods.",
+    "Add 1 more rod.",
+    "Say the new number.",
+    "Keep adding 1 rod to 110."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 50,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 50 to 110.",
+    "Jump 10 each time.",
+    "Write a number at each jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 50,
+     "to": 110,
+     "step": 10,
+     "labels": [
+      50,
+      60,
+      80,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool was a number line, not rods; visual tool now the drawn number line."
+ },
+ {
+  "id": 4831,
+  "set": {
+   "concrete": [
+    "Build 90: 9 rods.",
+    "Add 1 more rod.",
+    "Say the new number.",
+    "Keep adding 1 rod to 150."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 90,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 90 to 150.",
+    "Jump 10 each time.",
+    "Write a number at each jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 90,
+     "to": 150,
+     "step": 10,
+     "labels": [
+      90,
+      140,
+      150
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool was a number line, not rods; visual tool now the drawn number line."
+ },
+ {
+  "id": 4834,
+  "set": {
+   "concrete": [
+    "Build 200: 2 flats.",
+    "Add 1 rod.",
+    "Say the new number.",
+    "Keep adding 1 rod to 260."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 200,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 200 to 260.",
+    "Jump 10 each time.",
+    "Write a number at each jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 200,
+     "to": 260,
+     "step": 10,
+     "labels": [
+      200,
+      210,
+      230,
+      260
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool was a number line, not blocks; visual tool now the drawn number line."
+ },
+ {
+  "id": 4840,
+  "set": {
+   "concrete": [
+    "Build 300: 3 flats.",
+    "Add 1 rod.",
+    "Say the new number.",
+    "Keep adding 1 rod to 400."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 300,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 300 to 400.",
+    "Jump 10 each time.",
+    "Write a number at each jump."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 300,
+     "to": 400,
+     "step": 10,
+     "labels": [
+      300,
+      310,
+      400
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete tool was a number line, not blocks; visual tool now the drawn number line."
+ },
+ {
+  "id": 4833,
+  "set": {
+   "concrete": [
+    "Take bundles of 10 straws.",
+    "Count in 10s to 40.",
+    "Count the bundles: 4."
+   ],
+   "visual": [
+    "Point to the 4 packs of pencils.",
+    "Count in 10s: 10, 20, 30, 40.",
+    "Count the packs: 4."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "picture"
+  ],
+  "why": "40 loose straws too many; bracket aside; slide already shows the 4 packs."
+ },
+ {
+  "id": 4836,
+  "set": {
+   "concrete": [
+    "Put down bundles of 10 sticks.",
+    "Count in tens to 230.",
+    "Count the bundles: 23."
+   ],
+   "visual": [
+    "Draw 2 squares and 3 sticks for 230.",
+    "Cut each square into 10 tens.",
+    "Count all the tens: 23."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 230,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tools did not match the steps; one action per line."
+ },
+ {
+  "id": 4838,
+  "set": {
+   "concrete": [
+    "Lay 6 play coins of 10 dh.",
+    "Touch each coin and count in tens."
+   ],
+   "visual": [
+    "Point to the 6 coins.",
+    "Draw a number line from 0.",
+    "Jump 10 for each coin."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 70,
+     "step": 10,
+     "labels": [
+      0
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given; slide shows the coins; number line tool fixed."
+ },
+ {
+  "id": 4842,
+  "set": {
+   "concrete": [
+    "Lay a QR 10 bill for each week.",
+    "Count in tens to 120.",
+    "Count the bills."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10
+     ],
+     "coins": [],
+     "price": "QR 120"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 120.",
+    "Jump 10 for each week.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given; step now names the bills the tool shows."
+ },
+ {
+  "id": 4844,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Start at 8. Jump 2 to 10.",
+    "Jump 5 more to 15."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions and no start number."
+ },
+ {
+  "id": 4845,
+  "set": {
+   "concrete": [
+    "Build 30: 3 rods.",
+    "Build 45: 4 rods and 5 cubes.",
+    "Build 70: 7 rods.",
+    "Loose cubes means not a multiple of 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 70,
+     "op": "show"
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "Concrete was counting talk; now builds each number with blocks the tool opens."
+ },
+ {
+  "id": 4846,
+  "set": {
+   "concrete": [
+    "Lay 10 rods: 100.",
+    "Cover 6 rods: 60.",
+    "Count the rods you can see: 40."
+   ],
+   "concrete_tool": [
+    {
+     "k": "rod",
+     "n": 10
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Tool showed a flat and a place value chart, not 10 rods; one action per line."
+ },
+ {
+  "id": 4847,
+  "set": {
+   "visual": [
+    "Point to the 3 coins.",
+    "Draw a number line from 0 to 60.",
+    "Jump 25, then 25, then 10."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 coins; point to them."
+ },
+ {
+  "id": 4848,
+  "set": {
+   "concrete": [
+    "Put out 3 plates.",
+    "Put 2 counters on each plate.",
+    "Count in 2s: 2, 4, 6."
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Step now names the plates the equal groups tool shows."
+ },
+ {
+  "id": 4849,
+  "set": {
+   "concrete": [
+    "Put a counter on 24 on a number track.",
+    "Jump the counter 2 boxes at a time.",
+    "Say 26, 28, 30."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 24,
+     "to": 32
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 24,
+     "to": 32,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       24,
+       26,
+       "+2"
+      ],
+      [
+       26,
+       28,
+       "+2"
+      ],
+      [
+       28,
+       30,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Track and number line tools were swapped; one action per line."
+ },
+ {
+  "id": 4850,
+  "set": {
+   "concrete": [
+    "Put 8 counters in a pile.",
+    "Put them on plates, 2 on each plate.",
+    "Count the plates: 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "each": 2,
+     "mode": "group",
+     "answer": 4
+    }
+   ],
+   "visual": [
+    "Point to each plate of 2 blue counters.",
+    "Count the plates: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 2,
+     "total": 8
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Slide shows 4 plates of 2 blue counters; steps and tools now match it."
+ },
+ {
+  "id": 4851,
+  "set": {
+   "concrete": [
+    "Put a counter on 0 on a printed number line.",
+    "Jump the counter 2 at a time.",
+    "Say each number: 2, 4 ... 20."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all"
+    }
+   ],
+   "visual": [
+    "Point to the 10 jumps of 2.",
+    "Say the number at the end of each jump.",
+    "Write 12, 14, 16, 18, 20 in the boxes."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete tool was equal groups; slide already shows the jumps."
+ },
+ {
+  "id": 4852,
+  "set": {
+   "visual": [
+    "Point to the 8 plates.",
+    "Count the counters in 2s: 2, 4 ... 16.",
+    "8 groups of 2 is 16."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 8,
+     "each": 2,
+     "total": 16
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 8 plates of 2; array tool did not match the text."
+ },
+ {
+  "id": 4853,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 194,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the red 4 in the ones place.",
+    "Draw 4 dots in pairs.",
+    "No dot is left over."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Tool was place value counters, not base 10; visual was talk."
+ },
+ {
+  "id": 4867,
+  "set": {
+   "concrete": [
+    "Build 354 with base 10 blocks.",
+    "Look only at the ones: 4 cubes.",
+    "Put the 4 cubes in pairs.",
+    "Check if a cube is left over."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 354,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the 4 in the ones place.",
+    "Draw 4 dots in pairs.",
+    "Check if a dot is left over."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps",
+   "math",
+   "picture"
+  ],
+  "why": "Tool was place value counters; visual was talk; Extra Practice answer was given."
+ },
+ {
+  "id": 4854,
+  "set": {
+   "concrete": [
+    "Put a counter on 72 on a number track.",
+    "Jump on in 2s: 74, 76, 78, 80.",
+    "Put a counter on 106.",
+    "Jump back in 2s: 104, 102, 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 68,
+     "to": 82,
+     "hide": [
+      74,
+      76,
+      78,
+      80
+     ]
+    },
+    {
+     "k": "numbertrack",
+     "from": 108,
+     "to": 98,
+     "hide": [
+      104,
+      102,
+      100
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 68,
+     "to": 82,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      74,
+      76,
+      78,
+      80
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Steps use a number track but the tool opened a number line; one action per line."
+ },
+ {
+  "id": 4855,
+  "set": {
+   "visual": [
+    "Shade 2, 4, 6 ... 30 on the grid.",
+    "Look at the last digit of each shaded number."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "window": [
+      1,
+      30
+     ],
+     "shade": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was a 0 to 20 number line, not the 1 to 30 grid."
+ },
+ {
+  "id": 4856,
+  "set": {
+   "concrete": [
+    "Put a counter on 198 on a number line.",
+    "Jump 2 on: 200.",
+    "Go back to 198. Jump 2 back: 196."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 194,
+     "to": 202,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       198,
+       200,
+       "+2"
+      ],
+      [
+       198,
+       196,
+       "−2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual tool was a place value chart, not the drawn jumps; one action per line."
+ },
+ {
+  "id": 4862,
+  "set": {
+   "concrete": [
+    "Put a counter on 30 on a number line.",
+    "Jump the counter 2 on.",
+    "Go back to 30.",
+    "Jump the counter 2 back."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 26,
+     "to": 34,
+     "step": 1,
+     "labels": "all",
+     "marks": [
+      30
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line with 30 in the middle.",
+    "Draw a jump of 2 each way from 30.",
+    "Write the numbers where the jumps land."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 26,
+     "to": 34,
+     "step": 1,
+     "labels": [
+      30
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit slide answers 32 and 28 were given; tools no longer show them."
+ },
+ {
+  "id": 4857,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Make its ones digit with cubes.",
+    "Put the cubes in pairs.",
+    "No cube left: even. 1 left: odd."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      9
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the even row and the odd row.",
+    "Write each number in its row."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      52,
+      9,
+      772,
+      200,
+      39,
+      261
+     ],
+     "groups": [
+      "even",
+      "odd"
+     ],
+     "sort": "even"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Tools did not match; slide already shows the even and odd table."
+ },
+ {
+  "id": 4858,
+  "set": {
+   "concrete": [
+    "Put a counter on 2 on a number track.",
+    "Jump the counter 2 boxes at a time.",
+    "Say the missing numbers: 8, 10, 14, 16."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 0,
+     "to": 16
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 16,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       2,
+       4,
+       "+2"
+      ],
+      [
+       4,
+       6,
+       "+2"
+      ],
+      [
+       6,
+       8,
+       "+2"
+      ],
+      [
+       8,
+       10,
+       "+2"
+      ],
+      [
+       10,
+       12,
+       "+2"
+      ],
+      [
+       12,
+       14,
+       "+2"
+      ],
+      [
+       14,
+       16,
+       "+2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Track and number line tools were swapped; one action per line."
+ },
+ {
+  "id": 4859,
+  "set": {
+   "concrete": [
+    "Put a counter on 18 on a number track.",
+    "Jump the counter back 2 boxes at a time.",
+    "Say the missing numbers: 14, 10, 8, 4."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numbertrack",
+     "from": 18,
+     "to": 0
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 18,
+     "step": 1,
+     "labels": "all",
+     "jumps": [
+      [
+       18,
+       16,
+       "−2"
+      ],
+      [
+       16,
+       14,
+       "−2"
+      ],
+      [
+       14,
+       12,
+       "−2"
+      ],
+      [
+       12,
+       10,
+       "−2"
+      ],
+      [
+       10,
+       8,
+       "−2"
+      ],
+      [
+       8,
+       6,
+       "−2"
+      ],
+      [
+       6,
+       4,
+       "−2"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Track and number line tools were swapped; one action per line."
+ },
+ {
+  "id": 4860,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build its ones digit with cubes.",
+    "Put the cubes in pairs.",
+    "None left over means a multiple of 2."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      8,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Underline the ones digit of each number.",
+    "Draw dots in pairs for each ones digit.",
+    "No dot left over means a multiple of 2."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording",
+   "steps"
+  ],
+  "why": "Tool was a place value chart, not cubes; circling the ones digit clashed with the task."
+ },
+ {
+  "id": 4861,
+  "set": {
+   "concrete": [
+    "Make 3 with cubes in pairs.",
+    "Make 5 with cubes in pairs.",
+    "Join the 2 left over cubes into a pair.",
+    "Count all the cubes: 8."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Cube tool showed 4 and 4, not 3 and 5; one action per line."
+ },
+ {
+  "id": 4863,
+  "set": {
+   "concrete": [
+    "Put 2 counters on each plate, like the slide.",
+    "Count the plates.",
+    "Count all the counters in 2s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 6,
+     "each": 2,
+     "total": "?",
+     "answer": 12
+    }
+   ],
+   "visual": [
+    "Point to each plate of 2 green counters.",
+    "Draw 6 rows of 2 dots.",
+    "Count the dots in 2s."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 6,
+     "cols": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given; slide already shows 6 plates."
+ },
+ {
+  "id": 4864,
+  "set": {
+   "concrete": [
+    "Put a counter on 80 on a printed number line.",
+    "Jump the counter 2 at a time.",
+    "Write 3 numbers you land on before 100."
+   ],
+   "concrete_tool": [
+    {
+     "k": "numberline",
+     "from": 80,
+     "to": 100,
+     "step": 1,
+     "labels": [
+      80,
+      90,
+      100
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a number line from 80 to 100.",
+    "Mark every 2nd number after 80."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 80,
+     "to": 100,
+     "step": 1,
+     "labels": [
+      80,
+      100
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice example answers were given and shown by the tools."
+ },
+ {
+  "id": 4865,
+  "set": {
+   "concrete": [
+    "Make 5 pairs of cubes: that is 10.",
+    "Add 1 more pair.",
+    "Count all the cubes.",
+    "Do 2 × 15 the same way: 10 pairs, then 5 more pairs."
+   ],
+   "visual": [
+    "Draw 6 groups of 2: 5 groups and 1 more.",
+    "Draw 15 groups of 2: 10 groups and 5 more."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 15,
+     "each": 2,
+     "total": "?",
+     "answer": 30
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answers were given; multiplication chart did not match the drawing."
+ },
+ {
+  "id": 4866,
+  "set": {
+   "concrete": [
+    "Make 8 pairs of cubes.",
+    "Count them in 2s.",
+    "Make 9 pairs of cubes.",
+    "Count them in 2s."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 20.",
+    "Draw 9 jumps of 2 from 0.",
+    "Check if a jump lands on 19."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 20,
+     "step": 1,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Extra Practice answers were given and the number line showed the jumps."
+ },
+ {
+  "id": 4868,
+  "set": {
+   "concrete": [
+    "Put 17 counters on 2 ten frames.",
+    "Take away 7 from the second frame.",
+    "Take away 1 from the first frame.",
+    "Count what is left: 9."
+   ],
+   "visual": [
+    "Draw a number line from 5 to 20.",
+    "Jump back 7 from 17 to 10.",
+    "Jump back 1 more to 9."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Visual now draws the number line the tool shows; one action per line."
+ },
+ {
+  "id": 4869,
+  "set": {
+   "concrete": [
+    "Hold a hexagon pattern block.",
+    "Put a counter on each corner.",
+    "Count the counters: 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "patternblocks",
+     "pieces": [
+      "hexagon"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each corner of the hexagon.",
+    "Count the corners: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shape": "hexagon",
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "wording"
+  ],
+  "why": "Slide already shows the hexagon; tools now match the block and the picture."
+ },
+ {
+  "id": 4870,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "ruler",
+     "unit": "cm",
+     "length": 100,
+     "start": 0,
+     "end": 70
+    }
+   ],
+   "visual": [
+    "Draw a bar for 1 m: 100 cm.",
+    "Draw a shorter bar for the desk: 70 cm.",
+    "The desk is shorter than 1 m."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "compare",
+     "bars": [
+      {
+       "label": "1 m",
+       "value": 100
+      },
+      {
+       "label": "desk",
+       "value": 70
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Ruler was 30 cm and the visual tool was a table, not the 1 m bar."
+ },
+ {
+  "id": 4871,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 2,
+     "mode": "share",
+     "pairs": true
+    }
+   ],
+   "visual": [
+    "Point to the 8 dots.",
+    "Draw a line through the middle.",
+    "Count 1 side: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Extra counters tool on concrete; visual tool showed a bar, not the 8 dots."
+ },
+ {
+  "id": 4872,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 cubes: 20.",
+    "Add 1 tower. Say the total: 25.",
+    "Add 1 more tower. Say the total."
+   ],
+   "visual": [
+    "Draw a number line from 20 to 30.",
+    "Draw jumps of 5.",
+    "Write the number at each jump."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; steps now start at 20."
+ },
+ {
+  "id": 4873,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 10 cubes: 60.",
+    "Add 1 tower. Say the total: 70.",
+    "Add 1 more tower. Say the total."
+   ],
+   "visual": [
+    "Draw a number line from 60 to 80.",
+    "Draw jumps of 10.",
+    "Write the number at each jump."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Removed bracket aside; steps now start at 60."
+ },
+ {
+  "id": 4882,
+  "set": {
+   "concrete": [
+    "Make towers of 5 cubes.",
+    "Add 1 tower at a time.",
+    "Say the total each time."
+   ],
+   "visual": [
+    "Draw a number line from 5 to 40.",
+    "Draw jumps of 5.",
+    "Write the number at each jump."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket aside; one action per line."
+ },
+ {
+  "id": 4883,
+  "set": {
+   "concrete": [
+    "Make towers of 10 cubes.",
+    "Add 1 tower at a time.",
+    "Say the total each time."
+   ],
+   "visual": [
+    "Draw a number line from 10 to 80.",
+    "Draw jumps of 10.",
+    "Write the number at each jump."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Removed bracket aside; one action per line."
+ },
+ {
+  "id": 4874,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a tens and ones chart.",
+    "Write 45 in it.",
+    "Circle the ones column."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Concrete tool was counters not rods and cubes; Circle wording fixed."
+ },
+ {
+  "id": 4876,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 5 cubes: 30.",
+    "Add 1 tower at a time to 65. Say each total.",
+    "Lay 3 rods: 30.",
+    "Add 1 rod at a time to 100. Say each total."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cubes",
+     "towers": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ]
+    },
+    {
+     "k": "rod",
+     "n": 3
+    }
+   ],
+   "visual": [
+    "Draw a 5s line over a 10s line.",
+    "Circle the numbers on both lines."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool",
+   "wording"
+  ],
+  "why": "Cubes could not reach 100; 10s now use rods; Circle wording fixed."
+ },
+ {
+  "id": 4877,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Look at the loose cubes.",
+    "No loose cubes means a multiple of 10."
+   ],
+   "visual": [
+    "Find each number on a 100 square.",
+    "Look at the 10s column.",
+    "Circle the numbers in the 10s column."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "multiples": 10
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Steps checked for 5s, but the task asks for multiples of 10; bracket question removed."
+ },
+ {
+  "id": 4880,
+  "set": {
+   "concrete": [
+    "Build 30: 3 rods.",
+    "Each rod is 2 fives, so 30 is in the 5s.",
+    "Build 25: 2 rods and 5 cubes.",
+    "25 has 5 loose cubes, so it is not in the 10s."
+   ],
+   "visual": [
+    "Shade the 5s on a 100 square.",
+    "Circle the 10s.",
+    "Every circled number is shaded."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "multiples": 5
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps were generic with a bracket question; now test 25 and 30."
+ },
+ {
+  "id": 4885,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Look at the loose cubes.",
+    "0 or 5 loose cubes means a multiple of 5."
+   ],
+   "visual": [
+    "Shade the 5s columns on a 100 square.",
+    "Find each number.",
+    "A number in a shaded column is a multiple of 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "multiples": 5
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket question removed; tool no longer shades non-multiples."
+ },
+ {
+  "id": 4891,
+  "set": {
+   "concrete": [
+    "Build each number with rods and cubes.",
+    "Look at the loose cubes.",
+    "0 or 5 loose cubes means a multiple of 5."
+   ],
+   "visual": [
+    "Shade the 5s columns on a 100 square.",
+    "Find each number.",
+    "A number in a shaded column is a multiple of 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "multiples": 5
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Bracket question removed; tool no longer shades non-multiples."
+ },
+ {
+  "id": 4888,
+  "set": {
+   "concrete": [
+    "Build 90 with rods and cubes.",
+    "Look at the loose cubes.",
+    "Check the rule for 5s and the rule for 10s."
+   ],
+   "visual": [
+    "Shade the 5s columns on a 100 square.",
+    "Circle the 10s column.",
+    "Find 90."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "multiples": 5
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket question removed; steps now fit the one number 90."
+ },
+ {
+  "id": 4878,
+  "set": {
+   "concrete": [
+    "Put a counter on every 5th square of a 1 to 50 square.",
+    "Stack a second counter on every 10th square."
+   ],
+   "visual": [
+    "Shade the 5s on the grid.",
+    "Circle the 10s.",
+    "Look at the 2 columns."
+   ],
+   "visual_tool": [
+    {
+     "k": "hundred",
+     "end": 100,
+     "window": [
+      1,
+      50
+     ],
+     "shade": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Visual tool was a number line, not the 1 to 50 grid; one action per line."
+ },
+ {
+  "id": 4879,
+  "set": {
+   "concrete": [
+    "Lay 10 rods: 100.",
+    "Take away 1 rod at a time. Say each number.",
+    "Build 320: 3 flats and 2 rods.",
+    "Add 5 cubes at a time. Say each number."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 320,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Draw a number line from 100 back to 60.",
+    "Draw jumps of 10 back.",
+    "Draw a number line from 320 to 340.",
+    "Draw jumps of 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 60,
+     "to": 100,
+     "step": 10,
+     "labels": [
+      60,
+      70,
+      100
+     ]
+    },
+    {
+     "k": "numberline",
+     "from": 320,
+     "to": 340,
+     "step": 5,
+     "labels": [
+      320,
+      325
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "tool"
+  ],
+  "why": "320 needs flats; tools now match the blocks and the 2 drawn lines."
+ },
+ {
+  "id": 4881,
+  "set": {
+   "concrete": [
+    "Lay out 4 coins of 10 dh and 4 coins of 5 dh.",
+    "Put the 10 dh coins first.",
+    "Count the 10s: 10, 20, 30, 40.",
+    "Count on the 5s: 45, 50, 55, 60."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 60.",
+    "Jump 10 four times.",
+    "Jump 5 four times to 60."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "id": 4889,
+  "set": {
+   "concrete": [
+    "Lay out 3 coins of 10 dh and 2 coins of 5 dh.",
+    "Put the 10 dh coins first.",
+    "Count the 10s: 10, 20, 30.",
+    "Count on the 5s."
+   ],
+   "visual": [
+    "Draw a number line from 0.",
+    "Jump 10 three times.",
+    "Jump 5 two times."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 50,
+     "step": 5,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer 40 was given; one action per line."
+ },
+ {
+  "id": 4884,
+  "set": {
+   "concrete": [
+    "Lay QR 5 bills one at a time.",
+    "Say each total: 5, 10, 15 ...",
+    "Lay QR 10 bills one at a time.",
+    "Say each total: 10, 20, 30 ..."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "coins": []
+    },
+    {
+     "k": "coins",
+     "bills": [
+      10,
+      10,
+      10,
+      10
+     ],
+     "coins": []
+    }
+   ],
+   "visual": [
+    "Draw a number line from 0 to 50.",
+    "Jump 5 each time.",
+    "Circle the last digit at each landing."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "steps"
+  ],
+  "why": "bills not notes; tools did not match; visual now a picture step."
+ },
+ {
+  "id": 4886,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 455,
+     "to": 475,
+     "step": 5,
+     "labels": "all"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Counting stick tool did not match the drawn number line."
+ },
+ {
+  "id": 4887,
+  "set": {
+   "concrete": [
+    "Write each number on a card.",
+    "Build each number with rods and cubes.",
+    "Sort by the loose cubes: 5, 0 or other."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 35,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 60,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 82,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 100,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 45,
+     "op": "show"
+    },
+    {
+     "k": "base10",
+     "a": 17,
+     "op": "show"
+    }
+   ],
+   "visual": [
+    "Point to the 3 rows of the table.",
+    "Look at the ones digit of each number.",
+    "Write each number in its row."
+   ],
+   "visual_tool": [
+    {
+     "k": "sorter",
+     "items": [
+      35,
+      60,
+      82,
+      100,
+      45,
+      17
+     ],
+     "groups": [
+      "5s, not 10s",
+      "5s and 10s",
+      "neither"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture",
+   "wording"
+  ],
+  "why": "Empty sorter tool; slide already shows the 3-row table."
+ },
+ {
+  "id": 4890,
+  "set": {
+   "concrete": [
+    "Make QR 65 with QR 10 bills and 1 QR 5 bill.",
+    "Put the QR 10 bills in one pile.",
+    "Move 1 QR 10 bill to the QR 5 pile.",
+    "Count each pile."
+   ],
+   "concrete_tool": [
+    {
+     "k": "coins",
+     "bills": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      5
+     ],
+     "coins": []
+    }
+   ],
+   "visual": [
+    "Draw a bar for 65.",
+    "Split it into 2 parts.",
+    "Write a 10s number in one part.",
+    "Write a number ending in 5 in the other part."
+   ],
+   "visual_tool": [
+    {
+     "k": "barmodel",
+     "mode": "partwhole",
+     "whole": 65,
+     "parts": [
+      "?",
+      "?"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answers were given; bills not notes; bar showed the answer."
+ },
+ {
+  "id": 4892,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 46,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual tool showed place value counters, not sticks and dots on a tens and ones mat."
+ },
+ {
+  "id": 4893,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 57,
+     "b": 36,
+     "op": "+"
+    }
+   ],
+   "visual": [
+    "Draw an open number line from 57.",
+    "Jump +30 to 87.",
+    "Jump +6 to 93."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Extra bundles tool; visual lines were not one action each."
+ },
+ {
+  "id": 4894,
+  "set": {
+   "visual": [
+    "Point to the long hand on 6.",
+    "Point to the short hand between 10 and 11.",
+    "Shade the half from 12 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "10:30"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the clock; tool showed a fraction circle."
+ },
+ {
+  "id": 4895,
+  "set": {
+   "visual": [
+    "Draw a number line from 0 to 70.",
+    "Jump 25, 25, 10, then 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "numberline",
+     "from": 0,
+     "to": 70,
+     "step": 5,
+     "labels": [
+      0,
+      25,
+      50,
+      60,
+      65
+     ],
+     "jumps": [
+      [
+       0,
+       25,
+       "+25"
+      ],
+      [
+       25,
+       50,
+       "+25"
+      ],
+      [
+       50,
+       60,
+       "+10"
+      ],
+      [
+       60,
+       65,
+       "+5"
+      ]
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Visual lines were not sentences; tool line did not start at 0."
+ },
+ {
+  "id": 4896,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 6
+    }
+   ],
+   "visual": [
+    "Point to each counter on the plate.",
+    "Count them: 1 to 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "countmat",
+     "n": 6,
+     "kind": "counter",
+     "layout": "array"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed a share and cube towers; slide already shows the plate of 6."
+ },
+ {
+  "id": 4897,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each plate.",
+    "Count the counters on each plate: 4, 4, 3.",
+    "Write the number under each plate."
+   ],
+   "visual_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "counter",
+       "n": 4,
+       "color": "blue"
+      },
+      {
+       "kind": "counter",
+       "n": 4,
+       "color": "blue"
+      },
+      {
+       "kind": "counter",
+       "n": 3,
+       "color": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed 3 equal groups of 4 and 11 counters, not 4, 4 and 3."
+ },
+ {
+  "id": 4899,
+  "set": {
+   "visual": [
+    "Point to the 3 plates.",
+    "Count 5 on each plate.",
+    "Count in 5s: 5, 10, 15."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 5,
+     "total": 15
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 3 plates of 5; point to them."
+ },
+ {
+  "id": 4900,
+  "set": {
+   "visual": [
+    "Point to the 5 dice.",
+    "Count the 4 spots on each die.",
+    "Write 4 + 4 + 4 + 4 + 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 4,
+     "total": 20,
+     "item": "spots"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 5 dice; point to them."
+ },
+ {
+  "id": 4904,
+  "set": {
+   "visual": [
+    "Point to the 4 bags.",
+    "Count the 3 apples in each bag.",
+    "Write 3 + 3 + 3 + 3 = 12."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": 12,
+     "item": "apples"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 4 bags; point to them."
+ },
+ {
+  "id": 4905,
+  "set": {
+   "visual": [
+    "Point to the 4 plates.",
+    "Count the counters on 1 plate: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": 12
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 4 plates; point to them."
+ },
+ {
+  "id": 4906,
+  "set": {
+   "visual": [
+    "Point to the 4 bags.",
+    "Count the apples in 1 bag: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": 20,
+     "item": "apples"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 4 bags; point to them."
+ },
+ {
+  "id": 4901,
+  "set": {
+   "concrete": [
+    "Build each picture with cubes on plates.",
+    "Make each plate a cube tower.",
+    "Same heights means equal groups."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      2
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      3,
+      2
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      1,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Point to each plate.",
+    "Write the number of counters under it.",
+    "Circle the letter when all the numbers match."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "wording",
+   "tool",
+   "picture"
+  ],
+  "why": "Bracket aside and a question; tool showed only C."
+ },
+ {
+  "id": 4902,
+  "set": {
+   "concrete": [
+    "Hold up the card 4 equal groups of 5.",
+    "Put out 4 cups.",
+    "Put 5 counters in each cup.",
+    "Find the picture that matches."
+   ],
+   "visual": [
+    "Point to each picture.",
+    "Count the groups first.",
+    "Count 1 group next.",
+    "Draw a line to the matching words."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 5,
+     "total": 20
+    },
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 4,
+     "total": 16
+    },
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 4,
+     "total": 20
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "56 loose counters at once is too many; slide already shows the pictures."
+ },
+ {
+  "id": 4911,
+  "set": {
+   "concrete": [
+    "Hold up the card 3 equal groups of 4.",
+    "Put out 3 cups.",
+    "Put 4 counters in each cup.",
+    "Find the picture that matches."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": "?",
+     "answer": 12
+    }
+   ],
+   "visual": [
+    "Point to each picture.",
+    "Count the groups first.",
+    "Count 1 group next.",
+    "Draw a line to the matching words."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": 12
+    },
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 3,
+     "total": 9
+    },
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": 12
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "33 loose counters at once is too many; slide already shows the pictures."
+ },
+ {
+  "id": 4903,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 12,
+     "groups": 3,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Point to the 3 circles.",
+    "Draw 1 dot in each circle until you have 12 dots.",
+    "Count the dots in 1 circle: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 3,
+     "each": 4,
+     "total": 12
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 3 circles; sharing tool fits dealing."
+ },
+ {
+  "id": 4907,
+  "set": {
+   "visual": [
+    "Draw 1 coin in each circle on the slide.",
+    "Keep going until all 6 coins are drawn.",
+    "Count the coins in 1 circle: 2."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 circles; draw the coins in them."
+ },
+ {
+  "id": 4908,
+  "set": {
+   "visual": [
+    "Point to the 5 empty plates.",
+    "Count the counters on them: 0."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 5,
+     "each": 0,
+     "total": 0
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 5 empty plates; bar tool did not match."
+ },
+ {
+  "id": 4909,
+  "set": {
+   "concrete": [
+    "Give 12 counters and 4 plates.",
+    "Put 3 on each plate.",
+    "Count all the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": "?",
+     "answer": 12
+    }
+   ],
+   "visual": [
+    "Draw 3 dots in each circle.",
+    "Count in 3s."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 3,
+     "total": "?",
+     "answer": 12
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Exit slide answer 12 was given and shown by the tools."
+ },
+ {
+  "id": 4910,
+  "set": {
+   "concrete": [
+    "Build A with cubes: towers of 4, 4 and 4.",
+    "Build B with cubes: towers of 2, 4 and 3.",
+    "Compare the heights."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      2,
+      4,
+      3
+     ]
+    }
+   ],
+   "visual": [
+    "Count the counters on each plate.",
+    "Write the number under each plate.",
+    "Check if the numbers are all the same."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given; bracket asides; tools did not match."
+ },
+ {
+  "id": 4914,
+  "set": {
+   "concrete": [
+    "Build A with cubes: towers of 5, 5 and 5.",
+    "Build B with cubes: towers of 4, 5 and 4.",
+    "Compare the heights."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      5,
+      5
+     ]
+    },
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      5,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Count the counters on each plate.",
+    "Write the number under each plate.",
+    "Check if the numbers are all the same."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given; bracket asides; tools did not match."
+ },
+ {
+  "id": 4912,
+  "set": {
+   "concrete": [
+    "Build the array: 2 rows of 4 counters.",
+    "Push each column of 2 apart.",
+    "Count the counters in 2s."
+   ],
+   "visual": [
+    "Circle each column of 2 on the slide.",
+    "Write 2 under each circle.",
+    "Count in 2s."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 2,
+     "total": "?",
+     "answer": 8
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice total was given; circle the columns on the slide array."
+ },
+ {
+  "id": 4913,
+  "set": {
+   "concrete": [
+    "Build 5 rows of 3 counters.",
+    "Add 1 counter to each row.",
+    "Count the new counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 3
+    }
+   ],
+   "visual": [
+    "Point to the 5 rows of 3 dots.",
+    "Draw 1 more dot in each row in a new color.",
+    "Count the new color."
+   ],
+   "visual_tool": [
+    {
+     "k": "array",
+     "rows": 5,
+     "cols": 4,
+     "split": 3
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Extra Practice answer was given; slide already shows 5 rows of 3."
+ },
+ {
+  "id": 4936,
+  "set": {
+   "concrete": [
+    "Build 45: 4 rods and 5 cubes.",
+    "Add 8 cubes.",
+    "Exchange 10 cubes for 1 rod: 53."
+   ],
+   "visual": [
+    "Draw a number line from 45 to 55.",
+    "Jump 5 from 45 to 50.",
+    "Jump 3 more to 53."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Lines had two actions; material not named; visual line was not a drawing step."
+ },
+ {
+  "id": 4937,
+  "set": {
+   "concrete": [
+    "Put 4 hundreds counters on a place value chart.",
+    "Put 6 ones counters on it.",
+    "The tens column is empty: write 0."
+   ],
+   "visual": [
+    "Point to the 4 hundreds counters.",
+    "Point to the empty tens column.",
+    "Point to the 6 ones counters."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the chart with counters; point to it."
+ },
+ {
+  "id": 4938,
+  "set": {
+   "visual": [
+    "Point to the 3 coins.",
+    "Draw a number line from 0 to 80.",
+    "Jump 50, then 25, then 5."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 3 coins; point to them."
+ },
+ {
+  "id": 4939,
+  "set": {
+   "visual": [
+    "Point to the long hand on 6.",
+    "Shade the half of the clock from 12 to 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 4940,
+  "set": {
+   "visual": [
+    "Draw 4 rows of 3 dots.",
+    "Count the dots: 12."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual line had two actions."
+ },
+ {
+  "id": 4941,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 3 rods.",
+    "Count the rods: 12 tens.",
+    "12 tens is 120."
+   ],
+   "visual": [
+    "Draw 4 groups of 3 sticks.",
+    "Count the sticks: 12 tens.",
+    "12 tens is 120."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside and two facts in one line."
+ },
+ {
+  "id": 4942,
+  "set": {
+   "concrete": [
+    "Make 2 groups of 23: 2 rods and 3 cubes in each.",
+    "Count the rods: 4 tens.",
+    "Count the cubes: 6 ones.",
+    "4 tens and 6 ones is 46."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "Concrete second line was counting talk with no action."
+ },
+ {
+  "id": 4943,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 24: 2 rods and 4 cubes in each.",
+    "Put all the cubes together: 16 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes: 96."
+   ],
+   "visual": [
+    "Draw a part-whole model: 24 splits into 20 and 4.",
+    "Multiply each part by 4: 80 and 16.",
+    "Add the 2 products: 96."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside; lines had two actions each."
+ },
+ {
+  "id": 4944,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 26: 2 rods and 6 cubes in each.",
+    "Put all the cubes together: 18 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes: 78."
+   ],
+   "visual": [
+    "Draw a part-whole model: 26 splits into 20 and 6.",
+    "Multiply each part by 3: 60 and 18.",
+    "Add the 2 products: 78."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside; lines had two actions each."
+ },
+ {
+  "id": 4945,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 15: 1 rod and 5 cubes in each.",
+    "Put all the cubes together: 20 cubes.",
+    "Exchange each 10 cubes for 1 rod.",
+    "Count the rods and cubes: 60."
+   ],
+   "visual": [
+    "Draw a part-whole model: 15 splits into 10 and 5.",
+    "Multiply each part by 4: 40 and 20.",
+    "Add the 2 products: 60."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Bracket aside said 1 tens; 20 ones make 2 tens, not 1."
+ },
+ {
+  "id": 4946,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 32: 3 rods and 2 cubes in each.",
+    "Put all the cubes together: 10 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods: 16 tens is 160."
+   ],
+   "visual": [
+    "Point to each row of the chart.",
+    "Count the rows: 5.",
+    "Count 1 row: 3 tens and 2 ones is 32."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Concrete lines were crowded; slide already shows the 5 rows."
+ },
+ {
+  "id": 4947,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 14: 1 rod and 4 cubes in each.",
+    "Put all the cubes together: 16 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes: 56."
+   ],
+   "visual": [
+    "Point to the 10 and the 4 under 14.",
+    "Multiply each part by 4: 40 and 16.",
+    "Add the 2 products: 56."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture"
+  ],
+  "why": "Lines had two actions; slide already shows the partition."
+ },
+ {
+  "id": 4948,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 25: 2 rods and 5 cubes in each.",
+    "Put all the cubes together: 15 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count: 7 rods and 5 cubes is 75, not 615."
+   ],
+   "visual": [
+    "Draw a tens and ones chart.",
+    "Draw 6 sticks in tens and 15 dots in ones.",
+    "Circle 10 dots and draw 1 more stick: 75."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Visual said 60 in the tens column; lines had two actions."
+ },
+ {
+  "id": 4949,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 23: 2 rods and 3 cubes in each.",
+    "Put all the cubes together: 15 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes: 115."
+   ],
+   "visual": [
+    "Draw a part-whole model: 23 splits into 20 and 3.",
+    "Multiply each part by 5: 100 and 15.",
+    "Add the 2 products: 115."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket aside; lines had two actions each."
+ },
+ {
+  "id": 4950,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 17: 1 rod and 7 cubes in each.",
+    "Put all the cubes together: 21 cubes.",
+    "Exchange each 10 cubes for 1 rod.",
+    "Count the rods and cubes: 51."
+   ],
+   "visual": [
+    "Draw a part-whole model: 17 splits into 10 and 7.",
+    "Multiply each part by 3: 30 and 21.",
+    "Add the 2 products: 51."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Bracket aside said 1 tens; 21 ones make 2 tens, not 1."
+ },
+ {
+  "id": 4951,
+  "set": {
+   "concrete": [
+    "Make a group of 22: 2 rods and 2 cubes.",
+    "Keep making groups of 22 until you have 88.",
+    "Count the groups: 4."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 88.",
+    "Jump 22 at a time: 22, 44, 66, 88.",
+    "Count the jumps: 4."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Material not named; visual line had two actions."
+ },
+ {
+  "id": 4952,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 27: 2 rods and 7 cubes in each.",
+    "Put all the cubes together: 21 cubes.",
+    "Exchange each 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 27 splits into 20 and 7.",
+    "Multiply each part by 3.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Exit slide answers were given; bracket aside; two actions per line."
+ },
+ {
+  "id": 4953,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 45: 4 rods and 5 cubes in each.",
+    "Put all the cubes together: 15 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 45 splits into 40 and 5.",
+    "Multiply each part by 3.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Exit slide answer was given; bracket aside; two actions per line."
+ },
+ {
+  "id": 4954,
+  "set": {
+   "concrete": [
+    "Make 3 groups of 24: 2 rods and 4 cubes in each.",
+    "Put all the cubes together: 12 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 24 splits into 20 and 4.",
+    "Multiply each part by 3.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice answers were given; bracket aside."
+ },
+ {
+  "id": 4955,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 35: 3 rods and 5 cubes in each.",
+    "Put all the cubes together: 20 cubes.",
+    "Exchange each 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 35 splits into 30 and 5.",
+    "Multiply each part by 4.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice answers were given; 20 ones make 2 tens, not 1."
+ },
+ {
+  "id": 4956,
+  "set": {
+   "concrete": [
+    "Make 4 groups of 34: 3 rods and 4 cubes in each.",
+    "Put all the cubes together: 16 cubes.",
+    "Exchange 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 34 splits into 30 and 4.",
+    "Multiply each part by 4.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice answers were given; bracket aside."
+ },
+ {
+  "id": 4957,
+  "set": {
+   "concrete": [
+    "Make 5 groups of 25: 2 rods and 5 cubes in each.",
+    "Put all the cubes together: 25 cubes.",
+    "Exchange each 10 cubes for 1 rod.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw a part-whole model: 25 splits into 20 and 5.",
+    "Multiply each part by 5.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice answers were given; 25 ones make 2 tens, not 1."
+ },
+ {
+  "id": 4958,
+  "set": {
+   "concrete": [
+    "Pick 3 digit cards from 1, 2 and 5.",
+    "Make a 2-digit number and a 1-digit number.",
+    "Build that many groups with rods and cubes.",
+    "Count the rods and cubes."
+   ],
+   "visual": [
+    "Draw the part-whole model for your 2-digit number.",
+    "Multiply each part by your 1-digit number.",
+    "Add the 2 products."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions each."
+ },
+ {
+  "id": 4915,
+  "set": {
+   "concrete": [
+    "Make 4 towers of 5 cubes.",
+    "Count in 5s: 5, 10, 15, 20."
+   ],
+   "visual": [
+    "Draw 4 rows of 5 dots.",
+    "Count the dots in 5s."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Concrete line had two actions."
+ },
+ {
+  "id": 4916,
+  "set": {
+   "concrete": [
+    "Take 30 cubes.",
+    "Snap them into towers of 10.",
+    "Count the towers: 3."
+   ],
+   "visual": [
+    "Draw a number line from 0 to 30.",
+    "Jump 10 at a time.",
+    "Count the jumps: 3."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions and the visual was not a sentence."
+ },
+ {
+  "id": 4917,
+  "set": {
+   "visual": [
+    "Write XI in big letters.",
+    "Draw 1 stick of 10 under the X.",
+    "Draw 1 dot under the I.",
+    "Count: 11."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Visual was writing and adding, not a picture step."
+ },
+ {
+  "id": 4918,
+  "set": {
+   "concrete": [
+    "Build 72 with 7 rods and 2 cubes.",
+    "Exchange 1 rod for 10 cubes.",
+    "Take away 4 rods and 8 cubes.",
+    "Count what is left: 24."
+   ],
+   "visual": [
+    "Draw a number line from 48 to 72.",
+    "Jump 2 to 50, 20 to 70, then 2 to 72.",
+    "Add the jumps: 24."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions; visual was not a sentence."
+ },
+ {
+  "id": 4919,
+  "set": {
+   "visual": [
+    "Draw 3 circles with 3 sticks of 10 in each.",
+    "Count in 10s: 90."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word circles."
+ },
+ {
+  "id": 4920,
+  "set": {
+   "visual": [
+    "Point to the part-whole model.",
+    "Write 20 in one part.",
+    "Write 4 in the other part."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows the part-whole model with 24; visual was not an action."
+ },
+ {
+  "id": 4921,
+  "set": {
+   "visual": [
+    "Draw 2 circles with 4 dots in each.",
+    "Count the dots: 8."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Use the word circles."
+ },
+ {
+  "id": 4922,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 3 tens counters.",
+    "Count in tens: 10, 20 ... 90."
+   ],
+   "visual": [
+    "Draw 3 bars of 30.",
+    "Count in 30s: 30, 60, 90."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Lines had two actions."
+ },
+ {
+  "id": 4923,
+  "set": {
+   "concrete": [
+    "Put 2 tens counters and 4 ones counters in a row on a tens and ones chart.",
+    "Make 2 rows like this.",
+    "Count the ones: 8.",
+    "Count the tens: 4 tens is 40."
+   ],
+   "visual": [
+    "Draw a rectangle 2 tall, split into 20 and 4.",
+    "Write 40 and 8 in the parts.",
+    "Add the 2 parts: 48."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides and crowded lines."
+ },
+ {
+  "id": 4924,
+  "set": {
+   "concrete": [
+    "Put 3 tens counters and 1 ones counter in a row on a tens and ones chart.",
+    "Make 3 rows like this.",
+    "Count the ones: 3.",
+    "Count the tens: 9 tens is 90."
+   ],
+   "visual": [
+    "Draw a rectangle 3 tall, split into 30 and 1.",
+    "Write 90 and 3 in the parts.",
+    "Add the 2 parts: 93."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides, 1 ones, and crowded lines."
+ },
+ {
+  "id": 4925,
+  "set": {
+   "concrete": [
+    "Put 2 tens counters and 2 ones counters in a row on a tens and ones chart.",
+    "Make 4 rows like this.",
+    "Count the ones: 8.",
+    "Count the tens: 8 tens is 80."
+   ],
+   "visual": [
+    "Draw a rectangle 4 tall, split into 20 and 2.",
+    "Write 80 and 8 in the parts.",
+    "Add the 2 parts: 88."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides and crowded lines."
+ },
+ {
+  "id": 4927,
+  "set": {
+   "concrete": [
+    "Put 3 tens counters and 2 ones counters in a row on a tens and ones chart.",
+    "Make 3 rows like this.",
+    "Count the ones: 6.",
+    "Count the tens: 9 tens is 90."
+   ],
+   "visual": [
+    "Draw a rectangle 3 tall, split into 30 and 2.",
+    "Write 90 and 6 in the parts.",
+    "Add the 2 parts: 96."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides and crowded lines."
+ },
+ {
+  "id": 4928,
+  "set": {
+   "concrete": [
+    "Put 3 tens counters and 3 ones counters in a row on a tens and ones chart.",
+    "Make 3 rows like this.",
+    "Count the ones: 9.",
+    "Count the tens: 9 tens is 90."
+   ],
+   "visual": [
+    "Draw a rectangle 3 tall, split into 30 and 3.",
+    "Write 90 and 9 in the parts.",
+    "Add the 2 parts: 99."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Bracket asides and crowded lines."
+ },
+ {
+  "id": 4930,
+  "set": {
+   "concrete": [
+    "Put 2 tens counters and 3 ones counters in a row on a tens and ones chart.",
+    "Make 2 rows like this.",
+    "Count the ones.",
+    "Count the tens."
+   ],
+   "visual": [
+    "Draw a rectangle 2 tall, split into 20 and 3.",
+    "Write the product in each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Exit slide answers were given; bracket asides."
+ },
+ {
+  "id": 4931,
+  "set": {
+   "concrete": [
+    "Put 1 tens counter and 4 ones counters in a row on a tens and ones chart.",
+    "Make 2 rows like this.",
+    "Count the ones.",
+    "Count the tens."
+   ],
+   "visual": [
+    "Draw a rectangle 2 tall, split into 10 and 4.",
+    "Write the product in each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Exit slide answer was given; bracket asides and 1 tens."
+ },
+ {
+  "id": 4932,
+  "set": {
+   "concrete": [
+    "Put 2 tens counters and 1 ones counter in a row on a tens and ones chart.",
+    "Make 4 rows like this.",
+    "Count the ones.",
+    "Count the tens."
+   ],
+   "visual": [
+    "Draw a rectangle 4 tall, split into 20 and 1.",
+    "Write the product in each part.",
+    "Add the 2 parts."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Extra Practice answers were given; bracket asides."
+ },
+ {
+  "id": 4926,
+  "set": {
+   "concrete": [
+    "Make 2 rows of 3 tens counters and 4 ones counters.",
+    "Count the ones: 8.",
+    "Count the tens: 6 tens is 60.",
+    "60 and 8 is 68, not 14."
+   ],
+   "visual": [
+    "Draw a rectangle 2 tall, split into 30 and 4.",
+    "Write 60 and 8 in the parts.",
+    "Add the 2 parts: 68."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Material not named; lines were not actions."
+ },
+ {
+  "id": 4929,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 1 tens counter and 3 ones counters.",
+    "Count them: 39.",
+    "Take away the 9 ones counters.",
+    "Count what is left: 30."
+   ],
+   "visual": [
+    "Draw a bar with 3 parts of 13.",
+    "Write 39 for the whole.",
+    "Jump back 9 from 39 to 30 on a number line."
+   ]
+  },
+  "kinds": [
+   "steps",
+   "wording"
+  ],
+  "why": "39 loose counters is too many; visual lines were not actions."
+ },
+ {
+  "id": 4933,
+  "set": {
+   "concrete": [
+    "Make 2 rows of 4 tens counters and 3 ones counters.",
+    "Count the ones, then the tens.",
+    "Make 4 rows of 1 tens counter and 2 ones counters.",
+    "Count the ones, then the tens."
+   ],
+   "visual": [
+    "Draw a rectangle 2 tall, split into 40 and 3.",
+    "Draw a rectangle 4 tall, split into 10 and 2.",
+    "Write the product in each part.",
+    "Add the parts of each rectangle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answers were given; lines were not one action."
+ },
+ {
+  "id": 4934,
+  "set": {
+   "concrete": [
+    "Make 5 rows of 1 tens counter and 1 ones counter.",
+    "Make 2 rows of 4 tens counters and 1 ones counter.",
+    "Make 3 rows of 2 tens counters and 3 ones counters.",
+    "Count the tens and ones in each."
+   ],
+   "visual": [
+    "Draw a rectangle 3 tall, split into 20 and 3.",
+    "Write the product in each part.",
+    "Add the parts. Compare the total with 66."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer 69 was given; lines were not one action."
+ },
+ {
+  "id": 4935,
+  "set": {
+   "concrete": [
+    "Make 3 rows of 2 tens counters: 60.",
+    "Add ones counters to make 69.",
+    "Put the same number of ones in each row.",
+    "Count the ones in 1 row."
+   ],
+   "visual": [
+    "Draw a rectangle 3 tall, split into 20 and a blank part.",
+    "Write 60 in the 20 part.",
+    "Write 9 in the blank part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Extra Practice answer was given; a question in the steps."
+ }
+]
