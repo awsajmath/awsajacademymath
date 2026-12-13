@@ -248,6 +248,81 @@
     ]
    },
    "fix": "tool: counters -> cubes"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on 19 on a 0 to 20 number track.",
+     "Move it 13 times back. Count each move.",
+     "Read where it stops: 6."
+    ],
+    "visual": [
+     "Draw 13 jumps back from 19.",
+     "Tick a tally mark for each jump.",
+     "Write where you end: 6."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 13 jumps back from 19.",
+     "Make a tally mark for each jump.",
+     "Write where you end: 6."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on 18 on a 0 to 20 number track.",
+     "Move it 5 times back. Count each move.",
+     "Read where it stops: 13."
+    ],
+    "visual": [
+     "Draw 5 jumps back from 18.",
+     "Tick a tally mark for each jump.",
+     "Write where you end: 13."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 5 jumps back from 18.",
+     "Make a tally mark for each jump.",
+     "Write where you end: 13."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on 5 on a 0 to 20 number track.",
+     "Move it 7 times on. Count each move.",
+     "Read where it stops: 12."
+    ],
+    "visual": [
+     "Draw 7 jumps forwards from 5.",
+     "Tick a tally mark for each jump.",
+     "Write where you end: 12."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 7 jumps forwards from 5.",
+     "Make a tally mark for each jump.",
+     "Write where you end: 12."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g1-add-by-making-10": [
@@ -2623,6 +2698,29 @@
     ]
    },
    "fix": "loose30: 45 loose counters -> cube sticks of 5"
+  },
+  {
+   "slide": 22,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each fact with counters in groups of 5.",
+     "20: 4 groups (true). 50: 10 groups (true).",
+     "15: 3 groups, not 5. 40: 8 groups, not 9."
+    ],
+    "visual": [
+     "Count the jumps of 5 on a number line for each fact.",
+     "Tick the true ones."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Count the jumps of 5 on a number line for each fact.",
+     "Check the true ones."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g1-draw-pictograms-1-1": [
@@ -4009,6 +4107,26 @@
     ]
    },
    "fix": "fold 5 parts -> printed fifths strip"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on each shaded part of a paper triangle.",
+     "Count the counters: 3."
+    ],
+    "visual": [
+     "Tick each shaded part as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each shaded part as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g1-numbers-to-20": [
@@ -4710,6 +4828,29 @@
     ]
    },
    "fix": "fold 5 parts -> printed fifths strip; tool -> fraction strips"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape from paper.",
+     "Fold or cut it into its parts.",
+     "Check: 4 parts? Same size? 1 colored? Keep those."
+    ],
+    "visual": [
+     "Write the number of parts under each shape.",
+     "Tick the shapes with 4 equal parts."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the number of parts under each shape.",
+     "Check the shapes with 4 equal parts."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g1-solve-one-step-word-problems-within-20-using-bar-models": [
@@ -5480,6 +5621,31 @@
     ]
    },
    "fix": "tools: cubes concrete, fraction bar visual"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cut out the parts of each paper shape.",
+     "Lay the parts on top of each other.",
+     "Match: equal. Do not match: not equal."
+    ],
+    "visual": [
+     "Draw each shape.",
+     "Put a tick on the shapes with equal parts.",
+     "Circle A and C."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw each shape.",
+     "Put a check mark on the shapes with equal parts.",
+     "Circle A and C."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g1-use-a-place-value-chart": [
@@ -8720,6 +8886,29 @@
     ]
    },
    "fix": "visual tool to tally (text is tally marks)"
+  },
+  {
+   "slide": 22,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build towers from the table: Bus 4, Car 6, Walk 3.",
+     "Stand each tower by its bar.",
+     "The Walk bar is taller than its tower."
+    ],
+    "visual": [
+     "Tick each bar that matches the table.",
+     "Ring the bar that does not match."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check each bar that matches the table.",
+     "Ring the bar that does not match."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-draw-pictograms": [
@@ -10842,6 +11031,156 @@
     ]
    },
    "fix": "visual tool to ten frames"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build a cube with straws and clay balls (or use the 3D tool).",
+     "Mark each straw as you count it: 12. Each ball: 8."
+    ],
+    "visual": [
+     "Draw the cube. Tick each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the cube. Check off each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build a square-based pyramid with straws and clay balls (or use the 3D tool).",
+     "Mark each straw as you count it: 8. Each ball: 5."
+    ],
+    "visual": [
+     "Draw the square-based pyramid. Tick each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the square-based pyramid. Check off each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build a rectangular prism with straws and clay balls (or use the 3D tool).",
+     "Mark each straw as you count it: 12. Each ball: 8."
+    ],
+    "visual": [
+     "Draw the rectangular prism. Tick each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangular prism. Check off each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a pyramid. Count its edges with a finger: 8.",
+     "We did not build it to know."
+    ],
+    "visual": [
+     "Draw the pyramid. Tick each edge."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the pyramid. Check off each edge."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build a triangular pyramid with straws and clay balls (or use the 3D tool).",
+     "Mark each straw as you count it: 6. Each ball: 4."
+    ],
+    "visual": [
+     "Draw the triangular pyramid. Tick each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the triangular pyramid. Check off each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build a triangular prism with straws and clay balls (or use the 3D tool).",
+     "Mark each straw as you count it: 9. Each ball: 6."
+    ],
+    "visual": [
+     "Draw the triangular prism. Tick each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the triangular prism. Check off each edge as you count it.",
+     "Dot each corner as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build a cube with straws and balls.",
+     "Count: 12 straws, 8 balls. Find that kit."
+    ],
+    "visual": [
+     "Draw a cube. Tick the edges, dot the corners."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a cube. Check off the edges. Dot the corners."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-make-connections": [
@@ -11128,6 +11467,26 @@
     ]
    },
    "fix": "tool_mismatch: visual tool -> 100 square to match text"
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a hexagon pattern block.",
+     "Touch each side as you count: 6."
+    ],
+    "visual": [
+     "Draw the hexagon. Tick each side as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the hexagon. Check off each side as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-measure-mass-in-grams": [
@@ -12171,6 +12530,28 @@
     ]
    },
    "fix": "tool_mismatch: visual number line -> 2 equal bars"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put 6 counters on a plate.",
+     "Move each one off as you count: 1 to 6."
+    ],
+    "visual": [
+     "Draw 6 dots.",
+     "Tick each dot as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 6 dots.",
+     "Check off each dot as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-multiply-by-3": [
@@ -13363,6 +13744,26 @@
     ]
    },
    "fix": "loose30: counters -> place value counters"
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a hexagon pattern block. Run a finger along each side.",
+     "Count: 6."
+    ],
+    "visual": [
+     "Draw a hexagon. Tick each side as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a hexagon. Check off each side as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-partition-a-rectangle-into-rows-and-columns-of-squares": [
@@ -13902,6 +14303,26 @@
     ]
    },
    "fix": "fold: fifths -> printed fraction strip"
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with 5 straws.",
+     "Count the straws: 5."
+    ],
+    "visual": [
+     "Draw the shape. Tick each side."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the shape. Check off each side."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-recognise-and-describe-2d-shapes": [
@@ -14027,9 +14448,123 @@
        "vertices"
       ]
      }
+    ],
+    "visual": [
+     "Put a dot on one vertex. Check off each side as you go around once.",
+     "Write 3 by the shape, then the name: triangle."
     ]
    },
-   "fix": "tool_mismatch: visual dot paper -> triangle with sides and vertices"
+   "fix": "tool_mismatch: visual dot paper -> triangle with sides and vertices",
+   "fix2": " | ['tick']"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a shape card like the picture (or make it on a geoboard).",
+     "Put a counter on each side as you trace it: 5 counters.",
+     "5 straight sides: it is a pentagon."
+    ],
+    "visual": [
+     "Put a dot on one vertex. Tick each side as you go round once.",
+     "Write 5 by the shape, then the name: pentagon."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot on one vertex. Check off each side as you go around once.",
+     "Write 5 by the shape, then the name: pentagon."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the hexagon on a geoboard.",
+     "Counter on each side: 6. Counter on each vertex: 6."
+    ],
+    "visual": [
+     "Tick the sides, dot the vertices. Count both."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off the sides. Dot the vertices. Count both."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a shape card like the picture (or make it on a geoboard).",
+     "Put a counter on each side as you trace it: 4 counters.",
+     "4 straight sides: it is a quadrilateral."
+    ],
+    "visual": [
+     "Put a dot on one vertex. Tick each side as you go round once.",
+     "Write 4 by the shape, then the name: quadrilateral."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot on one vertex. Check off each side as you go around once.",
+     "Write 4 by the shape, then the name: quadrilateral."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Pentagon card: counters on the sides, then on the vertices.",
+     "Count both: 5 and 5."
+    ],
+    "visual": [
+     "Tick the sides, dot the vertices."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off the sides. Dot the vertices."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a shape card like the picture (or make it on a geoboard).",
+     "Put a counter on each side as you trace it: 6 counters.",
+     "6 straight sides: it is a hexagon."
+    ],
+    "visual": [
+     "Put a dot on one vertex. Tick each side as you go round once.",
+     "Write 6 by the shape, then the name: hexagon."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot on one vertex. Check off each side as you go around once.",
+     "Write 6 by the shape, then the name: hexagon."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-record-the-measurement-data-in-a-table": [
@@ -14289,6 +14824,46 @@
     ]
    },
    "fix": "tool_mismatch: concrete -> lined-up lengths; visual -> bars"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Give 4 children a card each: 9, 9, 10, 9.",
+     "Stand up if your card says 9: 3 children."
+    ],
+    "visual": [
+     "Tick each 9 in the table. Count the ticks: 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each 9 in the table. Count the check marks: 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Give 4 children a card each: 5, 7, 4, 7.",
+     "Stand up if your card says 7: 2 children."
+    ],
+    "visual": [
+     "Tick each 7 in the table. Count: 2."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each 7 in the table. Count: 2."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-represent-numbers-to-100": [
@@ -14339,6 +14914,30 @@
     ]
    },
    "fix": "loose30: 35 loose counters -> cube sticks of 10"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Take 15 sweets (counters) and 3 paper rings.",
+     "Deal 1 into each ring, again and again, until none are left.",
+     "Count 1 ring: 5."
+    ],
+    "visual": [
+     "Bar model: 15 on top, 3 equal parts below.",
+     "Write 5 in each part: 5 + 5 + 5 = 15."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Take 15 counters and 3 paper rings. The counters are the candies.",
+     "Deal 1 into each ring, again and again, until none are left.",
+     "Count 1 ring: 5."
+    ]
+   },
+   "fix": "leftover: sweets",
+   "fix2": "['sweets']"
   }
  ],
  "g2-show-measurement-data-on-a-line-plot": [
@@ -14849,6 +15448,26 @@
    },
    "fix": "floor line -> desk number line",
    "floor": true
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Write the 5 numbers on cards: 4, 6, 4, 5, 4.",
+     "Pick out the 4s: 3 cards."
+    ],
+    "visual": [
+     "Tick each 4 in the list. Count the ticks: 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each 4 in the list. Count the check marks: 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g2-solve-longer-by-problems-using-bar-models": [
@@ -19460,6 +20079,356 @@
     ]
    },
    "fix": "tool: number line -> base10"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 4 strips of paper as a rectangle: 8, 5, 8, 5 cm.",
+     "Walk a finger around and say each side.",
+     "Add the 4 strips: 26 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: 10 − 7 = 3.",
+     "Lay all 6 strips end to end in a line. Measure: 38 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 7 + 3 + 3 + 6 + 10 + 9."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 7 + 3 + 3 + 6 + 10 + 9."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: 8 − 5 = 3 and 2 + 4 = 6.",
+     "Lay all 6 strips end to end in a line. Measure: 28 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 5 + 2 + 3 + 4 + 8 + 6."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 5 + 2 + 3 + 4 + 8 + 6."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: 10 − 6 = 4 and 8 − 3 = 5.",
+     "Lay all 6 strips end to end in a line. Measure: 36 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 6 + 3 + 4 + 5 + 10 + 8."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 6 + 3 + 4 + 5 + 10 + 8."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 4 strips of paper as a rectangle: 15, 12, 15, 12 cm.",
+     "Walk a finger around and say each side.",
+     "Add the 4 strips: 54 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 4 strips of paper as a rectangle: 9, 6, 9, 6 m.",
+     "Walk a finger around and say each side.",
+     "Add the 4 strips: 30 m."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 4 strips of paper as a rectangle: 6, 4, 6, 4 cm.",
+     "Walk a finger around and say each side.",
+     "Add the 4 strips: 20 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 16,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: 8 − 5 = 3.",
+     "Lay all 6 strips end to end in a line. Measure: 40 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 7 + 5 + 5 + 3 + 12 + 8."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 7 + 5 + 5 + 3 + 12 + 8."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: the 2 sides of the U are both 4.",
+     "Lay all 8 strips end to end in a line. Measure: 40 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 3 + 4 + 3 + 4 + 3 + 7 + 9 + 7."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 3 + 4 + 3 + 4 + 3 + 7 + 9 + 7."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: 11 − 7 = 4.",
+     "Lay all 6 strips end to end in a line. Measure: 38 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 7 + 2 + 4 + 6 + 11 + 8."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 7 + 2 + 4 + 6 + 11 + 8."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 4 strips of paper as a rectangle: 7, 5, 7, 5 cm.",
+     "Walk a finger around and say each side.",
+     "Add the 4 strips: 24 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: none, every side has a number.",
+     "Lay all 6 strips end to end in a line. Measure: 32 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 4 + 3 + 5 + 4 + 9 + 7."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 4 + 3 + 5 + 4 + 9 + 7."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws or strips, one strip for each side.",
+     "Find the missing side: 11 − 5 = 6 and 10 − 4 = 6.",
+     "Lay all 6 strips end to end in a line. Measure: 42 cm."
+    ],
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Tick each side as you add: 5 + 4 + 6 + 6 + 11 + 10."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the outline with a colored pencil.",
+     "Write the missing length on its side.",
+     "Check off each side as you add: 5 + 4 + 6 + 6 + 11 + 10."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 22,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 4 strips of paper as a rectangle: 10, 4, 10, 4 feet.",
+     "Walk a finger around and say each side.",
+     "Add the 4 strips: 28 feet."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper.",
+     "Write a number on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-calculate-with-money-us-dollars-cents": [
@@ -19685,6 +20654,32 @@
     ]
    },
    "fix": "big4: number line rounding -> hands-on place value counters"
+  },
+  {
+   "slide": 23,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 6,004 with place value counters.",
+     "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens, then 1 ten for 10 ones.",
+     "Take away 729: 5,275."
+    ],
+    "visual": [
+     "Use the column grid.",
+     "Line up 729 under H T O.",
+     "Add 5,275 + 729 to check."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 6,004 with place value counters.",
+     "Exchange 1 thousand for 10 hundreds. Take away 7 hundreds.",
+     "Exchange 1 hundred for 10 tens. Take away 2 tens.",
+     "Exchange 1 ten for 10 ones. Take away 9 ones: 5,275."
+    ]
+   },
+   "fix": "leftover: thousands exchange",
+   "fix2": "['thousands exchange']"
   }
  ],
  "g3-compare-amounts-of-money": [
@@ -20514,6 +21509,28 @@
    },
    "fix": "floor line -> desk number line; tool coins -> number line",
    "floor": true
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws: 2 straws of 5 cm and 2 of 3 cm.",
+     "Lay the straws end to end. Measure: 16 cm."
+    ],
+    "visual": [
+     "Draw the rectangle. Write 5, 3, 5, 3 on the sides.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle. Write 5, 3, 5, 3 on the sides.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-compare-and-order-mixed-numbers": [
@@ -20567,6 +21584,53 @@
    },
    "fix": "floor line -> counters on desk number line",
    "floor": true
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Take 3 paper strips cut into fourths.",
+     "Shade 2 whole strips and 1 fourth.",
+     "Count: 2 wholes and 1 fourth."
+    ],
+    "visual": [
+     "Tick each full bar.",
+     "Count the parts in the last bar."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each full bar.",
+     "Count the parts in the last bar."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each row with half strips.",
+     "Count the full strips, then the half."
+    ],
+    "visual": [
+     "Tick each full bar.",
+     "Write wholes and 1 half for each row.",
+     "Compare the wholes."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each full bar.",
+     "Write wholes and 1 half for each row.",
+     "Compare the wholes."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-compare-and-order-non-unit-fractions": [
@@ -22120,11 +23184,12 @@
    "new": {
     "concrete": [
      "Build 5,236 with place value counters: 5 thousands, 2 hundreds, 3 tens, 6 ones.",
-     "Exchange 1 ten (or 1 hundred) for 10 when you need more.",
+     "You need more hundreds. Exchange 1 thousand for 10 hundreds.",
      "Take away 1,415. Count what is left: 3,821."
     ]
    },
-   "fix": "big4: base 10 blocks -> place value counters"
+   "fix": "big4: base 10 blocks -> place value counters",
+   "fix2": " | ['thousands exchange']"
   },
   {
    "slide": 4,
@@ -22218,6 +23283,50 @@
     ]
    },
    "fix": "fold: fifths -> printed fraction strip"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay 2 thirds strips end to end.",
+     "Touch each part: 1 third, 2 thirds, 1, 1 and 1 third, 1 and 2 thirds, 2."
+    ],
+    "visual": [
+     "Draw a line from 0 to 2 in thirds.",
+     "Write each number under its tick."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a line from 0 to 2 in thirds.",
+     "Write each number under its tick mark."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay a whole strip, then a fourths strip.",
+     "Count 2 fourths, 3 fourths, 1, then the next fourth."
+    ],
+    "visual": [
+     "Draw a line from 0 to 2 in fourths.",
+     "Jump from 1 to the next tick."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a line from 0 to 2 in fourths.",
+     "Jump from 1 to the next tick mark."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-describe-position-using-coordinates": [
@@ -22245,6 +23354,55 @@
    },
    "fix": "floor walk -> counter on desk number line",
    "floor": true
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on each vertex.",
+     "Read each one: across, then up.",
+     "Tick each vertex when done."
+    ],
+    "visual": [
+     "Draw the arrows for A.",
+     "Write A, B, C, D with their pairs.",
+     "Look: A and C have the same x."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put a counter on each vertex.",
+     "Read each one: across, then up.",
+     "Check off each vertex when done."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on each point.",
+     "Read each one: across, then up.",
+     "Tick each point when done."
+    ],
+    "visual": [
+     "Draw the arrows for each point.",
+     "Write the 4 pairs."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put a counter on each point.",
+     "Read each one: across, then up.",
+     "Check off each point when done."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-describe-translation-on-a-grid": [
@@ -22392,7 +23550,7 @@
    "new": {
     "concrete": [
      "Build 4,215 with place value counters: 4 thousands, 2 hundreds, 1 ten, 5 ones.",
-     "Exchange 1 ten (or 1 hundred) for 10 when you need more.",
+     "Exchange 1 hundred for 10 tens. Then exchange 1 thousand for 10 hundreds.",
      "Take away 1,342. Count what is left: 2,873."
     ],
     "concrete_tool": [
@@ -22402,7 +23560,8 @@
      }
     ]
    },
-   "fix": "big4: base 10 blocks -> place value counters; tool to pvchart"
+   "fix": "big4: base 10 blocks -> place value counters; tool to pvchart",
+   "fix2": " | ['thousands exchange']"
   },
   {
    "slide": 8,
@@ -22972,6 +24131,103 @@
     ]
    },
    "fix": "big4: add hands-on place value counters"
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a pentagon with 5 straws.",
+     "Count the straws: 5."
+    ],
+    "visual": [
+     "Draw a pentagon. Tick each side as you count.",
+     "5 ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a pentagon. Check off each side as you count.",
+     "5 check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build 4,300 with place value counters.",
+     "Exchange each thousand for 10 hundreds: 43 hundreds in all.",
+     "Count the hundreds: 43. 4,300 ÷ 100 = 43."
+    ],
+    "visual": [
+     "Draw 4,300 in a Th H T O chart.",
+     "Divide by 100: every digit moves 2 places right.",
+     "Read: 43."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Build 4,300 with place value counters: 4 thousands, 3 hundreds.",
+     "Exchange 1 thousand for 10 hundreds. 1 thousand is 10 hundreds.",
+     "4 thousands is 40 hundreds. 40 + 3 = 43 hundreds. 4,300 ÷ 100 = 43."
+    ]
+   },
+   "fix": "leftover: thousands exchange",
+   "fix2": "['thousands exchange']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build 8,000 with place value counters.",
+     "Exchange each thousand for 10 hundreds: 80 hundreds in all.",
+     "Count the hundreds: 80. 8,000 ÷ 100 = 80."
+    ],
+    "visual": [
+     "Draw 8,000 in a Th H T O chart.",
+     "Divide by 100: every digit moves 2 places right.",
+     "Read: 80."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Build 8,000 with place value counters: 8 thousands.",
+     "Exchange 1 thousand for 10 hundreds. 1 thousand is 10 hundreds.",
+     "8 thousands is 80 hundreds. 8,000 ÷ 100 = 80."
+    ]
+   },
+   "fix": "leftover: thousands exchange",
+   "fix2": "['thousands exchange']"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build 7,000 with place value counters.",
+     "Exchange each thousand for 10 hundreds: 70 hundreds in all.",
+     "Count the hundreds: 70. 7,000 ÷ 100 = 70."
+    ],
+    "visual": [
+     "Draw 7,000 in a Th H T O chart.",
+     "Divide by 100: every digit moves 2 places right.",
+     "Read: 70."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Build 7,000 with place value counters: 7 thousands.",
+     "Exchange 1 thousand for 10 hundreds. 1 thousand is 10 hundreds.",
+     "7 thousands is 70 hundreds. 7,000 ÷ 100 = 70."
+    ]
+   },
+   "fix": "leftover: thousands exchange",
+   "fix2": "['thousands exchange']"
   }
  ],
  "g3-efficient-subtraction": [
@@ -23410,6 +24666,28 @@
     ]
    },
    "fix": "fold: ninths -> printed fraction strips; tool to fractionstrips"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put 6 cubes in a row. Make 2 of them red.",
+     "Count all: 6. Count red: 2."
+    ],
+    "visual": [
+     "Number each part 1 to 6.",
+     "Tick the shaded parts."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Number each part 1 to 6.",
+     "Check off the shaded parts."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-equivalent-fractions-on-a-number-line": [
@@ -31645,6 +32923,28 @@
    },
    "fix": "floor walk -> counters on desk number line",
    "floor": true
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws: 2 of 6 cm and 2 of 3 cm.",
+     "Lay them end to end: 18 cm."
+    ],
+    "visual": [
+     "Draw the rectangle. Write 6, 3, 6, 3 on the sides.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle. Write 6, 3, 6, 3 on the sides.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-order-numbers-to-10000": [
@@ -32285,6 +33585,28 @@
     ]
    },
    "fix": "big4: named place value counters"
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay a string round the rectangle.",
+     "Measure the string: 18 cm."
+    ],
+    "visual": [
+     "Write the length on every side.",
+     "Tick each side as you add."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the length on every side.",
+     "Check off each side as you add."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-patterns-on-the-multiplication-table": [
@@ -32564,6 +33886,304 @@
     ]
    },
    "fix": "tools: concrete cubes; visual area model (14 = 10 + 4, doubled)"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 5 cm and 2 of 3 cm.",
+     "Lay them end to end in a line: 5 + 3 + 5 + 3.",
+     "Measure the line: 16 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 5, 3, 5, 3 on the sides.",
+     "Tick each side as you add. Or: 5 + 3 = 8, double it: 16."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 5, 3, 5, 3 on the sides.",
+     "Check off each side as you add. Or: 5 + 3 = 8, double it: 16."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws. Lay the 2 long straws side by side.",
+     "They are the same length: 5 cm."
+    ],
+    "visual": [
+     "Draw the rectangle. Mark the 2 long sides with a tick.",
+     "Same tick, same length."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle. Mark the 2 long sides with a tick mark.",
+     "Same tick mark, same length."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 5 cm and 2 of 4 cm.",
+     "Lay them end to end in a line: 5 + 4 + 5 + 4.",
+     "Measure the line: 18 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 5, 4, 5, 4 on the sides.",
+     "Tick each side as you add. Or: 5 + 4 = 9, double it: 18."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 5, 4, 5, 4 on the sides.",
+     "Check off each side as you add. Or: 5 + 4 = 9, double it: 18."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 8 cm and 2 of 4 cm.",
+     "Lay them end to end in a line: 8 + 4 + 8 + 4.",
+     "Measure the line: 24 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 8, 4, 8, 4 on the sides.",
+     "Tick each side as you add. Or: 8 + 4 = 12, double it: 24."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 8, 4, 8, 4 on the sides.",
+     "Check off each side as you add. Or: 8 + 4 = 12, double it: 24."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 7 cm and 2 of 5 cm.",
+     "Lay them end to end in a line: 7 + 5 + 7 + 5.",
+     "Measure the line: 24 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 7, 5, 7, 5 on the sides.",
+     "Tick each side as you add. Or: 7 + 5 = 12, double it: 24."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 7, 5, 7, 5 on the sides.",
+     "Check off each side as you add. Or: 7 + 5 = 12, double it: 24."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 9 cm and 2 of 2 cm.",
+     "Lay them end to end in a line: 9 + 2 + 9 + 2.",
+     "Measure the line: 22 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 9, 2, 9, 2 on the sides.",
+     "Tick each side as you add. Or: 9 + 2 = 11, double it: 22."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 9, 2, 9, 2 on the sides.",
+     "Check off each side as you add. Or: 9 + 2 = 11, double it: 22."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 10 cm and 2 of 3 cm.",
+     "Lay them end to end in a line: 10 + 3 + 10 + 3.",
+     "Measure the line: 26 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 10, 3, 10, 3 on the sides.",
+     "Tick each side as you add. Or: 10 + 3 = 13, double it: 26."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 10, 3, 10, 3 on the sides.",
+     "Check off each side as you add. Or: 10 + 3 = 13, double it: 26."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 6 cm and 2 of 2 cm.",
+     "Lay them end to end in a line: 6 + 2 + 6 + 2.",
+     "Measure the line: 16 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 6, 2, 6, 2 on the sides.",
+     "Tick each side as you add. Or: 6 + 2 = 8, double it: 16."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 6, 2, 6, 2 on the sides.",
+     "Check off each side as you add. Or: 6 + 2 = 8, double it: 16."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 15 m and 2 of 6 m.",
+     "Lay them end to end in a line: 15 + 6 + 15 + 6.",
+     "Measure the line: 42 m."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 15, 6, 15, 6 on the sides.",
+     "Tick each side as you add. Or: 15 + 6 = 21, double it: 42."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 15, 6, 15, 6 on the sides.",
+     "Check off each side as you add. Or: 15 + 6 = 21, double it: 42."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 7 cm and 2 of 4 cm.",
+     "Lay them end to end in a line: 7 + 4 + 7 + 4.",
+     "Measure the line: 22 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 7, 4, 7, 4 on the sides.",
+     "Tick each side as you add. Or: 7 + 4 = 11, double it: 22."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 7, 4, 7, 4 on the sides.",
+     "Check off each side as you add. Or: 7 + 4 = 11, double it: 22."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 9 cm and 2 of 4 cm.",
+     "Lay them end to end in a line: 9 + 4 + 9 + 4.",
+     "Measure the line: 26 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 9, 4, 9, 4 on the sides.",
+     "Tick each side as you add. Or: 9 + 4 = 13, double it: 26."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 9, 4, 9, 4 on the sides.",
+     "Check off each side as you add. Or: 9 + 4 = 13, double it: 26."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 12 cm and 2 of 3 cm.",
+     "Lay them end to end in a line: 12 + 3 + 12 + 3.",
+     "Measure the line: 30 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 12, 3, 12, 3 on the sides.",
+     "Tick each side as you add. Or: 12 + 3 = 15, double it: 30."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 12, 3, 12, 3 on the sides.",
+     "Check off each side as you add. Or: 12 + 3 = 15, double it: 30."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws or strips: 2 of 7 cm and 2 of 3 cm.",
+     "Lay them end to end in a line: 7 + 3 + 7 + 3.",
+     "Measure the line: 20 cm."
+    ],
+    "visual": [
+     "Draw the rectangle on grid paper. Write 7, 3, 7, 3 on the sides.",
+     "Tick each side as you add. Or: 7 + 3 = 10, double it: 20."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle on grid paper. Write 7, 3, 7, 3 on the sides.",
+     "Check off each side as you add. Or: 7 + 3 = 10, double it: 20."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-perimeter-of-polygons": [
@@ -32661,6 +34281,149 @@
     ]
    },
    "fix": "fold false alarm (halving a string); visual tool perimeter (planned) -> geoboard"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a square card on a rhombus card.",
+     "Sides match, corners do not."
+    ],
+    "visual": [
+     "Mark equal sides with ticks.",
+     "Draw a square corner in each angle that fits."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Mark equal sides with tick marks.",
+     "Draw a square corner in each angle that fits."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws cut to length; lay them end to end in a line and measure the line.",
+     "Count: 3 + 10 + 6 + 10 = 29 cm."
+    ],
+    "visual": [
+     "Put a dot at a start corner.",
+     "Tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at a start corner.",
+     "Check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws cut to length; lay them end to end in a line and measure the line.",
+     "Count: 6 + 6 + 4 + 8 + 4 = 28 cm."
+    ],
+    "visual": [
+     "Put a dot at a start corner.",
+     "Tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at a start corner.",
+     "Check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws cut to length; lay them end to end in a line and measure the line.",
+     "Count: 7 + 7 + 5 = 19 cm."
+    ],
+    "visual": [
+     "Put a dot at a start corner.",
+     "Tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at a start corner.",
+     "Check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Color equal sides the same color.",
+     "Write 12 on the bottom and 4 on the other point side.",
+     "Add all 5 sides: 39 cm."
+    ],
+    "visual": [
+     "Put a dot at a start corner.",
+     "Tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at a start corner.",
+     "Check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws cut to length; lay them end to end in a line and measure the line.",
+     "Count: 8 + 8 + 6 = 22 cm."
+    ],
+    "visual": [
+     "Put a dot at a start corner.",
+     "Tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at a start corner.",
+     "Check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-perimeter-of-rectilinear-shapes": [
@@ -32746,6 +34509,31 @@
     ]
    },
    "fix": "loose30: 35 counters -> printed strip; tool to barmodel"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Measure each side of the 4 shape cards with a paper strip.",
+     "Check the corners with a square corner.",
+     "All sides and all angles equal: A and C."
+    ],
+    "visual": [
+     "Mark equal sides with a tick.",
+     "Mark equal angles with an arc.",
+     "Circle the shapes with all ticks and all arcs the same."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Mark equal sides with a tick mark.",
+     "Mark equal angles with an arc.",
+     "Circle the shapes with all tick marks and all arcs the same."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-pounds-tens-ones-and-pence-us-dollars-cents": [
@@ -33417,6 +35205,231 @@
    },
    "fix": "floor walk -> desk number line",
    "floor": true
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with straws.",
+     "Count the straws: 5."
+    ],
+    "visual": [
+     "Trace it. Tick each side.",
+     "5 ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace it. Check off each side.",
+     "5 check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with 3 straws.",
+     "3 sides, 3 corners: a triangle."
+    ],
+    "visual": [
+     "Trace it. Tick each side: 3.",
+     "Tri means 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace it. Check off each side: 3.",
+     "Tri means 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape with straws. Count the straws.",
+     "4 straws and closed: a quadrilateral."
+    ],
+    "visual": [
+     "Trace each shape. Tick each side.",
+     "Circle the shapes with 4 ticks and no gaps."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace each shape. Check off each side.",
+     "Circle the shapes with 4 check marks and no gaps."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape on a geoboard or with straws.",
+     "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
+     "Check the clues: 4 sides, 4 right angles, opposite sides equal. It is a rectangle."
+    ],
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick mark. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape on a geoboard or with straws.",
+     "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
+     "Check the clues: 4 equal sides, no right angles. It is a rhombus."
+    ],
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick mark. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape with straws. Count the straws.",
+     "Keep the shapes with 4 straight sides."
+    ],
+    "visual": [
+     "Trace each shape. Tick each side.",
+     "Circle the shapes with 4 ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace each shape. Check off each side.",
+     "Circle the shapes with 4 check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape on a geoboard or with straws.",
+     "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
+     "Check the clues: 4 sides, 1 pair of parallel sides. It is a trapezoid."
+    ],
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick mark. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape on a geoboard or with straws.",
+     "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
+     "Check the clues: 4 equal sides, 4 right angles. It is a square."
+    ],
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick mark. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape on a geoboard or with straws.",
+     "Fold a paper corner to test for right angles. Lay a ruler on the sides to compare lengths.",
+     "Check the clues: 2 pairs of parallel sides, opposite sides equal, no right angles. It is a parallelogram."
+    ],
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace the shape. Mark equal sides with the same tick mark. Mark right angles with a small square.",
+     "Read the marks to name it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 2 shapes with 4 straws each: a square and a kite.",
+     "Make 2 shapes with 3 and 5 straws."
+    ],
+    "visual": [
+     "Draw them on dot paper.",
+     "Tick the sides to check."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw them on dot paper.",
+     "Check off each side as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-related-facts-multiplication-and-division": [
@@ -36943,6 +38956,28 @@
    },
    "fix": "floor walk -> desk number line",
    "floor": true
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a pentagon with 5 straws.",
+     "Count the straws: 5."
+    ],
+    "visual": [
+     "Draw a pentagon. Tick each side.",
+     "5 ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a pentagon. Check off each side.",
+     "5 check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-subtract-two-4-digit-numbers-more-than-one-exchange": [
@@ -38749,6 +40784,28 @@
     ]
    },
    "fix": "fold: tenths -> printed fraction strip; tool to fractionstrips"
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws: 2 of 8 cm and 2 of 3 cm.",
+     "Lay them end to end: 22 cm."
+    ],
+    "visual": [
+     "Draw the rectangle. Write 8, 3, 8, 3 on the sides.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the rectangle. Write 8, 3, 8, 3 on the sides.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-the-3-6-and-9-times-tables": [
@@ -39217,6 +41274,53 @@
     ]
    },
    "fix": "big4/loose: 60 hundred counters -> thousands counters"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 4 ten frames of hundred counters.",
+     "Each full frame is 10 hundreds: 10, 20, 30, 40.",
+     "Exchange each frame for 1 thousand cube: 4."
+    ],
+    "visual": [
+     "Draw 4 frames.",
+     "Write 10 hundreds under each frame.",
+     "40 hundreds = 4 thousands."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Fill a ten frame with 10 hundreds counters.",
+     "Exchange them for 1 thousands counter: 10 hundreds = 1 thousand.",
+     "Point to each group of 10 hundreds on the slide. Put out 1 thousands counter each time: 4."
+    ]
+   },
+   "fix": "leftover: thousands exchange",
+   "fix2": "['thousands exchange']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 3 ten frames of hundred counters.",
+     "Exchange each full frame for 1 thousand cube: 3 cubes."
+    ],
+    "visual": [
+     "Draw 3 frames and write 10 hundreds under each.",
+     "10, 20, 30 hundreds = 3 thousands = 3,000."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make 3 ten frames of hundred counters.",
+     "Exchange each full frame for 1 thousands counter: 3 counters."
+    ]
+   },
+   "fix": "leftover: thousands exchange",
+   "fix2": "['thousands exchange']"
   }
  ],
  "g3-translate-on-a-grid": [
@@ -39477,6 +41581,28 @@
    },
    "fix": "floor walk -> desk number line",
    "floor": true
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each fraction with pieces.",
+     "Does it fill 1 whole strip or more? Then it is improper."
+    ],
+    "visual": [
+     "For each card, compare the top and bottom numbers.",
+     "Top same or bigger: tick it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "For each card, compare the top and bottom numbers.",
+     "Top same or bigger: check it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "g3-understand-the-numerators-of-non-unit-fractions": [
@@ -42935,11 +45061,12 @@
     ],
     "visual": [
      "Point to the line 10 to 20 on the slide.",
-     "Jump from 10 to the arrow, counting each tick."
+     "Jump from 10 to the arrow, counting each tick mark."
     ]
    },
    "fix": "floor line to desk line; point not draw",
-   "floor": true
+   "floor": true,
+   "fix2": " | ['tick']"
   },
   {
    "slide": 4,
@@ -42965,9 +45092,16 @@
       "k": "tenframe",
       "count": 10
      }
+    ],
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10
+     }
     ]
    },
-   "fix": "point to slide ten frame"
+   "fix": "point to slide ten frame",
+   "fix2": " | ['tenframe count 1']"
   },
   {
    "slide": 4,
@@ -43814,10 +45948,16 @@
        2
       ]
      }
+    ],
+    "concrete_tool": [
+     {
+      "k": "fingers",
+      "n": 4
+     }
     ]
    },
    "fix": "point not draw",
-   "fix2": "Slide shows only the 2 + 2 column, no objects; the task is to count on fingers."
+   "fix2": "Slide shows only the 2 + 2 column, no objects; the task is to count on fingers. | ['fingers n 2']"
   },
   {
    "slide": 13,
@@ -45344,9 +47484,16 @@
     "visual": [
      "Point to the 4 hands on the slide. Or draw 4 groups of 5.",
      "Say 5, 10, 15, 20 as you point."
+    ],
+    "concrete_tool": [
+     {
+      "k": "fingers",
+      "n": 10
+     }
     ]
    },
-   "fix": "point to slide hands"
+   "fix": "point to slide hands",
+   "fix2": " | ['fingers n 2']"
   }
  ],
  "k-add-ones-using-number-bonds": [
@@ -52116,11 +54263,12 @@
     ],
     "visual": [
      "Point to 10 on the slide's number line.",
-     "Jump a finger from 10 to the arrow, counting each tick: 13."
+     "Jump a finger from 10 to the arrow, counting each tick mark: 13."
     ]
    },
    "fix": "floor -> desk number line; k_draw: point to slide line; hop -> jump",
-   "floor": true
+   "floor": true,
+   "fix2": " | ['tick']"
   },
   {
    "slide": 4,
@@ -52762,11 +54910,12 @@
     ],
     "visual": [
      "Point to 10 on the slide's number line.",
-     "Jump a finger from 10 to the arrow, counting each tick: 16."
+     "Jump a finger from 10 to the arrow, counting each tick mark: 16."
     ]
    },
    "fix": "floor -> desk number line; k_draw: point to slide line; hop -> jump",
-   "floor": true
+   "floor": true,
+   "fix2": " | ['tick']"
   },
   {
    "slide": 4,
@@ -55408,6 +57557,30 @@
    },
    "fix": "k_draw: draw rods -> point to slide groups; tool geoboard -> cubes",
    "fix2": "The slide shows 3 yellow rods and 5 red cubes."
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put 1 counter in each square of a ten frame.",
+     "Count as you place them: 1 to 10.",
+     "Every square is full: 10."
+    ],
+    "visual": [
+     "Cross off each counter as you count."
+    ]
+   },
+   "new": {
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10
+     }
+    ]
+   },
+   "fix": "leftover: tenframe count 1",
+   "fix2": "['tenframe count 1']"
   }
  ],
  "k-count-from-20-to-50": [
@@ -58732,6 +60905,28 @@
     ]
    },
    "fix": "k_draw: draw ring -> point to slide cubes"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Fill a ten frame: 6 red and 3 yellow counters.",
+     "Lift off only the yellow ones: 1, 2, 3."
+    ],
+    "visual": [
+     "Put a tick on each yellow counter.",
+     "Count the ticks: 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a check mark on each yellow counter.",
+     "Count the check marks: 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "k-count-on-from-any-number": [
@@ -59504,6 +61699,57 @@
     ]
    },
    "fix": "k_draw: point to slide, draw optional; tool count fixed"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on each frog.",
+     "Move each counter onto a ten frame.",
+     "1 full frame and 1 more: 11."
+    ],
+    "visual": [
+     "Cross off each frog as you count.",
+     "Check: every frog has a cross.",
+     "Write 11."
+    ]
+   },
+   "new": {
+    "concrete_tool": [
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 1,
+      "frames": 2
+     }
+    ]
+   },
+   "fix": "leftover: tenframe count 1",
+   "fix2": "['tenframe count 1']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay cards 16 down to 10.",
+     "Say each card as you step: 15, 14, 13, 12, 11.",
+     "Circle the cards you said: 15, 13, 12."
+    ],
+    "visual": [
+     "Write 16, 15, 14, 13, 12, 11, 10 on a track.",
+     "Tick each choice that is on the track."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write 16, 15, 14, 13, 12, 11, 10 on a track.",
+     "Check each choice that is on the track."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "k-days-of-the-week": [
@@ -61334,10 +63580,16 @@
      "Point to the 2 hands on the slide.",
      "Each hand shows 2 fingers.",
      "Count all the fingers: 4."
+    ],
+    "concrete_tool": [
+     {
+      "k": "fingers",
+      "n": 4
+     }
     ]
    },
    "fix": "k_draw: point to slide",
-   "fix2": "Slide shows 2 hands with 2 fingers up on each."
+   "fix2": "Slide shows 2 hands with 2 fingers up on each. | ['fingers n 2']"
   },
   {
    "slide": 10,
@@ -61510,6 +63762,32 @@
     ]
    },
    "fix": "k_draw: point to slide cookies, draw optional"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Fill a ten frame with 10 counters.",
+     "Count 1 row: 5.",
+     "The other row is the same: 5."
+    ],
+    "visual": [
+     "Draw a full ten frame.",
+     "Ring 1 row: 5."
+    ]
+   },
+   "new": {
+    "visual_tool": [
+     {
+      "k": "tenframe",
+      "count": 5,
+      "count2": 5
+     }
+    ]
+   },
+   "fix": "leftover: tenframe count 1",
+   "fix2": "['tenframe count 1']"
   }
  ],
  "k-estimate-on-a-number-line-to-20": [
@@ -63602,6 +65880,56 @@
    },
    "fix": "k_draw: point to slide model",
    "fix2": "Lead to the slide's True or False answer; US wording."
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put 9 counters on a part-whole mat: 5 in one part, 4 in the other.",
+     "Say each fact as you move them.",
+     "Lay 8 fact cards in 2 columns. Count: 8."
+    ],
+    "visual": [
+     "Draw the model: 9 on top, 5 and 4 below.",
+     "Write 4 add facts on the left, 4 subtract facts on the right.",
+     "Tick each fact: 1 to 8."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the model: 9 on top, 5 and 4 below.",
+     "Write 4 add facts on the left, 4 subtract facts on the right.",
+     "Check off each fact: 1 to 8."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 22,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put 1 red and 3 yellow counters for the T-shirts.",
+     "Say the 4 add facts as you move them.",
+     "Say the 4 subtract facts as you cover a part."
+    ],
+    "visual": [
+     "Draw the model: 4, 1 and 3.",
+     "Write 4 add facts and 4 subtract facts.",
+     "Tick each fact: 1 to 8."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the model: 4, 1 and 3.",
+     "Write 4 add facts and 4 subtract facts.",
+     "Check off each fact: 1 to 8."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "k-fewer-more-same": [
@@ -64708,6 +67036,30 @@
    },
    "fix": "k_draw: point, draw optional",
    "fix2": "Lead to the slide's True or False answer."
+  },
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold up 2 hands.",
+     "Count all the fingers: 10."
+    ],
+    "visual": [
+     "Draw 5 dots and 5 dots.",
+     "Count all: 10."
+    ]
+   },
+   "new": {
+    "concrete_tool": [
+     {
+      "k": "fingers",
+      "n": 10
+     }
+    ]
+   },
+   "fix": "leftover: fingers n 2",
+   "fix2": "['fingers n 2']"
   }
  ],
  "k-find-a-half-of-an-object-or-a-shape": [
@@ -67038,6 +69390,28 @@
     ]
    },
    "fix": "k_draw: point to slide glasses; planned tool -> jug"
+  },
+  {
+   "slide": 24,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Fill 4 cups: full, half, full, empty.",
+     "Find every cup with water right to the top: A and C."
+    ],
+    "visual": [
+     "Put a tick on each glass colored to the top.",
+     "Circle A and C."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a check mark on each glass colored to the top.",
+     "Circle A and C."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "k-groups-of-tens-and-ones": [
@@ -67563,11 +69937,17 @@
    "new": {
     "visual": [
      "Point to the balance on the slide.",
-     "Point to the apple on the low end and the sweet on the high end.",
-     "Apple side down: heavier. Sweet side up: lighter."
+     "Point to the apple on the low end and the candy on the high end.",
+     "Apple side down: heavier. Candy side up: lighter."
+    ],
+    "concrete": [
+     "Hold a real apple in one hand and a piece of candy in the other.",
+     "Feel which pulls your hand down: the apple.",
+     "Put both on a real balance scale: the apple side goes down."
     ]
    },
-   "fix": "k_draw: point to slide balance"
+   "fix": "k_draw: point to slide balance",
+   "fix2": " | ['sweets']"
   },
   {
    "slide": 8,
@@ -68054,14 +70434,12 @@
      {
       "k": "sorter",
       "items": [
-       "wake up",
        "breakfast",
        "lunch"
       ],
       "groups": [
        "First",
-       "Then",
-       "Last"
+       "Then"
       ]
      }
     ],
@@ -68077,10 +70455,14 @@
        "Then"
       ]
      }
+    ],
+    "concrete": [
+     "Put 2 picture cards on the table: breakfast and lunch.",
+     "Put them in order. Breakfast comes first."
     ]
    },
    "fix": "k_draw: point to slide pictures; planned sequencecards and numcards -> sorter",
-   "fix2": "Box 5 shows only the words lunch and breakfast, no pictures."
+   "fix2": "review 2: the 3-card order said breakfast was first"
   },
   {
    "slide": 7,
@@ -68351,6 +70733,28 @@
    },
    "fix": "k_draw You Do: point, draw a choice; numcards -> sorter",
    "fix2": "Move the draw choice to the picture line."
+  },
+  {
+   "slide": 22,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Act each card: clap, sleep, jump, school day.",
+     "Sort the cards onto the seconds, minutes and hours cards."
+    ],
+    "visual": [
+     "Put a tick on each very short card.",
+     "Clap and jump are ticked: seconds."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a check mark on each very short card.",
+     "Clap and jump are checked: seconds."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "k-introduce-parts-and-wholes": [
@@ -70699,6 +73103,32 @@
     ]
    },
    "fix": "k_draw You Do: mark the slide picture, draw a choice"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on each sweet.",
+     "Slide each counter off as you count: 1 to 8."
+    ],
+    "visual": [
+     "Cross off each sweet as you count it.",
+     "The last number is 8."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put a counter on each candy.",
+     "Slide each counter off as you count: 1 to 8."
+    ],
+    "visual": [
+     "Cross off each candy as you count it.",
+     "The last number is 8."
+    ]
+   },
+   "fix": "leftover: sweets",
+   "fix2": "['sweets']"
   }
  ],
  "k-measure-capacity": [
@@ -77882,6 +80312,72 @@
     ]
    },
    "fix": "tool_mismatch: visual tool cubes -> QR 5 note"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Sort the play notes into piles by number.",
+     "Count the QR 5 pile: 3."
+    ],
+    "visual": [
+     "Put a tick on each QR 5 note.",
+     "Count the ticks: 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a check mark on each QR 5 note.",
+     "Count the check marks: 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Sort the play notes into piles by number.",
+     "Count the QR 10 pile: 4."
+    ],
+    "visual": [
+     "Put a tick on each QR 10 note.",
+     "Count the ticks: 4."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a check mark on each QR 10 note.",
+     "Count the check marks: 4."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Sort the play notes into piles by number.",
+     "Count the QR 1 pile: 3."
+    ],
+    "visual": [
+     "Put a tick on each QR 1 note.",
+     "Count the ticks: 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a check mark on each QR 1 note.",
+     "Count the check marks: 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ],
  "k-recognise-numbers-as-words": [
@@ -83799,10 +86295,11 @@
    "new": {
     "visual": [
      "Point to the 8 counters on the slide.",
-     "Tick each counter as you count."
+     "Check off each counter as you count."
     ]
    },
-   "fix": "k_draw: point to slide counters"
+   "fix": "k_draw: point to slide counters",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 1,
@@ -83912,10 +86409,11 @@
    "new": {
     "visual": [
      "Point to the 9 counters on the slide.",
-     "Tick each counter as you count."
+     "Check off each counter as you count."
     ]
    },
-   "fix": "k_draw: point to slide counters"
+   "fix": "k_draw: point to slide counters",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 4,
@@ -84537,10 +87035,11 @@
    "new": {
     "visual": [
      "Point to the 9 counters on the slide.",
-     "Tick each one."
+     "Check off each one."
     ]
    },
-   "fix": "k_draw: point to slide counters"
+   "fix": "k_draw: point to slide counters",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 1,
@@ -84600,10 +87099,11 @@
    "new": {
     "visual": [
      "Point to the 7 dots on the slide.",
-     "Tick each dot."
+     "Check off each dot."
     ]
    },
-   "fix": "k_draw: point to dots"
+   "fix": "k_draw: point to dots",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 4,
@@ -85227,6 +87727,53 @@
    },
    "fix": "k_draw: look at number line, no drawing",
    "fix2": "Slide shows an empty clock with no numbers; draw on it."
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set a pupil clock to 4 o’clock.",
+     "Long hand on 12, short hand on 4.",
+     "Read the short hand: 4."
+    ],
+    "visual": [
+     "Point to the short hand. Follow it to the number: 4."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set a student clock to 4 o’clock.",
+     "Long hand on 12, short hand on 4.",
+     "Read the short hand: 4."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
+  },
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay a long pencil and a short pencil side by side.",
+     "The long one is the minute hand.",
+     "Point to the long hand on a pupil clock."
+    ],
+    "visual": [
+     "Trace the long hand in red.",
+     "Circle long."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay a long pencil and a short pencil side by side.",
+     "The long one is the minute hand.",
+     "Point to the long hand on a student clock."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
   }
  ],
  "k-tell-the-time-to-the-hour": [
@@ -85564,10 +88111,11 @@
    "new": {
     "visual": [
      "Point to the 8 counters on the slide.",
-     "Tick each counter as you count."
+     "Check off each counter as you count."
     ]
    },
-   "fix": "k_draw: point to counters"
+   "fix": "k_draw: point to counters",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 1,
@@ -90627,10 +93175,11 @@
    "new": {
     "visual": [
      "Point to the 9 counters on the slide.",
-     "Tick each one."
+     "Check off each one."
     ]
    },
-   "fix": "k_draw: point to counters"
+   "fix": "k_draw: point to counters",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 1,
@@ -90980,10 +93529,11 @@
    "new": {
     "visual": [
      "Point to the 9 crayons on the slide.",
-     "Tick each one."
+     "Check off each one."
     ]
    },
-   "fix": "k_draw: point to crayons"
+   "fix": "k_draw: point to crayons",
+   "fix2": " | ['tick']"
   },
   {
    "slide": 18,
@@ -91255,10 +93805,11 @@
    "new": {
     "visual": [
      "Point to the 8 crayons on the slide. Or draw 8 lines.",
-     "Tick each one."
+     "Check off each one."
     ]
    },
-   "fix": "k_draw You Do: point or draw"
+   "fix": "k_draw You Do: point or draw",
+   "fix2": " | ['tick']"
   }
  ],
  "k-write-number-sentences": [
@@ -91529,6 +94080,1958 @@
    },
    "fix": "k_draw: point to part-whole model (You Do: or draw)",
    "fix2": "Slide shows whole 9 and part 2; 7 is the missing part."
+  }
+ ],
+ "g1-count-edges-on-3d-shapes": [
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a small sticker on each edge of a pyramid.",
+     "Bottom: 4. Going up: 4.",
+     "Count the stickers: 8."
+    ],
+    "visual": [
+     "Draw the pyramid.",
+     "Tick each edge as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the pyramid.",
+     "Check off each edge as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a sticker on each edge of a triangle-based pyramid.",
+     "Bottom: 3. Going up: 3.",
+     "6 edges."
+    ],
+    "visual": [
+     "Draw the pyramid.",
+     "Tick each edge as you count it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the pyramid.",
+     "Check off each edge as you count it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a square-based pyramid.",
+     "Count the faces: 5.",
+     "Count the edges: 4 at the bottom and 4 going up: 8."
+    ],
+    "visual": [
+     "Draw the pyramid.",
+     "Tick each edge: 8, not 10."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the pyramid.",
+     "Check off each edge: 8, not 10."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-count-money-notes-and-coins-us-dollars-cents": [
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out play money for the list.",
+     "Count the notes: 50, 60.",
+     "2 coins of 50 dh: QR 1. QR 61.",
+     "25 dh is left."
+    ],
+    "visual": [
+     "Tick each item as you count.",
+     "Write QR 61 and 25 dh."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each item as you count.",
+     "Write QR 61 and 25 dh."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-count-money-pence-us-dollars-cents": [
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out coins for the list.",
+     "Tick each one as you count.",
+     "50, 75, 85, 90, 95, 96."
+    ],
+    "visual": [
+     "Draw jumps for each coin."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay out coins for the list.",
+     "Touch each one as you count.",
+     "50, 75, 85, 90, 95, 96."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-count-money-pounds-notes-and-coins-us-dollars-cents": [
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out notes for the list.",
+     "Tick each one: 50, 60, 65, 70, 71."
+    ],
+    "visual": [
+     "Draw a jump for each note."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay out notes for the list.",
+     "Touch each one: 50, 60, 65, 70, 71."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out notes for the list.",
+     "Tick each one: 50, 60, 70, 80, 85."
+    ],
+    "visual": [
+     "Draw a jump for each note."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Lay out notes for the list.",
+     "Touch each one: 50, 60, 70, 80, 85."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-draw-2d-shapes": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a hexagon pattern block.",
+     "Put a finger on one side. Count each side round to the start: 6."
+    ],
+    "visual": [
+     "Make a tick on each side of the picture.",
+     "Count the ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Make a check mark on each side of the picture.",
+     "Count the check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle on a geoboard with an elastic band.",
+     "Touch and count each side: 1 to 4.",
+     "Put a counter on each vertex: 4."
+    ],
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a tick on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a check mark on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the triangle on a geoboard with an elastic band.",
+     "Touch and count each side: 1 to 3.",
+     "Put a counter on each vertex: 3."
+    ],
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a tick on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a check mark on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the hexagon on a geoboard with an elastic band.",
+     "Touch and count each side: 1 to 6.",
+     "Put a counter on each vertex: 6."
+    ],
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a tick on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a check mark on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cover part of a pentagon tile with paper.",
+     "Count the sides you can see: 4.",
+     "Take the paper off: 5 sides."
+    ],
+    "visual": [
+     "Tick each side you can see in the picture.",
+     "Count the ticks: 4. A triangle has only 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each side you can see in the picture.",
+     "Count the check marks: 4. A triangle has only 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the square on a geoboard with an elastic band.",
+     "Touch and count each side: 1 to 4.",
+     "Put a counter on each vertex: 4."
+    ],
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a tick on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a check mark on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the octagon on a geoboard with an elastic band.",
+     "Touch and count each side: 1 to 8.",
+     "Put a counter on each vertex: 8."
+    ],
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a tick on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a check mark on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 17,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the pentagon on a geoboard with an elastic band.",
+     "Touch and count each side: 1 to 5.",
+     "Put a counter on each vertex: 5."
+    ],
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a tick on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it on squared or dotty paper, dot to dot.",
+     "Make a check mark on each side as you count.",
+     "Check: is it joined back to the start?"
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 22,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make Sam's shape on a geoboard.",
+     "Count the sides with a finger: 4."
+    ],
+    "visual": [
+     "Tick each side in the picture.",
+     "Count the ticks: 4, not 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each side in the picture.",
+     "Count the check marks: 4, not 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-fact-families-addition-and-subtraction-bonds-within-20": [
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Hold a triangle tile.",
+     "Run a finger along each side: 1, 2, 3."
+    ],
+    "visual": [
+     "Tick each side of the drawing.",
+     "Count the ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each side of the drawing.",
+     "Count the check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make 9 with 3 red and 6 yellow counters.",
+     "Act out each fact: can 3 and 9 make 6? No.",
+     "Start with 6, take 3: is 9 left? No."
+    ],
+    "visual": [
+     "Draw a part-whole model: 9 on top, 3 and 6 below.",
+     "Tick a fact if it matches the model."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a part-whole model: 9 on top, 3 and 6 below.",
+     "Check a fact if it matches the model."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-interpret-pictograms-1-1": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Give 7 counters in a line.",
+     "Touch and move each one as you count: 7."
+    ],
+    "visual": [
+     "Draw 7 circles in a row.",
+     "Tick each one as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 7 circles in a row.",
+     "Check off each one as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-measure-in-centimetres": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay real cubes along a pencil, touching, no gaps.",
+     "Count the cubes: 4."
+    ],
+    "visual": [
+     "Tick each cube in the picture as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each cube in the picture as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-o-clock-and-half-past": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set a pupil clock: long hand on 12.",
+     "Turn the short hand to 8.",
+     "Say “8 o’clock”."
+    ],
+    "visual": [
+     "Draw a clock face.",
+     "Draw a long arrow up to 12.",
+     "Draw a short arrow to 8."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set a student clock: long hand on 12.",
+     "Turn the short hand to 8.",
+     "Say “8 o’clock”."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set a pupil clock: long hand on 12.",
+     "Turn the short hand to 11.",
+     "Say “11 o’clock”."
+    ],
+    "visual": [
+     "Draw a clock face.",
+     "Draw a long arrow up to 12.",
+     "Draw a short arrow to 11."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set a student clock: long hand on 12.",
+     "Turn the short hand to 11.",
+     "Say “11 o’clock”."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set a pupil clock: long hand on 12.",
+     "Turn the short hand to 4.",
+     "Say “4 o’clock”."
+    ],
+    "visual": [
+     "Draw a clock face.",
+     "Draw a long arrow up to 12.",
+     "Draw a short arrow to 4."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set a student clock: long hand on 12.",
+     "Turn the short hand to 4.",
+     "Say “4 o’clock”."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set a pupil clock: long hand on 12.",
+     "Turn the short hand to 2.",
+     "Say “2 o’clock”, then write 2:00."
+    ],
+    "visual": [
+     "Draw a clock face.",
+     "Draw a long arrow up to 12.",
+     "Draw a short arrow to 2."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set a student clock: long hand on 12.",
+     "Turn the short hand to 2.",
+     "Say “2 o’clock”, then write 2:00."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set 2 pupil clocks: 3:30 and 6 o’clock.",
+     "Point to each long hand.",
+     "Long hand on 6: half past. Keep that clock."
+    ],
+    "visual": [
+     "Draw a dot on the 6 of each clock picture.",
+     "Tick the clocks whose long hand touches the dot."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set 2 student clocks: 3:30 and 6 o’clock.",
+     "Point to each long hand.",
+     "Long hand on 6: half past. Keep that clock."
+    ],
+    "visual": [
+     "Draw a dot on the 6 of each clock picture.",
+     "Check the clocks whose long hand touches the dot."
+    ]
+   },
+   "fix": "leftover: pupil,tick",
+   "fix2": "['pupil', 'tick']"
+  }
+ ],
+ "g1-partition-numbers-to-100": [
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build 45: 4 rods, 5 cubes.",
+     "Lay each model on a mat with the rods and cubes.",
+     "Swap the 2 parts: still 45."
+    ],
+    "visual": [
+     "Draw 4 sticks and 5 dots.",
+     "Write 40 and 5 or 4 tens and 5 ones.",
+     "Tick each model that matches."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 4 sticks and 5 dots.",
+     "Write 40 and 5 or 4 tens and 5 ones.",
+     "Check each model that matches."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-quarter-past-and-quarter-to": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a finger on 12 on a pupil clock.",
+     "Slide it round to the right a quarter of the way.",
+     "Read the number: 3."
+    ],
+    "visual": [
+     "Draw a clock and a + through 12, 3, 6, 9.",
+     "Circle the number on the right side: 3."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put a finger on 12 on a student clock.",
+     "Slide it around to the right a quarter of the way.",
+     "Read the number: 3."
+    ]
+   },
+   "fix": "leftover: pupil",
+   "fix2": "['pupil']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Set pupil clocks to 1:15, 3:45, 7:15 and 9 o’clock.",
+     "Put a sticker on the 3 of each face.",
+     "Keep the clocks whose long hand is on the sticker."
+    ],
+    "visual": [
+     "Draw a dot on the 3 of each clock picture.",
+     "Tick the clocks whose long hand touches the dot."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Set student clocks to 1:15, 3:45, 7:15 and 9 o’clock.",
+     "Put a sticker on the 3 of each face.",
+     "Keep the clocks whose long hand is on the sticker."
+    ],
+    "visual": [
+     "Draw a dot on the 3 of each clock picture.",
+     "Check the clocks whose long hand touches the dot."
+    ]
+   },
+   "fix": "leftover: pupil,tick",
+   "fix2": "['pupil', 'tick']"
+  }
+ ],
+ "g1-recognise-2d-and-3d-shapes": [
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Give card shapes like the picture.",
+     "Sort them into piles: triangles, circles, squares, rectangles.",
+     "Count each pile."
+    ],
+    "visual": [
+     "Tick each shape as you count it.",
+     "Write the count for each kind."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each shape as you count it.",
+     "Write the count for each kind."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-recognise-a-third": [
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape from paper.",
+     "Count the parts. Lay them on top of each other.",
+     "Keep the shapes with 3 equal parts and 1 colored."
+    ],
+    "visual": [
+     "Write the number of parts under each shape.",
+     "Tick the ones with 3 equal parts."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the number of parts under each shape.",
+     "Check the ones with 3 equal parts."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-recognise-equal-groups": [
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build each set with cubes on plates.",
+     "Count each plate in A, then B, then C.",
+     "Keep the sets where every plate matches."
+    ],
+    "visual": [
+     "Write the number under each plate.",
+     "Tick the sets where all the numbers are the same."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the number under each plate.",
+     "Check the sets where all the numbers are the same."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-recognise-three-quarters": [
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape from paper.",
+     "Check: 4 equal parts? 3 colored?",
+     "Keep the ones with both."
+    ],
+    "visual": [
+     "Write the parts and shaded parts under each shape.",
+     "Tick 4 equal parts and 3 shaded."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the parts and shaded parts under each shape.",
+     "Check the shapes with 4 equal parts and 3 shaded."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-sort-3d-shapes": [
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Look at the group: what is the same?",
+     "Each one has a point at the top.",
+     "Test A, B and C: the cone has a point."
+    ],
+    "visual": [
+     "Write the rule under the group.",
+     "Tick the shape that follows it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the rule under the group.",
+     "Check the shape that follows it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g1-use-lines-of-symmetry-to-complete-shapes": [
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Take a hexagon pattern block.",
+     "Run a finger along each side and count: 6."
+    ],
+    "visual": [
+     "Tick each side of the drawing as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each side of the drawing as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-calculate-perimeter": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cut a paper rectangle. Fold it top to bottom.",
+     "The top and bottom match."
+    ],
+    "visual": [
+     "Draw a rectangle. Mark opposite sides with the same tick."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a rectangle. Mark opposite sides with the same tick mark."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with 6 straws cut to the lengths.",
+     "Lay them in a line and measure: 22 cm."
+    ],
+    "visual": [
+     "Put a dot at one corner. Go round and tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at one corner. Go around and check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the octagon with 8 straws of the same length.",
+     "Count on in 4s as you touch each side."
+    ],
+    "visual": [
+     "Draw the octagon. Write 4 in on every side.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the octagon. Write 4 in on every side.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 16,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with 6 straws cut to the lengths.",
+     "Lay them in a line and measure: 24 cm."
+    ],
+    "visual": [
+     "Put a dot at one corner. Go round and tick each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Put a dot at one corner. Go around and check off each side as you add it.",
+     "Stop when you are back at the dot."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the octagon with 8 straws of the same length.",
+     "Count on in 5s as you touch each side."
+    ],
+    "visual": [
+     "Draw the octagon. Write 5 in on every side.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the octagon. Write 5 in on every side.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the square with 4 straws of the same length.",
+     "Count on in 7s as you touch each side."
+    ],
+    "visual": [
+     "Draw the square. Write 7 m on every side.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the square. Write 7 m on every side.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the pentagon with 5 straws of the same length.",
+     "Count on in 6s as you touch each side."
+    ],
+    "visual": [
+     "Draw the pentagon. Write 6 cm on every side.",
+     "Tick each side as you add it."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the pentagon. Write 6 cm on every side.",
+     "Check off each side as you add it."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit": [
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a pentagon with 5 straws.",
+     "Count the straws: 5 sides."
+    ],
+    "visual": [
+     "Draw a pentagon. Tick each side as you count."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a pentagon. Check off each side as you count."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-measure-perimeter": [
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cut a paper rectangle. Fold it so the top meets the bottom.",
+     "They match: the same length."
+    ],
+    "visual": [
+     "Draw a rectangle. Mark the top and bottom with the same tick.",
+     "8 and 6 cannot both be right."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a rectangle. Mark the top and bottom with the same tick mark.",
+     "8 and 6 cannot both be right."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-parallel-and-perpendicular": [
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a pentagon with 5 straws.",
+     "Count the straws: 5."
+    ],
+    "visual": [
+     "Draw a pentagon. Tick each side."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a pentagon. Check off each side."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-represent-numbers-to-1000": [
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a triangle with 3 straws."
+    ],
+    "visual": [
+     "Draw a triangle. Tick its 3 sides."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a triangle. Check off its 3 sides."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-subtract-two-numbers-across-a-100": [
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the first number with counters.",
+     "Check the ones: enough? Check the tens: enough?",
+     "Put the card in its row."
+    ],
+    "visual": [
+     "Cover all but the ones column. Then all but the tens.",
+     "Write a tick (enough) or an E (exchange) above each column."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Cover all but the ones column. Then all but the tens.",
+     "Write a check mark (enough) or an E (exchange) above each column."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-subtract-two-numbers-no-exchange": [
+  {
+   "slide": 23,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build 579. Take away 236.",
+     "9 − 6, 7 − 3, 5 − 2: every top digit is big enough. 343."
+    ],
+    "visual": [
+     "Write the columns. Tick each column: top bigger than bottom."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the columns. Check each column: top bigger than bottom."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g2-understand-the-whole": [
+  {
+   "slide": 1,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a pentagon with 5 straws. Count the straws."
+    ],
+    "visual": [
+     "Draw a pentagon. Tick each side."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a pentagon. Check off each side."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-count-squares": [
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cover the shape with square tiles. No gaps, no overlaps.",
+     "Move each tile off as you count it.",
+     "Count the tiles: 13."
+    ],
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Tick as you go.",
+     "The last number is the area: 13 squares."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Check off each square as you go.",
+     "The last number is the area: 13 squares."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cover the shape with square tiles. No gaps, no overlaps.",
+     "Move each tile off as you count it.",
+     "Count the tiles: 9."
+    ],
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Tick as you go.",
+     "The last number is the area: 9 squares."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Check off each square as you go.",
+     "The last number is the area: 9 squares."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cover the shape with square tiles. No gaps, no overlaps.",
+     "Move each tile off as you count it.",
+     "Count the tiles: 18."
+    ],
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Tick as you go.",
+     "The last number is the area: 18 squares."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Check off each square as you go.",
+     "The last number is the area: 18 squares."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cover the shape with square tiles. No gaps, no overlaps.",
+     "Move each tile off as you count it.",
+     "Count the tiles: 11."
+    ],
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Tick as you go.",
+     "The last number is the area: 11 squares."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Check off each square as you go.",
+     "The last number is the area: 11 squares."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cover the shape with square tiles. No gaps, no overlaps.",
+     "Move each tile off as you count it.",
+     "Count the tiles: 10."
+    ],
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Tick as you go.",
+     "The last number is the area: 10 squares."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the shape on grid paper.",
+     "Write 1, 2, 3 … in each square. Check off each square as you go.",
+     "The last number is the area: 10 squares."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-interpret-charts": [
+  {
+   "slide": 18,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Take cubes: 6, 11, 3 and 9.",
+     "Make 10s: 11 + 9 = 20. 6 + 3 = 9.",
+     "Count all: 29."
+    ],
+    "visual": [
+     "Tick each number as you add it.",
+     "Add in columns: 20 + 9."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each number as you add it.",
+     "Add in columns: 20 + 9."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-lines-of-symmetry": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a pentagon with 5 straws.",
+     "Count the straws: 5."
+    ],
+    "visual": [
+     "Draw a pentagon. Tick each side.",
+     "5 ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw a pentagon. Check off each side.",
+     "5 check marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-perimeter-on-a-grid": [
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the rectangle with straws: 2 of 9 cm and 2 of 3 cm.",
+     "Put the 4 straws end to end in a line.",
+     "Measure the line: 24 cm."
+    ],
+    "visual": [
+     "Write the length on each of the 4 sides.",
+     "Tick each side as you add it.",
+     "9 + 3 + 9 + 3 = 24 cm."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Write the length on each of the 4 sides.",
+     "Check off each side as you add it.",
+     "9 + 3 + 9 + 3 = 24 cm."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-plot-coordinates": [
+  {
+   "slide": 16,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put a counter on each point, one at a time.",
+     "Tick each pair when it is plotted."
+    ],
+    "visual": [
+     "Draw the arrows for D, E and F."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Put a counter on each point, one at a time.",
+     "Check off each pair when it is plotted."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-polygons": [
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Run a finger round each shape card: is there a gap? Is there a curve?",
+     "Put the cards in 2 piles: polygon, not a polygon."
+    ],
+    "visual": [
+     "Tick each straight side. Ring any curve or gap."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Check off each straight side. Circle any curve or gap."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Build it with straws of equal length (or geostrips). Make a square, then push it into a rhombus.",
+     "The sides stay equal. The corners change."
+    ],
+    "visual": [
+     "Mark the equal sides with ticks.",
+     "Color the 2 sharp angles and the 2 wide angles."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Mark the equal sides with tick marks.",
+     "Color the 2 sharp angles and the 2 wide angles."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Test each shape card: lay a strip on each side, then a paper corner on each angle.",
+     "Put the cards in 2 piles: regular, irregular."
+    ],
+    "visual": [
+     "Mark equal sides with ticks.",
+     "Ring a shape only if all sides AND all angles match."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Mark equal sides with tick marks.",
+     "Ring a shape only if all sides AND all angles match."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "g3-triangles": [
+  {
+   "slide": 4,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a triangle with 3 straws.",
+     "Count the straws: 3."
+    ],
+    "visual": [
+     "Trace it. Tick each side: 3.",
+     "Tri means 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace it. Check off each side: 3.",
+     "Tri means 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 7,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape with straws or string.",
+     "A triangle has 3 straight sides and is closed. Curved sides or a gap: not a triangle."
+    ],
+    "visual": [
+     "Trace each shape. Tick each straight side.",
+     "Check: 3 straight sides, no gaps."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace each shape. Check off each straight side.",
+     "Check: 3 straight sides, no gaps."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 8,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick.",
+     "2 sides are the same length. It is isosceles."
+    ],
+    "visual": [
+     "Trace the triangle. Mark equal sides with ticks, and a right angle with a small square.",
+     "Read the marks: 3 ticks the same, 2 the same, or none."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick mark.",
+     "2 sides are the same length. It is isosceles."
+    ],
+    "visual": [
+     "Trace the triangle. Mark equal sides with tick marks. Mark a right angle with a small square.",
+     "Read the marks: 3 tick marks the same, 2 the same, or none."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick.",
+     "7 cm, 5 cm and 4 cm: no sides are the same. It is scalene."
+    ],
+    "visual": [
+     "Trace the triangle. Mark equal sides with ticks, and a right angle with a small square.",
+     "Read the marks: 3 ticks the same, 2 the same, or none."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick mark.",
+     "7 cm, 5 cm and 4 cm: no sides are the same. It is scalene."
+    ],
+    "visual": [
+     "Trace the triangle. Mark equal sides with tick marks. Mark a right angle with a small square.",
+     "Read the marks: 3 tick marks the same, 2 the same, or none."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 11,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Test the corners: 1 right angle. Measure the sides: 2 are equal."
+    ],
+    "visual": [
+     "Trace it. Draw a small square in the right angle. Tick the 2 equal sides.",
+     "Right-angled and isosceles."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace it. Draw a small square in the right angle. Mark the 2 equal sides with tick marks.",
+     "Right-angled and isosceles."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 12,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick.",
+     "Sort them into equilateral, isosceles and scalene."
+    ],
+    "visual": [
+     "Trace each triangle. Tick equal sides.",
+     "Write each letter in its group."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make each triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick mark.",
+     "Sort them into equilateral, isosceles and scalene."
+    ],
+    "visual": [
+     "Trace each triangle. Mark equal sides with tick marks.",
+     "Write each letter in its group."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 14,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each shape with straws or string.",
+     "Keep the ones with 3 straight sides that are closed."
+    ],
+    "visual": [
+     "Trace each shape. Tick each straight side.",
+     "Circle the ones with 3 straight sides."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace each shape. Check off each straight side.",
+     "Circle the ones with 3 straight sides."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick.",
+     "All 3 sides are the same length. It is equilateral."
+    ],
+    "visual": [
+     "Trace the triangle. Mark equal sides with ticks, and a right angle with a small square.",
+     "Read the marks: 3 ticks the same, 2 the same, or none."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make the triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick mark.",
+     "All 3 sides are the same length. It is equilateral."
+    ],
+    "visual": [
+     "Trace the triangle. Mark equal sides with tick marks. Mark a right angle with a small square.",
+     "Read the marks: 3 tick marks the same, 2 the same, or none."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 16,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make the shape with 2 straws and a bent pipe cleaner.",
+     "One side bends: it is curved, not straight."
+    ],
+    "visual": [
+     "Trace it. Tick the straight sides: only 2.",
+     "A triangle needs 3 straight sides."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Trace it. Check off the straight sides: only 2.",
+     "A triangle needs 3 straight sides."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cut 3 straws: 7 cm, 4 cm and 5 cm. Make the triangle.",
+     "Lay the straws side by side. Which are the same length?",
+     "It is scalene."
+    ],
+    "visual": [
+     "Draw 3 lines: 7 cm, 4 cm, 5 cm.",
+     "Put a tick on equal lengths."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 3 lines: 7 cm, 4 cm, 5 cm.",
+     "Put a tick mark on equal lengths."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 19,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make a shape with 2 straws and a bent pipe cleaner.",
+     "One side is curved: not a triangle."
+    ],
+    "visual": [
+     "Draw it. Tick the straight sides: only 2.",
+     "A triangle needs 3 straight sides."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw it. Check off the straight sides: only 2.",
+     "A triangle needs 3 straight sides."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Cut 3 straws: 6 cm, 6 cm and 4 cm. Make the triangle.",
+     "Lay the straws side by side. Which are the same length?",
+     "It is isosceles."
+    ],
+    "visual": [
+     "Draw 3 lines: 6 cm, 6 cm, 4 cm.",
+     "Put a tick on equal lengths."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw 3 lines: 6 cm, 6 cm, 4 cm.",
+     "Put a tick mark on equal lengths."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 21,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Make each triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick.",
+     "Keep the ones with exactly 2 equal sides."
+    ],
+    "visual": [
+     "Trace each triangle. Tick equal sides.",
+     "Find the ones with 2 equal sides."
+    ]
+   },
+   "new": {
+    "concrete": [
+     "Make each triangle with straws.",
+     "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick mark.",
+     "Keep the ones with exactly 2 equal sides."
+    ],
+    "visual": [
+     "Trace each triangle. Mark equal sides with tick marks.",
+     "Find the ones with 2 equal sides."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 23,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Use 2 straws of the same length and 1 different straw.",
+     "Make the triangle and trace it."
+    ],
+    "visual": [
+     "Draw the triangle on the grid.",
+     "Mark the 2 equal sides with ticks."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Draw the triangle on the grid.",
+     "Mark the 2 equal sides with tick marks."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "k-recognise-coins": [
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out paper coins: 5, 10, 5, 1, 5 dh.",
+     "Read each coin. Move every 5 dh coin to a tray.",
+     "Count the tray: 3."
+    ],
+    "visual": [
+     "Read each coin aloud.",
+     "Put a tick on each 5 dh coin.",
+     "Count the ticks: 3."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Read each coin aloud.",
+     "Put a check mark on each 5 dh coin.",
+     "Count the check marks: 3."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 13,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out paper coins: 10, 1, 10, 50, 10, 10 dh.",
+     "Read each coin. Move every 10 dh coin to a tray.",
+     "Count the tray: 4."
+    ],
+    "visual": [
+     "Read each coin aloud.",
+     "Put a tick on each 10 dh coin.",
+     "Count the ticks: 4."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Read each coin aloud.",
+     "Put a check mark on each 10 dh coin.",
+     "Count the check marks: 4."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 20,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Lay out paper coins: 25, 1, 25 dh.",
+     "Read each coin. Move every 25 dh coin to a tray.",
+     "Count the tray: 2."
+    ],
+    "visual": [
+     "Read each coin aloud.",
+     "Put a tick on each 25 dh coin.",
+     "Count the ticks: 2."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Read each coin aloud.",
+     "Put a check mark on each 25 dh coin.",
+     "Count the check marks: 2."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  }
+ ],
+ "k-sort-3d-shapes": [
+  {
+   "slide": 9,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put real sphere, cube, cylinder, square pyramid on a tray.",
+     "Try to roll each one.",
+     "These roll: sphere and cylinder."
+    ],
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Tick the ones that roll: sphere and cylinder."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Check the ones that roll: sphere and cylinder."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 10,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put real cube, sphere, cuboid, cone on a tray.",
+     "Try to put a cube on top of each one.",
+     "These stack: cube and cuboid."
+    ],
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Tick the ones that stack: cube and cuboid."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Check the ones that stack: cube and cuboid."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 15,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put real cuboid, sphere, square pyramid, cylinder on a tray.",
+     "Try to roll each one.",
+     "These roll: sphere and cylinder."
+    ],
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Tick the ones that roll: sphere and cylinder."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Check the ones that roll: sphere and cylinder."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
+  },
+  {
+   "slide": 16,
+   "part": "",
+   "old": {
+    "concrete": [
+     "Put real sphere, cube, cone, cuboid on a tray.",
+     "Try to put a cube on top of each one.",
+     "These stack: cube and cuboid."
+    ],
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Tick the ones that stack: cube and cuboid."
+    ]
+   },
+   "new": {
+    "visual": [
+     "Look at each shape: curved surface or flat faces?",
+     "Check the ones that stack: cube and cuboid."
+    ]
+   },
+   "fix": "leftover: tick",
+   "fix2": "['tick']"
   }
  ]
 }
