@@ -336,3 +336,11 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-layer.ps-new .ps-say .st-cut{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:#90CAF9;margin:0 .6em;vertical-align:.2em}
 /* on a short screen the echo shrinks and scrolls, so the step itself stays in view */
 .ps-layer.ps-new .ps-say{flex:0 1 auto;min-height:0;max-height:30%;overflow:auto}
+/* clarity idea 4 (Tim 13 Dec): the big step = a small title, the math big, then one plain sentence */
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-st{text-transform:uppercase;letter-spacing:.06em;font-size:.6em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-bm,.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm > .ps-c.ps-bm{display:block;font-size:1.3em;font-weight:800;line-height:1.2;color:#111}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-sub,.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-w.ps-sub{display:block;font-size:.62em;font-weight:500;color:#333;margin-top:.2em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-so:not(.ps-bm){display:block;font-size:.62em;font-weight:600;color:#1B5E20;margin-top:.25em}
+.ps-layer.ps-new:not(.ps-all) .ps-big .ps-hasbm .ps-l.ps-so:not(.ps-bm)::before{content:"✓ ";font-weight:800}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm > :last-child::after{content:none}
+.ps-layer.ps-new.ps-atend:not(.ps-all) .ps-big .ps-hasbm:not(.ps-hasso) .ps-bm::after{content:" ✔";color:#2E7D32;font-weight:800;font-size:.7em}
