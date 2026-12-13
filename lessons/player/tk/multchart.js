@@ -26,8 +26,7 @@
 .wyt .mc-edge { fill: none; stroke: var(--grid-edge); stroke-width: 3; pointer-events: none; }
 .wyt .mc-arrow { stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; fill: none; pointer-events: none; }
 .wyt .mc-head { fill: var(--accent); pointer-events: none; }
-.wyt .mc-t.h.on { fill: #fff; }
-.wyt .mc-sq { fill: none; stroke: #2a8a3e; stroke-width: 4; pointer-events: none; }`;
+.wyt .mc-t.h.on { fill: #fff; }`;
     document.head.appendChild(st);
   }
   const Z = N => N > 12 ? 50 : 64;                           // cell size
@@ -41,11 +40,11 @@
     if (r && c) { s.hit = [r, c]; s.hc = 0; s.hr = 0; } else if (c) { s.hc = c; s.hr = 0; s.hit = null; } else if (r) { s.hr = r; s.hc = 0; s.hit = null; }
   }
   const curCol = s => s.hit ? s.hit[1] : s.hc;
-  // the chart in colour (Tim, 12 Dec, mockup C): each row its own hue (light in the cells, strong on its number), the lit
-  // column's multiples a stronger shade of their row's hue everywhere on the chart, and the square numbers ringed green
+  // colour follows the factor (Tim, 13 Dec): row k and column k share one hue, so the chart is a set of matching L shapes
+  // (cell r x c takes the smaller factor's hue, light); the factor numbers on top and side carry the strong hue
   const HUE = [0, 28, 48, 90, 140, 175, 200, 220, 255, 280, 310, 335];
   const hue = k => HUE[(k - 1) % 12];
-  const rowFill = (r, strong) => `hsl(${hue(r)} ${strong ? '75% 78%' : '80% 93%'})`;
+  const bandFill = k => `hsl(${hue(k)} 78% 90%)`;
   const headFill = k => `hsl(${hue(k)} 62% 50%)`;
   const curRow = s => s.hit ? s.hit[0] : s.hr;
   const cid = (r, c) => r + '_' + c;
@@ -156,9 +155,8 @@
       for (let r = 1; r <= s.N; r++) for (let c = 1; c <= s.N; c++) {
         const id = cid(r, c), col = s.col[id], hit = f && f[0] === r && f[1] === c, hid = s.hid[id] && !s.all, x = G.X(c), y = G.Y(r);
         const cls = 'mc-c' + (hit ? ' hit' : lit(r, c) ? ' lit' : '') + (sel === id ? ' sel' : '');
-        const mc = curCol(s), tint = !s.plain && !hit && !lit(r, c) && !col && !hid ? rowFill(r, mc && (r * c) % mc === 0) : null;
+        const tint = !s.plain && !hit && !lit(r, c) && !col && !hid ? bandFill(Math.min(r, c)) : null;
         g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : tint ? ` style="fill:${tint}"` : ''}/>`;
-        if (!s.plain && r === c && !hit) g += `<rect class="mc-sq" x="${x + 2}" y="${y + 2}" width="${zw - 4}" height="${z - 4}" rx="4"/>`;
         const tc = hid ? 'qtxt' : col ? 'mc-t ' + (dark(col) ? 'dk' : 'lt') : hit ? 'mc-t hit' : 'mc-t';
         const txt = hid || (hit && !ctx.shown('p')) ? '?' : String(r * c);
         g += `<text class="${tc}" x="${x + zw / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;
