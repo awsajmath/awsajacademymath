@@ -88,14 +88,17 @@
   const G = () => S.groups;
   const GMIN = () => S.groups === 3 ? 15 : 20;
 
-  // the Extra practice sheet (lessons/player/xpsheet.js, built separately): used only when it is there
+  // the Extra practice sheet (lessons/player/xpsheet.js): on when this lesson has taught problem types the problem maker can
+  // make (its available() answers a promise: ensureXps keeps the answer)
   const XPS = () => window.AwsajXpSheet && typeof window.AwsajXpSheet.build === 'function' ? window.AwsajXpSheet : null;
-  const xpsOn = () => { const X = XPS(); try { return !!(X && (!X.available || X.available())); } catch (e) { return false; } };
+  let xpsAvail = false;
+  const xpsOn = () => !!XPS() && xpsAvail;
   function loadScript(src, test) {
     return new Promise(res => { if (test()) return res(true); const sc = document.createElement('script'); sc.src = src; sc.onload = () => res(test()); sc.onerror = () => res(false); document.head.appendChild(sc); });
   }
   let xpsP = null;
-  const ensureXps = () => xpsP || (xpsP = fetch(DIR + 'xpsheet.js', { method: 'HEAD' }).then(r => r.ok ? loadScript(DIR + 'xpsheet.js', () => !!XPS()) : false).catch(() => false));
+  const ensureXps = () => xpsP || (xpsP = loadScript(DIR + 'xpsheet.js', () => !!XPS())
+    .then(ok => ok && XPS().available ? Promise.resolve(XPS().available()) : ok).then(v => (xpsAvail = !!v)).catch(() => (xpsAvail = false)));
   let printP = null;
   const ensurePrint = () => printP || (printP = loadScript(DIR + 'shortprint.js', () => !!window.AwsajShortPrint));
   const ensureFlu = () => loadScript(DIR + 'fluencypage.js', () => !!window.AwsajFluencyPage);
@@ -660,7 +663,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     pl.rows.forEach(r => {
       const v = grid[r.id] || '', dis = r.kind === 'xps' && !xpsOn();
       if (v && sum[v] != null) sum[v] += rowMin(r);
-      h += `<tr data-row="${esc(r.id)}" class="${v ? '' : 'skip'}"><td class="rp">${rowThumb(r, 96)}<span><b>${esc(r.name)}${r.stars ? ' ' + r.stars : ''}</b>${r.sub ? `<small>${esc(r.sub)}</small>` : ''}${dis ? '<small> · not on this site yet</small>' : ''}</span></td>` +
+      h += `<tr data-row="${esc(r.id)}" class="${v ? '' : 'skip'}"><td class="rp">${rowThumb(r, 96)}<span><b>${esc(r.name)}${r.stars ? ' ' + r.stars : ''}</b>${r.sub ? `<small>${esc(r.sub)}</small>` : ''}${dis ? '<small> · this lesson has no problems for it</small>' : ''}</span></td>` +
         cols.map(c => r.teachOnly && c === 'home' ? `<td class="no" title="Teaching parts never go home">·</td>`
           : `<td><input type="checkbox" data-cell="${esc(r.id)}:${c}" aria-label="${esc(r.name)}: ${COLNAME[c]}" ${v === c ? 'checked' : ''} ${dis ? 'disabled' : ''}></td>`).join('') +
         `<td>${v === 'home' ? 'home' : v ? fmtMin(rowMin(r)) : '-'}</td></tr>`;
@@ -843,7 +846,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   window.AwsajShort = { on: () => !!(S.on && KEEP.size > 1), open, close, setOn, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
     grid: () => getPlan().then(p => p && p.grid), setCell, saveSetup, useSetup, setups: () => Object.keys(S.setups), setReached,
     homework: () => getPlan().then(p => p && homework(p)), printRows, setPrint, print, menu, keep: () => [...KEEP].sort((a, b) => a - b), segs: () => SEGS,
-    // the Extra practice sheet (xpsheet.js) plugs in here when it is merged: nothing else to change
+    // the Extra practice sheet (xpsheet.js): loads it and finds out if this lesson has one
     xpsheet: () => ensureXps() };
   compute();
   // the chip follows the slide; A+ builds its bar a moment later

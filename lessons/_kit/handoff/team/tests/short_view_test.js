@@ -68,8 +68,8 @@ function overlapCheck() {
   const p = await ctx.newPage();
   const errs = [];
   p.on('pageerror', e => errs.push(String(e)));
-  // a 404 for lessons/player/xpsheet.js is expected until the Extra practice sheet is merged (short.js looks for it)
-  p.on('console', m => { if (m.type() === 'error' && !/xpsheet\.js/.test((m.location() || {}).url || '')) errs.push(m.text()); });
+  // (lessons/player/xpsheet.js, the Extra practice sheet, is on the site now: no 404 is expected for it)
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
   await p.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const ready = () => p.waitForFunction(() => window.AwsajShort && document.querySelector('#apNav') && document.querySelector('#apLesson'), null, { timeout: 30000 });
   await p.goto(B + LESSON); await ready();
@@ -168,7 +168,7 @@ function overlapCheck() {
     const pk = await pop.evaluate(() => ({ order: [...document.querySelectorAll('[data-paper-name]')].map(x => x.dataset.paperName), warm: [...document.querySelectorAll('.pk-warmup .stp')].map(s => s.dataset.part).join(','),
       flu: [...document.querySelectorAll('.pk-fluency .stp')].map(s => s.dataset.part).join(','), home: [...document.querySelectorAll('.pk-homework .page:first-child .stp')].map(s => s.dataset.part).join(','),
       fluItems: document.querySelectorAll('.pk-fluency .it').length }));
-    ok(pk.order.join(',') === 'sheet,yday,warmup,fluency,homework', '3 groups packet order: sheet, yesterday, warm-up paper, fluency page, homework: ' + pk.order.join(','));
+    ok(pk.order.join(',') === 'sheet,yday,warmup,fluency,homework,xps', '3 groups packet order: sheet, yesterday, warm-up paper, fluency page, homework, Extra practice sheet: ' + pk.order.join(','));
     ok(pk.warm === 'practice' && pk.flu === 'practice' && pk.fluItems >= 30 && pk.home === 'home', '3 groups: warm-up paper and fluency page labeled Practice, the homework paper Homework ' + JSON.stringify(pk));
     if (SHOT) { const e = await pop.$('.pk-warmup .page'); if (e) await e.screenshot({ path: SHOT + '/short-practice-front.png' }); const f = await pop.$('.pk-fluency'); if (f) await f.screenshot({ path: SHOT + '/short-practice-back.png' }); }
     await pop.close();
@@ -240,7 +240,7 @@ function overlapCheck() {
     const doc = await pop.evaluate(() => ({ sheetPages: [...document.querySelectorAll('.pk-sheet .page')].map(pg => (pg.querySelector('.pn') || {}).textContent), order: [...document.querySelectorAll('[data-paper-name]')].map(x => x.dataset.paperName).join(','),
       yday: [...document.querySelectorAll('.pk-yday .page .title')].map(x => x.textContent.trim()).join('|'), stamps: window.__stamps }));
     ok(doc.sheetPages.join(',') === '1,2,3,4,5', 'student packet: the lesson sheet pages 1 to 5, once, in order: ' + doc.sheetPages.join(','));
-    ok(doc.order === 'sheet,yday,homework' && /Add 1s across a 10/.test(doc.yday), 'student packet (A, 2 groups): sheet, yesterday\'s practice page, homework paper: ' + doc.order);
+    ok(doc.order === 'sheet,yday,homework,xps' && /Add 1s across a 10/.test(doc.yday), 'student packet (A, 2 groups): sheet, yesterday\'s practice page, homework paper, Extra practice sheet: ' + doc.order);
     const q = await partsOf(pop);
     const want = { 'warm-0': 'review', 'warm-3': 'review', 'pre-0': 'skip', 'pre-2': 'skip', learn: 'teach', 'ido-0': 'teach', 'ido-1': 'teach', 'wedo-0': 'teach', 'wedo-2': 'teach', 'youdo-0': 'teach', 'exit-0': 'teach', 'youdo-3': 'home', 'youdo-6': 'home' };
     const wrong = Object.keys(want).filter(k => q[k] !== want[k]);
@@ -277,7 +277,7 @@ function overlapCheck() {
   {
     const pop = await printDoc('stu');
     const d = await pop.evaluate(() => { const seq = []; document.querySelectorAll('[data-paper-name], .pk-blank').forEach(x => seq.push(x.classList.contains('pk-blank') ? 'blank' : x.dataset.paperName + ':' + x.querySelectorAll('.page').length)); return seq.join(','); });
-    ok(d === 'sheet:5,blank,yday:2,homework:2' || /^sheet:5,blank,yday:\d,(blank,)?homework:\d(,blank)?$/.test(d), 'double-sided: a blank side after an odd paper: ' + d);
+    ok(/^sheet:5,blank,yday:\d,(blank,)?homework:\d,(blank,)?xps:\d(,blank)?$/.test(d), 'double-sided: a blank side after an odd paper: ' + d);
     await pop.close();
   }
   await p.evaluate(() => AwsajShort.setPrint('dbl', false));
