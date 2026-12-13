@@ -1,0 +1,30 @@
+{
+ "slug": "g4-measure-angles-up-to-180",
+ "scripts": {
+  "01d5206030": "9 sixes is *1 six less* / than 10 sixes. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "4f5ee6cb99": "I count on / to the *next hour* first. | 4:45 to 5:00 / is [15] minutes. / 15 more is [5:15].",
+  "382ef6727a": "I compare the *tenths* first. / 5 tenths is greater than 4 tenths. | [0.5] is greater than 0.45.",
+  "ef538958df": "There are no tens or ones. / I *exchange* from the hundreds first. | 10 − 5 = [5]. / 400 − 125 = [275].",
+  "309f27cb38": "*Acute* is less than / a right angle. | Angle [B] is acute.",
+  "41b73c3dec": "A right angle is / a *square corner*. | A right angle is [90]°.",
+  "51a95c810e": "*Count on in 10s*. / Each jump is 10 more. | 110, 120, 130, [140].",
+  "2d3027af34": "Angles are measured in *degrees*. / Acute: less than 90°. / Obtuse: greater than 90°. | I center on [the vertex], / with [0] along one arm.",
+  "58150f789d": "*Acute* means less than 90°. / I count from the 0 / on the arm. | The angle is [70]°, / not 110°.",
+  "75f4322e8d": "*Obtuse* means greater than 90°. / I count from the 0 / on the left arm. | 120, then 5 small marks. / The angle is [125]°.",
+  "29d9c69f93": "A wide angle is *obtuse*. / 30° is acute, so no. / Count from the 0 on the arm. | The angle is [150]°. / Annie is [wrong].",
+  "e62135f81c": "*Acute* means less than 90°. / I count from the 0 / on the arm. | 40, then 5 small marks. / The angle is [45]°.",
+  "8f43fcc6e8": "*Obtuse* means greater than 90°. / I count from the 0 / on the left arm. | 100, 110. / The angle is [110]°.",
+  "7598a6704e": "It is wider than / a right angle, / so *greater than 90°*. | I circle [c) 140°].",
+  "a5f2f009d4": "Small marks are *1°*. / It is obtuse. | 130, then 5 small marks. / The angle is [135]°.",
+  "ee456c745d": "*Acute* means less than 90°. / I count from the 0 / on the arm. | The angle is [60]°.",
+  "bd61f469bc": "*Obtuse* means greater than 90°. / I count from the 0 / on the left arm. | 130, then 5 small marks. / The angle is [135]°.",
+  "66dbdc2e87": "I *estimate* first: / less than 90°. / Then I measure. | Estimate: about [80]°. / Measure: [75]°.",
+  "a6bb9dae6c": "*Acute* means less than 90°. / I count from the 0 / on the left arm. | The angle is [55]°.",
+  "1a75f8c660": "*Acute* means less than 90°. / I count from the 0 / on the left arm. | The angle is [30]°.",
+  "ceeedeb3d9": "Wider than a right angle / is *obtuse*. | The angle is [obtuse].",
+  "a0930e88b3": "Just less than 90°: / *acute*. / 80, then 5 small marks. | The angle is [85]°.",
+  "c31626cbaa": "The angle is sharp: / *acute*. / 145° is obtuse, so it is wrong. | The angle is [35]°. / Max read [the wrong scale]. / I circle [a)].",
+  "d216ddc2a1": "*Obtuse* is greater than 90°. / D is exactly 90°. | A is [110]°. C is [160]°. / I circle [A] and [C].",
+  "caaf724383": "I center on the *vertex*, / with 0 along one arm. | The angle is [120]°."
+ }
+}

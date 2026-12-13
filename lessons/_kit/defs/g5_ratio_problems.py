@@ -69,7 +69,7 @@ L = dict(
         dict(stars=1, prompt="For every 2 red beads there is 1 blue bead. Count the beads.", svg=beads(4, 2, 1, per_row=2),
              work=frs("{B} red beads", "{B} blue beads"), a="8 red, 4 blue"),
         dict(stars=1, prompt="Complete the ratio table.", svg=rtab(["pens", "pencils"], [[3, 4], [6, None], [None, 20]],
-                                                               arrows=[(0, 1, "× 2"), (0, 2, "× 5")]), a="8 · 15"),
+                                                               arrows=[(0, 1, "× 2"), (0, 2, "× 5")]), a="8; 15"),
         dict(stars=2, prompt="Pens : pencils = 3 : 5. There are 12 pens. Find the pencils.",
              svg=rbars([("pens", 3, None), ("pencils", 5, None)]), work=fr("{B} pencils"), a="20", multistep=True),
         dict(stars=2, prompt="Circle all the ratios that are the same as 1 : 4.", work=choices(["2 : 8", "5 : 20", "3 : 7", "10 : 40"]),

@@ -1,0 +1,31 @@
+{
+ "slug": "g3-round-to-the-nearest-10",
+ "scripts": {
+  "f2849f2dac": "× 4 is *double*, / then double again. / 7, 14, 28. | 7 × 4 = [28].",
+  "72a7e2d3e4": "Each straight edge / is a *side*. | It has [8] sides.",
+  "02f7081d39": "Same size parts. / *More parts* is greater. | 6 sevenths is [greater] / than 3 sevenths.",
+  "86c3b5d8bb": "I count the *greatest coin* first, / then count on. | 50, 75, 85, 95. / The total is [95] dh.",
+  "2fdc526040": "The last digit / is the *ones*. | The ones digit / in 73 is [3].",
+  "089c701f9d": "The *next ten* after 73. | 73 is between / 70 and [80].",
+  "a53f91f846": "A *multiple of 10* / ends in 0. | I circle [40] and [300].",
+  "f94911c99d": "I find the *closer* ten. / A 5 rounds up / to the next ten. | 75 rounds to [80].",
+  "ddf03c9d0f": "73 is between / 70 and 80. / It is *closer* to 70. | 73 rounds to [70].",
+  "696107fe66": "75 is *halfway*. / A 5 rounds up / to the next ten. | 75 rounds to [80].",
+  "55b20d7b19": "144 is between / 140 and 150. / It is *closer* to 140. | 144 rounds to [140].",
+  "301579cbdd": "86 is between / 80 and 90. / It is *after halfway*. | 86 rounds to [90].",
+  "a055e5ef3b": "78 is between / 70 and 80. / It is *closer* to 80. | 78 rounds to [80].",
+  "d0e09dcb7c": "304 is between / 300 and 310. / It is *closer* to 300. | 304 rounds to [300].",
+  "c8bc96bf95": "153 is between / 150 and 160. / 3 ones is *less than 5*. | 153 rounds to [150].",
+  "e49c516f86": "240 is the *closer* ten / for 235 to 244. | I circle [235], / [239] and [244].",
+  "c4beab1d61": "27 is between / 20 and 30. / It is *closer* to 30. | 27 rounds to [30].",
+  "fd35ccb3e6": "23 is between / 20 and 30. / It is *closer* to 20. | 23 rounds to [20].",
+  "3dbc0c7bee": "45 is *halfway*. / A 5 rounds up / to the next ten. | 45 rounds to [50].",
+  "7d681f601f": "I find the *closer* ten. / A 5 rounds up. | 34 rounds to [30]. / 145 rounds to [150]. / 898 rounds to [900].",
+  "36e588d41e": "760 is the *closer* ten / for 755 to 764. | I circle / [761] and [763].",
+  "0bc3a428aa": "The *ones digit* tells me. / 0 to 4 back, / 5 to 9 on. | 41 rounds to [40]. / 79 rounds to [80]. / 99 rounds to [100].",
+  "a9fa47e511": "The *ones digit* tells me. / 5 or more rounds up. | 712 rounds to [710]. / 125 rounds to [130]. / 697 rounds to [700].",
+  "e7c7300165": "380 is the *closer* ten / for 375 to 384. | I circle [379], / [381] and [375].",
+  "5531885926": "562 is between / 560 and 570. / 2 ones is *less than 5*. | 562 rounds to [560]. / Mona is [not right].",
+  "9c41094342": "45 to 54 round to 50. / *55 rounds up* to 60. | It is [false]. / The greatest is [54]."
+ }
+}

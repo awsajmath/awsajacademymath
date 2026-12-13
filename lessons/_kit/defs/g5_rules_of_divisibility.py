@@ -53,7 +53,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Look at the multiples of 10 (shaded) and of 5 (ringed).",
              svg=grid100(30, shade={10, 20, 30}, ring={5, 10, 15, 20, 25, 30}, cell=44, fs=19),
-             work=S("÷ 10: the ones digit is □ &nbsp;&nbsp; ÷ 5: the ones digit is □ or □"), a="0 · 0 or 5",
+             work=S("÷ 10: the ones digit is □ &nbsp;&nbsp; ÷ 5: the ones digit is □ or □"), a="0; 0 or 5",
              notes="DO: Point down the shaded column: 'Every multiple of 10 ends in 0.' Point to the rings: 'Every multiple of 5 ends in 0 or 5.' SAY: 'A number is divisible by 10 if its ones digit is 0.' Test 2,300 (yes, yes) and 2,375 (5 only)."),
         dict(prompt="Check 513 for 3 and for 9.",
              svg=digit_sum(513, fs=34),

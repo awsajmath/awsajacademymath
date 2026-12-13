@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-lengths",
+ "scripts": {
+  "459798e407": "1 m is *100 cm*. / 2 m is 2 groups of 100. | 1 m = [100] cm. / 2 m = [200] cm.",
+  "b3cd587e8e": "*Double* means / 2 of the same. | 8 + 8 = [16].",
+  "0c5e79a017": "I add *3 tens*. / Only the tens change. | 47 + 30 = [77].",
+  "381c738b50": "1 m is *100 cm*. / 100 is greater than 90. | [1 m] is longer.",
+  "fb0503f87d": "The small marks / on a ruler are *mm*. | 1 cm = [10] mm.",
+  "daabb8453f": "*Centi* means 100 parts. | 1 m = [100] cm.",
+  "454c80a4d6": "3 + 8 = 11. / I *exchange* 10 ones / for 1 ten. | 53 + 18 = [71].",
+  "8ff373e2ba": "The *units are the same*, / so I can add. | 45 + 63 = [108]. / The total is [108] cm.",
+  "82eb3f67c1": "The *units are the same*, / so I can add. / 3 + 8 = 11: I exchange. | 53 cm + 18 cm / = [71] cm.",
+  "24fd5f7d8a": "The units are *different*. / I convert first. / 10 mm make 1 cm. | 20 mm = [2] cm. / 2 + 10 = [12] cm.",
+  "cf50d992b0": "The units are the same. / *100 cm is 1 m*. | 45 + 63 = [108] cm. / 108 cm is / [1] m and [8] cm.",
+  "d52d341773": "*Ones under ones*, / tens under tens. / 6 + 7 = 13: I exchange. | 36 cm + 47 cm / = [83] cm.",
+  "a37cd41368": "3 and 7 *make 10*. / I add 23 + 17 first. | 23 + 17 = [40]. / 40 + 12 = [52]. / The total is [52] cm.",
+  "bceeb782a8": "I check the *units*. / 20 mm is 2 cm. / 80 and 20 make 100. | 2 + 10 = [12] cm: [false]. / 1 m 80 cm + 20 cm / = 2 m: [true].",
+  "89ef943ae3": "The *units are the same*, / so I can add. | 34 cm + 25 cm / = [59] cm.",
+  "22c1f1e1e0": "8 + 5 = 13. / I *exchange* 10 ones / for 1 ten. | 4 + 3 + 1 = [8]. / 48 + 35 = [83] cm.",
+  "8fbe291f9b": "I add, then split. / *100 cm is 1 m*. | 85 + 47 = [132] cm. / 132 cm is / [1] m and [32] cm.",
+  "decdbcfa31": "The units are *different*. / I convert first. / 30 mm is 3 cm. | 3 + 6 = [9] cm, / not 36 cm. / I circle [No].",
+  "bb434566ef": "I add, then split. / *100 cm is 1 m*. | 54 + 72 = [126] cm. / 126 cm is / [1] m and [26] cm.",
+  "d0da9bb142": "The units are *different*. / I convert first. | 50 mm = [5] cm. / 5 + 8 = [13] cm.",
+  "c3fb334ed2": "The *whole* is both ribbons. / 6 and 4 make 10. | 26 cm + 14 cm / = [40] cm.",
+  "eede7138af": "The units are *different*. / I convert first. | 40 mm = [4] cm. / 4 + 5 = [9] cm.",
+  "17fcf1c06f": "I add, then split. / *100 cm is 1 m*. | 60 + 50 = [110] cm. / 110 cm = 1 m 10 cm. / I circle [a].",
+  "4e4e1eb86d": "I add the red, / then the blue, / then *both*. | 9 + 9 + 9 = [27]. / 12 + 12 = [24]. / 27 + 24 = [51] cm."
+ }
+}

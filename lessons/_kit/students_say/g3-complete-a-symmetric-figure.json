@@ -1,0 +1,30 @@
+{
+ "slug": "g3-complete-a-symmetric-figure",
+ "scripts": {
+  "d836cc6f23": "8 × 6 is / 8 *equal groups* of 6. | 8 × 6 = [48].",
+  "0ed2ef44c8": "Add the *hundreds*, / then the rest. | 200 + 100 = [300]. / 50 + 25 = [75]. / 250 + 125 = [375] dh.",
+  "ed4954dc01": "*Count on* to 4:00, / then the rest. | 3:40 to 4:00 / is [20] minutes. / 5 more is [4:05].",
+  "e1c865df07": "Ones under ones. / I *exchange* 10 ones / and 10 tens. | 6 + 8 = [14]. / 5 + 7 + 1 = [13]. / 456 + 378 = [834].",
+  "9424163253": "A *line of symmetry* / makes halves that match. | The halves [match]. / I circle [Yes].",
+  "dd84d5b5c9": "I count each square / *to the line*. | The dot is [3] squares / from the line.",
+  "beff18fe13": "4 *equal sides* / and 4 right angles / make a square. | It is a [square].",
+  "3a4e70b4e5": "A reflection is / the *same distance* / from the mirror line. | 2 squares on one side, / [2] squares on the other side.",
+  "b4110368b8": "Each square's partner / is the *same distance* / from the line. | I shade [3] squares / on the other side.",
+  "42fc223f31": "Each vertex is / *2 squares* left of the line. | Each new vertex is / [2] squares right. / It is a [rectangle].",
+  "8695bcd411": "The top vertex is 2 above. / So its reflection is *2 below*. / Vertices on the line stay. | It is a [rhombus].",
+  "bfdc7fb55d": "The line goes across. / Each partner is / the *same distance* below. | I shade [4] squares / below the line.",
+  "842e5cd055": "I reflect *each vertex*. / Same distance / on the other side. | 1 square becomes [1] square. / 2 squares become [2]. / It is a [trapezoid].",
+  "2f67ceb3db": "A reflection is / the *same distance* / from the line. | The square is 1 away. / Its partner is [2] away. / Tiny [slid] it. It is [false].",
+  "14c4e1ee86": "A is 3 squares / from the *mirror line*. | So the reflected vertex / is [3] squares from the line. / It is a [hexagon].",
+  "f132c3b8ab": "Each square's partner / is the *same distance* / from the line. | I shade [3] more squares.",
+  "90568a73be": "The line goes across. / I count *rows* to the line, / then the same below. | I shade [5] more squares.",
+  "cb81008781": "The line is *diagonal*. / I count across to the line, / then the same down. | I shade [4] squares.",
+  "e1d8253aa5": "Each partner is / the *same distance* / from the line. | I shade [4] more squares.",
+  "d718a2a3b2": "Each vertex is / 2 squares left. / So *2 squares right*. | It is a [rectangle].",
+  "8fa1d755f8": "A vertex *on the line* stays. / 2 left becomes 2 right. | It is a [triangle].",
+  "314f008435": "I reflect the 2 top vertices / *down*. | It has [6] vertices. / It is a [hexagon]. / I circle [b].",
+  "ef63fd925c": "Reflected means / the *same distance* / on both sides. | [A] and [C] are reflected. / B is [slid].",
+  "6ae92863ab": "A reflection is / the *same distance* / from the line. | It is [2] squares, not 4. / Ali is [false].",
+  "608e7bc347": "Each vertex 2 left / becomes *2 right*. | 4 equal sides: / it is a [square]."
+ }
+}

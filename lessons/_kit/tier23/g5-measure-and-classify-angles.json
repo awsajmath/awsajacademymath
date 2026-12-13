@@ -1,0 +1,30 @@
+{
+ "slug": "g5-measure-and-classify-angles",
+ "lines": {
+  "8c97625490": "Give the split: 12 is 10 and 2 is written. Student does 7 × 10 and 7 × 2, then adds.",
+  "e1327dbfcc": "Give the first step: 1 layer is 4 × 3 = 12 cubes is written. Student does 12 × 2.",
+  "403a537ebb": "Smaller: 1 km = 1,000 m first, then 2 km, then 3 km.",
+  "f423d2b2e6": "Prerequisite first: is 7,350 before or after the halfway point 7,500? Then round.",
+  "5dd0e92c78": "Say it first: a quarter turn is a right angle. Then ask, how many degrees?",
+  "aa27d84012": "Give the fact: a right angle is 90°. Student adds 90 + 90.",
+  "02a6fc4a2a": "Smaller: 180 − 150 first, then 180 − 146.",
+  "1d916385de": "Pattern first: turn one arm slowly from 0° to 270°; students call acute, obtuse, reflex as it passes 90° and 180°.",
+  "e62856d474": "Choice of 2: acute or obtuse only. Ask, is it less or more than the square corner?",
+  "00a2ae55fe": "Give the first step: point to the 0 on the bottom arm. Student follows that scale to the other arm.",
+  "f9e2af1dab": "Prerequisite first: a full turn is 360°. Do 360 − 100 = 260, then 360 − 140.",
+  "1e882e22bf": "Choice of 2: 55° or 125°? It is wider than a right angle, so it is more than 90.",
+  "96dd86ea4f": "Fewer: do A and D only. Ask, is it wider than a right angle, or the same?",
+  "5f3352f167": "Give the first step: \"It is acute\" is written. Ask, can an acute angle be 140°?",
+  "84ffc2613b": "Pair it: 90° is a right angle, then 91°. Ask, is 91 greater or less than 90?",
+  "4b39e2fdd8": "Choice of 2: acute or obtuse only. Ask, is it wider than the square corner?",
+  "eb48728522": "Give the first step: point to the 0 on the bottom arm. Student follows that scale.",
+  "4553fe189b": "Pair it: 90° is a right angle, then 89°. Ask, is 89 greater or less than 90?",
+  "af259e0272": "Choice of 2: 30° or 150°? It is obtuse, so it is more than 90.",
+  "f0a75a898f": "Smaller: 100 − 70 = 30 first, then 360 − 70.",
+  "f5665ff03c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "836c3d2c98": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "dbfc1f08b6": "Fewer: do A and B only. Ask, is it less than a right angle?",
+  "cbe5a12b91": "Partly done: the line and the 65° mark are drawn. Student joins them with a ruler.",
+  "07840d0f41": "Give the first step: acute is less than 90° is written. Ask, is 140 greater or less than 90?"
+ }
+}

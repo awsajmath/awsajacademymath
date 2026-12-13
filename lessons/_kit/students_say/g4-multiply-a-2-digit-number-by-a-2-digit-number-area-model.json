@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+ "scripts": {
+  "abb57887bf": "6 × 7 is / 6 *groups of 7*. / 5 sevens is 35. | 35 + 7 = 42. / 6 × 7 = [42].",
+  "f047eec541": "I *split* 46 / into 40 and 6. | 40 × 3 = [120]. / 6 × 3 = [18]. / 46 × 3 = [138].",
+  "7fb307e3d6": "4,368 is past 4,350, / the *halfway* number. | 4,368 rounds / to [4,400].",
+  "424804a5a7": "10 ones make 1 ten. / I *exchange* when a column / has 10 or more. | 6 + 8 = 14. / 4 + 7 + 1 = 12. / 246 + 178 = [424].",
+  "1000727e88": "I add the *hundreds*, / then the tens. | 200 + 100 = 300. / 60 + 30 = 90. / The total is [390].",
+  "6a12ef41d0": "3 tens × 4 tens / is 12 *hundreds*. / 3 × 4 = 12. | 30 × 40 = [1,200].",
+  "edc279fffb": "26 is 2 *tens* / and 6 ones. | 26 = 20 + [6].",
+  "a3d461caef": "I *partition* both numbers. / I multiply in all 4 parts. / Then I add. | [200] + [60] + [100] + [30] / = [390].",
+  "de2a86b8a7": "I *split* 12 / into 10 and 2. | 10 × 5 = [50]. / 2 × 5 = [10]. / 50 + 10 = [60].",
+  "5f5636d232": "I *split* both numbers. / 26 is 20 and 6. / 15 is 10 and 5. | [200] + [60] + [100] + [30] / = [390].",
+  "cdf94a8a0f": "I *split* both numbers. / I multiply / in all 4 parts. | [200] + [80] + [10] + [4] / = [294].",
+  "5730e25854": "I *split* both numbers. / I multiply / in all 4 parts. | [1,200] + [60] + [80] + [4] / = [1,344].",
+  "200ea44bcb": "600 is done. / I multiply / in the *other 3 parts*. | 600 + [90] + [80] + [12] / = [782].",
+  "7136ca4674": "23 × 57 has / *4 parts*. / Eva used only 2. | 1,000 + [140] + [150] + 21 / = [1,311]. / It is [false].",
+  "06fb62f96f": "I *split* both numbers. / I multiply / in all 4 parts. | [1,200] + [80] + [180] + [12] / = [1,472].",
+  "da014133c6": "I *split* both numbers. / I multiply / in all 4 parts. | [200] + [10] + [40] + [2] / = [252].",
+  "b4d62ca1b0": "200 and 60 are done. / I multiply / in the *other 2 parts*. | 200 + 60 + [40] + [12] / = [312].",
+  "7669f36dab": "27 × 34 has *4 parts*. / 2 tens × 4 / is 8 tens. | 20 × 4 = [80]. / I circle [b].",
+  "13943ccf33": "I *split* both numbers. / I multiply / in all 4 parts. | [1,200] + [150] + [80] + [10] / = [1,440].",
+  "882aa23e50": "32 rows of 26 / is *32 × 26*. / I multiply in all 4 parts. | [600] + [180] + [40] + [12] / = [832]. / There are [832] chairs.",
+  "706adad058": "400 is 20 × 20. / 6 is 3 × 2. / The *other number* is 20 and 2. | 23 × [22] = 506.",
+  "5cfd438fb4": "I *split* both numbers. / I multiply / in all 4 parts. | [600] + [180] + [20] + [6] / = [806].",
+  "bb42a9a0bf": "34 × 26 has / *4 parts*. / Tiny used only 2. | Tiny needs [30 × 6] / and [4 × 20]. / I circle [a].",
+  "42a5ff8950": "I *split* both numbers. / I multiply / in all 4 parts. | [600] + [160] + [210] + [56] / = [1,026].",
+  "bb88847e13": "I find each *cost*. / Then I add. | 15 × 24 = [360]. / 12 × 18 = [216]. / 360 + 216 = QR [576]."
+ }
+}

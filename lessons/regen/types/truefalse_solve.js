@@ -9,8 +9,12 @@ const ITEMS = ['True', 'False'];
 function statement(p, H, re, what) {
   const m = /^(.*) True or False\?$/.exec((p.frame + ' True or False?'));
   H.ok(!!m, what + ': the prompt is a statement, then True or False?');
-  H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(ITEMS), what + ': choices are True, False (in that order)');
+  // the lesson's own question: True or False? (A True, B False) or Is Noor right? (A Yes, B No, params.ask 'yesno')
+  const yn = /^Is [A-Z][a-z]+ right\?$/.test(p.prompt);
+  H.ok(yn || p.prompt === 'True or False?', what + ': the prompt is True or False? or Is <name> right?');
+  H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(yn ? ['Yes', 'No'] : ITEMS), what + ': choices are ' + (yn ? 'Yes, No' : 'True, False') + ' (in that order)');
   H.ok(!p.story || /^[A-Z][a-z]+ says:$/.test(p.story), what + ': a name says the statement');
+  if (yn) H.ok(p.prompt === 'Is ' + String(p.story).replace(' says:', '') + ' right?', what + ': the question names the one who says it');
   const s = m ? re.exec(m[1]) : null;
   H.ok(!!s, what + ': the statement reads as expected');
   return s;
@@ -84,10 +88,10 @@ module.exports = {
     }
   },
   PARAMS: {
-    tf_compare: [{}], tf_place: [{}], tf_partition: [{}],
+    tf_compare: [{}, { ask: 'yesno' }], tf_place: [{}, { ask: 'yesno' }], tf_partition: [{}, { ask: 'yesno' }],
     tf_moreless: [{ delta: 1, dir: 'more' }, { delta: 1, dir: 'less' }, { delta: 10, dir: 'more' }, { delta: 10, dir: 'less' }, { delta: 100, dir: 'more' },
-      { delta: 100, dir: 'less' }, { delta: 1000, dir: 'more' }, { delta: 10000, dir: 'less' }, { delta: 100000, dir: 'more' }],
-    tf_round: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }, { place: 100000 }]
+      { delta: 100, dir: 'less' }, { delta: 1000, dir: 'more' }, { delta: 10000, dir: 'less' }, { delta: 100000, dir: 'more' }, { delta: 10, dir: 'more', ask: 'yesno' }],
+    tf_round: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }, { place: 100000 }, { place: 100, ask: 'yesno' }]
   },
   // True and False come up about evenly; every demo entry builds and its Original is right
   extra(H, R, RUNS) {

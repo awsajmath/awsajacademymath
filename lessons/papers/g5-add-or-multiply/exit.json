@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add or multiply?",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Add_or_multiply-exit-1",
+   "n": 1,
+   "prompt": "Link 3 and 9 in 2 ways.",
+   "kind": "text",
+   "answer_line": "9 is ___ more than 3.\n9 is ___ times the size of 3.",
+   "read_aloud": "Say: \"Link 3 and 9 in 2 ways.\" Point to the picture.",
+   "ccss": "5.NF.B.5, 4.OA.A.2",
+   "source_lesson": {
+    "title": "Add or multiply?",
+    "url": "lessons/g5-add-or-multiply/",
+    "problem": "Exit 1"
+   },
+   "answer": "6 and 3",
+   "answer_full": "6 and 3",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 272\" width=\"384\" height=\"272\"><rect x=\"6\" y=\"96\" width=\"110\" height=\"76\" rx=\"14\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"61.0\" y=\"146.2\" font-family=\"Andika, sans-serif\" font-size=\"34.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"266\" y=\"96\" width=\"110\" height=\"76\" rx=\"14\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"321.0\" y=\"146.2\" font-family=\"Andika, sans-serif\" font-size=\"34.0\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text></svg>",
+   "work": "<p class=\"frame\">9 is <span class=\"box\"></span> more than 3.</p><p class=\"frame\">9 is <span class=\"box\"></span> times the size of 3.</p>",
+   "teacher": {
+    "introduce": "In this problem we link 3 and 9 in 2 ways.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "G5_Add_or_multiply-exit-2",
+   "n": 2,
+   "prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+   "kind": "text",
+   "answer_line": "Add 14: ___\nMultiply by 3: ___",
+   "read_aloud": "Say: \"Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.\"",
+   "ccss": "5.NF.B.5, 4.OA.A.2",
+   "source_lesson": {
+    "title": "Add or multiply?",
+    "url": "lessons/g5-add-or-multiply/",
+    "problem": "Exit 2"
+   },
+   "answer": "35 and 63",
+   "answer_full": "35 and 63",
+   "work": "<p class=\"frame\">Add 14: <span class=\"box\"></span></p><p class=\"frame\">Multiply by 3: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we fix Tiny's next number.",
+    "ell": "Read the task aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

@@ -8,7 +8,6 @@
   "counters",
   "mult_chart",
   "pv_chart",
-  "tiles",
   "grid_paper",
   "cubes",
   "straws"
@@ -27,12 +26,12 @@
    "example": "Build 147 with place value counters, 6 times.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
+    "I Do (slide 8)",
     "We Do (slide 10)",
-    "You Do (slide 12)",
+    "We Do (slide 11)",
     "You Do (slide 13)",
     "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "... 4 more"
    ]
@@ -51,7 +50,7 @@
    "sources": [
     "Warm-up 2",
     "Check 6",
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 2"
    ]
   },
@@ -84,23 +83,7 @@
    "sources": [
     "Warm-up 2",
     "Check 7",
-    "You Do (slide 21)"
-   ]
-  },
-  {
-   "id": "tiles",
-   "item": "Square tiles",
-   "amount": "48 tiles per student (528 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 48,
-   "class_total": 528,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build a small 25 by 25 grid (or count rows of 25): 625 tiles.",
-   "sources": [
-    "You Do (slide 16)",
-    "5 · ★★★"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -113,8 +96,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Grid paper (8 mm), place value headings, a multiplication chart, place value counters.",
+   "example": "Draw a 25 by 25 grid on squared paper (or count rows of 25): 625 squares.",
    "sources": [
+    "You Do (slide 17)",
+    "5 · ★★★",
     "Support line (Student sheet note)"
    ]
   },

@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Fraction line plots",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Fraction_line_plots-exit-1",
+   "n": 1,
+   "prompt": "Count the bead strings that are ¾ inch long.",
+   "kind": "number",
+   "answer_line": "___ strings",
+   "read_aloud": "Say: \"Count the bead strings that are ¾ inch long.\" Point to the picture.",
+   "ccss": "5.MD.B.2",
+   "source_lesson": {
+    "title": "Fraction line plots",
+    "url": "lessons/g5-fraction-line-plots/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 strings",
+   "answer_full": "3 strings",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"400\" height=\"200\"><line x1=\"18\" y1=\"120\" x2=\"382.0\" y2=\"120\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"36.0\" y1=\"110\" x2=\"36.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"36.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"77.0\" y1=\"113\" x2=\"77.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"70.0\" y1=\"155.0\" x2=\"84.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"77.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"118.0\" y1=\"113\" x2=\"118.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"118.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"111.0\" y1=\"155.0\" x2=\"125.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"118.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"159.0\" y1=\"113\" x2=\"159.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"159.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"152.0\" y1=\"155.0\" x2=\"166.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"159.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"200.0\" y1=\"110\" x2=\"200.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"200.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"241.0\" y1=\"113\" x2=\"241.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"236.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"247.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"240.0\" y1=\"155.0\" x2=\"254.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"282.0\" y1=\"113\" x2=\"282.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"277.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"288.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"281.0\" y1=\"155.0\" x2=\"295.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"323.0\" y1=\"113\" x2=\"323.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"318.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"329.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"322.0\" y1=\"155.0\" x2=\"336.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"329.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"364.0\" y1=\"110\" x2=\"364.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"364.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"118.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"159.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"159.0\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"159.0\" y=\"59.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"200.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"241.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"282.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"200\" y=\"192\" font-family=\"Andika, sans-serif\" font-size=\"21\" text-anchor=\"middle\">Bead string length (inches)</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> strings</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "Count the bead strings that are ¾ inch long.",
+    "ell": "Read aloud. Frame: “There are ___ X's above ¾.”",
+    "tier2": "Allow a sticky note to cover the other columns."
+   }
+  },
+  {
+   "id": "G5_Fraction_line_plots-exit-2",
+   "n": 2,
+   "prompt": "Find the difference between the longest lace and the shortest lace.",
+   "kind": "text",
+   "answer_line": "___ feet",
+   "read_aloud": "Say: \"Find the difference between the longest lace and the shortest lace.\" Point to the picture.",
+   "ccss": "5.MD.B.2",
+   "source_lesson": {
+    "title": "Fraction line plots",
+    "url": "lessons/g5-fraction-line-plots/",
+    "problem": "Exit 2"
+   },
+   "answer": "1¾ − ¼ = 1½ feet",
+   "answer_full": "1¾ − ¼ = 1½ feet",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"400\" height=\"200\"><line x1=\"18\" y1=\"120\" x2=\"382.0\" y2=\"120\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"36.0\" y1=\"110\" x2=\"36.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"36.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"77.0\" y1=\"113\" x2=\"77.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"77.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"70.0\" y1=\"155.0\" x2=\"84.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"77.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"118.0\" y1=\"113\" x2=\"118.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"118.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"111.0\" y1=\"155.0\" x2=\"125.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"118.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"159.0\" y1=\"113\" x2=\"159.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"159.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"152.0\" y1=\"155.0\" x2=\"166.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"159.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"200.0\" y1=\"110\" x2=\"200.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"200.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"241.0\" y1=\"113\" x2=\"241.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"236.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"247.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"240.0\" y1=\"155.0\" x2=\"254.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"282.0\" y1=\"113\" x2=\"282.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"277.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"288.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"281.0\" y1=\"155.0\" x2=\"295.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"323.0\" y1=\"113\" x2=\"323.0\" y2=\"127\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"318.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"329.0\" y=\"151.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"322.0\" y1=\"155.0\" x2=\"336.0\" y2=\"155.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"329.0\" y=\"170.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"364.0\" y1=\"110\" x2=\"364.0\" y2=\"130\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"364.0\" y=\"161.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"77.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"118.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"118.0\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"200.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"241.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"323.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"200\" y=\"192\" font-family=\"Andika, sans-serif\" font-size=\"21\" text-anchor=\"middle\">Shoe lace length (feet)</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> feet</p>",
+   "teacher": {
+    "introduce": "Find the difference between the longest and shortest laces.",
+    "ell": "Point to longest and shortest.",
+    "tier2": "Allow a quarters fraction bar."
+   }
+  }
+ ]
+}

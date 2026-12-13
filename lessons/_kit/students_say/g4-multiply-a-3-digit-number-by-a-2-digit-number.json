@@ -1,0 +1,28 @@
+{
+ "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+ "scripts": {
+  "101d15e2bc": "8 × 7 is / *double* 4 × 7. / 4 × 7 = 28. | 28 + 28 = 56. / 8 × 7 = [56].",
+  "171c01c04c": "A foot ruler / is marked in *inches*. | 1 foot = [12] inches.",
+  "5ca921c11c": "A straight line / is a *half turn*. / A full turn is 360°. | Angles on a straight line / add to [180]°.",
+  "224d43e2b8": "*Perimeter* is the distance / all the way around. / A square has 4 equal sides. | 4 × 5 = 20. / The perimeter is [20] cm.",
+  "60dc95782c": "I multiply / each place by 3: / ones, tens, *hundreds*. | 9 + 60 + 300. / 123 × 3 = [369].",
+  "6114657329": "12 × 4 = 48. / × 40 is *48 tens*. | 12 × 40 = [480].",
+  "fe572a03bf": "Ones under ones, / *tens under tens*. | 369 + 2,460 = [2,829].",
+  "3f654a50a2": "23 is 3 ones / and 2 tens. / Each row is a *partial product*. | 123 × 3 = [369]. / 123 × 20 = [2,460]. / 369 + 2,460 = [2,829].",
+  "cf77015572": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 123 × 3 = [369]. / 123 × 20 = [2,460]. / 369 + 2,460 = [2,829].",
+  "878074209f": "I *estimate*: 300 × 30 = 9,000. / Ones, then a placeholder 0. | 326 × 2 = [652]. / 326 × 30 = [9,780]. / 652 + 9,780 = [10,432].",
+  "2972680c3a": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 214 × 2 = [428]. / 214 × 30 = [6,420]. / 428 + 6,420 = [6,848].",
+  "6d864cff93": "42 is 2 and 40. / The *ones row* / plus the *tens row*. | 516 × 42 = / 516 × 2 + 516 × 40. / It is [true].",
+  "53e292dea8": "I *estimate*: 100 × 20 = 2,000. / 396 is too small. / Brett forgot the *placeholder* 0. | 132 × 20 = [2,640]. / 132 + 2,640 = [2,772]. / It is [false].",
+  "84677cc251": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 112 × 3 = [336]. / 112 × 20 = [2,240]. / 336 + 2,240 = [2,576].",
+  "0d4f48b87c": "I *round* each number. / 181 is about 200. / 24 is about 20. | 200 × 20 = [4,000]. / I circle [b].",
+  "1ec4671aa3": "First I find / the *whole cost*. / Then I take away QR 1,000. | 125 × 24 = [3,000]. / 3,000 − 1,000 = [2,000]. / The parents pay QR [2,000].",
+  "8d3b3c9a9b": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 231 × 3 = [693]. / 231 × 10 = [2,310]. / 693 + 2,310 = [3,003].",
+  "4265f02c5a": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 243 × 2 = [486]. / 243 × 10 = [2,430]. / 486 + 2,430 = [2,916].",
+  "a7188db63d": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 321 × 3 = [963]. / 321 × 10 = [3,210]. / 963 + 3,210 = [4,173].",
+  "4ba1fd1f14": "I *estimate* each one. / About 4,000 / and about 6,000. | 181 × 24 = [4,344]. / 112 × 63 = [7,056]. / 4,344 is [less] than 7,056.",
+  "ce58d06a20": "*Area* is / length × width. / Ones, then tens. | 128 × 3 = [384]. / 128 × 70 = [8,960]. / The area is [9,344] square meters.",
+  "159925f42b": "20 is *2 tens*. / The answer is tens, / so 0 holds the ones place. | 345 × 2 = [690]. / 345 × 20 = [6,900].",
+  "eb41b8dab0": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 214 × 1 = [214]. / 214 × 20 = [4,280]. / 214 + 4,280 = [4,494]."
+ }
+}

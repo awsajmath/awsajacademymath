@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-2-digit-and-3-digit-numbers",
+ "lines": {
+  "e38bb2ce89": "Prerequisite first: 4 + 5 = 9. Then say it in tens: 4 tens + 5 tens.",
+  "e877ff1937": "Pattern first: count in 4s: 4, 8, 12, 16, 20. Point to a group for each number.",
+  "d13d478793": "Prerequisite first: compare 76 and 67, tens first. Then 476 and 467.",
+  "1318f5ef04": "Smaller: half of 10 first (5 and 5). Then half of 18.",
+  "ed54a427b9": "Prerequisite first: say 252 as 2 hundreds, 5 tens, 2 ones. Then point to the 5.",
+  "d6dcb7220a": "Prerequisite first: 4 + 2 = 6, so 40 + 20 = 60. Then 45 + 20.",
+  "d7880dfe82": "Smaller: 156 + 23 first (no exchange). Then 156 + 263.",
+  "14737e4278": "Prerequisite first: say 52 as 5 tens and 2 ones. Point to the column for each digit.",
+  "88e450a2d0": "Smaller: 52 + 23 first. Then 252 + 23. Say: the hundreds stay.",
+  "700156c27e": "Prerequisite first: 5 + 7 = 12 is 1 ten and 2 ones. Then QR 105 + QR 87.",
+  "1cf686e453": "Choice of 2: show 52 lined up two ways, right and wrong. Ask, which has ones under ones?",
+  "57f0ebb435": "Prerequisite first: 8 + 6 = 14 is 1 ten and 4 ones. Then 328 + 36.",
+  "1fe01ee774": "Fewer: do the ones column only: 4 + 6 = 10, exchange. Then the tens.",
+  "415c47e031": "Give the split: 57 is 50 and 7 is written. Student jumps + 50, then + 7.",
+  "f11b093f58": "Prerequisite first: 8 + 2 = 10 and 6 + 4 = 10. Then 168 + 42.",
+  "57c3aa43f9": "Give the first step: the ones, 2 + 5 = 7, are done. Student adds the tens and exchanges.",
+  "89e4777779": "Fewer: do the ones column only: 6 + 5 = 11, exchange 10 ones. Then the tens.",
+  "6775be3e2d": "Choice of 2: test only 35 and 83. Ask, which needs an exchange?",
+  "e90f3ff17f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a892a0e571": "Prerequisite first: 7 + 8 = 15 is 1 ten and 5 ones. Then 147 + 38.",
+  "8fc7756ec8": "Give the first step: 72 is lined up under 45. Student adds the ones, then the tens.",
+  "15ff873f10": "Smaller: 39 + 68 first (107). Then QR 739 + QR 68.",
+  "79a552d896": "Fewer: do the ones column only: 6 + 9 = 15, exchange. Then the tens.",
+  "9e96b5ce0c": "Give the first step: the ones digit 7 is written. Student finds the tens digit: 5 + ? + 1 = 10.",
+  "2f3a961298": "Prerequisite first: say 84 as 8 tens and 4 ones. Then line it up under 307."
+ }
+}

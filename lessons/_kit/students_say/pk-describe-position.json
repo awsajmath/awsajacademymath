@@ -1,0 +1,23 @@
+{
+ "slug": "pk-describe-position",
+ "scripts": {
+  "c8a06e08e8": "I touch each dot / *once*. | 1, 2, 3. / [3] dots.",
+  "be8742f989": "A *triangle* has / 3 sides, 3 corners. | 1, 2, 3 corners. / [The triangle] / on the right.",
+  "92e9536ce2": "*Full* means water / to the top. | [The cup on the right] / is full.",
+  "12ab31fe4e": "Car, ball, / car, ball. / After ball comes *car*. | [The car] / comes next.",
+  "0728e7addd": "I *name* each toy. | Ball, car, teddy. / [The teddy] / on the right.",
+  "6f89b4b2bb": "I *point* / to each thing. | I point to [the table], / then [the teddy].",
+  "7c0e50b6cd": "*Position words* tell / where something is. | Behind is at the back, / [part hidden].",
+  "fe1f63413d": "*Under* means / lower down. | Teddy is [under] / the table.",
+  "ca0da2a881": "*Between* means / in the middle. | Teddy is [between] / the cones.",
+  "29b4f09c87": "*In* means inside. | Teddy is [in] / the box.",
+  "7f34fdfb96": "*Behind* means at the back. / I see only part. | Teddy is [behind] / the bush.",
+  "000c6878e9": "*On* is on top. / *In* is inside. | [The duck on the right] / is on the box.",
+  "916e9c3b80": "A position word / tells *where* it goes. | [In] the box, / [behind] the box, / [on] the box.",
+  "40fc0e03bb": "*On* means on top. | [The bottom picture]. / The cat is on the table.",
+  "e785c81c3e": "*On* means on top. | I draw the ball / [on top] of the table.",
+  "5d28e8bc73": "*Under* means / lower down. | Teddy is [under] / the chair.",
+  "64d8dc2f16": "*Under* means / lower down. | I color / [the duck under the chair].",
+  "38de8d0cc0": "*Behind* means at the back. / I see only part. | [The top right picture]. / Teddy is behind the box."
+ }
+}

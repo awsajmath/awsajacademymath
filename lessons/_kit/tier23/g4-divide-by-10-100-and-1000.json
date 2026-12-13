@@ -1,0 +1,29 @@
+{
+ "slug": "g4-divide-by-10-100-and-1000",
+ "lines": {
+  "23534e1e52": "Give the first step: 10 × 7 = 70 is written. Student takes away 1 seven.",
+  "65e13ea2a3": "Choice of 2: is 46 closer to 40 or 50? Point on a line from 40 to 50.",
+  "386b5a6c64": "Smaller: 50 or 5 first. Then 7,050 or 7,005 in a place value chart.",
+  "07ea7f9200": "Fewer: add the 2 QR 5 notes only (QR 10). Then count on 11, 12.",
+  "f518bf198e": "Smaller: 20 ÷ 10 first (2 tens become 2 ones). Then 60 ÷ 10.",
+  "11fdc27edf": "Choice of 2: 1 hundred = 10 tens or 100 tens?",
+  "8b5c11aebc": "Smaller: the value of the 5 in 50 first. Then in 2,050.",
+  "6cac813874": "Prerequisite first: 210 ÷ 10 = 21 (1 place right). Then 2,100 ÷ 100.",
+  "e6077a5834": "Give the first step: 2,400 ÷ 10 = 240 is written. Student divides by 10 again.",
+  "ac9b4bbb03": "Smaller: 30 ÷ 10 first. Then 380 ÷ 10.",
+  "603b7f5ef8": "Smaller: 50 ÷ 10 first. Then 150 ÷ 10.",
+  "9a88c8f572": "Give the first step: 7,000 ÷ 10 = 700 is written. Student divides by 10 again.",
+  "cd0d9932b1": "Prerequisite first: 5,000 ÷ 10 = 500. Then ask, how many places for ÷ 100?",
+  "2dfea214c1": "Prerequisite first: 2 × 10 = 20 and 20 ÷ 10 = 2. Then 23.",
+  "fa6d856454": "Smaller: 60 ÷ 10 first. Then 260 ÷ 10.",
+  "139c88670f": "Fewer: do 5,000 ÷ 10 only. Then ÷ 100 is ÷ 10 again.",
+  "5eb60b6267": "Fewer: do 320 ÷ 10 only. Ask, what do you notice about 32?",
+  "27ba81d5fc": "Give the first step: 4,000 ÷ 10 = 400 is written. Ask, is that ÷ 100?",
+  "431f3022f7": "Fewer: check 600 ÷ 10 and 6,000 ÷ 10 only. Ask, which equals 60?",
+  "745df830d5": "Give the fact: 1,000 g = 1 kg is written. Student does 8,000 ÷ 1,000.",
+  "807023e103": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ee27fb55f7": "Give the first step: 3,600 ÷ 10 = 360 is written. Student divides by 10 again.",
+  "2148d31111": "Give the fact: 100 cm = 1 m is written. Student does 900 ÷ 100.",
+  "8dda9a29d9": "Smaller: 450 ÷ 10 first (45). Then 4,500 ÷ 10."
+ }
+}

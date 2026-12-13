@@ -1,0 +1,29 @@
+{
+ "slug": "g2-use-arrays",
+ "lines": {
+  "6a3968476f": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "4aeb2eff04": "Smaller: 5 tens and 3 ones first (53). Then add the 2 hundreds.",
+  "31f854f402": "Smaller: count the two 10s and the 5 first (25). Then count on 1s.",
+  "efd2653080": "Point: student points to the long hand on 12, then says the number under the short hand.",
+  "7deafbd3fc": "Smaller: 2 groups of 2 first (4), then 4 groups.",
+  "b10490e963": "Smaller: 5 + 5 first (10), then 5 + 5 + 5.",
+  "1ae82594e4": "Act it out: student moves an arm across for row, then down for column.",
+  "cfdc024148": "Fewer: write only 3 × 5 = 15 from the rows. Then turn the paper for 5 × 3.",
+  "17919e47fc": "Smaller: 2 rows of 5 first (5 + 5 = 10). Then 3 rows.",
+  "57a79fd1b2": "Give the fact: 3 × 5 = 15 from the rows is written. Ask, read down: how many columns?",
+  "19a9215e9b": "Fewer: write only the rows fact, 3 × 4 = 12.",
+  "6296617687": "Smaller: try 8 counters in 4 rows first (2 each). Then 14.",
+  "b9db5fe5ed": "Partly done: the first row of 6 dots is drawn. Student draws the second row under it.",
+  "9bb8edaa5f": "Point: student writes the count at the end of each row. Ask, are they all the same?",
+  "b47220c074": "Smaller: 2 rows of 6 first (12), then 4 rows.",
+  "b14161de98": "Smaller: 2 columns of 3 first (6), then 4 columns.",
+  "9dfe058f72": "Partly done: the first row of 3 dots is drawn. Student draws 4 more rows.",
+  "d5ac768f10": "Point: student counts each row aloud. Ask, is every row full?",
+  "71dee8a97f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "891e3c2844": "Fewer: write the rows only: 4 + 4 = 8 and 2 × 4 = 8.",
+  "8e1b807c01": "Smaller: 1 row of 10, then 2 rows (20). Then 3 rows.",
+  "5759aac940": "Fewer: check 4 × 5 and 4 × 4 only. Count the rows and how many in each.",
+  "e693f5732a": "Give the first step: 8 + 10 = 18 is written. Student tries 2 rows of 9.",
+  "1f59b29e44": "Act it out: deal 12 counters into 5 rows. Ask, are the rows equal?"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-calculations",
+ "scripts": {
+  "e7dd823748": "8 is double 4. / So 7 × 8 is / *double* 7 × 4. | 7 × 4 = [28]. / Double 28 is [56]. / 7 × 8 = [56].",
+  "0fc6f7fd84": "Back in 100s, / only the *hundreds* digit changes. | 300, 200, [100]. / 100 less than 200 / is [100].",
+  "19f78c90de": "4,372 is between / 4,300 and 4,400. / It is past *halfway*, 4,350. | 4,372 rounds to [4,400].",
+  "c1c250bfcf": "*Perimeter* is the distance / all the way around. | 8 + 3 + 8 + 3 / = [22] cm.",
+  "5c825db673": "47 has 4 tens. / 74 has 7 tens. | 47 is [less than] 74.",
+  "15a913f52d": "The *hundreds* decide. / 3 hundreds > 2 hundreds. | [361] is greater / than 261.",
+  "8a59763d4d": "4 tens and 3 tens / are *7 tens*. / The 5 ones stay. | 45 + 30 = [75].",
+  "bd1cf61744": "I do not calculate. / I find the number / that is *the same*. | 983 is the same. / 510 is [greater] than 410. / So [983 + 510] is greater.",
+  "a9ec00a87e": "983 is *the same*. / I compare 410 and 510. | 510 is greater than 410. / So [983 + 510] is greater.",
+  "3fa868e206": "28 is the same. 47 > 37. / The parts change places. / The *whole stays* the same. | 47 + 28 is [greater] / than 37 + 28. / 64 + 91 [=] 91 + 64.",
+  "41c781ea8c": "983 is the same. / Take away more, / *less is left*. | 510 is more taken away. / So [983 − 410] is greater.",
+  "a888c7b441": "651 is the same. / Take away more, / *less is left*. | 286 is more taken away. / 651 − 286 is [less] / than 651 − 283.",
+  "4ecfedbcde": "I find what *changes*. / b) is 200 more. / c) is 100 more. | The greatest is [b]: / 9,825 + 4,326.",
+  "8e3ae068ec": "1 less and 1 more: / the *total stays* the same. | 563 is 1 less than 564. / 479 is 1 more than 478. / Tiny is [true].",
+  "4561d066e2": "1 more makes it greater. / 1 less or 100 less / makes it *less*. | [478 + 218] and [479 + 217] / are greater.",
+  "fa1b7cbb0e": "345 is *the same*. / 120 is less than 150. | 345 + 120 is [less] / than 345 + 150.",
+  "7ad6d955ee": "The parts change places. / The *whole stays* the same. | 72 + 19 [=] 19 + 72.",
+  "5643341cb9": "800 is the same. / Take away less, / *more is left*. | 800 − 250 is [greater] / than 800 − 350.",
+  "378d130bc5": "127 is in all 3. / I compare *463, 563, 483*. / 563 is greatest. | The greatest is [b]: / 563 + 127.",
+  "4bfe85068b": "593 is taken away / from both. / A *greater start* leaves more. | 789 − 593 is [less] / than 889 − 593.",
+  "63efd21d50": "Start greater or / *take away less*: / more is left. | [5,618 − 1,257], / [5,619 − 3,257] / and [6,618 − 3,257].",
+  "eeefc8e031": "16,953 is *100 more* / than 16,853. / The other part is the same. | 40,524 + 100 = [40,624]. / 16,953 + 23,671 = [40,624].",
+  "ec0cf32432": "4,560 is the same. / Take away less, / *more is left*. | 4,560 − 917 is [greater] / than 4,560 − 1,380.",
+  "54f758872c": "872 is *the same*. / 416 is greater than 316. | [872 + 416] is greater.",
+  "8f18f80925": "2,168 is the same. / Take away more, / *less is left*. | 2,168 − 437 is [less]. / Tiny is [false]."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+ "lines": {
+  "ff214d84c9": "Give the split: 12 is 10 and 2 is written. Student does 10 × 6 and 2 × 6.",
+  "9b86a78cd2": "Pair it: say the 4s to 24, then the 6s to 24. Ask, which number is in both?",
+  "12e60de2d4": "Smaller: 312 − 156 first, exchange 1 ten. Then 4,312 − 1,856.",
+  "71df5f50e9": "Choice of 2: is 248,615 nearer 240,000 or 250,000? Say: 8 rounds up.",
+  "d46b887377": "Smaller: 1 + 2 × 3 first (multiply first: 7). Then 3 + 4 × 2.",
+  "d36f74890f": "Give the first step: (3 + 4) = 7 is written. Student does 7 × 2.",
+  "38047d5b87": "Give the first step: 6 ÷ 2 = 3 is written. Student does 12 − 3.",
+  "c1be7adc66": "Fewer: do only 2 × (3 + 1) first. Then add the next layer.",
+  "746db18fc6": "Smaller: 2 × (10 − 4) first, one layer. Then 2 × [3 + (10 − 4)].",
+  "c691283b04": "Fewer: do only 2 × (3 + 1) first. Then 20 − 8, then ÷ 4.",
+  "cc3268d6ae": "Smaller: (6 + 4) × 3 first, one layer. Then − 5.",
+  "e871f00f15": "Give the first step: (7 − 2) = 5 is written. Student does 2 × 5, then 40 ÷ 10.",
+  "0eb8bce5b8": "Smaller: (3 − 1) × 2 and 3 − 1 × 2 first. Ask, same or not?",
+  "3f5d2c76f4": "Prerequisite first: work out (8 − 6) = 2. Then ask, is 3 × [2 + 2] equal to 8?",
+  "32eba98edb": "Smaller: (1 + 2) × 2 first. Then (5 + 3) × 2.",
+  "e52d147e1c": "Give the first step: (2 + 3) = 5 is written. Student does 10 − 5, then × 4.",
+  "f182f4aa29": "Give the first step: (4 + 5) = 9 is written. Student does 12 − 9, then 2 × 3.",
+  "83774c66f3": "Give the first step: (9 − 3) = 6 is written. Student does 6 × 5, then ÷ 3.",
+  "78dc14dccc": "Partly done: ( ) = 5 and [ ] = 20 are written. Student does 50 − 20, then ÷ 3.",
+  "35ece855d9": "Partly done: ( ) = 8 is written. Student does the brackets, braces, then × 5.",
+  "990ea0c04e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a045f067e9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ee14226907": "Fewer: work out the top only, then the bottom. Ask, are 4 and 4 the same?",
+  "40cabad786": "Give the first step: 2 × 6 = 12. Ask, how can 3, 4 and 1 make 6?"
+ }
+}

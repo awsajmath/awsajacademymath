@@ -70,7 +70,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 1. the pen rail (Tim, 6 Dec, layout C) */
   {
     const T = 'pen rail';
-    const p = await open(b, LES + '#slide=10');
+    const p = await open(b, LES + '#slide=11');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:penW'); localStorage.removeItem('awsajPlayer:penT'); });
     await p.click('#apPen [data-rk=pen]'); await wait(400);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen' && document.querySelector('#apPen .ap-fly').hidden), `${T}: the rail's Pen turns the pen on (its flyout stays shut)`);
@@ -81,7 +81,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         out: [...r.querySelectorAll(':scope > button')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
     ok(rail.l === 0 && rail.r <= 49 && rail.t > 60 && rail.bt <= 768, `${T}: a thin 48 px rail at the left (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
     ok(rail.stL >= rail.r, `${T}: the slide is clear of the rail (slide left ${Math.round(rail.stL)})`);
-    ok(rail.keys.join() === 'point,pen,color,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
+    ok(rail.keys.join() === 'point,pen,color,board,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Board (M21), Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
     ok(rail.dots === 2, `${T}: the Pen and the Magic pen carry their colour dot`);
     ok(!rail.bottomBar && rail.out === 0, `${T}: no pen bar at the bottom; every button on screen (${rail.out} off)`);
     // the bottom bar is gone: one compact icon row at the foot of the right panel
@@ -176,7 +176,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 2. Magic color on a slide: the bar, a box, a word, a number, a picture part */
   {
     const T = 'Magic color (slide)';
-    const p = await open(b, LES + '#slide=10');
+    const p = await open(b, LES + '#slide=11');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
     await p.evaluate(sbPress, 'mgcolor'); await wait(400); await fly(p);
     const bar = await p.evaluate(() => { const pop = document.querySelector('#apPen .ap-fly'), h = pop.querySelector('.hint'), s = pop.querySelector('[data-sl=mt]');
@@ -368,7 +368,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   }
 
   /* ---------------- 6. the bottom bar: no Tools; Tools in More opens the tools menu; Magic color on every page type */
-  const PAGES = [['lesson', LES + '#slide=10'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
+  const PAGES = [['lesson', LES + '#slide=11'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
     ['warm-up paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/warmup-core.json'], ['PDF view', LES]];
   for (const [name, url] of PAGES) {
     const T = 'bottom bar (' + name + ')';

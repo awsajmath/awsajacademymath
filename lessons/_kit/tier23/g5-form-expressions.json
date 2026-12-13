@@ -1,0 +1,30 @@
+{
+ "slug": "g5-form-expressions",
+ "lines": {
+  "e2faf771fb": "Give the split: 12 is 10 and 2 is written. Student does 6 × 10 and 6 × 2.",
+  "fc803fdacf": "Choice of 2: is 4,678 nearer 4,600 or 4,700? Say: 7 rounds up.",
+  "c972eb4d5a": "Give the first step: 1 fourth of 20 = 5 is written. Student does 3 × 5.",
+  "9741fdbb17": "Give the fact: a straight angle is 180° is written. Student does 180 − 110.",
+  "43c41f631d": "Give the first step: 1 fourth of 20 = 5 is written. Student does 3 × 5.",
+  "afb4b36ef0": "Give the first step: 5 × 3 = 15 is written. Student does 15 + 2.",
+  "9d1586e52e": "Smaller: 1 more than 10 first. Then 3 more than 10.",
+  "ee65791773": "Smaller: 2 + 2 + 2 = 3 × 2 first. Then 4 + 4 + 4.",
+  "c2d09486be": "Smaller: 1 cube and 3 ones first (x + 3). Then 2 cubes and 3 ones.",
+  "9c92c0b4d9": "Smaller: Rosie is 140 cm and grows 3 cm first. Then h cm.",
+  "1696a95fa9": "Give the first step: 2 cubes is 2x is written. Student counts the ones.",
+  "be7b9ed7d6": "Smaller: Max has 5 frogs and catches 2 more first. Then f frogs.",
+  "fe4a58efed": "Give the first step: 3 cubes is 3x is written. Student counts the ones.",
+  "97925d43d9": "Smaller: put 5 into both machines first (10 and 7). Then x.",
+  "1a64d4163c": "Fewer: 3y + 2y only first. Then add the 4 ones.",
+  "176c3b9d3e": "Give the first step: 3 cubes is 3x is written. Student counts the ones.",
+  "6d940e80d1": "Say it first: 1 cube is x. Then count the ones: 3.",
+  "decafb87dc": "Smaller: Jo has 4 stickers and buys 5 more first. Then s stickers.",
+  "fb59f31c2e": "Fewer: do 4 more than n and double n only.",
+  "103c3e68e0": "Fewer: 4b + 2b only first. Then add the 1.",
+  "276b3c9701": "Smaller: put 4 in the machine first (4 × 3 + 2 = 14). Then x.",
+  "3a03bb34e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7aa9ebb71e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e0c6613a7a": "Choice of 2: is 3n 3 cubes, or 1 cube and 3 ones?",
+  "ef59b0a9b3": "Smaller: a square with sides of 2 first (2 + 2 + 2 + 2 = 8). Then a + b + a + b."
+ }
+}

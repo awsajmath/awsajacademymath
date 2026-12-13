@@ -1,0 +1,30 @@
+{
+ "slug": "g4-perimeter-of-rectilinear-shapes",
+ "scripts": {
+  "2806b2692f": "8 sevens is / *double* 4 sevens. | 4 × 7 = 28. / 28 + 28 = [56]. / 8 × 7 = [56].",
+  "2e95de3c40": "I look at / the *hundreds* digit. / 2 is less than 5: round down. | 6,250 rounds / to [6,000].",
+  "79e314f9b7": "An *obtuse* angle is / greater than a right angle / and less than a straight line. | Angle [C] is obtuse.",
+  "baca6c66f2": "*Same denominator*: / same-size parts. / More parts is greater. | [5 eighths] is greater / than 3 eighths.",
+  "1d8dce45c1": "*Opposite sides* / of a rectangle are equal. | 6 + 4 + 6 + 4 / = [20] cm.",
+  "3ad16ccc10": "Whole take away / one part / gives the *other part*. | 17 − 9 = [8].",
+  "86c0380baa": "I add / *2 at a time*: / 7, 7 and 14. | 7 + 7 + 14 / = [28].",
+  "02de91a549": "The 2 short sides / make the *long side*. / So I subtract. | a = 8 − 5 / = [3] cm.",
+  "b84f4bfa8b": "*Perimeter* is the distance / around the outside. / I add every side once. | [6] sides. 2 + 4 + 3 / + 2 + 5 + 6 / = [22] cm.",
+  "0e03bacf9a": "The 2 short sides / make the *long side*. | a = 8 − 5 = [3]. / b = 10 − 4 = [6]. / The perimeter is [36] cm.",
+  "9845d6c484": "The 2 short sides / make the *long side*. | a = 9 − 5 = [4]. / b = 6 − 3 = [3]. / The perimeter is [30] cm.",
+  "f7c7050d10": "*Perimeter* is the distance / around the outside. / I add every side once. | The shape has 8 sides. / The perimeter is [22] cm.",
+  "3b3fa2bc80": "The 2 short sides / make the *long side*. / a and 4 make 9. | a = 9 − 4 / = [5] cm.",
+  "a4560d6ba7": "Tiny left out / *2 sides*. / I add all 6 sides. | The 2 sides are [4] and [4]. / 18 + 8 / = [26] cm. I circle [False].",
+  "c181190025": "*Perimeter* is the distance / around the outside. / I add every side once. | 5 + 7 + 3 / + 4 + 2 + 3 / = [24] cm. I circle [c].",
+  "fe611d1fbc": "*Perimeter* is the distance / around the outside. / I add every side once. | 4 + 1 + 1 / + 3 + 5 + 4 / = [18] cm.",
+  "b72e5fb214": "The 2 short sides / make the *long side*. | a = 8 − 5 = [3]. / b = 9 − 5 = [4]. / The perimeter is [34] cm.",
+  "6bf1a1d3ed": "*Area* is the squares inside. / *Perimeter* is the distance around. | 9 × 3 = [27] square cm. / 9 + 3 + 9 + 3 / = [24] cm.",
+  "052bf7ea4f": "*Perimeter* is the distance / around the outside. / I add every side once. | 4 + 5 + 3 / + 3 + 7 + 8 / = [30] cm.",
+  "9342c55cb5": "*Perimeter* is the distance / around the outside. / I add every side once. | 6 + 2 + 3 / + 4 + 3 + 6 / = [24] m.",
+  "2a2415c82e": "The 2 short sides / make the *long side*. / a and 3 make 7. | a = 7 − 3 / = [4] cm.",
+  "cc1538bfee": "The 3 bottom parts / make the *top side*, 10. | 10 − 3 − 3 = [4]. / a is [4] m. / The perimeter is [42] m.",
+  "8d8b197bd1": "The shape has / *6 sides*. / I need 6 numbers. | 6 + 3 + 4 / + 3 + 2 + 6 / = [24] cm. I circle [b].",
+  "33ac13e92c": "The cut sides / *move out* to match. / Both have the same perimeter. | A is [20] cm. / B is [20] cm. / I circle [True].",
+  "f6e6afcb2f": "The 2 short sides / make the *long side*. / a and 3 make 10. | a = 10 − 3 / = [7] cm."
+ }
+}

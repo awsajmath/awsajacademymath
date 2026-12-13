@@ -1,0 +1,30 @@
+{
+ "slug": "g2-multiples-of-5-and-10",
+ "scripts": {
+  "7cb22f37cd": "17 is 10 and 7. / I take away *to 10* first. / 8 is 7 and 1. | 17 − 7 = 10. / 10 − 1 = [9]. / So 17 − 8 = [9].",
+  "6ed677dd3d": "A *vertex* is where / 2 sides meet. / I count each one once. | A hexagon has [6] vertices.",
+  "40c4a279ee": "I pick the unit / that *makes sense*. / 70 m is taller than a building. | A desk is [70 cm]. / I circle [cm].",
+  "bd7c20879b": "*Half* means / 2 equal parts. / 4 and 4 make 8. | Half of 8 is [4].",
+  "9214d357b5": "Each jump *adds 5*. / The ones go 5, 0, 5, 0. | 20, 25, [30].",
+  "f68b1ac656": "Each jump adds *1 ten*. / The ones digit stays 0. | 60, 70, [80].",
+  "83a9a7edde": "The *ones digit* / is the last digit. | In 45, / the ones digit is [5].",
+  "675fe1642f": "2 jumps of 5 / make *1 jump of 10*. / The 10s are on both lines. | It ends in [0], / so it [is] a multiple of 5.",
+  "167f9d4365": "Each coin is 5 dh. / 6 coins is *6 groups of 5*. | 5, 10, 15, 20, 25, 30. / 6 × 5 = [30]. / It is [30] dirhams.",
+  "4f297579bb": "2 jumps of 5 / make *1 jump of 10*. | 5s: [45], [50], [55], [60], [65]. / 10s: [60], [70], [80], [90], [100].",
+  "6b933c585f": "*Multiples of 10* / end in 0. | [70] and [90] end in 0. / 35 and 42 are [not].",
+  "36a76a716b": "10 is *two 5s*, / so the circles / sit inside the shading. | Multiples of 10 / have a [0] / in the ones place.",
+  "25d9e543f6": "The *jump size* / stays the same. | 100, [90], [80], 70, 60. / 320, 325, [330], [335], [340].",
+  "bd9759d576": "*All 10s* are 5s. / Not all 5s are 10s. | The first is [true]. / The second is [false]: / 25 is not a multiple of 10.",
+  "d928c8075d": "I count the *10s first*, / then count on in 5s. | 10, 20, 30, 40, / 45, 50, 55, 60. / It is [60] dirhams.",
+  "8d684c39ba": "Each number is *5 more*. | 15, [20], [25], 30, / [35], [40].",
+  "95dd523e33": "Each number is *10 more*. | 20, [30], 40, [50], / [60], 70, [80].",
+  "63d1b4992a": "I look at / the *ones digit*. | A multiple of 10 ends in [0]. / A multiple of 5 / ends in [5] or [0].",
+  "856332eab6": "Multiples of 5 / end in *5 or 0*. / Multiples of 10 end in 0. | Multiples of 5: [15], [40], [65], [90]. / Also 10s: [40] and [90].",
+  "bad855537c": "In a 5s count, / the ones digit is *5 or 0*. | 465, then [470]. / 469 should be [470].",
+  "53bc84f0fc": "The *ones digit* tells me. / Ends in 5: 5s only. / Ends in 0: both. | 5s, not 10s: [35], [45]. / 5s and 10s: [60], [100]. / Neither: [82], [17].",
+  "be20ed5441": "The ones digit is 0. / *0 means* a multiple of 5 / and of 10. | 90 is a multiple of 5: [yes]. / 90 is a multiple of 10: [yes].",
+  "4a4db170a4": "I count the *10s first*, / then count on in 5s. | 10, 20, 30, 35, 40. / It is [40] dirhams.",
+  "eb668abadc": "A number ending in 5 / plus a *multiple of 10* / makes 65. | For example, / [5] + [60] = 65. / [15] + [50] = 65.",
+  "28fbc96036": "Multiples of 5 / end in *5 or 0*. | [45] and [70]."
+ }
+}

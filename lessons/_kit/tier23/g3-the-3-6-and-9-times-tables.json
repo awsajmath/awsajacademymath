@@ -1,0 +1,29 @@
+{
+ "slug": "g3-the-3-6-and-9-times-tables",
+ "lines": {
+  "37d2fad17f": "Smaller: 2 × 10 = 2 tens = 20 first. Then 7 × 10.",
+  "2b778a961c": "Prerequisite first: 52 − 8 with an exchange alone. Then 62 − 28.",
+  "7baa19e879": "Smaller: count QR 1 and 10 dh first. Then add the 25 dh coin.",
+  "724b2112b2": "Prerequisite first: 4 + 3 = 7, so 40 + 30 = 70. Then 45 + 30.",
+  "552cf174f8": "Smaller: 2 × 3 first, then count on in 3s to 5 × 3.",
+  "be8b62b4c0": "Smaller: double 2 and double 10 first. Then double 12 is 20 + 4.",
+  "c436002b17": "Pattern first: say the 3s to 12 together. Then ask, do we say 18?",
+  "d70c1e03a6": "Smaller: use 2 × 3 = 6. Double is 12, so 2 × 6 = 12. Then 4 × 3.",
+  "32f8ed17c9": "Smaller: do the facts for 2 first (6, 12, 18). Then the facts for 4.",
+  "647f983558": "Give the split: 6 × 4 = 24 is written. Student finds 3 × 4, then adds.",
+  "6aca99f7d5": "Prerequisite first: double 15 is 15 + 15. Then treble is 15 + 15 + 15.",
+  "ec2ced3a90": "Give the fact: 8 × 6 = 48 is written. Student says 48 ÷ 6.",
+  "2885664639": "Pattern first: say the 6s to 30. Then check each number in the list.",
+  "23698f75ff": "Pair it: say the 3s and the 6s side by side to 12. Ask, which 3s number is missing in the 6s?",
+  "47779cda96": "Prerequisite first: double 6 is 6 + 6. Then treble 6 is 6 + 6 + 6.",
+  "b5829e726d": "Fewer: do 7 × 6 only. Give 7 × 3 = 21 first, then double it.",
+  "124e9ce78f": "Smaller: 1 × 3, 1 × 6, 1 × 9 first. Then the facts for 10.",
+  "1d26d9862c": "Fewer: do 36 ÷ 6 only. Give the fact 6 × 6 = 36.",
+  "7f646b3a3c": "Choice of 2: show only b) 6 × 6 and d) 3 × 3. Ask, which is double 6 × 3?",
+  "7f1057422a": "Fewer: check 6 × 6 = 36 only, then 4 × 9 = 32.",
+  "e334e15358": "Partly done: 7 × 6 = 42 is written. Student does 42 − 12.",
+  "993bac4610": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "516f777db9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b9a6be5867": "Prerequisite first: 3 × 2 = 6, so 6 × 2 = 12, double. Then 3 × 8 and 6 × 8."
+ }
+}

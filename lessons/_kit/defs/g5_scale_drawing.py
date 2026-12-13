@@ -62,7 +62,7 @@ L = dict(
              svg=shapes3([(3, 1, (1, 1), "A"), (2, 6, (6, 1), "B")], 9, 8, cell=44, fs=32), work=TF, a="False. B is 6 by 2: both sides × 2. Turning keeps the shape."),
         dict(prompt="A square has sides of 12 cm. Complete the table.",
              svg=W(table(["1 square", "squares"], [["2 cm", "6"], ["3 cm", ""], ["4 cm", ""], ["12 cm", ""]], cw=[200, 200], rh=70, fs=42)),
-             a="4 · 3 · 1"),
+             a="4; 3; 1"),
         dict(prompt="Each square represents 4 m. A wall is 5 squares long. Find the real wall. Circle it.", work=mc(["9 m", "20 m", "5 m", "1 m"]),
              a="b) 20 m"),
     ],

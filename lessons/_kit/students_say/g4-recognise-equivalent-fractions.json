@@ -1,0 +1,30 @@
+{
+ "slug": "g4-recognise-equivalent-fractions",
+ "scripts": {
+  "14c78ded0e": "9 × 7 is 10 sevens / *take away 1 seven*. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "8753dd5482": "More equal parts / means *smaller parts*. | 1 third is [greater] / than 1 fifth.",
+  "0d9c270c75": "Halfway is 6,500. / 6,750 is *past halfway*. | 6,750 rounds / to [7,000].",
+  "fb7ad35ae7": "*Divide* undoes multiply. / 7 × 8 = 56. | 56 ÷ 7 = [8].",
+  "56c6d00f60": "*Equivalent* means / the same value. / 2 × 3 = 6. | 1 × 3 = [3]. / 1 half = [3] sixths.",
+  "a40ec91ff0": "A *common factor* / divides both numbers. | The common factors / of 20 and 24 / are [1, 2 and 4].",
+  "290a6a8223": "The same *shaded length* / means the same value. | 1 half = 2 fourths. / I say [Yes].",
+  "c63e4b1ee4": "*Equivalent* fractions / have the same value. / Top and bottom × the same number. | 1 half = 2 fourths. / Top and bottom are [× 2].",
+  "de37c8ed3b": "I read the *fraction wall* / straight down. / Same length, same value. | 3 fourths is equivalent / to [6] eighths.",
+  "ca0ec4c4c4": "*Equivalent*: / top and bottom × the same number. | 3 × 4 = 12. / 5 × 4 = 20. / [Yes], both are [× 4].",
+  "c24da48593": "*Equivalent*: / top and bottom × the same number. | The top is × 4. / The bottom is × 5. / [No], not equivalent.",
+  "01c4692576": "I read the *fraction wall* / straight down. / Same length, same value. | 2 thirds = [4] sixths / = [8] twelfths.",
+  "83d28779ee": "*Equivalent*: / top and bottom × the same number. | 1 × [4] = 4. / 3 × [4] = 12. / [Yes], equivalent.",
+  "881bdc6f37": "I *divide* top and bottom / by the same number. | 8 ÷ [4] = 2. / 12 ÷ [4] = 3. / [Yes], equivalent.",
+  "6ef2085a09": "*Equivalent*: / top and bottom × the same number. | The top is [× 6]. / The bottom is [× 5]. / [No], not equivalent.",
+  "3a5eaad120": "I read the *fraction wall* / straight down. / Same length, same value. | 1 half = [2] fourths / = [4] eighths.",
+  "acf78c8f5f": "The same *shaded length* / means the same value. | I circle [Yes]. / 1 third = [2] sixths.",
+  "a7fb32eda6": "*Equivalent*: / top and bottom × the same number. | 1 × [5] = 5. / 5 × [5] = 25. / [Yes], equivalent.",
+  "a7d24fc677": "*Equivalent*: / top and bottom × the same number. | 4 × [2] = 8. / 7 × [3] = 21. / [No], they do not match.",
+  "e1267009d9": "I *divide* top and bottom / by the same number. | 3 ÷ [3] = 1. / 21 ÷ [3] = 7. / [Yes], equivalent.",
+  "e755dbfa6d": "For 1 eighth, / the bottom is *8 times* the top. | I circle [4 thirty-seconds], / [100 eight-hundredths] / and [5 fortieths].",
+  "fdcaa8f26c": "I *divide* top and bottom / by the same number. | 16 twentieths = [4 fifths]. / 20 twenty-fifths = [4 fifths]. / They [are] equivalent.",
+  "bb559c851b": "*Equivalent*: / top and bottom × or ÷ / by the same number. | I circle [18 twenty-fourths], / [81 one-hundred-eighths] / and [3 fourths].",
+  "289acdba90": "*Equivalent*: / top and bottom × the same number. | 3 × [4] = 12. / 4 × [4] = 16. / [Yes], equivalent.",
+  "242576c770": "Top and bottom / × the *same number*. | [10 fourteenths] is × 2. / [50 seventieths] is × 10. / 6 eighths is [not] equivalent."
+ }
+}

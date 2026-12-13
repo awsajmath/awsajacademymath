@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract integers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Add_and_subtract_integers-exit-1",
+   "n": 1,
+   "prompt": "",
+   "kind": "text",
+   "answer_line": "46,729 + 28,456 =",
+   "read_aloud": "Say: \"\"",
+   "ccss": "4.NBT.B.4",
+   "source_lesson": {
+    "title": "Add and subtract integers",
+    "url": "lessons/g5-add-and-subtract-integers/",
+    "problem": "Exit 1"
+   },
+   "answer": "75,185",
+   "answer_full": "75,185",
+   "work": "<p class=\"big\">46,729 + 28,456 =</p>",
+   "teacher": {
+    "introduce": "In this problem we add with exchanges.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Add_and_subtract_integers-exit-2",
+   "n": 2,
+   "prompt": "Find 625,300 − 199,999. Circle the quick way.",
+   "kind": "text",
+   "answer_line": "a) − 200,000, then + 1 b) − 200,000, then − 1 c) − 100,000, then + 1\nThe answer is ___ .",
+   "read_aloud": "Say: \"Find 625,300 − 199,999. Circle the quick way.\"",
+   "ccss": "4.NBT.B.4",
+   "source_lesson": {
+    "title": "Add and subtract integers",
+    "url": "lessons/g5-add-and-subtract-integers/",
+    "problem": "Exit 2"
+   },
+   "answer": "a) − 200,000, then + 1. 425,301.",
+   "answer_full": "a) − 200,000, then + 1. 425,301.",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) − 200,000, then + 1</span><span class=\"ch\">b) − 200,000, then − 1</span><span class=\"ch\">c) − 100,000, then + 1</span></p><p class=\"frame\">The answer is <span class=\"box\" data-aw=\"7\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we choose a method.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

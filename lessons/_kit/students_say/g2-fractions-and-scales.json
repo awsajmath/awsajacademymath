@@ -1,0 +1,29 @@
+{
+ "slug": "g2-fractions-and-scales",
+ "scripts": {
+  "57f15b206b": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 5 × 4 = [20].",
+  "d862bee298": "I count in 5s. / Each time is *5 more*. | 5, 10, 15, [20].",
+  "839a4b5ded": "The bottom number / is the *equal parts*. / The top is shaded parts. | 1 of 4 equal parts / is [1 fourth].",
+  "1edbe6af3b": "Ones from *ones*. / Tens from *tens*. | 8 − 3 = 5. / 6 − 2 = 4. / 68 − 23 = [45].",
+  "9f74e77b95": "3 lines make / 4 *equal parts*. | There are [4] / equal parts.",
+  "2fbf61d57f": "The bottom number / is the *equal parts*. | 2 of 3 equal parts / are shaded. / It is [2 thirds].",
+  "2a2f8b1ea2": "I count the *marks* / from 0. | The arrow is on [3].",
+  "102d4309f4": "The scale is / *equal parts* of 1. / Parts to the arrow: numerator. | The arrow is at / 3 of 4 parts. / The [numerator] is 3.",
+  "8c25068643": "0 to 1 is the whole. / I count the *equal parts*. | 4 equal parts. / The arrow is at 3. / It is [3 fourths].",
+  "0e9d2ea066": "1 meter in / 2 *equal parts*. | The ribbon fills 1 part. / It is [1 half] meter.",
+  "7f4943df0a": "0 to 1 is the whole. / I count the *equal parts*. | 3 equal parts. / The arrow is at 1. / It is [1 third].",
+  "dd0d730c7c": "1 liter in / 4 *equal parts*. | The water is at 3. / It is [3 fourths] liter.",
+  "bcae740a33": "0 to 1 kg in / 4 *equal parts*. / I count from 0. | The needle is at 1. / It is [1 fourth] kg.",
+  "d754c6165d": "4 equal parts, / so every bottom is *4*. | [1 fourth], [2 fourths], / [3 fourths].",
+  "827c7605a1": "0 to 1 is the whole. / I count the *equal parts*. | 2 equal parts. / The arrow is at 1. / It is [1 half].",
+  "e8b5433166": "0 to 1 kg in / 4 *equal parts*. / I count from 0. | The needle is at 3. / It is [3 fourths] kg.",
+  "8a2bbbcea4": "Both jugs are 1 liter. / The *shape* does not / change the amount. | Both have [1 half] liter. / I circle [False].",
+  "91c86d7aec": "0 to 1 kg in / 4 *equal parts*. | The needle is at 3. / It is [3 fourths] kg.",
+  "8c850c34de": "1 meter in / 4 *equal parts*. | The ribbon fills 1 part. / It is [1 fourth] meter.",
+  "83da445cd2": "1 liter in / 3 *equal parts*. | The water is at 2. / It is [2 thirds] liter.",
+  "bae7a024e8": "0 to 1 is the whole. / I count the *equal parts*. | 3 equal parts. / The arrow is at 2. / I circle [b], [2 thirds].",
+  "e6f76455d4": "1 fourth is / 1 of 4 *equal parts*. | I draw the arrow / at the [first mark] after 0.",
+  "af610a125e": "Same equal parts, / so I compare / the *numerators*. | 1 fourth, 3 fourths, 2 fourths. / [B] is the heaviest.",
+  "9429b4c889": "Both jugs are 1 liter. / The *shape* does not / change the amount. | Both have 1 half liter. / They are [the same]."
+ }
+}

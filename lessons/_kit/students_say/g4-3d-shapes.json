@@ -1,0 +1,30 @@
+{
+ "slug": "g4-3d-shapes",
+ "scripts": {
+  "a0fc72f8c4": "*Multiply* is equal groups. / 7 groups of 8. / 5 eights and 2 eights. | 40 + 16 = 56. / 7 × 8 = [56].",
+  "3b7c42ec5c": "A right angle is 90°. / 130° is greater than 90° / and less than 180°. | 130° is [obtuse].",
+  "e7ea7a85d3": "Fewer equal parts means / *greater parts*. | 1 third is [greater] / than 1 fifth.",
+  "979729782c": "Ones under ones. / 14 ones is 1 ten, 4 ones. / I *exchange* 10 ones for 1 ten. | 456 + 238 = [694].",
+  "c60465f288": "All the faces / are equal *squares*. | It is a [cube].",
+  "9c9f8ae443": "*Penta* means 5. | A pentagon has / [5] sides.",
+  "ecc115a443": "A cube has / 6 equal *faces*. | Each face is / a [square].",
+  "b2ccb571a3": "A *face* is flat. / An *edge* is where 2 faces meet. / A *vertex* is a corner. | A cube has 6 faces, / 12 edges / and [8] vertices.",
+  "9c2c7dad41": "I count top, bottom, / then *around*. / I count hidden ones too. | [6] faces, [12] edges / and [8] vertices.",
+  "db1d475584": "2 *triangle* faces / and 3 rectangle faces. | [5] faces, [9] edges / and [6] vertices.",
+  "33b31a3a4e": "I look at the *flat faces* / to name each shape. | A [cone], B [cylinder], / C [square-based pyramid], / D [sphere].",
+  "63b46f8e38": "1 *square base* / and 4 triangle faces. | [5] faces, [8] edges / and [5] vertices.",
+  "18111ac52a": "We see 3 faces. / 3 faces are *hidden*. / We count them too. | [6] faces, [12] edges / and [8] vertices.",
+  "0e4e093a08": "A sphere has / 1 *curved* surface. / No faces meet. | [0] edges / and [0] vertices.",
+  "7420fc01b3": "2 *circle* faces / and 1 curved surface. | I am a [cylinder]. / I circle [b].",
+  "e45ba66241": "All 6 faces / are *rectangles*. | It is a / [rectangular prism].",
+  "5e00091057": "All 4 faces / are *triangles*. | [4] faces, [6] edges / and [4] vertices.",
+  "18b8163691": "I count top, bottom, / then *around*. | 1 + 1 + 4 = [6]. / A cube has 6 faces. / I circle [b].",
+  "8ae2e5e8e8": "I count the *edges* / top, bottom, then up. | A cube has [12] edges. / The prism has [6] vertices.",
+  "ee147f58c6": "2 *triangle* faces / and 3 rectangle faces. | I am a / [triangular prism].",
+  "d7dd6e1856": "I count the *hidden* edges too. | 4 top, 4 bottom, 4 up. / A rectangular prism has / [12] edges.",
+  "df4806fd9a": "A *sphere* has no corners. | It is [false]. / A sphere has [0] vertices.",
+  "4d43b3ecb0": "A *vertex* is a corner. / A sphere has no corners. | It is [false]. / A sphere has [0] vertices.",
+  "d045d23a97": "I count the vertices. / I look for *even* numbers. | I circle A [8], / C [6] and D [4].",
+  "1e44027bba": "2 triangles have 6 edges. / 3 more edges / *join* the triangles. | 6 + 3 = [9] edges. / Mo missed [3] edges."
+ }
+}

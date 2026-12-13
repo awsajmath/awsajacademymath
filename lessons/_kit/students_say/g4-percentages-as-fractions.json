@@ -1,0 +1,29 @@
+{
+ "slug": "g4-percentages-as-fractions",
+ "scripts": {
+  "6fe740368b": "7 eights is / *double* 7 fours. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
+  "eecda35dd0": "*Percent* means / out of 100. | 37 out of 100 / = [37%].",
+  "df5389a974": "1 fourth means / 1 of *4 equal parts*. | 20 ÷ 4 = [5]. / 1 fourth of 20 / is [5].",
+  "ca866c7b36": "I *exchange* / when a column / does not have enough. | 532 − 164 = [368].",
+  "280d40e36b": "I count / the *shaded* parts / out of 100. | [21] hundredths / are shaded.",
+  "0bb6c32102": "1 tenth is / *10 hundredths*. | 3 tenths / = [30] hundredths.",
+  "34db56c739": "*Percent* means / out of 100. | 56 out of 100 / = [56%].",
+  "c77eabac5a": "*Percent* means / out of 100. / 35% is 35 hundredths. | 35% = [35 hundredths]. / Same amount, / written a new way.",
+  "abf8b3d10d": "*Percent* means out of 100. / Half the square / is shaded. | 50 hundredths = [50%]. / 50 hundredths = [1 half].",
+  "65bebc78dd": "1 tenth is / *10 hundredths*. | 3 tenths = [30 hundredths] / = [30%].",
+  "f6f64232bd": "*Percent* means / out of 100. | 41% = [41 hundredths]. / 41% [=] 41 hundredths.",
+  "0094b72a52": "1 tenth is / *10 hundredths*. | 3 tenths = [30 hundredths] / = [30%], not 3%. / Tiny is [wrong].",
+  "6f66d348fd": "5 equal parts / make *100%*. / 100 ÷ 5 = 20. | 1 fifth = [20 hundredths] / = [20%].",
+  "622ed4af6c": "I change each / to a *percent* first. / 4 tenths is 40%. | [35%], [4 tenths], / [42 hundredths], [43%].",
+  "70b6848a1a": "*Percent* means / out of 100. | 24% = [24 hundredths].",
+  "3535ce3a6a": "I write each / *over 100*. / Then I compare the tops. | 50% [>] 5 hundredths. / 25% [<] 50 hundredths. / 40 hundredths [=] 40%.",
+  "88251881b3": "I change 1 fifth / to a *percent*. | 1 fifth = [20%]. / 30% is more than 20%. / [Dora] spends more.",
+  "bf4508a091": "*Percent* means / out of 100. | 24% = [24 hundredths].",
+  "80d3a66fbc": "1 tenth is / *10 hundredths*. | 3 tenths = [30 hundredths] / = 30%. / I circle [Yes].",
+  "94e7df7153": "*Percent* means / out of 100. / Each column is 10. | [70 hundredths] / = [70%].",
+  "1e3a7bb299": "1 tenth is / *10 hundredths*. | 9 tenths = [90 hundredths] / = [90%].",
+  "da5fa799cc": "4 equal parts / make *100%*. / 100 ÷ 4 = 25. | 1 fourth = [25%]. / I circle [c].",
+  "8d6b055757": "*50%* is half. / 5 hundredths is only 5%. | [50 hundredths], [1 half] / and [5 tenths]. / I circle [A], [C] and [D].",
+  "40cd433db5": "It works only / when the *denominator* / is 100. | 37 hundredths is 37%. / 3 tenths is [30%], not 3%. / Huan is [wrong]."
+ }
+}

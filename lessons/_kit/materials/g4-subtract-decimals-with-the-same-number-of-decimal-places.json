@@ -29,10 +29,10 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
-    "We Do (slide 12)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 13)",
     "... 11 more"
    ]
   },
@@ -49,7 +49,7 @@
    "example": "Take 1 one counter.",
    "sources": [
     "Check 5",
-    "You Do (slide 17)",
+    "You Do (slide 18)",
     "5 · ★★"
    ]
   },
@@ -65,7 +65,7 @@
    "used_in": "lesson",
    "example": "Make 15.76 on a place value chart.",
    "sources": [
-    "We Do (slide 10)",
+    "We Do (slide 11)",
     "Support line (Student sheet note)"
    ]
   },
@@ -81,7 +81,7 @@
    "used_in": "lesson",
    "example": "Take a QR 5 note.",
    "sources": [
-    "We Do (slide 11)",
+    "We Do (slide 12)",
     "Exit 2",
     "Support line (Student sheet note)"
    ]

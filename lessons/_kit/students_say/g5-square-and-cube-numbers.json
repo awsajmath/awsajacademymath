@@ -1,0 +1,30 @@
+{
+ "slug": "g5-square-and-cube-numbers",
+ "scripts": {
+  "bf064635b7": "7 sevens is / *5 sevens* and 2 sevens. | 35 + 14 = [49]. / 7 × 7 = [49].",
+  "788bdb8f50": "I multiply 2 numbers, / then the answer / by the *third*. | 3 × 4 = 12. / 12 × 2 = [24].",
+  "b84b7afaac": "A *prime number* / has exactly 2 factors: / 1 and itself. | 9 = 3 × 3. / 15 = 3 × 5. / [13] is prime.",
+  "d218434483": "I multiply *each part*, / then add. | 1,000 × 4 = 4,000. / 250 × 4 = 1,000. / 4,000 + 1,000 = [5,000].",
+  "e1edd44f34": "4 rows of 4 / make a *square*. | 4 × 4 = [16].",
+  "94326928b2": "I multiply 2 numbers, / then the answer / by the *third*. | 2 × 2 = 4. / 4 × 2 = [8].",
+  "cc79af59b8": "*Multiply* is equal groups. / 3 rows of 4. | 3 × 4 = [12].",
+  "5a112d2e54": "To *square*, / I multiply a number by itself. / To cube, I do it again. | 3 squared: 3 × 3 = [9]. / 2 cubed: / 2 × 2 × 2 = [8].",
+  "fadffce459": "4 *squared* is / 4 × 4: / 4 rows of 4. | 4 × 4 = [16]. / 4 squared is [16].",
+  "2cea3430f8": "2 *cubed* is / 2 × 2 × 2. / The small 3 never means × 3. | 1 layer: 2 × 2 = 4. / 4 × 2 = [8]. / 2 cubed is [8].",
+  "e53cf83c0d": "3 *cubed* is / 3 × 3 × 3. | 1 layer: 3 × 3 = 9. / 9 × 3 = [27]. / 3 cubed is [27].",
+  "965e5374ed": "A *square number* / makes a full square. | 3 rows of 3 is 9. / 9 [is] a square number. / I say [Yes].",
+  "ec321fd308": "5 *squared* is 5 × 5. / 5 *cubed* is / 5 × 5 × 5. | 5 squared is [25]. / 25 × 5 = [125]. / 5 cubed is [125].",
+  "237266431f": "3 *squared* is 3 × 3, / not 3 × 2. | 3 × 3 = [9]. / Tiny is [false].",
+  "bf40be90d9": "A *square number* is / a number × itself. | 1 = 1 × 1. / 36 = 6 × 6. / I circle [1] and [36].",
+  "a525417b9f": "6 *squared* is / 6 × 6: / 6 rows of 6. | 6 × 6 = [36]. / 6 squared is [36].",
+  "361ebc466d": "To *square*, / I multiply a number by itself. | 7 × 7 = [49]. / 10 × 10 = [100].",
+  "13d373c542": "4 *cubed* is / 4 × 4 × 4. | 4 × 4 = 16. / 16 × 4 = [64]. / 4 cubed is [64].",
+  "f012ca08e9": "I work out / *each side* first. / Then I compare. | 3 squared [>] 2 cubed. / 9 > 8. / 16 [=] 16.",
+  "e2c4d1a76e": "A *cube number* is / a number × itself × itself. | 1 × 1 × 1 = 1. / 3 × 3 × 3 = 27. / I circle [1] and [27].",
+  "26e7d57c4a": "1 *cubed* is / 1 × 1 × 1. | 1 × 1 × 1 = [1]. / I circle [b].",
+  "e56f591e6e": "10 *squared* is 10 × 10. / 10 *cubed* is / 10 × 10 × 10. | 10 squared is [100]. / 10 cubed is [1,000]. / 1,000 − 100 = [900].",
+  "8d3b93bef1": "10 squared is 100. / 15 squared is 225. / I try *11 to 14*. | [121], [144], / [169] and [196].",
+  "310019770f": "To *square*, multiply by itself. / To *cube*, do it again. | 8 squared is [64]. / 6 cubed is [216].",
+  "9222f8ca26": "4 *squared* is 4 × 4, / not 4 × 2. | 4 × 4 = [16]. / It is [false]."
+ }
+}

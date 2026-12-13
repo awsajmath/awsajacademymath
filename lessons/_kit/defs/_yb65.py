@@ -27,7 +27,12 @@ def rtab(heads, rows, arrows=(), cw=140, rh=64, fs=36, hfill="#dcebfa", both=Tru
     arrows: [(row_a, row_b, label)] a curved arrow from row a to row b with the label ("× 4", "÷ 2", "?" = a box) on the
     LEFT and (both=True) the same arrow on the RIGHT: whatever we do to one column we do to the other."""
     n = len(heads)
-    aw = 100
+    # picture fixes (G5): arrows that start on the same row are nested (a longer arrow bulges further out), so each
+    # label sits at its own arrow instead of 2 labels stacked at one spot
+    lev, seen = [], {}
+    for ra, rb, lab in arrows:
+        lev.append(seen.get(ra, 0)); seen[ra] = seen.get(ra, 0) + 1
+    aw = 100 + 84 * max(lev + [0])
     x0 = aw if both else 10
     Wd = x0 + n * cw + aw
     Hd = rh * (len(rows) + 1) + 8
@@ -43,14 +48,14 @@ def rtab(heads, rows, arrows=(), cw=140, rh=64, fs=36, hfill="#dcebfa", both=Tru
                 write = True
             else:
                 b += _lab(x + cw / 2, y + rh / 2, t, fs * (0.8 if r == 0 else 1), RED if str(t) == "?" else INK)
-    for ra, rb, lab in arrows:
+    for (ra, rb, lab), lv in zip(arrows, lev):
         ya, yb = 4 + (ra + 1) * rh + rh / 2, 4 + (rb + 1) * rh + rh / 2
         for side in ((-1, 1) if both else (1,)):
             xe = x0 - 8 if side < 0 else x0 + n * cw + 8
-            k = 44 * side
+            k = (44 + 104 * lv) * side
             b += (f'<path d="M{xe},{ya} C{xe + k},{ya} {xe + k},{yb} {xe},{yb}" fill="none" stroke="{BLU}" stroke-width="3.4"/>'
                   f'<path d="M{xe + 11 * side},{yb - 8} L{xe},{yb} L{xe + 11 * side},{yb + 8}" fill="none" stroke="{BLU}" stroke-width="3.4"/>')
-            lx = xe + k + 8 * side
+            lx = xe + (k if not lv else 0.75 * k) + 8 * side
             ym = (ya + yb) / 2
             if lab == "?":
                 bx = lx if side > 0 else lx - 70
@@ -169,13 +174,27 @@ def grid_rects(specs, gw, gh, cell=26, fs=24):
     return gshape(rect_cells(first[0], first[1]), gw, gh, cell=cell, at=first[2], extra=extra, labels=labels, fs=fs)
 
 
-def dnl2(top, bot, ut, ub, step=120, fs=34, gap=70):
+def dnl2(top, bot, ut, ub, step=120, fs=34, gap=70, scale=False):
     """a double number line: top values (ut, e.g. "pens") over bottom values (ub, e.g. "QR"), the pairs lined up at
-    equal marks. A value "?" is red; None is left blank. The unit names sit in a column at the left, clear of the lines."""
+    equal marks. A value "?" is red; None is left blank. The unit names sit in a column at the left, clear of the lines.
+    scale=True (picture fixes, G5): the marks are spaced to scale by the top values (0, 1, 3, 7 are not evenly
+    spaced), the line long enough that neighboring labels do not touch."""
     n = len(top)
     lw = max(len(ut), len(ub)) * fs * 0.58 + 24
     x0 = lw + 30
-    Wd = x0 + (n - 1) * step + 50
+    pos = [i * step for i in range(n)]
+    if scale and n > 1 and all(isinstance(v, (int, float)) for v in top) and top[-1] > top[0]:
+        tw = lambda v: (len(str(v)) if v is not None else 0) * fs * 0.6
+        span = top[-1] - top[0]
+        L = (n - 1) * step
+        for i in range(n - 1):
+            need = max(tw(top[i]) + tw(top[i + 1]), tw(bot[i]) + tw(bot[i + 1])) / 2 + fs * 1.1
+            frac = (top[i + 1] - top[i]) / span
+            if frac > 0:
+                L = max(L, need / frac)
+        L = min(L, 1100)
+        pos = [(v - top[0]) / span * L for v in top]
+    Wd = x0 + pos[-1] + 50
     yt = fs * 1.5
     yb = yt + gap
     b = ""
@@ -183,7 +202,7 @@ def dnl2(top, bot, ut, ub, step=120, fs=34, gap=70):
         b += f'<line x1="{lw + 6}" y1="{y}" x2="{Wd - 8}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
         b += T(lw - 4, y + fs * 0.3, u, fs * 0.85, fill=BLU, anchor="end")
     for i in range(n):
-        x = x0 + i * step
+        x = x0 + pos[i]
         for y in (yt, yb):
             b += f'<line x1="{x}" y1="{y - 11}" x2="{x}" y2="{y + 11}" stroke="{INK}" stroke-width="2.6"/>'
         for v, y in ((top[i], yt - fs * 0.75), (bot[i], yb + fs * 1.15)):

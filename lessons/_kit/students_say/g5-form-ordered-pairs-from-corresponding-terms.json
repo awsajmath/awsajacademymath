@@ -1,0 +1,29 @@
+{
+ "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+ "scripts": {
+  "590b188c86": "8 is double 4. / I *double* 7 × 4. | 7 × 4 = 28. / Double 28 is [56]. / 7 × 8 = [56].",
+  "78db10226f": "The tens digit is 5. / *A 5 rounds up* / to the next hundred. | 3,452 rounds / to [3,500].",
+  "d6360332ab": "1 fourth of 24 / is *6*. / 3 fourths is 3 lots of 6. | 3 × 6 = [18]. / 3 fourths of 24 / is [18].",
+  "848d5e6ca8": "1 liter is / *1,000 milliliters*. | 2 L = [2,000] mL. / 2,000 + 400 = [2,400]. / So [2,400] mL.",
+  "709e1602aa": "1 fourth of 24 / is *6*. / 3 fourths is 3 lots of 6. | 3 × 6 = [18]. / 3 fourths of 24 / is [18].",
+  "cd4adbfbd6": "*Across* first, / then up. | Across 2, up 6 / is [(2, 6)].",
+  "4d7d83176f": "The rule is / *add 3*. | 0, 3, 6, / then [9].",
+  "e4e6964061": "*x first*, / y second. | In (4, 8), / y is [8].",
+  "4442dd1463": "*Corresponding terms* / are in the same column. / x first, y second. | The ordered pair is [(1, 2)]. / Across [1], up [2].",
+  "857b6704ef": "Each *column* / makes 1 pair. / x first, y second. | [(0, 0)], [(1, 2)], [(2, 4)], / [(3, 6)], [(4, 8)].",
+  "0226ef63d2": "*Across* x, / then up y. | The points make / a [straight line]. / Each y is [2] times x.",
+  "503b39776e": "Each *column* / makes 1 pair. / x first, y second. | [(0, 0)], [(2, 1)], [(4, 2)], / [(6, 3)], [(8, 4)].",
+  "ecedd9f574": "The *order* matters. / x first, y second. | x is 1 and y is 2. / The pair is [(1, 2)]. / Tiny is [wrong]. I circle [No].",
+  "858ae943a5": "The y-axis / counts in *2s*. | [(0, 0)], [(3, 6)], [(6, 12)], / [(9, 18)], [(12, 24)]. / Each y is [2] times x.",
+  "54b57cdbf8": "Each *column* / makes 1 pair. / x first, y second. | [(0, 0)], [(1, 3)], / [(2, 6)], [(3, 9)].",
+  "b493876e44": "*Across* x, / then up y. | The points make / a [straight line].",
+  "71d479cad7": "x: *add 1*. / y: add 4. | x is 0, 1, [2]. / y is 0, [4], [8]. / [(0, 0)], [(1, 4)], [(2, 8)].",
+  "7903eef647": "*x first*, / y second. | The 3rd column is [(6, 12)]. / Tiny wrote [y first]. / I circle [No].",
+  "600693357a": "Each y is / *3 times* x. | 3 × 7 = [21]. / (7, 21) [is] on the graph. / I circle [Yes].",
+  "5245dedee7": "Each *column* / makes 1 pair. / x first, y second. | [(0, 0)], [(2, 6)], / [(4, 12)], [(6, 18)].",
+  "a966e9f6c7": "I compare / x and y / in *each pair*. | 1 × 3 = 3, / 2 × 3 = 6. / Each y is [3] times x.",
+  "8d3cbb3564": "*Across* first, / then up. | [(0, 0)], [(2, 3)], / [(4, 6)], [(6, 9)]. / x: add [2]. y: add [3].",
+  "5dca18e955": "Each week / adds *5 riyals*. | [(0, 0)], [(1, 5)], [(2, 10)], / [(3, 15)], [(4, 20)]. / Each y is [5] times x.",
+  "af12d96b9a": "The y-axis / counts in *2s*. / x: add 2. y: add 4. | The points make / a [straight line]. / The next pair is [(10, 20)]."
+ }
+}

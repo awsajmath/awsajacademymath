@@ -1,0 +1,29 @@
+{
+ "slug": "g2-multiply-by-3",
+ "scripts": {
+  "b1569527ad": "I subtract *tens* like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens. / 50 − 20 = [30].",
+  "ea7972e4c7": "The digit's *place* / gives its value. | 1 hundred, 4 tens, 9 ones / is [149].",
+  "94714de0ff": "I start with / the *greatest* coin, / then count in 10s. | 25, [35], [45], [55]. / There are [55] dirhams.",
+  "987e9985e0": "The long hand on 6 / is *half past*. | It is [half past 5].",
+  "ff47ca1e95": "Each step adds / *one more* 3. | 6, 9, [12].",
+  "6b900347a1": "I count the *groups*, / not the counters. | There are [4] groups of 3.",
+  "a68555ede4": "Adding 3 again and again / is the start / of *multiply*. | 3 + 3 + 3 = [9].",
+  "54a2d78993": "5 *equal groups* of 3. / Each jump is 3. | 3 + 3 + 3 / + 3 + 3 = [15]. / 5 × 3 = [15].",
+  "e6996c52e1": "5 *equal groups* of 3 / is 3 added 5 times. | 3 + 3 + 3 / + 3 + 3 = [15]. / 5 × 3 = [15].",
+  "5b2f6d5c5a": "Array, number line, bar: / all show 3 *groups* of 3. / Each jump is 3. | 3 × 3 = [9].",
+  "f5115d8d88": "I count in 3s: / *one group* at a time. | 8 equal groups of 3. / 8 × 3 = [24].",
+  "c80533e263": "Rows and columns are / the *same counters*. | 5 × 3 = [15]. / 3 × 5 = [15].",
+  "fa3907ceef": "Each jump is / *one group* of 3. | [15], [18], [21], [24], [27]. / 9 × 3 = [27].",
+  "01f156a9c4": "6 groups of 3 / is *one more* 3 / than 5 groups. | 5 × 3 = 15. / 15 + 3 = [18]. / So 6 × 3 = [18].",
+  "9399fff17c": "*Equal groups* of 3 / make a × fact. | 3, 6. / 2 groups of 3. / 2 × 3 = [6].",
+  "51986fad87": "Each step / *adds 3*. | 3, 6, [9], 12, / [15], [18], 21, [24].",
+  "e0d45b8f6a": "7 parts of 3 / is *7 groups* of 3. | 7 × 3 = [21]. / 3 × 7 = [21].",
+  "4e6835aa62": "*One more* group of 3 / is 3 more. | 15, then [18]. / It is [3] more, not 6. / I circle [No].",
+  "223f1d653c": "4 *equal groups* of 3. | 3 + 3 + 3 + 3 / = [12]. / 4 × 3 = [12].",
+  "20049361e0": "3 *equal groups* of 3. | 3 + 3 + 3 = [9]. / 3 × 3 = [9].",
+  "4fa4945c4e": "Each jump / *adds 3*. | [9], [15], [21], [30]. / 10 × 3 = [30].",
+  "2e0a7a0b13": "6 *equal groups* / with 3 in each. | 3 + 3 + 3 + 3 / + 3 + 3 = [18]. / 6 × 3 = [18].",
+  "5dbd3761cf": "12 groups of 3 / is *2 more* 3s / than 10 groups. | 10 × 3 = 30. / 30 + 6 = [36]. / So 12 × 3 = [36].",
+  "5cc2b67f4d": "Each jump / *adds 3*. | [9], [12], [15], [18]. / 6 × 3 = [18]."
+ }
+}

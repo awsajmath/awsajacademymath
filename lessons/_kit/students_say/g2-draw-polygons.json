@@ -1,0 +1,30 @@
+{
+ "slug": "g2-draw-polygons",
+ "scripts": {
+  "58d83dde1c": "Add *tens* like ones. / 4 + 3 = 7. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].",
+  "2dbb005989": "The short hand / is the *hour*. / The long hand counts 5s. | The hour is 2. / 5, 10 ... 45. / It is [2:45].",
+  "3912a015a9": "3 − 8: not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 5 − 2 = [3] tens. / 63 − 28 = [35].",
+  "8b84237e1a": "I *count in 5s*. / Each step is 5 more. | 5, 10, 15, [20].",
+  "82a9e59a15": "A *side* is / a straight edge. | A triangle / has [3] sides.",
+  "abdce8b1cd": "A *polygon* is closed / with straight sides. | The hexagon is closed. / I circle [B].",
+  "fb15abb37e": "A *vertex* is where / 2 sides meet. | A square / has [4] vertices.",
+  "89400bf2d9": "A *polygon* is closed / with straight sides. / Sides meet at vertices. | A square has / [4] sides / and [4] vertices.",
+  "9abfd823bb": "The last side / makes it *closed*. | I join the last vertex / to the [first] vertex. / It is a [square].",
+  "722b5f66f8": "A rectangle has / 2 pairs of *equal sides*. | 2 [long] sides / and 2 [short] sides.",
+  "480bcaaab1": "3 straight sides / and 3 *vertices*. | 3 sides make / a [triangle].",
+  "d88cd67e9a": "*Opposite* sides / are equal. | Bottom is [4] squares. / Left is [2] squares.",
+  "02fa3fd0c0": "A square has / 4 *equal* sides. | Each side / is [3] squares long.",
+  "fa46f14ad7": "I count the *sides*. / 5 sides is a pentagon. | It has [5] sides. / It is a [pentagon].",
+  "9cc770bceb": "A square has / 4 *equal* sides. | 4 squares and 2 squares / are not equal. / It is [False].",
+  "4c796aac2b": "The last side / makes it *closed*. | I join the top vertex / to the [bottom left] vertex.",
+  "0c5f8fe0f5": "4 straight sides: / 2 *long*, 2 short. | It is a [rectangle].",
+  "320f19685b": "A square has / 4 *equal* sides. | Each side / is [2] squares long.",
+  "ab5d7b0855": "2 pairs of *equal sides*. / Not a square / means long and short. | For example / [4] by [2].",
+  "9e097bb0cd": "A rectangle has / 2 pairs of *equal sides*. | 2 [long] sides / and 2 [short] sides.",
+  "fecb81c148": "A triangle has / 3 *sides* / and 3 vertices. | I join [3] dots / with [3] straight sides.",
+  "9a928b2fda": "A hexagon has / 6 *sides* / and 6 vertices. | I draw [6] straight sides / and [6] vertices.",
+  "b3a6fddcc9": "A *polygon* is closed / with straight sides. | [A] and [C] / are polygons.",
+  "25f847c0d0": "A *polygon* has / only straight sides. | This shape / has a curved side. / A polygon has only [straight] sides.",
+  "027dc485e3": "I count the *sides*. / 6 sides is a hexagon. | It is a [hexagon]."
+ }
+}

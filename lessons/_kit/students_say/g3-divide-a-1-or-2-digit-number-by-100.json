@@ -1,0 +1,26 @@
+{
+ "slug": "g3-divide-a-1-or-2-digit-number-by-100",
+ "scripts": {
+  "f40c7383bb": "*Multiply* is / equal groups. | 8 groups of 3. / 8 × 3 = [24].",
+  "e57801b438": "Divide by 10: / the digit moves / *1 place right*. | 6 ones become [6 tenths]. / 6 ÷ 10 = [0.6].",
+  "a25eac59de": "Ones under ones. / Not enough? / I *exchange* 1 from the next column. | 4,215 − 1,342 / = [2,873].",
+  "5861cef559": "1 meter is / *100 centimeters*. | 1 m = [100] cm.",
+  "53e7472157": "Divide by 10: / the digit moves / *1 place right*. | 4 tens become [4 ones]. / 40 ÷ 10 = [4].",
+  "182e58abc3": "Divide by 10: / the digit moves / *1 place right*. | 4 ones become [4 tenths]. / 4 ÷ 10 = [0.4].",
+  "faa617818a": "*Hundredths* are / 2 places after the point. | 7 hundredths / is [0.07].",
+  "b3347a61ee": "10 × 10 = 100. / ÷ 100 is / *÷ 10 twice*. | Every digit moves / [2] places right.",
+  "9e6e3480e6": "÷ 100 is / *÷ 10 twice*. | 8 ÷ 10 = [0.8]. / 0.8 ÷ 10 = [0.08]. / So 8 ÷ 100 = [0.08].",
+  "dd88fb6cfc": "Divide by 100: / every digit moves / *2 places right*. | 3 tens become [3 tenths]. / 2 ones become [2 hundredths]. / 32 ÷ 100 = [0.32].",
+  "4c50c9db83": "*Every digit* moves, / not only the 8. | 48 ÷ 100 = [0.48]. / Tiny is [not right]. / I circle [No].",
+  "692766bf76": "Divide by 100: / every digit moves / *2 places right*. | 9 tens become [9 tenths]. / 90 ÷ 100 = [0.9].",
+  "5dacfebd95": "Divide by 100: / every digit moves / *2 places right*. | 5 ÷ 100 = [0.05].",
+  "642a93479e": "× 100 *undoes* ÷ 100. / Digits move 2 places left. | [50] ÷ 100 = 0.5. / 0.29 = [29] ÷ 100.",
+  "cbbe4dd0b0": "0.4 is / *4 tenths*. | 40 ÷ 100, 4 ÷ 10 / and 0.40 are [yes]. / 4 ÷ 100 is [no].",
+  "a42b8cfb72": "Divide by 100: / every digit moves / *2 places right*. | 45 ÷ 100 = [0.45].",
+  "194ce51060": "0.5 is 5 tenths. / 5 tens ÷ 100 / is *5 tenths*. | [50] ÷ 100 = 0.5.",
+  "7608f54e8a": "Divide by 100: / every digit moves / *2 places right*. | 6 tens become [6 tenths]. / 4 ones become [4 hundredths]. / 64 ÷ 100 = [0.64].",
+  "b16948e0cb": "Divide by 100: / every digit moves / *2 places right*. | 86 ÷ 100 = [0.86]. / I circle [b].",
+  "d6bddcd738": "Divide by 100: / every digit moves / *2 places right*. | 7 ÷ 100 = 0.07 is [true]. / 45 ÷ 100 = 4.5 is [false]. / 60 ÷ 100 = 0.6 is [true].",
+  "db9b0a6914": "First add. / 100 dh is QR 1, / so I *divide by 100*. | 23 + 35 = [58] dh. / 58 ÷ 100 = QR [0.58]."
+ }
+}

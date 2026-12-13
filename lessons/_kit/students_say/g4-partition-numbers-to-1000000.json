@@ -1,0 +1,33 @@
+{
+ "slug": "g4-partition-numbers-to-1000000",
+ "scripts": {
+  "6fe740368b": "7 eights is / *double* 7 fours. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
+  "e6ab32826d": "1,000 more changes / only the *thousands*. | 6 thousands becomes 7. / 1,000 more than 256,301 / is [257,301].",
+  "9ff844ebf0": "I take away *hundreds*. / Only the hundreds change. | 5 hundreds − 3 hundreds / = [2] hundreds. / 520 − 300 = [220].",
+  "f177ca1ce8": "10,000 less changes / only the *ten thousands*. | 6 becomes 5. / 10,000 less than 64,309 / is [54,309].",
+  "9ce8e092ee": "The digit's *place* / gives its value. | In 231,465, / the 3 is worth [30,000].",
+  "2f37b99f64": "I put each value / in its *column*. | 700 + 80 + 9 / = [789].",
+  "874e827d8e": "10 hundreds make / *1 thousand*. | 10 hundreds / = [1,000].",
+  "db56b045f2": "*Partition* means / split into parts. / The parts add to the number. | The 2 in 21,067 / is worth [20,000].",
+  "b5e55adeda": "One part / for *each digit*. / The digit's place gives its value. | 0 hundreds, so no part. / 21,067 = [20,000] + [1,000] / + [60] + [7].",
+  "f81c51fd97": "One part / for *each digit*. / The digit's place gives its value. | 0 ten thousands, so no part. / [200,000], [4,000], / [500], [30], [9].",
+  "e9e80981c0": "I *exchange* 1 thousand / for 10 hundreds. / The total stays the same. | 3 hundreds + 10 hundreds / = [13] hundreds. / The part is [1,300].",
+  "c669dcf3e7": "One part / for *each digit*. / The digit's place gives its value. | The 5 is worth [50]. / The 4 is worth [4].",
+  "04cb4cc62a": "*Expanded form* adds / the value of every digit. | [100,000] + [30,000] / + [4,000] + [900] / + [20] + [3].",
+  "e96868dac7": "The *comma* is where / I say thousand. | [One hundred thirty-four thousand], / [nine hundred twenty-three].",
+  "00c3762865": "I put each value / in its *column*. | 80,000 + 2,000 + 100 / + 60 + 3 / = [82,163].",
+  "713243a8b0": "The digit's *place* / gives its value. / The 4 is 40,000. | Aisha is [wrong]. I circle [False]. / [40,000] + [5,000] + 600 / + [20] + 7.",
+  "458b23ae92": "One part / for *each digit*. / The digit's place gives its value. | [70,000] + [4,000] / + [100] + [80] + [2].",
+  "0944fe5398": "One part / for *each digit*. / The digit's place gives its value. | 0 ones, so no part. / [300,000] + [50,000] + [1,000] / + [600] + [40].",
+  "1845d66c11": "One part / for *each digit*. / The digit's place gives its value. | The 2 is worth [2,000]. / The 1 is worth [10].",
+  "f05074d037": "One part / for *each digit*. / The digit's place gives its value. | [400,000] + [30,000] / + [8,000] + [300] / + [90].",
+  "c3ee840cde": "I put each value / in its *column*. / 0 holds the empty places. | 70,000 + 500 + 9 / = [70,509].",
+  "23bdadf228": "I put each value / in its *column*. / 0 holds the empty tens. | 600,000 + 40,000 + 5,000 / + 200 + 7 / = [645,207].",
+  "155fbea755": "The digit's *place* / gives its value. | In 45,627, / the 4 is worth [40,000].",
+  "b59460a8e2": "The parts / add to the *whole*. | 500,000 + 4,000 = 504,000. / 674,000 − 504,000 / = [170,000].",
+  "1633c7595d": "I *exchange* 1 thousand / for 10 hundreds. / The total stays the same. | 4 hundreds + 10 hundreds / = [14] hundreds. / The part is [1,400].",
+  "5d8cb67b4b": "One part / for *each digit*. / The digit's place gives its value. | 0 ten thousands, 0 hundreds: / no parts. / [400,000] + [8,000] + [50] + [6].",
+  "d8bb4f2584": "I match the value / of *each digit*. | 63,205 = 60,000 + 3,000 / + 200 + 5. / I circle [a].",
+  "7fa412b4c1": "The *comma* is where / I say thousand. | [Twenty-six thousand], / [forty-five]."
+ }
+}

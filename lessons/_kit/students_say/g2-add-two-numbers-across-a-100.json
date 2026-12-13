@@ -1,0 +1,30 @@
+{
+ "slug": "g2-add-two-numbers-across-a-100",
+ "scripts": {
+  "6b9345d6be": "I add *tens* like ones. / 9 + 4 = 13. | 9 tens + 4 tens / = [13] tens. / 90 + 40 = [130].",
+  "6c3e1bd2f9": "*Multiply* is equal groups. / 5 groups of 6 / is 6 groups of 5. | 5, 10, 15, 20, 25, 30. / 5 × 6 = [30].",
+  "e6ee576788": "A *vertex* is a corner. / I touch each corner once. | A triangle has / [3] vertices.",
+  "15350d85db": "I start with the *greatest* coin / and count on. | 25, [35], [40]. / The total is [40] dh.",
+  "703bedde53": "I add *tens* like ones. / 7 + 6 = 13. | 7 tens + 6 tens / = [13] tens.",
+  "b3ae7091da": "*10 tens make 1 hundred*. / 13 tens is 10 tens / and 3 tens. | 13 tens = [1] hundred / + [3] tens.",
+  "8bdb7ffeca": "6 + 8 = 14. / I *exchange* 10 ones / for 1 ten. | 156 + 128 = [284].",
+  "a169dd469c": "*10 tens make 1 hundred*. / 10 tens or more: / I exchange. | 10 tens make / [1 hundred].",
+  "152c5186c8": "4 tens + 7 tens / = 11 tens. / I *exchange* 10 tens for 1 hundred. | 2 + 1 + 1 = [4]. / 243 + 172 = [415].",
+  "7123824810": "7 tens + 6 tens / = 13 tens. / I *exchange* 10 tens for 1 hundred. | 3 + 2 + 1 = [6]. / 371 + 263 = [634] points.",
+  "774f1c9511": "5 tens + 6 tens / = 11 tens. / I *exchange* 10 tens for 1 hundred. | 254 + 162 = [416].",
+  "75a3983777": "Ones 10 or more: / *across a 10*. / Tens 10 or more: across a 100. | Across a 10: / [438 + 245], [527 + 216]. / The rest: [across a 100].",
+  "114ad7d039": "7 + 5 = 12: I exchange. / 3 + 9 + 1 = 13: / I *exchange again*. | 637 + 295 = [932]. / I made [2] exchanges.",
+  "88a88bb48f": "I work back / from the answer. / 12 tens: I *exchange*. | 6 + [1] = 7. / [4] + 8 = 12. / 346 + 281 = 627.",
+  "e53d0ef57f": "5 tens + 6 tens / = 11 tens. / I *add the new hundred*. | 2 + 1 + 1 = [4]. / 257 + 161 = [418], not 318. / I circle [No].",
+  "2c5f71072d": "8 tens + 3 tens / = 11 tens. / I *exchange* 10 tens for 1 hundred. | 2 + 4 + 1 = [7]. / 281 + 436 = [717].",
+  "0e8c200fcb": "8 tens + 7 tens / = 15 tens. / I *exchange* 10 tens for 1 hundred. | 1 + 4 + 1 = [6]. / 187 + 471 = [658].",
+  "5009c17d82": "Altogether means *add*. / 4 tens + 9 tens / = 13 tens: I exchange. | 248 + 390 = [638]. / They have [638] stickers.",
+  "c1b99ce067": "I think about / *each column*. / 11 tens: I exchange. | [6] + 3 = 9. / 6 + [5] = 11. / 4 + 2 + 1 = [7].",
+  "17bc15dc73": "8 tens + 3 tens / = 11 tens. / I *exchange* 10 tens for 1 hundred. | 284 + 135 = [419].",
+  "b6cda32f0c": "9 tens + 4 tens / = 13 tens. / I *exchange* 10 tens for 1 hundred. | 3 + 1 + 1 = [5]. / 392 + 144 = [536].",
+  "db64fd44a9": "5 + 8 = 13: I exchange. / 4 + 5 + 1 = 10: / I *exchange again*. | 345 + 258 = [603]. / There are [2] exchanges. / I circle [No].",
+  "5e01366de4": "Ones 10 or more: / *across a 10*. / Tens 10 or more: across a 100. | Across a 10: / [134 + 209], [375 + 215]. / The rest: [across a 100].",
+  "e0fa634604": "I find turn 2 first. / Then I *add both* turns. | 277 + 114 = [391]. / 277 + 391 = [668]. / Noora scores [668] points.",
+  "23e166a70c": "5 + 6 = 11: I exchange. / 4 + 5 + 1 = 10: / I *exchange again*. | 245 + 356 = [601]. / It is [false]."
+ }
+}

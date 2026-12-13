@@ -1,0 +1,29 @@
+{
+ "slug": "g4-round-within-100000",
+ "lines": {
+  "fe533873a3": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "1be8edf34d": "Smaller: 1,000 more than 3,450 first (4,450). Then 23,450.",
+  "47a81da6ae": "Act it out: count 4 coins of 25 dh: 25, 50, 75, 100. Then say QR 1 = 100 dh.",
+  "e0230e7b7d": "Smaller: 56 + 78 first (two exchanges). Then 456 + 378.",
+  "6d8b21c9b3": "Choice of 2: 400 or 500. Ask, is 470 before or after 450?",
+  "5c8ae95c9a": "Smaller: 47 is between 40 and 50 first. Then 4,700.",
+  "e4fb97e570": "Prerequisite first: 4 + 1 = 5. Then say it as ten thousands: 4 + 1 = 5 ten thousands.",
+  "658f8db4ac": "Say it first: point to 80,000, 85,000, 90,000 and say multiple, halfway, multiple. Then ask, where is 84,000?",
+  "205b8ade7e": "Choice of 2: 80,000 or 90,000. Ask, is 84,000 before or after 85,000?",
+  "4e5eeefc43": "Smaller: round 65 to the nearest 10 first (70). Then 65,124 to the nearest 10,000.",
+  "4615e57a84": "Choice of 2: 60,000 or 70,000. Ask, is 67,300 before or after 65,000?",
+  "41cb007c2d": "Fewer: round 22,000 and 28,000 only. Then say: halfway rounds up, and do 25,000.",
+  "a2428d4276": "Smaller: round 53 to the nearest 10 first (50). Then 53,555 to the nearest 10,000.",
+  "652d867576": "Fewer: test 84,999 and 85,000 only. Say: halfway rounds up.",
+  "71ffdc5dd3": "Smaller: round 32 to the nearest 10 first (30). Then 32,442.",
+  "6fecf370c1": "Choice of 2: 0 or 10,000. Ask, is 7,906 before or after 5,000?",
+  "009f62308b": "Smaller: round 56 to the nearest 10 first (60). Then 56,210.",
+  "bb87f168d2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "67877ef71a": "Smaller: round 78 to the nearest 10 first (80). Then 78,675 to the nearest 10,000.",
+  "43f86fd6ea": "Fewer: do 72,315 only. Point to the digit to the right for each column first.",
+  "4643115547": "Choice of 2: show only a) 34,999 and b) 35,000. Say: halfway rounds up.",
+  "87456039df": "Smaller: round 24 to the nearest 10 first (20). Then 24,555.",
+  "55d1f61911": "Partly done: 85,000 rounds to 90,000 is written. Student tests 94,999 and 95,000.",
+  "4448cf5c63": "Fewer: nearest 100 only (38,500). Then nearest 1,000."
+ }
+}

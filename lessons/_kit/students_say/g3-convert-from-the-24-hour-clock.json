@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-from-the-24-hour-clock",
+ "scripts": {
+  "289b368ad7": "9 groups of 4 / is *1 group less* / than 10 groups. | 10 × 4 = 40. / 40 − 4 = [36]. / So 9 × 4 = [36].",
+  "b697fa6724": "After noon, / the 24-hour clock / *keeps counting*. | 3 + 12 = [15]. / 3:15 p.m. is [15:15].",
+  "2d1c25f2df": "*Change*: I count on / from the cost / to QR 5. | [60] dh to QR 4. / [QR 1] more to QR 5. / Change is [QR 1 and 60 dh].",
+  "6cfe0e0277": "500 has no tens, / no ones. / I *exchange* first. | Ones [5], tens [7], hundreds [3]. / So 500 − 125 = [375].",
+  "987ee8f19d": "After noon, / I *add 12*. | 3 + 12 = [15]. / 3:00 p.m. is [15:00].",
+  "84ed77aa05": "*Subtract 12* / undoes add 12. | 18 − 12 = [6].",
+  "1a3660f211": "*p.m.* means / after noon. | 8:00 p.m. is / in the [evening].",
+  "4d164fa7f4": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 18 − 12 = [6]. / 18:10 is [6:10 p.m.]",
+  "e93f5e86b8": "09 is *before 12*. / I keep the hour. | 09:00 is [9:00 a.m.]",
+  "4ff811b406": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 18 − 12 = [6]. / 18:10 is [6:10 p.m.]",
+  "3ea4c27c99": "00 is *midnight*. / Midnight is 12 a.m. | 00:45 is [12:45 a.m.]",
+  "9393e56ed2": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 21 − 12 = [9]. / 21:12 is [9:12 p.m.]",
+  "66ec2c70dd": "*12:00 and after* / is p.m. | 12:30 is [12:30 p.m.] / Dani is [false].",
+  "36c61cd967": "Hour 13 or more: / I *subtract 12*. / 19 − 12 = 7. | 19:50 is [7:50 p.m.] / Long hand on [10]. / Short hand nearly at [8].",
+  "9661bf4f65": "*Add the time* first, / then convert. | 16:45 + 30 = [17:15]. / 17 − 12 = [5]. / It arrives at [5:15 p.m.]",
+  "a660027420": "Hour 13 or more: / I *subtract 12*. | 15 − 12 = [3]. / 15:00 is [3:00 p.m.]",
+  "dd76a85a39": "07 is *before 12*. / I keep the hour. | 07:20 is [7:20 a.m.]",
+  "e784c4b5ed": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 23 − 12 = [11]. / 23:05 is [11:05 p.m.]",
+  "5d70359762": "Hour 13 or more: / I *subtract 12*. | 20 − 12 = [8]. / 20:40 is [8:40 p.m.] / I circle [c].",
+  "dd5a51403a": "07 is *before 12*, / so it is a.m. | 07:00 is [7:00 a.m.] / Tiny is [false].",
+  "0804a4d9a7": "Hour 13 or more: / I *subtract 12*. / 14 − 12 = 2. | 14:25 is [2:25 p.m.] / Long hand on [5]. / Short hand just past [2].",
+  "9f6c3fb962": "*Jump to* 12:00 first, / then the rest. / 12:00 and after is p.m. | 11:50 + 10 = [12:00]. / 12:00 + 30 = [12:30]. / It ends at [12:30 p.m.]",
+  "111fd6fa87": "Hour 13 or more: / I *subtract 12*. / The minutes stay. | 22 − 12 = [10]. / 22:35 is [10:35 p.m.]",
+  "ba751a9884": "00 is *midnight*. / Midnight is 12 a.m. | 00:20 is [12:20 a.m.]",
+  "bc0d9a6fac": "*Before 12*, / I keep the hour. | 09:00 is [9:00 a.m.] / I subtract 12 only / from hour [13]."
+ }
+}

@@ -30,12 +30,12 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
     "... 12 more"
    ]
   },
@@ -81,7 +81,7 @@
    "used_in": "lesson",
    "example": "Color 12 for milk and 9 for water: 21.",
    "sources": [
-    "You Do (slide 18)",
+    "You Do (slide 19)",
     "5 · ★★★"
    ]
   },

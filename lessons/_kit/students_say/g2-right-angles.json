@@ -1,0 +1,29 @@
+{
+ "slug": "g2-right-angles",
+ "scripts": {
+  "dfed91ee14": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, 25, 30. / 6 × 5 = [30].",
+  "12d3e380fd": "The arrow faces N. / I make a *quarter turn* / the way clock hands go. | Now it faces [E].",
+  "a720ca8860": "I subtract *ones from ones*, / tens from tens. | 4 − 3 = [1]. / 5 − 2 = [3]. / 54 − 23 = [31].",
+  "2972046f83": "I add *ones to ones*, / tens to tens. | 6 + 2 = [8]. / 3 + 4 = [7]. / 36 + 42 = [78].",
+  "22f7aed892": "I make a *quarter turn* / 4 times. | 4 quarter turns / make a [full] turn.",
+  "b5803cf8ac": "I touch / each *corner* / and count. | A rectangle has / [4] corners.",
+  "bc100e1070": "I make a *quarter turn*, / then 1 more. | 2 quarter turns / make a [half] turn.",
+  "26795ac6a9": "A *right angle* / is a quarter turn. / It is a square corner. | The checker [fits]. / It is [still] a right angle.",
+  "6528f681d2": "Turning does not change / the *right angle*. | The checker [fits]. / [Yes], it is a right angle.",
+  "d59d6c81ff": "A *quarter turn* / is a square corner. | A quarter turn is [1] right angle. / A full turn is [4] right angles.",
+  "a2a9611335": "Every corner of a rectangle / is a *square corner*. | The rectangle has / [4] right angles.",
+  "288ce58ddf": "A *right angle* / is a quarter turn, / even when it is turned. | [A] and [C] / are right angles.",
+  "b5a47096d5": "The bottom corners / are *square corners*. / The roof corners are not. | The shape has / [2] right angles.",
+  "132be53c31": "Turning does not change / the *right angle*. | The checker [fits]. / Tiny is [not right]. / I circle [No].",
+  "53037d390f": "I test with / the *checker*. | It is a square corner. / I circle [Yes].",
+  "f9df40c307": "I test with / the *checker*. | It is [less] / than a right angle. / I circle [No].",
+  "7801a8f051": "I test / *each corner*. | A square has / [4] right angles.",
+  "c27d63f247": "I draw / 2 *square corners*. / The top lines slant. | My shape has / [2] right angles.",
+  "4d1b7cca95": "A *quarter turn* / is a square corner. | A quarter turn is [1] right angle. / A full turn is [4] right angles.",
+  "5c7f074659": "A turned right angle / is *still* a right angle. | [A] and [C] / are right angles.",
+  "d72282a78a": "I test / *each corner*. | This triangle has / [1] right angle.",
+  "a48cb058bc": "A *right angle* / is a quarter turn. | [True]. [True]. / [False]: a turned one / is still a right angle.",
+  "1e60dbf771": "A *quarter turn* is 1 right angle. / A half turn is 2. | 1 + 2 = [3]. / Sam turned [3] right angles.",
+  "48e60110ce": "A *right angle* / is a quarter turn. | The checker [fits]. / I circle [Yes]."
+ }
+}

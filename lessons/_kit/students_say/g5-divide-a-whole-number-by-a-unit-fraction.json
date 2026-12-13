@@ -1,0 +1,33 @@
+{
+ "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+ "scripts": {
+  "329b5a92fe": "7 groups of 6 / is 5 groups and *2 more* groups. | 30 + 12 = [42]. / 7 × 6 = [42].",
+  "c2e45a9274": "6,482 is between / 6,400 and 6,500. / It is *closer* to 6,500. | 6,482 rounds to [6,500].",
+  "4868735be8": "I *bridge* to the hour. / An hour has 60 minutes. | 10 + 35 = [45] minutes.",
+  "31595e7755": "*Perimeter* is the distance / all the way around. | 9 + 4 + 9 + 4 / = [26] cm.",
+  "c8821a5e2b": "*4 fourths* make 1 whole. | 1 whole is [4] fourths.",
+  "b34ebc0f69": "*3 thirds* make 1 whole. | There are [3] thirds.",
+  "02d03b14aa": "*Multiply* is equal groups. / 5 groups of 3. | 5 × 3 = [15].",
+  "e43a68267b": "*4 fourths* make 1 whole. | 1 whole is [4] fourths.",
+  "374768f891": "Divide by 1 fourth / means *how many fourths* fit. | 4 fourths in 1 whole. / 3 ÷ 1 fourth = [12].",
+  "883206accf": "3 thirds in 1 whole. / *How many* thirds fit? | 3 + 3 = 6. / 2 ÷ 1 third = [6].",
+  "295fd2893a": "4 fourths in each whole. / *How many* fourths fit? | 3 × 4 = 12. / 3 ÷ 1 fourth = [12]. / 12 × 1 fourth = [3].",
+  "a028ba0299": "5 hops of 1 fifth / make *1 whole*. | 2 × 5 = 10. / 2 ÷ 1 fifth = [10].",
+  "c45b8e24ed": "2 halves in each whole. / *How many* halves fit? | 4 × 2 = 8. / 4 ÷ 1 half = [8].",
+  "09aa21be0d": "3 thirds in each whole. / *How many* thirds fit? | 3 × 3 = 9. / 3 ÷ 1 third = [9].",
+  "ba98872aa8": "1 cup is *4 fourths*. / 1 cup feeds 4 people. | 2 × 4 = 8. / 2 ÷ 1 fourth = [8]. / [8] people can eat.",
+  "0e51fa95aa": "2 halves in each whole. / I *check* by multiplying back. | 5 ÷ 1 half = [10]. / 10 × 1 half = [5].",
+  "d7740a481e": "*5 fifths* make 1 whole. | There are [5] fifths / in 1 whole.",
+  "426b2b1419": "4 fourths in each whole. / *How many* fourths fit? | 2 × 4 = 8. / 2 ÷ 1 fourth = [8].",
+  "f90b3a380c": "3 hops of 1 third / make *1 whole*. | 4 × 3 = 12. / 4 ÷ 1 third = [12].",
+  "4aa0d8bfc2": "1 liter fills *6 cups* / of 1 sixth liter. | 4 × 6 = 24. / 4 ÷ 1 sixth = [24]. / [24] cups.",
+  "696d027a57": "5 fifths in each whole. / *How many* fifths fit? | 3 × 5 = 15. / 3 ÷ 1 fifth = [15].",
+  "d746868e62": "1 meter has *3 pieces* / of 1 third meter. | 4 × 3 = 12. / 4 ÷ 1 third = [12]. / [12] pieces.",
+  "9b16bbd340": "2 halves in each whole. / *How many* halves fit? | 3 × 2 = 6. / 3 ÷ 1 half = [6].",
+  "7de7f9d839": "2 halves in each whole. / *How many* halves fit? | 6 × 2 = 12. / 6 ÷ 1 half = [12].",
+  "09c83474f8": "1 meter has *5 pieces* / of 1 fifth meter. | 3 × 5 = 15. / 3 ÷ 1 fifth = [15]. / [15] pieces.",
+  "71ce6672f6": "Thirds are *smaller* than halves, / so more thirds fit. | 5 ÷ 1 half = [10]. / 5 ÷ 1 third = [15]. / [5 ÷ 1 third] is greater.",
+  "02d147f3cf": "8 hops of 1 eighth / make *1 whole*. | 2 × 8 = 16. / 2 ÷ 1 eighth = [16].",
+  "6317edcaa6": "1 cup fills *3 bowls* / of 1 third cup. | 6 × 3 = 18. / 6 ÷ 1 third = [18]. / [18] bowls."
+ }
+}

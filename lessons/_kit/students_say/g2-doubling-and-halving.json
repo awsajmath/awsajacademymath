@@ -1,0 +1,29 @@
+{
+ "slug": "g2-doubling-and-halving",
+ "scripts": {
+  "0987c370d3": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "33711c325a": "A rod is *1 ten*. / Count tens, then ones. | 5 tens and 6 ones / is [56].",
+  "38e9d6d20a": "I count on / from the *greatest* coin. | 10, 20, 25, 26. / That is [26] dirhams.",
+  "6301899937": "The long hand on 6 / means *half past*. | It is half past [7].",
+  "c903395607": "*Divide* is sharing equally. / 16 shared into 2. | 16 ÷ 2 = [8].",
+  "50a00bf1fe": "I add 6 / to *itself*. | 6 + 6 = [12].",
+  "8138ec4154": "*Equal* means / the same amount. | 4 and 3 are [not equal]. / I say [No].",
+  "2cb1c99829": "*Double* is the same again. / *Half* is 2 equal parts. | Double 3 is 6. / Half of 6 is [3].",
+  "cd798aded6": "*Double* is the same again. / 4 and 4 more. | 4 + 4 = [8]. / 4 × 2 = [8]. / Double 4 is [8].",
+  "07987fd1d0": "*Half* is 2 equal parts. / 8 shared into 2. | 8 ÷ 2 = [4]. / Half of 8 is [4].",
+  "a2f55b98e8": "*Double* is the same again. / 6 and 6 more. | 6 + 6 = [12]. / 6 × 2 = [12]. / Double 6 is [12].",
+  "af869bc882": "*Half* is 2 equal parts. / Halving *undoes* doubling. | 12 ÷ 2 = [6]. / So double 6 = [12].",
+  "cb2628c763": "40 is 4 *tens*. / Double 4 = 8. | Double 4 tens / is [8] tens. / Double 40 = [80].",
+  "c1676b867b": "*Doubling* is the same again. / It is not add 2. | 3 and 3 more is 6. / [A] shows doubling.",
+  "ba32e7e129": "*Double* is the same again. / 5 and 5 more. | I draw [5] more. / Double 5 = [10].",
+  "9d67964293": "*Half* is 2 equal parts. / It is not take away 2. | Half of 18 is [9]. / Max is [not correct].",
+  "b136e3edaa": "To go back, / I *double*. / Doubling undoes halving. | Double 4 = [8]. / Sam's number is [8]. / Jo is [not correct].",
+  "1801bc383f": "*Double* is the same again. | 8 + 8 = [16]. / 8 × 2 = [16]. / Double 8 = [16].",
+  "b2d1a3a2a6": "*Double* is the same again. / Double is × 2. | 7 + 7 = 7 × [2]. / Double 7 = [14].",
+  "8ec43bc28d": "*Half* is 2 equal parts. / I deal 1 in each box. | [3] in each box. / Half of 6 = [3].",
+  "4811ad9bd8": "*Half* is 2 equal parts. / Half is ÷ 2. | 14 ÷ 2 = [7]. / Half of 4 = [2].",
+  "e1fb7fed61": "I double or halve / the *tens*. | Double 20 = [40]. / Half of 60 = [30]. / Double 50 = [100].",
+  "b21611ce4b": "Halving *undoes* doubling. / Doubling undoes halving. | Double [5] = 10. / Half of [20] = 10. / Double [10] = 20.",
+  "15ca30d083": "*Half* is 2 equal parts. | 10 ÷ 2 = [5]. / Half of 10 = [5]."
+ }
+}

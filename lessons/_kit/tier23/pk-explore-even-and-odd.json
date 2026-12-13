@@ -1,0 +1,26 @@
+{
+ "slug": "pk-explore-even-and-odd",
+ "lines": {
+  "303123dee2": "Smaller: count 3 dots first, then 6.",
+  "d05402fcdd": "Choice of 2: show only the square and a circle. Ask, which has 4 sides?",
+  "712bd1ef68": "Smaller: cover all but 5 stars. Count 5, then show all 9.",
+  "0d1a0e7892": "Smaller: double 2 first: 2 and 2 is 4. Then double 4.",
+  "fa5e6b4109": "Smaller: cover one row. Count 4, then all 8.",
+  "c08401f208": "Choice of 2: 1 and 1, and 1 and 2. Ask, which is the same?",
+  "6accf7299c": "Act it out: 2 children hold hands: even. Add 1 more child: one is left over, odd.",
+  "bebd816824": "Act it out: 3 children pair up. Who has no partner? Then the eyes.",
+  "c0b4c9c0cf": "Act it out: 2 children hold hands. Ask, does everyone have a partner?",
+  "b6c7042a0a": "Smaller: 3 spots first: a pair and 1 left over. Then 5.",
+  "059401531f": "Smaller: pair 3 cubes first: 1 left over. Then 5.",
+  "f0bc5a3a46": "Smaller: pair 2 first: even. Then 4.",
+  "dfbfe03cdc": "Pattern first: pair 2, then 4. Ask, any left over? Then 6.",
+  "fe19aa1524": "Smaller: pair 3 cubes first: 1 left over. Then 7.",
+  "62ffd50c5c": "Fewer: cover all but 3 apples: a pair and 1. Ask, which has no partner?",
+  "69d78d7b3b": "Fewer: cover all but 3: a pair and 1. Ask, which has no partner?",
+  "2cd70689f5": "Fewer: cover all but 3 cars: a pair and 1. Then show all 9.",
+  "5e5de2363e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6abfbf0398": "Choice of 2: a group of 2 and a group of 3. Ask, which has one left over?",
+  "6f219dd5c9": "Smaller: pair the 3 eyes first: 1 left over. Then pair the 4 eyes.",
+  "5f07ba90c5": "Smaller: draw 3 spots first: 1 pair, 1 left over. Then 5."
+ }
+}

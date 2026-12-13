@@ -1,0 +1,31 @@
+{
+ "slug": "g3-comparison-sum-and-difference",
+ "lines": {
+  "ba029d75f4": "Prerequisite first: 10 × 6 = 60. Then take away 1 six for 9 × 6.",
+  "c91fc77380": "Pattern first: 13:00 is 1 p.m., 14:00 is 2 p.m., 15:00 is 3 p.m. Then 18:00.",
+  "e11d82910f": "Smaller: a square with 2 cm sides first, 2 + 2 + 2 + 2 = 8. Then 4 cm sides.",
+  "51c802e616": "Prerequisite first: 300 − 6, exchange through the 0 tens. Then 503 − 276.",
+  "d1e10cec3b": "Smaller: how many more is 4 than 2? Then 9 than 4.",
+  "25aa80a1b3": "Prerequisite first: count the scale in 2s aloud, 0, 2, 4, 6. Then read the bar.",
+  "90a299c0b2": "Choice of 2: is 13 greater or less than 6? Point to the answer.",
+  "d954b70eb3": "Say it first: difference means subtract, total means add. Then sort 2 questions: how many more? in all?",
+  "3a10454e67": "Smaller: bars of 3 and 1 first, the gap is 2. Then 7 and 3.",
+  "5dd303ff7b": "Fewer: add Monday and Friday only, 7 + 3 = 10. Then add the other bars.",
+  "14a15f1780": "Prerequisite first: count in 4s, 4, 8, 12. Then add 1 for the fourth of a circle.",
+  "20554cb43b": "Choice of 2: which is less, 6 or 13? Then circle the sign.",
+  "d02357ef11": "Fewer: add Team A and Team B first, 6 + 6 = 12. Then add C and D.",
+  "51c0f50b5f": "Give the first step: Green 13 and Blue 8 are written. Student subtracts.",
+  "10b89cd5ce": "Prerequisite first: count the scale in 4s to 20. Then read banana.",
+  "ea836fab6d": "Give the first step: 20 and 12 are written. Student does 20 − 12.",
+  "7b004317c3": "Fewer: add 2 bars first, 12 + 8 = 20. Then add 20 and 6.",
+  "136763a2b4": "Give the first step: the total 46 is written. Student halves it, then compares with 20.",
+  "fe3a4d4b03": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4c7ff66f46": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "27204ba1bb": "Smaller: how many fewer is 3 than 5? Then 6 than 8.",
+  "6da60005e7": "Choice of 2: is 12 greater or less than 8? Point to the answer.",
+  "dba9cb3c5b": "Fewer: try only a) and b). Write each sum first.",
+  "ff529e2f8a": "Give the first step: 12 + 6 = 18 is written. Student does 18 − 8.",
+  "d724aabe51": "Smaller: bars of 3 and 1 first, the gap is 2. Then 7 and 3.",
+  "28efeff963": "Fewer: add Monday and Friday only, 7 + 3 = 10. Then add the other bars."
+ }
+}

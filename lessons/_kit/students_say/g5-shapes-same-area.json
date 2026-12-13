@@ -1,0 +1,30 @@
+{
+ "slug": "g5-shapes-same-area",
+ "scripts": {
+  "13991168a3": "8 is 2 fours, / so I *double* 7 × 4. | 7 × 4 = 28. / 7 × 8 = [56].",
+  "3b27e22215": "1 *foot* is 12 inches. | 1 foot = [12] inches.",
+  "0ed4be8302": "1 tenth is / *10 hundredths*. | 0.6 is 6 tenths. / 0.6 = [60] hundredths.",
+  "0ae4ffaf42": "Look at the *hundreds*. / 4 rounds down. | 3,462 is nearer / [3,000].",
+  "eb32f585ec": "*Area* counts the squares. / 2 rows of 3. | 3 + 3 = [6] squares.",
+  "8e81bb20f4": "*Multiply* is equal groups. / 4 groups of 6. | 6 × 4 = [24].",
+  "8707ae2390": "Each *factor pair* / multiplies to 8. | [1 × 8] and [2 × 4]. / 3 × 3 is 9, not 8.",
+  "2709a4c881": "*Area* counts the squares inside. / Shapes can look different / and have the same area. | 3 × 4 = [12] cm². / 2 × 6 = [12] cm².",
+  "60e001101d": "For a rectangle, / *area* is length × width. | 5 × 4 = [20]. / The area is [20] cm².",
+  "225a7bbc0f": "Shapes can look different / and have the *same area*. | A: 3 × 4 = [12]. / B: 6 × 2 = [12]. / It is [true].",
+  "4899fe59e0": "Each *factor pair* / makes a rectangle. | [1 × 12], [2 × 6] / and [3 × 4].",
+  "c2b42c3288": "Length × width / works for a *rectangle* only. | 2 + 2 + 8 = [12]. / The area is [12] cm². / Huda is [false].",
+  "2260dd6293": "*Area* counts the squares inside. | A, C, D are [8] cm². / B is [9] cm². / I circle [A], [C], [D].",
+  "f37f8573c2": "I use a *factor pair* / of 6. | [1 by 6] / or [2 by 3].",
+  "171c579875": "Each *factor pair* / makes a rectangle. | The factors are / [1], [2], [4], [8]. / It is [true].",
+  "bcf5c7cdf0": "For a rectangle, / *area* is length × width. | 4 × 3 = [12] cm².",
+  "435aeae24c": "For a rectangle, / *area* is length × width. | 6 × 2 = [12] cm².",
+  "c39e89534c": "*Area* counts the squares inside. | A and B are [10] cm². / I circle [A] and [B].",
+  "074bc0b45c": "Shapes can look different / and have the *same area*. | 6 × 4 = [24] cm². / My shape has / [24] squares.",
+  "2bb3124b62": "For a rectangle, / *area* is length × width. | 7 × 3 = [21] cm².",
+  "936f0e1bf5": "Each *factor pair* / makes a rectangle. | [1 by 12], [2 by 6] / or [3 by 4].",
+  "2f6c394827": "For a rectangle, / *area* is length × width. | 7 × 2 = [14] cm².",
+  "338b68b7ae": "I *split* the shape / and count row by row. | 3 + 6 + 6 = [15]. / The area is [15] cm².",
+  "18b79cac0b": "Each *factor pair* / makes a rectangle. | [1 by 12], [2 by 6] / or [3 by 4].",
+  "fc5265b05d": "I start at 1. / I stop when the *pairs repeat*. | [1 × 24], [2 × 12], / [3 × 8], [4 × 6]."
+ }
+}

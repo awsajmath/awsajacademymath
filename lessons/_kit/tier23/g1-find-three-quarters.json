@@ -1,0 +1,30 @@
+{
+ "slug": "g1-find-three-quarters",
+ "lines": {
+  "1aca81e27b": "Give the split: 6 is 2 and 4 is written. Student does 8 + 2, then 10 + 4.",
+  "8d156dcc08": "Smaller: half of 4 first (2 and 2). Then half of 10.",
+  "3232ce5cb3": "Smaller: 10 more than 5 first (15). Then 10 more than 45.",
+  "44ea058fbe": "Prerequisite first: 10 − 7 = 3 alone. Then 20 − 7.",
+  "9254088e21": "Smaller: 1 fourth of 4 first (1 in each group). Then 1 fourth of 8.",
+  "5f96c5c800": "Smaller: show 1 fourth shaded first. Then add 1 part at a time to 3.",
+  "97930bdad6": "Fewer: 2 plates only, 3 and 3, then 3 and 2. Ask each time, are they equal?",
+  "ba39b6de2a": "Smaller: 1 fourth of 4 first (1 in each group). Then 1 fourth of 8.",
+  "d4cc36a786": "Give the first step: 1 fourth of 8 is 2 is written. Student counts 3 groups: 2, 4, 6.",
+  "d6ad8e66bd": "Give the first step: 1 fourth of 8 is 2 is written. Student counts 3 groups: 2, 4, 6.",
+  "3c01075be5": "Give the first step: 3 is written in each part. Student counts 3 parts: 3, 6, 9.",
+  "6f1a967c53": "Fewer: find 1 fourth only (1 row is 4). Then count 3 rows: 4, 8, 12.",
+  "c154894aea": "Prerequisite first: 1 fourth of 12 is 3. Then ask, is 3 one group or 3 groups?",
+  "3447982942": "Give the first step: 5 is written in each part. Student counts 3 parts: 5, 10, 15.",
+  "99f52855ea": "Choice of 2: show only B (6) and 2. Find 1 fourth of 8 first.",
+  "8ab00f7768": "Act it out: 4 children stand in 4 groups. 3 groups sit: count them.",
+  "4b44f5e7d4": "Smaller: 3 fourths of 8 first (2 in each part). Then 3 fourths of 24.",
+  "aee199b5a8": "Give the first step: 10 is written in each part. Student counts 3 parts and says how.",
+  "693ca0f639": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9e324188a0": "Give the first step: 2 is written in each group. Student counts 3 groups.",
+  "76867873da": "Smaller: cover 3 rows, count 1 row (3). Then uncover 2 more rows and count on.",
+  "54b446bf9c": "Pattern first: ring 1 plate, then 2, then 3. Say 2, 4, 6 each time.",
+  "e55f426750": "Fewer: do half of 12 only (6). Then give 9 and ask, which is greater?",
+  "2ab0cc735c": "Give the first step: she eats 12 is written. Student does 16 − 12.",
+  "5a56628a6c": "Smaller: 3 fourths of 4 first (1 in each part). Then 3 fourths of 20."
+ }
+}

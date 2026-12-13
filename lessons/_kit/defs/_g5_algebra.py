@@ -30,10 +30,19 @@ def machine(inp, ops, out, mids=None, back=None, bw=84, bh=72, gap=40, labels=Tr
     """A big function machine: input box (blue) → op boxes (yellow) → output box (red).
     None = a blank box to write in (a blank op box is white).
     mids: the number carried between op boxes (one per gap between ops): a value, None = small blank box, '' = nothing.
-    back: inverse labels on curved arrows under the machine, right to left (one per op): a value or None = blank box."""
+    back: the inverse ops, right to left (one per op; j = 0 undoes the last op): a value or None = blank red box.
+    With back, the undo path is drawn as its own reversed machine under the top one (picture fixes, G5): an arrow from
+    the Output box down into the red inverse box under the last op, then left through each inverse box (and the value
+    box between them, when mids are given) and up into the Input box, so every arrow ends on a box."""
     ops = list(ops)
-    top = 50 if mids else 24
+    mids_top = mids if not back else None          # with back, the carried values sit in the undo row
+    top = 50 if mids_top else 24
     items = [("in", inp)] + [("op", o) for o in ops] + [("out", out)]
+    gaps = [gap] * (len(items) - 1)
+    if back and mids:
+        for i in range(1, len(ops)):
+            if mids[i - 1] != "":
+                gaps[i] = max(gap, 140)              # room for the value box in the undo row
     body, x, xs = "", 4, []
     for i, (k, v) in enumerate(items):
         col = {"in": BLUE, "op": INK, "out": RED}[k]
@@ -49,11 +58,12 @@ def machine(inp, ops, out, mids=None, back=None, bw=84, bh=72, gap=40, labels=Tr
         xs.append(x)
         x += bw
         if i < len(items) - 1:
-            body += _arrow(x + 4, x + gap - 4, top + bh / 2)
+            g = gaps[i]
+            body += _arrow(x + 4, x + g - 4, top + bh / 2)
             # the number carried between two op boxes
-            if mids and 1 <= i <= len(ops) - 1:
-                m = mids[i - 1]
-                cx = x + gap / 2
+            if mids_top and 1 <= i <= len(ops) - 1:
+                m = mids_top[i - 1]
+                cx = x + g / 2
                 if m == "":
                     pass
                 else:
@@ -62,22 +72,50 @@ def machine(inp, ops, out, mids=None, back=None, bw=84, bh=72, gap=40, labels=Tr
                     body += f'<rect x="{cx-mw/2}" y="6" width="{mw}" height="{mh}" rx="4" fill="#fff" stroke="#666" stroke-width="1.8"/>'
                     if m is not None:
                         body += _txt(cx, 6 + mh / 2 + 8, m, 22)
-            x += gap
+            x += g
     W, H = x + 4, top + bh + 6
     if back:
-        y0 = top + bh + 4
-        for j, lab in enumerate(back):          # j = 0 undoes the last op
-            r = len(items) - 1 - j               # from box r back to box r-1
-            x1, x2 = xs[r] + bw * 0.3, xs[r - 1] + bw * 0.7
-            d = 26
-            body += (f'<path d="M{x1} {y0} C{x1} {y0+d}, {x2} {y0+d}, {x2} {y0+6}" fill="none" stroke="{RED}" stroke-width="2.6"/>'
-                     f'<polygon points="{x2-7},{y0+14} {x2},{y0+2} {x2+7},{y0+14}" fill="{RED}"/>')
-            cx, cy = (x1 + x2) / 2, y0 + d * 0.75
+        ih = bh - 10                                   # inverse box height
+        yr = top + bh + 40                             # top of the undo row
+        yc = yr + ih / 2                               # its middle line
+        sw = 3.4
+
+        def larrow(x1, x2):                            # red arrow from x1 leftwards to x2 (head ends on x2)
+            return (f'<line x1="{x1}" y1="{yc}" x2="{x2+12}" y2="{yc}" stroke="{RED}" stroke-width="{sw}"/>'
+                    f'<polygon points="{x2+13},{yc-8} {x2},{yc} {x2+13},{yc+8}" fill="{RED}"/>')
+
+        nops = len(ops)
+        for j, lab in enumerate(back):                 # j = 0 undoes the last op
+            k = nops - j                               # item index of that op
+            bx = xs[k]
             if lab is None:
-                body += f'<rect x="{cx-38}" y="{cy-14}" width="76" height="38" rx="4" fill="#fff" stroke="{RED}" stroke-width="2"/>'
+                body += f'<rect x="{bx}" y="{yr}" width="{bw}" height="{ih}" rx="5" fill="#fff" stroke="{RED}" stroke-width="2.6"/>'
             else:
-                body += f'<rect x="{cx-34}" y="{cy-12}" width="68" height="34" fill="#fff"/>' + _txt(cx, cy + 14, lab, 26, RED, "700")
-        H = y0 + 26 * 0.75 + 27
+                body += (f'<rect x="{bx}" y="{yr}" width="{bw}" height="{ih}" rx="5" fill="#fdecea" stroke="{RED}" stroke-width="2.6"/>'
+                         + _txt(bx + bw / 2, yc + 10, lab, _fs(lab, bw, 28), RED, "700"))
+        # Output down into the row, then left into the last inverse box
+        ox = xs[-1] + bw / 2
+        body += (f'<path d="M{ox} {top+bh+3} V{yc} H{xs[-2]+bw+14}" fill="none" stroke="{RED}" stroke-width="{sw}"/>'
+                 f'<polygon points="{xs[-2]+bw+15},{yc-8} {xs[-2]+bw+2},{yc} {xs[-2]+bw+15},{yc+8}" fill="{RED}"/>')
+        # between inverse boxes (right to left), through the carried value when there is one
+        for k in range(nops, 1, -1):
+            xr, xl = xs[k], xs[k - 1] + bw            # left edge of the right box, right edge of the left box
+            m = mids[k - 2] if mids else ""
+            if m == "" or m is False:
+                body += larrow(xr - 4, xl + 2)
+            else:
+                mw, mh = 62, 40
+                cx = (xr + xl) / 2
+                body += larrow(xr - 4, cx + mw / 2 + 2)
+                body += f'<rect x="{cx-mw/2}" y="{yc-mh/2}" width="{mw}" height="{mh}" rx="4" fill="#fff" stroke="#666" stroke-width="1.8"/>'
+                if m is not None:
+                    body += _txt(cx, yc + 8, m, 22)
+                body += larrow(cx - mw / 2 - 4, xl + 2)
+        # out of the first inverse box, left and up into the Input box
+        ix = xs[0] + bw / 2
+        body += (f'<path d="M{xs[1]-4} {yc} H{ix} V{top+bh+15}" fill="none" stroke="{RED}" stroke-width="{sw}"/>'
+                 f'<polygon points="{ix-8},{top+bh+15} {ix},{top+bh+2} {ix+8},{top+bh+15}" fill="{RED}"/>')
+        H = yr + ih + 6
     blank = None in [inp, out] + ops or (mids and None in mids) or (back and None in back)
     return _w(_svg(W, H, body), blank)
 

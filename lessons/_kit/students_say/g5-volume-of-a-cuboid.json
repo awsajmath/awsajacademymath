@@ -1,0 +1,29 @@
+{
+ "slug": "g5-volume-of-a-cuboid",
+ "scripts": {
+  "db62b4370d": "12 is *10 and 2*. / I multiply each part. | 10 × 4 = [40]. / 2 × 4 = [8]. / 12 × 4 = [48].",
+  "665ec5aa43": "3,462 is between 3,400 and 3,500. / I look at the *tens*: 6. | 6 rounds up. / 3,462 rounds to [3,500].",
+  "bd7dbba4fc": "The parts are the *same size*. / The denominator stays. | 1 fourth + 2 fourths / = [3 fourths].",
+  "4ffcc4371a": "I line up / the *decimal points*. / 1.1 = 1.10. | 3.25 − 1.10 / = [2.15].",
+  "1151c2a8b7": "Cubes in 1 layer / *× the layers*. | 6 × 2 = [12]. / The volume is [12] cubic cm.",
+  "ddd74fd41f": "*Area* = length × width. | 6 × 4 = [24]. / The area is [24] square cm.",
+  "fedf5d5644": "I multiply *2 numbers*, / then the third. | 4 × 5 = [20]. / 20 × 3 = [60].",
+  "71f430de6a": "Length × width is *1 layer*. / Height is how many layers. | 4 × 3 = [12]. / 12 × 2 = [24]. / The volume is [24] cubic cm.",
+  "e17837551e": "*Volume* = length × width × height. / 1 layer is 4 × 3. | 4 × 3 = [12]. / 12 × 2 = [24]. / The volume is [24] cubic cm.",
+  "67584c8c6e": "*Volume* = length × width × height. | 6 × 4 = [24]. / 24 × 8 = [192]. / The volume is [192] cubic cm.",
+  "9457d294a6": "*Divide undoes multiply*. / 1 layer: 5 × 3 = 15. | 15 × [4] = 60. / The height is [4] m.",
+  "17ba0f7735": "*Volume* = length × width × height. | 5 × 3 = [15]. / 15 × 4 = [60]. / The volume is [60] cubic cm.",
+  "e39a2ece52": "Volume is cubes, so I *multiply*, / not add. | 10 × 2 = 20. / 20 × 3 = [60] cubic cm. / Tiny is not right: [No].",
+  "90624585e1": "I work out *each one*. / 3 × 3 × 3 is 27. / That is not 24. | 2 × 3 × 4 = [24]. / 6 × 2 × 2 = [24]. / 8 × 3 × 1 = [24].",
+  "c53ae265eb": "*Volume* = length × width × height. | 3 × 2 = [6]. / 6 × 5 = [30]. / The volume is [30] cubic cm.",
+  "db74a08a3b": "*Volume* = length × width × height. | 10 × 4 = [40]. / 40 × 2 = [80]. / The volume is [80] cubic cm.",
+  "05f30f75c2": "*Volume* = length × width × height. / The unit is cubic m. | 7 × 5 = [35]. / 35 × 3 = [105]. / The volume is [105] cubic m.",
+  "0535a37639": "Volume means *multiply*, / not add. / I can multiply in any order. | [True], [False], [True]. / 5 × 5 × 5 = [125].",
+  "6ceff92c5a": "*Volume* = length × width × height. | 5 × 4 = [20]. / 20 × 6 = [120]. / The volume is [120] cubic cm.",
+  "192f9fc661": "I find the *3 lengths* / in the words: 9, 8 and 7. | 9 × 8 = [72]. / 72 × 7 = [504]. / The volume is [504] cubic m.",
+  "6925429915": "I find the *3 lengths* / in the words: 6, 5 and 2. | 6 × 5 = [30]. / 30 × 2 = [60]. / The volume is [60] cubic cm.",
+  "dc92482b83": "Cubes in 1 layer / *× the layers*. / 1 layer: 4 × 3 = 12. | 12 × [4] = 48. / 4 × 3 × [4] = 48.",
+  "dca818c983": "*Divide undoes multiply*. / 1 layer: 6 × 3 = 18. | 18 × [4] = 72. / The height is [4] cm.",
+  "57b60716e0": "The *water* is 4 cm deep, / not 5 cm. / 10 by 6 by 4. | 10 × 6 = [60]. / 60 × 4 = [240]. / The water is [240] cubic cm."
+ }
+}

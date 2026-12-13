@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Miles and kilometers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Miles_and_kilometres-exit-1",
+   "n": 1,
+   "prompt": "5 miles ≈ 8 km. Convert 20 miles to km.",
+   "kind": "number",
+   "answer_line": "20 miles ≈ ___ km",
+   "read_aloud": "Say: \"5 miles ≈ 8 km. Convert 20 miles to km.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Miles and kilometers",
+    "url": "lessons/g5-miles-and-kilometres/",
+    "problem": "Exit 1"
+   },
+   "answer": "32",
+   "answer_full": "32",
+   "work": "<p class=\"frame\">20 miles ≈ <span class=\"box\"></span> km</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we convert miles to km.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Miles_and_kilometres-exit-2",
+   "n": 2,
+   "prompt": "Convert 40 km to miles.",
+   "kind": "number",
+   "answer_line": "40 km ≈ ___ miles",
+   "read_aloud": "Say: \"Convert 40 km to miles.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Miles and kilometers",
+    "url": "lessons/g5-miles-and-kilometres/",
+    "problem": "Exit 2"
+   },
+   "answer": "25",
+   "answer_full": "25",
+   "work": "<p class=\"frame\">40 km ≈ <span class=\"box\"></span> miles</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we convert km to miles.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

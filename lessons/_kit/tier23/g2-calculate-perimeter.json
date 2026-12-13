@@ -1,0 +1,30 @@
+{
+ "slug": "g2-calculate-perimeter",
+ "lines": {
+  "def2addfb9": "Pattern first: 5 + 5, 8 + 8, then 9 + 9. Ask, what do you notice?",
+  "b5a8f9b3ce": "Smaller: 10 mm = 1 cm, 20 mm = 2 cm, then 40 mm.",
+  "b96e1272fb": "Prerequisite first: 10 − 3 = 7. Then 10 tens − 3 tens.",
+  "ca9ac93c27": "Smaller: half of 4 first, then half of 40.",
+  "1b23dd9440": "Smaller: 10 mm = 1 cm, 20 mm = 2 cm, then 30 mm.",
+  "ac1777174a": "Pattern first: 5 + 5, 6 + 6, then 7 + 7.",
+  "88d81aeb51": "Point: student points to 2 sides that face each other, then says equal or not equal.",
+  "03069ef19e": "Act it out: walk around a desk edge once. Say: the perimeter is all the way around.",
+  "8bd1cb13d5": "Give the first step: all 4 sides are labeled 7, 3, 7, 3. Student adds.",
+  "885a8ae8bf": "Give the first step: 30 mm = 3 cm is written. Student adds 4 sides of 3.",
+  "4892070337": "Partly done: 2 + 3 + 4 = 9 is written. Student adds the other 3 sides.",
+  "008fde6e2a": "Give the first step: all 4 sides are labeled 6, 2, 6, 2. Student adds.",
+  "8f5d6137a7": "Prerequisite first: count the sides of the rectangle (4). Ask, how many did Rosie add?",
+  "b0a32baa76": "Smaller: a square with 4 sides of 4 inches first. Then the octagon.",
+  "d7af2ca688": "Give the first step: 6 + 6 = 12 is written. Student finds 18 − 12, then half.",
+  "d4684bc019": "Give the first step: all 4 sides are labeled 5, 3, 5, 3. Student adds.",
+  "0252291cd9": "Give the first step: 4 + 4 = 8 is written. Student does 9 + 9, then adds.",
+  "74b849eba6": "Partly done: 3 + 3 + 4 = 10 is written. Student adds the other 3 sides.",
+  "3a32856334": "Give the first step: 8 + 8 = 16 is written. Student finds 24 − 16, then half.",
+  "7288332681": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "70b8fe08cc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6a94dfbc89": "Give the first step: 7 + 7 = 14 is written. Student does 14 + 14.",
+  "1783922287": "Smaller: 3 sides of 6 first (6, 12, 18). Then all 5.",
+  "83ac1d9a9f": "Fewer: check 2 shapes only, b and d.",
+  "cd79bb736e": "Give the first step: 20 mm = 2 cm is written. Student adds 5 + 2 + 5 + 2."
+ }
+}

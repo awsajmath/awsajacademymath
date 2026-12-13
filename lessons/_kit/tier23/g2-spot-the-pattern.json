@@ -1,0 +1,30 @@
+{
+ "slug": "g2-spot-the-pattern",
+ "lines": {
+  "718de707ac": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
+  "4010807978": "Prerequisite first: 2 + 4 = 6. Then 52 + 4.",
+  "04a5999500": "Prerequisite first: 9 − 3 = 6. Then 90 − 30.",
+  "f9060171f3": "Smaller: count the two 25s first (50). Then add the 10.",
+  "9f752ac90b": "Prerequisite first: 2 + 4 = 6. Then say it as tens: 2 tens + 4 tens.",
+  "47d033c3fe": "Prerequisite first: 8 − 3 = 5. Then say it as hundreds.",
+  "932e67945c": "Smaller: 10 more than 50 first. Then 20 more.",
+  "4a0c2e1fe8": "Prerequisite first: say 20 is 2 tens. Then 444 + 20; ask, which digit is new?",
+  "88c63e00a7": "Fewer: do 444 + 2 and 444 + 20 only. Ask, which digit changed?",
+  "af94bd8f68": "Prerequisite first: 6 − 2 = 4. Then 666 − 2 and 666 − 20 only.",
+  "b482bc99c8": "Smaller: 31 + 50 first. Then 231 + 50.",
+  "4f100e5d71": "Choice of 2: tens or ones. Write 315 under 335 and point to each digit.",
+  "652103672f": "Give the first step: 1 + 5 = 6 is written. Student says 317 + 50.",
+  "521e49ef6c": "Smaller: rule + 10, out 30. What went in? Then 895 back by 50.",
+  "333bf5d9d7": "Give the first step: the ones, 8 − 0 = 8, are done. Student subtracts the tens.",
+  "5c0d78ac51": "Prerequisite first: 2 + 6 = 8. Then 222 + 6 and 222 + 60 only.",
+  "acfb528ab8": "Fewer: do the first one only. Give the fact: 2 + 5 = 7.",
+  "e0a1f5a713": "Partly done: 482 + 300 = 782 is written. Student does − 20, then + 7.",
+  "c998b89edd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a7ff226b0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "954fa9aa72": "Prerequisite first: 7 − 4 = 3. Then 777 − 4 and 777 − 40 only.",
+  "57ff7cb3d9": "Give the first step: the ones, 5 + 0 = 5, are done. Student adds the tens.",
+  "5b7e29aeb5": "Fewer: show only a) 352 + 30 and b) 352 + 3. Ask, which adds tens?",
+  "cf22375b9b": "Choice of 2: show 578 and 848. Ask, which one added 3 tens?",
+  "05b21d16ff": "Partly done: 476 + 200 = 676 is written. Student does + 20, then + 2."
+ }
+}

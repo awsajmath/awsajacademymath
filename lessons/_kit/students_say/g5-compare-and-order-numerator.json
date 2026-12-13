@@ -1,0 +1,30 @@
+{
+ "slug": "g5-compare-and-order-numerator",
+ "scripts": {
+  "2b586698bf": "*Divide undoes multiply*. / 8 × what is 96? | 8 × 10 = 80. / 8 × 2 = 16. / 96 ÷ 8 = [12].",
+  "17d58e01ca": "The machine does / the steps *in order*. | 5 × 3 = [15]. / 15 + 2 = [17].",
+  "5e16f94f8b": "The *rule* is add 3. | 11 + 3 = [14]. / The next term is [14].",
+  "0a6c0deb79": "The digit's *place* / gives its value. | 3 tenths and 6 hundredths / is [0.36].",
+  "4f35049c6a": "Same denominator: / I compare the *numerators*. | 3 is less than 5. / 3 sevenths is [less] / than 5 sevenths.",
+  "8e699aab66": "I multiply top and bottom / by the *same number*. | 7 × 2 = 14. / 3 × 2 = [6]. / 3 sevenths = [6] fourteenths.",
+  "d6c87d156f": "I compare with *1 half*. / Half of 12 is 6. | 1 half = [6] twelfths. / 7 twelfths is [greater]. / I circle [Yes].",
+  "e84567d19d": "Same numerator. / More equal parts means / *smaller parts*. | Ninths are [smaller] than fifths. / 4 ninths is [less] / than 4 fifths.",
+  "daf60d94cf": "Same numerator. / More equal parts means / *smaller parts*. | Ninths are smaller than fifths. / 4 ninths is [less] / than 4 fifths.",
+  "81c44469af": "Same numerator. / More equal parts means / *smaller parts*. | Thirds are bigger than sevenths. / 2 thirds is [greater] / than 2 sevenths.",
+  "e08f0a0c75": "I make the *numerators the same*. / 3 × 2 = 6. | 3 sevenths = [6] fourteenths. / Fourteenths are smaller parts. / 3 sevenths is [less] than 6 elevenths.",
+  "4fa684c0e5": "Same numerator. / More equal parts means / *smaller parts*. | Eighths are smaller than fifths. / 3 fifths is [greater] / than 3 eighths.",
+  "b90959bcf0": "Same numerator. / More equal parts means / *smaller parts*. | Least to greatest: / [2 ninths, 2 fifths, 2 thirds].",
+  "f99c6212c3": "I make the *numerators the same*. / 2 × 2 = 4. | 2 fifths = [4] tenths. / Tenths are smaller than ninths. / 2 fifths is [less] than 4 ninths.",
+  "ac5c52a374": "More equal parts means / *smaller parts*. | Fourths are bigger than fifths. / 1 fourth is [greater] than 1 fifth. / Tiny is [not right]: [No].",
+  "3a6eeb617c": "Same numerator. / More equal parts means / *smaller parts*. | Eighths are smaller than sixths. / 5 sixths is [greater] / than 5 eighths.",
+  "1f0eb0d5f1": "Same numerator. / More equal parts means / *smaller parts*. | Tenths are smaller than fourths. / 3 tenths is [less] / than 3 fourths.",
+  "951a4690f7": "Same numerator. / More equal parts means / *smaller parts*. | Sevenths are smaller than thirds. / 1 seventh is [less] / than 1 third.",
+  "bde4a8e9bf": "Same numerator. / Fewer equal parts means / *bigger parts*. | Greatest to least: / [4 fifths, 4 sevenths, 4 elevenths].",
+  "8a9a3fd8b9": "I make the *numerators the same*. / 2 × 2 = 4. | 2 thirds = [4] sixths. / Sixths are bigger than sevenths. / 2 thirds is [greater] than 4 sevenths.",
+  "9787b7f932": "I make the *numerators the same*. / 3 × 2 = 6. | 3 eighths = [6] sixteenths. / Sixteenths are smaller parts. / 3 eighths is [less] than 6 thirteenths.",
+  "9864c15fa4": "I compare with *1 half*. / Half of 7 is 3.5. / Half of 8 is 4. | 5 sevenths is [more] than 1 half. / 3 eighths is [less]. / I circle [5 sevenths].",
+  "e795606656": "The *wholes are the same*. / I compare the fractions. | 1 fifth = [3] fifteenths. / Eighths are bigger parts. / 2 and 3 eighths is [greater].",
+  "99d6a0b85d": "Same numerator. / More equal parts means / *smaller parts*. | 4 sevenths is [less] than 4 fifths. / 3 tenths is [greater] / than 3 elevenths.",
+  "653b5dc087": "Same numerator. / More equal parts means / *smaller parts*. | Least to greatest: / [3 elevenths, 3 eighths, 3 fifths]."
+ }
+}

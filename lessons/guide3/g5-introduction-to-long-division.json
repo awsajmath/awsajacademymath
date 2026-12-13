@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we divide by a 2-digit number with long division.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to divide a 3- or 4-digit number by a 2-digit number with an area model.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What comes after 13, 26, 39?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 13 × 40?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "List the multiples of the divisor first.",
    "ask": "What is 19 × 3?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Take away 13 × 40, then 13 × 6.",
    "ask": "What is 598 ÷ 13?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Use the multiples of 19.",
    "ask": "What is 589 ÷ 19?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Use the multiples of 32.",
    "ask": "What is 4,320 ÷ 32?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Finish with the multiples of 13.",
    "ask": "What is 741 ÷ 13?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Use the multiples of 34.",
    "ask": "What is 578 ÷ 34?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Work out each card.",
    "ask": "Which cards have the same answer?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Use the multiples of 68.",
    "ask": "What is 2,924 ÷ 68?",
    "look_for": {
@@ -119,16 +128,79 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is 273 ÷ 13?",
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 29 flags (stars: 589 ÷ 19 = 31; hearts: 899 ÷ 31 = 29) · 8: b) 23 (124 × 23 = 2,852)",
-    "mistake": "Item 1: writes 2 r 1: divides 27 by 13 and forgets to bring down the 3."
+    "right": "21",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 15,
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "34",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "92, 115, 138, 161, 184",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "41",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "True: 16 × 52 = 832",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "How much does each student pay?",
+   "look_for": {
+    "right": "QR 102",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "How many flags can Amir make?",
+   "look_for": {
+    "right": "29 flags",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "b) 23",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 832 ÷ 16 equal to 52?",
    "look_for": {
@@ -137,7 +209,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 24,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 714 ÷ 42?",
    "look_for": {

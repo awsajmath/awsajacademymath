@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Recipes",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Recipes-exit-1",
+   "n": 1,
+   "prompt": "Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks.",
+   "kind": "text",
+   "answer_line": "___ g butter\n___ g oats",
+   "read_aloud": "Say: \"Flapjacks for 10 use 200 g butter and 360 g oats. Find the amounts for 5 flapjacks.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Recipes",
+    "url": "lessons/g5-recipes/",
+    "problem": "Exit 1"
+   },
+   "answer": "100 g; 180 g",
+   "answer_full": "100 g; 180 g",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> g butter</p><p class=\"frame\"><span class=\"box\"></span> g oats</p>",
+   "teacher": {
+    "introduce": "In this problem we halve a recipe.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Recipes-exit-2",
+   "n": 2,
+   "prompt": "6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies.",
+   "kind": "number",
+   "answer_line": "___ cookies",
+   "read_aloud": "Say: \"6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Recipes",
+    "url": "lessons/g5-recipes/",
+    "problem": "Exit 2"
+   },
+   "answer": "24 (240 ÷ 60 = 4; 6 × 4 = 24)",
+   "answer_full": "24 (240 ÷ 60 = 4; 6 × 4 = 24)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cookies</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find the greatest number.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "k-subtraction-on-a-number-line",
+ "scripts": {
+  "ec776ee414": "The *last number* / tells how many. | There are [10] counters.",
+  "97aee8c71a": "Line up the *starts*. / The *longest* line goes furthest. | The longest line is / [the bottom line].",
+  "fab315f971": "After 29 / comes a *new ten*. | 27, 28, 29, / [30].",
+  "fc0449de87": "Each mark is / 1 more *ten*. | 10, 20, 30. / The arrow is on [30].",
+  "8bf2e4d5aa": "*Count back*: / each number is 1 less. | 8, 7, 6, / [5].",
+  "1bda1c6f38": "Each number has / its *own place* / on the line. | 0, 1, 2, 3, 4, 5, [6]. / I circle [6].",
+  "87628327f8": "*Take away*: / cross out, / count what is left. | 7 take away 2 / is [5].",
+  "0f72f2d25d": "Each jump back / *takes away* 1. / I land on what is left. | Number line means / [numbers in order] on a line.",
+  "0ce02ef0a2": "7 − 3 means / start on 7, / *jump back* 3. | 6, 5, 4. / 7 − 3 = [4].",
+  "eb47b92004": "I count the *jumps*, / not the numbers. | I start on 8. / I jump back 5. / 8 − 5 = [3].",
+  "09e353c822": "1 *jump back* / for each one / taken away. | 6, 5, 4. / 6 − 2 = [4].",
+  "20e451c2a7": "4 *jumps back* from 5. | 5 − 4 = [1].",
+  "4438d4dc27": "*Take away* makes it less. / The answer is less than 5. | 5 − 2 = [3], not 7. / I circle [False].",
+  "ea3ff5f602": "Start, *jumps*, land. / The landing number / is the answer. | Start on 10. / [4] jumps back. / 10 − [4] = [6].",
+  "e17ae13423": "Sam starts with 4. / 2 go away: / *jump back* 2. | 4 − 2 = [2]. / Sam has [2] left.",
+  "b758bb5091": "4 *jumps back* from 6. | 6 − 4 = [2].",
+  "6afc72e378": "2 *jumps back* from 9. | 8, 7. / 9 − 2 = [7].",
+  "06d0db681c": "Start, *jumps*, land. | Start on 8. / [7] jumps back. / 8 − [7] = [1].",
+  "1f0c6daf01": "1 *jump back* / for each one / taken away. | 5, 4, 3. / 6 − 3 = [3].",
+  "42c51c013d": "I count *each jump*. / 8 jumps back from 10. | 10 − 8 = [2].",
+  "5ef3d1df69": "Take away *all of it*: / none are left. | 7 − 7 = [0].",
+  "63e2c32028": "3 *jumps back* from 9. | 9 − 3 = [6].",
+  "8e7c42380f": "The start is / *not a jump*. | 5, 4. / 6 − 2 = [4], not 5. / I circle [False].",
+  "c2627d50fa": "*Work back*: / start on 4, / count on 5. | 5, 6, 7, 8, 9. / [9] − 5 = 4.",
+  "ae6c115f69": "The *landing number* / is the answer. | 8 − 3 = [5]. / I circle [5]."
+ }
+}

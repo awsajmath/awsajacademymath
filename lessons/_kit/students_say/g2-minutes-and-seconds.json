@@ -1,0 +1,30 @@
+{
+ "slug": "g2-minutes-and-seconds",
+ "scripts": {
+  "e5615c4035": "6 × 10 is / 6 *tens*. | 10, 20, 30, 40, 50, 60. / 6 × 10 = [60].",
+  "6b3727e75e": "Each number is *5 more*. | 45, 50, [55].",
+  "d967d2a754": "I add the *tens*, / then the ones. | 6 tens + 1 ten / = 7 tens. / 60 + 17 = [77].",
+  "ec6e4ec6bb": "1 day is day and night. / *12 hours and 12 hours*. | 12 + 12 = [24]. / 1 day is [24] hours.",
+  "565b1ddc05": "6 tens make 60. / *60 seconds* make 1 minute. | 10, 20, 30, 40, 50, [60].",
+  "662ab5c4cf": "6 tens and 6 tens / make *12 tens*. | 60 + 60 = [120].",
+  "4b07beb9a6": "A second is *1 clap*. / A minute is 60 claps. | [1 second] is shorter.",
+  "881619d6a1": "*60 seconds* make 1 minute. / I add 60 for each minute. | 60 + 60 + 17 = [137]. / It is [137] seconds.",
+  "e8844c58b1": "*Minutes* are before the dots. / Seconds are after the dots. | It is [1] minute / and [40] seconds.",
+  "3b0b4a92af": "Each minute is *60 seconds*. / I add 60 for each minute. | 60 + 60 = [120]. / 120 + 17 = [137]. / It is [137] seconds.",
+  "c2dbf17a2c": "75 has *one 60* in it. / I take out 60. | 75 − 60 = [15]. / It is [1] minute / and [15] seconds.",
+  "94e1932111": "1 minute is *60 seconds*. | 60 + 30 = [90]. / It is [90] seconds.",
+  "73d0138f7c": "I change to the *same unit*. / 1 minute is 60 seconds. | 60 + 23 = [83]. / 83 is greater than 81. / 1 minute 23 seconds [>] 81.",
+  "9ab9f116bc": "1 minute is *60 seconds*. / 3 × 60 = 180, not 300. | It is [false]. / 327 seconds is [5] minutes / and [27] seconds.",
+  "564c24b120": "All are 1 minute, / so I *compare the seconds*. / Fewest seconds is fastest. | [Sara], [Omar], [Ali].",
+  "21d8f16b60": "*60 seconds* make 1 minute. | 1 minute = [60] seconds.",
+  "85a3f4a8a1": "Each minute is *60 seconds*. / 4 minutes is 4 × 60. | 60, 120, 180, [240]. / 240 + 42 = [282]. / It is [282] seconds.",
+  "8e05e7de7d": "I change to the *same unit*. / Then I compare. | 60 + 60 + 10 = [130]. / 137 is greater than 130. / The [137] second ride is longer.",
+  "1cd1523198": "I add *60 for each minute*. / Then I add the extra seconds. | 60 + 60 + 17 = [137]. / It is [137] seconds.",
+  "e1fb06b9dc": "I count in *60s* to 300. / 300 is 5 minutes. | 327 seconds is [5] minutes / and [27] seconds. / I circle [No].",
+  "0e4f589d93": "*Minutes* are before the dots. / Seconds are after the dots. | It is [3] minutes / and [25] seconds.",
+  "ec4c58f519": "Each minute is *60 seconds*. | 60 + 60 = [120]. / 2 minutes is [120] seconds.",
+  "a3bf7f427b": "100 has *one 60* in it. / I take out 60. | 100 − 60 = [40]. / [b], [1] minute / and [40] seconds.",
+  "68aa275d5d": "I change to the *same unit*. / 1 minute is 60 seconds. | 60 + 34 = [94]. / 89 is less than 94. / 89 seconds [<] 1 minute 34.",
+  "a3fe44e7d1": "The winner takes / the *least time*. / Fewest seconds wins. | Omar is [not right]. / The [lowest] time wins."
+ }
+}

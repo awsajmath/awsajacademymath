@@ -1,0 +1,30 @@
+{
+ "slug": "k-tens-to-100",
+ "lines": {
+  "fb8c5302ad": "Smaller: count 4 counters first, then 8. Stop on the last number and say it.",
+  "c80b04e32b": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "e4fba199da": "Pair it: 3 tens or 6 tens first, which is more? Then 36 or 63.",
+  "c37483be80": "Pattern first: say 1, 2, 3, then 10, 20, 30. Ask, what is the same?",
+  "fac6f6cb6d": "Pattern first: 1, 2, 3, 4, 5, then 10, 20, 30, 40.",
+  "eb5a860f60": "Prerequisite first: count the top row, 5. Then count on 6 to 10.",
+  "505d7e3153": "Act it out: stand 10 cubes next to 1 rod. Ask, are they the same length?",
+  "1a8a900acc": "Act it out: put a band round 10 straws and say 1 ten. Then count 4 bundles: 10, 20, 30, 40.",
+  "459dbea18a": "Smaller: 2 bundles first: 10, 20. Then 4 bundles.",
+  "b9f58918fc": "Choice of 2: show 70 and 73. Ask, which has no extra ones?",
+  "cc03762676": "Smaller: 3 bundles first: 10, 20, 30. Then 6 bundles.",
+  "bea612bb87": "Partly done: cover the last frame. Count 5 tens to 50 first, then count on 51 to 55.",
+  "e2d513b3be": "Pattern first: count 1 to 10 on fingers, then 10 to 100 in tens on fingers.",
+  "a15f31bc48": "Fewer: do the 6 tens row only. Then 8 tens.",
+  "fb7c7a3d0b": "Smaller: 2 rods first: 10, 20. Then 5 rods.",
+  "5076db42a5": "Smaller: 2 frames first: 10, 20. Then 4 frames.",
+  "05882f54c3": "Smaller: 3 rods first: 10, 20, 30. Then 6 rods.",
+  "9ad9688b4f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "267005ee5c": "Smaller: 1 tray is 10. Then 2 trays, then 3 trays.",
+  "39332740ba": "Choice of 2: 40 or 43, which has no extra ones? Then the rest.",
+  "44a419b951": "Fewer: do 6 tens only. Then 80.",
+  "73409047c4": "Smaller: 3 bags first: 10, 20, 30. Then 8 bags.",
+  "53ec481e65": "Prerequisite first: 8 tens is 80. Then add 1 loose straw: 81.",
+  "00a9fefe96": "Act it out: lay 10 cubes next to 1 rod. Ask, the same amount? Then circle.",
+  "07dc9286cc": "Smaller: 3 darts first: 10, 20, 30. Then 9 darts."
+ }
+}

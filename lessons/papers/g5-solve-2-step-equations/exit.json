@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Solve 2-step equations",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Solve_2_step_equations-exit-1",
+   "n": 1,
+   "prompt": "Solve 3b + 4 = 19. Show both steps.",
+   "kind": "text",
+   "answer_line": "3b = ___\nb = ___",
+   "read_aloud": "Say: \"Solve 3b + 4 = 19. Show both steps.\"",
+   "ccss": "3.OA.D.8, 6.EE.B.7",
+   "source_lesson": {
+    "title": "Solve 2-step equations",
+    "url": "lessons/g5-solve-2-step-equations/",
+    "problem": "Exit 1"
+   },
+   "answer": "15; 5",
+   "answer_full": "15; 5",
+   "work": "<p class=\"frame\">3b = <span class=\"box\"></span></p><p class=\"frame\">b = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we solve 3b + 4 = 19.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Solve_2_step_equations-exit-2",
+   "n": 2,
+   "prompt": "Solve 26 = 4b + 2. Then check your answer.",
+   "kind": "text",
+   "answer_line": "4b = ___\nb = ___",
+   "read_aloud": "Say: \"Solve 26 = 4b + 2. Then check your answer.\"",
+   "ccss": "3.OA.D.8, 6.EE.B.7",
+   "source_lesson": {
+    "title": "Solve 2-step equations",
+    "url": "lessons/g5-solve-2-step-equations/",
+    "problem": "Exit 2"
+   },
+   "answer": "24; 6 (4 × 6 + 2 = 26)",
+   "answer_full": "24; 6 (4 × 6 + 2 = 26)",
+   "work": "<p class=\"frame\">4b = <span class=\"box\"></span></p><p class=\"frame\">b = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we solve and check.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -25,13 +25,13 @@
    "example": "Line up 5 real cubes.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 12)",
+    "We Do (slide 12)",
     "You Do (slide 13)",
+    "You Do (slide 14)",
     "... 8 more"
    ]
   },
@@ -48,13 +48,13 @@
    "example": "Put a teddy and a feather on a real balance.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 12)",
+    "We Do (slide 12)",
     "You Do (slide 13)",
+    "You Do (slide 14)",
     "... 5 more"
    ]
   },
@@ -71,8 +71,8 @@
    "example": "Put a teddy and a feather on a real balance.",
    "sources": [
     "Check 5",
-    "We Do (slide 11)",
-    "You Do (slide 14)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
     "3 · ★★"
    ]
   },

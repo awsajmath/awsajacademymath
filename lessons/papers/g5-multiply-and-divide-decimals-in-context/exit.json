@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply and divide decimals in context",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Multiply_and_divide_decimals_in_context-exit-1",
+   "n": 1,
+   "prompt": "7 rods have a total length of 0.84 m. How long is one rod?",
+   "kind": "text",
+   "answer_line": "___ ÷ ___ = ___ m",
+   "read_aloud": "Say: \"7 rods have a total length of 0.84 m. How long is one rod?\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Multiply and divide decimals in context",
+    "url": "lessons/g5-multiply-and-divide-decimals-in-context/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.84 ÷ 7 = 0.12 m",
+   "answer_full": "0.84 ÷ 7 = 0.12 m",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> ÷ <span class=\"box\"></span> = <span class=\"box\"></span> m</p>",
+   "teacher": {
+    "introduce": "In this problem we find the length of one rod.",
+    "ell": "Read it aloud. Point to “one rod”.",
+    "tier2": "Bar model mat allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Multiply_and_divide_decimals_in_context-exit-2",
+   "n": 2,
+   "prompt": "A bottle of milk costs QR 1.09. How much do 5 bottles cost?",
+   "kind": "text",
+   "answer_line": "___ × ___ = QR ___",
+   "read_aloud": "Say: \"A bottle of milk costs QR 1.09. How much do 5 bottles cost?\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Multiply and divide decimals in context",
+    "url": "lessons/g5-multiply-and-divide-decimals-in-context/",
+    "problem": "Exit 2"
+   },
+   "answer": "QR 1.09 × 5 = QR 5.45",
+   "answer_full": "QR 1.09 × 5 = QR 5.45",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the cost of 5 bottles.",
+    "ell": "Read it aloud. Teach “bottle”.",
+    "tier2": "Allow squared paper."
+   }
+  }
+ ]
+}

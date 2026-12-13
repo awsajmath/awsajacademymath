@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-any-two-numbers",
+ "lines": {
+  "bdc552dcac": "Smaller: count 4 apples first, then all 7. Say the last number again.",
+  "78e9eb25bb": "Smaller: 1 less than 10 first, then 1 less than 60. Say the number before.",
+  "12a2564a63": "Choice of 2: show only the triangle and a circle. Ask, which has 3 sides?",
+  "0c26649e3a": "Prerequisite first: 1 more than 4, then 5, then 6. Then 4 and 3.",
+  "dc11aacb25": "Prerequisite first: compare 4 and 6 alone. Then 34 and 36: both have 3 tens.",
+  "eaa564ba8d": "Smaller: count 2 rods in 10s first (10, 20). Then 5 rods.",
+  "24ec1a991b": "Choice of 2: show 8 > 3 and 8 < 3. Ask, which opens to 8?",
+  "4826f008fe": "Say it first: teach only greater than and less than with 2 cube towers. Then the rods.",
+  "19da41a8a1": "Prerequisite first: compare 4 and 7 alone. Then 4 tens and 7 tens.",
+  "287dd1866e": "Prerequisite first: compare 5 bundles and 4 bundles only. Then the loose straws.",
+  "d497db63af": "Fewer: do 79 and 80 only. Say the tens of each first.",
+  "5f9cb824fb": "Prerequisite first: compare 1 rod and 4 rods only. Then the ones.",
+  "2678e360e5": "Fewer: do 75 and 86 only. Say the tens of each first.",
+  "42a29f3404": "Choice of 2: 1 ten or 4 tens, which is more? Then ask, is Tiny right?",
+  "ac982fce29": "Choice of 2: show only b and one wrong card. Say the tens first.",
+  "41e2783e8d": "Prerequisite first: compare 3 and 6 alone. Then 3 tens and 6 tens.",
+  "15f2d6a279": "Prerequisite first: compare 3 bundles and 5 bundles only. Then the loose straws.",
+  "cfb193d4e8": "Prerequisite first: build 26 and 62 with rods. Count the rods only.",
+  "174c0dac92": "Fewer: do 48 and 84 only. Say the tens of each first.",
+  "c32030cb88": "Fewer: do 43 and 34 only. Then 100 is 10 tens, 99 is 9 tens.",
+  "084f5d4613": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6f8f6887e7": "Fewer: check 54 and 39 only first. Say the tens of each.",
+  "91b0278779": "Give the first step: 26 and 62 are made. Student says the tens of each.",
+  "a2fb7628cc": "Choice of 2: 50 or 70? Find both on the hundred square first.",
+  "83e8b06049": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

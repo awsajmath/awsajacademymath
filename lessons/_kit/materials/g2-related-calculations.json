@@ -30,11 +30,11 @@
     "Warm-up 3",
     "Warm-up 4",
     "Check 5",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 15 more"
    ]
   },
@@ -51,13 +51,13 @@
    "example": "Base 10 cubes and ten rods, paper plates, a place value chart, a multiplication chart.",
    "sources": [
     "Warm-up 4",
-    "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "... 10 more"
    ]
   },
@@ -75,12 +75,12 @@
    "sources": [
     "Warm-up 1",
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
-    "You Do (slide 13)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
     "You Do (slide 14)",
-    "You Do (slide 16)",
+    "You Do (slide 15)",
+    "You Do (slide 17)",
     "... 4 more"
    ]
   },
@@ -127,13 +127,13 @@
    "example": "Put 6 plates out. Put 3 cubes on each: 18 ones.",
    "sources": [
     "Check 6",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 13)",
+    "We Do (slide 13)",
+    "You Do (slide 14)",
     "... 14 more"
    ]
   },
@@ -149,7 +149,7 @@
    "used_in": "lesson",
    "example": "Put 3 ten-dirham coins (30 dh) in each of 4 boxes: 120 dh.",
    "sources": [
-    "You Do (slide 22)"
+    "You Do (slide 23)"
    ]
   },
   {

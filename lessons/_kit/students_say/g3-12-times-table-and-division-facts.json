@@ -1,0 +1,30 @@
+{
+ "slug": "g3-12-times-table-and-division-facts",
+ "scripts": {
+  "c35ead71aa": "× 4 is *double*, / then double again. | Double 7 is 14. / Double 14 is 28. / 4 × 7 = [28].",
+  "5efd97c1a7": "*10 more* changes / the tens digit. | 8 tens become 9 tens. / 10 more than 485 / is [495].",
+  "3289bb1203": "I *exchange* 10 ones / for 1 ten, / and 10 tens for 1 hundred. | 356 + 247 = [603].",
+  "ace78d30ac": "467 is between / 460 and 470. / 7 ones: I *round up*. | 467 rounds to [470].",
+  "83ad2c5e42": "7 tens is 70. / The 7 moves to the *tens* place. | 7 × 10 = [70].",
+  "c9096e3297": "× 2 is *double*. | Double 7 is [14]. / 7 × 2 = [14].",
+  "215c3d327f": "I double the *tens*, / then the *ones*. | Double 10 is 20. / Double 8 is 16. / 20 + 16 = [36].",
+  "32c9722157": "12 is *10 and 2*. / 3 × 10 and 3 × 2. | 30 + 6 = [36]. / 3 × 12 = [36].",
+  "3d83522ec3": "Each 12 is 1 *ten* / and 2 *ones*. | 3 tens = [30]. / 6 ones = [6]. / 3 × 12 = [36].",
+  "6e4ce48704": "I split 12 / into *10 and 2*. | 6 × 10 = [60]. / 6 × 2 = [12]. / 60 + 12 = [72].",
+  "c233f7c772": "*Divide* by 12 asks, / how many 12s? | 24 ÷ 12 = [2]. / There are [2] boxes.",
+  "49c64baa0a": "12 is *double 6*. / So 12s are double 6s. | 3 × 6 = [18]. / Double 18 is [36]. / 3 × 12 = [36].",
+  "176b1082ab": "*Divide* by 12 asks, / how many 12s make 84? | [7] groups of 12 make 84. / 84 ÷ 12 = [7]. / I circle [B].",
+  "917d5780db": "Each 12 is 1 *ten* / and 2 *ones*. | There are [4] groups. / 48 ÷ 12 = [4].",
+  "e9c9773379": "I multiply *both parts* / by 7. / 7 × 10 and 7 × 2. | 70 + 14 = [84]. / Tiny is [false].",
+  "5fa881d42e": "12 is *10 and 2*. | 5 × 10 = [50]. / 5 × 2 = [10]. / 5 × 12 = [60].",
+  "3e2460a2fc": "The numbers change places. / The *answer stays* the same. | 8 × 12 = [96]. / 12 × 8 = [96]. / I circle [a] and [b].",
+  "13d5588092": "I split 12 / into *10 and 2*. | 13 × 10 = [130]. / 13 × 2 = [26]. / 130 + 26 = [156].",
+  "8281015486": "I read the *sign* first. / *Divide undoes multiply*. | The answers are / [35], [3], [120] / and [10].",
+  "bafa8f20ef": "I split 12 / into *10 and 2*. | 11 × 10 = [110]. / 11 × 2 = [22]. / 110 + 22 = [132].",
+  "df1d0b6d1c": "Each 12 is 1 *ten* / and 2 *ones*. | 4 tens = [40]. / 4 twos = [8]. / 40 + 8 = [48].",
+  "b7836ef684": "*Divide* by 12 asks, / how many 12s? | 36 ÷ 12 = [3]. / There are [3] boxes.",
+  "3d0892eccf": "I split 12 / into *10 and 2*. | 9 × 10 = [90]. / 9 × 2 = [18]. / 90 + 18 = [108].",
+  "951b93121d": "First I *multiply*. / Then I take away 20. | 6 × 12 = [72]. / 72 − 20 = [52]. / [52] pens are left.",
+  "617d24157e": "First I *multiply*. / Then I take it from 50. | 3 × 12 = [36]. / 50 − 36 = [14]. / The change is QR [14]."
+ }
+}

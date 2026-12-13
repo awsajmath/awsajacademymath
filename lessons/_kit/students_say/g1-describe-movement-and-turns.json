@@ -1,0 +1,29 @@
+{
+ "slug": "g1-describe-movement-and-turns",
+ "scripts": {
+  "edf76a1679": "5 is 2 and 3. / I *take away* to 10 first. | 12 − 2 = 10. / 10 − 3 = [7].",
+  "9306bc52f7": "*Left* is the side / of my left hand. | The star is / [left of] the tree.",
+  "b65070d05e": "Each step is / *1 more ten*. | 10, 20, 30, / [40], [50].",
+  "914459815d": "Up to down / is *halfway* round. | It is a [half] turn.",
+  "106a0ea89e": "I count the squares / it *moves into*. | It moves [3] squares.",
+  "797d2e6516": "Up to right / is a *quarter* of the way round. | It is a [quarter] turn.",
+  "22cc22f4c3": "*Left* is the side / of my left hand. | Arrow [B] points left.",
+  "e5ece586cc": "Forwards is / the way it faces. / A *route* is steps in order. | A left turn is / a [quarter turn counterclockwise].",
+  "c6d9fc05cd": "*Forwards* is / the way it faces. / A turn changes it. | [2] squares forwards, / turn [left], / [3] squares forwards.",
+  "154ce158e5": "I do *1 step* / at a time. | Forwards 1 is [right]. / Turn left: face up. / Forwards 2 is [up].",
+  "e4226b659b": "*Backwards* is / the way behind it. | It faces up / but moves down: / [backwards].",
+  "ea0bbd17eb": "A right turn is / a *quarter turn clockwise*. | It is the same as / [turn right].",
+  "98299ba8b3": "*Forwards* is / the way it faces. / A turn changes it. | [2] squares forwards, / turn [right], / [3] squares forwards.",
+  "8da4836787": "2 *quarter turns* / make a half turn. | Left, then left again / faces the opposite way: / [always].",
+  "96e3ed86c0": "I count the squares / it *moves into*. | It moves [3] squares forwards.",
+  "baa0dbd501": "*Forwards* is / the way it faces. / A turn changes it. | [1] square forwards, / turn [right], / [2] squares forwards.",
+  "ed39e86b62": "*Forwards* is / the way it faces. / A turn changes it. | [2] squares forwards, / turn [left], / [2] squares forwards.",
+  "1ef5bbcc26": "A left turn / goes the other way / from the *clock hands*. | A left turn is / a quarter turn / [counterclockwise].",
+  "0111889174": "A right turn is / a *quarter turn clockwise*. | Up turns to [right]. / I circle [B].",
+  "3a74c0202c": "*Backwards* is / the way behind it. | It faces left / but moves right: / [backwards].",
+  "36010eacc2": "I do *1 step* / at a time. | Forwards 2 is [up]. / Turn right. / Forwards 3 is [right].",
+  "4d2058aa9f": "*Clockwise* is / the way clock hands go. | A quarter turn clockwise / is a right turn: / [True].",
+  "f1a27b1a9d": "I do *1 step* / at a time. | Turn left: face up. / 2 up, turn right, 2 right. / Tiny gets there: [Yes].",
+  "fced2ffb0c": "*Forwards* is / the way it faces. / A turn changes it. | [1] square forwards, / turn [right], / [3] squares forwards."
+ }
+}

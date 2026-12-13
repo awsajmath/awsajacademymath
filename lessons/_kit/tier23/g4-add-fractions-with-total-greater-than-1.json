@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-fractions-with-total-greater-than-1",
+ "lines": {
+  "f0eb759b14": "Give the fact: 6 × 9 = 54 is written. Student says the division.",
+  "c6805b1475": "Choice of 2: is 4,682 closer to 4,600 or to 4,700? Point to 4,650 as the middle first.",
+  "90b0b73a86": "Act it out: give Ali 4 pens, then make 3 groups of 4 for Sara. Count in 4s.",
+  "605a635d5e": "Give the split: 23 is 20 and 3 is written. Student does 20 × 4 and 3 × 4, then adds.",
+  "24a55a83ca": "Give the first step: 3 fourths = 9 twelfths is written. Student adds 1 twelfth.",
+  "08ea8e309c": "Prerequisite first: 6 sixths make 1 whole. Then ask, how many sixths are left from 9?",
+  "fb0716de97": "Prerequisite first: 1 third = 2 sixths. Then 2 thirds.",
+  "01c6a5653f": "Say it first: student says 6 sixths make 1 whole. Then 9 sixths is 1 whole and 3 sixths.",
+  "00d6127613": "Give the first step: 2 thirds = 4 sixths is written. Student adds the sixths and makes 1 whole.",
+  "81785115a8": "Give the first step: 3 fourths = 9 twelfths is written. Student adds the twelfths.",
+  "1b60fe9121": "Give the first step: 4 fifths = 16 twentieths is written. Student adds 11 + 16 twentieths.",
+  "99a0c786e2": "Prerequisite first: 1 half = 2 fourths. Then 2 fourths + 3 fourths.",
+  "c05f20d422": "Give the first step: 4 fifths = 8 tenths is written. Student adds the tenths.",
+  "93423bc08e": "Prerequisite first: 1 half = 4 eighths. Then 7 eighths + 4 eighths.",
+  "fcb8547ac0": "Give the first step: 1 half = 3 sixths is written. Student adds, then asks, how many wholes?",
+  "84af3edaab": "Prerequisite first: 1 half = 4 eighths. Then 4 eighths + 5 eighths.",
+  "ce200b46fe": "Prerequisite first: 1 third = 2 sixths. Then 5 sixths + 2 sixths.",
+  "8541456eb8": "Give the first step: 5 sixths = 10 twelfths is written. Student adds the twelfths.",
+  "8a0a8093c6": "Fewer: add 3 fifths + 1 half only, as 6 tenths + 5 tenths. Then add 6 tenths.",
+  "1dcab36720": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "56ac76db10": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "912b08566d": "Give the first step: 3 fifths = 6 tenths is written. Student adds the tenths.",
+  "9743e1f830": "Give the first step: 2 thirds = 6 ninths is written. Student adds the ninths.",
+  "975c1330c0": "Give the first step: 3 fourths = 6 eighths is written. Student adds 5 eighths.",
+  "b7de733b46": "Give the first step: 2 thirds = 6 ninths and 1 and 2 ninths = 11 ninths are written. Student finds 6 + ? = 11."
+ }
+}

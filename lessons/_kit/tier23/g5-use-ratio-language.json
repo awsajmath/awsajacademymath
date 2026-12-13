@@ -1,0 +1,30 @@
+{
+ "slug": "g5-use-ratio-language",
+ "lines": {
+  "26ab818c0e": "Give the fact: 8 × 9 = 72 is written. Student says 72 ÷ 8.",
+  "33c98718cf": "Act it out: tear the 3 corners off a paper triangle. Lay them in a straight line.",
+  "87dcfe7308": "Prerequisite first: 6,200 rounds to 6,000 and 6,800 rounds to 7,000. Then 6,750.",
+  "9495d7ab9f": "Give the first step: 0.8 = 0.80 is written. Student compares 0.80 and 0.75.",
+  "6c4647ec7a": "Smaller: 8 is 2 times as many as 4 first. Then 12.",
+  "ac6bf30075": "Point: touch each ring and say 1, 2, 3, 4.",
+  "d945547b56": "Give the first step: the factors of 10 are written. Student lists the factors of 15 and finds 5.",
+  "943cba8efa": "Act it out: make 1 blue and 2 orange. Make it again. Say for every 1 blue, there are 2 orange.",
+  "e8dd420ae2": "Fewer: say it 1 way only first, apples then pears. Then turn it around.",
+  "ffcb3ed3a9": "Partly done: 1 group is ringed. Student rings the next group the same way.",
+  "dfb0c873b7": "Smaller: 4 squares and 2 circles first. Divide both by 2. Then 12 and 6.",
+  "c85f15206c": "Point: cover all rings but 1. Count red, then blue.",
+  "e7449a570e": "Pattern first: count in 4s, 4, 8, 12. Then match 1, 2, 3 horses.",
+  "d3c7d86968": "Act it out: ring 1 red and 2 blue, then again. Ask, is it 1 more or 2 times as many?",
+  "eb47ad8d7c": "Choice of 2: show only a) and c). Ask, are there more triangles or more circles?",
+  "2fa5bcaf71": "Point: cover all rings but 1. Count red, then yellow.",
+  "22b9f8a3a4": "Fewer: write 1 sentence only first, blue then green. Then turn it around.",
+  "2bc5045378": "Give the first step: divide both by 5 is written. Student does 10 ÷ 5 and 5 ÷ 5.",
+  "eb6ae943ab": "Smaller: 6 green cubes first (2 groups, 2 red). Then 12 green cubes.",
+  "1dcc3ef1bd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6c016b75f8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2b73d934bd": "Partly done: 1 group is ringed. Student rings the next group the same way.",
+  "95f97e5589": "Pattern first: count in 3s, 3, 6, 9, 12. Then match 1, 2, 3, 4 red.",
+  "b453b28aed": "Smaller: 4 purple and 2 green first. Divide both by 2. Then 12 and 6.",
+  "62c8535bd0": "Give the first step: the common factor 6 is given. Student does 18 ÷ 6 and 12 ÷ 6."
+ }
+}

@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find the area of a right-angled triangle.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find the area of a triangle.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is half of 24?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 30 ÷ 2?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Area = base × height ÷ 2.",
    "ask": "Why do we divide by 2?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Find the rectangle, then take half.",
    "ask": "What is half of 24?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Use the 2 sides that meet at the right angle.",
    "ask": "What is 8 × 6 ÷ 2?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Huda finds the area without the 5 cm side.",
    "ask": "Is Huda right?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find the rectangle first.",
    "ask": "What is half of 18?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Use the 2 sides at the right angle.",
    "ask": "What is 12 × 5 ÷ 2?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "The right angle is between 6 cm and 8 cm.",
    "ask": "Which calculation finds the area?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Do not forget to halve.",
    "ask": "Is 40 square cm right?",
    "look_for": {
@@ -119,16 +128,34 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is the area of the first triangle?",
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 8. 4 square cm. · 2: 9 × 6 ÷ 2 = 27 square cm · 3: 3, 6 and 9 square cm. When the base goes up by 1 cm, the area goes up by 3 square cm.",
-    "mistake": "Writes 8 for 1: gives the rectangle and forgets to halve."
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 15,
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "9 × 6 ÷ 2 = 27 square cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "3, 6 and 9 square cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What happens to the area when the base goes up by 1 cm?",
    "look_for": {
@@ -137,16 +164,16 @@
    }
   },
   {
-   "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 10 × 6 ÷ 2?",
+   "n": 19,
+   "say": "Work on your own now.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "10 × 6 ÷ 2 = 30 square cm",
-    "mistake": "Writing 60, forgetting to halve."
+    "right": "1: 10 × 6 ÷ 2 = 30 square cm · 2: 5 × 4 ÷ 2 = 10 square cm",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Use base × height ÷ 2.",
    "ask": "What is 6 × 4 ÷ 2?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "The triangle is half of the rectangle.",
    "ask": "What is half of 10?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Use base × height ÷ 2.",
    "ask": "What is 7 × 4 ÷ 2?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Multiply the 2 sides and halve.",
    "ask": "Which ones make 12?",
    "look_for": {
@@ -182,21 +209,12 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Double the area to get the rectangle.",
    "ask": "What is the height?",
    "look_for": {
     "right": "The rectangle is 40 square cm. 8 × ___ = 40, so the height is 5 cm.",
     "mistake": "Dividing 20 by 8 and getting 2.5."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Use base × height ÷ 2.",
-   "ask": "What is 5 × 4 ÷ 2?",
-   "look_for": {
-    "right": "5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Writes 20: multiplies 5 × 4 but forgets to divide by 2."
    }
   }
  ]

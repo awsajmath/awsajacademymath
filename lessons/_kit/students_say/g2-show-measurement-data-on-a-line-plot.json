@@ -1,0 +1,30 @@
+{
+ "slug": "g2-show-measurement-data-on-a-line-plot",
+ "scripts": {
+  "b31d52feff": "I count the *biggest coins* first. / Then I count on. | 25, 35, 40. / There are [40] dirhams.",
+  "1673ea5fe9": "*10 more* / changes only the tens. | 5 tens and 1 ten / is [6] tens. / 10 more than 56 is [66].",
+  "ceb75eed1a": "2 × 9 / is *double* 9. | 9 + 9 = [18]. / 2 × 9 = [18].",
+  "473852952d": "12 ones is / *1 ten* and 2 ones. / I exchange 10 ones for 1 ten. | 3 + 9 = [12]. / 6 + 2 + 1 = [9]. / 63 + 29 = [92].",
+  "d884a60590": "I find the row, / then *read across*. | The pencil is / [6] inches long.",
+  "152dca3c5e": "I *count on* / from 2 to the arrow. | 2, 3, 4, [5]. / The arrow is at [5].",
+  "07d6969959": "I count / *only the 4s*. | There are [3] fours.",
+  "5c7b90be13": "*One X* / for each object. | I stack the Xs / [above the length].",
+  "a1bff30d16": "Each X is / *one pencil*. | [3] pencils are / 6 inches long.",
+  "235afd8655": "*One X* for each crayon. / I stack the Xs. | 3 has [1] X. / 4 has [3] Xs. / 5 has [1] X.",
+  "3cb75c69e6": "The *tallest stack* / has the most Xs. | Most ribbons are / [8] inches long.",
+  "4785406978": "*One X* for each straw. / 5 straws, 5 Xs. | 5 has [1] X. / 6 has [3] Xs. / 7 has [1] X.",
+  "44c4e07b97": "Each X is / *one ribbon*. | [2] ribbons are / 5 inches long.",
+  "6f9ebb1c92": "*All the Xs* / are all the leaves. | 1 + 2 + 3 + 1 / = [7]. / There are [7] leaves.",
+  "3ea1cb2f66": "*One X* for each child. / 3 rows, 3 Xs. | 6 has [2] Xs. / 8 has [1] X.",
+  "2ec9a4f2a5": "Each X is / *one crayon*. | [3] crayons are / 5 inches long.",
+  "2de0150cf0": "*One X* for each eraser. / The two 3s stack. | 2 has [1] X. / 3 has [2] Xs. / 4 has [1] X.",
+  "fe58f0d6bf": "*One X* for each marker. / 6 markers, 6 Xs. | 6 has [2] Xs. / 7 has [1] X. / 8 has [3] Xs.",
+  "1c14272cd3": "I count each stack, / then *subtract*. | 7 has 3. 5 has 1. / 3 − 1 = [2]. / [2] more pencils.",
+  "9054e46c23": "*One X* for each brush. / 5 brushes, 5 Xs. | 3 has [1] X. / 4 has [1] X. / 5 has [3] Xs.",
+  "16e34b76ae": "Each X is / *one spoon*. | [2] spoons are / 7 inches long.",
+  "8b20b74b76": "Each X is / *one stick*. | [2] sticks are / 6 inches long.",
+  "474481ddf9": "The *tallest stack* / has the most Xs. | [4] inches / has the most Xs.",
+  "0a0cfbffea": "*One X* for each pencil. / 4 rows, 4 Xs. | 5 has [2] Xs. / 6 has [1] X. / 7 has [1] X.",
+  "d9958eaef6": "*Longer than 5* / is to the right of 5. | 6, 7, 7, 8. / [4] objects are / longer than 5 inches."
+ }
+}

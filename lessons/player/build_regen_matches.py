@@ -7,6 +7,7 @@ and writes ONE small data file for the player (no problem text):
 
   lessons/player/regen_matches.json
     {"v": 1, "lessons": {lessonId: [[part, n, type, params, hide], ...]}}
+    (a word problem tagged by hand in lessons/regen/banks/wp_tags.json gets the word-problem bank's type: wp_tagged)
     lessonId = the lesson def's id (= window.LESSON.id on the lesson page)
     part     = "prereq" | "ido" | "wedo" | "youdo" | "exit";  n = the problem's index in that list of the def
     params   = the engine params: grade, the wording's parameters and tier (the lesson problem's own size: coverage.py
@@ -80,19 +81,19 @@ def collect():
             continue
         seen.add(k)
         out.append((r["grade"], r["lesson"], r["part"], r["n"], t, Q, r["text"]))
-    for f in sorted((REGEN / "strands").glob("*_rules.json")):
+    for f in cs.rules_files():
         strand, nyet, rules = cs.load_rules(f)
         srows, sk = cs.strand_rows(strand)
         skipped += sk
         for r in srows:
-            t = cs.classify(r["text"], r["grade"], nyet, rules)
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
             k = (r["lesson"], r["part"], r["n"])
             if not t or k in seen:
                 continue
             seen.add(k)
             # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
             # rules reads its wording and number like the CPV lessons do)
-            out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"]), r["text"]))
+            out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
     # the warm-up boxes of every lesson (Tim, 5 Dec, "Regenerate buttons everywhere"): matched like lesson problems
     wrows = warm_rows()
     witems = []
@@ -103,21 +104,39 @@ def collect():
     for (r, t, P), Q in zip(witems, cpv.tiers_for([(t, P) for r, t, P in witems])):
         seen.add((r["lesson"], "warm", r["n"]))
         out.append((r["grade"], r["lesson"], "warm", r["n"], t, Q, r["text"]))
-    for f in sorted((REGEN / "strands").glob("*_rules.json")):
+    for f in cs.rules_files():
         strand, nyet, rules = cs.load_rules(f)
         for r in wrows:
             k = (r["lesson"], "warm", r["n"])
             if k in seen:
                 continue
-            t = cs.classify(r["text"], r["grade"], nyet, rules)
+            t = cs.classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
             if t:
                 seen.add(k)
-                out.append((r["grade"], r["lesson"], "warm", r["n"], t, cs.params_for(t, r["text"], r["grade"]), r["text"]))
+                out.append((r["grade"], r["lesson"], "warm", r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
     # one node call sets every strand problem's tier
     k = [i for i, it in enumerate(out) if "key" in it[5] or "n" in it[5]]
     for i, Q in zip(k, cs.tiers_for([(out[i][4], out[i][5]) for i in k])):
         out[i] = out[i][:5] + (Q,) + out[i][6:]
-    return out, skipped
+    return wp_tagged(out), skipped
+
+
+def wp_tagged(out):
+    """the word-problem bank (L1, Tim 11 Dec): a word problem tagged BY HAND in lessons/regen/banks/wp_tags.json gets the
+    bank's type for its schema (wp_puttogether ...), its unknown and its band; the tag replaces any match the wording rules
+    made. No regex picks a bank type: an untagged problem never gets one (lessons/regen/wp_audit.py checks this)."""
+    tags = json.loads((REGEN / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"]
+    at = {(it[1], it[2], it[3]): i for i, it in enumerate(out)}
+    for key, tg in tags.items():
+        l, part, n = key.split("|")
+        g = "K" if l.startswith("K_") else l.split("_")[0]
+        row = (g, l, part, int(n), tg["type"], {"grade": g, "tier": tg["band"], "unknown": tg["unknown"]}, tg["q"])
+        i = at.get((l, part, int(n)))
+        if i is None:
+            out.append(row)
+        else:
+            out[i] = row
+    return out
 
 
 GCODE = {"PK4": "PK", "PK": "PK", "Kindergarten": "K", "KG": "K", "K": "K"}
@@ -141,10 +160,11 @@ def warm_rows():
             continue
         for i, w in enumerate(RH.warm4(L)):
             q = str(w.get("q") or "")
+            pic = cs.pic_numbers(" ".join(re.findall(r"<svg.*?</svg>", q, flags=re.S)))  # a picture-only box: its numbers
             q = re.sub(r"<svg.*?</svg>", "[PIC]", q, flags=re.S)
             cut = re.search(r"<(p|div)\b", q)
             head, rest = (q[:cut.start()], q[cut.start():]) if cut else ("", q)
-            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", "")))))
+            out.append(dict(grade=grade, lesson=L["id"], part="warm", n=i, text=clean(head) + " | " + clean(rest), answer=html.unescape(str(w.get("a", ""))), pic=pic))
     return out
 
 
@@ -313,6 +333,8 @@ G6 = {  # Grade 6 CCSS levels: (type, tier, label)
     "addsub": [("g6_decimal", 0, "6.NS.B.3 Add decimals"), ("g6_decimal", 1, "6.NS.B.3 Subtract decimals"), ("g6_equation", 0, "6.EE.B.7 Solve x + a = b")],
     "multdiv": [("g6_longdiv", 1, "6.NS.B.2 Long division"), ("g6_gcf", 0, "6.NS.B.4 Greatest common factor"), ("g6_exponent", 1, "6.EE.A.1 Exponents")],
     "fractions": [("g6_fracdiv", 1, "6.NS.A.1 Divide fractions by fractions"), ("g6_percent", 0, "6.RP.A.3c Percent of a number"), ("g6_ratio", 0, "6.RP.A.3a Equivalent ratios")],
+    "measure": [("g6_ratio", 0, "6.RP.A.3a Equivalent ratios"), ("g6_decimal", 2, "6.NS.B.3 Multiply decimals")],
+    "stats": [("g6_mean", 0, "6.SP.B.5c The mean of a data set"), ("g6_mean", 1, "6.SP.B.5c The mean of a data set")],
 }
 G6_TYPE = {
     "multdiv_area": [("g6_triangle", 0, "6.G.A.1 Area of a triangle"), ("g6_triangle", 1, "6.G.A.1 Area of a triangle")],
@@ -338,10 +360,16 @@ FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, para
     "multdiv": [("multdiv_groups", {"grade": "G2", "tier": 0}, "Equal groups"), ("sequence", {"grade": "G1", "step": 2, "tier": 0}, "Count in 2s"),
                 ("count", {"grade": "K", "tier": 2}, "Count objects to 10")],
     "fractions": [("fractions_parts", {"grade": "G1", "tier": 0}, "Equal parts"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
+    "measure": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
+    "stats": [("addsub_three", {"grade": "G1", "tier": 0}, "Add three numbers"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
 }
 
 
 def family(t):
+    if t.startswith("measure_"):
+        return "measure"
+    if t.startswith("stats_"):
+        return "stats"
     if t.startswith("addsub_") or t in ("check_addsub", "checkall_addsub"):
         return "addsub"
     if t.startswith("multdiv_") or t in ("check_multdiv", "checkall_multdiv"):
@@ -386,7 +414,7 @@ def ladders(data, grades):
             fwd[k].append(nf["step"])
     anchors = {}
     for l, ms in data.items():
-        lst = sorted([m for m in ms if m[0] in PART_ORDER], key=lambda m: (PART_ORDER[m[0]], m[1]))
+        lst = sorted([m for m in ms if m[0] in PART_ORDER and not m[2].startswith("wp_")], key=lambda m: (PART_ORDER[m[0]], m[1]))
         anchors[l] = lst
 
     def from_step(k, kind):
@@ -416,7 +444,7 @@ def ladders(data, grades):
         for m in ms:
             if m[0] not in ("warm", "prereq"):
                 cnt[(m[3].get("grade"), m[2], l)] += 1
-    home = {}
+    home, wps = {}, {}
     for (g, t, l), c in sorted(cnt.items(), key=lambda kv: -kv[1]):
         home.setdefault((g, t), l)
     req = []
@@ -424,6 +452,9 @@ def ladders(data, grades):
         for m in ms:
             part, n, t, P = m[0], m[1], m[2], m[3]
             g = P.get("grade") or grades.get(l)
+            if t.startswith("wp_"):
+                wps[len(req) + len(wps)] = wp_ladder(t, P, g)
+                continue
             own = [dict(type=x[2], params=dict(x[3]), kind="pre", grade=g, std="",
                         label="Prerequisite: {label} (this lesson's Check)") for x in ms if x[0] == "prereq" and not (x[0] == part and x[1] == n)]
             # a warm-up or Check problem reviews an earlier skill: its ladder follows the lesson that teaches that skill
@@ -444,6 +475,8 @@ def ladders(data, grades):
             req.append(dict(type=t, params=P, grade=g, pre=own + chain, fallback=fb, enr=ahead, g6=g6, reason=rt, reasonParams=rp, reasonLabel=rl))
     res = subprocess.run(["node", "-e", LADDER_JS, str(REGEN)], input=json.dumps(req), capture_output=True, text=True, check=True)
     lads = json.loads(res.stdout)
+    for i in sorted(wps):
+        lads.insert(i, wps[i])
     specs, sid, out = [], {}, []
     for L in lads:
         if isinstance(L, str):
@@ -457,6 +490,50 @@ def ladders(data, grades):
             return sid[k]
         out.append({"p": [ref(c) for c in L["p"]], "c": L["c"], "a": L["a"], **({"g": L["g"]} if "g" in L else {}), "e": [ref(c) for c in L["e"]]})
     return out, specs
+
+
+WP_ORDER = ["K", "G1", "G2", "G3", "G4", "G5"]
+
+
+def wp_ladder(t, P, g):
+    """a word-problem bank match's ladder (the same shape as the node ladders): its own grade's bands 0, 1, 2 in the middle
+    (at = its tag's band); 2 Prerequisite levels from the same schema a grade below (hard, then medium; Equal groups below
+    Times as many in Grade 4, Put together below Compare in Grade 1); 2 Enrichment levels from the same schema a grade
+    above (easy, then medium; none above Grade 5). Every grade of every schema has bands 0, 1 and 2 (types/wp_solve.js)."""
+    style = json.loads((REGEN / "banks" / "wp_style.json").read_text(encoding="utf-8"))["schemas"]
+    i, u = WP_ORDER.index(g), P.get("unknown")
+    word = ["easy", "medium", "hard"]
+    lvl = lambda x, gr, b, kind: dict(type=x, params=dict({"grade": gr, "tier": b}, **({"unknown": u} if x == t and u else {})),
+                                      kind=kind, grade=gr, std="", label=("Prerequisite: " if kind == "pre" else "Enrichment: ")
+                                      + style[x]["schema"] + " word problem, " + word[b] + " (" + GNAME[gr] + ")")
+    pre, enr = [], []
+    if i > 0:
+        gb = WP_ORDER[i - 1]
+        x = t if gb in style[t]["grades"] else {"wp_timesmany": "wp_equalgroups", "wp_compare": "wp_puttogether"}.get(t)
+        if x and gb in style[x]["grades"]:
+            pre = [lvl(x, gb, b, "pre") for b in (1, 2)]
+    if i + 1 < len(WP_ORDER) and WP_ORDER[i + 1] in style[t]["grades"]:
+        enr = [lvl(t, WP_ORDER[i + 1], b, "enr") for b in (0, 1)]
+    # no grade below or above with this schema (K; Equal groups starts in Grade 2; nothing above Grade 5): the schema's own
+    # EDGE TIERS, still word problems with the same Read, Circle, Draw, Write, Solve routine (Tim, 11 Dec: "This does not seem
+    # to be a word problem so should not be on the Harder"). wp_style.json edges: K within 3, then within 5; Grade 2 Equal
+    # groups with pictures (Grade 1 style), then small groups; above Grade 5: Grade 6 numbers, then Grade 6 decimals.
+    edges = json.loads((REGEN / "banks" / "wp_style.json").read_text(encoding="utf-8"))["edges"]
+    def edge(e, kind):
+        E = edges[e]
+        lg = E["ladderGrade"]
+        return dict(type=t, params={"grade": E["grade"], "edge": e, "tier": 0}, kind=kind, grade=lg, std=E.get("std", ""),
+                    label=("Prerequisite: " if kind == "pre" else "Enrichment: ") + style[t]["schema"] + " word problem, " + E["words"]
+                    + ("" if lg == "G6" else " (" + GNAME[lg] + ")"))
+    if len(pre) < 2 and (t, g) in WP_BELOW:
+        pre = [edge(e, "pre") for e in WP_BELOW[(t, g)]]
+    if len(enr) < 2 and g == "G5":
+        enr = [edge(e, "enr") for e in ("g6n", "g6d")]
+    return {"p": pre, "c": [0, 1, 2], "a": P["tier"], "e": enr}
+
+
+# word-problem ladders with no grade below (easiest first): the schema's edge tiers (lessons/regen/banks/wp_style.json edges)
+WP_BELOW = {("wp_puttogether", "K"): ["w3", "w5"], ("wp_takeaway", "K"): ["w3", "w5"], ("wp_equalgroups", "G2"): ["pic", "small"]}
 
 
 def nums(s):

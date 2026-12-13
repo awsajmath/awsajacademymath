@@ -1,0 +1,31 @@
+{
+ "slug": "g4-compare-and-order-fractions-greater-than-1",
+ "scripts": {
+  "88fa669109": "7 × 7 is / 5 sevens and *2 more* sevens. | 35 + 14 = [49]. / 7 × 7 = [49].",
+  "e060c249a9": "A meter has / *100* centimeters. | 1 m is / [100] cm.",
+  "aa9ec66a15": "I count on / in *jumps*. | 2:15 to 2:45 is 30. / 30 + 5 = [35]. / It is [35] minutes.",
+  "5af69c28c5": "I *exchange* 10 ones / for 1 ten. | 6 + 9 = 15. / 7 + 4 + 1 = 12. / 576 + 249 = [825].",
+  "db8c4732d1": "I multiply top and bottom / by the *same number*. | 7 fifths = / [14] tenths.",
+  "0d8dd656d7": "4 fourths make / *1 whole*. | 9 fourths is / [2] wholes / and [1] fourth.",
+  "73ecd3e1f7": "*Same denominator*: / I compare the numerators. | 9 sevenths is [less] / than 11 sevenths.",
+  "c0ab60914a": "4 fourths make / *1 whole*. | 9 fourths is / [2] wholes / and [1] fourth.",
+  "54a17c98f8": "*Same denominator*: / I compare the numerators. | 11 sevenths is [greater] / than 9 sevenths.",
+  "43539f21f3": "*Same denominator*: / I compare the numerators. | 11 sevenths is [greater] / than 9 sevenths.",
+  "7edf9235ed": "I make the denominators / the *same*. | 7 fifths = [14] tenths. / 7 fifths is [greater] / than 13 tenths.",
+  "845c36da5e": "For mixed numbers / I compare the *wholes* first. / Least to greatest. | [1 and 7 eighths], / [2 and 1 fifth], / [4 and 3 fourths].",
+  "70c7bd3063": "*Same denominator*: / I compare the numerators. | 7 fourths is [less] / than 9 fourths.",
+  "bc2570e2f8": "I make the denominators / the *same*. | 5 thirds = [15] ninths. / 5 thirds is [equal to] / 15 ninths.",
+  "b24aaa668f": "The *wholes* are the same. / I compare the fractions. | 3 fourths = [9] twelfths. / 2 and 3 fourths is [greater] / than 2 and 7 twelfths.",
+  "9b2d2eddd3": "*Same numerator*: / fifths are greater / than eighths. | 12 fifths is [greater] / than 12 eighths. / Sara is [wrong].",
+  "0baf2c8c97": "I make the denominators / the *same*. | 5 thirds = [10] sixths. / 5 thirds is [greater] / than 9 sixths.",
+  "b2f441df07": "*Same denominator*: / I compare the numerators. | 7 fourths [<] 11 fourths. / 13 ninths [>] 10 ninths.",
+  "1c78836b0b": "I make the denominators / the *same*. | 7 fourths = 21 twelfths, / so it is [<] 22 twelfths. / 9 fifths [=] 18 tenths.",
+  "d7c50f993b": "*Same numerator*: / fourths are greater / than eighths. | 7 fourths = [14] eighths. / Mona's ribbon is [longer]. / Mona is [wrong].",
+  "789b545def": "I make the denominators / the *same*. | 5 halves = [10] fourths. / 5 halves is [greater] / than 9 fourths.",
+  "051f4d3a11": "For mixed numbers / I compare the *wholes* first. | 3 wholes is more / than 2 wholes. / [Omar] has more juice.",
+  "10bfc50cf2": "I change all / to *sixths*. / Descending means greatest first. | 15, 14, 8, 5 sixths. / [15 sixths], [7 thirds], / [1 and 1 third], [5 sixths].",
+  "7fd1affbce": "I change all / to *eighths*. / Ascending means least first. | 11, 12, 18, 20 eighths. / [1 and 3 eighths], [3 halves], / [9 fourths], [2 and 1 half].",
+  "2d2f6094e0": "A greater numerator / can still be / a *less* fraction. | 9 eighths = 1 and 1 eighth. / 5 thirds = 1 and 2 thirds. / 9 eighths is [less]. Omar is [wrong].",
+  "74ed84bc3d": "The *wholes* are the same. / I compare the fractions. | 3 sevenths = [6] fourteenths. / 2 and 3 sevenths is [less] / than 2 and 9 fourteenths."
+ }
+}

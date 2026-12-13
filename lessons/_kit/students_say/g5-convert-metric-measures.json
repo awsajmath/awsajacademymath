@@ -1,0 +1,29 @@
+{
+ "slug": "g5-convert-metric-measures",
+ "scripts": {
+  "9ce99c74f8": "12 is 10 and 2. / I multiply *each part*. | 7 × 10 = [70]. / 7 × 2 = [14]. / 7 × 12 = [84].",
+  "c8ac867c7d": "Grams are too small. / Tons are too big. | A bag of rice / is a few [kilograms].",
+  "7cfd31821e": "Same denominator: / I add the *numerators*. | 3 + 4 = [7]. / 3 eighths + 4 eighths / = [7] eighths.",
+  "1c00a53440": "I *exchange* 10 ones for 1 ten, / 10 tens for 1 hundred. | Ones: 6 + 9 = [15]. / 2,346 + 5,879 = [8,225].",
+  "f46ab83ec9": "× 1,000 makes each digit / *1,000 times* greater. | 3.4 × 1,000 = [3,400].",
+  "2a1e042ff4": "÷ 100 moves each digit / *2 places* right. | 2,500 ÷ 100 = [25].",
+  "add72164aa": "1 m is 100 cm. / 1 m is *1,000 mm*. | The longest is [1 m].",
+  "1b8f41e829": "Big to small: *multiply*. / Small to big: *divide*. / The amount stays the same. | 1 km = [1,000] m.",
+  "f4b8d60475": "Down the ladder: *multiply*. / Up the ladder: *divide*. | 4 km = [4,000] m. / 4,000 m = [4] km. / 3 m = [300] cm.",
+  "3dca9d0c4c": "1 kg is *1,000 g*. / Small to big: divide. | 3 × 200 = [600] g. / 600 ÷ 1,000 = [0.6]. / The mass is [0.6] kg.",
+  "c361a3b0ec": "*Kilo* means 1,000. / 1 kg = [1,000] g. / 1 L = [1,000] mL. | 1 m = [100] cm. / 1 cm = [10] mm.",
+  "a1beeecfa2": "Big to small: *multiply*. / Small to big: *divide*. | 3.4 × 1,000 = [3,400]. / 3.4 km = [3,400] m. / 250 cm = [2.5] m.",
+  "70df4f98a1": "I compare in the *same unit*. | 15 cm [<] 150 cm. / 5.1 L [=] 5,100 mL. / 101 cm [>] 100 cm.",
+  "bc449eb533": "m to km is *small to big*. / Small to big: divide. | 3,000 m = [3] km. / I divide by 1,000. / Tiny is [not right]: [No].",
+  "51072721ce": "Big to small: *multiply*. | 2 × 1,000 = [2,000]. / 2 km = [2,000] m. / 7 m = [700] cm.",
+  "cbe0650539": "Big to small: *multiply*. / Each digit moves left. | 2.5 kg = [2,500] g. / 0.5 L = [500] mL. / 1.25 m = [125] cm.",
+  "0f5931f4f1": "1 t is *1,000 kg*. / 1 kg is 1,000 g. / Big to small: multiply. | 1.3 t = [1,300] kg. / 1,300 kg = [1,300,000] g.",
+  "bb2b746ac2": "Big to small: *multiply*. | 4 × 1,000 = [4,000]. / 4 km = [4,000] m. / 9 m = [900] cm.",
+  "74a78ababf": "I compare in the *same unit*. / 1 m is 100 cm. | 1.5 m = [150] cm. / 150 is greater than 15. / [1.5 m] is greater.",
+  "10bbe7d42b": "*Kilo* means 1,000. / Big to small: multiply. | 5 kg = [5,000] g. / 3 L = [3,000] mL.",
+  "ea6c2e15f3": "Small to big: *divide*. / There are fewer big units. | 6,000 ÷ 1,000 = [6]. / 6,000 g = [6] kg. / 80 mm = [8] cm.",
+  "adad9c5547": "I compare in the *same unit*. | 300 m [<] 1,000 m. / 4,200 g [=] 4,200 g. / 60 mm [>] 50 mm.",
+  "7a28795fb1": "I convert 1.5 m / to the *same unit*. | 1.5 m = [150] cm. / 1.5 m = [1,500] mm. / I circle [150 cm] and [1,500 mm].",
+  "bdf428ec7f": "× 100 then × 10 / is the *same as* × 1,000. | 1.05 m = [1,050] mm. / [Both] are right."
+ }
+}

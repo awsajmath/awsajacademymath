@@ -1,0 +1,29 @@
+{
+ "slug": "g4-read-and-interpret-line-graphs",
+ "scripts": {
+  "f9128bdfba": "*Divide* undoes multiply. / 8 × 9 = 72. | 72 ÷ 8 = [9].",
+  "f460630892": "The greatest number is 80. / *10s* reach 80 / in 8 steps. | The best scale / is [10s].",
+  "9fe60e06da": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 12 − 8 = 4. / 642 − 318 = [324].",
+  "18223068a0": "The *jump* is the same / each time: add 6. | 20 + 6 = [26].",
+  "b51b5ec4a0": "Equal *jumps* of 500. | 0, 500, 1,000, / [1,500], [2,000].",
+  "15e2acf668": "The *difference* is / how much more. | 2,500 − 1,000 = [1,500].",
+  "9b93cd07f6": "Up from week 3 / to the line, / then *across*. | The height is [60] cm.",
+  "a4ffce0fbf": "I *read off* 2 values. / The *difference* is / one take away the other. | March 2,500, January 1,000. / 2,500 − 1,000 = [1,500].",
+  "27bec56ce3": "I *read off* each month. / Then I subtract. | 2,500 − 1,000 = [1,500]. / There are [1,500] more cars.",
+  "151b2f55fa": "No point at 2 and a half, / so I *estimate*. | It is about [80].",
+  "a0b1450b50": "I *read off* each minute. / Then I subtract. | 70 − 60 = [10].",
+  "35ae19b1e5": "I read April / on *each line*. / Doha 30, London 10. | 30 − 10 = [20]. / The difference is [20] °C.",
+  "8f04e20e02": "I *read off* week 4: / up, then across. | At week 4 it is [70] cm, / not 75. / I circle [No].",
+  "4cb3e48997": "I check each sentence / on the *graph*. | Week 6 is 85, not 90. / [a], [b] and [d] / are true.",
+  "03e5786892": "Up from week 5, / then *across*. | The height is [80] cm.",
+  "7a0c1ac6d3": "I *read off* each minute. / Then I subtract. | 100 − 85 = [15].",
+  "82f71d8969": "No reading at 4 and a half, / so it is an *estimate*. | It is between 70 and 80. / It is about [75] cm.",
+  "749a99f14e": "A *fall* is / how much less. | 100 − 95 = [5].",
+  "8aa128c237": "There is no point there, / so it is an *estimate*. | I circle [No].",
+  "9ad6c50fad": "Up from April, / then *across*. | It reads [3,000].",
+  "bf5839dcab": "The *lowest* point / has the least value. | The lowest is [January], / [1,000]. / I circle [a].",
+  "a6e3988d1e": "I rule *across* at 25. / I count the points above it. | Doha is above 25 / in [3] months.",
+  "85081a1472": "I check each sentence / on the *graph*. | London is warmer: [False]. / Doha is 35 °C: [True]. / Both go up: [False].",
+  "7a898f47e6": "June is *half* of 3,000. / 3,000 ÷ 2 = 1,500. | 2,500 + 3,000 + 1,500 / = [7,000] cars."
+ }
+}

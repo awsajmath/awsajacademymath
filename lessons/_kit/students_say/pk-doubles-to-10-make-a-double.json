@@ -1,0 +1,26 @@
+{
+ "slug": "pk-doubles-to-10-make-a-double",
+ "scripts": {
+  "90ef6e06de": "I touch each / finger *once*. | 1, 2, 3, 4. / [4] fingers.",
+  "be8742f989": "A *triangle* has / 3 corners. | 1, 2, 3 corners. / It is [the triangle].",
+  "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
+  "259901e8d1": "1 *more* is / the next number. | 6, then [7]. / 1 more than 6 is [7].",
+  "f623b70d4e": "I count the *counters* / in the top row. | 1, 2, 3. / [3] counters.",
+  "a9a20f472c": "A *double* has / the same in each row. | [2 and 2]. / It is a double.",
+  "ee0730cf36": "A *row* goes across. / A double: / make the same again. | A row is / [a line going across].",
+  "bce95e9b2d": "4 on top. / 4 below. / The *same* again. | Double 4 / is [8].",
+  "5173453470": "1 and the *same* 1. | 1 and 1. / Double 1 is [2].",
+  "374c1f40c9": "The bottom row needs / the *same*: 4. | 2 and [2] more. / Double 4 is [8].",
+  "540d8c640b": "3 on top. / 3 below. / The *same* again. | Double 3 / is [6].",
+  "0abf9bd627": "2 on top. / 2 below. / The *same* again. | Double 2 / is [4].",
+  "3656977eae": "5 on top. / 5 below. / The *same* again. | Double 5 / is [10].",
+  "ee611ed238": "I share 8 / into 2 *equal* rows. | [4 and 4]. / Double 4 is [8].",
+  "3a3904cd38": "I draw the *same* / in the bottom row. | 2 and [2]. / Double 2 is [4].",
+  "d20aa3eb60": "I draw the *same* / in the bottom row. | 3 and [3]. / Double 3 is [6].",
+  "1bea10dc9e": "3 on top. / 3 below. / The *same* again. | Double 3 / is [6].",
+  "03823db827": "I draw the *same* / in the bottom row. | 4 and [4]. / Double 4 is [8].",
+  "a59bba0b9b": "I draw the *same* / on the other wing. | 3 and [3]. / Double 3 is [6].",
+  "9e9f1bff80": "I draw the *same* / on the other side. | 4 and [4]. / Double 4 is [8].",
+  "2d9eccc14d": "I share 6 / into 2 *equal* groups. | [3 and 3]. / Double 3 is [6]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-order-lengths-and-heights",
+ "scripts": {
+  "bea6319b80": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "6b34137650": "I count in *2s*. / 2 more each time. | 2, 4, 6, 8, [10].",
+  "922c54a47b": "A *side* is / a straight line. / I count each side once. | It has [6] sides.",
+  "f2e7bc6b14": "A *half* is 1 / of 2 equal parts. | 1 of 2 equal parts / is shaded. / I circle [yes].",
+  "cf7601049b": "I start at *0*. / The line ends at 6. | It is [6] cm.",
+  "2afbe82463": "They stand on / the *same line*. / The higher top is taller. | Tower [A] is taller.",
+  "474d283352": "*Greater* means more. | [8] is the greatest. / 8 is greater than 7 and 5.",
+  "3cc1902a5f": "Line them up / at the *start*. / Same unit, then order. | [B] is the shortest. / [A] is the longest.",
+  "af4e73ce9f": "Same unit: *cm*. / The least number / is the shortest. | 5, 7, 8. / [B], [C], [A].",
+  "255d27a222": "Same *start line*. / The one that ends first / is the shortest. | [B], [C], [A].",
+  "ff08b953d9": "The *most cubes* / is the tallest. | 8, 6, 5. / [B], [A], [C].",
+  "e1493b8c84": "Same *start line*. / The one that ends first / is the shortest. | [C], [A], [B].",
+  "752481bda7": "I measure from *0*. / The crayon starts at 3. | 9 − 3 = [6] cm. / The pencil is 7 cm. / I circle [No].",
+  "893dd4b73b": "*Same unit*, / so I order the numbers. | [9 cm], [12 cm], [15 cm].",
+  "01245a40ea": "1 *meter* is / much longer than 1 cm. | [2 m] is the longest.",
+  "3e951920ba": "Same *start line*. / The one that ends first / is the shortest. | [A], [C], [B].",
+  "1551b38a1e": "The *most cubes* / is the tallest. | Tower [B] is the tallest. / It has [7] cubes.",
+  "a590251dae": "*Same unit*, / so I order the numbers. | [18 cm], [25 cm], [31 cm].",
+  "2eeaa242e6": "B is *half* of A. / Half of 22 is [11]. | Tallest first: / [A], [C], [B].",
+  "2743e8a82f": "Same *start line*. / The longest / goes furthest. | [B], [A], [C].",
+  "bdf3f24ba7": "Same *start line*. / The longest / goes furthest. | [C], [A], [B].",
+  "b2bee80835": "1 *m* is 100 cm. | 15 cm is shorter / than 1 m. / It is [false].",
+  "37df246fc5": "1 *m* is 100 cm. | [12 cm] and [1 m] / are longer than 10 cm.",
+  "fbfc0b9590": "The units must be / the *same*. / 1 m is 100 cm. | 9 cm is [less] / than 100 cm. / 1 m is [longer].",
+  "71e8bb44d6": "*Same unit*, / so I order the numbers. | [4 cm], [6 cm], [9 cm]."
+ }
+}

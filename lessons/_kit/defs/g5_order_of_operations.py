@@ -66,7 +66,7 @@ L = dict(
              notes="ASK: 'Which operation has greater priority?' Point to the pyramid: × is higher than +. Circle 5 × 2 (step 1): 10. Then 2 + 10 = 12 (step 2). Watch for 2 + 5 = 7, × 2 = 14 (left to right)."),
         dict(prompt="Same numbers, different answers. Why?",
              svg=vstack(expr("8 − 2 × 3", steps=True, blank_answer=True), expr("(8 − 2) × 3", steps=True, blank_answer=True), gap=14),
-             work="", a="8 − 2 × 3 = 8 − 6 = 2 · (8 − 2) × 3 = 6 × 3 = 18",
+             work="", a="8 − 2 × 3 = 8 − 6 = 2; (8 − 2) × 3 = 6 × 3 = 18",
              notes="ASK: 'What is the same? What is different?' (the brackets). Top: × first, 2 × 3 = 6, 8 − 6 = 2. Bottom: brackets first, 8 − 2 = 6, 6 × 3 = 18. SAY: 'The brackets change the order, so they change the answer.' Model with 8 counters, then 3 rows of 6 counters."),
     ],
     wedo=[
@@ -92,7 +92,7 @@ L = dict(
         dict(stars=2, prompt="Number the steps. Then work it out.", svg=Q("24 ÷ 4 + 2 × 3", fs=36), work="", a="24 ÷ 4 = 6, 2 × 3 = 6, 6 + 6 = 12"),
         dict(stars=2, prompt="Draw brackets to make each one correct.",
              svg=_w(vstack(expr("100 − 100 ÷ 10 = 0", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
-             work="", a="(100 − 100) ÷ 10 = 0 · (3 + 2) × 4 = 20"),
+             work="", a="(100 − 100) ÷ 10 = 0; (3 + 2) × 4 = 20"),
         dict(stars=3, prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. Write one calculation. How many are left?",
              work=f'<p class="frame">Calculation: <span class="box" style="width:44mm"></span></p><p class="frame">Annie has {SBOX} left.</p>',
              a="35 − 3 × 7 = 35 − 21 = 14"),
@@ -263,7 +263,7 @@ L["youdo"][4] = dict(stars=2, prompt="Number the steps. Then work it out.", svg=
                      a="17 − 8 = 9, 45 ÷ 9 = 5")
 L["youdo"][5] = dict(stars=2, prompt="Draw brackets to make each one correct.",
                      svg=_w(vstack(expr("35 − 27 ÷ 2 = 4", fs=36), expr("3 + 2 × 4 = 20", fs=36), gap=18)),
-                     work="", a="(35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20")
+                     work="", a="(35 − 27) ÷ 2 = 4; (3 + 2) × 4 = 20")
 L["youdo"][6].update(prompt="Annie has 35 stickers. Annie gives 3 friends 7 stickers each. "
                      "Write one calculation. How many stickers are left?", work=True)
 L["youdo"][7].update(prompt="Dora has QR 100. Dora gets QR 25 more. Dora buys 7 books. Each book costs QR 5. "

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-estimate-with-money-us-dollars-cents",
+ "lines": {
+  "6481d5093f": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more 8s.",
+  "3fd9135120": "Smaller: QR 1 and 45 dh first (145 dh). Then QR 2 and 45 dh.",
+  "c76978a88f": "Choice of 2: 300 or 400. Point to 352 on a line from 300 to 400: halfway is 350.",
+  "21d08822e7": "Smaller: 100 − 35 first, then 1,000 − 350.",
+  "7aff0131a1": "Choice of 2: 40 or 50. Point to 46 on a line from 40 to 50.",
+  "36a64b4728": "Prerequisite first: halfway between 60 and 70 is 65. Then QR 6 and QR 7.",
+  "b46479472b": "Smaller: QR 1 and 40 dh first (140 dh). Then QR 3 and 40 dh.",
+  "dc6260c8f4": "Say it first: estimate, round, halfway. Point to the ends and the middle of the line.",
+  "4f098de508": "Choice of 2: QR 6 or QR 7. Point to QR 6 and 55 dh on the line: which end is closer?",
+  "02c3092da4": "Choice of 2: 230 dh or 240 dh. Point to 234 on the line: which end is closer?",
+  "ddbba18c55": "Give the first step: QR 4 and 85 dh is about QR 5, written. Student rounds QR 2 and 70 dh.",
+  "7c51ffcff6": "Choice of 2: QR 8 or QR 9. Point to QR 8 and 49 dh on the line: which end is closer?",
+  "aaa8d83ce5": "Pattern first: round 15 and 25 to the nearest 10. Ask, what does halfway do?",
+  "9ba463ee13": "Give the first step: QR 6 and 95 dh is about QR 7, written. Student rounds QR 2 and 80 dh.",
+  "32d3e2790a": "Choice of 2: show only a) QR 9 and b) QR 10. Round QR 5 and 89 dh first.",
+  "6af6795744": "Choice of 2: QR 5 or QR 6. Point to QR 5 and 20 dh on the line: which end is closer?",
+  "6c640530fc": "Give the first step: QR 3 and 10 dh is about QR 3, written. Student rounds QR 4 and 95 dh.",
+  "516c705d3d": "Fewer: round the book and the juice only (QR 6 and QR 2). Then add the cap.",
+  "e8752ce428": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "40e9f02ea9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e77945af36": "Choice of 2: QR 7 or QR 8. Point to QR 7 and 80 dh on the line: which end is closer?",
+  "75ef0aabaf": "Choice of 2: 140 dh or 150 dh. Point to 146 on the line: which end is closer?",
+  "cb199299d1": "Pattern first: round 15 and 25 to the nearest 10. Ask, what does halfway do?",
+  "a0256c7c90": "Fewer: check QR 3 and 60 dh and QR 4 and 50 dh only. Find halfway first.",
+  "dc3d9b4e94": "Give the first step: QR 8 and 95 dh is about QR 9, written. Student does 20 − 9."
+ }
+}

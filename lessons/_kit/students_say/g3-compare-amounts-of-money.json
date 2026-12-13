@@ -1,0 +1,30 @@
+{
+ "slug": "g3-compare-amounts-of-money",
+ "scripts": {
+  "6876f8e4a8": "9 *groups* of 6. / 10 × 6 = 60. / Take away 1 group of 6. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "3438c2e71e": "*QR 1 is 100 dh*, / so QR 5 is 500 dh. / 8 dh goes in the ones. | QR 5 and 8 dh / = [508] dh, not 580.",
+  "b4388e8dc0": "*Perimeter* is the distance / all the way around: / 5, 3, 5 and 3. | 5 + 3 = [8]. / 8 + 8 = [16]. / The perimeter is [16] cm.",
+  "a880848bf8": "8 ones is 5 or more, / so I *round up*. | 2,748 is between 2,740 and 2,750. / It rounds to [2,750].",
+  "2024ef08b3": "I compare the *hundreds* first. / 6 hundreds > 3 hundreds. | 651 is [greater than] 372. / 651 [>] 372.",
+  "5559eddd7a": "The digit's *place* / gives its value. / 24 dh is 2 tens, 4 ones. | The 2 is worth [20] dh.",
+  "e5f548dbbd": "Money has 2 parts: / *riyals* and *dirhams*. | [100] dh make QR 1.",
+  "d79016fde1": "*Riyals first*. / Same? / Then the dirhams. | 75 dh is [greater than] 19 dh. / So QR 6 and [75] dh / is [greater].",
+  "243c176806": "The digit's *place* / gives its value. | QR 3 and 24 dh: QR [3]. / QR 13 and 52 dh: QR [3]. / 35 dh: the 3 is [30] dh.",
+  "4f7b7cd34b": "*Riyals first*. / Same riyals, / so the dirhams decide. | A is QR [6] and [19] dh. / B is QR [6] and [75] dh. / A is [less than] B.",
+  "f7bf04f08d": "I find the *value*, / not the number of pieces. / 4 × 25 dh = QR 1. | A is QR [4]. / B is QR [2] and [50] dh. / QR 4 is [greater]. I circle [A].",
+  "62879c4609": "*Riyals first*. / Same riyals, / so the dirhams decide. | 40 dh is [greater than] 4 dh. / So I write [>].",
+  "eb9e92830a": "Each step is *QR 1*. / I find the whole riyals / on each side. | QR 4 and 50 dh is [B]. / QR 9 and 30 dh is [D]. / 1 and 99: [A]. 6: [C].",
+  "e06d0f962b": "*Riyals first*: / 3, 3, 13, 13. / Then the dirhams sort each pair. | 4 dh < 44 dh. / 4 dh < 40 dh. / The order is [B, D, C, A].",
+  "b53d4d6aa9": "*Riyals first*. / 27 riyals > 24 riyals. / The dirhams do not matter. | QR 27 and 41 dh is [greater]. / [3B] saves more.",
+  "ca0ffac48b": "*Riyals first*. / Same riyals, / so the dirhams decide. | 43 dh is [greater than] 34 dh. / So I write [>].",
+  "f586d96721": "*Riyals first*. / Same riyals, / so the dirhams decide. | 7 dh is [less than] 70 dh. / So I write [<].",
+  "ae86019299": "I count each box. / *Equal* means the same amount. | A is QR [10] and [55] dh. / B is QR [10] and [55] dh. / They are equal. I write [=].",
+  "dfd76d6b1f": "*Riyals first*. / Tens of riyals: 4 tens is greatest. / Then the ones: 6 > 5. | QR 46 and 50 dh / is the [greatest]. / I circle [b].",
+  "03c71fca1f": "2 steps: / count each in *dirhams*, / then compare. | Noor has [600] dh. / Omar has [550] dh. / [Noor] has more.",
+  "182f3c3f02": "*Riyals first*. / Same riyals, / so the dirhams decide. | 7 dh is [greater than] 3 dh. / So I write [>].",
+  "9a2cef7117": "*Riyals first*: / 2, 7, 20, 27. | The order is [B, A, D, C].",
+  "5980df022a": "*Riyals first*: / 55, 50, 5, 5. / Then dirhams: 50 dh > 5 dh. | The order is [D, B, C, A].",
+  "f30df6cfee": "*Riyals first*. / Same riyals, / so the dirhams decide. | 8 dh is [less than] 80 dh. / It is [False].",
+  "63ce52dbf4": "All are QR 6, / so I compare the *dirhams*: / greater than 55, less than 73. | Sara could have / [QR 6 and 60 dh] / and [QR 6 and 70 dh]."
+ }
+}

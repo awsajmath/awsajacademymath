@@ -1,0 +1,31 @@
+{
+ "slug": "g5-fractions-as-division",
+ "scripts": {
+  "09e4186dfe": "*Divide undoes multiply*. / 9 times what is 63? | 9 × 7 = 63. / So 63 ÷ 9 = [7].",
+  "e7ba8affc8": "The parts are ninths. / The *part size stays*. | 2 ninths + 5 ninths / = [7] ninths.",
+  "2ca77e7c5b": "1 fourth of 12 / is 12 ÷ 4 = 3. / I need *3 fourths*. | 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "f1e4a30653": "1 fourth of 12 / is 12 ÷ 4 = 3. / I need *3 fourths*. | 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "9f221d6809": "I share each place. / I *exchange* what is left / to the next place. | 1,476 ÷ 4 = [369].",
+  "3f24352e02": "*Divide* is sharing equally. / 12 into 4 equal groups. | 12 ÷ 4 = [3].",
+  "02ff778e88": "I *exchange* 1 one / for 10 tenths. | 1 one = [10] tenths.",
+  "2782f62dbf": "1 fourth = 0.25. / 3 fourths is / *3 × 0.25*. | 3 fourths = 75 hundredths / = [0.75].",
+  "85b0700816": "A *fraction is a division*. / 3 fourths = 3 ÷ 4. | Each child gets / [3 fourths] of a pizza.",
+  "3b5c8f4de0": "I cut each pizza into 4. / Each child gets / *1 slice of each* pizza. | 3 ÷ 4 = [3 fourths]. / Each child gets / [3 fourths] of a pizza.",
+  "5b7c6dbfbd": "1 one will not share into 2. / I *exchange* 1 one / for 10 tenths. | 10 tenths ÷ 2 = [5] tenths. / 1 ÷ 2 = [0.5].",
+  "68c85d03dd": "3 ones will not share into 4. / I *exchange* for 30 tenths. | 30 ÷ 4 = 7, 2 left. / 20 hundredths ÷ 4 = 5. / 3 ÷ 4 = [0.75].",
+  "b46d1dc63d": "A fraction is / *numerator ÷ denominator*. | 2 thirds = [2 ÷ 3]. / 4 sevenths = [4 ÷ 7]. / 3 ÷ 5 = [3 fifths].",
+  "6026671f8a": "4 ones will not share into 5. / I *exchange* for 40 tenths. | 40 tenths ÷ 5 = [8] tenths. / 4 fifths = [0.8].",
+  "cb8a86b690": "I share 22 by 4. / I *share the 2 left* too. | 22 ÷ 4 = [5], [2] left. / Each gets [5 and 1 half] dates. / Between [5] and [6].",
+  "d6bac276fe": "A fraction is / *numerator ÷ denominator*. | 3 fifths = [3 ÷ 5]. / Tiny is [not] right.",
+  "cb00266ba8": "A fraction is / *numerator ÷ denominator*. | 1 third = [1 ÷ 3]. / 5 eighths = [5 ÷ 8].",
+  "0e8f4c1bd8": "The number shared / is the *numerator*. | 2 ÷ 9 = [2 ninths]. / 7 ÷ 10 = [7 tenths].",
+  "a7aecbdced": "1 fourth = 1 ÷ 4. / I *exchange* to tenths, / then to hundredths. | 10 ÷ 4 = 2, 2 left. / 20 hundredths ÷ 4 = 5. / 1 fourth = [0.25].",
+  "8e64417d85": "3 eighths = 3 ÷ 8. / I *exchange* the remainder / to the next place. | [3] tenths, [7] hundredths, / [5] thousandths. / 3 eighths = [0.375].",
+  "80cb5b51ff": "I share 12 by 5. / I *share the 2 left* too. | 12 ÷ 5 = [2], [2] left. / Each gets [2 and 2 fifths] cakes. / Between [2] and [3].",
+  "4f2355c549": "A fraction is / *numerator ÷ denominator*. | 1 eighth = [1 ÷ 8] / = [0.125].",
+  "5faada8776": "I share 7 by 3. / I *share the 1 left* too. | 7 ÷ 3 = [2], [1] left. / Each gets [2 and 1 third] dates.",
+  "b73a58aae5": "A fraction is / *numerator ÷ denominator*. | 7 ÷ 8 = [7 eighths]. / I circle [b].",
+  "574168c5c8": "Top less than bottom / is *less than 1*. | 1 half = 0.5: [true]. / 5 eighths = 1.6: [false]. / 2 fifths = 0.4: [true].",
+  "8c35b08e33": "Each share is a *division*. / I compare the decimals. | 3 ÷ 4 = [0.75]. / 4 ÷ 5 = [0.8]. / The [5 friends] get more."
+ }
+}

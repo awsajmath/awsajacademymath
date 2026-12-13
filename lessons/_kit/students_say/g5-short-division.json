@@ -1,0 +1,29 @@
+{
+ "slug": "g5-short-division",
+ "scripts": {
+  "d4c3cc6ce7": "9 eights is / 10 eights *take away* 1 eight. | 80 − 8 = [72]. / 9 × 8 = [72].",
+  "157ecfdfc6": "I look at the / *hundred thousands*. / A 5 rounds up. | 4,562,318 rounds to / [5,000,000].",
+  "7cccd6014e": "Too few in a place? / I *exchange* 1 / from the next place for 10. | 45,210 − 18,635 / = [26,575].",
+  "c52c96881b": "*Perimeter* is the distance around. / Every side counts once. | 12 + 7 + 12 + 7 / = [38] cm.",
+  "764b430dd9": "*Divide undoes* multiply. | 6 × [7] = 42. / 42 ÷ 6 = [7].",
+  "4e1a5a07f3": "The digit's place / gives its *value*. | 9 ÷ 3 = 3. / 9 hundreds ÷ 3 / = [300].",
+  "bbe89f0ed3": "I *exchange* 1 thousand / for 10 hundreds. | 1 thousand / = [10] hundreds.",
+  "d15fff1cb5": "Start with the *greatest place*. / 1 left makes 10 / in the next place. | 5 thousands ÷ 4 / = [1] thousand r [1]. / I exchange for [10] hundreds.",
+  "283e380829": "I share each place / into *groups of 4*. | 4,884 ÷ 4 / = [1,221].",
+  "bc368dc98b": "1 left makes 10 / in the *next place*. | 5,291 ÷ 4 / = [1,322] r [3].",
+  "7373bc7bcf": "No groups, / so I *write 0*. / The 0 holds the place. | 24,642 ÷ 6 / = [4,107], / not 417.",
+  "73ba7bf4ac": "Each digit divides / by 3 *exactly*. | 9,369 ÷ 3 / = [3,123].",
+  "a9d4e96b61": "3 does not go into 2. / I look at 26. / The *remainder* is less than 3. | 26 ÷ 3 = [8] r 2. / 22 ÷ 3 = [7] r 1. / 262 ÷ 3 = [87] r [1].",
+  "64f2ed49f4": "No groups, / so I *write 0*. / The 0 holds the place. | 8,036 ÷ 4 = [2,009]. / Tiny is [false].",
+  "9830aacd7b": "1 left makes 10 / in the *next place*. | 8,564 ÷ 4 / = [2,141].",
+  "84502e6d47": "1 left makes 10 / in the *next place*. | 7,085 ÷ 5 / = [1,417].",
+  "405c3729de": "The *remainder* is less than 5. | 637 ÷ 5 / = [127] r [2].",
+  "f296794a66": "No groups, / so I *write 0*. | 70,827 ÷ 3 / = [23,609].",
+  "0740780a0c": "756 ÷ 4 has / *remainder 0*. / 1 more adds 1 to the remainder. | 758 is 2 more. / 758 ÷ 4 = 189 r [2]. / I circle [c].",
+  "5b031eab2f": "The people left / still need a ride. / I add *1 more*. | 1,136 ÷ 7 = 162 r 2. / [163] rides.",
+  "8c41e41dfa": "1 left makes 10 / in the *next place*. | 6,252 ÷ 4 / = [1,563].",
+  "1c6039c90a": "The guests left / still need a table. / I add *1 more*. | 349 ÷ 8 = 43 r 5. / [44] tables.",
+  "22e73e3989": "Only *full boxes* count. / The remainder is not a box. | 18,451 ÷ 8 / = 2,306 r 3. / [2,306] full boxes.",
+  "73dcd46c5b": "The *remainder* must be / less than the divisor. | 5 is more than 3. / 263 ÷ 3 = [87] r [2]."
+ }
+}

@@ -283,7 +283,7 @@
   const picCap = e => e.querySelector('img') && !e.querySelector('svg') ? FILL_MAX : FILL_PICMAX;
   // .wside: a warm-up picture with its choice cards beside it ("Circle the time.": the clock, "9 o'clock", "half past 9"):
   // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
-  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn, .wside';
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn:has(> .lvis), .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
@@ -301,8 +301,40 @@
   }
   const slideRect = el => { const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1, r = el.getBoundingClientRect();
     return { x: (r.left - t.left) / k, y: (r.top - t.top) / k, w: r.width / k, h: r.height / k }; };
+  /* M13 (Tim, 10 Dec, option B): in a sequence or counting pattern with a missing number, the answer box sits IN the
+     sequence and stays on one line with the numbers ("3, 6, 9, [box]", "35, [box], 45, 50"): the run of numbers and
+     boxes is one no-wrap piece (.seqglue), so a line may break before the run ("Count in 3s:" / "3, 6, 9, [box]") but
+     never inside it; a run too wide for its box shrinks with the box's words (fillBlocks, fillSide). No space between a
+     box and the comma after it ("[box], 45", not "[box] , 45"). */
+  const SEQ_NUM = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)';
+  const SEQ_BEFORE = new RegExp('(?:' + SEQ_NUM + '\\s*,\\s*)+$'), SEQ_AFTER = new RegExp('^(?:\\s*,\\s*' + SEQ_NUM + ')+(?:\\s*,)?');
+  function seqGlue(root) {
+    const isBox = n => !!n && n.nodeType === 1 && n.matches('.jbox, .sbox'), isSep = n => !!n && n.nodeType === 3 && /^\s*,\s*$/.test(n.nodeValue);
+    root.querySelectorAll('.jbox, .sbox').forEach(j => {
+      const nx = j.nextSibling;                          // any box: no space before the comma after it
+      if (nx && nx.nodeType === 3 && !j.closest('svg')) nx.nodeValue = nx.nodeValue.replace(/^[ \u00a0]+(?=,)/, '');
+      if (j.closest('.seqglue, svg, .ylist')) return;
+      const run = [j];                                   // the boxes in a row ("[ ], [ ]") and the commas between them
+      for (let t = j.nextSibling; isSep(t) && isBox(t.nextSibling); t = t.nextSibling.nextSibling) run.push(t, t.nextSibling);
+      for (let t = j.previousSibling; isSep(t) && isBox(t.previousSibling); t = t.previousSibling.previousSibling) run.unshift(t.previousSibling, t);
+      const pre = run[0].previousSibling, post = run[run.length - 1].nextSibling;
+      const mb = pre && pre.nodeType === 3 ? SEQ_BEFORE.exec(pre.nodeValue) : null, ma = post && post.nodeType === 3 ? SEQ_AFTER.exec(post.nodeValue) : null;
+      // a box after a run already glued ("10, 11, [ ], 13, [ ]"): it joins that run
+      const prev = pre && pre.nodeType === 3 && !pre.nodeValue.trim() && pre.previousSibling && pre.previousSibling.nodeType === 1 && pre.previousSibling.classList.contains('seqglue') ? pre.previousSibling : null;
+      if (!mb && !ma && !prev) return;                   // not a sequence ("12 - 5 = [ ]"): as before
+      let g = prev;
+      if (g) g.appendChild(pre);
+      else { g = document.createElement('span'); g.className = 'seqglue'; g.style.whiteSpace = 'nowrap'; run[0].before(g); }
+      if (mb) { pre.nodeValue = pre.nodeValue.slice(0, mb.index); g.appendChild(document.createTextNode(mb[0])); }
+      run.forEach(n => g.appendChild(n));
+      const m2 = ma || (post && post.nodeType === 3 ? /^[.;:?!)]+/.exec(post.nodeValue) : null);   // the mark after it stays with it
+      if (m2) { post.nodeValue = post.nodeValue.slice(m2[0].length); g.appendChild(document.createTextNode(m2[0])); }
+      g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
+    });
+  }
   // move the flowing children of box into .fillarea > .fillin (once)
   function fillWrap(box, keep) {
+    seqGlue(box);
     let area = box.querySelector(':scope > .fillarea');
     if (area) return area;
     const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
@@ -454,7 +486,7 @@
   }
   // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
   function glue(e) {
-    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue')) return;
+    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue') || j.closest('.seqglue')) return;
       const m = /^[.,;:?!)]+/.exec(n.nodeValue); if (!m) return;
       const g = document.createElement('span'); g.className = 'fillglue'; g.style.whiteSpace = 'nowrap';
       j.before(g); g.appendChild(j); g.appendChild(document.createTextNode(m[0])); n.nodeValue = n.nodeValue.slice(m[0].length); });
@@ -489,7 +521,7 @@
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
-    if (sec.dataset.sec === 'Title') return;
+    if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
       // grid slides: each problem grows in its own box; one exit problem gets the full width
@@ -605,8 +637,45 @@
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
   function fillOne(area) {
+    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
+      if (sv && sv.dataset.ls != null) { sv.style.cssText = sv.dataset.ls; delete sv.dataset.ls; } });
     area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
-    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); }
+    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); }
+  // a Learn slide built with the picture as its own block (.learn.lsplit, M8): besides the picture rule's layouts, try the
+  // key words beside the picture with the rule and "Say it" lines under both, the picture grown into all the room left.
+  // The layout with the bigger picture is kept (the rule's layouts keep the words big, but leave the picture small when
+  // there are many key words)
+  function learnSide(area) {
+    const inn = area.querySelector(':scope > .fillin'), L = inn && inn.querySelector(':scope > .learn.lsplit'), pic = inn && inn.querySelector(':scope > .lvis');
+    const sv = pic && [...pic.querySelectorAll('svg, img')].find(e => !e.parentElement.closest('svg')); if (!L || !sv) return;
+    const A = slideRect(area); if (!A.w || !A.h) return;
+    const size = () => { const r = slideRect(sv); return r.w && r.h ? Math.min(1, Math.max(r.h / A.h, r.w / A.w)) : 0; };
+    const s0 = size(), side = [...inn.classList].filter(c => /^fill(side|split)$/.test(c)), z = [...inn.children].map(e => [e, e.style.cssText]), keep = sv.style.cssText;
+    unSide(area); inn.classList.add('fillearn'); [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    inn.style.zoom = ''; inn.style.width = A.w + 'px'; sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none';
+    const r0 = sv.getBoundingClientRect(), k = (stage.getBoundingClientRect().width / 1600) || 1, w0 = r0.width / k, h0 = r0.height / k;
+    const fits = () => { const i = inkBox(inn); return i && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= A.w + 1 && !(L.scrollWidth > L.clientWidth + 2); };
+    const set = f => { sv.style.width = (w0 * f) + 'px'; sv.style.height = (h0 * f) + 'px'; };
+    // the words at their own size, or smaller down to the 0.75x floor; for each, the biggest picture that still fits
+    // and the key words' column at half the width, or wider (fewer lines, so more height for the picture)
+    const zw = (z, cw) => { inn.style.zoom = z; inn.style.width = (A.w / z) + 'px'; L.style.maxWidth = (A.w * cw / z) + 'px'; };
+    let best = null;
+    // a slide whose key words do not fit at the floor beside any picture (many words, Arabic lines, a long rule): the
+    // words go smaller, as on the old Learn block, so the picture keeps its size there (Ana, 11 Dec: G3 numerators)
+    const zs = [1, 0.9, 0.8, 0.75, 0.65, 0.55, 0.45, 0.38];
+    if (w0 && h0) for (const z of zs) for (const cw of [0.5, 0.6, 0.7]) {
+      if (z < 0.75 && best && best.sz > s0 + 0.01) break;
+      zw(z, cw); set(0.05); if (!fits()) continue;
+      let lo = 0.05, hi = Math.min(picCap(pic), 6) / z;
+      for (let n = 0; n < 10; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+      set(lo); const sz = fits() ? size() : 0;
+      if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
+    }
+    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
+    inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
+    // the rule's layout was bigger: put it back
+    inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;
+  }
   // a Learn slide (.learn: key words beside a picture): the block shrinks to fit the words' width, and its picture keeps
   // its own size cap, leaving the slide's lower part empty. The picture grows into the free height and width, as big as
   // still fits with the rule and "Say it" lines (Tim, 6 Dec: "the picture takes up most of the box")
@@ -883,16 +952,18 @@
   // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
   // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
   function inkFillAt(clientX, clientY, col, a) {
-    if (inkOv || rgInk()) return false;
+    if (rgInk() || (inkOv && !inkOv.cv)) return false;
     let cv, get, set, draw, save;
-    if (mode === 'sheet') {
+    // another view's own ink that gives its canvas (board.js: the Board): fills there, inside its closed shapes
+    if (inkOv) { const o = inkOv; cv = o.cv; get = () => o.get() || []; set = l => o.set(l); draw = () => o.redraw(); save = () => o.save(); }
+    else if (mode === 'sheet') {
       const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
       if (i < 0) return false;
       cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
     } else {
       const k = inkKey(); cv = ink; get = () => strokes[k] || []; set = l => { strokes[k] = l; }; draw = redraw; save = () => store('ink', strokes);
     }
-    const r = cv.getBoundingClientRect(); if (!r.width) return false;
+    const r = cv.getBoundingClientRect(); if (!r.width || clientX < r.left || clientX > r.right || clientY < r.top || clientY > r.bottom) return false;
     const x = (clientX - r.left) * cv._lw / r.width, y = (clientY - r.top) * cv._lh / r.height;
     const list = get().slice();
     const put = l => { set(l); draw(); save(); };
@@ -940,7 +1011,7 @@
   const H = { u: [], r: [] };
   let hGrp = null;                             // an eraser drag or a Clear: what is pushed meanwhile is one entry
   function hscope() {
-    if (inkOv) return 'steps';
+    if (inkOv) return inkOv.scope || 'steps';
     if (rgInk()) return 'rg';
     if (mode === 'sheet') return 'sheet';
     return pop >= 0 ? 's' + cur + ':y' + pop : 's' + cur;
@@ -1849,7 +1920,7 @@
       showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq, sh }, placeAt(cc * sq + 4, rr * sq + 4))], (c.label ? c.label + ': ' : '') + `Grid paper ${cc} × ${rr}: tap a square to shade it`);
     }],
     // area tiles: a grid of square tiles to shade (cols, rows; 6 × 4 when not given)
-    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
+    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c.w == null && c.h == null && c.cols == null && c.rows == null ? { _dflt: 1 } : {}, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
@@ -2044,7 +2115,7 @@
   // Shows, for the current slide: "This problem" (L.guideSlides[i]) then the notes for that part of the lesson
   // (L.guide[section]). "Whole guide" lists every part, with a link to the Guide D PDF.
   const G = L.guide || {}, GS = L.guideSlides || [];
-  const ORDER = ['Title', 'Warm-up', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
+  const ORDER = ['Title', 'Warm-up', 'Where we are', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
   const PART = { Title: 'Lesson snapshot', Sheet: 'Student sheet' };
   let guideWhole = false;
   // sheet view: which problem the guide is showing (follows scrolling, or a click on a problem)
@@ -2215,8 +2286,37 @@
      The current problem's row goes at the TOP of the guide (side, top or bottom; one guide only). A note with no best
      uses its first 3 built tools ("Tools"). A planned tool (not built yet) is a grey "coming soon" chip: a tap shows what
      it will do and a 💬 button to ask for it (the feedback dialog, with the tool and problem filled in). */
+  /* M18 (11 Dec): 16 of the 32 "coming soon" tool names are jobs a built tool already does. Their set-ups are translated here
+     so the chip opens that tool with the problem's numbers (map and checks: handoff/tool-demos/SWAPS.md). A set-up the built
+     tool cannot show (a side over 10 pegs, a 3-rule Venn, "draw the other half") stays a coming-soon chip. */
+  const SWAP = {
+    flashdots: c => c.style === 'fingers' ? { k: 'fingers', n: c.n, flash: c.seconds }
+      : Object.assign({ k: 'dotcards', n: c.n, flash: c.seconds }, c.style ? { layout: { tenframe: 'frame', random: 'scatter' }[c.style] || c.style } : {}, c.parts ? { parts: c.parts } : {}),
+    percentgrid: c => ({ k: 'decimalgrid', grid: 100, shaded: c.shaded }),
+    thousandgrid: c => Object.assign({ k: 'decimalgrid', grid: 1000, shaded: c.shaded }, c.shaded2 != null ? { shaded2: c.shaded2 } : {}),
+    estimateline: c => { const f = +c.from, t = +c.to; if (!(t > f)) return null;
+      const m = c.n === '?' || c.n == null ? (c.at != null ? { at: c.at, show: '?' } : null) : { at: c.n, label: String(c.n) };
+      return Object.assign({ k: 'numberline', from: f, to: t, step: (t - f) / (c.ticks === 'none' ? 2 : 10), labels: 'ends' }, m ? { marks: [m] } : {}); },
+    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
+    ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
+      if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
+    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || !(Math.min(...S) > 0)) return null;
+      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
+    venn: c => { const R = c.rules || []; if (R.length !== 1 || !Array.isArray(c.items)) return null; return { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] }; },
+    timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
+    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
+    numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
+    symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
+  };
+  const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
+    if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };
   const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
-    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { } return { list: Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string') : [], meta, src: el.dataset.src || 'best' }; };
+    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
+    list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    // a swapped chip that repeats a tool already in the row adds nothing
+    list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
+    return { list, meta, src: el.dataset.src || 'best' }; };
   // the button names the TOOL (its catalogue name); a set-up label (cfg.label, e.g. "Lunch things: apple, drink") is only
   // the small line under it (Tim, 27 Nov: a label shown as the tool's name)
   const bestName = (cfg, meta) => { const t = TOOLS[cfg.k]; return t ? t[0] : (meta[cfg.k] && meta[cfg.k].name) || cfg.k; };
@@ -2296,7 +2396,7 @@
     b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
     (el.querySelector('.gbrow') || el).appendChild(b);
   }
-  Object.assign(window.AwsajPlayer, { bestFill, bestParse });
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse, toolSwap });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -2736,7 +2836,7 @@
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
-    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
@@ -2779,4 +2879,6 @@
   // the lesson sequence timeline under the tool bar (seqbar.js, Tim 5 Dec): units, lessons and assessments of the pathway
   if (PLAYER_DIR && APLUS && !window.AwsajSeq) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'seqbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'seqbar.js'; document.body.appendChild(sc); }
+  // every hover hint in the black tip of the sequence bar, title in gold (tips.js, Tim 12-13 Dec); it loads its own tips.css
+  if (PLAYER_DIR && !window.AwsajTips) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tips.js'; document.body.appendChild(sc); }
 })();

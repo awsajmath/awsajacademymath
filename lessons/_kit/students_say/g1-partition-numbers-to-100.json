@@ -1,0 +1,32 @@
+{
+ "slug": "g1-partition-numbers-to-100",
+ "scripts": {
+  "154cd40371": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "721af54d40": "After 89, / the ones go back to 0: / *1 more ten*. | 88, 89, [90].",
+  "6b6fbff4e1": "Same *start*. / The one that goes further / is longer. | The [bottom] line / is longer.",
+  "98f6362b34": "Subtract *tens* like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens / = [30].",
+  "252d9d47b5": "3 tens is 30. / 5 *ones* more. | 3 tens and 5 ones / is [35].",
+  "6b787c3db5": "The *tens digit* / tells how many tens. | 67 has [6] tens.",
+  "e5dfdf0ea0": "*Whole − part* / = part. | 17 − 5 = [12].",
+  "5c542507ee": "*Partition* means / split into parts: / tens and ones. | 6 tens is [60]. / 63 = [60] + 3.",
+  "9ca2564a3d": "The parts are / the *tens* and the ones. | 25 = [20] + [5].",
+  "514cd3585c": "*6 tens* is worth 60, / not 6. | 6 tens = [60]. / 3 ones = [3]. / 63 = 60 + 3.",
+  "71d9057c54": "5 tens is 50. / Now the *ones*. | 56 = 50 + [6].",
+  "151515c7fe": "The parts are / the *tens* and the ones. | 48 = [40] + [8].",
+  "96aad0bc6d": "The *digits* tell / the tens and ones. | 79 has [7] tens / and [9] ones. / 79 = 70 + 9.",
+  "f9ecebdac3": "The parts must / *add back* to the whole. | 3 + 2 = 5, not 32. / I circle [No]. / 32 = [30] + 2.",
+  "d53bce1c16": "87 is *8 tens* / and 7 ones. | 87 = [80 + 7].",
+  "436fcadf57": "The parts are / the *tens* and the ones. | 34 = [30] + [4].",
+  "7ada0b5efd": "The parts are / the *tens* and the ones. | 41 = [40] + [1].",
+  "dee611040d": "The parts are / the *tens* and the ones. | 72 = [70] + [2].",
+  "75f1792a89": "The parts are / the *tens* and the ones. | 74 has [7] tens / and [4] ones. / 74 = [70] + 4.",
+  "b1da2d1b3b": "I *put the parts* / back together. | 5 tens is 50. / 50 + 8 = [58].",
+  "469cd00c62": "5 tens is 50. / 2 *ones* more. | [5] tens and [2] ones / is [52].",
+  "49a42ce6dd": "86 is 80 / and the *ones*. | 86 = 80 + [6].",
+  "f9f1e76688": "The *digits* tell / the tens and ones. | 93 has [9] tens / and [3] ones. / 8 tens and 5 ones is [85].",
+  "313cd93412": "I *put the parts* / back together. | 50 + 9 = [59].",
+  "1fd32deb60": "45 is 4 tens and 5 ones. / The *order* of the parts / does not matter. | I circle [A], [B] / and [D].",
+  "becd76c8f2": "The *place* of a digit / gives its value. | For example, / [59] = [50] + [9].",
+  "8dee837a78": "90 is *9 tens*. / 3 is 3 ones. | 90 + 3 = [93], not 39. / I circle [No]."
+ }
+}

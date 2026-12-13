@@ -1,0 +1,29 @@
+{
+ "slug": "g4-estimate-area",
+ "scripts": {
+  "5d05575834": "8 is double 4, / so 7 × 8 is / *double* 7 × 4. | 7 × 4 = 28. / Double 28 is [56]. / 7 × 8 = [56].",
+  "87e8981b7e": "I *exchange* 10 ones / for 1 ten, / and 10 tens for 1 hundred. | 14 ones, 13 tens. / 456 + 278 = [734].",
+  "078f0f03b7": "347 is between / 340 and 350. / It is past *345*. | 347 rounds / to [350].",
+  "0a1df722b9": "Each third / is *2 sixths*. | 2 thirds = [4] sixths.",
+  "d7c3e119f1": "*Area* is the number / of squares inside. | The area is [6] cm².",
+  "9948885aac": "A half square / is 1 of *2 equal parts*. | 2 half squares / make [1] whole square.",
+  "3f075f6e01": "4 squares in a row, / 3 *rows*. | 4 × 3 = [12]. / The area is [12] cm².",
+  "fee79c8e36": "*Area* is the squares / that cover a shape. / I say about. | I put part squares / together to make / [whole] squares.",
+  "b6ab857fc4": "Whole squares first. / Then I *put parts together*. / I say about. | [10] whole squares. / The area is about [17] cm².",
+  "83fe196339": "2 half squares / make *1 whole* square. | 4 halves = [2] wholes. / 6 + 2 = [8]. / The area is [8] cm².",
+  "2a1590af64": "1 square is *100 m²*. / I multiply the squares / by 100. | About [27] squares. / The area is about [2,700] m².",
+  "dbdc8655d0": "Whole squares first. / Then I *put parts together*. / I say about. | The area is about [20] cm².",
+  "2604efe288": "*Touching* a square / is not covering it. | Only [4] squares are whole. / The area is about [12] cm². / Tiny is [not] right.",
+  "4679258b16": "Whole squares first. / Then I *put parts together*. | The area is about [10] cm². / I circle [b].",
+  "4cc6208aa6": "Whole squares first. / Then I *put parts together*. / I say about. | The area is about [10] cm².",
+  "90345846db": "Whole squares first. / Then I *put parts together*. / I say about. | The area is about [30] cm².",
+  "4bf7eace15": "Whole squares and / *part squares* together / make about 10. | My shape is about [10] cm².",
+  "f384b58f67": "Whole squares first. / Then I *put parts together*. / I say about. | The area is about [11] cm².",
+  "b525ad8bb5": "2 half squares / make *1 whole* square. | 3 halves = [1 and a half]. / 3 + 1 and a half / = [4 and a half] cm².",
+  "5cb1cd307b": "Whole squares first. / Then I *put parts together*. | The area is about [12] cm². / I circle [b].",
+  "fe69d4e64b": "I estimate *both* islands, / then compare. | A is about [12] cm². / B is about [20] cm². / [B] has the greater area.",
+  "0a85d83da0": "I put *part squares* / together. / An estimate is close. | Sentence 1 is [true]. / Sentence 2 is [false]. / Sentence 3 is [true].",
+  "4ea3996f41": "1 square is *100 m²*. / I multiply the squares / by 100. | 14 × 100 = [1,400]. / The park is about [1,400] m².",
+  "716eb53466": "1 square is *100 m²*. / I multiply the squares / by 100. | About [23] squares. / The lake is about [2,300] m²."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g1-describe-turns",
+ "lines": {
+  "a160e14c31": "Give the split: 6 is 1 and 5 is written. Student makes 10, then adds 5.",
+  "73a7c508a8": "Smaller: 1 ten and 4 ones (14) first. Then 3 tens and 4 ones.",
+  "90df32c7a9": "Prerequisite first: count the equal parts: 4. Then count the shaded parts: 3 of 4.",
+  "82694f53fe": "Say it first: count 5, 10, 15 together on fingers. Student says the next 2.",
+  "3cbcd5f736": "Say it first: half is 2 equal parts. Then ask of A, then B, are the 2 parts the same size?",
+  "4853812d18": "Say it first: hold up the left hand and say left. Then ask, which side is the pencil?",
+  "dd0e44ba0f": "Point: point to the short hand first. Ask, what number does it point to?",
+  "e6fc35b9c9": "Act it out: stand and turn all the way round. Say: a full turn. Then a quarter turn.",
+  "fe2ce5c391": "Act it out: turn all the way round. Ask, do you face the same way?",
+  "3325d7c2a7": "Fewer: say the size only: a quarter. Then trace the clock to find the way.",
+  "6c9eac9aa3": "Act it out: face the board, then turn to the back wall. Then draw the arrow.",
+  "e156f3938c": "Fewer: say the size only: a half. Then trace the arrow to find the way.",
+  "cfaa3341ae": "Prerequisite first: trace 12 to 3 on a clock: that is clockwise. Then draw the pencil.",
+  "fb103c0ce4": "Act it out: 2 students do a half turn, one each way. Ask, do they face the same way?",
+  "1fddb2b1bc": "Choice of 2: show only half and full. Ask, does it face the opposite way?",
+  "b2d5d4f52c": "Prerequisite first: trace a clock the way the hands go. Then ask, same way or other way?",
+  "5f18f039a3": "Act it out: turn all the way round. Ask, which way do you face? Then draw.",
+  "b63a59f059": "Fewer: say the size only: a quarter. Then the way: clockwise or not?",
+  "773e952bb4": "Fewer: find the way only. Trace the clock: is it the hands' way? Then true or false.",
+  "292d22f2a3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "47d97f904d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b91b694d6f": "Act it out: face the board, turn halfway round. Ask, which way do you face?",
+  "7fad71b326": "Pair it: up to right on a clock (12 to 3), then right to down (3 to 6).",
+  "7bc2937eb7": "Fewer: do the quarter turn clockwise only, up to right. Then try the other way: 9, 6, 3."
+ }
+}

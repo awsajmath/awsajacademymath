@@ -1,0 +1,31 @@
+{
+ "slug": "g5-compare-and-order-any-integers",
+ "scripts": {
+  "a2b189e5c9": "7 × 9 is 7 tens / *take away* 7. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "dc9d5693f6": "1 m is *100 cm*. / 3 m is 3 groups of 100. | 3 × 100 = [300]. / 3 m = [300] cm.",
+  "133a5c8c40": "Hundreds under hundreds. / I *exchange* 10 hundreds / for 1 thousand. | 1 + 9 = 10 hundreds. / 8,113 + 3,926 / = [12,039].",
+  "412cb9b724": "A *right angle* / is a square corner. | A rectangle has / [4] right angles.",
+  "147bb8bc47": "I line up the ones. / I compare from / the *greatest place*. | The tens decide: / 1 ten [<] 2 tens. / 45,312 [<] 45,321.",
+  "7a2263185e": "I line up the ones. / I compare from / the *greatest place*. | 96 thousands are the most. / Then 2 hundreds > 1 hundred. / [96,211] is the greatest.",
+  "75116dba96": "The digit's *place* / gives its value. / 7 digits: the first is millions. | The 7 is in / the [millions] place.",
+  "3ef12a3cf7": "I compare *places*, / not digits. / 132,812 has 1 hundred thousand. | 73,421 has [none]. / 132,812 is [greater].",
+  "8ec0fbd5f1": "I compare from / the *greatest place*. / 73,421 has no hundred thousands. | 73,421 [<] 132,812. / Tiny is [wrong].",
+  "0eed005bde": "I compare from / the *greatest place*. / The same places cannot decide. | 6 hundreds [>] 1 hundred. / 247,612 [>] 247,162.",
+  "a9444bedfb": "More digits / means *greater*. / 987,654 has 6 digits: least. | 1,345,000 is greatest. / The order is [C, D, A, B].",
+  "5ad01c75d0": "I compare from / the *greatest place*. / Millions, hundred thousands: same. | 8 ten thousands [>] 2. / 4,682,150 [>] 4,627,903.",
+  "77d7856489": "More digits / means *greater*. / 7 digits and 6 digits. | 3,218,000 [>] 399,875.",
+  "4fd1391a67": "I compare from / the *greatest place*. / The *thousands* decide. | 7 must be greater / than the digit. / The digit is [0 to 6].",
+  "9d9faeff7e": "I compare the *thousands* first, / then the hundreds. | 8,849, 8,611, / 6,190, 5,895. / The order is [A, C, B, D].",
+  "d2d22e6e3f": "More digits / means *greater*. / 9,999,999 + 1 = 10,000,000. | 7 digits and 8 digits. / It is [true].",
+  "570c0eefd3": "I line up the ones. / I compare from / the *greatest place*. | 6 thousands [>] 5 thousands. / 726,189 [>] 725,189.",
+  "7fb2c2a254": "I line up the ones. / I compare from / the *greatest place*. | 1 hundred [<] 2 hundreds. / 96,121 [<] 96,211.",
+  "a6ece30cc8": "Every place / is the *same*. | 4,597,093 [=] 4,597,093.",
+  "82ac8481c3": "I line up the ones. / I compare from / the *greatest place*. | 1 ten thousand [<] 8 ten thousands. / 3,218,000 [<] 3,281,000.",
+  "fd4f6c17ca": "More digits / means *greater*. / Least to greatest. | 342,110, 432,110, / 3,402,110, 3,420,011. / The order is [B, D, A, C].",
+  "c5d1c856d3": "More digits / means *greater*. / Least to greatest. | 651,300, 690,210, / 6,503,102, 6,550,021. / The order is [B, D, A, C].",
+  "703541037d": "I compare each / with 2,500,000 / from the *greatest place*. | I circle [2,500,001] / and [3,000,000].",
+  "cd6b44e5ea": "I compare from / the *greatest place*. / The millions are the same. | 0 hundred thousands, / then 0 ten thousands. / [b], 1,001,110 is least.",
+  "b79b527880": "*Ascending* means / least to greatest. / Mona's numbers get greater. | It is [ascending]. / Mona is [false].",
+  "dcafc7add0": "I compare from / the *greatest place*. / The *hundred thousands* decide. | The digit / must be greater than 6. / It is [7], [8] or [9]."
+ }
+}

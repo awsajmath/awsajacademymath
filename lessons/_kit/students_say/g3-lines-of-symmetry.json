@@ -1,0 +1,30 @@
+{
+ "slug": "g3-lines-of-symmetry",
+ "scripts": {
+  "dc5d308018": "*Multiply* is equal groups. / 8 groups of 4. | 4, 8, 12 ... 32. / 8 × 4 = [32].",
+  "48ad465eaa": "Right or left / changes the *first* number. | 2 + 3 = [5]. / (2, 3) moves to [(5, 3)].",
+  "386ee6c252": "QR 1 is *100 dh*. / 5 dh goes in the ones. | QR 2 is [200] dh. / 200 + 5 = [205] dh, / not 250.",
+  "00d23b7be3": "Ones under ones. / Not enough? / I *exchange* from the next place. | Ones: 13 − 8 = [5]. / Tens: 9 − 6 = [3]. / 503 − 268 = [235].",
+  "c546ad65ba": "A *line of symmetry* / is a fold line. / The 2 halves match. | The halves match. / I circle [Yes].",
+  "7f7eaef348": "*Diagonal* means slanted, / corner to corner. | I circle [C].",
+  "757133f5e9": "A *pentagon* has / 5 sides. | A pentagon has / [5] sides.",
+  "abfc30fc0c": "A *line of symmetry* / is a fold line. / Each half is a reflection. | A line of symmetry can be / [vertical], [horizontal] / or [diagonal].",
+  "77b2e721df": "*Equal parts* do not / always match. / The halves must match. | The corners do not meet. / Not a line of symmetry. / I circle [No].",
+  "24c02b8d7f": "A *line of symmetry* / can be diagonal. | The arms match. / It is a line of symmetry: [Yes].",
+  "7816687941": "A *square* folds / 4 ways. | Up and down, across, / and 2 corner to corner. / A square has [4] lines.",
+  "08e8a83d85": "A *line of symmetry* / is a fold line. / The 2 halves match. | I circle [A], [C] / and [E].",
+  "78c751bda4": "A *line of symmetry* / goes through the middle. / The halves match. | A, B and C: [vertical]. / D has [6] lines.",
+  "a781c783a3": "A *regular* shape has / as many lines as sides. | 3 sides, 3 lines. / 5 sides, 5 lines. / A hexagon has [6] lines.",
+  "7d2cda2efa": "Any line through / the *center* of a circle / is a line of symmetry. | A circle has [many] lines. / Tiny is [false].",
+  "c9be021674": "A *line of symmetry* / goes through the middle. | I draw [1] line / straight down / from the [top vertex].",
+  "dfeb608325": "A *square* folds / corner to corner. / The halves match. | It is a [diagonal] line. / I circle [Yes].",
+  "7091ed2f93": "A *regular* shape has / as many lines as sides. | 3 sides, so / [3] lines of symmetry.",
+  "126a9dc509": "The arms match / *corner to corner*. | The line of symmetry / is [diagonal].",
+  "d02a68b808": "A *line of symmetry* / is a fold line. / The 2 halves match. | I circle [A] and [C].",
+  "198aa21202": "A *rectangle* folds / up and down / and across. | Corner to corner: no. / A rectangle has [2] lines. / I circle [c].",
+  "1cebfc6ebf": "Each square needs a *partner*, / the same distance / from the line. | I count to the line, / then the same on the other side. / [12] squares are shaded.",
+  "f1cffa2a93": "I count the lines / on each shape. / More than *1*? I circle it. | Rectangle [2], square [4], / octagon [8]. / I circle [A], [C] and [E].",
+  "04b88a4406": "A *regular* shape has / as many lines as sides. | 8 sides, so / [8] lines of symmetry.",
+  "48efa597c3": "A *line of symmetry* / goes through the middle. / The halves match. | A: any line through the [center]. / B: [vertical]. / C: [vertical] or [horizontal]."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "k-near-doubles",
+ "scripts": {
+  "ff8e4bbca0": "The *last number* / tells how many. | There are [8].",
+  "567c30ac6e": "A circle is *round*. / It has no corners. | The circle is / [the 1st shape].",
+  "30549b55d4": "After 89 / I make a *new ten*. | After 89 comes [90].",
+  "39d18378e3": "The *tens* decide. / 5 tens is more / than 1 ten. | [51] is greater / than 15.",
+  "e21b9f9ee1": "4 and the *same again*. | Double 4 is [8].",
+  "221c6fceb2": "*1 more* is / the next number. | 1 more than 6 / is [7].",
+  "eea6f7292e": "*1 less* is / the number before. | 1 less than 9 / is [8].",
+  "01594769fb": "A *near double* is / a double and 1 more. | Double 3 is 6. / 1 more is [7]. / 3 + 4 = [7].",
+  "75f5303b78": "3 + 4 is / *double 3* / and 1 more. | 3 + 3 = [6]. / 1 more: 3 + 4 = [7].",
+  "b2f2a1fd49": "5 + 6 is / *double 5* / and 1 more. | 5 + 5 = [10]. / 1 more: 5 + 6 = [11].",
+  "0dc187d9b3": "2 + 3 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 2 + 3 = [5].",
+  "029dc26b50": "4 + 5 is / *double 4* / and 1 more. | 4 + 4 = [8]. / 1 more: 4 + 5 = [9].",
+  "364fc66560": "6 + 7 is / *double 6* / and 1 more. | Double 6 is 12. / 6 + 7 = [13], not 12. / It is [false].",
+  "dd17d962da": "A *near double* has / 2 numbers 1 apart. | 3 and 4 are 1 apart. / I circle [3 + 4].",
+  "05aa8e6b81": "1 + 2 is / *double 1* / and 1 more. | 1 + 1 = [2]. / 1 more: 1 + 2 = [3].",
+  "b67f6f0183": "3 + 2 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 3 + 2 = [5].",
+  "763c61cfdb": "8 + 9 is / *double 8* / and 1 more. | 8 + 8 = [16]. / 1 more: 8 + 9 = [17].",
+  "cd7cfd56a1": "7 + 8 is / *double 7* / and 1 more. | 7 + 7 = [14]. / 1 more: 7 + 8 = [15].",
+  "4f6bb38dc1": "5 + 4 is / *double 4* / and 1 more. | 4 + 4 = [8]. / 1 more: 5 + 4 = [9].",
+  "8f8ab2fda7": "A *near double* has / 2 numbers 1 apart. | [2 + 3] and [6 + 7] / are near doubles.",
+  "43693bfd69": "7 + 6 is / *double 6* / and 1 more. | 6 + 6 = [12]. / 1 more: 7 + 6 = [13].",
+  "11b31f29ee": "9 + 10 is / *double 9* / and 1 more. | 9 + 9 = [18]. / 1 more: 9 + 10 = [19].",
+  "ca4b50ac11": "Is 10 / *double 4* / and 1 more? | 4 + 4 = 8. / 1 more is [9], not 10. / It is [false].",
+  "a3c980972e": "*Double 7* is 14. / 1 more is 15. | 7 + 7 = [14]. / 1 more is [15]. / It is [true]."
+ }
+}

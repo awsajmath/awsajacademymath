@@ -1,0 +1,30 @@
+{
+ "slug": "g4-estimate-angles",
+ "scripts": {
+  "b5acfa3499": "9 × 7 is / 1 *group of 7* less / than 10 × 7. | 70 − 7 = [63]. / 9 × 7 = [63].",
+  "69f9f808d8": "*Half* of 6 sixths / is 3 sixths. | 1 half = [3 sixths]. / I circle [3 sixths].",
+  "e1d910b13f": "682 is between / 600 and 700. / It is past *650*. | 682 rounds / to [700].",
+  "95ea517138": "I *count up* / from 375 to 800. | 375 + 25 = 400. / 400 + 400 = 800. / 800 − 375 = [425].",
+  "27bfcc7392": "It is wider / than a *right angle*. | The angle is [obtuse].",
+  "d01d853e16": "*Half* of 90 / is 45. | 90 ÷ 2 = [45].",
+  "5651dcc8e9": "A right angle / and *half* a right angle. | 90 + 45 = [135].",
+  "37e9d27487": "An *estimate* is / a sensible guess. / I find the closest benchmark. | The benchmarks are / [45]°, [90]°, / [135]° and [180]°.",
+  "eed810a1b6": "It is a bit less / than a *right angle*. | It is about [70]°. / I circle [b].",
+  "e8b09143cf": "The line cuts / 90° into / 2 *equal parts*. | 90 ÷ 2 = [45]. / Angle a is about [45]°.",
+  "853193be66": "A right angle / and *half* a right angle. | 90 + 45 = [135]. / It is about [135]°.",
+  "cc529e7027": "It is nearly / a *straight line*. / A bit less than 180°. | It is about [165]°.",
+  "e0162bf31d": "It is a bit more / than a *right angle*. | It is about [100]°. / I circle [b].",
+  "906b670b67": "An *acute* angle / is less than 90°. | 150° is [false]. / It is about [30]°.",
+  "2b4250cd86": "A *reflex* angle / is more than 180°. / This is a bit less than 270°. | It is about [260]°. / I circle [c].",
+  "040d9eb3c6": "It is a bit less / than *45°*. | It is about [40]°. / I circle [a].",
+  "6a58f0bc56": "It is *obtuse*, / between 90° and 135°. | It is about [120]°. / I circle [b].",
+  "04f268125c": "It is a *very small* turn. | It is about [10]°. / I circle [a].",
+  "6e1234ce53": "It is a bit less / than a *right angle*. | It is about [80]°.",
+  "88bc863ff1": "It is *obtuse*, / between 135° and 180°. | It is about [150]°.",
+  "66567235cd": "170° is a bit less / than a *straight line*. | I draw an [obtuse] angle, / nearly [flat].",
+  "62587bd773": "It is *obtuse*, / a bit more than 135°. | It is about [140]°. / I circle [c].",
+  "8a946d61e9": "A *right angle* is 90°. / I check each angle. | [A] and [C] / are about 90°.",
+  "cc50c7c49e": "An *obtuse* angle / is more than 90°. / 60° is acute. | The angle is [more] / than 90°. / It is about [120]°.",
+  "79643bdddb": "It is *acute*, / less than 45°. | It is about [30]°."
+ }
+}

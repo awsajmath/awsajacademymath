@@ -1,0 +1,31 @@
+{
+ "slug": "g5-solve-2-step-equations",
+ "scripts": {
+  "a802e76717": "9 sevens is / 10 sevens *take away* 1 seven. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "c0d1c6e046": "*3a* means 3 groups of a. / a is 5. | 3 × 5 = 15. / 15 + 2 = [17].",
+  "cb6ec1bafc": "1 fourth means / 1 of *4 equal parts*. | 80 ÷ 4 = [20].",
+  "ae2fd340c4": "I multiply *each place*, / then add. | 6,000 + 1,200 + 18 / = [7,218].",
+  "a19c75d65b": "1 fourth means / 1 of *4 equal parts*. | 80 ÷ 4 = [20].",
+  "239c9e1fdc": "*Subtract undoes* add. / The inverse of + 4: − 4. | 20 − 4 = [16]. / a = [16].",
+  "dbf999aa68": "3a means 3 × a. / *Divide undoes* multiply. | 30 ÷ 3 = [10]. / a = [10].",
+  "e9fd6e0637": "*Subtract undoes* add. | 10 + 5 = 15. / 15 − 5 = 10. / The inverse is [b) − 5].",
+  "fe3d9c396e": "An *equation* is balanced. / I do the same / to *both sides*. | 2s + 2 = 10. / Subtract 2 from both sides: / 2s = [8].",
+  "1d74c3e394": "I *undo* the + 2 first, / then the × 2. / It stays level. | 10 − 2 = 8. / 2s = [8]. / s = [4].",
+  "6ba3e02fca": "I remove the 3 / *first*. / Then I share into 3 parts. | 21 − 3 = 18. / 3x = [18]. / x = [6].",
+  "d911b488a0": "4 was taken away. / I *add 4* / to both sides first. | 36 + 4 = 40. / 4t = [40]. / t = [10].",
+  "b2ec65ff26": "I take 4 away / from *both sides*. / Then I share into 2 cups. | 16 − 4 = 12. / 2y = [12]. / y = [6].",
+  "3c1a6c0bb7": "I remove the 10 / *first*. / Then I share into 3 parts. | 46 − 10 = 36. / 3b = [36]. / b = [12].",
+  "40dced8c1f": "I *undo* the + 1 first, / then the × 5. | 31 − 1 = 30. / 5x = [30]. x = [6]. / I circle [a].",
+  "ead22c5aa8": "6 was added last, / so I *subtract 6 first*. | 2x = [14]. x = [7]. / 2 × 7 + 6 = 20. / Tiny is [false].",
+  "49b4a75199": "I *undo* the + 2 first, / then the × 3. | 14 − 2 = 12. / 3x = [12]. / x = [4].",
+  "9e8dde2411": "I remove the 9 / *first*. / Then I share into 2 parts. | 21 − 9 = 12. / 2a = [12]. / a = [6].",
+  "b6f6832797": "I take 2 away / from *both sides*. / Then I share into 3 cups. | 17 − 2 = 15. / 3n = [15]. / n = [5].",
+  "4ac7c699df": "2 was taken away. / I *add 2* / to both sides first. | 46 + 2 = 48. / 10g = [48]. / g = [4.8].",
+  "d4cdae62a7": "I *substitute* 4 for x. / Both sides must be equal. | [2x + 1 = 9], / [3x − 2 = 10] / and [4x − 6 = 10].",
+  "bf8fceb00d": "*Perimeter* is 2 lengths / and 2 widths. / I undo one step at a time. | 30 ÷ 2 = 15. / x = [7]. / Area = 15 × 5 = [75].",
+  "00e434dea2": "I *undo* the + 4 first, / then the × 3. | 19 − 4 = 15. / 3b = [15]. / b = [5].",
+  "1e4a180878": "Doubles it is 2n. / Adds 3 is + 3. / I *undo* the + 3 first. | [2n + 3] = 15. / 2n = [12]. / n = [6].",
+  "fe919096ee": "Alex is y. / Brett is y + 3. / I *undo* the + 3 first. | 2y + 3 = 25. / 2y = [22]. y = [11]. / Brett is [14].",
+  "279af9fd1e": "The *equal sign* works / both ways. / I undo the + 2 first. | 26 − 2 = 24. / 4b = [24]. b = [6]. / 4 × 6 + 2 = 26."
+ }
+}

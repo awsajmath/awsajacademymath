@@ -1,0 +1,31 @@
+{
+ "slug": "g5-nets-of-3d-shapes",
+ "scripts": {
+  "4a4a024a64": "*Divide* undoes multiply. | 6 × 8 = 48, / so 48 ÷ 6 = [8].",
+  "51169a4a96": "1 fourth is 1 of / *4 equal parts*. | 80 ÷ 4 = [20]. / 1 fourth of 80 = [20].",
+  "cd9315f528": "The rule is *add 4*. | 19 + 4 = [23].",
+  "61f10884b3": "The *mean* shares / the total equally. | 4 + 6 + 8 = [18]. / 18 ÷ 3 = [6]. / The mean is [6].",
+  "c94f247509": "1 fourth is 1 of / *4 equal parts*. | 80 ÷ 4 = [20]. / 1 fourth of 80 = [20].",
+  "7370462b71": "A cube has / top, bottom and *4 sides*. / Some faces are hidden. | 3 I see + 3 hidden. / A cube has [6] faces.",
+  "936d75c04f": "A *triangular prism* / has a triangle at each end. / Rectangles are between. | It is a [triangular prism].",
+  "d4935a677e": "Every face of a cube / is a *square*. | The faces are [squares].",
+  "31a5450edd": "A *net* folds / into a 3D shape. / Each square is 1 face. | A cube has 6 faces. / Its net has [6] squares.",
+  "4eb8913e76": "A cube has *6 square faces*. / The net folds / with no overlap. | [A] and [C] are nets / of a cube.",
+  "b1d9934c45": "3 rectangles fold / into a *tube*. / 2 triangles close the ends. | It makes a [triangular prism].",
+  "c11d0dc93a": "A cube has *6 faces*. / This net has 5 squares. | 1 face is missing. / Tiny is [false].",
+  "487c3daf6f": "4 triangles fold up / and *meet at a point*. / 1 square is the base. | It is a [square-based pyramid]. / I circle [b].",
+  "fa3205ce75": "Not all faces are squares, / so it is a *cuboid*. | The net has [6] faces. / It makes a [cuboid].",
+  "0eaa8c4ef8": "A cube has *6 square faces*. / The net folds / with no overlap. | [A] and [C] are nets / of a cube.",
+  "d61e141aec": "6 faces, / *not all squares*: / a cuboid. | It makes a [cuboid]. / I circle [b].",
+  "ee138d0963": "Each square / is *1 face*. | The net has [6] squares. / The shape has [6] faces.",
+  "96cab4538c": "A cube has *6 square faces*. / The net folds / with no overlap. | [B] and [C] are nets / of a cube.",
+  "fdb3cc5c16": "A square-based pyramid / has 1 square / and *4 triangles*. | This net has [3] triangles. / Tiny is [false].",
+  "46473be800": "A cube has / *6 square faces*. | The net of a cube / has [6] squares.",
+  "85a394e487": "6 faces, / *not all squares*: / a cuboid. | It makes a [cuboid]. / I circle [b].",
+  "3c4b070833": "1 triangle is the base. / 3 triangles fold up / to a *point*. | It is a [triangular-based pyramid]. / I circle [a].",
+  "af02dce2e9": "6 faces, / *not all squares*: / a cuboid. | It makes a [cuboid]. / I circle [b].",
+  "e90555534b": "A triangular prism / has 3 rectangle faces / and *2 triangle ends*. | [3] rectangles / and [2] triangles.",
+  "3ba57c536a": "A square base, / 4 triangles / *meet at a point*. | It is a [square-based pyramid]. / I circle [B].",
+  "6175f2581e": "A cube has *6 square faces*. / The net folds / with no overlap. | 4 in a row, / 1 above and 1 below. / It folds into a [cube]."
+ }
+}

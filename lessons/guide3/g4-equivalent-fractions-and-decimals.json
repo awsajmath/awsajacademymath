@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we write halves, fourths (quarters) and fifths as decimals.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to write hundredths as a fraction and as a decimal.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1/2 = ___ hundredths?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1/2 = ___ hundredths?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How do we write 1/2 as a decimal?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "2 times 50 makes 100, so multiply the top by 50 too.",
    "ask": "What is 1/2 as a decimal?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "4 times 25 makes 100, so do the same to the top.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "1 fifth is 0.2, so 3 fifths is 3 times 0.2.",
    "ask": "What is 3/5 as a decimal?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "4 times 25 makes 100, so multiply the top by 25 too.",
    "ask": "What is 3/4 as a decimal?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "The line from 0 to 1 has 5 equal intervals.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Multiply the top and the bottom by 5.",
    "ask": "What is 3/20 as a decimal?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Change each fraction to hundredths first.",
    "ask": "Which decimal matches each fraction?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Multiply the top and bottom by 2 to get tenths.",
    "ask": "How many tenths is 2/5?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Each jump on the line is 1/4, which is 0.25.",
    "ask": "What decimal is 3/4?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Multiply the top and bottom by 5 to get hundredths.",
    "ask": "How many hundredths is 9/20?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Change 1/5 to tenths first: 1/5 is 2/10.",
    "ask": "What decimal is 1/5?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Change each fraction to hundredths first.",
    "ask": "Which decimal matches each fraction?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "1 fifth is 0.2, so 4 fifths is 4 × 0.2.",
    "ask": "What is 4/5 as a decimal?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Change 3/4 into hundredths first.",
    "ask": "Which decimal is equal to 3/4?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Equivalent means the same value.",
    "ask": "How do you write 0.5 as a fraction in 2 ways?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's make 1/4 into hundredths.",
    "ask": "What is 1/4 as a decimal?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Count the equal intervals from 0 to 1.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {

@@ -1,0 +1,30 @@
+{
+ "slug": "g1-add-to-the-next-10",
+ "lines": {
+  "9dd0c52913": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 8 + 2.",
+  "88e5d3215f": "Smaller: 2 rods first (20). Then 4 rods.",
+  "dfa5cb98ab": "Smaller: compare 5 tens and 8 tens first (50 and 80). Then 58 and 85.",
+  "9ef519802c": "Prerequisite first: 6 + 3 = 9. Then say it as tens: 6 tens + 3 tens.",
+  "98cba9ee09": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 and what?",
+  "33e9f89175": "Smaller: the ones in 17 first. Then the ones in 57.",
+  "5e8c0a659d": "Prerequisite first: count 10, 20, 30, 40, 50. Then ask, which ten comes after 43?",
+  "7e5af455fb": "Prerequisite first: 3 and 7 make 10. Then 43 + 7.",
+  "092b8f62a2": "Fewer: do 6 + 4 = 10 only. Then 16 + 4.",
+  "a5afdd3412": "Give the fact: 3 and 7 make 10 is written. Student finds 43 + ? = 50.",
+  "2d1ccb2a33": "Prerequisite first: 7 + ? = 10. Then 57 + ? = 60.",
+  "48b89c1817": "Prerequisite first: 4 + ? = 10. Then 84 + ? = 90.",
+  "c6dccdeb27": "Fewer: find the next 10 after 37 only. Then the missing number.",
+  "91c0bd8fbb": "Prerequisite first: 2 + 8 = 10. Then ask, yes or no, 72 + 8 = 80?",
+  "6edc6d2d97": "Prerequisite first: ? + 6 = 10. Then ? + 26 = 30.",
+  "83d90bf5d9": "Fewer: do 8 + 2 = 10 only. Then 28 + 2.",
+  "c55821137d": "Prerequisite first: 2 + ? = 10. Then 32 + ? = 40.",
+  "0bacdc32ee": "Fewer: write 1 more fact only (34 + 6 = 40). Ask, what is the same?",
+  "0c48e6d69c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "51e7a8bedb": "Prerequisite first: 4 + ? = 10. Then 64 + ? = 70.",
+  "e28bef43b5": "Fewer: do 2 of the 4. Say the bond to 10 for each ones digit first.",
+  "be35a6083a": "Prerequisite first: 6 + ? = 10. Then ask, yes or no, 56 + 5 = 60?",
+  "59bf60c8ec": "Give the fact: 3 and 7 make 10 is written. Student finds ? + 53 = 60.",
+  "499a5df2ee": "Choice of 2: show only a) 4 and b) 6. Do 4 + ? = 10 first.",
+  "d5a538082d": "Fewer: do 27 and 16 only. Count in 10s to find the next 10."
+ }
+}

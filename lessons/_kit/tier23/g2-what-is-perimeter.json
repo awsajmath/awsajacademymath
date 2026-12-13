@@ -1,0 +1,29 @@
+{
+ "slug": "g2-what-is-perimeter",
+ "lines": {
+  "2feb203993": "Smaller: 5 + 5 first (10), then add two more 5s.",
+  "6ccd63a746": "Prerequisite first: double 3 is 6. Then double 3 tens is 6 tens.",
+  "9863c06b1f": "Prerequisite first: make 7 counters in pairs. Is 1 left over? Then 47.",
+  "8b7b79b47b": "Prerequisite first: 8 − 4 = 4. Then 8 tens − 4 tens.",
+  "8f2fdfc054": "Smaller: double 3 first (3 + 3), then double 6.",
+  "ea7b7d70df": "Smaller: count the sides of a triangle first (3), then the rectangle.",
+  "cfd2a9ce7e": "Smaller: count the sides of a square first (4), then the pentagon.",
+  "d3ae88683d": "Act it out: walk a finger all the way around the rectangle, saying each side: 4, 2, 4, 2.",
+  "d9183beff7": "Act it out: trace A and B with a finger. Ask, did you get back to the start?",
+  "aded5ec829": "Partly done: 2 + 2 = 4 is written. Student adds the other 2 sides.",
+  "984cf0269a": "Smaller: a 1 by 1 square first (4 cm). Then this shape.",
+  "8b7ad2f05b": "Give the first step: 5 + 3 = 8 is written. Student adds the other 2 sides.",
+  "d3e6d353fe": "Smaller: a 2 by 1 rectangle first (6 cm). Then the L shape.",
+  "43fd3b8c36": "Fewer: check A and B only. Trace each: gap or no gap?",
+  "d1b15ad4cf": "Smaller: a square with sides of 1 cm first (4 cm). Then 3 cm.",
+  "3f15dde81d": "Give the first step: 4 + 3 = 7 is written. Student adds 5.",
+  "75a67046f9": "Partly done: the rectangle is drawn with 6, 4, 6, 4 on the sides. Student adds.",
+  "15e251e7e0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9eda6e0b06": "Smaller: a 1 by 1 square first (4 cm). Then 2 by 2.",
+  "b82c8e24db": "Choice of 2: show only A and B. Trace each: gap or no gap?",
+  "3dc95301af": "Give the first step: the long sides 4 + 4 = 8 are written. Student adds the short sides.",
+  "e843236640": "Prerequisite first: dot each side on the edge and count: 10. Then ask, did Max count the edge?",
+  "d92ea30ba6": "Partly done: a 2 by 2 square is started on the grid. Student finishes it and counts the edge.",
+  "2f92a7c50c": "Choice of 2: gap or no gap? Then ask, can you go all the way around?"
+ }
+}

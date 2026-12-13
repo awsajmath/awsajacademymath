@@ -357,13 +357,16 @@ def dbar(cats, a, b_, step, top, key=("A", "B"), cols=("#2f6fd1", "#f2a33a"), yl
 
 
 # ---------------------------------------------------------------- protractor
-def protractor(deg, rot=0, R=200, fs=18, arms=True, label=None, ghost=None):
+def protractor(deg, rot=0, R=230, fs=18, arms=True, label=None, ghost=None):
     """a protractor (semicircle, two scales: outer 0 on the left, inner 0 on the right) with its center on the vertex,
-    the base along the arm at rot = 0 (the right arm on the inner 0). The second arm at deg (counterclockwise)."""
+    the base along the arm at rot = 0 (the right arm on the inner 0). The second arm at deg (counterclockwise).
+    Picture fixes (G5): a bigger protractor (R 200 -> 230) so the inner numbers do not run together, and the numbers
+    are drawn over the red arms with a white outline, so an arm never strikes through the number it points to."""
     pad = 34
     cx, cy = pad + R, pad + R + 4
     b = (f'<path d="M{cx - R},{cy} A{R},{R} 0 0 1 {cx + R},{cy} Z" fill="#eaf3fc" fill-opacity="0.85" stroke="{INK}" stroke-width="2.4" data-cell="0"/>'
          f'<path d="M{cx - R * .62},{cy} A{R * .62},{R * .62} 0 0 1 {cx + R * .62},{cy}" fill="none" stroke="#8a9bb0" stroke-width="1.4"/>')
+    nums = ""
     for d in range(0, 181):
         a = math.radians(d)
         ln = 16 if d % 10 == 0 else (10 if d % 5 == 0 else 5)
@@ -374,14 +377,15 @@ def protractor(deg, rot=0, R=200, fs=18, arms=True, label=None, ghost=None):
             ro, ri = R - 32, R - 62
             fo = min(fs, round(0.86 * ro * math.pi / 18 / 1.68, 1))           # assessment fix 7: 3-digit numbers fit a 10 degree step
             fi = min(fs - 3, round(0.86 * ri * math.pi / 18 / 1.68, 1))
-            b += T(cx + ro * math.cos(a), cy - ro * math.sin(a) + fo * .36, 180 - d, fo, w="700")          # outer: 0 at left
-            b += T(cx + ri * math.cos(a), cy - ri * math.sin(a) + fi * .36, d, fi, w="400", fill=BLU)    # inner: 0 at right
+            nums += T(cx + ro * math.cos(a), cy - ro * math.sin(a) + fo * .36, 180 - d, fo, w="700")          # outer: 0 at left
+            nums += T(cx + ri * math.cos(a), cy - ri * math.sin(a) + fi * .36, d, fi, w="400", fill=BLU)    # inner: 0 at right
     if arms:
         a1 = math.radians(deg)
         L_ = R + 24
         b += (f'<line x1="{cx}" y1="{cy}" x2="{cx + L_}" y2="{cy}" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>'
               f'<line x1="{cx}" y1="{cy}" x2="{cx + L_ * math.cos(a1):.1f}" y2="{cy - L_ * math.sin(a1):.1f}" stroke="{RED}" stroke-width="5" stroke-linecap="round"/>')
     b += f'<line x1="{cx - R}" y1="{cy}" x2="{cx + R}" y2="{cy}" stroke="{INK}" stroke-width="2"/>'
+    b += f'<g stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">{nums}</g>'
     b += f'<circle cx="{cx}" cy="{cy}" r="6" fill="{INK}" data-cell="0"/>'
     if label:
         b += T(cx, cy + 34, label, fs + 8, fill=RED)

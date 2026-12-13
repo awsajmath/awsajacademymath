@@ -1,0 +1,29 @@
+{
+ "slug": "g1-add-two-2-digit-numbers-across-a-10",
+ "lines": {
+  "a272396375": "Give the split: 4 is 2 and 2 is written. Student does 12 − 2, then 10 − 2.",
+  "cb5294940b": "Smaller: 1 ten and 3 ones first. Then 6 tens and 3 ones.",
+  "90d92b569c": "Choice of 2: show only the square and a triangle. Ask, which has 4 corners?",
+  "4e9a4f00f3": "Give the split: 6 is 3 and 3 is written. Student makes 10, then adds 3.",
+  "9fb5494e93": "Prerequisite first: 5 + 5 = 10. Then 5 + 6 is 1 more.",
+  "6c7e52a2ea": "Smaller: 1 ten and 1 one (11) first. Then 14.",
+  "37ca302b6e": "Fewer: add the ones only (5 + 1). Then the tens.",
+  "e9432997ca": "Prerequisite first: 11 ones is 1 ten and 1 one. Then 36 + 25.",
+  "78b47fed9f": "Smaller: 11 ones first (1 ten and 1 one). Then 14 ones.",
+  "70758f916c": "Give the first step: 5 + 7 = 12, 1 ten and 2 ones, is written. Student adds the tens.",
+  "5652b95e41": "Prerequisite first: 8 + 4 = 12 alone, say 1 ten and 2 ones. Then 38 + 24.",
+  "ffab3d4320": "Fewer: do 27 + 46 only. Add the ones, then ask, 10 or more?",
+  "17d25a4445": "Prerequisite first: 8 + 9 = 17 alone. Ask, 10 or more? Then 28 + 19.",
+  "a9cab7524b": "Give the first step: 6 + 7 = 13 is written, 3 in the ones. Student adds the tens.",
+  "a51223192f": "Smaller: 10 ones first (1 ten). Then 12 ones.",
+  "273032f89c": "Choice of 2: 311 or 41? Then add the ones: 6 + 5.",
+  "0fb787cd7a": "Partly done: 19 + _3 = 62 is given. Student finds the missing tens digit.",
+  "6075a572e6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9123d167a4": "Give the first step: 7 + 5 = 12, 1 ten and 2 ones, is written. Student adds the tens.",
+  "99e73e3df5": "Prerequisite first: 8 + 4 = 12 alone, say 1 ten and 2 ones. Then 18 + 64.",
+  "3f65678257": "Fewer: do 16 + 47 only. Then ask, will 46 + 17 be the same?",
+  "ba6b9ac318": "Fewer: do 28 + 6 only, with 8 + 6 = 14 first. Then 34 + 50.",
+  "6bb5cf731f": "Give the fact: 46 + 27 = 73 is written. Student checks it, then says yes or no.",
+  "92e2f68d7a": "Fewer: do 27 + 35 only. Add the ones, then ask, 10 or more?"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "k-understand-10",
+ "lines": {
+  "2e1a6cb5c2": "Smaller: 2 + 1 first, then 4 + 1. Say 1 more is the next number.",
+  "f7c0d89fb4": "Smaller: compare 2 and 5 first. Then 6 and 9.",
+  "f4c6eeaf3b": "Smaller: 3 take away 1 first, then 6 take away 2.",
+  "91260aaeea": "Choice of 2: show only the rectangle and a triangle. Ask, which has 4 sides?",
+  "03bf1808e2": "Smaller: see 3 dots first, then 5. Say it without counting.",
+  "3b900b95b9": "Prerequisite first: say the top row is 5. Then count on 6, 7, 8.",
+  "d730decaf0": "Smaller: count 5 stars first, then all 9. Say the last number.",
+  "53ce062c63": "Say it first: echo empty and full with hands. Then say a full frame is 10.",
+  "18f741a576": "Choice of 2: show a full frame and a frame with 1 gap. Ask, which is full?",
+  "17b174ad12": "Give the first step: red is 4 is written. Student counts on the yellow to 10.",
+  "0d819b9713": "Smaller: count 5 loose counters first, moving each one. Then 10.",
+  "807d101422": "Give the fact: 7 and 3 make 10. Student says how many.",
+  "0a581a9070": "Choice of 2: full or not full? Point to the empty space first.",
+  "060de75aea": "Give the first step: top row is 5 is written. Student counts on to 10.",
+  "cbb2df374b": "Prerequisite first: say each counter is 1 one. Then ask, 10 ones or 10 tens?",
+  "9ba19bcda2": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 6 and 4.",
+  "6e2ed57025": "Choice of 2: full or not full? Point to the empty spaces first.",
+  "afa92559b2": "Choice of 2: full or not full? Point to each row first.",
+  "7e451febfe": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "455a2157ce": "Choice of 2: full or not full? Point to the empty space first.",
+  "42ae8d7e41": "Give the first step: top row is 5 is written. Student counts on to 10.",
+  "b90751e216": "Point: touch any empty space first. Ask, which frame has none?",
+  "609bca1cbe": "Give the first step: red is 3 is written. Student counts on the yellow to 10.",
+  "68da3e5925": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 7 and 3.",
+  "f87c22c0cf": "Fewer: check A and C only (full or not). Then count B.",
+  "5deadee284": "Give the fact: 1 and 9 make 10. Student draws 9.",
+  "34291bb3ec": "Smaller: 5 and 3 first (8). Then add 2.",
+  "72e0863281": "Smaller: count 5 cubes first, then all 10. Say 10 ones make 1 ten."
+ }
+}

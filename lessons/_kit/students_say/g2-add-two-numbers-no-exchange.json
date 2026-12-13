@@ -1,0 +1,29 @@
+{
+ "slug": "g2-add-two-numbers-no-exchange",
+ "scripts": {
+  "dd24f2eecf": "Start at the *greater* number. / Count on 3. | 7, 8, 9. / 6 + 3 = [9].",
+  "bd5e2e2bab": "Count the *10s* first. / Then count on. | 10, 20, 25, 26. / There are [26] dirhams.",
+  "63e6e18f1f": "The digit's *place* / gives its value. | 2 hundreds, 4 tens, 3 ones / is [243].",
+  "e88492de0d": "I add *tens* to tens. / The hundreds and ones stay. | 4 tens + 2 tens / = [6] tens. / 340 + 20 = [360].",
+  "97cef4c8cc": "The digit's *place* / gives its value. | 345 is [3] hundreds, / [4] tens / and [5] ones.",
+  "eebf8f9747": "Parts make the *whole*. | 4 and [5] / make 9.",
+  "7001fc7f69": "Ones under ones, / *tens under tens*. | 3 + 3 = [6] ones. / 4 + 2 = [6] tens. / 43 + 23 = [66].",
+  "29e516c964": "Ones under ones, / tens under tens. / I add the *ones* first. | 2 + 7 = [9] ones. / 212 + 147 = [359].",
+  "e8dbb7bc00": "Ones join ones. / *Tens join tens*. | 9 ones, 5 tens, / 3 hundreds. / 212 + 147 = [359].",
+  "cb96fed2c1": "A 10 counter / goes in the *tens*. | 4 ones, 6 tens, / 5 hundreds. / 351 + 213 = [564].",
+  "68f562142d": "32 has *no hundreds*. / Ones under ones. | Tiny is [not correct]. / 425 + 32 = [457].",
+  "d122a126de": "0 tens is still / a *place*. | 0 + 0 = [0] tens. / 206 + 503 = [709].",
+  "44257148c2": "Each brick is the *total* / of the 2 bricks under it. | 314 + 121 = [435]. / 121 + 420 = [541]. / 435 + 541 = [976].",
+  "ef6fe4f7e8": "Each *column* / is its own addition. | 2 + [3] = 5. / [6] + 3 = 9. / 652 + 333 = [985].",
+  "4f9021d14f": "Ones under ones, / *tens under tens*. | 34 + 53 = [87]. / 711 + 140 = [851].",
+  "60eded00c1": "53 is 5 tens, 3 ones. / *Ones under ones*. | 624 + 53 = [677]. / 405 + 361 = [766].",
+  "c7b1dae3f0": "Each *column* / is its own addition. | 5 + [4] = 9. / [6] + 2 = 8. / 615 + 204 = [819].",
+  "6a0bb7381e": "Ones under ones, / *tens under tens*. | 7 ones, 7 tens, / 7 hundreds. / 345 + 432 = [777].",
+  "02c0cca73a": "The *total* is / the 2 parts together. | 230 + 169 = [399]. / The bus drives [399] km.",
+  "60bf29ea3b": "Ones join ones. / *Tens join tens*. | 7 ones, 6 tens, / 5 hundreds. / 362 + 205 = [567].",
+  "c2f42ad878": "Each brick is the *total* / of the 2 bricks under it. | 121 + 203 = [324]. / 203 + 42 = [245]. / 324 + 245 = [569].",
+  "052c28d2d9": "The 0 keeps / each digit in its *place*. | 0 + 9 = [9] ones. / 480 + 309 = [789].",
+  "fe2fcec502": "The parts change places. / The *whole stays* the same. | 432 + 215 = [647]. / 215 + 432 = [647]. / [Yes], the same.",
+  "342a15a109": "Every column is / *less than 10*. | 524 + 373 = [897]. / Exchange? [No]."
+ }
+}

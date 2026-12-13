@@ -1,0 +1,30 @@
+{
+ "slug": "g4-read-and-plot-coordinates",
+ "scripts": {
+  "4687a1b73d": "8 × 7 is 5 sevens / and *3 more* sevens. | 35 + 21 = [56]. / 8 × 7 = [56].",
+  "33e686ae26": "*8 equal parts* / make 1 whole. | 1 whole is [8] eighths.",
+  "305b592a0d": "I add the *tens*, / then the ones. | 20 + 50 = 70. / 70 + 5 = [75]. / It is QR [75].",
+  "54d06adcf7": "Halfway is 550. / 567 is *past halfway*. | 567 rounds / to [600].",
+  "df3197599e": "The *origin* is / where the axes meet. | The origin is [(0, 0)].",
+  "1cf8f535fb": "The *second* number is y: / how far up. | In (5, 7), y = [7].",
+  "a85c499f4c": "*Across* first, then up. | 6 across, 8 up / is [(6, 8)].",
+  "37b711da77": "*Across* first, then up. / Each pair names / one point. | 2 across, 4 up. / A is [(2, 4)].",
+  "71a47019e7": "*Across* first, then up. | 2 across, 4 up. / A is [(2, 4)].",
+  "ada5d24be5": "The *order* matters. / Across first, then up. | A is [(4, 9)]. / B is [(9, 4)].",
+  "68680db47c": "*Across* first, then up. / 0 across: on the y-axis. / 0 up: on the x-axis. | (0, 6) is on the [y-axis]. / (9, 0) is on the [x-axis].",
+  "c64e94fbaa": "The *y-coordinate* / stays the same. / It is a horizontal line. | y is [4] every time. / For example, [(7, 4)] / and [(9, 4)].",
+  "2bca2692a1": "The *x-coordinate* / stays the same. / It is a vertical line. | A is [(2, 4)]. / B is [(2, 8)].",
+  "4d8a18b351": "D is *above* A: x = 2. / D is level with C: / y = 7. | D is [(2, 7)].",
+  "a44be0c418": "*Across* first, then up. / The order matters. | P is 5 across, 4 up. / P is [(5, 4)]. / I write [No].",
+  "4335b4ea67": "*Across* first, then up. | A is [(1, 7)]. / B is [(6, 9)]. / C is [(8, 2)].",
+  "353c3c1e3f": "*Across* first, then up. / 0 across: on the y-axis. | D [(3, 8)], E [(6, 2)]. / F [(0, 4)] is / on the [y-axis].",
+  "765787bd4e": "*Across* first, then up. | 7 across, 2 up / is point [Q].",
+  "b035bf5792": "The *y-coordinate* / stays the same. | y is [5] every time. / For example, [(6, 5)] / and [(9, 5)].",
+  "c2306c4f92": "Each point is / *2 across* and 2 up / from the last. | It is a [straight line]. / The next point is [(7, 8)].",
+  "5cb78a1fa9": "D is *above* A: x = 1. / D is level with C: / y = 5. | D is [(1, 5)].",
+  "7ea547bf39": "Vertical side: *same x*. / Horizontal side: *same y*. | Same x as (2, 3). / Same y as (9, 6). / The 4th vertex is [(2, 6)].",
+  "ba0f5bd00a": "*Across* first, then up. | 6 across, 3 up. / A is [(6, 3)].",
+  "0aa91638fe": "x and y are *the same*. | [(1, 1)], [(2, 2)], / [(3, 3)], [(4, 4)]. / It is a [straight diagonal line].",
+  "35bec7ef85": "*0 across*: / on the y-axis. | B is on the [y-axis] / at [7]."
+ }
+}

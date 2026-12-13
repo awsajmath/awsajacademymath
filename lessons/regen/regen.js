@@ -1139,7 +1139,8 @@
     return band(mx) + '|' + dp;
   }
   function sizeKey(p) {
-    var tk = [p.story, p.prompt, p.frame].join(' ').match(NUM_RX) || [];
+    // "Each big square is 1 whole." states the unit, not the problem's size: left out
+    var tk = [p.story, p.prompt, p.frame].join(' ').replace(/\b1 whole\b/g, ' ').match(NUM_RX) || [];
     return keyOf(tk.length ? tk : (String(p.answer).match(NUM_RX) || []));
   }
   function keyGap(a, b) { a = a.split('|'); b = b.split('|'); return Math.abs(a[0] - b[0]) + 2 * Math.abs(a[1] - b[1]); }
@@ -1181,8 +1182,13 @@
   }
   function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
   function leaks(p) {
+    // the numbers of a measuring scale (a chart's axis, a pictogram key's "= 2") are marked data-scale="1": they are part
+    // of the tool the student reads, not the answer, so they are left out of the check
+    if (/data-scale="1"/.test(p.picture || '')) return leaks(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, '') }));
     var text = studentText(p), tk = tokens(text);
     if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
+    // a writing line (p.line): no right way to write the answer may be on the page
+    if (p.line) { var flat = text.replace(/\s+/g, ' ').toLowerCase(); return p.line.accept.some(function (a) { return flat.indexOf(String(a).toLowerCase()) >= 0; }); }
     if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;
     // round: the picture's two end labels are the two candidates (data-cand), as on the lessons' number lines.
     // Exactly two may be shown and the answer must be one of them; everything else on the page is checked as usual.
@@ -1200,10 +1206,23 @@
       return tk.indexOf(String(Number(v))) >= 0 || tk.indexOf(v) >= 0;
     });
   }
+  // params.lead (round 2, 11 Dec): the lesson's own instruction, when the type's own prompt is a general one ("Complete.",
+  // "Find the missing part.") and the lesson says more ("Partition 67 a different way."). The matcher (coverage.py LEADS)
+  // writes it as a template: {w}, {a}, {n} ... are the regenerated problem's own numbers (core.meta), so the words always
+  // fit the new numbers. A template whose number the problem does not have keeps the type's own prompt.
+  function leadText(lead, meta) {
+    var bad = false, out = String(lead).replace(/\{(\w+)\}/g, function (m, k) {
+      var v = meta ? meta[k] : null;
+      if (v == null || typeof v === 'object') { bad = true; return m; }
+      return typeof v === 'number' ? fmt(v) : String(v);
+    });
+    return bad ? null : out;
+  }
   function finish(type, P, level, tierIdx, code, core) {
+    if (P.lead) { var ld = leadText(P.lead, core.meta); if (ld) core = Object.assign({}, core, { prompt: ld }); }
     var a = answerFrom(core.ans, core.join);
     var p = {
-      type: type, grade: P.grade, gradeLabel: T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
+      type: type, grade: P.grade, gradeLabel: (core.meta && core.meta.gradeLabel) || T[type].gradeLabel || GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
       title: T[type].label, prompt: core.prompt, story: core.story || '', frame: core.frame || '', picture: core.picture || '', focus: core.focus || '',
       answer: a.answer, answerParts: a.answerParts, answerDigits: a.answerDigits, boxes: a.boxes,
       boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,
@@ -1213,7 +1232,18 @@
     if (core.meta && core.meta.answerText) p.answer = String(core.meta.answerText);
     p.key = { answer: p.answer, parts: a.answerParts, mistake: core.mistake || '' };
     if (core.choices) choiceAnswer(p, core.choices);
+    else if (core.line) lineAnswer(p, core.line);
     return p;
+  }
+  // A writing line (Tim, 11 Dec, the answer-style ladder: Easier lettered choices, Same digit boxes with fixed words,
+  // Harder a line): core.line = [every right way to write the answer, the usual one first] ("quarter past 3",
+  // "15 minutes past 3", "3:15"). No digit boxes; the answer is the first way and the key lists them all.
+  function lineAnswer(p, accept) {
+    if (!accept || !accept.length) throw new Error('a line answer needs its right ways');
+    var a = accept.map(String);
+    p.line = { accept: a };
+    p.answer = a[0]; p.answerParts = [a[0]]; p.answerDigits = []; p.boxes = [];
+    p.key = { answer: a.join(' or '), parts: [a[0]], mistake: p.key.mistake };
   }
   // Lettered choices (DESIGN_RULES 2, option 5): blue letter circles A, B, C (D), one choice per line as a
   // list at the bottom of the card. core.choices = { items: [strings], right: index, why?: [the mistake each
@@ -1245,14 +1275,19 @@
     }
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
-    if (ch.style === 'circle') {
+    if (ch.style === 'circle' || ch.style === 'picture') {
+      // style 'picture' (strands/compare.js): the things drawn in the picture ARE the choices (PK cannot read words); the
+      // child circles one in the picture, the items only name them for the key ("the pink worm (top)", or the letter A)
       // circle in place (DESIGN_RULES 2: when the choices ARE the question): no letters; the answer is the circled item
       var it = ch.items.map(String), right = it[ch.right], why = ch.why || [];
       if (it.some(function (x, i) { return i !== ch.right && !why[i]; })) throw new Error('circle choices: every wrong item names its mistake');
-      p.choices = { style: 'circle', items: it, letters: [], right: ch.right, why: why };
+      p.choices = { style: ch.style, items: it, letters: [], right: ch.right, why: why };
+      // circle a word in a printed sentence (L4 balances): ch.pre / ch.post are the words around the items
+      // ("The melon is" heavier / lighter "than the apple."); the renderers draw them on the same line
+      if (ch.pre != null || ch.post != null) { p.choices.pre = String(ch.pre || ''); p.choices.post = String(ch.post || ''); }
       p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
       p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
-      p.readAloud = [p.readAloud, it.join(', ') + '.'].join(' ');
+      if (ch.style === 'circle') p.readAloud = [p.readAloud, p.choices.pre != null ? [p.choices.pre, it.join(' or '), p.choices.post].join(' ').trim() : it.join(', ') + '.'].join(' ');
       return;
     }
     var L = LETTERS[ch.right];
@@ -1294,7 +1329,8 @@
     p.example = true; p.title = 'Example: watch first';
     return p;
   }
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture : ''); }
+  // a choice problem with no frame keeps its claim in the story (Tiny says: "..."), so the story counts there
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {

@@ -103,8 +103,8 @@ L = dict(
              work=fr("Rami's number is {B}."), a="12"),
         dict(stars=3, prompt="Tiny makes a number with 2 tens. Tiny says: “That is 2.” Circle True or False. Explain.", svg=nc(b10(20, s=48)),
              work=TF + fr("The number is {B}."), a="False. Each rod is 1 ten. 2 tens is 20."),
-        dict(stars=3, prompt="Fatima has 10 dirhams. Fatima gets 5 dirhams. Then Fatima gets 3 dirhams. How many dirhams does Fatima have now?",
-             work=fr("{B} dirhams"), a="18 dirhams (10 + 5 = 15; 15 + 3 = 18)", multistep=True),
+        dict(stars=3, prompt="Fatima has 10 riyals. Fatima gets 5 riyals. Then Fatima gets 3 riyals. How many riyals does Fatima have now?",
+             work=fr("{B} riyals"), a="18 riyals (10 + 5 = 15; 15 + 3 = 18)", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Count. Use the full ten frame first.", svg=nc(tfn(11, cell=80, per=1)), work=big("10 + {B} = {B}"),
@@ -204,9 +204,9 @@ attach(L, {
         N("In this problem we check Tiny's number.", "Each rod is 1 ten. 2 tens: 10, 20. Tiny counted the rods as ones.", ["Count in 10s: 10, 20.", "Circle False.", "Write 20."],
           "Frame: “Each rod is ___. The number is ___.”", "Lay 10 cubes by each rod.", "Agreeing with Tiny. Response: “Is a rod 1 or 10?”",
           tell="“A rod is worth 10.”", tools=[BUN(2, 0)], reveals="Knows 20 is 2 tens."),
-        N("In this problem we add dirhams in 2 steps.", "10 + 5 = 15, then 15 + 3 = 18. Start from the 10 and count on.", ["10 + 5 = 15.", "15 + 3 = 18.", "18 dirhams."],
-          "Point to “then”: 2 steps. Frame: “Fatima has ___ dirhams.”", "Plain coins: one 10 dh, one 5 dh, then 3 single dirhams.", "Stopping at 15. Response: “Then Fatima gets 3 more.”",
-          tell="“2 steps: add, then add again.”", tools=[{"k": "coins", "coins": [10, 5, 1, 1, 1]}], reveals="Plans a 2-step problem."),
+        N("In this problem we add riyals in 2 steps.", "10 + 5 = 15, then 15 + 3 = 18. Start from the 10 and count on.", ["10 + 5 = 15.", "15 + 3 = 18.", "18 riyals."],
+          "Point to “then”: 2 steps. Frame: “Fatima has ___ riyals.”", "Plain notes: one QR 10, one QR 5, then 3 single riyals.", "Stopping at 15. Response: “Then Fatima gets 3 more.”",
+          tell="“2 steps: add, then add again.”", tools=[{"k": "coins", "bills": [10, 5, 1, 1, 1], "coins": []}], reveals="Plans a 2-step problem."),
     ],
     "exit": [
         N("In this problem we show a teen as 1 ten and ones.", "Full frame 10, 1 more: 11.", ["Full frame: 10.", "Count on: 11."], "Read the question aloud.",
@@ -275,9 +275,9 @@ SUPPORT = {
           "“1 full frame is 10. 2 more makes 12.”", [TF20(12), REK(12)]),
         S(["Take 2 ten rods.", "Lay 10 cubes by each rod.", "Count in 10s: 10, 20."], ["Draw 2 sticks.", "Write 10 under each stick.", "Write 20."],
           "“Each rod is worth 10, not 1. 2 tens is 20.”", [BUN(2, 0), TF20(20)]),
-        S(["Use coins: one 10 dh and one 5 dh.", "Count: 10, 15 dirhams.", "Add 3 coins of 1 dh: 16, 17, 18."], ["Draw a number line 10 to 20.", "Jump 5 from 10 to 15.", "Jump 3 from 15 to 18."],
-          "“2 steps: add 5, then add 3. Fatima has 18 dirhams.”",
-          [{"k": "coins", "coins": [10, 5, 1, 1, 1]}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 15, "+5"], [15, 18, "+3"]]}]),
+        S(["Use notes: one QR 10 and one QR 5.", "Count: 10, 15 riyals.", "Add 3 notes of QR 1: 16, 17, 18."], ["Draw a number line 10 to 20.", "Jump 5 from 10 to 15.", "Jump 3 from 15 to 18."],
+          "“2 steps: add 5, then add 3. Fatima has 18 riyals.”",
+          [{"k": "coins", "bills": [10, 5, 1, 1, 1], "coins": []}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 15, "+5"], [15, 18, "+3"]]}]),
     ],
     "exit": [
         S(["Fill a ten frame.", "Put 1 counter on the next frame.", "Say 10, then 11."], ["Draw a full frame and 1 dot.", "Write 10 + 1 = 11."],
@@ -394,7 +394,7 @@ _sst(L, {
         ({"k": "tenframe", "count": 10, "frames": 2, "count2": 4}, {"k": "bundles", "tens": 1, "ones": 4}),
         ({"k": "tenframe", "count": 10, "frames": 2, "count2": 2}, {"k": "tenframe", "count": 12, "frames": 2}),
         ({"k": "base10", "a": 20, "op": "show", "cols": ["T", "O"]}, {"k": "bundles", "tens": 2, "ones": 0}),
-        ({"k": "coins", "coins": [10, 5, 1, 1, 1]}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 15, "+5"], [15, 18, "+3"]]}),
+        ({"k": "coins", "bills": [10, 5, 1, 1, 1], "coins": []}, {"k": "numberline", "from": 10, "to": 20, "jumps": [[10, 15, "+5"], [15, 18, "+3"]]}),
     ],
     "exit": [
         ({"k": "tenframe", "count": 10, "frames": 2, "count2": 1}, {"k": "partwhole", "whole": 11, "parts": [10, 1]}),
@@ -436,7 +436,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to all the ways to show 14.', correct_when='Points to 1 ten and 4 ones, fourteen, 10 + 4', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 4}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 2}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Each rod is 1 ten. 2 tens is 20.', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 10}),
-        dict(mode='hold_up', card='number', prompt='Show how many dirhams with your number cards.', choices=[17, 18, 19], answer=18, correct_when='Shows 18 after the steps: 18 dirhams (10 + 5 = 15; 15 + 3 = 18)', tool={'k': 'bundles', 'tens': 1, 'ones': 0}),
+        dict(mode='hold_up', card='number', prompt='Show how many riyals with your number cards.', choices=[17, 18, 19], answer=18, correct_when='Shows 18 after the steps: 18 riyals (10 + 5 = 15; 15 + 3 = 18)', tool={'k': 'bundles', 'tens': 1, 'ones': 0}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 + ___ = ...', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '10 + 1 = ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says 10, 1 and 11 (or holds up the cards): 10 + 1 = 11', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 1}),
@@ -491,7 +491,7 @@ fill_teacher(L, {
     "youdo": [(None, _TF), (None, None), (None, None), (None, _C),
               (None, "Reteach the prerequisite: take away ones. Build 16 with 1 rod and 6 cubes, then take the 6 cubes away."),
               (None, _R), (None, "Reteach the prerequisite: teen words. Build 14 and say “fourteen”: 1 ten and 4 ones."), (None, _TF), (None, _R),
-              (None, "Reteach the prerequisite: count on from 10. Put out a 10 dh coin, say “10”, then count on each dirham.")],
+              (None, "Reteach the prerequisite: count on from 10. Put out a QR 10 note, say “10”, then count on each riyal.")],
     "exit": [("“Read it yourself. Start at 10.”", _TF), ("“Read it yourself. Write the ten first.”", "Reteach the prerequisite: teen words. Build 15 and say “fifteen”: 1 ten and 5 ones.")],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "count a teen on ten frames" problems

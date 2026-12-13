@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-sides-on-2d-shapes",
+ "scripts": {
+  "f0d8628009": "6 is 4 and 2. / I *take away* to 10 first. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "78d09ba42e": "Count in 5s / is *5 more* each time. | 15, 20, 25, [30].",
+  "b106d66f72": "I look at the *tens* first. | 5 tens is more / than 3 tens. / [53] is greater.",
+  "376d831b75": "Add *tens* like ones. / 4 + 3 = 7. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "3bf51bccc0": "A circle is *round*. / It has no corners. | It is a [circle].",
+  "7c0cab9e35": "A *curved* line bends. / A side is straight. | Line [A] is curved.",
+  "8571943a15": "I touch each stick *once*. | There are [9] sticks.",
+  "2164f515c8": "A *side* is / a straight line / on the edge. | A square has / [4] straight sides.",
+  "28e9aedf6c": "The *number of sides* / names the shape. | Square [4], pentagon [5], / triangle [3], hexagon [6].",
+  "9cb87ff54b": "I *mark* each side / so I count it once. | It has [6] sides.",
+  "296d72a28c": "Each time the line turns, / a *new side* starts. | It has [6] sides.",
+  "1438a1d660": "I *mark* each side / so I miss none. | It has [12] sides.",
+  "53bff8c820": "*Every side* / needs a mark. | Tiny missed a side. / It has [6] sides. / I circle [No].",
+  "d7120267dd": "I *count*, / I do not guess. | It has [5] sides. / It is a [pentagon]. / I circle [No].",
+  "25b5c378a6": "I *mark* each side / as I count. | A pentagon has [5] sides. / A triangle has [3] sides.",
+  "56d49116c3": "Turned, a square / is *still a square*. | A [square] has [4] sides.",
+  "bcab828c46": "A triangle has / *3 sides*. | It has [4] sides, / not 3. / I circle [No].",
+  "7582f47619": "I *count the sides*, / then I order. | A [6], B [5], / C [8], D [3]. / Order: [D, B, A, C].",
+  "970f2e401d": "I *mark* each side / as I count. | It has [5] sides. / It is a [pentagon].",
+  "959d2e7f1f": "I *mark* each side / as I count. | A [hexagon] / has [6] sides.",
+  "5851746c5d": "The *number of sides* / names the shape, / not the look. | [B], [C] and [F] / have 4 sides.",
+  "ca05b524e6": "6 sides is a hexagon, / even a *wonky* one. | [A], [C] and [D] / have 6 sides.",
+  "3238d46b1d": "*1 stick* is 1 side. / Each shape needs 3 or more. | 5 + 5 + 5 = [15]. / [3 pentagons] use 15 sticks.",
+  "93181bfcd1": "I *count*, / I do not guess. | It has [6] sides. / It is a [hexagon]. / I circle [No]."
+ }
+}

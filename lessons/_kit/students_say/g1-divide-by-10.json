@@ -1,0 +1,33 @@
+{
+ "slug": "g1-divide-by-10",
+ "scripts": {
+  "8a92a44a1b": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "25934824af": "7 needs 3 / to *make 10*. / 7 tens need 3 tens. | 70 + [30] = 100.",
+  "c7ad4eb862": "I look at the *tens* first. | 3 tens is less / than 8 tens. / [38] is less.",
+  "700e1aa127": "Count in 5s / is *5 more* each time. | 5, 10, 15, / [20], [25].",
+  "015090f2b3": "*Multiply* is / equal groups. | 4 groups of 10. / 4 × 10 = [40].",
+  "a92fcc5c47": "Each step is / *1 more ten*. | 0, 10, 20, [30].",
+  "82bb16c5c4": "I count in *10s* / to 60. | 10, 20, 30, 40, 50, 60. / There are [6] tens.",
+  "3c41bb6c88": "*Divide* by 10 asks: / how many groups of 10? | 40 is [4] tens. / 40 ÷ 10 = [4].",
+  "ca08950f0d": "*Divide* by 10 asks: / how many groups of 10? | [4] groups of 10. / 40 ÷ 10 = [4] jars.",
+  "10e15ccdb1": "*Divide* is / sharing equally. | 30 shared by 10 / is [3] each. / 30 ÷ 10 = [3].",
+  "d39df96629": "A rod is *1 ten*. | There are [8] tens in 80. / 80 ÷ 10 = [8].",
+  "31b0661dc9": "Each jump is / *1 group of 10*. | [9] jumps of 10 / make 90. / 90 ÷ 10 = [9].",
+  "1dbb31946d": "*Divide undoes multiply*. | 2 × 10 = [20], / so 20 ÷ 10 = [2].",
+  "1f6efcf5a6": "*10 in each* / means groups of 10. | 7 × 10 = 70, / so 70 ÷ 10 = [7] bags.",
+  "f1e6514ebe": "Each row is / *1 pack* of 10. | 60 ÷ 10 = [6] packs.",
+  "02a764ebde": "*Divide undoes multiply*. | 2 × 10 = 20, / so [20] ÷ 10 = 2. / [60] ÷ 10 = 6.",
+  "57040ae3a0": "I *work out* each one. / 40 ÷ 10 = 4. / 10 ÷ 10 = 1. | 30 ÷ 10 = [3]. / 1 + 2 = [3]. / I circle [these 2].",
+  "0af0049861": "A rod is *1 ten*. | There are [5] tens. / 50 ÷ 10 = [5].",
+  "33a5e303cd": "*10 on each page* / means groups of 10. | 100 is 10 tens. / 100 ÷ 10 = [10] pages.",
+  "b40d1ee4ca": "*Divide* is / sharing equally. | 40 shared by 10 / is [4] each. / 40 ÷ 10 = [4].",
+  "2375237653": "*Divide* by 10 asks: / how many tens? | 50 is [5] tens. / 50 ÷ 10 = [5].",
+  "5ccc3f0656": "*Divide* by 10 asks: / how many tens? | 100 is [10] tens. / 100 ÷ 10 = [10].",
+  "5eb5366835": "*2 steps*: / subtract, then divide. | 80 − 20 = [60]. / 60 ÷ 10 = [6] coins.",
+  "3f6a7edce2": "*Equal* means / the same amount. | 100 ÷ 10 = [10]. / 20 ÷ 2 = [10]. / Both are 10: [True].",
+  "d6749fc857": "*Divide* by 10 asks: / how many groups of 10? | [4] groups of 10. / 40 ÷ 10 = [4] jars.",
+  "ea12068ad8": "*10 in each* / means groups of 10. / Each jump is 10. | 7 × 10 = 70, / so 70 ÷ 10 = [7] bags.",
+  "e9c3af4efa": "*10 in each* / means groups of 10. | 60 is 6 tens. / 60 ÷ 10 = [6] packs.",
+  "30693c3a1b": "*10 on each page* / means groups of 10. | 100 is 10 tens. / 100 ÷ 10 = [10] pages."
+ }
+}

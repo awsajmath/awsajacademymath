@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-any-fraction-by-an-integer",
+ "scripts": {
+  "ca34cd291e": "8 groups of 6 / is 5 groups and *1 more* group. | 40 + 8 = [48]. / 8 × 6 = [48].",
+  "a6ed88328b": "3 groups of 2 fifths. / The parts *stay fifths*. | 2 + 2 + 2 = 6. / 3 × 2 fifths = [6 fifths].",
+  "24ab5a1400": "First *across*, then up. / The order matters. | Across 3, up 2. / I write [(3, 2)].",
+  "d74238f952": "27 hundredths is / 2 tenths and 7 hundredths. / The digit's place gives its *value*. | 4 and 27 hundredths / is [4.27].",
+  "f2b2232f52": "I divide the *numerator*. / The denominator stays. | 8 ÷ 4 = 2. / 8 ninths ÷ 4 = [2 ninths].",
+  "10fca84504": "I *split* each fifth into 2. / 2 fifths is the same / as 4 tenths. | 2 fifths = [4] tenths.",
+  "5304e25048": "More equal parts / means *smaller parts*. | [1 twelfth] is smaller / than 1 sixth.",
+  "ab16fdd164": "1 will not share. / I *split* every part. / The whole has more parts. | 1 fourth ÷ 2 / = [1 eighth].",
+  "226c6c5e00": "1 will not share into 2. / I *split* every fourth into 2. | 4 × 2 = 8 parts. / 1 fourth ÷ 2 = [1 eighth].",
+  "1caa62cc3b": "3 will not share into 2. / I *split* every fifth into 2. | 5 × 2 = 10 parts. / 3 fifths ÷ 2 = [3 tenths].",
+  "a105157c2c": "I use an *equivalent* fraction. / 2 thirds = 8 twelfths. | 8 ÷ 4 = 2. / 2 thirds ÷ 4 = [2 twelfths].",
+  "7a309e529b": "I *split* every third into 4. / Now there are 12 parts. | 1 third ÷ 4 / = [1 twelfth].",
+  "e241c7ddeb": "4 will not share into 3. / I *split* every fifth into 3. | 5 × 3 = 15 parts. / 4 fifths ÷ 3 = [4 fifteenths].",
+  "406169eedf": "Divide makes it *less*. / 3 fourths is greater than 3 eighths. | 3 eighths ÷ 2 / = [3 sixteenths]. / It is [false].",
+  "ec42b0d9c1": "3 will not share into 4. / I *split* every fifth into 4. | 5 × 4 = 20 parts. / 3 fifths ÷ 4 / = [3 twentieths] of the cake.",
+  "6718981f89": "I *split* every half into 3. / Now there are 6 parts. | 1 half ÷ 3 / = [1 sixth].",
+  "c5d68d3f92": "I share the numerator, / or I *split* every part. / Both are *equivalent*. | 4 ninths ÷ 2 = [2 ninths] / = [4 eighteenths]. / I circle [both].",
+  "f4aaac300c": "First I add. / Then I share into 4. / 2 twelfths = *1 sixth*. | 1 third + 1 third / = [2 thirds]. / 2 thirds ÷ 4 = [1 sixth].",
+  "74caf37ca9": "I *split* every fifth into 3. / 5 × 3 = 15 parts. | 4 fifths ÷ 3 / = [4 fifteenths].",
+  "76be2b0034": "2 will not share into 3. / I *multiply the denominator*. | 7 × 3 = 21. / 2 sevenths ÷ 3 / = [2 twenty-firsts].",
+  "4b4e7e63a4": "The numerator stays. / I *multiply the denominator*. | 1 sixth ÷ 2 = [1 twelfth]. / 5 eighths ÷ 2 / = [5 sixteenths].",
+  "6a76037a6a": "Divide makes it *less*. / The answer is smaller than the start. | [True], [true], [false]. / 1 sixth ÷ 2 = [1 twelfth].",
+  "695e8cf483": "I *work back*. / Multiply undoes divide. | 1 twelfth × 3 = [1 fourth]. / 5 × [3] = 15. / The integer is [3].",
+  "396aab54fe": "A greater denominator / means *smaller parts*. | 3 sevenths ÷ 2 / = [3 fourteenths]. / It is [smaller].",
+  "4d8f3d93be": "I *split* every third into 3. / 3 × 3 = 9 parts. | 2 thirds ÷ 3 / = [2 ninths] of the pizza."
+ }
+}

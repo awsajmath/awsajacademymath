@@ -1,0 +1,28 @@
+{
+ "slug": "k-make-doubles",
+ "scripts": {
+  "8046343483": "The *last number* / tells how many. | There are [7] cubes.",
+  "12a2564a63": "A triangle has / *3 sides* and 3 corners. | The triangle is / [in the middle].",
+  "d3d970052b": "19 comes *after* 14 / when we count. | [19] is greater / than 14.",
+  "d7121c4c4a": "After 49 / the *tens* change. | After 49 comes [50].",
+  "0ca9f6940d": "*Equal groups* / have the same number. | 3 and 2 are not the same. / I circle [No].",
+  "b6dddf9b87": "I count *them all*. | 2 and 2 is [4].",
+  "566f223f0b": "I start at 4 / and *count on*. | 5, 6, 7. / 4 and 3 is [7].",
+  "92d1e51606": "A *double* is / the same group again. / Then I count them all. | 3 and 3 is 6. / Double 3 is [6].",
+  "424334332d": "3 fingers and / the *same again*. | 3 and 3 is [6]. / Double 3 is [6].",
+  "1f089556ec": "I draw the *same* / on the empty frame. | 4 + 4 = [8]. / Double 4 is [8].",
+  "54f3202fca": "A *double* is a number / added to itself. | Double 3 is [3 + 3]. / Double 5 is [5 + 5]. / Double 2 is [2 + 2].",
+  "6268fe1a2f": "A double has / *the same* number twice. | 4 and 3 are not the same. / I circle [No].",
+  "887380113e": "Double 3 is 3 / and the *same again*. | Double 3 is [6], not 4. / It is [false].",
+  "83af75c298": "2 fingers and / the *same again*. | Double 2 is [4].",
+  "575e374018": "4 dots and / the *same again*. | 4 + 4 = [8]. / Double 4 is [8].",
+  "95ceb0dfda": "A *double* is a number / added to itself. | Double 1 is [1 + 1]. / Double 4 is [4 + 4]. / Double 6 is [6 + 6].",
+  "6667264a90": "I draw the *same again*. / Then I count them all. | Double 2 is [4].",
+  "6e831ad96a": "I draw the *same* / on the empty plate. | 3 and 3 is [6]. / Double 3 is [6].",
+  "f6844c29c1": "7 and the *same again*. / I count on from 7. | 7 + 7 = [14]. / Double 7 is [14].",
+  "470842e122": "A double is / *the same number* twice. | [4] + [4] = 8.",
+  "386b0bcd2d": "1 ten and the *same again* / is 2 tens. | Double 10 is [20].",
+  "7cbda4e42e": "10 is *double 5*. / 5 and 5 make 10. | There were [5] first.",
+  "057559cf46": "I draw the *same* / on the empty frame. | 5 + 5 = [10]. / Double 5 is [10]."
+ }
+}

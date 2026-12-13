@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-a-fraction-of-a-quantity",
+ "scripts": {
+  "232b3f9e22": "7 × 8 is / 5 eights and 2 *eights*. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "77bc432c43": "482 is between / 400 and 500. / It is *closer* to 500. | 482 rounds / to [500].",
+  "b6bfbd890d": "*Perimeter* is / the distance all the way around. | 5 + 3 + 5 + 3 / = [16]. / The perimeter is [16] cm.",
+  "a18e0795bd": "I *exchange* 10 ones / for 1 ten. | 6 + 7 = 13. / 2 + 5 + 1 = 8. / 426 + 357 = [783].",
+  "c7ffba3f90": "*Divide* is / sharing equally. | 20 ÷ 5 = [4]. / [4] in each group.",
+  "0c5512af32": "The *denominator* / is the number of equal parts. | The denominator / is [5].",
+  "119e022a1f": "6 × 4 is / 6 *groups* of 4. | 6 × 4 = [24].",
+  "fb457a6a1f": "Divide by the *denominator*. / Multiply by the *numerator*. | 20 ÷ 5 = [4]. / 4 × 2 = [8]. / 2 fifths of 20 is [8].",
+  "68a5cdf2d2": "1 third is 1 of / 3 *equal parts*. | 15 ÷ 3 = [5]. / 1 third of 15 is [5].",
+  "0a6ce35169": "I find *1 fifth* first. / 2 fifths is 2 groups. | 20 ÷ 5 = [4]. / 2 × 4 = [8]. / 2 fifths of 20 is [8].",
+  "c22788c5d7": "I share the *tens*, / then the *ones*. | 8 tens ÷ 4 = [2] tens. / 4 ones ÷ 4 = [1]. / 1 fourth of 84 is [21].",
+  "52327defa5": "Divide by the *denominator*. / Multiply by the *numerator*. | 12 ÷ 3 = [4]. / 2 × 4 = [8]. / 2 thirds of 12 is [8].",
+  "38490ec62a": "Divide by the *denominator*. / Multiply by the *numerator*. | 28 ÷ 4 = [7]. / 3 × 7 = [21]. / 3 fourths of 28 is [21].",
+  "ff09b26314": "4 eighths is the same / as *1 half*. | Half of 20 is [10]. / Ron is [not right].",
+  "272a72dc14": "Divide by the *denominator*. / Multiply by the *numerator*. | 3 fifths of 10 is 6: [false]. / 1 sixth of 30 is 5: [true].",
+  "35d13c376c": "1 third is 1 of / 3 *equal parts*. | 18 ÷ 3 = [6]. / 1 third of 18 is [6].",
+  "eb155fcbef": "Divide by the *denominator*. / Multiply by the *numerator*. | 24 ÷ 4 = [6]. / 3 × 6 = [18]. / 3 fourths of 24 is [18].",
+  "e891538949": "Divide by the *denominator*. / Multiply by the *numerator*. | 32 ÷ 8 = [4]. / 3 × 4 = [12]. / [12] students walk.",
+  "bd1d7c2250": "1 third of 60 / is 1 *equal part*. / Noor spends 2 parts. | 60 ÷ 3 = [20]. / 2 × 20 = [40] spent. / QR [20] is left.",
+  "acd744beff": "2 fifths is / 2 parts of *1 fifth*. | 1 fifth is 3. / 2 × 3 = [6]. / 2 fifths of 15 is [6].",
+  "e2c648f2f9": "1 fifth is 1 of / 5 *equal parts*. | 35 ÷ 5 = [7]. / 1 fifth of 35 is [7].",
+  "37327538fd": "Divide by the *denominator*. / Multiply by the *numerator*. | 21 ÷ 7 = [3]. / 2 × 3 = [6]. / I circle [b].",
+  "39ebe8ee56": "Divide by the *denominator*. / Multiply by the *numerator*. | 42 ÷ 6 = [7]. / 5 × 7 = [35]. / 5 sixths of 42 is [35].",
+  "3a7cb79f3c": "I find *both* first. / Then I compare. | 3 fourths of 20 is [15]. / 2 thirds of 24 is [16]. / 2 thirds of 24 is [greater].",
+  "4b99e479b7": "3 fifths is / *more than half*. | 15 ÷ 5 = [3]. / 3 × 3 = [9]. / It is [false]."
+ }
+}

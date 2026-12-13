@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-circles-and-triangles",
+ "scripts": {
+  "d77a792855": "One number / for *each* finger. | 1, 2, 3. / [3] fingers.",
+  "631d3c0e8e": "The *pattern* repeats: / cat, dog. | Cat, dog, cat, dog, / [cat].",
+  "1148daadff": "I *see* 2. / I count to check. | 1, 2. / [2] dots.",
+  "8f4c8aadb5": "One number / for *each* chick. | 1, 2, 3. / [3] chicks.",
+  "112b18fe78": "A *triangle* has / 3 sides, 3 corners. | 1, 2, 3 corners. / This is the [triangle].",
+  "468dc28dd1": "The *big* one / sticks out. | The circle / on the [right] / is big.",
+  "214d965232": "Big, small or turned, / it is still / a *triangle*. | It has [3] sides / and [3] corners.",
+  "602767657c": "I look at / *sides and corners*, / not color or size. | [Circles] / and [triangles].",
+  "a6d933c19a": "*Turning* does not / change the shape. | 1, 2, 3 corners. / [Yes], it is / a triangle.",
+  "501c7b726b": "*Round*, no corners: / a circle. | The [yellow circle]. / It is [round].",
+  "070c909bcc": "A circle is *round*. / It has no corners. | The [circle] / is different.",
+  "ede9338ce3": "*Round* goes with circles. / *3 corners* goes with triangles. | [Circles] here. / [Triangles] here.",
+  "d2976064ca": "A small circle / is *still* a circle. | [Big] here. / [Small] here.",
+  "2246dae422": "Round, *no corners*. / The others have 3. | The [circle] / is different.",
+  "bdc0f0a070": "3 sides, 3 corners: / a *triangle*. / Thin or turned. | I color / the [3] triangles.",
+  "a962f93855": "*Turning* does not / change the shape. | [Yes]. / It has [3] sides / and [3] corners.",
+  "0546ba54ab": "I match by *shape*, / not color. | Circle to [circle]. / Triangle to [triangle].",
+  "3810efbf62": "A triangle / can be *any size*. | [3] sides, / [3] corners."
+ }
+}

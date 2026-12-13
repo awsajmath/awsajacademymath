@@ -58,8 +58,8 @@ L = dict(
         dict(stars=2, calc=False, prompt="Find the missing numbers.", work=frs("3 × {B} = 210", "240 ÷ 6 = {B}"), a="70. 40."),
         dict(stars=3, wide=True, prompt="Circle True or False for each one.", work=tf_rows("4 × 90 = 360", "120 ÷ 4 = 3", "6 × 30 = 3 × 60"),
              a="True. False (120 ÷ 4 = 30). True."),
-        dict(stars=3, wide=True, work=True, prompt="Mr. Ali buys 4 boxes of pens. Each box costs 30 dirhams. He pays with 200 dirhams. How much change does he get?",
-             a="4 × 30 = 120 dirhams; 200 − 120 = 80 dirhams change"),
+        dict(stars=3, wide=True, work=True, prompt="Mr. Ali buys 4 boxes of pens. Each box costs 30 riyals. He pays with 200 riyals. How much change does he get?",
+             a="4 × 30 = 120 riyals; 200 − 120 = 80 riyals change"),
     ],
     exit=[
         dict(wide=True, calc=False, prompt="Complete.", work=frs("4 × 2 = {B}", "4 × 20 = {B}"), a="8. 80."),
@@ -150,9 +150,9 @@ attach(L, {
         N("In this problem we check 3 sentences.", "★★★ True, false (120 ÷ 4 = 30), true (both 180).", ["1. Say each in tens.", "2. Circle True or False."],
           "Teach True = right, False = not right.", "Ten rods.", "Calling 120 ÷ 4 = 3 true. Response: “12 tens ÷ 4 = 3 tens.”", tell="“Say it in tens.”",
           reveals="Checks related facts. Skip if overloaded.", tools=[BU(12)]),
-        N("In this problem we solve a 2-step problem.", "★★★ 4 × 30 = 120 dirhams, then 200 − 120 = 80 dirhams.", ["Step 1: 4 × 30 = 120.", "Step 2: 200 − 120 = 80.", "Write 80 dirhams."],
+        N("In this problem we solve a 2-step problem.", "★★★ 4 × 30 = 120 riyals, then 200 − 120 = 80 riyals.", ["Step 1: 4 × 30 = 120.", "Step 2: 200 − 120 = 80.", "Write 80 riyals."],
           "Frame: “First ___. Then ___.”", "Draw 4 boxes of 30 on the grid.", "Stopping at 120. Response: “He pays 200. What is the change?”",
-          tell="“2 steps: multiply, then subtract.”", reveals="Solves a 2-step problem. Skip if overloaded.", tools=[{"k": "coins", "bills": [100, 100], "price": "120 dh"}]),
+          tell="“2 steps: multiply, then subtract.”", reveals="Solves a 2-step problem. Skip if overloaded.", tools=[{"k": "coins", "bills": [100, 100], "price": "QR 120"}]),
     ],
     "exit": [
         N("In this problem we multiply tens.", "4 groups of 2 tens are 8 tens, because 4 × 2 = 8; 8 tens = 80.", ["4 × 2 = 8.", "8 tens = 80."], "Read the question aloud.", "Read aloud.", "Writing 8 twice. Note it.",
@@ -209,10 +209,10 @@ _add_support(L, {
                  ["Bar of 21 tens in 3 parts: 7 tens each.", "Bar of 24 tens in 6 parts: 4 tens each."], "“Find the ones fact first.”", [BU(21), BU(24)]),
               _S(["Build 4 × 90: 4 plates of 9 rods = 36 tens = 360: true.", "Share 12 rods onto 4 plates: 3 rods = 30, not 3: false.", "6 plates of 3 rods and 3 plates of 6 rods: both 18 tens: true."],
                  ["Write each in tens: 36 tens, 12 tens ÷ 4 = 3 tens, 18 tens = 18 tens."], "“Say each one in tens.”", [BU(36), BU(12), BU(18)]),
-              _S(["Put 3 ten-dirham coins (30 dh) in each of 4 boxes: 120 dh.", "Pay with 200 dh: count on from 120 to 200: 80."],
+              _S(["Put 3 ten-riyal notes (QR 30) in each of 4 boxes: QR 120.", "Pay with QR 200: count on from 120 to 200: 80."],
                  ["Bar 1: 4 parts of 30 = 120.", "Bar 2: 200 split into 120 and ?: 80."], "“First the cost. Then the change.”",
-                 [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 30, "total": "?", "unit": "dirhams", "answer": 120},
-                  {"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [120, "?"], "unit": "dirhams", "answer": 80}])],
+                 [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 30, "total": "?", "unit": "riyals", "answer": 120},
+                  {"k": "barmodel", "mode": "partwhole", "whole": 200, "parts": [120, "?"], "unit": "riyals", "answer": 80}])],
     "exit": [_mul(4, 2), _div(12, 3)],
 })
 
@@ -271,7 +271,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right answer.', choices=[32, 84, 320], answer=320, correct_when='Points to or taps 320: c) 320', tool={'k': 'bundles', 'tens': 32, 'ones': 0}),
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[60, 70, 80], answer=70, correct_when='Shows 70 (the number cards): 70. 40.', tool={'k': 'multchart'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. False (120 ÷ 4 = 30). True.', tool={'k': 'bundles', 'tens': 12, 'ones': 0}),
-        dict(mode='tap', card='word', prompt='Point to the change.', choices=['110 dirhams', '120 dirhams', '130 dirhams'], answer='120 dirhams', correct_when='Points to or taps 120 dirhams: 4 × 30 = 120 dirhams; 200 − 120 = 80 dirhams change', tool={'k': 'coins', 'bills': [100, 100], 'price': '120 dh'}),
+        dict(mode='tap', card='word', prompt='Point to the change.', choices=['110 riyals', '120 riyals', '130 riyals'], answer='120 riyals', correct_when='Points to or taps 120 riyals: 4 × 30 = 120 riyals; 200 − 120 = 80 riyals change', tool={'k': 'coins', 'bills': [100, 100], 'price': 'QR 120'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 4 × 2 on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. 80.', tool={'k': 'bundles', 'tens': 8, 'ones': 0}),

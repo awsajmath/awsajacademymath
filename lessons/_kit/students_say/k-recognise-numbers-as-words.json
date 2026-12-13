@@ -1,0 +1,32 @@
+{
+ "slug": "k-recognise-numbers-as-words",
+ "scripts": {
+  "c0fe56d191": "I touch each cube *once*. / The last number / is how many. | There are [3] cubes.",
+  "bc3d3ff760": "A *triangle* has / 3 straight sides. | The triangle is / [on the right].",
+  "89a90c92a0": "Each number is / *1 more*. | 6, 7, [8], 9.",
+  "900be0f157": "10 comes *after* 6, / so 10 is *greater*. | [10] is greater / than 6.",
+  "87991b3915": "I touch each counter *once*. / 5 and 1 more. | There are [6]. / I write [6].",
+  "a34aad4b91": "A *numeral* is / a number symbol. | I circle [9].",
+  "9c2c21afda": "I touch each apple *once*. | There are [4] apples.",
+  "9dec97c527": "Dots, numeral, word / show the *same number*. | The word for 5 / is [five].",
+  "b15fdc5f61": "A *word* names / the same number. | 3 is [three]. / 1 is [one]. / 5 is [five].",
+  "9a646e983a": "4 dots is *four*. / Four and five both / start with f. | There are 4. / I circle [four].",
+  "21558c7dd2": "A *word* names / the same number. | 7 is seven, 4 is four. / 9 is [nine].",
+  "58fd1f1677": "A *word* names / the same number. | 2 is [two]. / 8 is [eight]. / 6 is [six].",
+  "e45883a0a1": "A *word* names / the same number. / Zero means none. | Seven is [7]. / Zero is [0].",
+  "d4034dde01": "A full frame / is 10. / *Nine* is 1 less. | I draw [9] counters. / [1] box is empty.",
+  "3d1b8b199d": "I read *each letter*. / f-i-v-e is five. | The word is [five]. / It is [false].",
+  "5384712e75": "A *word* names / the same number. | One is [1]. / Ten is [10].",
+  "ab9706ed8d": "A *word* names / the same number. | Four is [4]. / Six is [6].",
+  "bb2cef6458": "A *word* names / the same number. | Two is [2]. / Nine is [9].",
+  "41f4652eee": "A *word* names / the same number. | Eight is [8]. / Three is [3].",
+  "96fdb7daff": "*Two* is 2. | I draw [2] counters.",
+  "fe701ef0d7": "*Four* is 4. | I circle [4] cubes.",
+  "0d8d321c7c": "A *word* names / the same number. | 4 is [four]. / 9 is [nine]. / 0 is [zero].",
+  "af15072f18": "I count the cubes. / 8 is *eight*. | There are [8]. / I circle [eight].",
+  "f04686c704": "7 is *seven*. / s-e-v-e-n. | I circle [seven].",
+  "76e0f4a5c7": "A long word / is *not* a greater number. | 7 is less than 10. / It is [false].",
+  "b2f505e16e": "A *word* names / the same number. | One, two, three / is [1], [2], [3].",
+  "9d91d4e62d": "5 is *five*. / f-i-v-e. | I circle [five]."
+ }
+}

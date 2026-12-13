@@ -1,0 +1,30 @@
+{
+ "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+ "lines": {
+  "3545298d9a": "Give the first step: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "4dbf461d0d": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 6 cm by 4 cm.",
+  "4003187537": "Choice of 2: is 4,682 closer to 4,000 or 5,000? Point on a line from 4,000 to 5,000.",
+  "003e454597": "Prerequisite first: quarter past 8 is 8:15, 15 minutes after. Then 15 minutes before 9.",
+  "7e495ca5a3": "Pattern first: count in 5s from 0 to 20 aloud. Then keep going from 20.",
+  "6db226af97": "Give the split: 6 is 3 and 3 is written. Student does 47 + 3, then 50 + 3.",
+  "b463fc0cbe": "Prerequisite first: 10 − 8 = 2 alone. Then 60 − 8.",
+  "44d1ce137b": "Smaller: 1, 2, 3, 4 first (add 1). Ask, what do I do each time? Then 4, 7, 10.",
+  "51d8b2140f": "Pattern first: count in 2s from 0 to 10. Then start at 6 and add 2.",
+  "21dd2b1026": "Give the first step: 71 − 4 = 67 is written. Student does 67 − 4.",
+  "64e77c26b3": "Prerequisite first: double 3, 6 and 12 aloud. Then 12 × 2 and 24 × 2.",
+  "c35eb7ede6": "Give the fact: add 8 is add 10, then take away 2. Do 18 + 8 first.",
+  "7e80f65c6e": "Pattern first: say 6 tens, 5 tens, 4 tens. Then the next 2.",
+  "c430da6d52": "Give the first step: 27 to 25 is subtract 2 is written. Student checks the jumps, then extends.",
+  "e079a9ff83": "Give the first step: 5 + 5 = 10 and 10 + 5 = 15 are checked. Student checks 15 + 5.",
+  "30752009d8": "Pattern first: count in 5s from 0 to 25 aloud. Then start at 5.",
+  "b0aed33b31": "Choice of 2: show only a) 34 and c) 36. Count the 4 numbers on fingers.",
+  "a611975ff4": "Pattern first: count in 2s from 2 to 10. Then start at 12.",
+  "12e8a88171": "Give the fact: 70 − 7 = 63 is written. Student keeps going: 63 − 7.",
+  "55f6144395": "Pattern first: count in 3s from 0 to 12. Then the next 2 numbers.",
+  "041e690448": "Fewer: check the second pattern only. Subtract 3 from 30, then from 27. Ask, is it 23?",
+  "17604fbe83": "Give the first step: the rule is subtract 3 is written. Student does 45 − 3, then 39 − 3.",
+  "5e4e5d5394": "Fewer: write the pattern to 31 together. Ask only, is 30 there? Yes or no.",
+  "58ecdc82e3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b25e22d4db": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

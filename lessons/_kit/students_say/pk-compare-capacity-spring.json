@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-capacity-spring",
+ "scripts": {
+  "9ed6b81e84": "One number / for *each* finger. | 1, 2, 3, 4. / [4] fingers.",
+  "fabe5cc47a": "*Lighter* goes up. | The [feather] / is lighter.",
+  "13814a5668": "*1 more* is / the next number. | 1, 2, 3, [4]. / 1 more than 3 / is [4].",
+  "5c89b6fa68": "The *pattern* repeats. | Apple, banana, apple, / [banana].",
+  "52a09542cf": "I count the stones / that *fill* the jug. | 1, 2, 3, 4. / It holds [4] stones.",
+  "19e47237c2": "One number / for *each* cup. | 1, 2, 3. / [3] cups.",
+  "211ed680e8": "I use / the *same cup*. / More cups: it holds more. | Each cupful is / [the same] amount.",
+  "a234eb485e": "I *guess*. / Then I check / with the same cup. | I think / the [big glass] / holds the most.",
+  "9ceb34bd8a": "The *same cup* / each time. | 1, 2. / The glass holds / [2] cupfuls.",
+  "c545962580": "*Tall* does not mean / it holds more. | 1, 2. / It holds [2] cupfuls, / [the same].",
+  "7c352b3282": "*More* cupfuls: / it holds more. | 1, 2, 3. / It holds [3] cupfuls.",
+  "ddd17ac0b5": "The most cupfuls / holds the *most*. | 2, 2, 3. / The [big glass] / holds the most.",
+  "cb21fc393e": "*Fewer* cupfuls: / it holds less. | The [mug], 1. / The [bottle], 2. / The [bucket], 4.",
+  "5acca4a4b8": "A mug fits in / *many times*. | The [bucket] / holds more.",
+  "5a6324fb3f": "The most cupfuls / holds the *most*. | 1, 4, 2. / The [bowl] / holds the most.",
+  "ee27390b3d": "The most cupfuls / holds the *most*. | 2, 4, 3. / The [jug] / holds the most.",
+  "72a0edd4a2": "One number / for *each* cup. | 1, 2, 3. / It holds [3] cupfuls.",
+  "208bbb1432": "*Tall* does not / mean more. | Tall: 2. Wide: 3. / The [wide tub] / holds more."
+ }
+}

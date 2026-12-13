@@ -1,0 +1,30 @@
+{
+ "slug": "g5-volume-counting-cubes",
+ "scripts": {
+  "a2b189e5c9": "9 groups of 7 / is 10 groups *take away 1 group*. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "0a220b167a": "1 minute is *60 seconds*. / I multiply by 60. | 3 × 60 = [180]. / 3 minutes = [180] seconds.",
+  "be9e4c2861": "I share 12 into / *4 equal groups*. / Then I take 3 groups. | 12 ÷ 4 = [3]. / 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "bf5716dff8": "Not enough ones? / I *exchange* from the next place. | 5,204 − 1,867 / = [3,337].",
+  "61f7e7b22d": "I share 12 into / *4 equal groups*. / Then I take 3 groups. | 12 ÷ 4 = [3]. / 3 × 3 = [9]. / 3 fourths of 12 is [9].",
+  "01e4aa9c59": "I count *each row*. | 3 + 3 = [6]. / There are [6] cubes.",
+  "761d77fd06": "*3 rows of 4*. | 4 × 3 = [12]. / There are [12] squares.",
+  "2e014c9439": "12 is *10 and 2*. / I multiply each part. | 10 × 3 = [30]. / 2 × 3 = [6]. / 12 × 3 = [36].",
+  "8716c1f21e": "*Volume* is how many cubes / fill the shape. / Every layer is the same. | [6] cubes in each layer, / [2] layers. / 6 × 2 = [12] cubic cm.",
+  "d2d53f6dca": "Cubes in 1 layer / *× the layers*. | 6 × 3 = [18]. / The volume is [18] cubic cm.",
+  "1d437baaaa": "*Hidden cubes* count too. / I count level by level. | 6 + 4 + 2 = [12]. / The volume is [12] cubic cm.",
+  "4796d181c6": "Cubes in 1 layer / *× the layers*. | 12 × 2 = [24]. / The volume is [24] cubic inches.",
+  "f4a6380e12": "Cubes in 1 layer / *× the layers*. | 10 × 2 = [20]. / The volume is [20] cubic cm.",
+  "f84bedd491": "I count the big part / in *layers*, then add the top. | 2 layers of 6 = [12]. / 12 + 2 = [14]. / The volume is [14] cubic units.",
+  "b3c93a1aa4": "*Hidden cubes* count too. / Cubes in 1 layer × the layers. | 9 × 2 = [18] cubic cm, / not 11. / Tiny is not right: [No].",
+  "c843b45c66": "I count *each row*. / Hidden cubes count too. | 4 + 4 = [8]. / The volume is [8] cubic cm.",
+  "d1d70185a6": "Cubes in 1 layer / *× the layers*. | 4 × 3 = [12]. / The volume is [12] cubic cm.",
+  "1199fe4613": "I find *each volume*. | A is [12] cubic cm. / B is 8, C is 6. / I circle [A].",
+  "b6b7bba0c1": "Cubes in 1 layer / *× the layers*. | 10 × 3 = [30]. / The volume is [30] cubic inches.",
+  "5a7f2013c5": "*Hidden cubes* count too. / I count level by level. | 8 + 4 + 1 = [13]. / The volume is [13] cubic units.",
+  "d9344e592d": "1 layer is *4 rows of 5*. / Then × 3 layers. | 4 × 5 = [20]. / 20 × 3 = [60]. / [60] cubes fill the box.",
+  "4357fa9ca4": "Cubes in 1 layer / *× the layers*. | 9 × 2 = [18]. / The volume is [18] cubic cm.",
+  "5d6d66af23": "*Hidden cubes* count too. / I count level by level. | The volume is [7] cubic cm.",
+  "1e3d5ed650": "*Volume* is all the cubes. / Hidden cubes fill space too. / 3 × 2 × 2 = 12. | [True], [False], [True].",
+  "91db520d4a": "Cubes in 1 layer / *× the layers*. / 1 layer: 4 × 3 = 12. | 12 × [2] = 24. / 4 × 3 × [2] = 24."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-shapes-same-area",
+ "lines": {
+  "13991168a3": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "3b27e22215": "Point: student counts the inch marks on a 1 foot ruler, then says 12.",
+  "0ed4be8302": "Smaller: 0.2 = 20 hundredths first. Then 0.6.",
+  "0ae4ffaf42": "Choice of 2: is 3,462 nearer 3,000 or 4,000? Halfway is 3,500.",
+  "eb32f585ec": "Smaller: 1 row of 3 first. Then 2 rows.",
+  "8e81bb20f4": "Give the fact: 6 × 2 = 12 is written. Student doubles it.",
+  "8707ae2390": "Smaller: factor pairs of 4 first (1 × 4, 2 × 2). Then 8.",
+  "2709a4c881": "Act it out: build 3 by 4 with 12 tiles, then move them into 2 by 6. Ask, same area?",
+  "60e001101d": "Smaller: a 2 by 4 rectangle first (8 cm²). Then 5 by 4.",
+  "225a7bbc0f": "Fewer: find A only (3 × 4 = 12). Then ask, does B also have 12?",
+  "4899fe59e0": "Give the first step: 1 × 12 is written. Student finds 2 × ? = 12.",
+  "c2b42c3288": "Prerequisite first: is it a rectangle, yes or no? Then count row by row: 2, 2, 8.",
+  "2260dd6293": "Fewer: find A and B only (8 and 9). Ask, which is 8?",
+  "f37f8573c2": "Give the fact: 2 × 3 = 6 is written. Student draws 2 by 3.",
+  "171c579875": "Partly done: 1 × 8 is written. Student finds 2 × ? = 8.",
+  "bcf5c7cdf0": "Smaller: 1 row of 4 first. Then 3 rows.",
+  "435aeae24c": "Smaller: 1 row of 6 first. Then 2 rows.",
+  "c39e89534c": "Fewer: find A and C only (10 and 8). Ask, which is 10?",
+  "074bc0b45c": "Give the first step: 6 × 4 = 24 is written. Student draws a new shape of 24 squares.",
+  "2bb3124b62": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "936f0e1bf5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2f6c394827": "Smaller: 3 × 2 first (6 cm²). Then 7 × 2.",
+  "338b68b7ae": "Partly done: row 1 is 3 and is written. Student counts rows 2 and 3.",
+  "18b79cac0b": "Give the fact: 2 × 6 = 12 is written. Student draws it, then finds one more pair.",
+  "fc5265b05d": "Partly done: 1 × 24 and 2 × 12 are written. Student tests 3 and 4."
+ }
+}

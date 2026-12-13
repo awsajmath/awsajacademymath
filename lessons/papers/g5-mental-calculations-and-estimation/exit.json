@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Mental calculations and estimation",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Mental_calculations_and_estimation-exit-1",
+   "n": 1,
+   "prompt": "Work out 57 + 35 in your head. Say your strategy.",
+   "kind": "number",
+   "answer_line": "57 + 35 = ___\nI used",
+   "read_aloud": "Say: \"Work out 57 + 35 in your head. Say your strategy.\"",
+   "ccss": "5.OA.A.2, 4.NBT.A.3",
+   "source_lesson": {
+    "title": "Mental calculations and estimation",
+    "url": "lessons/g5-mental-calculations-and-estimation/",
+    "problem": "Exit 1"
+   },
+   "answer": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
+   "answer_full": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
+   "work": "<p class=\"frame\">57 + 35 = <span class=\"box\"></span></p><p class=\"frame\" style=\"line-height:11mm\">I used <span class=\"wl\" style=\"display:inline-block;width:11em;max-width:75%;height:1em;border-bottom:1.5px solid currentColor\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we add 57 + 35 and say our strategy.",
+    "ell": "Read it aloud. Point to the strategy card.",
+    "tier2": "Strategy card allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Mental_calculations_and_estimation-exit-2",
+   "n": 2,
+   "prompt": "Estimate 790 − 210.",
+   "kind": "text",
+   "answer_line": "≈ ___ − ___ = ___",
+   "read_aloud": "Say: \"Estimate 790 − 210.\"",
+   "ccss": "5.OA.A.2, 4.NBT.A.3",
+   "source_lesson": {
+    "title": "Mental calculations and estimation",
+    "url": "lessons/g5-mental-calculations-and-estimation/",
+    "problem": "Exit 2"
+   },
+   "answer": "≈ 800 − 200 = 600",
+   "answer_full": "≈ 800 − 200 = 600",
+   "work": "<p class=\"frame\">≈ <span class=\"box\"></span> − <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we estimate 790 − 210.",
+    "ell": "Read it aloud. Point to “≈”.",
+    "tier2": "Allow a number line."
+   }
+  }
+ ]
+}

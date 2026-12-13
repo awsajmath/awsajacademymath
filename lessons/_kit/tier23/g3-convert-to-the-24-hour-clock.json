@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-to-the-24-hour-clock",
+ "lines": {
+  "dee78055d6": "Give the fact: 7 × 7 = 49 is written. Student adds 1 more 7.",
+  "072f9511c7": "Smaller: 1 minute = 60 seconds, 2 minutes = 120 seconds first. Then 3 minutes.",
+  "1c5d446782": "Smaller: 300 g + 400 g first. Then add the 50 g.",
+  "d967974cf0": "Smaller: 25 + 38 first, exchange 10 ones. Then 425 + 138.",
+  "decde91287": "Choice of 2: does school end before noon or after noon? Then circle a.m. or p.m.",
+  "2f1b2b1cbe": "Smaller: 12 + 1 and 12 + 2 first. Then 12 + 8.",
+  "d2cb842e86": "Prerequisite first: count in 5s to the 3: 5, 10, 15. Then read the hour.",
+  "355bf3cbcf": "Pattern first: 1 p.m. is 13, 2 p.m. is 14, 3 p.m. is 15. Then 8 p.m.",
+  "7a9bc4ab5e": "Partly done: the 0 box is filled in. Student writes 8:45 in the other boxes.",
+  "f4333b107b": "Give the first step: 8 + 12 = 20 is written. Student writes 20:45.",
+  "16cc2f1c19": "Say it first: midnight is 00. Then write 12:41 a.m. as 00:41.",
+  "e8268d80c7": "Give the first step: 3 + 12 = 15 is written. Student keeps the minutes.",
+  "83c53d8ef5": "Partly done: the 0 box is filled in. Student writes the hour and minutes.",
+  "f9ba6e8c1b": "Point: point to the hour 10, then the minutes 22. Ask, which comes first?",
+  "e2f4d7481a": "Give the first step: 11:30 p.m. + 30 minutes = midnight is written. Student adds 45 more.",
+  "11aff33e13": "Pattern first: 1 p.m. is 13:00, 2 p.m. is 14:00. Then 4 p.m.",
+  "0cad718ae6": "Partly done: the 0 box is filled in. Student writes 9:30 in the other boxes.",
+  "993092467c": "Give the first step: 6:20 p.m. is written. Student adds 12 to the hour.",
+  "09dd40f374": "Fewer: cross out 02:35. Then 2 + 12 = 14 and choose.",
+  "be9aee9f8c": "Pair it: 1:15 p.m. is 13:15, then 12:15 p.m. Ask, is 12:15 before 13:15?",
+  "4ceb0fae27": "Choice of 2: does the day start at 00:00 or 24:00? Then check Mo.",
+  "4d3a193c30": "Fewer: add the 6 hours only, 7:30 to 13:30. Then add 30 minutes.",
+  "40448a4c7f": "Pair it: 8 a.m. is 08:00, 8 p.m. is 20:00. Ask, which one adds 12?",
+  "f6010216b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9a350ae764": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

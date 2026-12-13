@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-numbers-with-the-same-number-of-tens",
+ "scripts": {
+  "205f32c1e6": "The *last number* / tells how many. | There are [8] stars.",
+  "336eb27259": "1 *more* / is the next number. | 1 more than 46 / is [47].",
+  "2e9f6ffa51": "A rod is *1 ten*. / Count tens, then ones. | 3 tens and 4 ones / is [34].",
+  "d91d2271da": "*Add* puts 2 parts / together. | 5 and 4 / make [9].",
+  "0ac1b0417f": "A rod is *1 ten*. / A cube is *1 one*. | 6 tens 8 ones / is [68].",
+  "1d58e44f64": "*Greater* comes later / when we count. | [6] is greater / than 3.",
+  "915291d982": "The open side / faces the *greater* number. | 2 is [less than] 7. / 2 [<] 7.",
+  "2a2bfaf78a": "The tens are / *the same*, / so I compare the ones. | 2 ones, 5 ones. / 52 is [less than] 55.",
+  "4fdc4634ad": "The tens are / *the same*, / so I compare the ones. | 5 ones is more. / [55] is greater / than [52].",
+  "fe50d688d8": "The tens are / *the same*, / so I compare the ones. | 8 is more than 6. / 68 [>] 66.",
+  "dc2989d068": "Same tens, / same ones, / so *equal*. | 55 is equal to 55. / 55 [=] 55.",
+  "60c3c6f0e8": "The tens are / *the same*, / so I compare the ones. | 3 is less than 7. / 43 [<] 47.",
+  "3a83bbf68b": "The tens are / *the same*, / so I compare the ones. | 26 [<] 29. / 93 [>] 92.",
+  "12a358bc85": "The tens are / *the same*, / so the ones decide. | 4 ones [<] 6 ones. / 34 < 36. / Tiny is [right].",
+  "21340fdde0": "All have 7 tens. / The *fewest ones* / is less. | 4 is the fewest. / [74] is less.",
+  "a0d62ef862": "The tens are / *the same*, / so I compare the ones. | 2 is less than 5. / 32 [<] 35.",
+  "6a1c8e0211": "The tens are / *the same*, / so I compare the ones. | 6 is more than 3. / 46 [>] 43.",
+  "977cb287cc": "The tens are / *the same*, / so I compare the ones. | 7 is more than 4. / [27] is greater.",
+  "ca3af5be19": "The tens are / *the same*, / so I compare the ones. | 54 [<] 58. / 71 [=] 71.",
+  "6031ad6124": "7 tens 5 ones / is *75*. | 2 is less than 5. / 72 [<] 75.",
+  "4dbbb22dd7": "The tens are / *the same*, / so I compare the ones. | 8 is less than 9. / 38 [<] 39. / Max is [wrong].",
+  "b7eb89186a": "The tens are / *the same*, / so I compare the ones. | 85 [<] 87. / 99 [>] 91.",
+  "46365bb6d1": "The tens are the same. / More ones than 3 / is *greater*. | 63 is less than / [65] and [68].",
+  "b4eae24a28": "Keep 5 tens. / The ones are / *between* 4 and 8. | For example, / [56] is between.",
+  "98c5d92f04": "4 ones and 6 tens / is *64*. | 64 [=] 64."
+ }
+}

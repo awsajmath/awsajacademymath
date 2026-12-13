@@ -18,7 +18,7 @@ V = '<div class="vis">{}</div>'
 
 WARM4 = [
     calc("8 × 6 =", "48", "Multiplication facts", "fluency"),
-    Wm(big("250 dh + 125 dh = {B} dh"), "375", "250 dh + 125 dh = ___ dh", "Money", "last year", calc=True),
+    Wm(big("QR 250 + QR 125 = QR {B}"), "375", "QR 250 + QR 125 = QR ___", "Money", "last year", calc=True),
     Wm(wq("What time is 25 minutes after 3:40?") + big("{B}"), "4:05", "What time is 25 minutes after 3:40?", "Time", "last month"),
     calc("456 + 378 =", "834", "Column addition", "last term"),
 ]

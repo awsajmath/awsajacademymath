@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+ "lines": {
+  "3f18db49b4": "Give the split: 8 × 5 = 40 is written. Student finds 8 × 2 and adds.",
+  "ea5a985114": "Smaller: 50 ÷ 10 = 5 first. Then 350 ÷ 10.",
+  "0c22e3ebd5": "Choice of 2: 3,740 or 3,750? Ask, is 3,749 past 3,745?",
+  "80e1b74ede": "Give the first step: 7 + 5 = 12 is written. Student doubles it.",
+  "400b663efa": "Smaller: is 6 odd or even? Pair 6 counters. Then 36.",
+  "cc88d7d0b8": "Point: point to the ones place in 274.",
+  "55b41127ec": "Pattern first: hop 1, 4, 7 on a number line. Ask, how big is each hop?",
+  "f6cfc8207b": "Say it first: clap and say odd, even, odd, even with the class.",
+  "de861900be": "Fewer: write O or E for 1, 4 and 7 only. Ask, what repeats?",
+  "3fdb5b46b9": "Fewer: write the units digits of 2, 6, 10, 14 only. Then go on.",
+  "acbfb866f9": "Pattern first: count in 5s to 30. Say only the last digit each time.",
+  "4878ab7f58": "Choice of 2: all odd or all even? Pair counters for 3 and 5 first.",
+  "252e4245a0": "Fewer: find 22 and 28 only. Then write the units digits.",
+  "7d95ca36fd": "Fewer: find 22 and 27 only. Then say the units digits.",
+  "4d6e30af01": "Partly done: O, E is written under the first 4 numbers. Student goes on to the 8th.",
+  "c5aca5c995": "Choice of 2: all odd or all even? Say the next 3 numbers first.",
+  "d255040924": "Choice of 2: all odd or all even? Say the next 3 numbers first.",
+  "b89df8cd4a": "Prerequisite first: is 47 odd or even? Then ask, are the pattern numbers odd or even?",
+  "ef6a6fc509": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9fa976ad55": "Partly done: 3, 8, 13 is written. Student adds 5 two more times, then circles.",
+  "bc3e2a491b": "Fewer: say the units digits of 4, 14, 24 only. Ask, what stays the same?",
+  "dc05641557": "Choice of 2: alternate or all odd? Write O or E for 3, 6, 9 first.",
+  "ddfc787044": "Partly done: 6, 10, 14, 18, 22, 26 is written. Student says the next number and its units digit.",
+  "af23599394": "Prerequisite first: is 5 odd or even? Then ask, does adding 10 change the 5?",
+  "a608bd8de8": "Partly done: give 4, 8, 12 written; the student adds 4 twice more and circles each units digit."
+ }
+}

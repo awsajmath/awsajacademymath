@@ -1,0 +1,29 @@
+{
+ "slug": "g3-divide-by-10",
+ "lines": {
+  "763d827349": "Prerequisite first: 13 − 7 alone. Then 83 − 47, exchanging 1 ten for 10 ones.",
+  "67493c15b0": "Smaller: half of 8 first, then half of 18. Say: 4 + 4 = 8.",
+  "94a0c9dbe2": "Smaller: count the sides of a triangle first, then the hexagon.",
+  "5a88ec276a": "Give the fact: say 1 meter is 100 centimeters. Student writes 100.",
+  "b051139973": "Smaller: 20 = ? tens first, then 100 = ? tens.",
+  "4b5c437ab2": "Smaller: 2 × 10 first, then 4 × 10. Count in 10s.",
+  "8ba14f1f42": "Smaller: 20 = ? tens first, then 40 = ? tens.",
+  "3769a5e415": "Prerequisite first: 30 = 3 tens. Then 350 = 35 tens.",
+  "0f0143a652": "Smaller: 120 ÷ 10 first (10 tens and 2 tens), then 220 ÷ 10.",
+  "490eb1d002": "Smaller: 50 ÷ 10 on the chart first (one digit moves), then 350 ÷ 10.",
+  "7d994f5532": "Smaller: 30 ÷ 10 with 3 rows first, then 70 ÷ 10.",
+  "8e59697356": "Prerequisite first: 1 hundred = 10 tens. Then 150 = 10 tens + 5 tens.",
+  "2b75971153": "Choice of 2: show 25 and 205. Ask, which has every digit moved 1 place right?",
+  "c2425f6c60": "Smaller: 30 balloons in bags of 10 first, then 130.",
+  "0ad483cb17": "Prerequisite first: count in 10s to 30 on fingers. Then 30 ÷ 10.",
+  "e63c1c155b": "Give the first step: the 4 moves to the tens. Student moves the 1 and reads 41.",
+  "c87a632654": "Smaller: QR 1 and 40 dh first (140 dh, 14 coins), then QR 3 and 40 dh.",
+  "545f600199": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0b66d4bd3e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cb41368df3": "Smaller: 20 ÷ 10 with 2 rows first, then 50 ÷ 10.",
+  "5a76c588fd": "Give the first step: 2 hundreds = 20 tens is written. Student adds 3 tens.",
+  "3e233c0efa": "Fewer: do 270 ÷ 10 only. Then ask, what changes for 720?",
+  "ea9c57c8f1": "Fewer: do ? ÷ 10 = 9 first (9 × 10 = 90), then ? ÷ 10 = 52.",
+  "029a13e12b": "Give the first step: 360 ÷ 10 = 36 is written. Student does 36 ÷ 3."
+ }
+}

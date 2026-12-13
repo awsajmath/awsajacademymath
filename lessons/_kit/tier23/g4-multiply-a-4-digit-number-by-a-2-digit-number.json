@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-4-digit-number-by-a-2-digit-number",
+ "lines": {
+  "99547f79db": "Prerequisite first: 10 × 7 = 70. Then take away 1 seven for 9 × 7.",
+  "e89eb25c3c": "Give the split: 37 is 30 and 7 is written. Student does 30 × 4 and 7 × 4, then adds.",
+  "dee2ae3997": "Choice of 2: 47,000 or 48,000? Give the halfway point, 47,500, first.",
+  "981b2c80fd": "Smaller: 1 eighth + 1 eighth first, then 3 eighths + 2 eighths. Say: the denominator stays 8.",
+  "409a8dd13d": "Smaller: 13 × 2 first, then 2,313 × 2. Double each digit.",
+  "e376c6edd2": "Give the first step: 2,313 × 3 = 6,939 is written. Student does × 10.",
+  "734bd2b4eb": "Give the first step: 2,313 is about 2,000 and 32 is about 30. Student does 2,000 × 30.",
+  "640bdc2c53": "Prerequisite first: 23 × 3 = 69, then 23 × 30 = 690. Ask, why the 0?",
+  "9c1b310040": "Smaller: 42 × 21 first (42 + 840), then 2,342 × 21.",
+  "1f8ada5948": "Give the first step: line 1, 2,313 × 2 = 4,626, is written. Student does the tens line and adds.",
+  "548ba6b705": "Prerequisite first: 24 × 3 = 72 with 1 exchange. Then 6,324 × 3.",
+  "3b14734eac": "Partly done: line 1, 3,142, is written. Student writes the 0, does × 2 tens, then adds.",
+  "fb54e38f17": "Pair it: 2,541 × 4 and 2,541 × 40. Ask, which one is the tens line?",
+  "815a0555f9": "Give the first step: 4,958 is about 5,000 and 26 is about 30. Student multiplies.",
+  "f94b99797d": "Give the first step: line 1, 4,958 × 6 = 29,748, is written. Student does the tens line and adds.",
+  "f9b82ceb20": "Smaller: 32 × 13 first, then 2,132 × 13.",
+  "e499162656": "Partly done: line 1, 3,204 × 2 = 6,408, is written. Student does × 1 ten and adds.",
+  "7803f78eab": "Give the first step: 1,423 × 2 = 2,846 is written. Student does × 10.",
+  "9d42cdef63": "Partly done: line 1, 3,516 × 4 = 14,064, is written. Student does × 2 tens and adds.",
+  "d36778251d": "Fewer: do only a) and b). Estimate each and compare with 100,000.",
+  "10c1088cdb": "Smaller: 1,250 × 4 = 5,000 first. Then 1,250 × 20, then add.",
+  "b938c4b4db": "Fewer: give both totals, 32,830 km and 29,760 km. Student compares and subtracts.",
+  "125fa2fd26": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "696394b335": "Pair it: 5,402 × 2 and 5,402 × 20. Ask, which one is the tens line?",
+  "d01fb356d9": "Choice of 2: show only a) and c). Ask, is the 3 in 34 worth 3 or 30?"
+ }
+}

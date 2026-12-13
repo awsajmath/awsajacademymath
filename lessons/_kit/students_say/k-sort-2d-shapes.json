@@ -1,0 +1,29 @@
+{
+ "slug": "k-sort-2d-shapes",
+ "scripts": {
+  "ade147129e": "*Take away* makes it less. | 5 take away 1 / is [4].",
+  "0bc17381de": "Line up the *ends*. / The shorter line / ends first. | The shorter line is / [the bottom line].",
+  "85cb12e666": "After 9 ones / comes a *new ten*. | 28, 29, [30].",
+  "c658c71089": "Counting back, / each number is *1 less*. | 50, 49, 48, [47].",
+  "8cb6c3c1ea": "A triangle has *3 sides*. | The triangle is / [the middle shape].",
+  "3250c23920": "I trace and count / each *side*. | A rectangle has / [4] sides.",
+  "d8a646b5bf": "*Turning* does not / change a shape. | 4 sides, all the same. / It is a square: [Yes].",
+  "30c73ff45f": "Shapes in a group / are the same in one way. / That is the *rule*. | Sort means / put things into [groups].",
+  "c04bb3eadc": "Our *rule* is color. | Red: [A], [C]. / Blue: [B], [D].",
+  "b74d102516": "A *turned* square / is still a square. | Circles: [A], [D]. / Squares: [B], [C]. / E is in [no group].",
+  "5eaa60ef7d": "The *rule* is / what is the same / in each group. | 3 sides, then 4 sides. / They are sorted [by shape].",
+  "50688ca9d0": "*Sides* can be the rule. | 3 sides: [A], [D]. / 4 sides: [B], [C], [E].",
+  "6c912ecea8": "A square has 4 sides, / *all the same*. | The [rectangle] is / in the wrong group.",
+  "6768d49886": "The same shapes / can be sorted / *more than 1 way*. | Group 1 is all red. / They are sorted [by color].",
+  "7519583ced": "A *label* names the rule. | They all have 3 sides. / They are [triangles].",
+  "974ee433c2": "The shapes are different. / Look at the *color*. | They are sorted [by color].",
+  "6f9d706876": "I *count the sides*. / Turned shapes too. | Triangles: [A], [D]. / Squares: [B], [C], [E].",
+  "29f4676838": "A *label* names the rule. | Round all the way. / They are [circles].",
+  "aa0d7b55c7": "I *name* each shape. | Triangles: [A], [D]. / Circles: [B], [C].",
+  "bd289a457c": "I count the *sides*. / Turned shapes too. | 3 sides: [B], [D]. / 4 sides: [A], [C], [E].",
+  "aa94055ce2": "I *count*, / I do not guess. | Triangles: [A], [D]. / Not triangles: [B], [C].",
+  "af900ec72e": "I count the sides / of *every* shape. | All have [3] sides. / They are all triangles. / Max is wrong: [No].",
+  "de46329145": "*Turning* does not / change a shape. | 4 sides, all the same. / They are [squares].",
+  "37672769cb": "*Not 3 sides* / is not a triangle. | I draw [a square]. / It has [4] sides."
+ }
+}

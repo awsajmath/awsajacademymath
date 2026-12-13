@@ -1,0 +1,29 @@
+{
+ "slug": "g4-cubic-centimetres",
+ "lines": {
+  "35d80d78d9": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "22e4bbe05f": "Smaller: count the bottom part only first (8 squares). Then add the top part.",
+  "2971aaab9f": "Smaller: 45 + 78 first (two exchanges). Then 345 + 278.",
+  "c5c2a28acd": "Act it out: hold 2 fifth strips, add 1 more. Count the fifths.",
+  "13d5f4cb15": "Smaller: count a tower of 2 cubes first. Then 4.",
+  "bd77b1e1f0": "Give the fact: 2 × 4 = 8 is written. Student adds 1 more 4.",
+  "93ae295caa": "Smaller: count 1 row of squares first. Then the next row.",
+  "7570e02e81": "Say it first: student holds 1 cube and says 1 cubic centimeter. Then counts the shape's cubes into a cup.",
+  "57ef81922c": "Smaller: count a shape of 3 cubes first. Then 5.",
+  "54eafa3da4": "Act it out: build A with 4 cubes, then move them to make B. Ask, how many cubes now?",
+  "1a33cdfbc0": "Give the first step: top layer = 4 is written. Student says the bottom layer is the same.",
+  "5f6d261995": "Smaller: count the bottom row only first. Then add the tower.",
+  "bb72095a9f": "Give the first step: top layer = 4 is written. Student counts the bottom layer, 3 in front and 3 at the back.",
+  "efcd6365b9": "Choice of 2: count A and B. Ask, which is more, 6 or 5?",
+  "b9c069ef9b": "Smaller: count a tower of 3 first. Then 5.",
+  "e6424e8b00": "Give the first step: front row = 3 is written. Student counts the cubes going back and on top.",
+  "d51b214dff": "Fewer: count A and C only first. Ask, which has 4 cubes?",
+  "c529a0ae90": "Give the first step: top layer = 6 is written. Student counts the layers.",
+  "e136cc7363": "Give the first step: bottom layer = 4 is written. Student counts the top.",
+  "77d711aa97": "Fewer: do the first two only. Hold a cube and a paper square.",
+  "ff087ff93f": "Partly done: the front row of cubes is drawn. Student adds cubes until there are 8.",
+  "3c82eb9f7a": "Smaller: towers of 2 and 3 first (5 cubes). Then 6 and 9.",
+  "f4de7820f8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "85a61add1b": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

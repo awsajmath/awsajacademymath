@@ -1,0 +1,30 @@
+{
+ "slug": "g3-compare-and-order-angles",
+ "lines": {
+  "c60d49e35c": "Give the fact: 8 × 5 = 40 is written. Student adds 1 more 8.",
+  "9fb576257d": "Smaller: QR 3 + QR 2 first (QR 5). Then put the 50 dh back.",
+  "35342dc912": "Smaller: count 1 row first (4). Then 2 rows (8), then 3 rows.",
+  "704c97a608": "Prerequisite first: show 500 as 4 hundreds, 9 tens and 10 ones. Then subtract each place.",
+  "ddda505cb0": "Choice of 2: acute or obtuse? Hold the right angle checker on it first.",
+  "098071377f": "Choice of 2: acute or obtuse? Hold the right angle checker on it first.",
+  "29edd1a158": "Choice of 2: show only A and B. Test each with the right angle checker.",
+  "8f99ed8f05": "Prerequisite first: show only a right angle and an acute angle. Ask, which turns more? Then add the obtuse one.",
+  "3f8d8bab82": "Prerequisite first: name each angle with the checker, acute or obtuse. Then circle.",
+  "406add1a5b": "Act it out: open 2 arms a little, then a little more. Ask, which turned less? Then A and B.",
+  "878c36b79e": "Fewer: find the right angle first with the checker. Then ask, which turns less? Which turns more?",
+  "45693c4c41": "Act it out: open 2 short pencils and 2 long rulers to the same turn. Ask, which angle is greater?",
+  "d3ca182c17": "Fewer: cover the acute angles. Compare only the obtuse ones.",
+  "5eeb074695": "Partly done: B (obtuse) is written first. Student orders C, A and D.",
+  "72fae34a84": "Act it out: open 2 arms a little, then a bit more. Ask, both acute? Same size?",
+  "6a940b1784": "Prerequisite first: test each angle with the checker. Say obtuse or acute, then circle.",
+  "0f2423c3d5": "Choice of 2: lay a traced copy of A on B. Ask, is B inside or outside A?",
+  "c84e5fab7e": "Partly done: A (obtuse) is written last. Student compares B and C.",
+  "4f2c0321dd": "Give the first step: the first line is drawn. Student opens the second line a little wider than A, then checks.",
+  "9ecda31e32": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "530170022d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2e245ebc8b": "Prerequisite first: turn the right angle checker and fit it on A. Then compare B.",
+  "95251102fb": "Fewer: test A and B only with the checker. Then C and D.",
+  "1718780eb5": "Act it out: open 2 long rulers a little and 2 short pencils a lot. Ask, which turns more?",
+  "0db7b54d6c": "Pattern first: say acute < right < obtuse 3 times. Then ask, is obtuse always past the right angle?"
+ }
+}

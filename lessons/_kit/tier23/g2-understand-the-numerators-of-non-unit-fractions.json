@@ -1,0 +1,31 @@
+{
+ "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+ "lines": {
+  "64d90d2181": "Smaller: 2 × 4 first (8), then 5 × 4.",
+  "2063db79b9": "Give the first step: 40 + 20 = 60 is written. Student adds the ones, 6 + 7.",
+  "071b6ba9e9": "Smaller: count 25 and one 10 first (25, 35). Then count on the rest.",
+  "a6c6fb7feb": "Smaller: read 3 o'clock first. Then move the long hand to 5 and count in 5s to 25.",
+  "e251a2d99f": "Choice of 2: show only 1 fourth and 1 half. Count all the equal parts first.",
+  "cc58e6a1b9": "Smaller: a bar of 3 equal parts first, then 6. Touch each part, not the lines.",
+  "b0c520b7b2": "Smaller: show 2 parts first, one big and one small. Ask, equal? Then this shape.",
+  "89c47cb13e": "Choice of 2: show only 1 fourth and 1 half. Count all the equal parts first.",
+  "13b2f82023": "Smaller: a strip of 3 parts with 1 shaded first (1 third). Then 5 parts with 3 shaded.",
+  "28d7b664ee": "Give the first step: the denominator 3 is written. Student counts the shaded parts.",
+  "516abd686f": "Pair it: 1 fifth shaded, then 2 fifths shaded. Ask, what changed?",
+  "45c978de19": "Point: student covers the bottom number and points to each top number. Is it 1?",
+  "da90332b44": "Give the first step: the denominator 4 is written. Student counts the shaded parts.",
+  "e7014ee707": "Smaller: shade 1 eighth first, then 3 eighths.",
+  "4cd8c2768d": "Pattern first: 1 fourth, 2 fourths, 3 fourths. Touch each shaded part as you say it.",
+  "a7639912fd": "Prerequisite first: count the shaded parts aloud: 2. Then ask, only 1 part?",
+  "5d4f28f723": "Give the first step: the denominator 8 is written. Student counts the shaded parts.",
+  "d9b9536cbe": "Give the first step: the denominator 5 is written. Student counts the shaded parts.",
+  "1c1bf58efc": "Give the first step: the denominator 9 is written. Student counts the shaded squares.",
+  "bc34e05ae1": "Fewer: shade 2 fifths in the first shape only.",
+  "249ff4dc37": "Fewer: check the first 3 cards only. Cover the bottom numbers.",
+  "aec1e149e1": "Choice of 2: show only 3 eighths and 3 fifths. Count all the parts first.",
+  "00daefec82": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "81fab77174": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "623c89066a": "Smaller: 2 fifths first (2 groups of 1 fifth). Then 4 fifths.",
+  "8bdb09e5b0": "Prerequisite first: count all 8 parts, then the shaded parts. Ask, what did Rosie count?"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-find-missing-numbers",
+ "scripts": {
+  "39d0017ac5": "7 × 8 is 5 eights / and *2 more eights*. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "f5f86f8747": "*3 times as many* / is 3 groups of 4. | 3 × 4 = [12]. / Sara has [12] pens.",
+  "89fb7fcbf8": "*Perimeter* is the distance / all the way around. | 13 + 13 = [26]. / 6 + 6 = [12]. / 26 + 12 = [38] cm.",
+  "e1c149aa84": "*Divide undoes multiply*. / 4 × 9 = 36. | 36 ÷ 4 = [9].",
+  "324ef7fb79": "*Subtract undoes add*. / 80 + 40 = 120. | 120 − 80 = [40].",
+  "cdce84a5d1": "Whole take away a part / is the *other part*. | 50 − 30 = [20]. / The other part is [20].",
+  "db60595477": "I subtract across zeros. / I *exchange* 1 thousand / for 10 hundreds. | 1,000 − 473 = [527].",
+  "22957eee1a": "*Inverse* means the opposite operation. / Same total: move *opposite ways*. | Same difference: / move both [the same way].",
+  "5f35c43cd9": "*One fact* gives 3 more facts. / Part + part = whole. | [3,156] + 2,431 = 5,587. / 5,587 − 3,156 = [2,431]. / 5,587 − [2,431] = 3,156.",
+  "6a104042a7": "*Same total*: / 47 down 1, so 74 up 1. | 47 + 74 = 46 + [75].",
+  "bd71fae807": "*Same difference*: / both go down 1. | 68 − 54 = 67 − [53].",
+  "97557ef764": "*Same total*: / 47 down 5, so 74 up 5. | 47 + 74 = 42 + [79].",
+  "6390f92107": "*Same total*: / 98 up 2, so 72 down 2. | 98 + 72 = 100 + [70].",
+  "8bcc5362dd": "*Same difference*: / both go up 1. | 563 − 99 = [564] − 100.",
+  "742f7394db": "*Same total*: / move the numbers opposite ways. | 46 + 73 = [119], not 121. / Tiny is [wrong]. / It is 46 + [75].",
+  "b077089157": "*Same total*: / 36 down 1, so 45 up 1. | 36 + 45 = 35 + [46].",
+  "9949cc6e58": "*Same total*: / 105 down 5, so 783 up 5. | 105 + 783 = 100 + [788].",
+  "c0aa2f895e": "*Same difference*: / both move the same way. / Here they move opposite ways. | It is [false]. / It is [5,239] − 200.",
+  "9d76c77066": "*Same total*: / 536 up 4, so 275 down 4. | 536 + 275 = 540 + [271].",
+  "e9122ef532": "*Same difference*: / both go down 1. | 3,000 − 513 = 2,999 − [512].",
+  "3f968295e2": "*Same total*: / 53 down 3, so 28 up 3. | 53 + 28 = 50 + [31].",
+  "b5677a60f9": "*Same difference*: / both go up 1. | 75 − 39 = 76 − [40].",
+  "7b9ba50654": "*Same difference*: / both go up 200. | 2,342 − 676 = 2,542 − [876].",
+  "380672df6d": "*Same difference*: / 9,996 up 4 makes 10,000. / So 5,016 goes up 4. | 9,996 − 5,016 = 10,000 − [5,020].",
+  "3894af4da7": "*Same total*: / 23 up 2, so 48 down 2. | 48 − 2 = [46]. / △ = [46]."
+ }
+}
