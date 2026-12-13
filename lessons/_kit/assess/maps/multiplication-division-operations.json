@@ -1,0 +1,4007 @@
+{
+ "strand": "Multiplication and Division",
+ "skills": [
+  {
+   "id": "share",
+   "name": "Share and group equally",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-equal-groups-grouping",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-equal-groups-sharing",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-equal-groups-grouping",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-equal-groups-sharing",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-divide-by-2",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-sharing-and-grouping",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-link-multiplication-and-division",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "groups",
+   "name": "Make and add equal groups",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-explore-grouping",
+     "key": false
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-equal-groups",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-equal-groups",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-equal-groups",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-equal-groups",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiplication-equal-groups",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "doubles",
+   "name": "Double and halve",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-play-with-and-build-doubles",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-doubles",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-doubling-and-halving",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-the-2-4-and-8-times-tables",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "oddeven",
+   "name": "Odd and even numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-even-and-odd-sharing",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-2s",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-odd-and-even-numbers",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-odd-and-even-numbers",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "skip",
+   "name": "Skip count and multiples",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-2s",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-10s",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-5s",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-in-2s-5s-and-10s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiples-of-2",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiples-of-5-and-10",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiples-of-3",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiples",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-common-multiples",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-common-multiples",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "name": "Arrays and multiplication sentences",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-arrays",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-introduce-the-multiplication-symbol",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-multiplication-sentences",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-use-arrays",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-use-arrays",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-reasoning-about-multiplication",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-by-1-and-0",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-three-numbers",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "name": "Times table facts",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-2s",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-the-2-times-table",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-the-5-times-table",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-the-10-times-table",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-the-3-times-table",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-the-4-times-table",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-the-8-times-table",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-6-times-table-and-division-facts",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-7-times-table-and-division-facts",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-9-times-table-and-division-facts",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "factors",
+   "name": "Factors and prime numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-arrays",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-use-arrays",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-use-arrays",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-factor-pairs",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-factors",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-common-factors",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-prime-numbers",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-rules-of-divisibility",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "squares",
+   "name": "Square and cube numbers",
+   "ladder": [
+    {
+     "grade": "G3",
+     "slug": "g3-factor-pairs",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-three-numbers",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-square-numbers",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-cube-numbers",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-square-and-cube-numbers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "x10",
+   "name": "Multiply by 10, 100, 1,000",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-10s",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-the-10-times-table",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiples-of-10",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-related-calculations",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-by-10",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-divide-by-10",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-related-facts-multiplication-and-division",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-by-10-100-and-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-divide-by-10-100-and-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiples-of-10-100-and-1000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-by-10-100-and-1000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-divide-by-10-100-and-1000",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "wmult",
+   "name": "Multiply bigger numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-equal-groups",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-multiplication-sentences",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "wdiv",
+   "name": "Divide bigger numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-equal-groups-sharing",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-equal-groups-sharing",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-short-division",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-divide-with-remainders",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-introduction-to-long-division",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-long-division-with-remainders",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "ratio",
+   "name": "Times as many, ratio",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-play-with-and-build-doubles",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-make-doubles",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-doubling-and-halving",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-scaling",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-two-step-word-problems-with-the-four-operations",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiplicative-comparison-times-as-many",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-use-ratio-language",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-ratio-problems",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-proportion-problems",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "name": "Multiply and divide problems",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-equal-groups",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-multiplication-sentences",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-sharing-and-grouping",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "GAP:gap-g3-one-step-multiply-divide-problems",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-two-step-word-problems-with-the-four-operations",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-solve-problems-with-multiplication-and-division",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-solve-problems-with-division",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "mental",
+   "name": "Use facts I know",
+   "ladder": [
+    {
+     "grade": "G1",
+     "slug": "g1-doubling-and-halving",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-reasoning-about-multiplication",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-efficient-multiplication",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-efficient-division",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-reason-from-known-facts",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "addsub",
+   "name": "Add and subtract (other strand)",
+   "ladder": [
+    {
+     "grade": "G4",
+     "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-and-subtract-integers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "unknowns",
+   "name": "Find unknown numbers (other strand)",
+   "ladder": [
+    {
+     "grade": "K",
+     "slug": "k-systematic-number-bonds-within-10",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-find-missing-numbers",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-find-pairs-of-values",
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "pk-even-and-odd-sharing",
+   "grade": "PK",
+   "skills": [
+    "oddeven",
+    "share"
+   ],
+   "requires": [
+    "pk-sharing",
+    "pk-explore-even-and-odd"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-explore-grouping",
+   "grade": "PK",
+   "skills": [
+    "groups"
+   ],
+   "requires": [
+    "pk-make-pairs-odd-and-even"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Intro to pk-grouping."
+  },
+  {
+   "slug": "pk-explore-sharing",
+   "grade": "PK",
+   "skills": [
+    "share"
+   ],
+   "requires": [
+    "pk-compare-amounts"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Intro to pk-sharing (is it fair?)."
+  },
+  {
+   "slug": "pk-grouping",
+   "grade": "PK",
+   "skills": [
+    "groups",
+    "share"
+   ],
+   "requires": [
+    "pk-explore-grouping"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-play-with-and-build-doubles",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-doubles-to-10-make-a-double"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-sharing",
+   "grade": "PK",
+   "skills": [
+    "share"
+   ],
+   "requires": [
+    "pk-explore-sharing"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-add-equal-groups",
+   "grade": "K",
+   "skills": [
+    "groups"
+   ],
+   "requires": [
+    "k-recognise-equal-groups",
+    "k-count-in-2s"
+   ],
+   "ladder": [
+    "pk-grouping"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-count-in-10s",
+   "grade": "K",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "pk-verbal-counting-patterns",
+    "pk-grouping"
+   ],
+   "ladder": [
+    "pk-grouping"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "PK rung is equal groups; PK has no skip counting lesson."
+  },
+  {
+   "slug": "k-make-doubles",
+   "grade": "K",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "k-doubles",
+    "pk-play-with-and-build-doubles"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Close to k-doubles (Addition and Subtraction); this one builds the double with objects."
+  },
+  {
+   "slug": "k-make-equal-groups-grouping",
+   "grade": "K",
+   "skills": [
+    "share",
+    "groups"
+   ],
+   "requires": [
+    "k-add-equal-groups",
+    "pk-grouping"
+   ],
+   "ladder": [
+    "pk-grouping"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-make-equal-groups-sharing",
+   "grade": "K",
+   "skills": [
+    "share"
+   ],
+   "requires": [
+    "k-make-equal-groups-grouping",
+    "pk-sharing"
+   ],
+   "ladder": [
+    "pk-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-unitising",
+   "grade": "K",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "k-count-in-2s",
+    "k-count-in-5s",
+    "k-count-in-10s"
+   ],
+   "ladder": [
+    "pk-grouping"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Bridge from skip counting to money (opens the WRM money block). Strand kept; see REVIEW."
+  },
+  {
+   "slug": "g1-add-equal-groups",
+   "grade": "G1",
+   "skills": [
+    "groups"
+   ],
+   "requires": [
+    "g1-make-equal-groups",
+    "k-add-equal-groups"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-divide-by-10",
+   "grade": "G1",
+   "skills": [
+    "share",
+    "tables"
+   ],
+   "requires": [
+    "g1-the-10-times-table",
+    "g1-make-equal-groups-grouping"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-divide-by-2",
+   "grade": "G1",
+   "skills": [
+    "share",
+    "tables"
+   ],
+   "requires": [
+    "g1-the-2-times-table",
+    "g1-make-equal-groups-sharing"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-divide-by-5",
+   "grade": "G1",
+   "skills": [
+    "share",
+    "tables"
+   ],
+   "requires": [
+    "g1-the-5-times-table",
+    "g1-make-equal-groups-grouping"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-doubling-and-halving",
+   "grade": "G1",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "k-make-doubles",
+    "g1-the-2-times-table",
+    "g1-divide-by-2"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "The only lesson placed in unit G1.OA.2."
+  },
+  {
+   "slug": "g1-introduce-the-multiplication-symbol",
+   "grade": "G1",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g1-add-equal-groups"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-make-equal-groups",
+   "grade": "G1",
+   "skills": [
+    "groups"
+   ],
+   "requires": [
+    "g1-recognise-equal-groups",
+    "k-make-equal-groups-grouping"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-equal-groups-grouping"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-make-equal-groups-grouping",
+   "grade": "G1",
+   "skills": [
+    "share"
+   ],
+   "requires": [
+    "g1-make-equal-groups",
+    "k-make-equal-groups-grouping"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-equal-groups-grouping"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-make-equal-groups-sharing",
+   "grade": "G1",
+   "skills": [
+    "share"
+   ],
+   "requires": [
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-multiplication-sentences",
+   "grade": "G1",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g1-introduce-the-multiplication-symbol"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-odd-and-even-numbers",
+   "grade": "G1",
+   "skills": [
+    "oddeven"
+   ],
+   "requires": [
+    "g1-divide-by-2",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-count-in-2s"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "K has no odd/even lesson; K rung is count in 2s."
+  },
+  {
+   "slug": "g1-recognise-equal-groups",
+   "grade": "G1",
+   "skills": [
+    "groups"
+   ],
+   "requires": [
+    "k-recognise-equal-groups"
+   ],
+   "ladder": [
+    "pk-explore-grouping",
+    "k-recognise-equal-groups"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Re-teach of k-recognise-equal-groups."
+  },
+  {
+   "slug": "g1-the-2-times-table",
+   "grade": "G1",
+   "skills": [
+    "tables",
+    "skip"
+   ],
+   "requires": [
+    "g1-multiplication-sentences",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-use-arrays",
+   "grade": "G1",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g1-multiplication-sentences",
+    "k-make-arrays"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+   "grade": "G2",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g2-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "grade": "G2",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g2-link-multiplication-and-division",
+    "g2-partition-numbers-to-100",
+    "g2-sharing-and-grouping"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+   "grade": "G2",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+    "g2-sharing-and-grouping"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "First remainder lesson. PK rung: 1 left over when sharing between 2."
+  },
+  {
+   "slug": "g2-divide-by-3",
+   "grade": "G2",
+   "skills": [
+    "tables",
+    "share"
+   ],
+   "requires": [
+    "g2-multiply-by-3",
+    "g2-sharing-and-grouping"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-divide-by-2"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-divide-by-4",
+   "grade": "G2",
+   "skills": [
+    "tables",
+    "share"
+   ],
+   "requires": [
+    "g2-multiply-by-4",
+    "g2-sharing-and-grouping",
+    "g1-divide-by-2"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-divide-by-2"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-divide-by-8",
+   "grade": "G2",
+   "skills": [
+    "tables",
+    "share"
+   ],
+   "requires": [
+    "g2-multiply-by-8",
+    "g2-divide-by-4"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-divide-by-2"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-doubling-and-halving",
+   "grade": "G2",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "g1-doubling-and-halving"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g1-doubling-and-halving (same WRM step)."
+  },
+  {
+   "slug": "g2-how-many-ways",
+   "grade": "G2",
+   "skills": [
+    "problems"
+   ],
+   "requires": [
+    "g2-multiplication-equal-groups",
+    "g2-use-arrays"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Combinations; lower rungs are plain multiplication sentences."
+  },
+  {
+   "slug": "g2-link-multiplication-and-division",
+   "grade": "G2",
+   "skills": [
+    "sentences",
+    "share"
+   ],
+   "requires": [
+    "g2-use-arrays",
+    "g2-sharing-and-grouping",
+    "g2-related-calculations"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-equal-groups-grouping",
+    "g1-divide-by-2"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiples-of-10",
+   "grade": "G2",
+   "skills": [
+    "x10",
+    "skip"
+   ],
+   "requires": [
+    "g2-multiples-of-5-and-10",
+    "g1-the-10-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiples-of-2",
+   "grade": "G2",
+   "skills": [
+    "skip",
+    "oddeven"
+   ],
+   "requires": [
+    "g1-the-2-times-table",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiples-of-5-and-10",
+   "grade": "G2",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g1-the-5-and-10-times-tables",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiplication-equal-groups",
+   "grade": "G2",
+   "skills": [
+    "groups"
+   ],
+   "requires": [
+    "g1-add-equal-groups",
+    "g1-multiplication-sentences"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-add-equal-groups"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiply-by-3",
+   "grade": "G2",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiplication-equal-groups",
+    "g1-count-in-3s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiply-by-4",
+   "grade": "G2",
+   "skills": [
+    "tables",
+    "doubles"
+   ],
+   "requires": [
+    "g1-the-2-times-table",
+    "g1-doubling-and-halving",
+    "g2-multiplication-equal-groups"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-the-2-times-table"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-multiply-by-8",
+   "grade": "G2",
+   "skills": [
+    "tables",
+    "doubles"
+   ],
+   "requires": [
+    "g2-the-4-times-table",
+    "g2-multiplication-equal-groups"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-the-2-times-table"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-odd-and-even-numbers",
+   "grade": "G2",
+   "skills": [
+    "oddeven"
+   ],
+   "requires": [
+    "g2-multiples-of-2",
+    "g1-odd-and-even-numbers"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-count-in-2s",
+    "g1-odd-and-even-numbers"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "On-grade 2.OA.C.3; adds writing an even number as a double."
+  },
+  {
+   "slug": "g2-reasoning-about-multiplication",
+   "grade": "G2",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g2-use-arrays",
+    "g2-related-calculations"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Commutative rule and comparing products."
+  },
+  {
+   "slug": "g2-related-calculations",
+   "grade": "G2",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g2-multiples-of-10",
+    "g2-the-3-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-scaling",
+   "grade": "G2",
+   "skills": [
+    "ratio"
+   ],
+   "requires": [
+    "g2-multiplication-equal-groups",
+    "g1-doubling-and-halving"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Twice as many = double; feeds 4.OA.A.1."
+  },
+  {
+   "slug": "g2-sharing-and-grouping",
+   "grade": "G2",
+   "skills": [
+    "share"
+   ],
+   "requires": [
+    "g1-make-equal-groups-sharing",
+    "g1-make-equal-groups-grouping",
+    "g2-multiplication-equal-groups"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Key but not on the pacing calendar (no unit)."
+  },
+  {
+   "slug": "g2-the-3-times-table",
+   "grade": "G2",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiply-by-3",
+    "g1-count-in-3s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-the-4-times-table",
+   "grade": "G2",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiply-by-4",
+    "g1-the-2-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-the-2-times-table"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-the-8-times-table",
+   "grade": "G2",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiply-by-8",
+    "g2-the-4-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-the-2-times-table"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Key (G3 starts at the 6s) but not on the pacing calendar."
+  },
+  {
+   "slug": "g2-use-arrays",
+   "grade": "G2",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g2-multiplication-equal-groups",
+    "g1-use-arrays"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-11-times-table-and-division-facts",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiples-of-10",
+    "g3-7-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Beyond the CCSS 10 x 10 facts."
+  },
+  {
+   "slug": "g3-12-times-table-and-division-facts",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiples-of-10",
+    "g2-multiples-of-2",
+    "g3-11-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Beyond CCSS facts but used for inches, months and dozens."
+  },
+  {
+   "slug": "g3-6-times-table-and-division-facts",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-multiply-and-divide-by-6",
+    "g2-link-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s",
+    "g2-the-3-times-table"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-7-times-table-and-division-facts",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-multiply-and-divide-by-7",
+    "g2-link-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s",
+    "g1-the-5-times-table",
+    "g2-multiples-of-5-and-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-9-times-table-and-division-facts",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-multiply-and-divide-by-9",
+    "g2-link-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s",
+    "g2-the-3-times-table"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-correspondence-problems",
+   "grade": "G3",
+   "skills": [
+    "problems"
+   ],
+   "requires": [
+    "g2-how-many-ways",
+    "g2-multiplication-equal-groups"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-how-many-ways"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Nothing later depends on it."
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "grade": "G3",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+   "grade": "G3",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-divide-a-number-by-1-and-itself",
+   "grade": "G3",
+   "skills": [
+    "sentences",
+    "share"
+   ],
+   "requires": [
+    "g3-multiply-by-1-and-0",
+    "g2-link-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-equal-groups-grouping",
+    "g1-divide-by-2",
+    "g2-link-multiplication-and-division"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-efficient-multiplication",
+   "grade": "G3",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g3-use-factor-pairs"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-near-doubles",
+    "g1-doubling-and-halving",
+    "g2-reasoning-about-multiplication"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g3-factor-pairs",
+   "grade": "G3",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g2-use-arrays",
+    "g2-link-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiples-of-3",
+   "grade": "G3",
+   "skills": [
+    "skip",
+    "tables"
+   ],
+   "requires": [
+    "g2-the-3-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s",
+    "g2-the-3-times-table"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Re-teach of the 3s before the 6s and 9s."
+  },
+  {
+   "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+   "grade": "G3",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g3-informal-written-methods-for-multiplication",
+    "g3-related-facts-multiplication-and-division",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+   "grade": "G3",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g3-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-and-divide-by-6",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-multiples-of-3",
+    "g2-the-3-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s",
+    "g2-the-3-times-table"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-and-divide-by-7",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g2-multiples-of-5-and-10",
+    "g2-multiples-of-2",
+    "g2-use-arrays"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s",
+    "g1-the-5-times-table",
+    "g2-multiples-of-5-and-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "7 = 5 + 2, so the ladder runs through the 5s."
+  },
+  {
+   "slug": "g3-multiply-and-divide-by-9",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-multiples-of-3",
+    "g2-the-3-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s",
+    "g2-the-3-times-table"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-by-1-and-0",
+   "grade": "G3",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g2-multiplication-equal-groups"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiplication-equal-groups"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-by-10",
+   "grade": "G3",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g2-multiples-of-10",
+    "g2-related-calculations"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-by-100",
+   "grade": "G3",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g3-multiply-by-10",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-multiply-three-numbers",
+   "grade": "G3",
+   "skills": [
+    "sentences"
+   ],
+   "requires": [
+    "g2-reasoning-about-multiplication",
+    "g3-6-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-reasoning-about-multiplication"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Needed for volume and cube numbers."
+  },
+  {
+   "slug": "g3-related-facts-multiplication-and-division",
+   "grade": "G3",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g3-multiply-by-10",
+    "g3-multiply-by-100",
+    "g2-related-calculations"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-related-calculations"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-the-3-6-and-9-times-tables",
+   "grade": "G3",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-6-times-table-and-division-facts",
+    "g3-9-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-3s",
+    "g2-the-3-times-table"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-use-factor-pairs",
+   "grade": "G3",
+   "skills": [
+    "factors",
+    "mental"
+   ],
+   "requires": [
+    "g3-factor-pairs",
+    "g3-multiply-three-numbers"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-common-factors",
+   "grade": "G4",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for equivalent fractions and simplifying."
+  },
+  {
+   "slug": "g4-common-multiples",
+   "grade": "G4",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g4-multiples"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-multiples-of-5-and-10",
+    "g3-multiples-of-3"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key because G5 unlike denominators need it."
+  },
+  {
+   "slug": "g4-cube-numbers",
+   "grade": "G4",
+   "skills": [
+    "squares"
+   ],
+   "requires": [
+    "g4-square-numbers",
+    "g3-multiply-three-numbers"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-reasoning-about-multiplication",
+    "g3-multiply-three-numbers"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Strand is right."
+  },
+  {
+   "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+   "grade": "G4",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g4-short-division"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-divide-by-10-100-and-1000",
+   "grade": "G4",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g4-multiply-by-10-100-and-1000",
+    "g3-divide-by-10",
+    "g3-divide-by-100"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-divide-by-10",
+    "g2-related-calculations",
+    "g3-divide-by-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-divide-with-remainders",
+   "grade": "G4",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-2"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-2"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-efficient-division",
+   "grade": "G4",
+   "skills": [
+    "mental",
+    "wdiv"
+   ],
+   "requires": [
+    "g4-factors",
+    "g4-short-division"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Divide by a factor pair (÷ 8 = ÷ 2 then ÷ 4)."
+  },
+  {
+   "slug": "g4-factors",
+   "grade": "G4",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g3-factor-pairs",
+    "g4-multiples"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiples",
+   "grade": "G4",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g3-multiples-of-3",
+    "g3-6-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-multiples-of-5-and-10",
+    "g3-multiples-of-3"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiples-of-10-100-and-1000",
+   "grade": "G4",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g4-multiply-by-10-100-and-1000",
+    "g4-divide-by-10-100-and-1000",
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-related-calculations",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Needed for x 20, x 30 in 2-digit multiplication."
+  },
+  {
+   "slug": "g4-multiplicative-comparison-times-as-many",
+   "grade": "G4",
+   "skills": [
+    "ratio"
+   ],
+   "requires": [
+    "g2-scaling",
+    "g3-7-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "G3 rung is the nearest fit (times-as-many bar in two-step problems)."
+  },
+  {
+   "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+   "grade": "G4",
+   "skills": [
+    "ratio",
+    "problems"
+   ],
+   "requires": [
+    "g4-multiplicative-comparison-times-as-many",
+    "g3-7-times-table-and-division-facts"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+   "grade": "G4",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+   "grade": "G4",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g4-multiples-of-10-100-and-1000",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiply-a-3-digit-number-by-a-2-digit-number",
+   "grade": "G4",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "5.NBT.B.5 taught a year early."
+  },
+  {
+   "slug": "g4-multiply-a-4-digit-number-by-a-2-digit-number",
+   "grade": "G4",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g4-multiply-a-3-digit-number-by-a-2-digit-number"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number."
+  },
+  {
+   "slug": "g4-multiply-by-10-100-and-1000",
+   "grade": "G4",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g3-multiply-by-10",
+    "g3-multiply-by-100",
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10",
+    "g3-multiply-by-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+   "grade": "G4",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g3-multiply-a-3-digit-number-by-a-1-digit-number"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-prime-numbers",
+   "grade": "G4",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-short-division",
+   "grade": "G4",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-solve-problems-with-multiplication",
+   "grade": "G4",
+   "skills": [
+    "problems",
+    "mental"
+   ],
+   "requires": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiplication-equal-groups",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "No one-step x / ÷ word problem lesson below (see gap)."
+  },
+  {
+   "slug": "g4-solve-problems-with-multiplication-and-division",
+   "grade": "G4",
+   "skills": [
+    "problems"
+   ],
+   "requires": [
+    "g4-solve-problems-with-multiplication",
+    "g4-divide-with-remainders",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-link-multiplication-and-division",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g4-square-numbers",
+   "grade": "G4",
+   "skills": [
+    "squares"
+   ],
+   "requires": [
+    "g3-factor-pairs",
+    "g3-area-as-multiplication"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "6.EE.A.1; the exponent sign is reused in the G5 powers of 10 lesson. Strand is right (WRM factors block)."
+  },
+  {
+   "slug": "g5-add-and-subtract-integers",
+   "grade": "G5",
+   "skills": [
+    "addsub"
+   ],
+   "requires": [
+    "g4-add-whole-numbers-with-more-than-four-digits",
+    "g4-subtract-whole-numbers-with-more-than-four-digits"
+   ],
+   "ladder": [
+    "pk-combine-2-groups",
+    "k-add-by-counting-on-within-20",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange",
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Addition and subtraction lesson: move strand. Re-teach of the G4 column lessons. K and PK rungs changed from place value to addition; Addition strand owner to confirm."
+  },
+  {
+   "slug": "g5-common-factors",
+   "grade": "G5",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g4-common-factors",
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs",
+    "g4-common-factors"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g4-common-factors."
+  },
+  {
+   "slug": "g5-common-multiples",
+   "grade": "G5",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g4-common-multiples",
+    "g4-multiples"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-multiples-of-5-and-10",
+    "g3-multiples-of-3",
+    "g4-common-multiples"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g4-common-multiples."
+  },
+  {
+   "slug": "g5-divide-by-10-100-and-1000",
+   "grade": "G5",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g5-multiply-by-10-100-and-1000",
+    "g4-divide-by-10-100-and-1000",
+    "g3-divide-a-2-digit-number-by-10"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-divide-by-10",
+    "g2-related-calculations",
+    "g3-divide-by-10",
+    "g4-divide-by-10-100-and-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-division-using-factors",
+   "grade": "G5",
+   "skills": [
+    "wdiv",
+    "mental"
+   ],
+   "requires": [
+    "g5-short-division",
+    "g4-efficient-division",
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-efficient-division"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-factors",
+   "grade": "G5",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs",
+    "g4-factors"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g4-factors (same WRM step)."
+  },
+  {
+   "slug": "g5-find-pairs-of-values",
+   "grade": "G5",
+   "skills": [
+    "unknowns"
+   ],
+   "requires": [
+    "g5-solve-1-step-equations",
+    "g5-form-equations",
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-systematic-number-bonds-within-10",
+    "g1-missing-number-problems",
+    "g2-complements-to-100",
+    "g3-factor-pairs",
+    "g4-find-missing-numbers"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "Algebra lesson (WRM Algebra block): move strand. Ladder is number bonds and missing numbers; Operations and Algebra owner to confirm."
+  },
+  {
+   "slug": "g5-introduction-to-long-division",
+   "grade": "G5",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g5-short-division",
+    "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "g4-multiples"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number",
+    "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "g4-divide-with-an-area-model"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-introduction-to-the-ratio-symbol",
+   "grade": "G5",
+   "skills": [
+    "ratio"
+   ],
+   "requires": [
+    "g5-use-ratio-language"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "6.RP. Strand is right."
+  },
+  {
+   "slug": "g5-long-division-with-remainders",
+   "grade": "G5",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g5-introduction-to-long-division",
+    "g4-divide-with-remainders"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+    "g4-divide-with-remainders"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-mental-calculations-and-estimation",
+   "grade": "G5",
+   "skills": [
+    "mental"
+   ],
+   "requires": [
+    "g4-mental-strategies",
+    "g4-round-to-check-answers",
+    "g4-multiples-of-10-100-and-1000"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-near-doubles",
+    "g1-add-by-making-10",
+    "g2-estimate-answers",
+    "g3-estimate-answers",
+    "g4-mental-strategies"
+   ],
+   "tag": "support",
+   "confidence": "low",
+   "note": "Covers all four operations plus estimating; lower rungs are loose."
+  },
+  {
+   "slug": "g5-multiply-by-10-100-and-1000",
+   "grade": "G5",
+   "skills": [
+    "x10"
+   ],
+   "requires": [
+    "g4-multiply-by-10-100-and-1000",
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10",
+    "g3-multiply-by-10",
+    "g4-multiply-by-10-100-and-1000"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Decimals version (5.NBT.A.2)."
+  },
+  {
+   "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+   "grade": "G5",
+   "skills": [
+    "wmult"
+   ],
+   "requires": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+    "g4-multiply-a-3-digit-number-by-a-2-digit-number"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-primes-to-100",
+   "grade": "G5",
+   "skills": [
+    "factors"
+   ],
+   "requires": [
+    "g4-prime-numbers",
+    "g5-rules-of-divisibility"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs",
+    "g4-prime-numbers"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g4-prime-numbers, extended to 100."
+  },
+  {
+   "slug": "g5-proportion-problems",
+   "grade": "G5",
+   "skills": [
+    "ratio",
+    "problems"
+   ],
+   "requires": [
+    "g5-ratio-problems",
+    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "6.RP. Strand is right."
+  },
+  {
+   "slug": "g5-ratio-and-fractions",
+   "grade": "G5",
+   "skills": [
+    "ratio"
+   ],
+   "requires": [
+    "g5-introduction-to-the-ratio-symbol",
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "6.RP. Strand is right."
+  },
+  {
+   "slug": "g5-ratio-problems",
+   "grade": "G5",
+   "skills": [
+    "ratio",
+    "problems"
+   ],
+   "requires": [
+    "g5-introduction-to-the-ratio-symbol",
+    "g5-ratio-and-fractions"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "6.RP. Strand is right."
+  },
+  {
+   "slug": "g5-reason-from-known-facts",
+   "grade": "G5",
+   "skills": [
+    "x10",
+    "mental"
+   ],
+   "requires": [
+    "g5-multiply-by-10-100-and-1000",
+    "g4-multiples-of-10-100-and-1000",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g2-related-calculations",
+    "g3-related-facts-multiplication-and-division",
+    "g4-multiples-of-10-100-and-1000"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-recipes",
+   "grade": "G5",
+   "skills": [
+    "ratio",
+    "problems"
+   ],
+   "requires": [
+    "g5-proportion-problems"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "6.RP. Strand is right."
+  },
+  {
+   "slug": "g5-rules-of-divisibility",
+   "grade": "G5",
+   "skills": [
+    "factors",
+    "skip"
+   ],
+   "requires": [
+    "g4-multiples",
+    "g4-factors"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-count-in-2s",
+    "g1-odd-and-even-numbers",
+    "g2-multiples-of-5-and-10",
+    "g3-multiples-of-3",
+    "g4-multiples"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Ladder follows the rules: even numbers, ends in 0 or 5, multiples of 3."
+  },
+  {
+   "slug": "g5-scale-drawing",
+   "grade": "G5",
+   "skills": [
+    "ratio"
+   ],
+   "requires": [
+    "g5-use-ratio-language",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "6.RP. Each square stands for 2 m: multiply or divide. Strand is right."
+  },
+  {
+   "slug": "g5-short-division",
+   "grade": "G5",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "g4-divide-with-remainders"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number",
+    "g4-divide-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates g4-divide-a-4-digit-number-by-a-1-digit-number. Useful as the review step before long division."
+  },
+  {
+   "slug": "g5-solve-problems-with-division",
+   "grade": "G5",
+   "skills": [
+    "problems",
+    "wdiv"
+   ],
+   "requires": [
+    "g5-long-division-with-remainders",
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-sharing-and-grouping",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-solve-problems-with-multiplication",
+   "grade": "G5",
+   "skills": [
+    "problems"
+   ],
+   "requires": [
+    "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+    "g4-solve-problems-with-multiplication"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiplication-equal-groups",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-solve-problems-with-multiplication"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-square-and-cube-numbers",
+   "grade": "G5",
+   "skills": [
+    "squares"
+   ],
+   "requires": [
+    "g4-square-numbers",
+    "g4-cube-numbers"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-make-arrays",
+    "g1-use-arrays",
+    "g2-use-arrays",
+    "g3-factor-pairs",
+    "g4-square-numbers"
+   ],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Duplicates g4-square-numbers plus g4-cube-numbers. Strand is right."
+  },
+  {
+   "slug": "g5-use-ratio-language",
+   "grade": "G5",
+   "skills": [
+    "ratio"
+   ],
+   "requires": [
+    "g5-add-or-multiply",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "6.RP, beyond G5 CCSS. Strand is right: no ratio strand, and ratio grows from times as many."
+  },
+  {
+   "slug": "g4-divide-with-an-area-model",
+   "grade": "G4",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
+   "grade": "G5",
+   "skills": [
+    "wdiv"
+   ],
+   "requires": [
+    "g5-division-using-factors",
+    "g4-divide-with-an-area-model"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number",
+    "g4-divide-with-an-area-model"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  }
+ ],
+ "gaps": [
+  {
+   "id": "gap-g3-one-step-multiply-divide-problems",
+   "grade": "G3",
+   "title": "One-step multiply and divide word problems",
+   "ccss": [
+    "3.OA.A.3"
+   ],
+   "why": "No lesson teaches choosing × or ÷ for a one-step story (equal groups, arrays, sharing) before the two-step and G4 problem lessons.",
+   "needed_by": [
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g4-solve-problems-with-multiplication",
+    "g4-solve-problems-with-multiplication-and-division",
+    "g5-solve-problems-with-multiplication",
+    "g5-solve-problems-with-division"
+   ]
+  }
+ ],
+ "old_map_fixes": [
+  {
+   "slug": "pk-even-and-odd-sharing",
+   "old": "requires: pk-grouping | chain: -",
+   "new": "requires: pk-sharing, pk-explore-even-and-odd | ladder: -",
+   "why": "Requires and ladder re-checked by hand; rungs now match the skill."
+  },
+  {
+   "slug": "pk-explore-grouping",
+   "old": "requires: pk-sharing | chain: -",
+   "new": "requires: pk-make-pairs-odd-and-even | ladder: -",
+   "why": "Old link was pk-sharing (step before); sharing is not needed to make groups."
+  },
+  {
+   "slug": "pk-explore-sharing",
+   "old": "requires: - | chain: -",
+   "new": "requires: pk-compare-amounts | ladder: -",
+   "why": "Requires and ladder re-checked by hand; rungs now match the skill."
+  },
+  {
+   "slug": "pk-play-with-and-build-doubles",
+   "old": "requires: pk-even-and-odd-sharing | chain: -",
+   "new": "requires: pk-doubles-to-10-make-a-double | ladder: -",
+   "why": "Old link was even and odd sharing (step before). Now the earlier PK doubles lesson."
+  },
+  {
+   "slug": "k-count-in-10s",
+   "old": "requires: pk-grouping | chain: pk-grouping",
+   "new": "requires: pk-verbal-counting-patterns, pk-grouping | ladder: pk-grouping",
+   "why": "Old link pk-grouping only; now also groups of ten in K."
+  },
+  {
+   "slug": "k-make-doubles",
+   "old": "requires: k-count-in-10s, pk-play-with-and-build-doubles | chain: pk-play-with-and-build-doubles",
+   "new": "requires: k-doubles, pk-play-with-and-build-doubles | ladder: pk-play-with-and-build-doubles",
+   "why": "Old link was k-count-in-10s (step before). Doubles need doubles."
+  },
+  {
+   "slug": "g1-doubling-and-halving",
+   "old": "requires: k-make-doubles | chain: k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: k-make-doubles, g1-the-2-times-table, g1-divide-by-2 | ladder: k-make-doubles > pk-play-with-and-build-doubles",
+   "why": "Requires and ladder re-checked by hand; rungs now match the skill."
+  },
+  {
+   "slug": "g2-multiples-of-10",
+   "old": "requires: g1-count-in-2s-5s-and-10s | chain: g1-count-in-2s-5s-and-10s > k-count-from-50-to-100 > pk-verbal-counting-patterns",
+   "new": "requires: g2-multiples-of-5-and-10, g1-the-10-times-table | ladder: g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old chain went to K count from 50 to 100 and PK verbal counting. New ladder is the 10s as equal groups."
+  },
+  {
+   "slug": "g2-multiples-of-2",
+   "old": "requires: g1-count-in-2s-5s-and-10s, g2-multiplication-equal-groups | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g1-the-2-times-table, g1-count-in-2s-5s-and-10s | ladder: g1-count-in-2s-5s-and-10s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g2-multiples-of-5-and-10",
+   "old": "requires: g2-multiples-of-2, g1-count-in-2s-5s-and-10s | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g1-the-5-and-10-times-tables, g1-count-in-2s-5s-and-10s | ladder: g1-count-in-2s-5s-and-10s > k-count-in-5s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g2-multiplication-equal-groups",
+   "old": "requires: g1-doubling-and-halving | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g1-add-equal-groups, g1-multiplication-sentences | ladder: g1-add-equal-groups > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g2-multiply-by-3",
+   "old": "requires: g2-multiples-of-5-and-10, g1-count-in-3s | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiplication-equal-groups, g1-count-in-3s | ladder: g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old link was just the step before (multiples of 5 and 10). Multiplying by 3 needs equal groups and counting in 3s."
+  },
+  {
+   "slug": "g2-multiply-by-4",
+   "old": "requires: g2-the-3-times-table, g1-doubling-and-halving | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g1-the-2-times-table, g1-doubling-and-halving, g2-multiplication-equal-groups | ladder: g1-the-2-times-table > k-count-in-2s > pk-grouping",
+   "why": "Old link was the 3 times-table (step before). x 4 is double, double: needs the 2s and doubling."
+  },
+  {
+   "slug": "g2-odd-and-even-numbers",
+   "old": "requires: g2-the-4-times-table, g1-count-in-2s-5s-and-10s | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiples-of-2, g1-odd-and-even-numbers | ladder: g1-odd-and-even-numbers > k-count-in-2s > pk-even-and-odd-sharing",
+   "why": "Old link was the 4 times-table. Odd and even needs multiples of 2 and the G1 odd/even lesson."
+  },
+  {
+   "slug": "g2-reasoning-about-multiplication",
+   "old": "requires: g2-multiples-of-10, g1-doubling-and-halving | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-use-arrays, g2-related-calculations | ladder: g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through doubles. Commutativity is seen on arrays."
+  },
+  {
+   "slug": "g2-the-3-times-table",
+   "old": "requires: g2-multiply-by-3, g1-count-in-3s | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiply-by-3, g1-count-in-3s | ladder: g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g2-the-4-times-table",
+   "old": "requires: g2-multiply-by-4, g1-doubling-and-halving | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiply-by-4, g1-the-2-times-table | ladder: g1-the-2-times-table > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g2-use-arrays",
+   "old": "requires: g2-multiplication-equal-groups, g1-count-in-2s-5s-and-10s | chain: g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiplication-equal-groups, g1-use-arrays | ladder: g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-11-times-table-and-division-facts",
+   "old": "requires: g3-7-times-table-and-division-facts, g2-multiples-of-10 | chain: g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiples-of-10, g3-7-times-table-and-division-facts | ladder: g2-multiples-of-10 > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old link was the 7 times-table (step before). 11s use x 10 and x 1."
+  },
+  {
+   "slug": "g3-12-times-table-and-division-facts",
+   "old": "requires: g3-11-times-table-and-division-facts, g2-multiples-of-10, g2-multiples-of-2 | chain: g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiples-of-10, g2-multiples-of-2, g3-11-times-table-and-division-facts | ladder: g2-multiples-of-10 > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-6-times-table-and-division-facts",
+   "old": "requires: g3-multiply-and-divide-by-6, g2-the-3-times-table | chain: g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-and-divide-by-6, g2-link-multiplication-and-division | ladder: g2-the-3-times-table > g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-7-times-table-and-division-facts",
+   "old": "requires: g3-multiply-and-divide-by-7, g2-reasoning-about-multiplication | chain: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-and-divide-by-7, g2-link-multiplication-and-division | ladder: g2-multiples-of-5-and-10 > g1-the-5-times-table > k-count-in-5s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-9-times-table-and-division-facts",
+   "old": "requires: g3-multiply-and-divide-by-9, g2-the-3-times-table | chain: g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-and-divide-by-9, g2-link-multiplication-and-division | ladder: g2-the-3-times-table > g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-correspondence-problems",
+   "old": "requires: g2-multiplication-equal-groups | chain: g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-how-many-ways, g2-multiplication-equal-groups | ladder: g2-how-many-ways > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through doubles; now the G2 combinations lesson."
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "old": "requires: g3-related-facts-multiplication-and-division, g2-multiplication-equal-groups | chain: g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange, g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning, g3-related-facts-multiplication-and-division | ladder: g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old chain: equal groups, then doubles. New chain is the division chain: divide 2-digit (G2), share (G1, K, PK)."
+  },
+  {
+   "slug": "g3-divide-a-number-by-1-and-itself",
+   "old": "requires: g3-multiply-by-1-and-0, g2-reasoning-about-multiplication | chain: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-by-1-and-0, g2-link-multiplication-and-division | ladder: g2-link-multiplication-and-division > g1-divide-by-2 > k-make-equal-groups-grouping > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-efficient-multiplication",
+   "old": "requires: g3-correspondence-problems, g2-reasoning-about-multiplication | chain: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-a-2-digit-number-by-a-1-digit-number, g3-use-factor-pairs | ladder: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-near-doubles > pk-play-with-and-build-doubles",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-factor-pairs",
+   "old": "requires: g3-divide-a-number-by-1-and-itself, g2-use-arrays | chain: g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-use-arrays, g2-link-multiplication-and-division | ladder: g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old link was divide by 1 and itself (previous block). Factor pairs come from arrays and fact families."
+  },
+  {
+   "slug": "g3-multiples-of-3",
+   "old": "requires: g2-the-3-times-table | chain: g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-the-3-times-table | ladder: g2-the-3-times-table > g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-multiply-and-divide-by-6",
+   "old": "requires: g3-multiples-of-3, g2-the-3-times-table | chain: g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiples-of-3, g2-the-3-times-table | ladder: g2-the-3-times-table > g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-multiply-and-divide-by-7",
+   "old": "requires: g3-the-3-6-and-9-times-tables, g2-reasoning-about-multiplication | chain: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiples-of-5-and-10, g2-multiples-of-2, g2-use-arrays | ladder: g2-multiples-of-5-and-10 > g1-the-5-times-table > k-count-in-5s > pk-grouping",
+   "why": "Old link was the 3, 6 and 9 tables (step before). 7s are built from 5s and 2s."
+  },
+  {
+   "slug": "g3-multiply-and-divide-by-9",
+   "old": "requires: g3-6-times-table-and-division-facts, g2-the-3-times-table | chain: g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiples-of-3, g2-the-3-times-table | ladder: g2-the-3-times-table > g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-multiply-by-1-and-0",
+   "old": "requires: g2-multiplication-equal-groups | chain: g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiplication-equal-groups | ladder: g2-multiplication-equal-groups > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-multiply-by-10",
+   "old": "requires: g3-efficient-multiplication, g2-multiples-of-10 | chain: g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-multiples-of-10, g2-related-calculations | ladder: g2-multiples-of-10 > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old link was efficient multiplication, which is taught 12 steps LATER in the same block."
+  },
+  {
+   "slug": "g3-multiply-three-numbers",
+   "old": "requires: g3-12-times-table-and-division-facts, g2-reasoning-about-multiplication | chain: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-reasoning-about-multiplication, g3-6-times-table-and-division-facts | ladder: g2-reasoning-about-multiplication > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old link was the 12 times-table (step before). Needs the commutative rule."
+  },
+  {
+   "slug": "g3-related-facts-multiplication-and-division",
+   "old": "requires: g3-multiply-by-10, g2-reasoning-about-multiplication | chain: g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-by-10, g3-multiply-by-100, g2-related-calculations | ladder: g2-related-calculations > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-the-3-6-and-9-times-tables",
+   "old": "requires: g3-9-times-table-and-division-facts, g2-the-3-times-table | chain: g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-6-times-table-and-division-facts, g3-9-times-table-and-division-facts | ladder: g2-the-3-times-table > g1-count-in-3s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g3-use-factor-pairs",
+   "old": "requires: g3-factor-pairs, g2-use-arrays | chain: g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-factor-pairs, g3-multiply-three-numbers | ladder: g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-common-factors",
+   "old": "requires: g4-factors, g3-use-factor-pairs | chain: g3-use-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-factors | ladder: g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-common-multiples",
+   "old": "requires: g4-multiples, g3-multiples-of-3 | chain: g3-multiples-of-3 > g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiples | ladder: g3-multiples-of-3 > g2-multiples-of-5-and-10 > g1-count-in-2s-5s-and-10s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+   "old": "requires: g4-short-division, g3-divide-a-2-digit-number-by-a-1-digit-number-1 | chain: g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-short-division | ladder: g3-divide-a-3-digit-number-by-a-1-digit-number > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-divide-by-10-100-and-1000",
+   "old": "requires: g4-multiply-by-10-100-and-1000, g3-multiply-by-10 | chain: g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiply-by-10-100-and-1000, g3-divide-by-10, g3-divide-by-100 | ladder: g3-divide-by-10 > g2-related-calculations > g1-divide-by-10 > k-count-in-10s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-divide-with-remainders",
+   "old": "requires: g4-divide-a-4-digit-number-by-a-1-digit-number, g3-divide-a-2-digit-number-by-a-1-digit-number-1 | chain: g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-divide-a-4-digit-number-by-a-1-digit-number, g3-divide-a-2-digit-number-by-a-1-digit-number-2 | ladder: g3-divide-a-2-digit-number-by-a-1-digit-number-2 > g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-even-and-odd-sharing",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-efficient-division",
+   "old": "requires: g4-divide-with-remainders, g3-divide-a-2-digit-number-by-a-1-digit-number-1 | chain: g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-factors, g4-short-division | ladder: g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-factors",
+   "old": "requires: g4-multiples, g3-factor-pairs | chain: g3-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-factor-pairs, g4-multiples | ladder: g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-multiples",
+   "old": "requires: g4-divide-by-10-100-and-1000, g3-multiples-of-3 | chain: g3-multiples-of-3 > g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiples-of-3, g3-6-times-table-and-division-facts | ladder: g3-multiples-of-3 > g2-multiples-of-5-and-10 > g1-count-in-2s-5s-and-10s > k-count-in-2s > pk-grouping",
+   "why": "Old link was g4-divide-by-10-100-and-1000 (taught later, unrelated)."
+  },
+  {
+   "slug": "g4-multiples-of-10-100-and-1000",
+   "old": "requires: g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier, g3-multiply-by-10 | chain: g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiply-by-10-100-and-1000, g4-divide-by-10-100-and-1000, g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30 | ladder: g3-related-facts-multiplication-and-division > g2-related-calculations > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old link was the unknown-multiplier word problems. Needs x and ÷ by 10, 100, 1,000."
+  },
+  {
+   "slug": "g4-multiplicative-comparison-times-as-many",
+   "old": "requires: g4-prime-numbers, g3-correspondence-problems | chain: g3-correspondence-problems > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g2-scaling, g3-7-times-table-and-division-facts | ladder: g3-two-step-word-problems-with-the-four-operations > g2-scaling > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "why": "Old link was g4-prime-numbers and g3 correspondence problems. Times as many grows from g2-scaling and doubles."
+  },
+  {
+   "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+   "old": "requires: g4-multiplicative-comparison-times-as-many, g3-correspondence-problems | chain: g3-correspondence-problems > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiplicative-comparison-times-as-many, g3-7-times-table-and-division-facts | ladder: g3-two-step-word-problems-with-the-four-operations > g2-scaling > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+   "old": "requires: g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model, g3-multiply-by-10 | chain: g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number | ladder: g3-multiply-a-2-digit-number-by-a-1-digit-number > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+   "old": "requires: g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number, g3-properties-of-multiplication-commutative-identity-and-distributive | chain: g3-divide-a-number-by-1-and-itself > g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiples-of-10-100-and-1000, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number, g3-properties-of-multiplication-commutative-identity-and-distributive | ladder: g3-multiply-a-2-digit-number-by-a-1-digit-number > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-multiply-by-10-100-and-1000",
+   "old": "requires: g3-multiply-by-10 | chain: g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-by-10, g3-multiply-by-100, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value | ladder: g3-multiply-by-10 > g2-multiples-of-10 > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+   "old": "requires: g3-properties-of-multiplication-commutative-identity-and-distributive | chain: g3-divide-a-number-by-1-and-itself > g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-multiply-a-3-digit-number-by-a-1-digit-number | ladder: g3-multiply-a-2-digit-number-by-a-1-digit-number > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old link was the properties lesson only; old chain: divide by 1 and itself, then doubles. Now 3-digit x 1-digit and the written multiplication chain."
+  },
+  {
+   "slug": "g4-prime-numbers",
+   "old": "requires: g4-factors, g3-use-factor-pairs | chain: g3-use-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-factors | ladder: g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-short-division",
+   "old": "requires: g4-multiply-a-2-digit-number-by-a-2-digit-number, g3-divide-a-2-digit-number-by-a-1-digit-number-1 | chain: g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g3-divide-a-2-digit-number-by-a-1-digit-number-1, g3-divide-a-3-digit-number-by-a-1-digit-number | ladder: g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old link was 2-digit x 2-digit multiplication (step before). Old chain ended in doubles; now ends in sharing."
+  },
+  {
+   "slug": "g4-solve-problems-with-multiplication",
+   "old": "requires: g3-two-step-word-problems-with-the-four-operations, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number | chain: g3-divide-a-number-by-1-and-itself > g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiply-a-2-digit-number-by-a-2-digit-number, g4-factors | ladder: g3-two-step-word-problems-with-the-four-operations > g2-multiplication-equal-groups > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g4-solve-problems-with-multiplication-and-division",
+   "old": "requires: g4-solve-problems-with-multiplication, g3-two-step-word-problems-with-the-four-operations | chain: g3-divide-a-number-by-1-and-itself > g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-solve-problems-with-multiplication, g4-divide-with-remainders, g3-two-step-word-problems-with-the-four-operations | ladder: g3-two-step-word-problems-with-the-four-operations > g2-link-multiplication-and-division > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old chain: divide a number by 1 and itself, then doubles."
+  },
+  {
+   "slug": "g5-add-and-subtract-integers",
+   "old": "requires: g4-add-whole-numbers-with-more-than-four-digits, g4-subtract-whole-numbers-with-more-than-four-digits | chain: g4-add-whole-numbers-with-more-than-four-digits > g3-add-two-4-digit-numbers-more-than-one-exchange > g2-add-two-numbers-across-a-100 > g1-add-two-2-digit-numbers-across-a-10 > k-partition-into-tens-and-ones > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-add-whole-numbers-with-more-than-four-digits, g4-subtract-whole-numbers-with-more-than-four-digits | ladder: g4-add-whole-numbers-with-more-than-four-digits > g3-add-two-4-digit-numbers-more-than-one-exchange > g2-add-two-numbers-across-a-100 > g1-add-two-2-digit-numbers-across-a-10 > k-add-by-counting-on-within-20 > pk-combine-2-groups",
+   "why": "Old K and PK rungs were place value lessons; now addition lessons."
+  },
+  {
+   "slug": "g5-common-factors",
+   "old": "requires: g5-divide-by-10-100-and-1000, g4-common-factors | chain: g4-common-factors > g3-use-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-common-factors, g4-factors | ladder: g4-common-factors > g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old link was g5-divide-by-10-100-and-1000 (unrelated)."
+  },
+  {
+   "slug": "g5-common-multiples",
+   "old": "requires: g5-common-factors, g4-common-multiples | chain: g4-common-multiples > g3-multiples-of-3 > g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-common-multiples, g4-multiples | ladder: g4-common-multiples > g3-multiples-of-3 > g2-multiples-of-5-and-10 > g1-count-in-2s-5s-and-10s > k-count-in-2s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-divide-by-10-100-and-1000",
+   "old": "requires: g5-multiply-by-10-100-and-1000, g4-divide-by-10-100-and-1000 | chain: g4-divide-by-10-100-and-1000 > g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-multiply-by-10-100-and-1000, g4-divide-by-10-100-and-1000, g3-divide-a-2-digit-number-by-10 | ladder: g4-divide-by-10-100-and-1000 > g3-divide-by-10 > g2-related-calculations > g1-divide-by-10 > k-count-in-10s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-division-using-factors",
+   "old": "requires: g5-short-division, g4-factors | chain: g4-factors > g3-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-short-division, g4-efficient-division, g4-factors | ladder: g4-efficient-division > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-factors",
+   "old": "requires: g5-primes-to-100, g4-factors | chain: g4-factors > g3-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-factors | ladder: g4-factors > g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old link g5-primes-to-100 is backwards: primes need factors."
+  },
+  {
+   "slug": "g5-introduction-to-long-division",
+   "old": "requires: g5-division-using-factors, g4-divide-a-4-digit-number-by-a-1-digit-number | chain: g4-divide-a-4-digit-number-by-a-1-digit-number > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-short-division, g4-divide-a-4-digit-number-by-a-1-digit-number, g4-multiples | ladder: g4-divide-a-4-digit-number-by-a-1-digit-number > g3-divide-a-3-digit-number-by-a-1-digit-number > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old link was division using factors (a side method). Long division needs short division."
+  },
+  {
+   "slug": "g5-long-division-with-remainders",
+   "old": "requires: g5-introduction-to-long-division, g4-divide-with-remainders | chain: g4-divide-with-remainders > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-introduction-to-long-division, g4-divide-with-remainders | ladder: g4-divide-with-remainders > g3-divide-a-2-digit-number-by-a-1-digit-number-2 > g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-even-and-odd-sharing",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-mental-calculations-and-estimation",
+   "old": "requires: g5-divide-by-10-100-and-1000, g4-round-to-check-answers | chain: g4-divide-by-10-100-and-1000 > g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-mental-strategies, g4-round-to-check-answers, g4-multiples-of-10-100-and-1000 | ladder: g4-mental-strategies > g3-estimate-answers > g2-estimate-answers > g1-add-by-making-10 > k-near-doubles > pk-play-with-and-build-doubles",
+   "why": "Old link was g5-divide-by-10-100-and-1000 and a chain through doubles."
+  },
+  {
+   "slug": "g5-multiply-by-10-100-and-1000",
+   "old": "requires: g5-reason-from-known-facts, g4-multiply-by-10-100-and-1000 | chain: g4-multiply-by-10-100-and-1000 > g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiply-by-10-100-and-1000, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value | ladder: g4-multiply-by-10-100-and-1000 > g3-multiply-by-10 > g2-multiples-of-10 > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old link was reason from known facts (which itself needs this lesson)."
+  },
+  {
+   "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+   "old": "requires: g4-multiply-a-2-digit-number-by-a-2-digit-number | chain: g4-multiply-a-2-digit-number-by-a-2-digit-number > g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiply-a-2-digit-number-by-a-2-digit-number, g4-multiply-a-3-digit-number-by-a-2-digit-number | ladder: g4-multiply-a-2-digit-number-by-a-2-digit-number > g3-multiply-a-2-digit-number-by-a-1-digit-number > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-primes-to-100",
+   "old": "requires: g5-rules-of-divisibility, g4-prime-numbers | chain: g4-prime-numbers > g3-use-factor-pairs > g2-use-arrays > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-prime-numbers, g5-rules-of-divisibility | ladder: g4-prime-numbers > g3-factor-pairs > g2-use-arrays > g1-use-arrays > k-make-arrays > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-reason-from-known-facts",
+   "old": "requires: g5-solve-problems-with-division, g4-solve-problems-with-multiplication-and-division | chain: g4-solve-problems-with-multiplication-and-division > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-reasoning-about-multiplication > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-multiply-by-10-100-and-1000, g4-multiples-of-10-100-and-1000, g3-related-facts-multiplication-and-division | ladder: g4-multiples-of-10-100-and-1000 > g3-related-facts-multiplication-and-division > g2-related-calculations > g1-the-10-times-table > k-count-in-10s > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-rules-of-divisibility",
+   "old": "requires: g5-mental-calculations-and-estimation, g4-multiples | chain: g4-multiples > g3-multiples-of-3 > g2-the-3-times-table > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-multiples, g4-factors | ladder: g4-multiples > g3-multiples-of-3 > g2-multiples-of-5-and-10 > g1-odd-and-even-numbers > k-count-in-2s > pk-even-and-odd-sharing",
+   "why": "Old link was mental calculations and estimation (unrelated, taught later)."
+  },
+  {
+   "slug": "g5-short-division",
+   "old": "requires: g5-solve-problems-with-multiplication, g4-short-division | chain: g4-short-division > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g4-divide-a-4-digit-number-by-a-1-digit-number, g4-divide-with-remainders | ladder: g4-divide-a-4-digit-number-by-a-1-digit-number > g3-divide-a-3-digit-number-by-a-1-digit-number > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old link was solve problems with multiplication (step before)."
+  },
+  {
+   "slug": "g5-solve-problems-with-division",
+   "old": "requires: g5-long-division-with-remainders, g4-multi-step-word-problems-divide-and-interpret-the-remainder | chain: g4-divide-with-remainders > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g2-multiplication-equal-groups > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-long-division-with-remainders, g4-multi-step-word-problems-divide-and-interpret-the-remainder | ladder: g4-solve-problems-with-multiplication-and-division > g3-two-step-word-problems-with-the-four-operations > g2-sharing-and-grouping > g1-make-equal-groups-sharing > k-make-equal-groups-sharing > pk-sharing",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  },
+  {
+   "slug": "g5-solve-problems-with-multiplication",
+   "old": "requires: g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number, g4-solve-problems-with-multiplication | chain: g4-solve-problems-with-multiplication > g3-multiply-by-10 > g2-multiples-of-10 > g1-doubling-and-halving > k-make-doubles > pk-play-with-and-build-doubles",
+   "new": "requires: g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number, g4-solve-problems-with-multiplication | ladder: g4-solve-problems-with-multiplication > g3-two-step-word-problems-with-the-four-operations > g2-multiplication-equal-groups > g1-multiplication-sentences > k-add-equal-groups > pk-grouping",
+   "why": "Old chain ran through g1-doubling-and-halving, k-make-doubles and PK doubles whatever the topic. New ladder follows this lesson's own skill."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "g5-add-and-subtract-integers",
+   "from": "Multiplication and Division",
+   "to": "Addition and Subtraction",
+   "why": "Column addition and subtraction of big whole numbers (4.NBT.B.4). It sits here only because unit G5.NBT.2 Four Operations belongs to this strand."
+  },
+  {
+   "slug": "g5-find-pairs-of-values",
+   "from": "Multiplication and Division",
+   "to": "Operations and Algebra",
+   "why": "Equations with 2 unknowns (6.EE.B.6), WRM Algebra block, next to g5-solve-1-step-equations and g5-solve-problems-with-two-unknowns."
+  }
+ ],
+ "incoming_strand_proposals": [
+  {
+   "slug": "k-count-in-2s",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "k-count-in-5s",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "k-make-arrays",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "k-recognise-equal-groups",
+   "from": "Addition and Subtraction",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g1-the-5-times-table",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g1-the-10-times-table",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g1-the-5-and-10-times-tables",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g2-the-2-4-and-8-times-tables",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g3-informal-written-methods-for-multiplication",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g3-divide-by-10",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g3-divide-by-100",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g5-add-or-multiply",
+   "from": "Operations and Algebra",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g5-use-scale-factors",
+   "from": "Fractions, Decimals and Percentages",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  },
+  {
+   "slug": "g5-similar-shapes",
+   "from": "Geometry",
+   "to": "Multiplication and Division",
+   "why": "Same WRM multiplication/division (or ratio) block as this strand's lessons; proposal only, lesson is mapped in its current strand file."
+  }
+ ],
+ "unit_interventions": [
+  {
+   "unit": "PK.CC.8",
+   "name": "Sharing & Grouping; Doubles",
+   "lessons": [
+    "pk-compare-amounts",
+    "pk-make-pairs-odd-and-even",
+    "pk-double-to-8-make-a-double",
+    "pk-doubles-to-10-make-a-double"
+   ]
+  },
+  {
+   "unit": "K.OA.3",
+   "name": "Multiplication and Division",
+   "lessons": [
+    "pk-grouping",
+    "pk-sharing",
+    "pk-play-with-and-build-doubles",
+    "pk-verbal-counting-patterns"
+   ]
+  },
+  {
+   "unit": "G1.OA.2",
+   "name": "Multiplication and Division",
+   "lessons": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "k-count-in-10s",
+    "k-add-equal-groups",
+    "k-make-equal-groups-sharing",
+    "k-make-doubles"
+   ]
+  },
+  {
+   "unit": "G2.OA.1",
+   "name": "Multiplication and Division A",
+   "lessons": [
+    "g1-count-in-2s-5s-and-10s",
+    "g1-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g1-use-arrays",
+    "g1-the-2-times-table",
+    "g1-doubling-and-halving"
+   ]
+  },
+  {
+   "unit": "G2.OA.2",
+   "name": "Multiplication and Division B",
+   "lessons": [
+    "k-count-in-10s",
+    "g1-the-10-times-table",
+    "g1-multiplication-sentences",
+    "g1-use-arrays"
+   ]
+  },
+  {
+   "unit": "G3.OA.1",
+   "name": "Multiplication and Division A",
+   "lessons": [
+    "g2-use-arrays",
+    "g2-the-3-times-table",
+    "g2-the-4-times-table",
+    "g2-multiples-of-5-and-10",
+    "g2-sharing-and-grouping",
+    "g2-link-multiplication-and-division"
+   ]
+  },
+  {
+   "unit": "G3.OA.2",
+   "name": "Multiplication and Division B",
+   "lessons": [
+    "g2-use-arrays",
+    "g2-multiples-of-10",
+    "g2-related-calculations",
+    "g2-link-multiplication-and-division",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange"
+   ]
+  },
+  {
+   "unit": "G4.OA.1",
+   "name": "Multiplication and Division A",
+   "lessons": [
+    "g2-scaling",
+    "g3-6-times-table-and-division-facts",
+    "g3-7-times-table-and-division-facts",
+    "g3-factor-pairs",
+    "g3-multiply-by-10",
+    "g3-divide-by-10"
+   ]
+  },
+  {
+   "unit": "G4.NBT.3",
+   "name": "Multiplication and Division B",
+   "lessons": [
+    "g3-related-facts-multiplication-and-division",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g3-divide-a-3-digit-number-by-a-1-digit-number",
+    "g3-two-step-word-problems-with-the-four-operations"
+   ]
+  },
+  {
+   "unit": "G5.NBT.2",
+   "name": "Four Operations",
+   "lessons": [
+    "g4-factors",
+    "g4-multiples",
+    "g4-multiply-by-10-100-and-1000",
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+    "g4-short-division",
+    "g4-divide-with-remainders"
+   ]
+  }
+ ],
+ "pathway": {
+  "PK": [
+   "pk-sharing",
+   "pk-grouping",
+   "pk-even-and-odd-sharing",
+   "pk-play-with-and-build-doubles"
+  ],
+  "K": [
+   "k-count-in-2s",
+   "k-count-in-10s",
+   "k-count-in-5s",
+   "k-add-equal-groups",
+   "k-make-arrays",
+   "k-make-doubles",
+   "k-make-equal-groups-grouping",
+   "k-make-equal-groups-sharing"
+  ],
+  "G1": [
+   "g1-make-equal-groups",
+   "g1-add-equal-groups",
+   "g1-introduce-the-multiplication-symbol",
+   "g1-multiplication-sentences",
+   "g1-use-arrays",
+   "g1-make-equal-groups-grouping",
+   "g1-make-equal-groups-sharing",
+   "g1-the-2-times-table",
+   "g1-divide-by-2",
+   "g1-doubling-and-halving",
+   "g1-the-10-times-table",
+   "g1-the-5-times-table"
+  ],
+  "G2": [
+   "g2-multiplication-equal-groups",
+   "g2-use-arrays",
+   "g2-multiples-of-5-and-10",
+   "g2-sharing-and-grouping",
+   "g2-the-3-times-table",
+   "g2-the-4-times-table",
+   "g2-the-8-times-table",
+   "g2-multiples-of-10",
+   "g2-related-calculations",
+   "g2-link-multiplication-and-division",
+   "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+   "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange"
+  ],
+  "G3": [
+   "g3-6-times-table-and-division-facts",
+   "g3-9-times-table-and-division-facts",
+   "g3-7-times-table-and-division-facts",
+   "g3-multiply-by-1-and-0",
+   "g3-factor-pairs",
+   "g3-multiply-by-10",
+   "g3-divide-by-10",
+   "g3-related-facts-multiplication-and-division",
+   "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+   "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+   "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "g3-divide-a-3-digit-number-by-a-1-digit-number"
+  ],
+  "G4": [
+   "g4-multiples",
+   "g4-factors",
+   "g4-multiply-by-10-100-and-1000",
+   "g4-divide-by-10-100-and-1000",
+   "g4-multiples-of-10-100-and-1000",
+   "g4-multiplicative-comparison-times-as-many",
+   "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+   "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+   "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+   "g4-short-division",
+   "g4-divide-with-remainders",
+   "g4-solve-problems-with-multiplication-and-division"
+  ],
+  "G5": [
+   "g5-multiply-by-10-100-and-1000",
+   "g5-divide-by-10-100-and-1000",
+   "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+   "g5-introduction-to-long-division",
+   "g5-long-division-with-remainders",
+   "g5-solve-problems-with-division"
+  ]
+ }
+}

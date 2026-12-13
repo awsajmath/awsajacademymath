@@ -1,0 +1,3999 @@
+{
+ "strand": "Counting and Place Value",
+ "skills": [
+  {
+   "id": "sort",
+   "name": "Match and sort",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sort-objects-to-a-type",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-objects",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "name": "Count objects",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-find-1-2-and-3",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-find-4-and-5",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-introduce-zero",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-find-6-7-and-8",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-find-9-and-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-objects",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-represent-objects",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-within-20",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-objects-to-100-by-making-10s",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "subitise",
+   "name": "See how many (subitise)",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-subitise-0-to-5",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "readwrite",
+   "name": "Read and write numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-represent-9-and-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-represent-objects",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-numbers-as-words",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-numbers-to-20",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-write-numbers-to-100-in-words",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-represent-numbers-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-numbers-to-10000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-write-numbers-to-1000000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-read-and-write-numbers-to-10000000",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "seq",
+   "name": "Count on and back",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-continue-patterns-beyond-10-14-20",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-verbal-counting-patterns",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-on-from-any-number",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-backwards-within-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-within-20",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-from-20-to-50",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-from-50-to-100",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-on-to-120",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "moreless",
+   "name": "One more, one less",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-1-more",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-1-less",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-1-more-and-1-less",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-10-more-10-less",
+     "key": true,
+     "note": "other strand: Addition and Subtraction"
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-find-1-10-or-100-more-or-less",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-find-1-10-100-1000-more-or-less",
+     "key": true,
+     "note": "other strand: Addition and Subtraction"
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-10-100-1000-10000-100000-more-or-less",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "name": "Compare and order numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-amounts",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-compare-numbers-to-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-numbers",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-numbers-to-20",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-numbers",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-order-objects-and-numbers",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-numbers-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-compare-numbers-to-10000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-compare-and-order-numbers-to-100000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-compare-and-order-any-integers",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "pv",
+   "name": "Place value of digits",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-build-numbers-beyond-10-10-13",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-understand-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-understand-11-12-and-13",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-groups-of-tens-and-ones",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-tens-to-100",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-numbers-to-20",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-objects-to-100-by-making-10s",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-recognise-tens-and-ones",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-use-a-place-value-chart",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-hundreds",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-represent-numbers-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-hundreds-tens-and-ones",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-represent-numbers-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-thousands",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-numbers-to-10000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-numbers-to-1000000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-numbers-to-10000000",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "partition",
+   "name": "Partition numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-build-numbers-beyond-10-10-13",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-partition-into-tens-and-ones",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-partition-numbers-to-100",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-flexibly-partition-numbers-to-100",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-partition-numbers-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-partition-numbers-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-write-numbers-to-1000000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-partition-numbers-to-1000000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-numbers-to-10000000",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "numberline",
+   "name": "Number line",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-continue-patterns-beyond-10-14-20",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-the-number-line-to-20",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-number-line-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-estimate-on-a-number-line-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-number-line-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-number-line-to-1000000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-number-line-to-10000000",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "round",
+   "name": "Estimate and round",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-continue-patterns-beyond-10-14-20",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-estimate-on-a-number-line-to-20",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-estimate-numbers-on-a-number-line",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-estimate-on-a-number-line-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-round-to-the-nearest-10",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-round-to-the-nearest-100",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-round-to-the-nearest-10-100-or-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-round-within-1000000",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-round-any-integer",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "skip",
+   "name": "Skip count",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": true,
+     "note": "other strand: Multiplication and Division"
+    },
+    {
+     "grade": "K",
+     "slug": "k-tens-to-100",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-2s",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-in-5s",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-in-2s-5s-and-10s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-hundreds",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-count-in-50s",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-thousands",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "times10",
+   "name": "Ten times as much",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-build-numbers-beyond-10-10-13",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-understand-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-tens-to-100",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-objects-to-100-by-making-10s",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-hundreds",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-multiply-by-10",
+     "key": true,
+     "note": "other strand: Multiplication and Division"
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-thousands",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-powers-of-10",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-powers-of-10",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "negative",
+   "name": "Negative numbers",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-introduce-zero",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-count-backwards-within-10",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-number-line-to-100",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-number-line-to-1000",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-understand-negative-numbers",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "roman",
+   "name": "Roman numerals",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-represent-9-and-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-numbers-as-words",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-write-numbers-to-100-in-words",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-roman-numerals-to-12",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-roman-numerals",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-roman-numerals-to-1000",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "name": "Parts of a number",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-composition-to-10",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-bonds-to-10-2-parts",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "doubles",
+   "name": "Doubles, odd and even",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-double-to-8-find-a-double",
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "pk-match-objects",
+   "grade": "PK",
+   "skills": [
+    "sort"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Entry point: no prerequisite."
+  },
+  {
+   "slug": "pk-match-pictures-and-objects",
+   "grade": "PK",
+   "skills": [
+    "sort"
+   ],
+   "requires": [
+    "pk-match-objects"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-identify-a-set",
+   "grade": "PK",
+   "skills": [
+    "sort"
+   ],
+   "requires": [
+    "pk-match-pictures-and-objects"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-sort-objects-to-a-type",
+   "grade": "PK",
+   "skills": [
+    "sort"
+   ],
+   "requires": [
+    "pk-identify-a-set"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-explore-sorting-techniques",
+   "grade": "PK",
+   "skills": [
+    "sort"
+   ],
+   "requires": [
+    "pk-sort-objects-to-a-type"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-create-sorting-rules",
+   "grade": "PK",
+   "skills": [
+    "sort"
+   ],
+   "requires": [
+    "pk-explore-sorting-techniques"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compare-amounts",
+   "grade": "PK",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "pk-match-objects"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Compare by matching 1 to 1, before counting."
+  },
+  {
+   "slug": "pk-find-1-2-and-3",
+   "grade": "PK",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-match-objects"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-subitise-1-2-and-3",
+   "grade": "PK",
+   "skills": [
+    "subitise"
+   ],
+   "requires": [
+    "pk-find-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-represent-1-2-and-3",
+   "grade": "PK",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "pk-find-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-1-more",
+   "grade": "PK",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "pk-represent-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-1-less",
+   "grade": "PK",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "pk-1-more"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-composition-of-1-2-and-3",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-subitise-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Feeds Addition and Subtraction."
+  },
+  {
+   "slug": "pk-find-4-and-5",
+   "grade": "PK",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-find-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-subitise-4-and-5",
+   "grade": "PK",
+   "skills": [
+    "subitise"
+   ],
+   "requires": [
+    "pk-find-4-and-5",
+    "pk-subitise-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-represent-4-and-5",
+   "grade": "PK",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "pk-find-4-and-5"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-composition-of-4-and-5",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-represent-4-and-5",
+    "pk-composition-of-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Feeds Addition and Subtraction."
+  },
+  {
+   "slug": "pk-composition-of-1-5",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-composition-of-4-and-5"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Feeds Addition and Subtraction."
+  },
+  {
+   "slug": "pk-introduce-zero",
+   "grade": "PK",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-find-1-2-and-3"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-find-0-to-5",
+   "grade": "PK",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-introduce-zero",
+    "pk-find-4-and-5"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Review of 0 to 5."
+  },
+  {
+   "slug": "pk-subitise-0-to-5",
+   "grade": "PK",
+   "skills": [
+    "subitise"
+   ],
+   "requires": [
+    "pk-subitise-4-and-5",
+    "pk-introduce-zero"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-represent-0-to-5",
+   "grade": "PK",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "pk-find-0-to-5"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Could be key if PK needs a numerals 0-5 rung."
+  },
+  {
+   "slug": "pk-composition",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-composition-of-1-5"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Feeds Addition and Subtraction."
+  },
+  {
+   "slug": "pk-conceptual-subitising-to-5",
+   "grade": "PK",
+   "skills": [
+    "subitise",
+    "parts"
+   ],
+   "requires": [
+    "pk-subitise-0-to-5",
+    "pk-composition"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-find-6-7-and-8",
+   "grade": "PK",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-find-0-to-5"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-represent-6-7-and-8",
+   "grade": "PK",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "pk-find-6-7-and-8"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-composition-of-6-7-and-8",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-represent-6-7-and-8",
+    "pk-composition"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Feeds Addition and Subtraction."
+  },
+  {
+   "slug": "pk-make-pairs-odd-and-even",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-find-6-7-and-8"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Feeds odd and even, and counting in 2s."
+  },
+  {
+   "slug": "pk-double-to-8-find-a-double",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-subitise-0-to-5",
+    "pk-find-6-7-and-8"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Old map chained it after odd and even. A double does not need odd and even."
+  },
+  {
+   "slug": "pk-double-to-8-make-a-double",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-double-to-8-find-a-double"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-combine-2-groups",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-composition-of-6-7-and-8"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "First addition. Likely key for the Addition and Subtraction map."
+  },
+  {
+   "slug": "pk-conceptual-subitising",
+   "grade": "PK",
+   "skills": [
+    "subitise",
+    "parts"
+   ],
+   "requires": [
+    "pk-conceptual-subitising-to-5",
+    "pk-composition-of-6-7-and-8"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-find-9-and-10",
+   "grade": "PK",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-find-6-7-and-8"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compare-numbers-to-10",
+   "grade": "PK",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "pk-compare-amounts",
+    "pk-find-9-and-10"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-represent-9-and-10",
+   "grade": "PK",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "pk-find-9-and-10"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-conceptual-subitising-to-10",
+   "grade": "PK",
+   "skills": [
+    "subitise",
+    "parts"
+   ],
+   "requires": [
+    "pk-conceptual-subitising",
+    "pk-represent-9-and-10"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-composition-to-10",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-composition-of-6-7-and-8",
+    "pk-find-9-and-10"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for Addition and Subtraction (parts and wholes), not for the counting pathway."
+  },
+  {
+   "slug": "pk-bonds-to-10-2-parts",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-composition-to-10"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for Addition and Subtraction (bonds to 10), not for the counting pathway."
+  },
+  {
+   "slug": "pk-make-arrangements-of-10",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-bonds-to-10-2-parts"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-bonds-to-10-3-parts",
+   "grade": "PK",
+   "skills": [
+    "parts"
+   ],
+   "requires": [
+    "pk-bonds-to-10-2-parts"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-doubles-to-10-find-a-double",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-double-to-8-find-a-double",
+    "pk-find-9-and-10"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Near duplicate of pk-double-to-8-find-a-double. It only adds 5 + 5."
+  },
+  {
+   "slug": "pk-doubles-to-10-make-a-double",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-double-to-8-make-a-double",
+    "pk-doubles-to-10-find-a-double"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Near duplicate of pk-double-to-8-make-a-double. It only adds 5 + 5."
+  },
+  {
+   "slug": "pk-explore-even-and-odd",
+   "grade": "PK",
+   "skills": [
+    "doubles"
+   ],
+   "requires": [
+    "pk-make-pairs-odd-and-even"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Near duplicate of pk-make-pairs-odd-and-even (same rule, new pictures)."
+  },
+  {
+   "slug": "pk-build-numbers-beyond-10-10-13",
+   "grade": "PK",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "pk-find-9-and-10",
+    "pk-represent-9-and-10"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "First ten and some more. PK rung for all place value ladders."
+  },
+  {
+   "slug": "pk-continue-patterns-beyond-10-10-13",
+   "grade": "PK",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-build-numbers-beyond-10-14-20",
+   "grade": "PK",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-continue-patterns-beyond-10-14-20",
+   "grade": "PK",
+   "skills": [
+    "seq",
+    "numberline"
+   ],
+   "requires": [
+    "pk-build-numbers-beyond-10-14-20",
+    "pk-continue-patterns-beyond-10-10-13"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Number track with before and after. PK rung for number line ladders."
+  },
+  {
+   "slug": "pk-verbal-counting-beyond-20",
+   "grade": "PK",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-verbal-counting-patterns",
+   "grade": "PK",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "pk-verbal-counting-beyond-20"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-sort-objects",
+   "grade": "K",
+   "skills": [
+    "sort"
+   ],
+   "requires": [
+    "pk-sort-objects-to-a-type"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for sorting in Geometry and Data, not for the counting pathway. Old map put it after the number line."
+  },
+  {
+   "slug": "k-count-objects",
+   "grade": "K",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "pk-find-9-and-10"
+   ],
+   "ladder": [
+    "pk-find-9-and-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-count-objects-from-a-larger-group",
+   "grade": "K",
+   "skills": [
+    "count"
+   ],
+   "requires": [
+    "k-count-objects"
+   ],
+   "ladder": [
+    "pk-find-9-and-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-represent-objects",
+   "grade": "K",
+   "skills": [
+    "readwrite",
+    "count"
+   ],
+   "requires": [
+    "k-count-objects",
+    "pk-represent-9-and-10"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-recognise-numbers-as-words",
+   "grade": "K",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "k-represent-objects"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for ELL: number words zero to ten."
+  },
+  {
+   "slug": "k-count-on-from-any-number",
+   "grade": "K",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "k-count-objects",
+    "pk-1-more"
+   ],
+   "ladder": [
+    "pk-1-more"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-1-more",
+   "grade": "K",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "k-count-on-from-any-number",
+    "pk-1-more"
+   ],
+   "ladder": [
+    "pk-1-more"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "First teaching within 10. k-1-more-and-1-less is the key rung."
+  },
+  {
+   "slug": "k-count-backwards-within-10",
+   "grade": "K",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "k-count-on-from-any-number",
+    "pk-1-less"
+   ],
+   "ladder": [
+    "pk-1-less"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-1-less",
+   "grade": "K",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "k-count-backwards-within-10",
+    "pk-1-less"
+   ],
+   "ladder": [
+    "pk-1-less"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compare-groups-by-matching",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "pk-compare-amounts",
+    "k-count-objects"
+   ],
+   "ladder": [
+    "pk-compare-amounts"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-fewer-more-same",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-compare-groups-by-matching",
+    "pk-compare-numbers-to-10"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-less-than-greater-than-equal-to",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-fewer-more-same"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Introduces the signs."
+  },
+  {
+   "slug": "k-compare-numbers",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-less-than-greater-than-equal-to",
+    "k-fewer-more-same"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-order-objects-and-numbers",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-compare-numbers"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-the-number-line",
+   "grade": "K",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "k-count-on-from-any-number",
+    "k-count-backwards-within-10"
+   ],
+   "ladder": [
+    "pk-1-more"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "PK has no number line. Nearest rung is 1 more (one jump on)."
+  },
+  {
+   "slug": "k-count-within-20",
+   "grade": "K",
+   "skills": [
+    "seq",
+    "count"
+   ],
+   "requires": [
+    "k-count-on-from-any-number",
+    "k-count-objects",
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-understand-10",
+   "grade": "K",
+   "skills": [
+    "pv",
+    "times10"
+   ],
+   "requires": [
+    "k-represent-objects",
+    "k-count-objects"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "10 ones make 1 ten. Old map put it after ordering to 20."
+  },
+  {
+   "slug": "k-understand-11-12-and-13",
+   "grade": "K",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "k-understand-10",
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-understand-14-15-and-16",
+   "grade": "K",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "k-understand-11-12-and-13"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-understand-17-18-and-19",
+   "grade": "K",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "k-understand-14-15-and-16"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-understand-20",
+   "grade": "K",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "k-understand-17-18-and-19",
+    "k-understand-10"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-1-more-and-1-less",
+   "grade": "K",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "k-1-more",
+    "k-1-less",
+    "k-count-within-20"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "pk-1-less"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-the-number-line-to-20",
+   "grade": "K",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "k-the-number-line",
+    "k-count-within-20"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-use-a-number-line-to-20",
+   "grade": "K",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "k-the-number-line-to-20",
+    "k-1-more-and-1-less"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-estimate-on-a-number-line-to-20",
+   "grade": "K",
+   "skills": [
+    "round",
+    "numberline"
+   ],
+   "requires": [
+    "k-use-a-number-line-to-20"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Not key by itself. It is the K rung of the rounding ladder."
+  },
+  {
+   "slug": "k-compare-numbers-to-20",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-compare-numbers",
+    "k-understand-11-12-and-13"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-order-numbers-to-20",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-compare-numbers-to-20",
+    "k-order-objects-and-numbers"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-count-from-20-to-50",
+   "grade": "K",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "k-count-within-20",
+    "pk-verbal-counting-patterns"
+   ],
+   "ladder": [
+    "pk-verbal-counting-patterns"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-20-30-40-and-50",
+   "grade": "K",
+   "skills": [
+    "pv",
+    "skip"
+   ],
+   "requires": [
+    "k-understand-20",
+    "k-count-from-20-to-50"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-count-by-making-groups-of-tens",
+   "grade": "K",
+   "skills": [
+    "pv",
+    "count"
+   ],
+   "requires": [
+    "k-20-30-40-and-50",
+    "k-understand-10"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Old map put it after 1 more 1 less to 50, a later lesson."
+  },
+  {
+   "slug": "k-groups-of-tens-and-ones",
+   "grade": "K",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "k-count-by-making-groups-of-tens",
+    "k-understand-11-12-and-13"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-partition-into-tens-and-ones",
+   "grade": "K",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "k-groups-of-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-the-number-line-to-50",
+   "grade": "K",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "k-the-number-line-to-20",
+    "k-count-from-20-to-50"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-estimate-on-a-number-line-to-50",
+   "grade": "K",
+   "skills": [
+    "round",
+    "numberline"
+   ],
+   "requires": [
+    "k-the-number-line-to-50",
+    "k-estimate-on-a-number-line-to-20"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-1-more-1-less",
+   "grade": "K",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "k-1-more-and-1-less",
+    "k-count-from-20-to-50"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "pk-1-less"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-count-from-50-to-100",
+   "grade": "K",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "k-count-from-20-to-50"
+   ],
+   "ladder": [
+    "pk-verbal-counting-patterns"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map skipped k-count-from-20-to-50."
+  },
+  {
+   "slug": "k-tens-to-100",
+   "grade": "K",
+   "skills": [
+    "pv",
+    "skip",
+    "times10"
+   ],
+   "requires": [
+    "k-20-30-40-and-50",
+    "k-count-from-50-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Count in tens. Also the K rung for the 10 times-table."
+  },
+  {
+   "slug": "k-the-number-line-to-100",
+   "grade": "K",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "k-the-number-line-to-50",
+    "k-count-from-50-to-100"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compare-numbers-with-the-same-number-of-tens",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-groups-of-tens-and-ones",
+    "k-compare-numbers-to-20"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar. Was not in the old map."
+  },
+  {
+   "slug": "k-compare-any-two-numbers",
+   "grade": "K",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "k-compare-numbers-with-the-same-number-of-tens"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar. Bridge to g1-compare-numbers."
+  },
+  {
+   "slug": "k-count-in-2s",
+   "grade": "K",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "k-count-within-20",
+    "pk-make-pairs-odd-and-even"
+   ],
+   "ladder": [
+    "pk-make-pairs-odd-and-even"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Off calendar, but multiplication ladders need it."
+  },
+  {
+   "slug": "k-count-in-5s",
+   "grade": "K",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "k-count-in-2s",
+    "k-count-from-20-to-50"
+   ],
+   "ladder": [
+    "pk-grouping"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Off calendar, but multiplication ladders need it."
+  },
+  {
+   "slug": "k-make-arrays",
+   "grade": "K",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "k-count-in-2s",
+    "k-count-in-5s"
+   ],
+   "ladder": [
+    "pk-grouping"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Belongs with Multiplication and Division (see strand_moves)."
+  },
+  {
+   "slug": "g1-numbers-to-20",
+   "grade": "G1",
+   "skills": [
+    "pv",
+    "readwrite"
+   ],
+   "requires": [
+    "k-understand-11-12-and-13",
+    "k-understand-20"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-11-12-and-13"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map required k-tens-to-100. Teen numbers need ten and some ones."
+  },
+  {
+   "slug": "g1-count-objects-to-100-by-making-10s",
+   "grade": "G1",
+   "skills": [
+    "count",
+    "pv",
+    "times10"
+   ],
+   "requires": [
+    "g1-numbers-to-20",
+    "k-count-by-making-groups-of-tens",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-find-9-and-10",
+    "k-count-by-making-groups-of-tens"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-recognise-tens-and-ones",
+   "grade": "G1",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g1-count-objects-to-100-by-making-10s",
+    "k-groups-of-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-use-a-place-value-chart",
+   "grade": "G1",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g1-recognise-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-partition-numbers-to-100",
+   "grade": "G1",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g1-use-a-place-value-chart",
+    "k-partition-into-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-write-numbers-to-100-in-words",
+   "grade": "G1",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "g1-recognise-tens-and-ones",
+    "k-recognise-numbers-as-words"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for ELL: number words to 100. Old map chained it to a number line lesson."
+  },
+  {
+   "slug": "g1-flexibly-partition-numbers-to-100",
+   "grade": "G1",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g1-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Needed for exchange in addition and subtraction."
+  },
+  {
+   "slug": "g1-write-numbers-to-100-in-expanded-form",
+   "grade": "G1",
+   "skills": [
+    "partition",
+    "readwrite"
+   ],
+   "requires": [
+    "g1-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-10s-on-the-number-line-to-100",
+   "grade": "G1",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "k-the-number-line-to-100",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+   "grade": "G1",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g1-10s-on-the-number-line-to-100",
+    "g1-recognise-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-estimate-numbers-on-a-number-line",
+   "grade": "G1",
+   "skills": [
+    "round",
+    "numberline"
+   ],
+   "requires": [
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "k-estimate-on-a-number-line-to-50"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Not key by itself. It is the G1 rung of the rounding ladder."
+  },
+  {
+   "slug": "g1-compare-objects",
+   "grade": "G1",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g1-recognise-tens-and-ones",
+    "k-compare-numbers-to-20"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-compare-numbers",
+   "grade": "G1",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g1-compare-objects",
+    "g1-use-a-place-value-chart",
+    "k-compare-numbers-to-20"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-order-objects-and-numbers",
+   "grade": "G1",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g1-compare-numbers",
+    "k-order-numbers-to-20"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-order-numbers-to-20"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-on-to-120",
+   "grade": "G1",
+   "skills": [
+    "seq"
+   ],
+   "requires": [
+    "k-count-from-50-to-100",
+    "g1-recognise-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-verbal-counting-patterns",
+    "k-count-from-50-to-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map required g1-compare-numbers."
+  },
+  {
+   "slug": "g1-count-in-2s-5s-and-10s",
+   "grade": "G1",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "k-count-in-2s",
+    "k-count-in-5s",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s",
+    "k-count-in-5s"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map chained it to counting in ones 50 to 100."
+  },
+  {
+   "slug": "g1-count-in-3s",
+   "grade": "G1",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-2s"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-the-5-times-table",
+   "grade": "G1",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g1-count-in-2s-5s-and-10s",
+    "k-count-in-5s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Belongs with Multiplication and Division (see strand_moves)."
+  },
+  {
+   "slug": "g1-the-10-times-table",
+   "grade": "G1",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g1-count-in-2s-5s-and-10s",
+    "k-tens-to-100"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Belongs with Multiplication and Division (see strand_moves)."
+  },
+  {
+   "slug": "g1-the-5-and-10-times-tables",
+   "grade": "G1",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g1-the-5-times-table",
+    "g1-the-10-times-table"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s",
+    "k-tens-to-100"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Belongs with Multiplication and Division (see strand_moves)."
+  },
+  {
+   "slug": "g2-represent-numbers-to-100",
+   "grade": "G2",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g1-recognise-tens-and-ones",
+    "g1-use-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Review of G1 tens and ones at the start of G2."
+  },
+  {
+   "slug": "g2-partition-numbers-to-100",
+   "grade": "G2",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g2-represent-numbers-to-100",
+    "g1-flexibly-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Review of G1 flexible partitioning."
+  },
+  {
+   "slug": "g2-number-line-to-100",
+   "grade": "G2",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20",
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Review of the G1 number line."
+  },
+  {
+   "slug": "g2-hundreds",
+   "grade": "G2",
+   "skills": [
+    "pv",
+    "times10",
+    "skip"
+   ],
+   "requires": [
+    "g1-count-objects-to-100-by-making-10s",
+    "g1-count-in-2s-5s-and-10s",
+    "g2-represent-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "10 tens make 1 hundred. Old map chained it to partitioning."
+  },
+  {
+   "slug": "g2-represent-numbers-to-1000",
+   "grade": "G2",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g2-hundreds",
+    "g2-represent-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-partition-numbers-to-1000",
+   "grade": "G2",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g2-represent-numbers-to-1000",
+    "g1-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-flexible-partitioning-of-numbers-to-1000",
+   "grade": "G2",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g2-partition-numbers-to-1000",
+    "g2-partition-numbers-to-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-hundreds-tens-and-ones",
+   "grade": "G2",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g2-represent-numbers-to-1000",
+    "g1-use-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+   "grade": "G2",
+   "skills": [
+    "readwrite",
+    "partition"
+   ],
+   "requires": [
+    "g2-hundreds-tens-and-ones",
+    "g2-partition-numbers-to-1000",
+    "g1-write-numbers-to-100-in-words"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words",
+    "g1-write-numbers-to-100-in-words"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-find-1-10-or-100-more-or-less",
+   "grade": "G2",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "g2-hundreds-tens-and-ones",
+    "g1-10-more-10-less"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-1-more-and-1-less",
+    "g1-10-more-10-less"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map chained it to g1 partitioning. The G1 rung is 10 more, 10 less."
+  },
+  {
+   "slug": "g2-number-line-to-1000",
+   "grade": "G2",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g2-number-line-to-100",
+    "g2-hundreds"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20",
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-estimate-on-a-number-line-to-1000",
+   "grade": "G2",
+   "skills": [
+    "round",
+    "numberline"
+   ],
+   "requires": [
+    "g2-number-line-to-1000",
+    "g1-estimate-numbers-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Halfway points: the direct base for rounding in G3."
+  },
+  {
+   "slug": "g2-compare-numbers-to-1000",
+   "grade": "G2",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g2-hundreds-tens-and-ones",
+    "g1-compare-numbers"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20",
+    "g1-compare-numbers"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map required 1, 10, 100 more or less."
+  },
+  {
+   "slug": "g2-order-numbers-to-1000",
+   "grade": "G2",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g2-compare-numbers-to-1000",
+    "g1-order-objects-and-numbers"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-order-numbers-to-20",
+    "g1-order-objects-and-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-count-in-50s",
+   "grade": "G2",
+   "skills": [
+    "skip"
+   ],
+   "requires": [
+    "g2-hundreds",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-count-in-5s",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Old map required ordering numbers to 1,000."
+  },
+  {
+   "slug": "g2-roman-numerals-to-12",
+   "grade": "G2",
+   "skills": [
+    "roman"
+   ],
+   "requires": [
+    "g1-numbers-to-20"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words",
+    "g1-write-numbers-to-100-in-words"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "No true lower rung. Ladder shows reading numbers in other forms."
+  },
+  {
+   "slug": "g3-represent-numbers-to-1000",
+   "grade": "G3",
+   "skills": [
+    "pv",
+    "readwrite"
+   ],
+   "requires": [
+    "g2-represent-numbers-to-1000",
+    "g2-hundreds-tens-and-ones"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-partition-numbers-to-1000",
+   "grade": "G3",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g3-represent-numbers-to-1000",
+    "g2-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-number-line-to-1000",
+   "grade": "G3",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g2-number-line-to-1000",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-round-to-the-nearest-10",
+   "grade": "G3",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g3-number-line-to-1000",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-round-to-the-nearest-100",
+   "grade": "G3",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g3-round-to-the-nearest-10",
+    "g3-number-line-to-1000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-thousands",
+   "grade": "G3",
+   "skills": [
+    "pv",
+    "times10",
+    "skip"
+   ],
+   "requires": [
+    "g2-hundreds",
+    "g3-represent-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s",
+    "g2-hundreds"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Off calendar. 10 hundreds make 1 thousand: the bridge to G4 place value."
+  },
+  {
+   "slug": "g3-represent-numbers-to-10000",
+   "grade": "G3",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g3-thousands",
+    "g3-represent-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar. g4-numbers-to-10000 teaches the same range."
+  },
+  {
+   "slug": "g3-partition-numbers-to-10000",
+   "grade": "G3",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g3-represent-numbers-to-10000",
+    "g3-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar."
+  },
+  {
+   "slug": "g3-flexible-partitioning-of-numbers-to-10000",
+   "grade": "G3",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g3-partition-numbers-to-10000",
+    "g2-flexible-partitioning-of-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar."
+  },
+  {
+   "slug": "g3-number-line-to-10000",
+   "grade": "G3",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g3-number-line-to-1000",
+    "g3-thousands"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar."
+  },
+  {
+   "slug": "g3-estimate-on-a-number-line-to-10000",
+   "grade": "G3",
+   "skills": [
+    "round",
+    "numberline"
+   ],
+   "requires": [
+    "g3-number-line-to-10000",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar."
+  },
+  {
+   "slug": "g3-compare-numbers-to-10000",
+   "grade": "G3",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g3-represent-numbers-to-10000",
+    "g2-compare-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Off calendar, but it is the only G3 compare lesson."
+  },
+  {
+   "slug": "g3-order-numbers-to-10000",
+   "grade": "G3",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g3-compare-numbers-to-10000",
+    "g2-order-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-order-numbers-to-20",
+    "g1-order-objects-and-numbers",
+    "g2-order-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar."
+  },
+  {
+   "slug": "g3-round-to-the-nearest-1000",
+   "grade": "G3",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g3-round-to-the-nearest-100",
+    "g3-number-line-to-10000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Off calendar."
+  },
+  {
+   "slug": "g3-round-to-the-nearest-10-100-or-1000",
+   "grade": "G3",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g3-round-to-the-nearest-100",
+    "g3-round-to-the-nearest-1000",
+    "g3-round-to-the-nearest-10"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "On calendar, but uses 4-digit numbers taught only off calendar. Mixed practice."
+  },
+  {
+   "slug": "g3-divide-by-10",
+   "grade": "G3",
+   "skills": [
+    "times10"
+   ],
+   "requires": [
+    "g3-multiply-by-10",
+    "g3-represent-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s",
+    "g2-hundreds"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Belongs with Multiplication and Division (see strand_moves)."
+  },
+  {
+   "slug": "g3-divide-by-100",
+   "grade": "G3",
+   "skills": [
+    "times10"
+   ],
+   "requires": [
+    "g3-divide-by-10",
+    "g3-multiply-by-100"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s",
+    "g2-hundreds"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Belongs with Multiplication and Division (see strand_moves)."
+  },
+  {
+   "slug": "g3-estimate-answers",
+   "grade": "G3",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g3-round-to-the-nearest-100",
+    "g3-round-to-the-nearest-10"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-answers"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Belongs with Addition and Subtraction (see strand_moves)."
+  },
+  {
+   "slug": "g3-roman-numerals",
+   "grade": "G3",
+   "skills": [
+    "roman"
+   ],
+   "requires": [
+    "g2-roman-numerals-to-12"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words",
+    "g1-write-numbers-to-100-in-words",
+    "g2-roman-numerals-to-12"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "No true lower rung below G2."
+  },
+  {
+   "slug": "g4-numbers-to-10000",
+   "grade": "G4",
+   "skills": [
+    "pv",
+    "readwrite"
+   ],
+   "requires": [
+    "g3-represent-numbers-to-1000",
+    "g3-thousands"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000",
+    "g3-represent-numbers-to-1000",
+    "g3-thousands"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map skipped thousands."
+  },
+  {
+   "slug": "g4-numbers-to-100000",
+   "grade": "G4",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g4-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000",
+    "g3-represent-numbers-to-1000",
+    "g3-thousands"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-numbers-to-1000000",
+   "grade": "G4",
+   "skills": [
+    "pv"
+   ],
+   "requires": [
+    "g4-numbers-to-100000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000",
+    "g3-represent-numbers-to-1000",
+    "g3-thousands"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-read-and-write-numbers-to-1000000",
+   "grade": "G4",
+   "skills": [
+    "readwrite",
+    "partition"
+   ],
+   "requires": [
+    "g4-numbers-to-1000000",
+    "g3-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words",
+    "g1-write-numbers-to-100-in-words",
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+    "g3-represent-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-powers-of-10",
+   "grade": "G4",
+   "skills": [
+    "times10"
+   ],
+   "requires": [
+    "g4-numbers-to-1000000",
+    "g3-multiply-by-10",
+    "g3-thousands"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s",
+    "g2-hundreds",
+    "g3-thousands",
+    "g3-multiply-by-10"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old chain ran through G3 place value and G1 skip counting, and missed 10 tens = 1 hundred."
+  },
+  {
+   "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+   "grade": "G4",
+   "skills": [
+    "times10",
+    "pv"
+   ],
+   "requires": [
+    "g4-powers-of-10",
+    "g4-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s",
+    "g2-hundreds",
+    "g3-thousands",
+    "g3-multiply-by-10"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "The exact 4.NBT.A.1 lesson. Overlaps g4-powers-of-10 (same rule, seen from the digit). Old map required rounding to 1,000,000."
+  },
+  {
+   "slug": "g4-10-100-1000-10000-100000-more-or-less",
+   "grade": "G4",
+   "skills": [
+    "moreless"
+   ],
+   "requires": [
+    "g4-numbers-to-1000000",
+    "g3-find-1-10-100-1000-more-or-less"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-1-more-and-1-less",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less",
+    "g3-find-1-10-100-1000-more-or-less"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map chained it to partitioning."
+  },
+  {
+   "slug": "g4-partition-numbers-to-1000000",
+   "grade": "G4",
+   "skills": [
+    "partition"
+   ],
+   "requires": [
+    "g4-numbers-to-1000000",
+    "g3-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-partition-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-number-line-to-1000000",
+   "grade": "G4",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g4-numbers-to-1000000",
+    "g3-number-line-to-1000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-1000",
+    "g3-number-line-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-compare-and-order-numbers-to-100000",
+   "grade": "G4",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g4-numbers-to-100000",
+    "g3-compare-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000",
+    "g3-compare-numbers-to-10000"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old chain used a number line lesson as the G3 rung."
+  },
+  {
+   "slug": "g4-compare-and-order-numbers-to-1000000",
+   "grade": "G4",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g4-compare-and-order-numbers-to-100000",
+    "g4-numbers-to-1000000"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000",
+    "g3-compare-numbers-to-10000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Same method with bigger numbers."
+  },
+  {
+   "slug": "g4-round-to-the-nearest-10-100-or-1000",
+   "grade": "G4",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g3-round-to-the-nearest-100",
+    "g3-round-to-the-nearest-10-100-or-1000",
+    "g4-numbers-to-10000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map required comparing to 1,000,000."
+  },
+  {
+   "slug": "g4-round-within-100000",
+   "grade": "G4",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g4-round-to-the-nearest-10-100-or-1000",
+    "g4-numbers-to-100000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-round-within-1000000",
+   "grade": "G4",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g4-round-within-100000",
+    "g4-numbers-to-1000000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+   "grade": "G4",
+   "skills": [
+    "times10"
+   ],
+   "requires": [
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+    "g3-multiply-by-10",
+    "g3-multiply-by-100"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10",
+    "g3-multiply-by-10"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Key for multi-digit multiplication. Old chain ran through rounding and number lines."
+  },
+  {
+   "slug": "g4-understand-negative-numbers",
+   "grade": "G4",
+   "skills": [
+    "negative"
+   ],
+   "requires": [
+    "g3-number-line-to-1000",
+    "g2-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-introduce-zero",
+    "k-count-backwards-within-10",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-100",
+    "g3-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Beyond CCSS K-5 (6.NS). Lower rungs are number line and counting back to 0."
+  },
+  {
+   "slug": "g4-count-through-zero-in-1s",
+   "grade": "G4",
+   "skills": [
+    "negative"
+   ],
+   "requires": [
+    "g4-understand-negative-numbers"
+   ],
+   "ladder": [
+    "pk-introduce-zero",
+    "k-count-backwards-within-10",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-100",
+    "g3-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Off calendar. Beyond CCSS K-5."
+  },
+  {
+   "slug": "g4-count-through-zero-in-multiples",
+   "grade": "G4",
+   "skills": [
+    "negative",
+    "skip"
+   ],
+   "requires": [
+    "g4-count-through-zero-in-1s",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-introduce-zero",
+    "k-count-backwards-within-10",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-100",
+    "g3-number-line-to-1000"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Off calendar. Beyond CCSS K-5."
+  },
+  {
+   "slug": "g4-compare-and-order-negative-numbers",
+   "grade": "G4",
+   "skills": [
+    "negative",
+    "compare"
+   ],
+   "requires": [
+    "g4-understand-negative-numbers",
+    "g4-count-through-zero-in-1s"
+   ],
+   "ladder": [
+    "pk-introduce-zero",
+    "k-count-backwards-within-10",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-100",
+    "g3-number-line-to-1000"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Off calendar. Beyond CCSS K-5."
+  },
+  {
+   "slug": "g4-roman-numerals-to-1000",
+   "grade": "G4",
+   "skills": [
+    "roman"
+   ],
+   "requires": [
+    "g3-roman-numerals"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words",
+    "g1-write-numbers-to-100-in-words",
+    "g2-roman-numerals-to-12",
+    "g3-roman-numerals"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "No true lower rung below G2."
+  },
+  {
+   "slug": "g5-numbers-to-1000000",
+   "grade": "G5",
+   "skills": [
+    "pv",
+    "partition"
+   ],
+   "requires": [
+    "g4-numbers-to-1000000",
+    "g4-partition-numbers-to-1000000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000",
+    "g3-represent-numbers-to-1000",
+    "g3-thousands",
+    "g4-numbers-to-1000000"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Review of G4 numbers to 1,000,000."
+  },
+  {
+   "slug": "g5-numbers-to-10000000",
+   "grade": "G5",
+   "skills": [
+    "pv",
+    "partition"
+   ],
+   "requires": [
+    "g5-numbers-to-1000000",
+    "g4-numbers-to-1000000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-groups-of-tens-and-ones",
+    "g1-recognise-tens-and-ones",
+    "g2-represent-numbers-to-1000",
+    "g3-represent-numbers-to-1000",
+    "g3-thousands",
+    "g4-numbers-to-1000000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-read-and-write-numbers-to-10000000",
+   "grade": "G5",
+   "skills": [
+    "readwrite"
+   ],
+   "requires": [
+    "g5-numbers-to-10000000",
+    "g4-read-and-write-numbers-to-1000000"
+   ],
+   "ladder": [
+    "pk-represent-9-and-10",
+    "k-recognise-numbers-as-words",
+    "g1-write-numbers-to-100-in-words",
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+    "g3-represent-numbers-to-1000",
+    "g4-read-and-write-numbers-to-1000000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-powers-of-10",
+   "grade": "G5",
+   "skills": [
+    "times10"
+   ],
+   "requires": [
+    "g4-powers-of-10",
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+    "g5-numbers-to-10000000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-understand-10",
+    "g1-count-objects-to-100-by-making-10s",
+    "g2-hundreds",
+    "g3-thousands",
+    "g3-multiply-by-10",
+    "g4-powers-of-10"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old chain ran through G3 place value and G1 skip counting."
+  },
+  {
+   "slug": "g5-number-line-to-10000000",
+   "grade": "G5",
+   "skills": [
+    "numberline"
+   ],
+   "requires": [
+    "g5-numbers-to-10000000",
+    "g4-number-line-to-1000000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-the-number-line-to-20",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-1000",
+    "g3-number-line-to-1000",
+    "g4-number-line-to-1000000"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old map required powers of 10."
+  },
+  {
+   "slug": "g5-compare-and-order-any-integers",
+   "grade": "G5",
+   "skills": [
+    "compare"
+   ],
+   "requires": [
+    "g5-numbers-to-10000000",
+    "g4-compare-and-order-numbers-to-1000000"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-numbers-to-20",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000",
+    "g3-compare-numbers-to-10000",
+    "g4-compare-and-order-numbers-to-100000"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Old chain used number line lessons as the G3 to K rungs."
+  },
+  {
+   "slug": "g5-round-any-integer",
+   "grade": "G5",
+   "skills": [
+    "round"
+   ],
+   "requires": [
+    "g5-number-line-to-10000000",
+    "g4-round-within-1000000"
+   ],
+   "ladder": [
+    "pk-continue-patterns-beyond-10-14-20",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100",
+    "g4-round-to-the-nearest-10-100-or-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-negative-numbers",
+   "grade": "G5",
+   "skills": [
+    "negative"
+   ],
+   "requires": [
+    "g4-understand-negative-numbers",
+    "g4-count-through-zero-in-1s"
+   ],
+   "ladder": [
+    "pk-introduce-zero",
+    "k-count-backwards-within-10",
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g2-number-line-to-100",
+    "g3-number-line-to-1000",
+    "g4-understand-negative-numbers"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Off calendar. Beyond CCSS K-5 (6.NS)."
+  }
+ ],
+ "gaps": [],
+ "old_map_fixes": [
+  {
+   "slug": "k-sort-objects",
+   "old": "requires k-the-number-line",
+   "new": "requires pk-sort-objects-to-a-type only",
+   "why": "Unit order artefact. Sorting does not need the number line."
+  },
+  {
+   "slug": "k-understand-10",
+   "old": "requires k-order-numbers-to-20",
+   "new": "requires k-represent-objects, k-count-objects",
+   "why": "Ordering to 20 comes after tens, not before."
+  },
+  {
+   "slug": "k-count-by-making-groups-of-tens",
+   "old": "requires k-1-more-1-less",
+   "new": "requires k-20-30-40-and-50, k-understand-10",
+   "why": "The old prerequisite is a later lesson on another skill."
+  },
+  {
+   "slug": "k-count-from-50-to-100",
+   "old": "chain pk-verbal-counting-patterns only",
+   "new": "requires k-count-from-20-to-50",
+   "why": "Skipped the K step just before it."
+  },
+  {
+   "slug": "k-represent-objects",
+   "old": "chain pk-introduce-zero",
+   "new": "ladder pk-represent-9-and-10",
+   "why": "Showing numbers to 10 needs numerals to 10, not zero."
+  },
+  {
+   "slug": "k-count-objects-from-a-larger-group",
+   "old": "chain pk-build-numbers-beyond-10-14-20",
+   "new": "ladder pk-find-9-and-10",
+   "why": "The lesson counts within 10."
+  },
+  {
+   "slug": "k-the-number-line-to-20",
+   "old": "chain pk-represent-9-and-10",
+   "new": "ladder pk-continue-patterns-beyond-10-14-20",
+   "why": "Number order to 20 (before and after) is the true PK rung."
+  },
+  {
+   "slug": "k-1-more",
+   "old": "requires k-count-on-from-any-number only; chain pk-1-more",
+   "new": "kept, and 1 less lessons now ladder to pk-1-less, 1 more lessons to pk-1-more",
+   "why": "Old map sent most 1 more lessons to pk-1-less."
+  },
+  {
+   "slug": "g1-numbers-to-20",
+   "old": "requires k-tens-to-100",
+   "new": "requires k-understand-11-12-and-13, k-understand-20",
+   "why": "Teen numbers need ten and some ones, not counting in tens to 100."
+  },
+  {
+   "slug": "g1-count-on-to-120",
+   "old": "requires g1-compare-numbers",
+   "new": "requires k-count-from-50-to-100, g1-recognise-tens-and-ones",
+   "why": "Counting on does not need comparing."
+  },
+  {
+   "slug": "g1-count-in-2s-5s-and-10s",
+   "old": "requires g1-order-objects-and-numbers; chain k-count-from-50-to-100",
+   "new": "requires k-count-in-2s, k-count-in-5s, k-tens-to-100",
+   "why": "The K skip counting lessons were missing from the old map."
+  },
+  {
+   "slug": "g1-use-a-place-value-chart",
+   "old": "chain k-tens-to-100 > pk-verbal-counting-patterns",
+   "new": "ladder pk-build-numbers-beyond-10-10-13 > k-groups-of-tens-and-ones",
+   "why": "Place value chains ran through counting lessons, not tens and ones."
+  },
+  {
+   "slug": "g1-partition-numbers-to-100",
+   "old": "chain k-tens-to-100",
+   "new": "ladder k-partition-into-tens-and-ones",
+   "why": "The K partition lesson exists and was not used."
+  },
+  {
+   "slug": "g1-write-numbers-to-100-in-words",
+   "old": "chain k-the-number-line-to-100",
+   "new": "ladder k-recognise-numbers-as-words",
+   "why": "Number words, not number lines."
+  },
+  {
+   "slug": "g1-10s-on-the-number-line-to-100",
+   "old": "requires g1-write-numbers-to-100-in-expanded-form",
+   "new": "requires k-the-number-line-to-100, k-tens-to-100",
+   "why": "Unit order artefact."
+  },
+  {
+   "slug": "g2-hundreds",
+   "old": "requires g2-partition-numbers-to-100, g1-flexibly-partition-numbers-to-100",
+   "new": "requires g1-count-objects-to-100-by-making-10s, g1-count-in-2s-5s-and-10s",
+   "why": "10 tens = 1 hundred builds on making tens and counting in 10s."
+  },
+  {
+   "slug": "g2-find-1-10-or-100-more-or-less",
+   "old": "chain g1-partition-numbers-to-100 > k-tens-to-100 > pk-verbal-counting-patterns",
+   "new": "ladder pk-1-more > k-1-more-and-1-less > g1-10-more-10-less",
+   "why": "The more and less ladder existed but was not used."
+  },
+  {
+   "slug": "g2-compare-numbers-to-1000",
+   "old": "requires g2-find-1-10-or-100-more-or-less",
+   "new": "requires g2-hundreds-tens-and-ones, g1-compare-numbers",
+   "why": "Unit order artefact."
+  },
+  {
+   "slug": "g2-count-in-50s",
+   "old": "requires g2-order-numbers-to-1000",
+   "new": "requires g2-hundreds, g1-count-in-2s-5s-and-10s",
+   "why": "Unit order artefact."
+  },
+  {
+   "slug": "g2-number-line-to-1000",
+   "old": "chain g1-estimate-numbers-on-a-number-line > k-estimate-on-a-number-line-to-50",
+   "new": "ladder g1-10s-and-1s-on-the-number-line-to-100 > k-the-number-line-to-20",
+   "why": "Reading a number line is not estimating."
+  },
+  {
+   "slug": "g4-numbers-to-10000",
+   "old": "requires g3-represent-numbers-to-1000 only",
+   "new": "adds g3-thousands",
+   "why": "Thousands was one of the 13 G3 lessons left out of the old map."
+  },
+  {
+   "slug": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+   "old": "requires g4-round-within-1000000; chain g3-round-to-the-nearest-10-100-or-1000 > g2-number-line-to-1000 > g1-count-in-2s-5s-and-10s",
+   "new": "requires g4-powers-of-10; ladder k-understand-10 > g1-count-objects-to-100-by-making-10s > g2-hundreds > g3-thousands + g3-multiply-by-10",
+   "why": "Rounding is not a prerequisite of digit value. Worst error in the pilot unit."
+  },
+  {
+   "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+   "old": "chain g3-round-to-the-nearest-10-100-or-1000 > g2-number-line-to-1000 > ...",
+   "new": "ladder pk-grouping > k-tens-to-100 > g1-the-10-times-table > g2-multiples-of-10 > g3-multiply-by-10",
+   "why": "Same error: rounding and number lines under a multiplication skill."
+  },
+  {
+   "slug": "g4-powers-of-10",
+   "old": "chain g3-represent-numbers-to-1000 > g2-represent-numbers-to-1000 > g1-count-in-2s-5s-and-10s",
+   "new": "ladder k-understand-10 > g1-count-objects-to-100-by-making-10s > g2-hundreds > g3-thousands + g3-multiply-by-10",
+   "why": "Now every rung is \"10 of these make 1 of the next\"."
+  },
+  {
+   "slug": "g4-10-100-1000-10000-100000-more-or-less",
+   "old": "chain g3-partition-numbers-to-1000 > g2-partition-numbers-to-1000",
+   "new": "ladder g1-10-more-10-less > g2-find-1-10-or-100-more-or-less > g3-find-1-10-100-1000-more-or-less",
+   "why": "More and less lessons exist in every grade."
+  },
+  {
+   "slug": "g4-compare-and-order-numbers-to-100000",
+   "old": "chain g3-number-line-to-1000 > g2-number-line-to-1000 > g1-estimate-numbers-on-a-number-line",
+   "new": "ladder g1-compare-numbers > g2-compare-numbers-to-1000 > g3-compare-numbers-to-10000",
+   "why": "Compare ladders ran through number line and estimate lessons."
+  },
+  {
+   "slug": "g4-round-to-the-nearest-10-100-or-1000",
+   "old": "requires g4-compare-and-order-numbers-to-1000000; chain g2-number-line-to-1000",
+   "new": "requires G3 rounding lessons; ladder g2-estimate-on-a-number-line-to-1000 > g3-round-to-the-nearest-10 + g3-round-to-the-nearest-100",
+   "why": "Unit order artefact, and the chain skipped rounding to 10 and to 100."
+  },
+  {
+   "slug": "g5-powers-of-10",
+   "old": "requires g5-read-and-write-numbers-to-10000000",
+   "new": "requires g4-powers-of-10, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+   "why": "Unit order artefact."
+  },
+  {
+   "slug": "g5-compare-and-order-any-integers",
+   "old": "chain g4-compare > g3-number-line-to-1000 > g2-number-line-to-1000",
+   "new": "ladder of compare lessons PK to G4",
+   "why": "Same compare error as G4."
+  },
+  {
+   "slug": "pk-double-to-8-find-a-double",
+   "old": "requires pk-make-pairs-odd-and-even",
+   "new": "requires pk-subitise-0-to-5, pk-find-6-7-and-8",
+   "why": "A double does not need odd and even."
+  },
+  {
+   "slug": "pk-composition-of-1-2-and-3",
+   "old": "requires pk-1-less",
+   "new": "requires pk-subitise-1-2-and-3",
+   "why": "Parts of 3 come from seeing small groups."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "k-make-arrays",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Arrays are equal groups in rows. Strand was a guess from the CCSS code."
+  },
+  {
+   "slug": "g1-the-5-times-table",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Times-table. g1-the-2-times-table is already there."
+  },
+  {
+   "slug": "g1-the-10-times-table",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Times-table. Guess came from 2.NBT.A.2."
+  },
+  {
+   "slug": "g1-the-5-and-10-times-tables",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Times-table."
+  },
+  {
+   "slug": "g3-divide-by-10",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Pairs with g3-multiply-by-10, which is there."
+  },
+  {
+   "slug": "g3-divide-by-100",
+   "from": "Counting and Place Value",
+   "to": "Multiplication and Division",
+   "why": "Pairs with g3-multiply-by-100, which is there."
+  },
+  {
+   "slug": "g3-estimate-answers",
+   "from": "Counting and Place Value",
+   "to": "Addition and Subtraction",
+   "why": "Checks sums by rounding. g2-estimate-answers and g4-round-to-check-answers are there."
+  },
+  {
+   "slug": "g3-find-1-10-100-1000-more-or-less",
+   "from": "Addition and Subtraction",
+   "to": "Counting and Place Value",
+   "why": "Proposal only (not in this strand today, so not in \"lessons\"). Its G2 and G4 partners are in this strand."
+  }
+ ]
+}
