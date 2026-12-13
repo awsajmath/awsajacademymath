@@ -12797,6 +12797,35 @@
     "paper_to_fold",
     "pv_counters"
    ]
+  },
+  "g5-find-a-percent-of-a-number-with-a-percent-bar": {
+   "title": "Find a percent of a number with a percent bar",
+   "grade": "G5",
+   "manipulatives": [
+    "paper_to_fold",
+    "pv_counters",
+    "counters"
+   ]
+  },
+  "g5-solve-ratio-problems-with-a-ratio-table": {
+   "title": "Solve ratio problems with a ratio table",
+   "grade": "G5",
+   "manipulatives": [
+    "cubes",
+    "mult_chart",
+    "counters"
+   ]
+  },
+  "g5-solve-one-step-equations-with-a-bar-model": {
+   "title": "Solve one-step equations with a bar model",
+   "grade": "G5",
+   "manipulatives": [
+    "counters",
+    "cubes",
+    "mult_chart",
+    "paper_to_fold",
+    "balance"
+   ]
   }
  }
 }

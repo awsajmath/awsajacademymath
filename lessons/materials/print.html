@@ -9,11 +9,11 @@
      the materials list, then ONE copy of each ticked printable (Tim, 11 Dec: the list says how many copies to make for
      10 students + 1 teacher set), then one copy of the lesson's
      sheet.pdf, cards.pdf and extra.pdf (the ticked ones). Real objects stay on the list only.
-     Reads lessons/_kit/materials/<slug>.json; printables from printables.js, pre-rendered to print/<id>[_<variant>].pdf
-     by render_printables.js. pdf-lib from home/vendor (loaded only when building). -->
+     Reads lessons/materials/lists/<grade>.json (copied from lessons/_kit/materials by materials_publish.py); printables from printables.js, pre-rendered to print/<id>[_<variant>].pdf
+     by lessons/_kit/render_printables.js. pdf-lib from home/vendor (loaded only when building). -->
 <style>
-@font-face{font-family:Andika;src:url(../../player/fonts/andika-400.woff) format('woff');font-weight:400}
-@font-face{font-family:Andika;src:url(../../player/fonts/andika-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Andika;src:url(../player/fonts/andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(../player/fonts/andika-700.woff) format('woff');font-weight:700}
 *{box-sizing:border-box}
 body{font-family:Andika,Arial,sans-serif;margin:0;background:#eef1f5;color:#111}
 .top{position:sticky;top:0;z-index:2;background:#1F4E8C;color:#fff;display:flex;align-items:center;gap:12px;padding:10px 20px}
@@ -68,13 +68,13 @@ h3{font-size:19px;margin:16px 0 4px}
   const slugs = (new URLSearchParams(location.search).get('lesson') || '').split(',').map(s => s.trim()).filter(s => /^[a-z0-9-]+$/.test(s));
   const out = document.getElementById('out'), msg = document.getElementById('msg'), kitBtn = document.getElementById('kitBtn');
   if (!slugs.length) { out.innerHTML = '<div class="page">Add ?lesson=&lt;lesson&gt; to the address.</div>'; kitBtn.disabled = true; return; }
-  const lessons = [];
+  const lessons = [], lists = {};   // lists/<grade>.json, from lessons/_kit/materials_publish.py
   // "Print this" (Tim, 11 Dec, option A): print only this page, as many copies as the number says (default: the copies to make)
   const oneCtl = n => `<div class="one1"><span class="n"><button type="button" data-d="-1" aria-label="Fewer copies">−</button><span>${n}</span><button type="button" data-d="1" aria-label="More copies">+</button></span><button type="button" class="pone">Print this</button></div>`;
   let html = '';
   for (const slug of slugs) {
     let d;
-    try { d = await (await fetch(slug + '.json')).json(); } catch (e) { html += `<div class="page">No materials list for ${esc(slug)}.</div>`; continue; }
+    try { const g = slug.split('-')[0]; lists[g] = lists[g] || fetch('lists/' + g + '.json').then(r => r.json()); d = (await lists[g])[slug]; if (!d) throw 0; } catch (e) { html += `<div class="page">No materials list for ${esc(slug)}.</div>`; continue; }
     const L = { slug, grade: d.grade, title: d.title, class_size: d.class_size, rows: [], papers: [] };
     lessons.push(L);
     const rows = d.materials.map((m, i) => {
@@ -101,7 +101,7 @@ h3{font-size:19px;margin:16px 0 4px}
     }).join('');
     const papers = (d.printouts || []).map((p, i) => { const key = slug + ':p' + i;
       const make = /per student/.test(p.amount) && !/needs/.test(p.amount) ? `Make ${d.class_size + 1} copies` : 'Copy as needed';
-      L.papers.push({ key, item: p.item, url: '../../../' + p.file, amount: p.amount, make, on: true });
+      L.papers.push({ key, item: p.item, url: '../../' + p.file, amount: p.amount, make, on: true });
       return `<tr data-k="${esc(key)}"><td class="tick"><input type="checkbox" checked aria-label="Print ${esc(p.item)}"></td><td><b>${esc(p.item)}</b></td><td>${esc(p.amount)}</td><td class="kit"><b>${make}</b>${oneCtl(/Make (\d+)/.test(make) ? +make.match(/Make (\d+)/)[1] : 1)}</td></tr>`; }).join('');
     html += `<div class="page"><h2>${esc(d.title)}</h2><div class="meta">${esc(d.grade)} · Materials list · class of ${d.class_size} students + 1 teacher set</div>
       <div class="how one"><b>The kit has only ONE copy of each page.</b> Photocopy as many as you need (the <b>Copies</b> column says how many), or print more of one page with its <b>Print this</b> button.</div>
@@ -133,7 +133,7 @@ h3{font-size:19px;margin:16px 0 4px}
   /* ---------- the one-PDF kit ---------- */
   let libP = null;
   const loadLib = () => libP || (libP = new Promise((ok, no) => { if (window.PDFLib) return ok(window.PDFLib);
-    const s = document.createElement('script'); s.src = '../../../home/vendor/pdf-lib.min.js';
+    const s = document.createElement('script'); s.src = '../../home/vendor/pdf-lib.min.js';
     s.onload = () => ok(window.PDFLib); s.onerror = () => { libP = null; no(new Error('The PDF tool could not load.')); }; document.head.appendChild(s); }));
   const bytes = async u => { try { const r = await fetch(u, { cache: 'no-cache' }); return r.ok ? await r.arrayBuffer() : null; } catch (e) { return null; } };
   // Helvetica only knows Latin-1: swap the few other characters the lists use
