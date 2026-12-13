@@ -1,0 +1,410 @@
+[
+ {
+  "id": 16,
+  "slug": "g1-count-in-2s-5s-and-10s",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "number track tool runs 84 to 92, text says 86 to 89",
+   "wording": "ok"
+  },
+  "problem": "Visual tool track (84 to 92) does not match the text (86 to 89), and the slide already shows the 86, 87 track.",
+  "suggested": "Visual: 'Look at the track on the slide: 86, 87.' 'Draw a jump to each empty box: 88, 89.' visual_tool: {k:numbertrack, from:86, to:89, hide:[88,89], marker:86}"
+ },
+ {
+  "id": 17,
+  "slug": "g1-make-tally-charts",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 18,
+  "slug": "g1-measure-in-kilograms",
+  "slide": 4,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "a random classroom object will not weigh 60",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "A small classroom object will not make the pointer stop at 60, so step 2 cannot be done as written.",
+  "suggested": "Concrete: 'Put cubes on a kitchen scale.' 'Add cubes until the pointer stops at 60.'"
+ },
+ {
+  "id": 19,
+  "slug": "g1-draw-pictograms-2-5-and-10",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 20,
+  "slug": "g1-bonds-to-100-tens",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool dotcards n 8 in frame layout shows 5 and 3, text says 4 dots and 4 dots",
+   "wording": "ok"
+  },
+  "problem": "Visual tool (8 dots on a frame) does not show 4 and 4 as the text says (tool not part of this rewrite).",
+  "suggested": "visual_tool: two dot cards of 4, e.g. [{k:dotcards, n:4},{k:dotcards, n:4}] (or dice 4 and 4)."
+ },
+ {
+  "id": 21,
+  "slug": "g1-order-lengths-and-heights",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 22,
+  "slug": "g1-describe-movement",
+  "slide": 9,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 23,
+  "slug": "g1-add-to-the-next-10",
+  "slide": 16,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok once the text names rods and cubes",
+   "wording": "'Build 34' names no material; tool opens base 10"
+  },
+  "problem": "Concrete step does not name the material the base 10 tool opens.",
+  "suggested": "Concrete: 'Build 34 with 3 ten rods and 4 cubes. Add 6 cubes: 40.' 'Build 44. Add 6 cubes: 50. Then 54 + 6 = 60.'"
+ },
+ {
+  "id": 24,
+  "slug": "g2-solve-one-step-word-problems-using-bar-models",
+  "slide": 25,
+  "verdict": "fail",
+  "checks": {
+   "math": "5 rods and 13 cubes need an exchange before '6 rods and 3 cubes'",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool opens a number line 44 to 63, text says draw 2 bars",
+   "wording": "ok"
+  },
+  "problem": "Live visual tool is a number line but the visual step is a 2-bar model; the concrete also skips the exchange of 10 cubes for 1 rod.",
+  "suggested": "Concrete: 'Build Kay's 44 with 4 ten rods and 4 cubes.' 'Build Tom's: 44, then 19 more (1 rod, 9 cubes).' 'Exchange 10 cubes for 1 rod: 6 rods and 3 cubes, 63.' visual_tool: {k:barmodel, mode:compare, bars:[{label:Kay, value:44},{label:Tom, value:63}]} with the 19 more part shown."
+ },
+ {
+  "id": 25,
+  "slug": "g2-multiply-by-4",
+  "slide": 9,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool opens equal groups (5 groups of 4), text says number line 0 to 20 with 5 jumps of 4",
+   "wording": "ok"
+  },
+  "problem": "Live visual tool opens equal groups but the visual step is the number line (floor routine itself is right and is the first floor card in the lesson).",
+  "suggested": "visual_tool: {k:numberline, from:0, to:20, step:4, labels:[0,4,8], jumps:[[0,4,'+4'],[4,8,'+4'],[8,12,'+4'],[12,16,'+4'],[16,20,'+4']]}. Visual could read: 'Look at the number line on the slide. Count the 5 jumps of 4.'"
+ },
+ {
+  "id": 26,
+  "slug": "g2-days-and-hours",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 27,
+  "slug": "g2-hundreds",
+  "slide": 19,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool opens a number line 0 to 1000, text says the track; concrete tool base10 200 + 500 does not add one flat at a time",
+   "wording": "3 sentences in one step, no start number"
+  },
+  "problem": "Live visual tool is a number line but the step names the track; the concrete step also does not say to start with 2 flats.",
+  "suggested": "Concrete: 'Put 2 base 10 flats: 200.' 'Add 1 flat at a time. Say each number: 300, 400, 500, 600, 700.' concrete_tool: {k:base10, a:200, op:show}. Visual: 'Look at the track on the slide. Write +100 between the boxes.' visual_tool: {k:numbertrack, from:200, to:700, step:100, hide:[400,500,700]}"
+ },
+ {
+  "id": 28,
+  "slug": "g2-count-in-50s",
+  "slide": 7,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool opens a number line 0 to 350, text says draw 7 boxes with 50, 100 ... under them",
+   "wording": "ok"
+  },
+  "problem": "Live visual tool is a number line but the visual step is 7 boxes with the count written under them (the slide shows those 7 boxes).",
+  "suggested": "Visual: 'Look at the 7 boxes on the slide.' 'Write 50, 100, 150 ... 350 under them.' visual_tool: {k:numbertrack, from:50, to:350, step:50} (or change the text to a number line with 7 jumps of 50)."
+ },
+ {
+  "id": 29,
+  "slug": "g2-measure-in-millimetres",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete tools show 45 only and add a bundles tool the text does not name",
+   "wording": "ok"
+  },
+  "problem": "Concrete tools include straw bundles, which the rods-and-cubes text does not name, and do not add the 1 rod.",
+  "suggested": "concrete_tool: [{k:base10, a:45, b:10, op:'+'}] only."
+ },
+ {
+  "id": 30,
+  "slug": "g2-show-measurement-data-on-a-line-plot",
+  "slide": 8,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 31,
+  "slug": "g2-compare-and-order-non-unit-fractions",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 32,
+  "slug": "g3-fractions-on-a-number-line",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 33,
+  "slug": "g3-6-times-table-and-division-facts",
+  "slide": 15,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 34,
+  "slug": "g3-equivalent-fraction-families",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "'Take a printed array' has no make or share action",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Printed array is allowed for 36, but the step only takes and counts; add one action on it.",
+  "suggested": "Concrete: 'Take a printed array: 4 rows of 9, 36 dots.' 'Ring each row: 4 equal groups.' 'Count 1 row: 9.'"
+ },
+ {
+  "id": 35,
+  "slug": "g3-hours-minutes-and-seconds",
+  "slide": 18,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "concrete tool equalgroups 4 x 60 shows loose counters, text now says cups of 6 ten rods",
+   "wording": "ok"
+  },
+  "problem": "Concrete tool still opens 4 groups of 60 loose counters, not ten rods as the new text says.",
+  "suggested": "concrete_tool: {k:base10, a:240, op:show} (24 rods) or four {k:base10, a:60, op:show}; text stays."
+ },
+ {
+  "id": 36,
+  "slug": "g3-flexible-partitioning-of-numbers-to-10000",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 37,
+  "slug": "g3-subtract-two-4-digit-numbers-no-exchange",
+  "slide": 22,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 38,
+  "slug": "g3-compare-amounts-of-money",
+  "slide": 17,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "visual is only writing numbers, no picture",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "visual tool number line 4,560 to 4,650 is not named in the text; concrete says 'or write it in dirhams', which is not hands-on",
+   "wording": "ok"
+  },
+  "problem": "Coin tools correctly show b) and d), but the visual step is not a picture and its number line tool is not named.",
+  "suggested": "Concrete: 'Make QR 46 and 50 dh with play money.' 'Make QR 45 and 60 dh.' 'Look at the riyals: 46 is more than 45.' Visual: 'Write each in dirhams: 465, 4,650, 645, 4,560.' 'Mark 4,560 and 4,650 on a number line. 4,650 is farther right.'"
+ },
+ {
+  "id": 39,
+  "slug": "g3-add-two-or-more-fractions",
+  "slide": 12,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

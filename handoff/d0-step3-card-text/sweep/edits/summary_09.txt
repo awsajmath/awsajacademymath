@@ -1,0 +1,7 @@
+Items checked: 138
+Items changed: 89
+math: 2
+picture: 55
+steps: 12
+tool: 22
+wording: 45

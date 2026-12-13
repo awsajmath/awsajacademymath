@@ -1,0 +1,257 @@
+[
+ {
+  "id": 44,
+  "slug": "g3-round-to-the-nearest-whole-number",
+  "slide": 7,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "slide already shows the 6 to 7 line with 6.5 and 6.7, but Visual says to draw it",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Concrete ends 'Move to the picture' yet the Visual step redraws a line the slide already shows.",
+  "suggested": "Visual: 'Look at the number line on the slide. Find 6.5, the halfway mark.' / 'The arrow at 6.7 is past halfway. It is nearer 7.' / 'Look at the tenths digit: 7. 5 or more rounds up.'"
+ },
+ {
+  "id": 45,
+  "slug": "g3-compare-decimals",
+  "slide": 20,
+  "verdict": "fail",
+  "checks": {
+   "math": "ok",
+   "picture": "'Move to the picture when you are ready.' but the slide has no picture, only 5 number boxes",
+   "pedagogy": "whole-class floor walk on an independent Extra Practice (You Do) slide",
+   "floor": "first-card routine used on slide 20; could not confirm it is the lesson's first number-line card",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Put a counter on each number' does not say how to place hundredths (2.48, 2.05, 2.52) on a tenths line"
+  },
+  "problem": "The card sends students to a picture the slide does not have, and runs a whole-class floor routine on independent practice.",
+  "suggested": "Concrete: 'Put a counter on 2.5 on your desk number line, 2 to 3.2.' / 'Put a counter on each number. 2.48 is just before 2.5. 2.52 is just past 2.5.' / 'Is the counter to the right of 2.5? Then it is greater.' Visual unchanged (Draw the line...). No floor line, no 'Move to the picture'."
+ },
+ {
+  "id": 46,
+  "slug": "g3-estimate-answers",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 47,
+  "slug": "g3-number-line-to-10000",
+  "slide": 10,
+  "verdict": "minor",
+  "checks": {
+   "math": "steps find the interval 200 but never reach the first answer 8,100, which is halfway between marks (only Teacher words say it)",
+   "picture": "slide already shows the line; Visual could point to it",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "Concrete and Visual stop at counting in 200s and do not show that the first arrow is halfway, at 8,100.",
+  "suggested": "Concrete: 'Count the gaps on your desk number line, 8,000 to 9,000: 5.' / '1,000 ÷ 5 = 200.' / 'Jump a counter from 8,000, 1 gap at a time. Say each number.' / 'Put the counter halfway between 8,000 and 8,200. Half of 200 is 100: 8,100.' Visual: add 'Find each arrow: 8,100 and 8,600.'"
+ },
+ {
+  "id": 48,
+  "slug": "g3-divide-by-100",
+  "slide": 1,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "'Exchange 1 thousand, then 1 hundred, for 10 when you need more.' is 2 actions and does not say 10 of what"
+  },
+  "problem": "The exchange line is vague and packs two actions into one sentence.",
+  "suggested": "Concrete: 'Build 5,000 with place value counters: 5 thousands.' / 'Exchange 1 thousand for 10 hundreds.' / 'Exchange 1 hundred for 10 tens.' / 'Take away 1,250. Count what is left: 3,750.'"
+ },
+ {
+  "id": 49,
+  "slug": "g3-partition-numbers-to-10000",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 50,
+  "slug": "g3-measure-in-kilometres-and-metres",
+  "slide": 10,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 51,
+  "slug": "g3-make-a-whole-with-hundredths",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 52,
+  "slug": "g3-comparison-sum-and-difference",
+  "slide": 4,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 53,
+  "slug": "g3-halves-and-quarters-as-decimals",
+  "slide": 20,
+  "verdict": "minor",
+  "checks": {
+   "math": "only the first of the 3 statements is worked; 3/4 = 0.75 and 0.5 = 1/2 are not",
+   "picture": "ok",
+   "pedagogy": "Visual ('Write each in hundredths') is not a picture step; Concrete 'Shade each one' does not say which numbers",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "decimal grids (25, 40) fit the hundred square but the Visual text names no grid; no grids for 75 or 50",
+   "wording": "ok"
+  },
+  "problem": "The Visual text is writing, not a picture, so the two grid buttons have no matching step, and only statement 1 is covered.",
+  "suggested": "Concrete: 'Shade 1 fourth of a hundred square: 25 squares.' / 'Shade 0.4 on another: 40 squares. Not the same.' Visual: 'Look at the 2 grids: 25 squares and 40 squares.' / '1 fourth is 0.25, not 0.4.' / 'Check the others: 3 fourths is 75 squares. 1 half is 50 squares.' Tool: decimalgrid 25 and 40 (optionally add 75 and 50)."
+ },
+ {
+  "id": 54,
+  "slug": "g3-add-two-or-more-fractions",
+  "slide": 13,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 55,
+  "slug": "g3-tenths-as-fractions",
+  "slide": 20,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 56,
+  "slug": "g3-11-times-table-and-division-facts",
+  "slide": 20,
+  "verdict": "minor",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "Visual uses a counting stick, which is an object, not a picture, and a 10-part stick in 11s ends at 110, not 121",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "equalgroups 11 x 11 likely shows 121 loose counters while the text names ten rods and cubes (could not open the tool to confirm)",
+   "wording": "'33 ...' trailing dots; step 1 holds 2 actions"
+  },
+  "problem": "The Visual step is not a picture and cannot reach 121 on a 10-part stick, and the tool material may not match the rods in the text.",
+  "suggested": "Concrete: 'Make a group of 11: 1 ten rod and 1 cube.' / 'Add 1 more group each time. Count: 11, 22, 33, up to 121.' / 'Do you land on the number? Circle it.' Visual: 'Write the 11s count in a row, up to 121.' / 'Find each number from the slide in your row. Circle it.' Tool: one that shows tens and ones (base 10) for the groups of 11, or keep equalgroups only if it draws rods."
+ },
+ {
+  "id": 57,
+  "slug": "g3-6-times-table-and-division-facts",
+  "slide": 11,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ },
+ {
+  "id": 58,
+  "slug": "g3-hundredths-as-decimals",
+  "slide": 21,
+  "verdict": "pass",
+  "checks": {
+   "math": "ok",
+   "picture": "ok",
+   "pedagogy": "ok",
+   "floor": "ok",
+   "k_visual": "ok",
+   "tool": "ok (text says one chart, 2 chart buttons open; fine)",
+   "wording": "ok"
+  },
+  "problem": "",
+  "suggested": ""
+ }
+]

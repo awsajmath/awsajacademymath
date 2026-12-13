@@ -1,0 +1,2831 @@
+[
+ {
+  "id": 1036,
+  "set": {
+   "visual": [
+    "On a hundred chart, point down the 10s column.",
+    "Point to 60, then 70."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "steps"
+  ],
+  "why": "US term hundred chart; second visual line had no action."
+ },
+ {
+  "id": 1037,
+  "set": {
+   "concrete": [
+    "5 students each hold up 1 hand.",
+    "Count the fingers in 5s: 5, 10, 15, 20, 25."
+   ],
+   "visual": [
+    "Point to 5, 10, 15 in the boxes on the slide.",
+    "Point to the empty box. Count 5 more: 20."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps"
+  ],
+  "why": "Slide shows boxes 5, 10, 15, blank, 25, not a number line; hand count was unclear."
+ },
+ {
+  "id": 1039,
+  "set": {
+   "visual": [
+    "Point to each plate in the picture. Each has 5 dots.",
+    "Count the plates: 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Plates are already drawn as circles; point to them instead of circling."
+ },
+ {
+  "id": 1042,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Touch each jump of 5 from 0 to 30.",
+    "Count the jumps: 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 0 to 30 number line with jumps."
+ },
+ {
+  "id": 1043,
+  "set": {
+   "visual": [
+    "Point to the 5 coins on the slide.",
+    "Touch each coin. Count in 5s: 5, 10, 15, 20, 25."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 5 coins; point to them."
+ },
+ {
+  "id": 1044,
+  "set": {
+   "visual": [
+    "Point to the 20 red dots on the slide.",
+    "Circle each row of 5.",
+    "Count the rows: 4."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide already shows 4 rows of 5 red dots; used Circle as the verb."
+ },
+ {
+  "id": 1046,
+  "set": {
+   "concrete": [
+    "Count out 10 counters.",
+    "Put them on plates, 5 on each plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Point to the plates on the slide.",
+    "Count the dots on each plate.",
+    "Count the plates."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the You Do answer; slide shows plates, not a number line."
+ },
+ {
+  "id": 1047,
+  "set": {
+   "concrete": [
+    "Count out 30 counters. They are the fingers.",
+    "Make groups of 5. Each group is 1 hand.",
+    "Count the groups."
+   ],
+   "visual": [
+    "Point to the hands on the slide.",
+    "Touch each hand. Count in 5s to 30.",
+    "Count the hands."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "steps"
+  ],
+  "why": "Steps gave the answer 6; slide already shows the hands."
+ },
+ {
+  "id": 1048,
+  "set": {
+   "concrete": [
+    "Make 45 with cube sticks of 5: 5, 10, 15 and on to 45.",
+    "Put each stick on a plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Draw a number line 0 to 45.",
+    "Draw jumps of 5 to 45.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the You Do answer 9."
+ },
+ {
+  "id": 1049,
+  "set": {
+   "concrete": [
+    "Build 50 with 5 ten rods. They are the riyals.",
+    "Share the rods onto 5 plates, 1 at a time.",
+    "Count what is on 1 plate."
+   ],
+   "visual": [
+    "Draw a bar in 5 equal parts.",
+    "Write 50 over the whole bar.",
+    "Find the number for 1 part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps",
+   "wording"
+  ],
+  "why": "Steps gave the answer 10, used notes and 50 loose pieces."
+ },
+ {
+  "id": 1050,
+  "set": {
+   "concrete": [
+    "Put 25 counters. They are the stickers.",
+    "Share them onto 5 plates.",
+    "Take 2 off each plate.",
+    "Count what is on 1 plate."
+   ],
+   "visual": [
+    "Draw a bar of 25 in 5 equal parts.",
+    "Write the number in each part.",
+    "Cross out 2 in one part. Count what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "steps"
+  ],
+  "why": "Bracket aside; each child gives 2, not 1 plate; answer given."
+ },
+ {
+  "id": 1051,
+  "set": {
+   "concrete": [
+    "Count out 20 counters. They are the birds.",
+    "Put them on plates, 5 on each plate.",
+    "Count the plates."
+   ],
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Draw jumps of 5 to 20.",
+    "Count the jumps."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the Exit answer 4."
+ },
+ {
+  "id": 1052,
+  "set": {
+   "concrete": [
+    "Build 40 with 4 ten rods. They are the pencils.",
+    "Break the rods into cubes.",
+    "Deal 1 cube to each of 5 plates, again and again.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Draw a bar in 5 equal parts.",
+    "Write 40 over the whole bar.",
+    "Find the number for 1 part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "40 loose pencils and the Exit answer 8 given."
+ },
+ {
+  "id": 1053,
+  "set": {
+   "concrete": [
+    "Make 6 towers of 5 cubes.",
+    "Count all the cubes in 5s.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Draw 6 rows of 5 dots.",
+    "Count the dots in 5s."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave both answers; visual was a number sentence."
+ },
+ {
+  "id": 1054,
+  "set": {
+   "concrete": [
+    "Make 35 with cube sticks of 5.",
+    "Count the sticks.",
+    "Find the fact that has 5, 35 and that number."
+   ],
+   "visual": [
+    "Draw jumps of 5 on a number line to 35.",
+    "Count the jumps.",
+    "Circle the fact that matches."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Concrete gave answer a) and asked a question; used Circle as the verb."
+ },
+ {
+  "id": 1055,
+  "set": {
+   "concrete": [
+    "Take cube sticks of 5.",
+    "Build 20 with sticks. Count the sticks. Check the fact.",
+    "Do the same for 15, 50 and 40."
+   ]
+  },
+  "kinds": [
+   "wording",
+   "math"
+  ],
+  "why": "Bracket asides and the answers were given."
+ },
+ {
+  "id": 1056,
+  "set": {
+   "visual": [
+    "Draw a number line 0 to 20.",
+    "Start at 9. Jump 1 to 10.",
+    "Jump 4 more to 14."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Jumps start at 9; the step did not say so."
+ },
+ {
+  "id": 1057,
+  "set": {
+   "visual": [
+    "Point to the 4 rods and 3 cubes on the slide.",
+    "Count the rods in 10s: 10, 20, 30, 40.",
+    "Count on the cubes: 41, 42, 43."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 43,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "steps",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual was only writing digits; tool showed bundles, slide shows rods and cubes."
+ },
+ {
+  "id": 1058,
+  "set": {
+   "visual": [
+    "Point to the 1 rod and 7 cubes on the slide.",
+    "Say 10. Count on the cubes: 11 to 17."
+   ],
+   "visual_tool": [
+    {
+     "k": "base10",
+     "a": 17,
+     "op": "show",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 1 rod and 7 cubes; tool showed bundles."
+ },
+ {
+  "id": 1059,
+  "set": {
+   "visual": [
+    "Point to the clock on the slide.",
+    "Point to the short hand: 4.",
+    "Point to the long hand: 12."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the clock; point to it."
+ },
+ {
+  "id": 1060,
+  "set": {
+   "concrete": [
+    "Put 5 red counters on a ten frame.",
+    "Put 5 yellow counters on it, the same.",
+    "Count all: 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete said cubes but the tool is a ten frame."
+ },
+ {
+  "id": 1061,
+  "set": {
+   "concrete": [
+    "Put 2 cubes on each of 4 plates.",
+    "Count in 2s: 2, 4, 6, 8."
+   ],
+   "visual": [
+    "Draw 4 circles with 2 dots in each.",
+    "Count in 2s: 8."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 2
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "wording"
+  ],
+  "why": "Text said pairs of cubes and rings; tools showed plates and rows of 5."
+ },
+ {
+  "id": 1062,
+  "set": {
+   "visual": [
+    "Point to the 2 plates on the slide: 4 counters and 2 counters.",
+    "Match them 1 to 1. 2 are left over."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 6,
+     "rows": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 plates of 4 and 2 counters."
+ },
+ {
+  "id": 1063,
+  "set": {
+   "concrete": [
+    "Put 3 red counters on a ten frame.",
+    "Put 3 yellow counters next to them.",
+    "Count all: 6."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 3
+    }
+   ],
+   "visual": [
+    "Point to the 3 red counters in the top ten frame.",
+    "Point to the bottom ten frame: 3 red and 3 yellow.",
+    "Count all: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 3,
+     "count2": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the doubled ten frame; concrete said cubes, tool is a ten frame."
+ },
+ {
+  "id": 1064,
+  "set": {
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count the counters on 1 plate: 5."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 10,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the 2 plates of counters."
+ },
+ {
+  "id": 1065,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a ten frame. Add 4 more. This is B.",
+    "Put 4 counters on a ten frame. Add 2 more. This is A.",
+    "Double is the same again: B."
+   ],
+   "visual": [
+    "Point to picture A: 4 red and 2 yellow.",
+    "Point to picture B: 4 red and 4 yellow.",
+    "Circle the picture with 2 equal groups."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Visual redrew the slide pictures and asked a question; letter asides in brackets."
+ },
+ {
+  "id": 1066,
+  "set": {
+   "concrete": [
+    "Put 5 red counters on a ten frame.",
+    "Put 5 yellow counters next to them.",
+    "Count all: 10."
+   ],
+   "concrete_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    }
+   ],
+   "visual": [
+    "Point to the 5 red counters in the top ten frame.",
+    "Point to the bottom ten frame: 5 red and 5 yellow.",
+    "Count all: 10."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 5,
+     "count2": 5
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the doubled ten frame; concrete said cubes, tool is a ten frame."
+ },
+ {
+  "id": 1067,
+  "set": {
+   "concrete": [
+    "Count out 8 counters. Split them into 4 and 4. This is A.",
+    "Split 8 into 5 and 3. This is B.",
+    "Halving needs 2 equal parts: A."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 2,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Point to the 2 plates in A. Count each plate.",
+    "Point to the 2 plates in B. Count each plate.",
+    "Circle the picture with equal plates."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Visual redrew the slide pictures; letter asides in brackets."
+ },
+ {
+  "id": 1068,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "b": 20,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 2 rods on the slide.",
+    "Point to the 4 rods after the arrow.",
+    "Count in 10s: 10, 20, 30, 40."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 4
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 rods and 4 rods; tools showed bundles of sticks."
+ },
+ {
+  "id": 1069,
+  "set": {
+   "concrete": [
+    "Make a tower of 4 cubes.",
+    "Make another tower of 4, the same.",
+    "Push them together and count."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      4,
+      4
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 4 blue cubes on the slide.",
+    "Draw 4 more cubes in the empty box.",
+    "Count all the cubes."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer 8; drawing in the empty box is the task; tools did not match cubes."
+ },
+ {
+  "id": 1070,
+  "set": {
+   "concrete": [
+    "Count out 12 counters.",
+    "Share them onto 2 plates, 1 at a time.",
+    "Count 1 plate. Compare it with 10."
+   ],
+   "visual": [
+    "Point to the 12 counters on the slide.",
+    "Circle 2 equal groups.",
+    "Count 1 group."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 12
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer 6; slide shows 12 counters in ten frames."
+ },
+ {
+  "id": 1071,
+  "set": {
+   "concrete": [
+    "Kim's half is 6: put 6 counters on 1 plate.",
+    "Put 6 counters on the other plate, the same.",
+    "Count the counters on both plates."
+   ],
+   "concrete_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 6,
+     "total": "?",
+     "answer": 12
+    }
+   ],
+   "visual": [
+    "Draw 2 circles with 6 dots in each.",
+    "Count all the dots."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 12,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave the answer 12."
+ },
+ {
+  "id": 1072,
+  "set": {
+   "concrete": [
+    "Put 9 red counters on a ten frame.",
+    "Put 9 yellow counters on a second ten frame.",
+    "Count all."
+   ],
+   "visual": [
+    "Point to the 9 red counters on the slide.",
+    "Point to the double: 9 red and 9 yellow.",
+    "Count all the counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 9,
+     "count2": 9,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the Exit answer; slide already shows the doubled ten frames."
+ },
+ {
+  "id": 1073,
+  "set": {
+   "concrete": [
+    "Put 6 red counters on a ten frame.",
+    "Put 6 yellow counters on a second ten frame.",
+    "Count all."
+   ],
+   "visual": [
+    "Point to the 6 red counters on the slide.",
+    "Point to the double: 6 red and 6 yellow.",
+    "Count all the counters."
+   ],
+   "visual_tool": [
+    {
+     "k": "tenframe",
+     "count": 6,
+     "count2": 6,
+     "frames": 2
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer; slide already shows the doubled ten frames."
+ },
+ {
+  "id": 1074,
+  "set": {
+   "concrete": [
+    "Count out 8 counters.",
+    "Share them onto 2 plates, 1 at a time.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the 8 counters on the slide.",
+    "Draw dots in the 2 boxes, 1 at a time, until you draw 8.",
+    "Count 1 box."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer 4; slide has 2 empty boxes to draw in."
+ },
+ {
+  "id": 1075,
+  "set": {
+   "concrete": [
+    "Count out 16 counters.",
+    "Share them onto 2 plates, 1 at a time.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the 16 counters on the slide.",
+    "Draw dots in the 2 boxes, 1 at a time, until you draw 16.",
+    "Count 1 box."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 16,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer 8; slide has 2 empty boxes to draw in."
+ },
+ {
+  "id": 1076,
+  "set": {
+   "concrete": [
+    "Make 3 cubes. Make 3 more cubes. Count them.",
+    "Make 3 rods. Make 3 more rods. Count in 10s."
+   ],
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 30,
+     "b": 30,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Point to the 3 rods on the slide.",
+    "Point to the rods after the arrow.",
+    "Count them in 10s."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 6
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answers; slide already shows the rods; tools showed bundles."
+ },
+ {
+  "id": 1077,
+  "set": {
+   "concrete": [
+    "Count out 14 counters. Share them onto 2 plates. Count 1 plate.",
+    "Put 5 counters on each of 2 plates. Count all."
+   ],
+   "concrete_tool": [
+    {
+     "k": "sharemat",
+     "total": 14,
+     "groups": 2,
+     "mode": "share"
+    }
+   ],
+   "visual": [
+    "Draw 14 dots. Circle 2 equal groups. Count 1 group.",
+    "Draw 2 circles with 5 dots in each. Count all."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave the missing numbers 7 and 10."
+ },
+ {
+  "id": 1078,
+  "set": {
+   "concrete": [
+    "Count out 14 counters.",
+    "Share them onto 2 plates, 1 at a time.",
+    "Count 1 plate."
+   ],
+   "visual": [
+    "Point to the 14 counters on the slide.",
+    "Draw dots in the 2 boxes, 1 at a time, until you draw 14.",
+    "Count 1 box."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 14,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer 7; slide has 2 empty boxes to draw in."
+ },
+ {
+  "id": 1080,
+  "set": {
+   "visual": [
+    "Draw a clock face at 5 o'clock.",
+    "Move the short hand 1 number on: 1 hour later."
+   ],
+   "visual_tool": [
+    {
+     "k": "clock",
+     "time": "5:00",
+     "to": "6:00"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual drew a time line but the tool opens a clock."
+ },
+ {
+  "id": 1081,
+  "set": {
+   "visual": [
+    "Draw 3 bars, tall to short.",
+    "Label them Ali, Omar, Sara.",
+    "Point to the shortest bar."
+   ],
+   "visual_tool": [
+    {
+     "k": "barchart",
+     "cats": [
+      "Ali",
+      "Omar",
+      "Sara"
+     ],
+     "vals": [
+      9,
+      7,
+      5
+     ],
+     "step": 1
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual drew bars but the tool opened measuring ribbons."
+ },
+ {
+  "id": 1083,
+  "set": {
+   "visual": [
+    "Point to the blue shape on the slide.",
+    "Trace each side with a finger.",
+    "Count: 4 sides, all the same length."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      {
+       "name": "square",
+       "rotate": 30
+      }
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the turned square; tool was a geoboard."
+ },
+ {
+  "id": 1085,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "show": [
+      "vertices"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual marks the slide triangle but the tool opened a geoboard."
+ },
+ {
+  "id": 1086,
+  "set": {
+   "visual": [
+    "Start at the green dot on the grid.",
+    "Draw 4 straight sides along the grid lines.",
+    "Make a check mark on each side as you count.",
+    "Join back to the green dot."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording"
+  ],
+  "why": "Slide shows a grid with a green start dot; last line was a question."
+ },
+ {
+  "id": 1087,
+  "set": {
+   "concrete": [
+    "Make 2 different triangles on a geoboard with elastic bands.",
+    "Touch and count the sides of each: 3.",
+    "Put a counter on each vertex: 3."
+   ],
+   "visual": [
+    "Draw a triangle on the dots on the slide, dot to dot.",
+    "Draw a second triangle of a different size.",
+    "Make a check mark on each side as you count."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Slide shows a dot grid; question line; tool makes 2 triangles but text made 1."
+ },
+ {
+  "id": 1088,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a hexagon on the grid on the slide.",
+    "Make a check mark on each side as you count: 6.",
+    "Join back to the start."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Question line; tool showed the same hexagon twice."
+ },
+ {
+  "id": 1090,
+  "set": {
+   "visual": [
+    "Draw 4 dots on the slide, not in a box shape.",
+    "Join them with straight lines.",
+    "Check: the sides are not all equal, and the corners are not square corners."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "Visual had questions."
+ },
+ {
+  "id": 1091,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle",
+      "pentagon"
+     ],
+     "show": [
+      "sides"
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual counts sides in the slide picture; tool opened a geoboard."
+ },
+ {
+  "id": 1092,
+  "set": {
+   "concrete": [
+    "Make a square on a geoboard with an elastic band.",
+    "Touch and count each side.",
+    "Put a counter on each vertex. Count them."
+   ],
+   "visual": [
+    "Start at the green dot on the grid.",
+    "Draw 4 equal sides along the grid lines.",
+    "Make a check mark on each side as you count.",
+    "Join back to the green dot."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Counts gave the You Do answer; slide has a grid with a green start dot; question line."
+ },
+ {
+  "id": 1093,
+  "set": {
+   "concrete": [
+    "Make a small square and a big square on a geoboard.",
+    "Count the sides of each."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a small square and a big square on the grid.",
+    "Count the squares along each side: all the same."
+   ]
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Concrete gave the answer 4; tool showed 1 square, text made 2."
+ },
+ {
+  "id": 1094,
+  "set": {
+   "concrete": [
+    "Make a shape with 8 vertices on a geoboard with an elastic band.",
+    "Touch and count each side.",
+    "Put a counter on each vertex: 8."
+   ],
+   "visual": [
+    "Draw a shape with 8 straight sides on the grid.",
+    "Make a check mark on each side as you count.",
+    "Join back to the start."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "octagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps and tool named the answer octagon; question line."
+ },
+ {
+  "id": 1095,
+  "set": {
+   "concrete": [
+    "Make a shape with 5 straight sides on a geoboard.",
+    "Touch and count each side: 1 to 5.",
+    "Put a counter on each vertex. Count them."
+   ],
+   "visual": [
+    "Draw a shape with 5 straight sides on the grid.",
+    "Make a check mark on each side as you count.",
+    "Join back to the start."
+   ],
+   "visual_tool": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "pentagon"
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ],
+     "hideNames": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording",
+   "tool"
+  ],
+  "why": "Steps and tool named the Exit answer pentagon; question line."
+ },
+ {
+  "id": 1096,
+  "set": {
+   "concrete": [
+    "Make a rectangle on a geoboard with an elastic band.",
+    "Make the long sides 6 spaces and the short sides 2 spaces.",
+    "Touch and count each side."
+   ],
+   "visual": [
+    "On the grid on the slide, count 6 squares along and 2 squares down.",
+    "Draw the 4 sides along the grid lines."
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Concrete used cubes but the tool is a geoboard; slide already has a grid."
+ },
+ {
+  "id": 1097,
+  "set": {
+   "concrete": [
+    "Make a tall, thin triangle on a geoboard with an elastic band.",
+    "Touch and count each side.",
+    "Put a counter on each vertex. Count them."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        1,
+        4
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        2,
+        0
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw a tall, thin triangle on the dots on the slide.",
+    "Make a check mark on each side as you count.",
+    "Join back to the start."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Counts gave the answers; tool triangle was not tall and thin; question line."
+ },
+ {
+  "id": 1098,
+  "set": {
+   "concrete": [
+    "Make Sam's shape on a geoboard.",
+    "Count the sides with a finger."
+   ],
+   "concrete_tool": [
+    {
+     "k": "geoboard",
+     "size": 5,
+     "shapes": [
+      [
+       [
+        2,
+        0
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        4
+       ]
+      ]
+     ],
+     "show": [
+      "sides",
+      "vertices"
+     ]
+    }
+   ],
+   "visual": [
+    "Make a check mark on each side in the picture.",
+    "Count the check marks. Compare with 3."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps gave the answer 4; tools showed a triangle, not Sam's 4-sided shape."
+ },
+ {
+  "id": 1099,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Draw the rectangle first, in the middle of the dots.",
+    "Draw a triangle above it.",
+    "Draw a square below it."
+   ],
+   "visual_tool": [
+    {
+     "k": "dots"
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "picture"
+  ],
+  "why": "Tools showed dot paper and a teddy; slide already has dots to draw on."
+ },
+ {
+  "id": 1102,
+  "set": {
+   "visual": [
+    "Point to the balance on the slide.",
+    "Point to the side that is down: the melon.",
+    "Circle the melon."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the balance with a melon and an apple."
+ },
+ {
+  "id": 1103,
+  "set": {
+   "visual": [
+    "Draw 12 dots in 2 rows of 6.",
+    "Circle 1 row."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 12,
+     "rows": 6
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "used Circle as the verb; tool had rows of 5, text rows of 6."
+ },
+ {
+  "id": 1104,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "base10",
+     "a": 20,
+     "b": 30,
+     "op": "+",
+     "cols": [
+      "T",
+      "O"
+     ]
+    }
+   ],
+   "visual": [
+    "Draw 2 rods and 3 rods as long lines.",
+    "Count the lines in 10s: 10, 20, 30, 40, 50."
+   ],
+   "visual_tool": [
+    {
+     "k": "rod",
+     "n": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete rods but tool opened bundles; visual lines but tool a number line."
+ },
+ {
+  "id": 1105,
+  "set": {
+   "concrete": [
+    "Put 1 counter on each tally mark.",
+    "Count the counters: 5, then 6, 7, 8, 9."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 9,
+     "rows": 5
+    }
+   ]
+  },
+  "kinds": [
+   "tool",
+   "steps"
+  ],
+  "why": "Concrete bundles did not match the tally tool."
+ },
+ {
+  "id": 1106,
+  "set": {
+   "concrete": [
+    "Put 3 red counters on a ten frame.",
+    "Put 3 yellow counters next to them.",
+    "Count all: 6."
+   ],
+   "visual_tool": [
+    {
+     "k": "dotcards",
+     "n": 6,
+     "layout": "line",
+     "parts": [
+      3,
+      3
+     ]
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete fingers vs ten frame tool; visual tool showed a pictogram of 9."
+ },
+ {
+  "id": 1108,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Draw 1 circle for each counter in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 sock."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "spotted",
+      "striped",
+      "plain"
+     ],
+     "vals": [
+      5,
+      4,
+      6
+     ],
+     "key": 1,
+     "unit": "socks",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Key is already on the slide; counters tool was 6 in rows of 5; pictogram had a bad setup key."
+ },
+ {
+  "id": 1109,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "objects",
+     "items": [
+      {
+       "kind": "cat",
+       "n": 4
+      },
+      {
+       "kind": "dog",
+       "n": 6
+      },
+      {
+       "kind": "bird",
+       "n": 3
+      }
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "cat",
+      "dog",
+      "bird"
+     ],
+     "vals": [
+      4,
+      6,
+      3
+     ],
+     "key": 1,
+     "unit": "animals",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete tool was a tally, not counters on pictures; pictogram had a bad setup key."
+ },
+ {
+  "id": 1110,
+  "set": {
+   "concrete": [
+    "Count each tally. The gate is 5.",
+    "Put 1 counter in a line for each one: apple 7, banana 3, pear 5.",
+    "Count each line to check."
+   ],
+   "visual": [
+    "Draw 1 circle for each counter in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 child."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "apple",
+      "banana",
+      "pear"
+     ],
+     "vals": [
+      7,
+      3,
+      5
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bracket aside; key is already on the slide; bad pictogram setup key."
+ },
+ {
+  "id": 1111,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "towers": [
+      5,
+      0,
+      6
+     ]
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "football",
+      "tennis",
+      "rugby"
+     ],
+     "vals": [
+      5,
+      0,
+      6
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "square"
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Concrete cubes but tool was a pictogram; visual squares but tool a tally."
+ },
+ {
+  "id": 1112,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Draw 1 circle for each counter in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 vote."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "blue",
+      "yellow",
+      "green"
+     ],
+     "vals": [
+      6,
+      7,
+      5
+     ],
+     "key": 1,
+     "unit": "votes",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Key is already on the slide; counters tool did not fit; bad pictogram setup key."
+ },
+ {
+  "id": 1113,
+  "set": {
+   "concrete": [
+    "Put 4 counters in a line, 1 for each child.",
+    "Count the line to check."
+   ],
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 4,
+     "rows": 4
+    }
+   ],
+   "visual": [
+    "Draw 1 circle for each counter in the red row, the same size.",
+    "Start at the left.",
+    "Check the key on the slide: 1 circle = 1 child."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "red"
+     ],
+     "vals": [
+      4
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "steps",
+   "tool"
+  ],
+  "why": "Key is already on the slide; one row only; bad pictogram setup key."
+ },
+ {
+  "id": 1114,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Draw 1 circle for each counter in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 child."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "cat",
+      "dog"
+     ],
+     "vals": [
+      3,
+      5
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Key is already on the slide; counters tool did not fit; bad pictogram setup key."
+ },
+ {
+  "id": 1115,
+  "set": {
+   "concrete": [
+    "Put a counter on each shape: squares, then triangles.",
+    "Line them up. Count each line."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Cross off each shape as you count.",
+    "Draw 1 circle in the row for each shape you cross off."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave the You Do counts 5 and 3."
+ },
+ {
+  "id": 1116,
+  "set": {
+   "concrete": [
+    "Count each tally. The gate is 5.",
+    "Put 1 counter in a line for each one: pencil 4, eraser 7, ruler 6.",
+    "Count each line to check."
+   ],
+   "visual": [
+    "Draw 1 circle for each counter in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 item."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "pencil",
+      "eraser",
+      "ruler"
+     ],
+     "vals": [
+      4,
+      7,
+      6
+     ],
+     "key": 1,
+     "unit": "items",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "picture",
+   "tool"
+  ],
+  "why": "Bracket aside; key is already on the slide; bad pictogram setup key."
+ },
+ {
+  "id": 1117,
+  "set": {
+   "concrete": [
+    "Show a pictogram card with its key covered.",
+    "Point to a triangle. Say: we can not tell what 1 triangle shows."
+   ],
+   "concrete_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "rice",
+      "fish",
+      "salad"
+     ],
+     "vals": [
+      6,
+      3,
+      4
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "triangle",
+     "hideKey": true
+    }
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "rice",
+      "fish",
+      "salad"
+     ],
+     "vals": [
+      6,
+      3,
+      4
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "triangle"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete had a quoted question; visual tool was a tally; bad pictogram setup key."
+ },
+ {
+  "id": 1118,
+  "set": {
+   "concrete": [
+    "Make a line of 4 cubes for sunflowers.",
+    "Make a daisy line under it, 1 cube shorter.",
+    "Count the daisy cubes."
+   ],
+   "concrete_tool": [
+    {
+     "k": "cube",
+     "n": 4
+    }
+   ],
+   "visual": [
+    "Point to the 4 stars in the sunflower row.",
+    "Draw 1 star under each one. Stop 1 before the end.",
+    "Count the daisy stars."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answer 3; slide already shows the 4 stars; tools did not match."
+ },
+ {
+  "id": 1119,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Draw 1 circle for each counter in the Pictogram column, the same size.",
+    "Start each row at the left.",
+    "Check the key on the slide: 1 circle = 1 vote."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "blue",
+      "red"
+     ],
+     "vals": [
+      5,
+      3
+     ],
+     "key": 1,
+     "unit": "votes",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Key is already on the slide; counters tool did not fit; bad pictogram setup key."
+ },
+ {
+  "id": 1120,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 8,
+     "rows": 8
+    }
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Tools showed rows of 5 and the blue and red pictogram, not 8 in a line."
+ },
+ {
+  "id": 1121,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "counters",
+     "n": 7,
+     "rows": 7
+    }
+   ],
+   "visual": [
+    "Draw 7 circles under Sam's 6, 1 under each.",
+    "Circle the extra one."
+   ],
+   "visual_tool": [
+    {
+     "k": "pictogram",
+     "cats": [
+      "football"
+     ],
+     "vals": [
+      7
+     ],
+     "key": 1,
+     "unit": "children",
+     "icon": "circle"
+    }
+   ]
+  },
+  "kinds": [
+   "wording",
+   "tool"
+  ],
+  "why": "used Circle as the verb; counters not in a line of 7; bad pictogram setup key."
+ },
+ {
+  "id": 1122,
+  "set": {
+   "concrete": [
+    "Put 1 cube on each star: 4, 3, 5.",
+    "Join all the cubes in one tower.",
+    "Count the tower."
+   ],
+   "visual": [
+    "Draw a bar model: 4, 3 and 5 are the parts.",
+    "Count on from 4 to find the whole."
+   ]
+  },
+  "kinds": [
+   "math",
+   "steps"
+  ],
+  "why": "Steps gave the answer 12; visual ended in number sentences."
+ },
+ {
+  "id": 1124,
+  "set": {
+   "visual": [
+    "Point to the balance on the slide.",
+    "Point to the side that is up: the cup.",
+    "Circle the cup."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the balance with a cup."
+ },
+ {
+  "id": 1127,
+  "set": {
+   "visual": [
+    "On a desk number line, point to 20 and 30.",
+    "Jump 10 more: 40."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "No number line on the slide; second line had no action."
+ },
+ {
+  "id": 1128,
+  "set": {
+   "concrete": [
+    "5 students each hold up 1 hand.",
+    "Count the fingers in 5s: 5, 10, 15, 20, 25."
+   ],
+   "visual": [
+    "On a desk number line, point to 15 and 20.",
+    "Jump 5 more: 25."
+   ]
+  },
+  "kinds": [
+   "steps"
+  ],
+  "why": "Hand count was unclear; second visual line had no action."
+ },
+ {
+  "id": 1129,
+  "set": {
+   "visual": [
+    "Draw 4 dots.",
+    "Circle 2 equal groups."
+   ]
+  },
+  "kinds": [
+   "wording"
+  ],
+  "why": "used Circle as the verb."
+ },
+ {
+  "id": 1130,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 5 for each row: tennis 5, rugby 15, football 20.",
+    "Count the sticks in each row.",
+    "Swap each stick for a circle."
+   ],
+   "visual": [
+    "Count in 5s to each number.",
+    "Draw 1 circle in the Pictogram column for each 5.",
+    "Check the key on the slide: 1 circle = 5 votes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Key is 5, so no half circle here; slide has the pictogram column to fill."
+ },
+ {
+  "id": 1131,
+  "set": {
+   "visual": [
+    "Count in 2s to each number.",
+    "Draw 1 circle in the Pictogram column for each 2.",
+    "Draw half a circle for 1 left over."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide has the pictogram column to fill, not a number line."
+ },
+ {
+  "id": 1134,
+  "set": {
+   "visual": [
+    "Count in 10s to each number.",
+    "Draw 1 circle in the Pictogram column for each 10.",
+    "Draw half a circle for 5 left over."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide has the pictogram column to fill, not a number line."
+ },
+ {
+  "id": 1136,
+  "set": {
+   "concrete": [
+    "Make towers of 5 cubes. 1 tower = 1 circle.",
+    "Build towers until you have 15 cubes.",
+    "Count the towers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the You Do answer 3."
+ },
+ {
+  "id": 1137,
+  "set": {
+   "concrete": [
+    "Make towers of 2 cubes. 1 tower = 1 circle.",
+    "Build towers until you have 8 cubes.",
+    "Count the towers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the You Do answer 4."
+ },
+ {
+  "id": 1138,
+  "set": {
+   "concrete": [
+    "Make towers of 10 cubes. 1 tower = 1 circle.",
+    "Build towers until you have 20 cubes.",
+    "Count the towers."
+   ],
+   "visual": [
+    "Count in 10s to 20.",
+    "Draw 1 circle in the red row for each 10.",
+    "Check the key on the slide: 1 circle = 10 votes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave the answer 2; slide has the red row to fill."
+ },
+ {
+  "id": 1139,
+  "set": {
+   "visual": [
+    "Count in 2s to each number.",
+    "Draw 1 circle in the Pictogram column for each 2.",
+    "Draw half a circle for 1 left over."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide has the pictogram column to fill, not a number line."
+ },
+ {
+  "id": 1140,
+  "set": {
+   "concrete": [
+    "Make 1 tower of 5 cubes for each gate of 5 in the tally.",
+    "Count the towers in each row.",
+    "Swap each tower for a circle."
+   ],
+   "visual": [
+    "Circle each gate of 5 in the tally.",
+    "Draw 1 circle in the Pictogram column for each gate you circle."
+   ]
+  },
+  "kinds": [
+   "math",
+   "wording"
+  ],
+  "why": "Concrete gave the answers; used Circle as the verb."
+ },
+ {
+  "id": 1141,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 5 for each row: tennis 10, football 25.",
+    "Count the sticks in each row.",
+    "Swap each stick for a circle."
+   ],
+   "visual": [
+    "Count in 5s to each number.",
+    "Draw 1 circle in the Pictogram column for each 5.",
+    "Check the key on the slide: 1 circle = 5 votes."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Key is 5 and 25 has no half circle; slide has the pictogram column."
+ },
+ {
+  "id": 1142,
+  "set": {
+   "concrete": [
+    "Make towers of 2 cubes. 1 tower = 1 circle.",
+    "Build towers until you have 12 cubes.",
+    "Count the towers."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Concrete gave the Exit answer 6."
+ },
+ {
+  "id": 1143,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 10. 1 stick = 1 circle.",
+    "Build to 25. Count the full sticks.",
+    "Compare the last stick with a full stick of 10."
+   ],
+   "visual": [
+    "Count in 10s to 25.",
+    "Draw 1 circle in the books row for each 10.",
+    "Draw part of a circle for what is left."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Concrete gave the answer; slide has the books row to fill."
+ },
+ {
+  "id": 1144,
+  "set": {
+   "concrete": [
+    "Take 4 cube sticks of 10: 40 cubes. 1 cube is 1 vote.",
+    "40 circles, 1 for each cube, is too many.",
+    "Use 1 stick for 1 circle. Count the circles."
+   ],
+   "visual": [
+    "Draw 1 circle for each stick of 10.",
+    "Count in 10s to 40."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Steps gave the better key 10 that the student finds."
+ },
+ {
+  "id": 1145,
+  "set": {
+   "concrete": [
+    "Make cube sticks of 10. 1 stick = 1 circle.",
+    "Build to 35.",
+    "Count the full sticks. Look at the cubes left over."
+   ],
+   "visual": [
+    "Draw 1 circle for each 10: 10, 20, 30.",
+    "Draw part of a circle for the 5 left over.",
+    "Circle the way on the slide that matches."
+   ]
+  },
+  "kinds": [
+   "math"
+  ],
+  "why": "Every step gave the answer 3 and a half."
+ },
+ {
+  "id": 1147,
+  "set": {
+   "visual": [
+    "Point to the 2 pencils on the slide.",
+    "Put a finger on the left ends: they start at the same place.",
+    "Circle the pencil that goes further: the blue one."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 2 pencils; point to them."
+ },
+ {
+  "id": 1148,
+  "set": {
+   "visual_tool": [
+    {
+     "k": "bundles",
+     "tens": 4,
+     "ones": 3
+    }
+   ]
+  },
+  "kinds": [
+   "tool"
+  ],
+  "why": "Visual draws 4 tens and 3 ones but the tool showed 4 tens and 0 ones."
+ },
+ {
+  "id": 1149,
+  "set": {
+   "visual": [
+    "Point to the number line on the slide.",
+    "Touch each mark from 0: 10, 20, 30, 40.",
+    "Stop at the arrow: 40."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the 0 to 100 number line with the arrow."
+ },
+ {
+  "id": 1150,
+  "set": {
+   "visual": [
+    "Point to the 3 plates on the slide.",
+    "Count the candies on each plate: 3, 3, 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "counters",
+     "n": 9,
+     "rows": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 3 plates of candy; tool had rows of 5."
+ },
+ {
+  "id": 1151,
+  "set": {
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Touch and count the candies on 1 plate: 4."
+   ],
+   "visual_tool": [
+    {
+     "k": "sharemat",
+     "total": 8,
+     "groups": 2,
+     "mode": "share"
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows 2 plates of candy; tool showed scattered dots."
+ },
+ {
+  "id": 1152,
+  "set": {
+   "visual": [
+    "Point to the 3 towers on the slide: green, yellow, blue.",
+    "Count the cubes in each: 3, 5, 3.",
+    "Circle the green and blue towers."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows the green, yellow and blue towers."
+ },
+ {
+  "id": 1153,
+  "set": {
+   "visual": [
+    "Point to the 4 plates on the slide.",
+    "Count the candies on each plate: 3, 3, 3, 3."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already shows 4 plates of candy."
+ },
+ {
+  "id": 1154,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "cols": 2,
+     "rows": 2,
+     "shadeCols": 1,
+     "shadeRows": 1
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Point to each of the 4 parts.",
+    "Check they are the same size."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the square in 4 parts; tool folded a strip, not a square."
+ },
+ {
+  "id": 1155,
+  "set": {
+   "concrete_tool": null,
+   "visual": [
+    "Point to the rectangle on the slide.",
+    "Lay a finger on a small part, then on the big part.",
+    "The big part is longer: unequal."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the split rectangle; concrete tool was a plain rectangle shape."
+ },
+ {
+  "id": 1156,
+  "set": {
+   "visual": [
+    "Use the 2 circles on the slide.",
+    "Draw dots 1 at a time in each, to 12.",
+    "Count each circle: 6."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already has the 2 circles to draw in."
+ },
+ {
+  "id": 1157,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "cut": "triangle",
+     "shade": 1
+    }
+   ],
+   "visual": [
+    "Point to the square on the slide.",
+    "Point to the shaded triangle.",
+    "Trace it and turn it on each other triangle."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 4,
+     "cut": "triangle",
+     "shade": 1
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the square cut corner to corner; tools did not show the 4 triangles."
+ },
+ {
+  "id": 1158,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 3
+    }
+   ],
+   "visual": [
+    "Put a dot in each part of the circle on the slide.",
+    "Count the dots: 3."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 3
+    }
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool"
+  ],
+  "why": "Slide already shows the circle in 3 parts; tools showed a rectangle and a bar."
+ },
+ {
+  "id": 1159,
+  "set": {
+   "visual": [
+    "Draw 1 line down the middle of the rectangle on the slide.",
+    "Check: the 2 parts are the same size."
+   ]
+  },
+  "kinds": [
+   "picture"
+  ],
+  "why": "Slide already has the rectangle to split."
+ },
+ {
+  "id": 1160,
+  "set": {
+   "concrete": [
+    "Cut paper shapes like A, B and C.",
+    "Fold each one on its lines.",
+    "Check if the parts fit on each other."
+   ],
+   "visual": [
+    "Point to each shape on the slide: A, B, C.",
+    "Compare the parts in each shape.",
+    "Circle the shapes with parts the same size."
+   ],
+   "visual_tool": [
+    {
+     "k": "partition",
+     "shape": "rectangle",
+     "parts": 2,
+     "unequal": true
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete gave the answers in a question; slide already shows A, B and C."
+ },
+ {
+  "id": 1161,
+  "set": {
+   "concrete": [
+    "Fold a paper rectangle in half.",
+    "Open it. Count the parts."
+   ],
+   "visual": [
+    "Put a dot in each part of the rectangle on the slide.",
+    "Count the dots."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture"
+  ],
+  "why": "Steps gave the answer 2; slide already shows the rectangle."
+ },
+ {
+  "id": 1162,
+  "set": {
+   "concrete": [
+    "Put 3 plates out.",
+    "Put 2 counters on each plate.",
+    "Count the plates. Count the counters on one plate."
+   ],
+   "visual": [
+    "Point to each plate on the slide.",
+    "Count the plates.",
+    "Count the candies on one plate."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Steps gave the answers; slide already shows the 3 plates."
+ },
+ {
+  "id": 1163,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2,
+     "free": true
+    }
+   ],
+   "visual": [
+    "Draw 1 line on the square on the slide, away from the middle.",
+    "Point to the big part and the small part."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual gave a model answer and redrew the slide square; tool was a plain square."
+ },
+ {
+  "id": 1164,
+  "set": {
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "square",
+     "parts": 2
+    }
+   ],
+   "visual": [
+    "Draw 1 line through the middle of the square on the slide.",
+    "Check: the 2 parts are the same size."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Visual gave the Exit answer and redrew the slide square; tool folded a strip."
+ },
+ {
+  "id": 1165,
+  "set": {
+   "concrete": [
+    "Cut a paper strip 6 squares long into 1, 3 and 2 squares.",
+    "Lay the pieces side by side.",
+    "Compare the lengths."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the 3 parts on the slide.",
+    "Compare the parts with your finger."
+   ]
+  },
+  "kinds": [
+   "picture",
+   "tool",
+   "steps"
+  ],
+  "why": "Slide already shows the split strip; tool was a plain rectangle; no compare step."
+ },
+ {
+  "id": 1166,
+  "set": {
+   "concrete": [
+    "Give a paper pentagon cut into 5 parts.",
+    "Lay the parts on each other: they match.",
+    "Put a counter on each part. Count the counters."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "pentagon",
+     "parts": 5
+    }
+   ],
+   "visual": [
+    "Draw a dot in each part of the picture.",
+    "Count the dots."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "tool"
+  ],
+  "why": "Steps and tool gave the answer 5; tool was a plain pentagon."
+ },
+ {
+  "id": 1167,
+  "set": {
+   "concrete": [
+    "Cut 3 paper circles into parts like A, B and C.",
+    "Lay the parts of each on top of each other.",
+    "Find the circle where all the parts match."
+   ],
+   "concrete_tool": [
+    {
+     "k": "partition",
+     "shape": "circle",
+     "parts": 4,
+     "unequal": true
+    }
+   ],
+   "visual": [
+    "Point to circles A, B and C on the slide.",
+    "Color one part of each circle.",
+    "Compare it with the other parts."
+   ],
+   "visual_tool": null
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording",
+   "tool"
+  ],
+  "why": "Concrete gave the answer B; visual redrew circles and asked a question; tools were not circles."
+ },
+ {
+  "id": 1168,
+  "set": {
+   "concrete": [
+    "Cut a paper strip into 3, 1 and 2 squares long.",
+    "Line the pieces up.",
+    "Compare the lengths."
+   ],
+   "concrete_tool": null,
+   "visual": [
+    "Point to the 3 parts of the bread on the slide.",
+    "Compare the parts with your finger."
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "tool"
+  ],
+  "why": "Concrete gave the answer; slide already shows the bread; tool was a plain rectangle."
+ },
+ {
+  "id": 1169,
+  "set": {
+   "concrete": [
+    "Put 4 counters on a plate in 2 rows.",
+    "Put 4 counters in a line on another plate.",
+    "Count each plate."
+   ],
+   "visual": [
+    "Point to the 2 plates on the slide.",
+    "Count the candies on each plate."
+   ],
+   "visual_tool": [
+    {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 4,
+     "item": "candies"
+    }
+   ]
+  },
+  "kinds": [
+   "math",
+   "picture",
+   "wording"
+  ],
+  "why": "Steps gave the answer 4; slide already shows both plates; sweets to candies."
+ }
+]
