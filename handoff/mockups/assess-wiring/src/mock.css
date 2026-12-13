@@ -1,0 +1,121 @@
+/* Mockup frame and the proposed pieces. Not loaded by the site. */
+:root{--bg:#FBF7EF;--ink:#1A1614;--ink-2:#3B322A;--ink-3:#6B6158;--paper:#fff;--line:#E5DED1;--line-2:#D6CDBD;--yellow:#F6C96A;
+  --q:#F6C96A;--q-bg:#FFF6DC;--q-ink:#6E4B00;--q-line:#E9C25A}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:#EDE8DE;font-size:16px;line-height:1.35;padding:28px 30px 10px}
+.mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+a{text-decoration:none}
+.mk-top h1{margin:0;font-size:40px;line-height:1.1}
+.mk-top p{margin:4px 0 18px;font-size:22px;color:var(--ink-2)}
+.mk-cols{display:flex;gap:28px;align-items:flex-start}
+.mk-col{flex:1 1 0;min-width:0}
+.mk-h{font-size:34px;font-weight:800;padding:10px 18px;border-radius:14px 14px 0 0;color:#fff}
+.mk-hb{background:#5B5148}.mk-ha{background:#0F7C7A}
+.mk-site{background:var(--bg);border:2px solid #5B5148;border-top:0;border-radius:0 0 14px 14px;padding:18px 18px 20px}
+.mk-col:last-child .mk-site{border-color:#0F7C7A}
+.mk-site>*+*{margin-top:14px}
+.mk-ch{margin-top:22px;background:#fff;border:1px solid var(--line-2);border-radius:14px;padding:14px 22px 16px}
+.mk-ch h2{margin:0 0 6px;font-size:28px}
+.mk-ch ul{margin:0;padding-left:26px;font-size:21px;line-height:1.4}
+.mk-ch li{margin:4px 0}
+.mk-rec{margin:12px 0 0;font-size:22px;line-height:1.4;background:#E6F4F3;border-left:8px solid #0F7C7A;border-radius:10px;padding:10px 14px}
+.mk-ann{font-size:15.5px;color:var(--ink-2);font-style:italic;margin:6px 0 0 112px}
+
+/* WeasyPrint fixes for the site's own CSS */
+.as-num{display:inline-block !important;text-align:center;line-height:26px;font-weight:800}
+.as-strip.mk-2{grid-template-columns:1fr 1fr !important}
+.as-strip.mk-1{grid-template-columns:1fr !important}
+.ll-ub .as-strip.mk-1 .as-step{border-left-width:6px}
+.as-b,.ll-b,.ll-am{cursor:default}
+.ll-am{text-align:center}
+.ll-ub .k .as-ck{min-height:50px}
+.ll-key>span{display:flex;flex:0 0 100%}
+.ll-key>span.mk-pnote{flex:none;white-space:nowrap}
+.ll-asr,.ll-asr .s,.ll-asr .e{flex-wrap:nowrap !important}
+.ll-asr .s,.ll-asr .e{flex:none}
+.ll-grid .wh{line-height:22px}
+.mk-pr{border-style:solid}
+
+/* ---- 1. the glance grid, proposed markers */
+.mk-wh{font-size:12.5px !important;color:var(--ink-3) !important;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.ll-am.mk-ex{display:inline-block;height:50px;font-size:13px;padding:9px 8px 0;line-height:15px}
+.ll-am.mk-exp{border-color:#7E1A14;background:#7E1A14}
+.mk-qr{display:flex;justify-content:flex-end;min-width:0}
+.ll-am.mk-qm{border-color:#B98A14;background:var(--q);color:#1A1614;display:inline-block;height:50px;font-size:12.5px;padding:9px 4px 0;min-width:44px;line-height:15px}
+.mk-pnote{font-size:14px;color:var(--ink-3);border:1px dashed var(--ink-3);border-radius:999px;padding:3px 12px 3px 8px;background:var(--bg)}
+.mk-pnote i{width:12px;height:12px;border-radius:50%;border:2px solid #6B4FBB;display:inline-block;flex:none}
+.mk-inset{background:var(--paper);border:1px dashed var(--ink-3);border-radius:14px;padding:10px 16px 12px;font-size:15px;color:var(--ink-2)}
+.mk-insrow{display:flex;gap:6px;align-items:center;margin-top:8px}
+.mk-arrow{font-size:14.5px;color:var(--ink-3);margin-left:8px}
+
+/* ---- 2. the week list, proposed cards */
+.mk-exam{border:2px solid #B3261E;border-left:10px solid #B3261E;border-radius:14px;background:#FCEAE8;padding:10px 12px 10px 14px}
+.mk-row{display:flex;align-items:center;gap:8px 14px}
+.mk-tx{flex:1 1 0;min-width:0}
+.mk-exam .as-when{color:#B3261E;margin-bottom:2px}
+.mk-badge{display:inline-block;background:#B3261E;color:#fff;border-radius:7px;padding:0 7px;line-height:24px;font-size:13px;letter-spacing:0}
+.mk-exam .as-what,.mk-quiz .as-what{margin:0;font-size:19px}
+.mk-exam .as-what span,.mk-quiz .as-what span{font-weight:500;font-size:15px;color:var(--ink-2)}
+.mk-sub{font-size:14.5px;color:var(--ink-2);margin-top:2px}
+.mk-exam .as-b.as-key,.mk-exam .as-b.as-sl{color:#B3261E !important}
+.mk-exam .as-btns,.mk-quiz .as-btns{flex:none;flex-wrap:nowrap}
+.mk-place{margin-top:8px;font-size:14.5px;color:var(--ink-3);border:1px dashed var(--ink-3);border-radius:10px;padding:6px 12px;background:var(--bg)}
+.mk-place b{color:var(--ink-2)}
+.mk-parts{display:flex;gap:10px;margin:0 0 8px}
+.mk-parts>div{flex:1 1 0;border:1px solid var(--u-line,#BFE0DD);border-radius:10px;padding:6px 10px;font-size:14.5px;color:var(--ink-2);background:var(--u-bg,#E6F4F3)}
+.mk-parts b{display:block;font-size:14.5px;color:var(--u-ink,#0F7C7A)}
+.mk-how{font-size:14.5px;color:var(--ink-2);margin:0 0 10px}
+.ll-ub .as-what{font-size:18px}
+.mk-quiz{display:flex;align-items:center;gap:8px 14px;border:1px solid var(--q-line);border-left:10px solid var(--q);border-radius:12px;background:var(--q-bg);padding:7px 12px 7px 12px}
+.mk-quiz .as-when{color:var(--q-ink);margin-bottom:0}
+.mk-quiz .as-what{font-size:17px}
+.mk-qb{display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:6px;background:var(--q);color:#1A1614;font-size:14px;letter-spacing:0}
+.as-b.mk-q{background:var(--q);color:#1A1614 !important;border:2px solid #B98A14}
+.mk-quiz .as-b.as-key,.mk-quiz .as-b.as-sl,.mk-pop .as-b.as-key,.mk-pop .as-b.as-sl{color:var(--q-ink) !important}
+.mk-more{font-size:14.5px;color:var(--ink-3);border:1px dashed var(--line-2);border-radius:10px;padding:5px 12px;text-align:center}
+.mk-gap{text-align:center;margin:0 0 14px 112px;border-top:3px dotted var(--line-2);border-bottom:3px dotted var(--line-2);padding:8px;font-size:15px;color:var(--ink-3);font-weight:700}
+.ll-wk .rail small{line-height:1.3}
+
+/* ---- 4b. the quiz on the week rail */
+.mk-hasq .rail{padding-bottom:84px}
+.mk-railq{position:absolute;left:4px;right:4px;bottom:18px;z-index:2;display:block;text-align:center;background:var(--q);color:#1A1614;border:2px solid #B98A14;border-radius:12px;font-size:14.5px;font-weight:800;line-height:1.15;padding:9px 2px}
+.mk-popwrap .mk-ann{margin-left:0}
+.mk-pop{margin-top:8px;width:520px;background:#fff;border:1px solid var(--line-2);border-top:6px solid var(--q);border-radius:14px;padding:10px 14px 14px}
+.mk-pop small{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--q-ink)}
+.mk-pop b{display:block;font-size:20px;margin-bottom:8px}
+
+/* ---- 3. the When box */
+.mk-when{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:14px 16px}
+.mk-when h3{font-size:21px;margin:0 0 6px}
+.mk-info{display:inline-block;width:24px;height:24px;line-height:21px;text-align:center;border:2px solid var(--ink);border-radius:50%;font-size:15px;margin-right:8px}
+.mk-when p{font-size:16.5px;margin:6px 0}
+.mk-when p.mk-sm{font-size:14.5px;color:var(--ink-2)}
+.mk-trow{display:flex;align-items:center;gap:8px;margin:6px 0}
+.mk-trow b{font-size:15px;margin-right:4px}
+.mk-trow a{display:inline-block;line-height:42px;padding:0 12px;border:1px solid var(--line-2);border-radius:12px;font-size:15px;font-weight:600;color:var(--ink);background:var(--paper)}
+.mk-w2{display:flex;gap:18px;align-items:flex-start}
+.mk-w2>div{flex:1 1 0;min-width:0}
+.mk-when h4{margin:8px 0 6px;font-size:19px}
+.mk-when h4 span{font-weight:500;font-size:14.5px;color:var(--ink-2)}
+.mk-wr{border:1px solid var(--line);border-left:8px solid #0F7C7A;border-radius:10px;padding:7px 12px 8px;margin:0 0 6px;background:#fff}
+.mk-wr .w{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#0F7C7A}
+.mk-wr .t b{font-size:17px;display:block}
+.mk-wr .t small{font-size:14.5px;color:var(--ink-2);display:block}
+.mk-w-r{border-left-color:#B3261E;background:#FCEAE8}.mk-w-r .w{color:#B3261E}
+.mk-w-v{border-left-color:#6B4FBB;background:#F1EDFB}.mk-w-v .w{color:#6B4FBB}
+.mk-w-y{border-left-color:var(--q);background:var(--q-bg)}.mk-w-y .w{color:var(--q-ink)}
+.mk-w-k{border-left-color:var(--ink);background:var(--bg)}.mk-w-k .w{color:var(--ink)}
+.mk-files{margin-top:8px}
+.mk-files summary{display:inline-block;line-height:44px;padding:0 14px;border:1px dashed #0F7C7A;border-radius:10px;color:#0F7C7A;font-weight:600;font-size:15px}
+/* WeasyPrint: keep button labels and rows on one line, as the browser does */
+.as-b,.ll-b{white-space:nowrap}
+.ll-ls{flex-wrap:nowrap}
+.ll-ls .t{flex:1 1 0}
+.ll-lb{flex:none}
+.ll-ue .as-step{flex-wrap:nowrap}
+.ll-ue .as-when{flex:none;white-space:nowrap}
+.ll-ue .as-btns{flex:none;flex-wrap:nowrap}
+/* WeasyPrint does not count flex gap in a nested row's width: use margins */
+.ll-lb{gap:0}.ll-lb .ll-b{margin-left:8px}
+.as-btns{gap:0}.as-btns .as-b{margin-right:8px}.as-btns .as-b:last-child{margin-right:0}

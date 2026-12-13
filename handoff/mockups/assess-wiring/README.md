@@ -1,0 +1,22 @@
+# Assessment wiring mockups (13 Dec 2026)
+
+Mockups only: no site file (index.html, assess.js, pathway.js) was changed. Each PNG shows Before (today) on the left and After (proposed) on the right, with a "What changes" list.
+Rendered with WeasyPrint and pdftoppm at 192 dpi (2x, the same as deviceScaleFactor 2), because this session had no Chromium. "Before" is redrawn from the site's own CSS and code, not a live screenshot. Sources and build scripts are in src/ (brief: src/BRIEF.md).
+
+## Pacing timeline (index.html)
+1. `1-timeline-glance-before-after.png`: At a glance grid, G5 D3 Fractions. Domain exam Pre (day 1) and Post (end), unit Pre on day 2, a Weekly quiz row, Placement check only in the first block that uses a strand.
+2. `2-timeline-weeks-before-after.png`: week list. Domain exam pre card, unit pre with Part 1 and Part 2, end-of-week quiz cards, unit STOP, domain exam post card.
+3. `3-timeline-when-box-before-after.png`: the "When to give the assessments" box, new order for both pathways.
+4. Where the weekly quiz sits (question for Tim): `4a-weekly-quiz-option-card.png` (Option A, card at the end of each week, recommended) and `4b-weekly-quiz-option-rail.png` (Option B, button on the week rail).
+
+## Strand ladder page (pathway.js)
+5. `5-pathway-placement-before-after.png`: Strand assessment becomes the Placement check, once per strand, with the placement rule.
+6. `6-pathway-rung-before-after.png`: G3 rung. Step check Before, review-day quiz per week, After A, After B for students who missed, exit bar and tally sheet.
+7. `7-pathway-g4-two-checks-before-after.png`: G4 rung of Fractions, Decimals and Percentages with both step checks (Fractions; Decimals and Percents). Needs a pathway.js change: the Decimals and Percents files are filed under the strand id decimals-percents, so today they never show.
+8. How the three step check forms show (question for Tim): `8a-step-check-option-split.png` (Option A, Before at top, After A and After B in the STOP card, recommended) and `8b-step-check-option-strip.png` (Option B, all three in one strip at the top).
+
+## Questions for Tim, one at a time
+1. Where the weekly quiz sits on the timeline (4a or 4b).
+2. How the step check forms show on a rung (8a or 8b), and whether G4/G5 keep the two-part layout of mockup 7.
+3. The rest of mockups 1, 2, 3, 5, 6 as drawn (domain exam cards, unit pre on day 2, placement check once per strand).
+4. Later, after the domain exams are live: retire the UK termly and end-of-year papers K-5 (decision 7)?
