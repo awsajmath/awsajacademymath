@@ -247,7 +247,7 @@
       var a = p.line.accept, fs = (p.boxSize * cm * 22).toFixed(1);
       return '<div class="rg-ans rg-wline" style="display:block;width:100%;max-width:14em;margin:.5em auto 0;font-size:' + fs + 'px">' +
         '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
-        (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
+        (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center;white-space:normal">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
     }
     function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
     function problemS(p, opts) {
@@ -268,7 +268,7 @@
         // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
         // circle the picture (choices.style 'picture', strands/compare.js): the things drawn are the choices; no answer
         // row; the key's picture (meta.keyPicture) loops the right one in red
-        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">Teacher check: the drawing matches this clock.</div>' : '') :
+        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
           p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
