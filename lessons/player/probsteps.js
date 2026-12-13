@@ -4129,6 +4129,7 @@
         if (t.dataset.psQ == null) return;
         if (qa && k === M - 1) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
         else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); } }); } catch (e) { }
+    if (!mg[k]) try { partLight(st, wrap, k, M); } catch (e) { }
     if (!mg[k]) fitPics(st, wrap, now);
     // the jumps of this step play: a ball hops along each arc and bounces on landing (Tim, 11 Dec: "on all number line
     // problems and tools"; the shared motion in lessons/player/tk/hop.js), only going forward, one jump after another
@@ -4143,7 +4144,8 @@
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
       const last = i === M - 1;
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
+      const so = last ? soLine(data, s.text) : '';
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${so ? ` <span class="ps-l ps-so">${stackFr(noteHTML(so, st.given, ansNums, true, true))}</span>` : ''}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-decide button').forEach(b => { b.onclick = e => { e.stopPropagation(); (st.choice = st.choice || {})[k] = b.dataset.v; show(st, k); }; });
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
@@ -4173,7 +4175,7 @@
     box.classList.toggle('ps-all', all); box.classList.toggle('ps-atend', last);
     box.querySelector('.ps-allbtn').hidden = !(st.fromAll && !all);
     const now = box.querySelector('.ps-notes .ps-note.ps-now'), big = box.querySelector('.ps-big');
-    if (now && !all) { const c = now.cloneNode(true); c.querySelectorAll('.ps-why').forEach(x => x.remove()); c.classList.remove('ps-was'); big.innerHTML = ''; big.appendChild(c); stepTitle(c);
+    if (now && !all) { const c = now.cloneNode(true); c.querySelectorAll('.ps-why').forEach(x => x.remove()); c.classList.remove('ps-was'); big.innerHTML = ''; big.appendChild(c); stepTitle(c); bigMath(c);
       // M14's Rest / Up buttons live on the big step only (a clone keeps no click handlers)
       now.querySelectorAll('.ps-decide').forEach(x => x.remove()); c.querySelectorAll('.ps-decide button').forEach(b => { b.onclick = e => { e.stopPropagation(); (st.choice = st.choice || {})[k] = b.dataset.v; show(st, k); }; }); }
     // Step 2 of 3 and a bar beside the step; the earlier steps small and gray above it (a short memory of the work)
@@ -4201,6 +4203,101 @@
       if (/^[\d,.\s⁄\/]+\.?$/.test(rest.split(/(?<=[.!?])\s+/)[0]) || /^[a-z]/.test(rest)) return;   // never over a bare number ("23.") or a lowercase fragment (round 3)
       n.nodeValue = n.nodeValue.slice(i + 1).replace(/^\s+/, '');
       w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`); return; }
+  }
+  // a slide's own picture split into lettered parts (A and B by a dashed line, compound shapes): the part this step is about
+  // lights up in its color while the rest fades; a finished part keeps its color with its answer written inside, so the
+  // picture builds the answer (Tim 13 Dec, clarity ideas 2 and 7)
+  const PART_FILL = ['#F3E5F5', '#D7F0F1', '#FBE3D2'];
+  function partLight(st, wrap, k, M) {
+    const sv = wrap.querySelector('svg.ps-ownpic'); if (!sv || sv.dataset.psParts === 'no') return;
+    const NS = 'http://www.w3.org/2000/svg';
+    if (!st.pl || st.pl.sv !== sv) {
+      const labs = [...sv.querySelectorAll('text')].filter(t => /^[A-D]$/.test(t.textContent.trim()));
+      // the shape: the one filled polygon / rect / path that holds every letter (a caption box below it does not count)
+      const inB = (e, t) => { try { const r = e.getBBox(), x = +t.getAttribute('x'), y = +t.getAttribute('y'); return x > r.x && x < r.x + r.width && y > r.y && y < r.y + r.height + 20; } catch (er) { return false; } };
+      const shapes = [...sv.querySelectorAll('polygon, rect, path')].filter(e => !e.classList.contains('ps-plpart') && !e.getAttribute('stroke-dasharray') && e.getAttribute('fill') && e.getAttribute('fill') !== 'none' && labs.every(t => inB(e, t)));
+      const dash = [...sv.querySelectorAll('line')].filter(l => l.getAttribute('stroke-dasharray'));
+      const fail = () => { sv.dataset.psParts = 'no'; st.pl = null; };
+      if (labs.length < 2 || labs.length > 3 || shapes.length !== 1 || dash.length !== labs.length - 1) return fail();
+      const L = dash.map(l => ({ x1: +l.getAttribute('x1'), y1: +l.getAttribute('y1'), x2: +l.getAttribute('x2'), y2: +l.getAttribute('y2') }));
+      const vert = L.every(l => Math.abs(l.x1 - l.x2) < 1), hor = L.every(l => Math.abs(l.y1 - l.y2) < 1); if (!vert && !hor) return fail();
+      const cuts = L.map(l => vert ? l.x1 : l.y1).sort((a, b) => a - b), at = t => vert ? +t.getAttribute('x') : +t.getAttribute('y');
+      const band = v => cuts.filter(c => v > c).length;
+      const parts = labs.map(t => ({ t, L: t.textContent.trim(), b: band(at(t)) }));
+      if (new Set(parts.map(x => x.b)).size !== parts.length) return fail();
+      // each part's step ("A: 2 cm by 8 cm = 16.") and its answer (the number after its last =)
+      const steps = st.data.src.steps;
+      parts.forEach(pt => { pt.i = steps.findIndex(x => new RegExp(`^\\s*${pt.L}\\s*:|\\b(?:part|shape|rectangle|area of)\\s+${pt.L}\\b`).test(String(x.text || '')));
+        const m = pt.i >= 0 ? /=\s*([\d,]+(?:\.\d+)?)[^=]*$/.exec(String(steps[pt.i].text || '') + ' ' + String(steps[pt.i].change || '')) : null; pt.v = m ? m[1] : ''; });
+      if (parts.some(pt => pt.i < 0)) return fail();
+      parts.sort((a, b) => a.b - b.b);
+      const vb = (sv.getAttribute('viewBox') || '0 0 1000 1000').split(/[\s,]+/).map(Number), big = 1e5;
+      const shape = shapes[0], defs = document.createElementNS(NS, 'defs'), id = 'pl' + Math.random().toString(36).slice(2, 8);
+      parts.forEach((pt, j) => { const lo = j ? cuts[j - 1] : -big, hi = j < cuts.length ? cuts[j] : big, cp = document.createElementNS(NS, 'clipPath'); cp.id = `${id}-${j}`;
+        const r = document.createElementNS(NS, 'rect'); if (vert) { r.setAttribute('x', lo); r.setAttribute('width', hi - lo); r.setAttribute('y', vb[1] - big); r.setAttribute('height', 2 * big); } else { r.setAttribute('y', lo); r.setAttribute('height', hi - lo); r.setAttribute('x', vb[0] - big); r.setAttribute('width', 2 * big); }
+        cp.appendChild(r); defs.appendChild(cp);
+        const c = shape.cloneNode(); c.removeAttribute('data-cell'); c.setAttribute('clip-path', `url(#${id}-${j})`); c.classList.add('ps-plpart'); c.dataset.j = j; shape.after(c); pt.el = c; pt.lab0 = pt.t.textContent; pt.fill0 = pt.t.getAttribute('fill'); pt.fs0 = pt.t.getAttribute('font-size'); });
+      sv.insertBefore(defs, sv.firstChild);
+      st.pl = { parts, sv };
+    }
+    const P = st.pl; if (!P || P.sv !== sv) return;
+    const nowP = P.parts.find(pt => pt.i === k), anyLit = nowP || P.parts.some(pt => pt.i < k);
+    P.parts.forEach((pt, j) => { const col = C.part[j % 3], done = pt.i < k, now = pt === nowP;
+      if (!anyLit) { pt.el.setAttribute('fill', 'none'); pt.el.setAttribute('stroke', 'none'); pt.t.textContent = pt.lab0; return; }
+      pt.el.setAttribute('fill', now || done ? PART_FILL[j % 3] : '#fff'); pt.el.setAttribute('fill-opacity', now || done ? '1' : '.75');
+      pt.el.setAttribute('stroke', now || done ? col : 'none'); pt.el.setAttribute('stroke-width', now ? 7 : 5);
+      pt.t.setAttribute('fill', now || done ? col : '#9AA4B1');
+      if (done && pt.v) { pt.t.textContent = pt.v; pt.t.setAttribute('font-weight', '800'); } else { pt.t.textContent = pt.lab0; }
+    });
+    // a part's answer keeps its color in the step's math ("16 + 30 = 46": 16 in A's color, 30 in B's)
+    requestAnimationFrame(() => { const big = st.box && st.box.querySelector('.ps-big'); if (!big) return;
+      P.parts.forEach((pt, j) => { if (!pt.v || pt.i >= k) return; big.querySelectorAll('b').forEach(b => { if (b.textContent.trim() === pt.v) b.style.color = C.part[j % 3]; }); }); });
+  }
+  // the big step reads as a title, the math big, then one plain sentence (Tim 13 Dec, clarity idea 4): "FIND THE AREA OF A /
+  // 2 × 8 = 16 cm² / A is 2 cm wide and 8 cm tall." The title is the step's short name, else a short word line of its own,
+  // else the operation of its math (Add, Subtract, Multiply, Divide, Compare)
+  function bigMath(note) {
+    const w = note.querySelector('.ps-w'); if (!w) return;
+    const isM = el => { const t = el.textContent; return /\d/.test(t) && (/[=+×÷<>−]/.test(t) || /\d\s*-\s*\d/.test(t)); };
+    const ls = [...w.querySelectorAll(':scope > .ps-l')], chg = note.querySelector(':scope > .ps-c');
+    let m = ls.find(l => isM(l) && !l.classList.contains('ps-so'));
+    if (!m && chg && isM(chg)) m = chg;
+    if (!m) m = ls.find(l => isM(l));                 // only the So sentence holds the math: it is the big line
+    if (!m) return;
+    note.classList.add('ps-hasbm'); m.classList.add('ps-bm');
+    if (ls.some(l => l.classList.contains('ps-so') && l !== m)) note.classList.add('ps-hasso');
+    // "A: 2 cm by 8 cm = 16." : the part's letter becomes the title (PART A), the math stays big
+    let part = '';
+    if (!note.querySelector('.ps-st')) { const tw = document.createTreeWalker(m, NodeFilter.SHOW_TEXT), f = tw.nextNode(), pm = f && /^\s*([A-Z]):\s*/.exec(f.nodeValue);
+      if (pm) { part = pm[1]; f.nodeValue = f.nodeValue.slice(pm[0].length); } }
+    ls.forEach(l => { if (l !== m && !l.classList.contains('ps-so')) l.classList.add('ps-sub'); });
+    if (m === chg) {   // the math is the step's change line: the step's own words become its title above it
+      if (!note.querySelector('.ps-st')) { const tx = w.textContent.trim().replace(/[.:!]+$/, '');
+        if (tx && !/\d/.test(tx) && tx.split(/\s+/).length <= 6) { w.innerHTML = `<span class="ps-st">${esc(tx)}</span>`; return; } }
+      w.classList.add('ps-sub'); }
+    if (note.querySelector('.ps-st')) return;
+    const words = ls.find(l => l !== m && !/\d/.test(l.textContent) && l.textContent.trim().split(/\s+/).length <= 6 && /^[A-Z]/.test(l.textContent.trim()));
+    let t = '';
+    if (words) { t = words.textContent.trim().replace(/[.:!]+$/, ''); words.remove(); }
+    else if (part) t = `Part ${part}`;
+    else { const x = m.textContent; t = /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
+    if (t) w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`);
+  }
+  // the last step ends in a "So" sentence (clarity idea 9): built from the goal ("We find the area." gives "So the area is
+  // 46 cm²."; "We find: 6 × 8 = ?" gives "So 6 × 8 = 48."), only when the step has none and the answer is one number
+  function soLine(data, lastText) {
+    const t = String(lastText || ''); if (/(^|[.!?]\s+)So\b/.test(t)) return '';
+    const g = String(data.src.goal || '').trim(), an = nums(ansCore(data.src.answer));
+    let a = an.length === 1 ? fmt(an[0]) : '';
+    if (!a) { const e = /=\s*([\d,]+(?:\.\d+)?)\s*[^=\d]*$/.exec(t); if (e && an.length > 1 && near(+e[1].replace(/,/g, ''), an[an.length - 1])) a = e[1]; }
+    if (!a) return '';
+    const u = (new RegExp(a.replace(/[.,]/g, '\\$&') + '\\s*(cm²|m²|mm²|km²|cm|mm|km|m|kg|g|ml|l|QR|riyals?|dirhams?|minutes|hours|seconds|°)(?![a-z])')).exec(t);
+    const A = a + (u ? (u[1] === '°' ? '°' : ' ' + u[1]) : '');
+    let mm = /^We find:?\s+(the [a-z][a-z ]{2,40}?)\.?$/i.exec(g);
+    if (mm && !/\b(numbers|answers|pairs|values|facts)\b/.test(mm[1]) && !/\b(is|are|of the shape)\b.*\?/.test(mm[1])) return `So ${mm[1]} is ${A}.`;
+    mm = /^We find:\s+(.+?)\s*=\s*\?\s*\.?$/.exec(g);
+    if (mm && /\d/.test(mm[1]) && !/[a-z]{3,}/i.test(mm[1].replace(/\b(cm|mm|km|kg|ml|QR)\b/g, ''))) return `So ${mm[1]} = ${A}.`;
+    return '';
   }
   function allSteps() { const st = S.open; if (!st) return state(); st.view = 'all'; st.fromAll = false; show(st, st.data.plan.M - 1); return state(); }
   function layoutSide(st) {
