@@ -31,6 +31,7 @@ import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson
 import compare_params  # noqa: E402  (the PK / K picture comparisons: the lesson's words, objects and Harder kind)
 import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
+import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -282,6 +283,8 @@ def _chart_ok(t, text, pic):
     and a question the generator does not ask are left out)"""
     if t.startswith("bal_"):
         return balance_params.ok(t, text, getattr(pic, "svg", ""))  # one tipped (or level) balance of the lesson's own kind
+    if t.startswith("tt_"):
+        return timetable_params.ok(t, text, getattr(pic, "svg", ""))  # one of the lessons' timetables, or a time line
     return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
 
 
@@ -479,6 +482,10 @@ def params_for(t, text, grade, answer="", pic=()):
     if t.startswith("bal_"):
         P.update(balance_params.wording(t, text, answer, pic, grade))  # the lesson's balance style, question and tier
         P["key"] = None  # the tier is set here (no numbers to size it by)
+        return P
+    if t.startswith("tt_"):
+        P.update(timetable_params.wording(t, text, answer, pic, grade))  # the lesson's timetable or time line, question, form tier
+        P["key"] = None
         return P
     if t in ("cmp_length", "cmp_height", "cmp_capacity"):
         P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
