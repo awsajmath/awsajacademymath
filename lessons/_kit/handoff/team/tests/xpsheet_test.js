@@ -12,7 +12,13 @@
 // 2. The Short lesson (g2-add-10s-across-a-100): the Extra practice sheet row is on (not "not on this site"), the student
 //    packet has the sheet's pages, each with ONE green Homework label (picture and word, inside the page, touching
 //    nothing), and the adult set has its key pages; Support prints the Support sheet.
-// 3. --all OUT.json: every lesson with taught types, Core and Support, the layout numbers per problem type (the audit table).
+// 3. The lesson's skill (lessons/regen/skillfit.js; signatures in lessons/player/xpsheet_skills.json, built by
+//    lessons/regen/build_xpskills.js): EVERY lesson with taught types, Core and Support, planned in node: a lesson whose
+//    sheet is shown has 6 or more problems and 0 problems off its skill (wrong operation, key feature missing, wrong size
+//    or units); a lesson with no sheet really has fewer than 6 (the stored counts are not stale). In the browser: the
+//    lesson set's sheets are the same problems as in node (the page uses the skill fit), a lesson with no sheet gives
+//    available() false, and g2-add-10s-across-a-100 adds 10s across a 100 on every problem.
+// 4. --all OUT.json: every lesson with taught types, Core and Support, the layout numbers per problem type (the audit table).
 //   node lessons/_kit/handoff/team/tests/xpsheet_test.js PORT [--quick] [--all OUT.json]   (SHOT=<folder> saves screenshots)
 // Serve the repo root first: python3 -m http.server PORT
 'use strict';
@@ -34,6 +40,38 @@ const SET = ['pk-composition-of-1-5', 'pk-add-more', 'pk-continue-patterns-beyon
   'g4-multiply-a-2-digit-number-by-a-2-digit-number', 'g4-short-division', 'g4-add-two-mixed-numbers', 'g4-convert-units-of-time', 'g4-prime-numbers', 'g4-partition-numbers-to-1000000', 'g4-subtract-whole-numbers-with-more-than-four-digits',
   'g5-fraction-of-an-amount', 'g5-the-mean', 'g5-round-any-integer', 'g5-multiply-fractions-by-fractions', 'g5-imperial-measures', 'g5-solve-problems-with-division', 'g5-number-line-to-10000000'];
 const TITLE = 'Extra practice (for homework or independent work)';
+
+// 3. the lesson's skill, every lesson (node): returns the node sheets of the lesson set, to compare with the browser's
+const NODE = {};
+function skillFit() {
+  const RD = path.join(ROOT, 'lessons/regen');
+  require(path.join(RD, 'regen_test.js')); const R = require(path.join(RD, 'regen.js')); require(path.join(RD, 'strands_test.js')); require(path.join(RD, 'ladder.js'));
+  const S = require(path.join(RD, 'skillfit.js')), XP = require(path.join(ROOT, 'lessons/player/xpsheet.js'));
+  const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/regen_matches.json'), 'utf8'));
+  const K = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/xpsheet_skills.json'), 'utf8'));
+  let lessons = 0, shown = 0, none = 0, probs = 0, off = 0;
+  for (const [id, ms] of Object.entries(d.lessons)) {
+    if (!XP.taught(ms, 3).length) continue;
+    lessons++;
+    const rec = K.lessons[id];
+    if (!rec) { ok(false, `${id}: no skill record in xpsheet_skills.json (run lessons/regen/build_xpskills.js)`); continue; }
+    const fit = (p) => S.check(rec.sig, p); fit.adjust = (t, P) => S.adjust(rec.sig, t, P); if (rec.extra) fit.extra = rec.extra;
+    const n = {};
+    for (const level of ['core', 'support']) {
+      const pl = XP.plan(R, ms, d.specs, { id, level, fit });
+      n[level] = pl.problems.length;
+      if (SET.includes(rec.slug)) NODE[rec.slug + '|' + level] = pl.problems.map((p) => String(p.answer));
+      if (!rec.show) continue;
+      probs += pl.problems.length;
+      pl.problems.forEach((p) => { const c = S.check(rec.sig, p); if (!c.ok) { off++; ok(false, `${rec.slug} ${level} ${p.number} (${p.type}): off the lesson's skill: ${c.why}: ${S.problemText(p).slice(0, 90)}`); } });
+    }
+    ok(n.core === rec.n.core && n.support === rec.n.support, `${rec.slug}: ${n.core} / ${n.support} problems, xpsheet_skills.json says ${rec.n.core} / ${rec.n.support} (stale: run build_xpskills.js)`);
+    if (rec.show) { shown++; ok(n.core >= XP.MIN && n.support >= XP.MIN, `${rec.slug}: shown with ${n.core} / ${n.support} problems (fewer than ${XP.MIN})`); }
+    else { none++; ok(Math.min(n.core, n.support) < XP.MIN && rec.why, `${rec.slug}: no sheet, but ${n.core} / ${n.support} problems on the skill (or no reason)`); }
+  }
+  console.log(`  skill fit: ${lessons} lessons, sheet shown ${shown}, no sheet ${none}; ${probs} problems on shown sheets, ${off} off the lesson's skill`);
+  ok(lessons >= 400 && off === 0, `skill fit: ${off} problems off the lesson's skill on shown sheets`);
+}
 
 // in the preview page: one lesson's sheet and key drawn, and checked there (the page has only the sheet's own CSS)
 function drawAndCheck(B, title) {
@@ -100,21 +138,31 @@ async function sheetSet(b) {
       const B = await window.__xpBuild(s, l); if (B.none) return { none: true };
       const B2 = await window.__xpBuild(s, l);   // the same lesson and level: the same sheet
       const fn = new Function('return ' + F)();
-      return Object.assign(fn(B, T), { same: B2.pages.join('') === B.pages.join('') && B2.keyPages.join('') === B.keyPages.join(''), types: B.types.map(t => t.type), problems: B.problems.length });
+      return Object.assign(fn(B, T), { same: B2.pages.join('') === B.pages.join('') && B2.keyPages.join('') === B.keyPages.join(''), types: B.types.map(t => t.type), problems: B.problems.length,
+        answers: B.problems.map(q => String(q.answer)), full: B.problems.filter(q => q.kind === 'full').length, sums: B.problems.map(q => [q.story, q.prompt, q.frame].join(' ').replace(/\[\]/g, '?')) });
     } catch (e) { return { error: String(e.stack || e) }; } }, [slug, level, TITLE, drawAndCheck.toString()]);
     if (r.error) { ok(false, `${slug} ${level}: threw ${r.error}`); continue; }
     if (r.none) { ok(false, `${slug}: no sheet (available() is false)`); continue; }
     r.types.forEach(t => types.add(t));
     ok(r.n >= 4 && r.n <= 12, `${slug} ${level}: ${r.n} problems`);
-    ok(r.pages >= 1 && r.pages <= 4 && r.keyPages === r.pages, `${slug} ${level}: ${r.pages} pages, ${r.keyPages} key pages`);
+    // (at most 4 pages; a problem with long working, 62 x 59 in columns, takes a page of its own: 3 of them, 5 pages)
+    ok(r.pages >= 1 && r.pages <= (r.full >= 3 ? 5 : 4) && r.keyPages === r.pages, `${slug} ${level}: ${r.pages} pages, ${r.keyPages} key pages (${r.full} full-page problems)`);
     ok(!r.bad.length, `${slug} ${level}: ${r.bad.slice(0, 6).join(' | ')}`);
     ok(r.same, `${slug} ${level}: built twice, the sheets differ`);
+    const nd = NODE[slug + '|' + level];
+    ok(nd && JSON.stringify(nd.slice().sort()) === JSON.stringify(r.answers.slice().sort()), `${slug} ${level}: the browser's problems are not the node plan's (skill fit not used?): ${JSON.stringify(r.answers)} vs ${JSON.stringify(nd)}`);
+    // the lesson the skill fit was made for: every problem adds or takes 10s across a 100 (2- and 3-digit numbers)
+    if (slug === 'g2-add-10s-across-a-100') r.sums.forEach((t) => { const m = /(\d+) ([+−]) (\d+)/.exec(t);
+      ok(m && +m[3] % 10 === 0 && +m[3] < 100 && Math.floor(+m[1] / 100) !== Math.floor((m[2] === '+' ? +m[1] + +m[3] : +m[1] - +m[3]) / 100), `g2-add-10s-across-a-100 ${level}: "${t}" does not add 10s across a 100`); });
   }
   console.log(`  lesson set: ${list.length} lessons x 2 levels, ${types.size} problem types`);
   ok(!errs.length, 'preview page errors: ' + errs.slice(0, 3).join(' | '));
   // a lesson with no taught types: no sheet (available() is false)
   const none = await p.evaluate(async () => { window.LESSON = { id: 'No_such_lesson', title: 'x' }; return AwsajXpSheet.available(); });
   ok(none === false, 'a lesson with no taught types: available() is false');
+  // a lesson whose taught types make too few problems on its skill (no engine type divides by 1 or by itself): no sheet
+  const few = await p.evaluate(async () => { window.LESSON = { id: 'G3_Divide_a_number_by_1_and_itself', title: 'x' }; return AwsajXpSheet.available(); });
+  ok(few === false, 'a lesson with fewer than 6 problems on its skill: available() is false');
   await p.close();
 }
 
@@ -211,7 +259,7 @@ async function sweep(b, out) {
   const b = await chromium.launch();
   try {
     if (ALL) await sweep(b, ALL);
-    else { await sheetSet(b); await shortPrint(b); }
+    else { skillFit(); await sheetSet(b); await shortPrint(b); }
   } catch (e) { fails++; console.log('  FAIL (threw)', e.stack || e); }
   await b.close();
   console.log(`xpsheet_test: ${passes} passed, ${fails} failed`);

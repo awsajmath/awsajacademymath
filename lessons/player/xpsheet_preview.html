@@ -55,7 +55,7 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
     document.title = 'Extra practice · ' + window.LESSON.title + ' · ' + level;
     return new Promise(function (res) { var s = document.createElement('script'); s.src = 'xpsheet.js'; s.onload = res; document.head.appendChild(s); });
   }).then(function () { return AwsajXpSheet.available(); }).then(function (ok) {
-    if (!ok) { window.__xp = { none: true }; msg.textContent = 'This lesson has no taught problem types the problem maker can make.'; window.__xpReady = true; return; }
+    if (!ok) { window.__xp = { none: true }; msg.textContent = 'No Extra practice sheet: the problem maker cannot make 6 problems on this lesson\'s skill.'; window.__xpReady = true; return; }
     return AwsajXpSheet.build({ level: level, count: count }).then(function (B) {
       window.__xp = B;
       document.getElementById('xpcss').textContent = B.css;

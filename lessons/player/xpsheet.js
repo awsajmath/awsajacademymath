@@ -5,6 +5,11 @@
    - Up to 3 problem types (the ones the lesson uses most), about 8 new problems, easy to hard (1, 2, 3 stars like the
      sheet). Core: the level below the lesson's own, the lesson's own, the level above (never an Enrichment level, never
      another type or model). Support: two levels below, one below, the lesson's own.
+   - Every problem keeps to the LESSON'S SKILL (lessons/regen/skillfit.js; the signatures in xpsheet_skills.json, built by
+     lessons/regen/build_xpskills.js from the lesson's own I Do, We Do and You Do problems, title and I can line): the
+     same operation and key feature (adds 10s across a 100, 2-digit by 2-digit, 3-digit by 1-digit), easier = smaller
+     numbers with that feature, harder = bigger. Only the levels whose problems pass are used. A lesson with fewer than 6
+     problems on its skill (Core or Support) has no sheet: available() is false.
    - The same lesson and level always give the same problems, so the sheet and its key always agree.
    - A4 portrait pages like the lesson sheet: Name / Date, a blue title bar "Extra practice (for homework or independent
      work)", the lesson title under it, each problem in a box with a big blue circled number, big pictures, room to write.
@@ -12,7 +17,7 @@
    - The pages are laid out and fitted here (a hidden frame with the sheet's own CSS), so they print the same anywhere.
    API (short.js and shortprint.js use it; xpsheet_preview.html shows it):
      window.AwsajXpSheet = {
-       available() -> Promise<bool>        does this lesson (window.LESSON) have taught types the engine can make?
+       available() -> Promise<bool>        does this lesson (window.LESSON) have 6 or more problems on its skill?
        build({ level: 'core'|'support', count? }) -> Promise<{ title, pages: [html], keyPages: [html], css, problems, report }>
      }
    The planner (no DOM) also runs in node for the audits: require('lessons/player/xpsheet.js').plan(Regen, matches, specs, opts). */
@@ -66,6 +71,54 @@
     var step = function (j, d, k) { for (var i = 0; i < k && ok(j + d) && !Ld.levels[j + d].extra; i++) j += d; return j; };
     return { Ld: Ld, at: Ld.at, step: step, ok: ok };
   }
+  // the skill fit (lessons/regen/skillfit.js, Tim 13 Dec: "every problem practices the lesson's skill"): a group's levels are
+  // the type's tiers whose problems fit the lesson's skill (fit(p).ok for most of a few tries, and in the grade's numbers),
+  // easy to hard by size. The lesson's own model (blocks, a number line ...) is kept when two or more of its tiers fit; else
+  // the fitting tiers of any model. The lesson's own level is its own tier when it fits, else the fitting tier nearest in size.
+  var SKIPK = { grade: 1, story: 1, avoid: 1, form: 1, which: 1, tier: 1, af: 1, lead: 1, s: 1 };
+  function fitLevelsOf(Rg, g, specs, fit, cache) {
+    var key = g.key + '|fit';
+    if (cache && cache[key]) return cache[key];
+    var base = levelsOf(Rg, g, specs), own = base.Ld.levels[base.at], LD = Rg.ladder;
+    var list = []; try { list = Rg.tiers(g.type, g.params) || []; } catch (e) { list = []; }
+    var ownP = null; try { ownP = Rg.generate(own.type, own.params, 'same', 'v1'); } catch (e) { }
+    var ownModel = ownP ? LD.modelOf(ownP).split('+')[0] : '', ownSize = { max: 0, dp: 0, sum: 0 };
+    // the lesson's own size: its own tier's numbers (a few tries)
+    for (var o = 1; o <= 4; o++) try { var om = LD.measure(Rg.generate(own.type, own.params, 'same', 'v' + o)); ownSize.max = Math.max(ownSize.max, om.max); ownSize.dp = Math.max(ownSize.dp, om.dp); ownSize.sum += om.max; } catch (e) { }
+    ownSize.avg = ownSize.sum / 4;
+    var kind = function (i) { return Object.keys(g.params).every(function (k) { return SKIPK[k] || list[i][k] == null || list[i][k] === g.params[k]; }); };
+    // a size: the band of the biggest number and the decimal places, then the numbers' typical size (log10 of the mean biggest)
+    var sz = function (m) { return LD.band(m.max) * 10 + m.dp + Math.min(0.9, Math.log(1 + (m.avg != null ? m.avg : m.max)) / Math.LN10 / 10); };
+    var fits = [];
+    for (var i = 0; i < list.length; i++) {
+      if (!kind(i)) continue;
+      var good = 0, tried = 0, mx = { max: 0, dp: 0, sum: 0 }, model = '';
+      for (var s = 0; s < 12; s++) {
+        try {
+          var p = Rg.generate(g.type, Object.assign({}, g.params, { tier: i, story: true }), 'same', 'v' + (fnv(g.type + '|' + i + '|' + s) % 1000000));
+          tried++; model = model || LD.modelOf(p).split('+')[0];
+          if (!LD.within(p, g.params.grade, ownP) || !fit(p).ok) continue;
+          good++; var m = LD.measure(p); mx = { max: Math.max(mx.max, m.max), dp: Math.max(mx.dp, m.dp), sum: mx.sum + m.max };
+        } catch (e) { }
+      }
+      if (tried && good >= 2) fits.push({ tier: i, size: sz({ max: mx.max, dp: mx.dp, avg: mx.sum / good }), model: model });
+    }
+    var same = fits.filter(function (f) { return f.model === ownModel; });
+    if (same.length >= 2) fits = same;
+    if (!(Rg.TYPES[g.type] || {}).formLadder) fits.sort(function (a, b) { return (a.size - b.size) || (a.tier - b.tier); });
+    var at = -1;
+    fits.forEach(function (f, j) { if (f.tier === own.params.tier) at = j; });
+    if (at < 0 && fits.length) {
+      var os = sz(ownSize), best = 1e9;
+      fits.forEach(function (f, j) { var d = Math.abs(f.size - os) - (f.size >= os ? 0.5 : 0); if (d < best) { best = d; at = j; } });
+    }
+    var levels = fits.map(function (f) { return { type: g.type, params: Object.assign({}, g.params, { tier: f.tier }), kind: 'core', label: '' }; });
+    var ok = function (j) { return j >= 0 && j < levels.length; };
+    var step = function (j, d, k) { for (var n = 0; n < k && ok(j + d); n++) j += d; return j; };
+    var out = { Ld: { levels: levels, at: at }, at: at, step: step, ok: ok, fit: true };
+    if (cache) cache[key] = out;
+    return out;
+  }
   var fnv = function (s) { var h = 0x811c9dc5; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); } return h >>> 0; };
   // opts: { level: 'core'|'support', count (6 to 12, default 8), id (the lesson id: the seed), seed?, grade? }
   // -> { problems: [p with number, stars, group, levelIndex], groups, level, count, code }
@@ -73,10 +126,23 @@
     opts = opts || {};
     var level = opts.level === 'support' ? 'support' : 'core';
     var count = Math.max(6, Math.min(12, +opts.count || 8));
-    var groups = taught(ms, 3).filter(function (g) { return Rg.TYPES[g.type]; });
+    var fit = opts.fit || null, fcache = {};
+    var groups = taught(ms, fit ? 8 : 3).filter(function (g) { return Rg.TYPES[g.type]; });
+    // (sheet only) a type the lesson's matches do not have, that makes the lesson's skill (xpsheet_skills.json "extra")
+    if (fit && fit.extra) fit.extra.forEach(function (x, i) {
+      if (Rg.TYPES[x[0]]) groups.push({ key: stableKey(x[0], x[1]), type: x[0], params: x[1], lad: null, part: 'youdo', n: 1, first: 1000 + i, tiers: [x[1].tier] });
+    });
+    // (the skill fit may keep a type's params on the lesson's skill: a times-table fact type makes the lesson's table)
+    if (fit && fit.adjust) groups = groups.map(function (g) {
+      var P = fit.adjust(g.type, g.params);
+      return JSON.stringify(P) === JSON.stringify(g.params) ? g : Object.assign({}, g, { params: P, key: g.key + '|' + JSON.stringify(P) });
+    });
+    // with the skill fit: only the types that have levels on the lesson's skill (the 3 the lesson uses most)
+    if (fit) groups = groups.filter(function (g) { return fitLevelsOf(Rg, g, specs, fit, fcache).Ld.levels.length > 0; })
+      .map(function (g, i) { g._o = i; return g; }).sort(function (a, b) { return (b.n - a.n) || (a._o - b._o); }).slice(0, 3).sort(function (a, b) { return a._o - b._o; });
     if (!groups.length) return { problems: [], groups: [], level: level, count: 0, code: '' };
     var code = 'v' + (fnv([opts.id || '', level, count, opts.seed || 1].join('|')) % 1000000);
-    var lv = groups.map(function (g) { return levelsOf(Rg, g, specs); });
+    var lv = groups.map(function (g) { return fit ? fitLevelsOf(Rg, g, specs, fit, fcache) : levelsOf(Rg, g, specs); });
     // stars: a quarter 1 star, a quarter 3 stars, the rest 2 stars (like the Practice page: 2, 4, 2)
     var q = Math.max(1, Math.round(count / 4)), stars = [];
     for (var i = 0; i < count; i++) stars.push(i < q ? 1 : i >= count - q ? 3 : 2);
@@ -98,7 +164,7 @@
     var seen = [], problems = [];
     var make = function (L, gi, j, idx, a) {
       var x = L.Ld.levels[j];
-      for (var t = 0; t < 12; t++) {
+      for (var t = 0; t < (fit ? 40 : 12); t++) {
         try {
           var P = Object.assign({}, x.params, { avoid: seen.slice(), story: true });
           var p = Rg.generate(x.type, P, 'same', 'v' + (fnv(code + '|' + idx + '|' + a + '|' + t) % 1000000));
@@ -107,11 +173,14 @@
           // (a "Is it right?" sentence that is not right shows the mistake's number, which may have one more decimal place:
           // 1.8 + 0.6 = 1.14, wrote 14 tenths; that number is the mistake to spot, so one more place is allowed there)
           if (Rg.ladder && own[gi] && !Rg.ladder.within(p, groups[gi].params.grade, wrongOk(p, own[gi], groups[gi].params.grade))) continue;
+          // the lesson's skill (skillfit.js): the operation, the key feature, the size, the units
+          if (fit && !fit(p).ok) continue;
           // no pattern to guess: when this type's answers so far are all the same (all <, all A), a different answer first
           var prev = problems.filter(function (q) { return q.group === gi; }).map(function (q) { return String(q.answer); });
-          if (t < 10 && prev.length >= 2 && prev.every(function (x) { return x === prev[0]; }) && String(p.answer) === prev[0]) continue;
+          // (with the skill fit fewer problems pass: more tries for a different answer)
+          if (t < (fit ? 30 : 10) && prev.length >= 2 && prev.every(function (x) { return x === prev[0]; }) && String(p.answer) === prev[0]) continue;
           // and no answer more than twice for one type (count to 5: not four 1s)
-          if (t < 10 && prev.filter(function (x) { return x === String(p.answer); }).length >= 2) continue;
+          if (t < (fit ? 30 : 10) && prev.filter(function (x) { return x === String(p.answer); }).length >= 2) continue;
           p.levelIndex = j; return p;
         } catch (e) { }
       }
@@ -150,7 +219,7 @@
     problems.forEach(function (p, i) { p.number = i + 1; });
     return { problems: problems, groups: groups, level: level, count: problems.length, code: code };
   }
-  if (NODE) { module.exports = { plan: plan, taught: taught, levelsOf: levelsOf, TITLE: TITLE }; return; }
+  if (NODE) { module.exports = { plan: plan, taught: taught, levelsOf: levelsOf, fitLevelsOf: fitLevelsOf, TITLE: TITLE, MIN: 6 }; return; }
 
   /* ------------------------------------------------------------------ the browser */
   var HERE = (document.currentScript && document.currentScript.src) || '';
@@ -168,10 +237,30 @@
     if (window.AwsajRegen && window.AwsajRegen.engine) return go();
     return loadScript(DIR + 'regenbtns.js').then(go);
   }
+  // the lesson's skill (lessons/regen/build_xpskills.js): its signature, and whether its sheet has 6 or more problems on it
+  var skillsP = null;
+  function skills() {
+    return skillsP || (skillsP = fetch(DIR + 'xpsheet_skills.json').then(function (r) { if (!r.ok) throw new Error('no skills'); return r.json(); }).catch(function (e) { skillsP = null; throw e; }));
+  }
+  function skillFit() {
+    if (window.SkillFit) return Promise.resolve(window.SkillFit);
+    return loadScript(DIR + '../regen/skillfit.js').then(function () { if (!window.SkillFit) throw new Error('The skill check did not load.'); return window.SkillFit; });
+  }
+  // the fit: a made problem keeps to the lesson's skill (its operation, key feature, size, units)
+  function fitOf(SF, rec) {
+    var fit = function (p) { return SF.check(rec.sig, p); };
+    fit.adjust = function (t, P) { return SF.adjust(rec.sig, t, P); };
+    if (rec.extra) fit.extra = rec.extra;
+    return fit;
+  }
   function available() {
     var L = LES();
     if (!L.id || L.paper) return Promise.resolve(false);
-    return matches().then(function (d) { return taught(((d && d.lessons) || {})[L.id] || [], 3).length > 0; }).catch(function () { return false; });
+    // no sheet when fewer than 6 problems keep to the lesson's skill (or the skill list did not load)
+    return Promise.all([matches(), skills()]).then(function (a) {
+      var rec = ((a[1] && a[1].lessons) || {})[L.id];
+      return !!(rec && rec.show) && taught(((a[0] && a[0].lessons) || {})[L.id] || [], 3).length > 0;
+    }).catch(function () { return false; });
   }
 
   /* ------------------------------------------------------------------ the pages */
@@ -438,11 +527,12 @@
     var L = LES(), level = opts.level === 'support' ? 'support' : 'core', count = +opts.count || 8;
     var ck = [L.id, level, count, opts.seed || 1].join('|');
     if (cache[ck]) return cache[ck];
-    var P = cache[ck] = Promise.all([engine(), matches(), css()]).then(function (a) {
-      var Rg = a[0], d = a[1], cssText = a[2];
+    var P = cache[ck] = Promise.all([engine(), matches(), css(), skills(), skillFit()]).then(function (a) {
+      var Rg = a[0], d = a[1], cssText = a[2], rec = ((a[3] && a[3].lessons) || {})[L.id];
       var ms = ((d && d.lessons) || {})[L.id] || [];
-      var pl = plan(Rg, ms, d.specs || [], { level: level, count: count, id: L.id, seed: opts.seed });
-      if (!pl.problems.length) throw new Error('This lesson has no problems the problem maker can make.');
+      if (!rec || !rec.show) throw new Error('The problem maker cannot make enough problems on this lesson\'s skill.');
+      var pl = plan(Rg, ms, d.specs || [], { level: level, count: count, id: L.id, seed: opts.seed, fit: fitOf(a[4], rec) });
+      if (pl.problems.length < 6) throw new Error('The problem maker cannot make enough problems on this lesson\'s skill.');
       var meta = { lesson: L.title || '', grade: GRADE[L.grade] || '', levelName: level === 'support' ? 'Support' : 'Core', count: pl.problems.length, code: pl.code };
       // lay out, look, give more room to a problem that did not fit at a good size, and again (at most 5 rounds)
       var round = function (k) {
@@ -474,5 +564,5 @@
     return P;
   }
 
-  window.AwsajXpSheet = { available: available, build: build, title: TITLE, _plan: plan, _taught: taught };
+  window.AwsajXpSheet = { available: available, build: build, title: TITLE, _plan: plan, _taught: taught, _skills: skills };
 })(typeof window !== 'undefined' ? window : this);
