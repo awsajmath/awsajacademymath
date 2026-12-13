@@ -228,7 +228,7 @@
   // printable manipulatives and the materials list (manip.js, loaded when the menu first opens)
   let manipP = null; const MP = () => window.AwsajManip;
   const loadManip = () => manipP || (manipP = new Promise(res => { if (MP()) return res(MP()); const sc = document.createElement('script');
-    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { res(MP()); if (printBox.classList.contains('open')) renderPrint(); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
+    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { const r = (MP() && MP().ready) || Promise.resolve(); r.then(() => { res(MP()); if (printBox.classList.contains('open')) renderPrint(); }); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
   const mpOn = id => st['mp_' + id] !== false;
   const rowOpen = {};
   function renderPrint() {
@@ -384,7 +384,7 @@
       /* manipulatives and the materials list (manip.js) */
       const M = (sel.cards || sel.mats) ? await loadManip() : null;
       if (M && ((sel.cards && mpOn('__list')) || sel.mats)) { css += '\n' + M.CSS; main += '<div data-st="mp___list">' + M.listPage(L, [hasStudent ? ['Student sheet', '1 per student', 'Print > For students > Student sheet'] : null, L.cards ? ['Answer cards (no writing access)', '1 set per student who needs them', 'Print > Cards and manipulatives'] : null].filter(Boolean)) + '</div>'; }
-      if (M && sel.cards) { if (!css.includes('.mp-pg')) css += '\n' + M.CSS; M.forLesson(L).filter(m => mpOn(m.id)).forEach(m => { main += `<div class="mp-pg" data-st="mp_${m.id}">${M.page(m.id, L)}</div>`; }); }
+      if (M && sel.cards) { if (!css.includes('.mp-pg')) css += '\n' + M.CSS; M.forLesson(L).filter(m => mpOn(m.id)).forEach(m => { (M.pages ? M.pages(m.id, L) : [{ svg: M.page(m.id, L) }]).forEach(pg => { main += `<div class="mp-pg${pg.land ? ' mp-land' : ''}" data-st="mp_${m.id}">${pg.svg}</div>`; }); }); }
       if (sel.cards && canPart('cards')) {
         if (stOn('nowrite') && L.cards) (await pdfPages(L.cards)).forEach(src => { main += `<div class="imgpage st-nowrite"><img src="${src}" alt="No writing answer cards"></div>`; });
         if (stOn('visual') && L.visualHtml) { const V = await loadSheetPages(L.visualHtml); if (!css.includes(V.css)) css += '\n' + V.css;

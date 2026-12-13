@@ -618,6 +618,17 @@ html.aplus .ap-sides .ap-seg button{display:inline-flex;align-items:center;gap:6
 html.aplus .ap-sides .ap-seg .ap-ic{width:18px;height:18px}
 html.aplus.ap-deckL #apCollapse{transform:rotate(180deg)}
 html.aplus.ap-deckL #apdeck.collapsed #apCollapse{transform:none}
+
+/* Aa: the panel's size, 70% to 150% (Tim, 12 Dec) */
+html.aplus #apTszPop{width:300px}
+html.aplus #apTszPop .hd{font:700 17px/1.2 var(--f-ui,system-ui,sans-serif);margin-bottom:10px}
+html.aplus #apTszPop .row.tz-row b{flex:1;text-align:center;font:800 26px/1 var(--f-ui,system-ui,sans-serif);color:var(--c-acc,#1d4ed8);min-width:0}
+html.aplus #apTszPop .tz-b{width:52px;height:52px;border-radius:26px;border:2px solid var(--c-line,#c9d3e0);background:var(--c-card,#fff);color:var(--c-ink,#1d3557);font:700 26px/1 var(--f-ui,system-ui,sans-serif);cursor:pointer}
+html.aplus #apTszPop input{width:100%;margin-top:10px}
+html.aplus #apTszPop .ticks{display:flex;justify-content:space-between;font-size:13px;opacity:.7}
+html.aplus #apTszPop .row.tz-row{min-height:58px;justify-content:space-between}
+html.aplus #apTszPop .tz-b{flex:none;padding:0;display:grid;place-items:center}
+html.aplus #apTszPop input[type=range]{display:block;flex:none;height:28px;margin:14px 0 2px}
 /* short screens: the rail keeps every button, Slides | Sheet and Full screen in view (no scrolling) */
 @media (max-height:800px){html.aplus #apPen .ap-rb{height:41px}html.aplus #apPen hr{margin:1px 0}}
 @media (max-height:740px){html.aplus #apPen .ap-rb{height:38px}html.aplus #apPen .ap-rviews button{height:36px}}

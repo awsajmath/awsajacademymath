@@ -16,6 +16,7 @@ import json, os, re, subprocess, sys, tempfile, html as H
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_sheet as RS
+import center_short as CS
 from lessons import LESSONS
 
 PRINT_JS = os.path.join(B, 'print_sheet.js')
@@ -1109,7 +1110,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     else: _main(L, blk, rows, G_, youdo, wedo, exits, exit_small)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '') + RH.FRAC_CSS + FRAC_SHEET_CSS
     pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style>{CS.TAG}</head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
