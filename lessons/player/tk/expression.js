@@ -70,7 +70,7 @@
     winW: (ctx, AW) => Math.min(AW * 0.55, 900),
     init(cfg) {
       const T = lex(cfg && cfg.expr) || lex('5 + 3 × 4'), sol = solve(T);
-      return { expr: text(T), T, sol, k: 0, rev: {}, lit: -1, bad: -1, model: !!(cfg && cfg.model), layers: !!(cfg && cfg.layers) };
+      return { expr: text(T), T, sol, k: 0, rev: {}, lit: -1, bad: -1, model: !!(cfg && cfg.model), layers: cfg && cfg.layers != null ? !!cfg.layers : /[\[{]/.test(text(T)) };  // Tim 13 Dec: colour ( ) [ ] { } like the slides when there are layers
     },
     fix(ctx) { ctx.s.rev = ctx.s.rev || {}; },
     hideAnswer(cfg) { return Object.assign({}, cfg); },
