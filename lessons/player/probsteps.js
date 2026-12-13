@@ -2910,6 +2910,14 @@
   // the steps the lesson guide gives for this problem ("How to do it"); fr: read with its fractions as shown; card: the
   // problem ({el, tpl, ans}), to check they fit it. The reading chosen for a problem (S.reading) is kept, so the shown
   // re-read (fr) gives the same steps.
+  // the problem's Class echo (its ELL access line, lessons/_kit/students_say) for the last step of Steps: the answers are
+  // reached by then, so they show filled in (stems.js reads and draws the script)
+  function stepSay(q) {
+    const SS = window.AwsajStems; if (!SS || !SS.sayOf || !SS.sayHtml) return '';
+    const m = /<h4>ELL access<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec((GP[q] || {}).html || ''); if (!m) return '';
+    const t = document.createElement('textarea'); t.innerHTML = m[1].replace(/<[^>]+>/g, '');
+    const say = SS.sayOf(t.value); return say ? `<span class="ps-sayt">Class echo</span> ${SS.sayHtml(say, true)}` : '';
+  }
   function guideSteps(q, fr, card) {
     const cl = x => fr ? clean(unfrac(x)) : cleanRaw(x);
     const h = (GP[q] || {}).html || '', m = /<h4>How to do it<\/h4>\s*<ol>([\s\S]*?)<\/ol>/.exec(h);
@@ -3868,7 +3876,7 @@
     goal = goal.replace(/\?$/, '').trim(); if (circ && goal) goal += ', then circle it';
     if (goal && !/^(find the answer|work( it)? out|solve( it)?|answer)$/i.test(goal)) box.querySelector('.ps-head').insertAdjacentHTML('afterbegin', `<span class="ps-goalbar"><span class="ps-gi" aria-hidden="true">◎</span><b>Goal:</b> ${stackFr(esc(goal))}</span>`);
     box.querySelector('.ps-ctl').insertAdjacentHTML('afterbegin', `<button type="button" class="ps-allbtn" title="All steps">${icon('list')}<span>All steps</span></button>`);
-    box.insertAdjacentHTML('beforeend', '<div class="ps-say" hidden></div>');
+    box.insertAdjacentHTML('beforeend', `<div class="ps-say" hidden>${stepSay(st.it.q)}</div>`);
     st.view = 'step'; st.fromAll = false;
     box.querySelector('.ps-allbtn').onclick = () => allSteps();
     box.querySelector('.ps-notes').addEventListener('click', e => { const n = e.target.closest('.ps-note'); if (n && st.view === 'all') { st.view = 'step'; st.fromAll = true; show(st, +n.dataset.step); } });
@@ -4186,6 +4194,10 @@
     if (all) box.querySelectorAll('.ps-note').forEach(n => { n.classList.remove('ps-was', 'ps-now'); n.setAttribute('role', 'button'); n.tabIndex = 0; n.title = 'See this step big'; });
     box.querySelector('.ps-dots').innerHTML = M > 1 ? Array.from({ length: M }, (_, i) => `<i class="${i === k ? 'ps-on' : ''}"></i>`).join('') : '';
     const say = box.querySelector('.ps-say'); if (say) say.hidden = !say.innerHTML.trim() || !(last || all);
+    // the echo takes room under the steps: keep the big step in view in the (now shorter) scroll area
+    if (say && !say.hidden && !all) { const sc = box.querySelector('.ps-scroll'), bg = box.querySelector('.ps-big');
+      if (sc && bg && bg.offsetParent) { const sr = sc.getBoundingClientRect(), br = bg.getBoundingClientRect(), k = stageScale(sc) || 1;
+        if (br.bottom > sr.bottom) sc.scrollTop += (br.bottom - sr.bottom) / k + 4; else if (br.top < sr.top) sc.scrollTop -= (sr.top - br.top) / k + 4; } }
   }
   // a step's short name before its colon becomes its title ("Ones: 4." gives ONES over "4."; "A: 2 cm by 8 cm = 16." gives
   // A over the math); a long one stays in the sentence
