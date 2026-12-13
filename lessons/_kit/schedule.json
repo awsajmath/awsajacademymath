@@ -1756,6 +1756,13 @@
 ],
 [
 30,
+"Number bonds within 10",
+[
+"K.OA.A.3"
+]
+],
+[
+30,
 "Domain exam · Geometry",
 []
 ],
@@ -1763,13 +1770,6 @@
 30,
 "MAP Growth window (spring)",
 []
-],
-[
-30,
-"Number bonds within 10",
-[
-"K.OA.A.3"
-]
 ],
 [
 31,
@@ -2464,7 +2464,7 @@
 ]
 ],
 [
-20,
+19,
 "Shape patterns with turns",
 [
 "1.G.A.1"
@@ -3210,7 +3210,7 @@
 ]
 ],
 [
-12,
+11,
 "Odd and even numbers",
 [
 "2.OA.C.3"
@@ -3339,13 +3339,6 @@
 ]
 ],
 [
-15,
-"Hundreds",
-[
-"2.NBT.A.1"
-]
-],
-[
 16,
 "Measure and estimate in inches and feet",
 [
@@ -3372,6 +3365,13 @@
 "Record the measurement data in a table",
 [
 "2.MD.D.9"
+]
+],
+[
+16,
+"Hundreds",
+[
+"2.NBT.A.1"
 ]
 ],
 [
@@ -3566,21 +3566,21 @@
 ]
 ],
 [
-24,
+23,
 "Draw bar charts",
 [
 "2.MD.D.10"
 ]
 ],
 [
-24,
+23,
 "Collect and represent data",
 [
 "2.MD.D.10"
 ]
 ],
 [
-24,
+23,
 "Two-way tables",
 [
 "2.MD.D.10"
@@ -3629,7 +3629,7 @@
 ]
 ],
 [
-27,
+26,
 "Recognize and describe 2D shapes",
 [
 "2.G.A.1",
@@ -4167,7 +4167,7 @@
 ]
 ],
 [
-5,
+6,
 "12 times-table and division facts",
 [
 "3.OA.B.6",
@@ -4204,7 +4204,7 @@
 ]
 ],
 [
-6,
+7,
 "Factor pairs",
 [
 "3.OA.A.4",
@@ -4212,7 +4212,7 @@
 ]
 ],
 [
-6,
+7,
 "Use factor pairs",
 [
 "3.OA.B.5",
@@ -4220,7 +4220,7 @@
 ]
 ],
 [
-6,
+7,
 "Correspondence problems",
 [
 "3.OA.A.3",
@@ -4228,33 +4228,28 @@
 ]
 ],
 [
-6,
+7,
 "Efficient multiplication",
 [
 "3.OA.B.5"
 ]
 ],
 [
-6,
-"Domain exam · Operations & Algebraic Thinking",
-[]
-],
-[
-7,
+8,
 "Partition shapes into equal areas",
 [
 "3.G.A.2"
 ]
 ],
 [
-7,
+8,
 "Understand the denominators of unit fractions",
 [
 "3.NF.A.1"
 ]
 ],
 [
-7,
+8,
 "Understand the numerators of non-unit fractions",
 [
 "2.G.A.3",
@@ -4262,28 +4257,28 @@
 ]
 ],
 [
-7,
+8,
 "Understand the whole",
 [
 "3.NF.A.1"
 ]
 ],
 [
-7,
+8,
 "Fractions on a number line",
 [
 "3.NF.A.2"
 ]
 ],
 [
-8,
+9,
 "Compare and order unit fractions",
 [
 "3.NF.A.3.D"
 ]
 ],
 [
-8,
+9,
 "Compare and order non-unit fractions",
 [
 "3.NF.A.1",
@@ -4291,7 +4286,7 @@
 ]
 ],
 [
-8,
+9,
 "Understand improper fractions",
 [
 "3.NF.A.1",
@@ -4299,14 +4294,14 @@
 ]
 ],
 [
-8,
+9,
 "Equivalent fractions as bar models",
 [
 "3.NF.A.3.B"
 ]
 ],
 [
-8,
+9,
 "Equivalent fractions on a number line",
 [
 "3.NF.A.2",
@@ -4314,7 +4309,7 @@
 ]
 ],
 [
-9,
+10,
 "Equivalent fraction families",
 [
 "3.NF.A.3.B",
@@ -4322,7 +4317,7 @@
 ]
 ],
 [
-9,
+10,
 "Understand improper fractions",
 [
 "3.NF.A.1",
@@ -4330,43 +4325,11 @@
 ]
 ],
 [
-9,
+10,
 "9 times-table and division facts",
 [
 "3.OA.B.6",
 "3.OA.C.7"
-]
-],
-[
-9,
-"Multiply and divide by 7",
-[
-"3.OA.B.5",
-"3.OA.C.7"
-]
-],
-[
-9,
-"The 3, 6 and 9 times-tables",
-[
-"3.OA.C.7",
-"3.OA.D.9"
-]
-],
-[
-10,
-"12 times-table and division facts",
-[
-"3.OA.B.6",
-"3.OA.C.7"
-]
-],
-[
-10,
-"Divide a number by 1 and itself",
-[
-"3.OA.B.5",
-"3.OA.B.6"
 ]
 ],
 [
@@ -4375,10 +4338,24 @@
 []
 ],
 [
+10,
+"Round to the nearest 10",
+[
+"3.NBT.A.1"
+]
+],
+[
 11,
 "Multiply by 1 and 0",
 [
 "3.OA.B.5"
+]
+],
+[
+11,
+"Round to the nearest 100",
+[
+"3.NBT.A.1"
 ]
 ],
 [
@@ -4397,21 +4374,7 @@
 ]
 ],
 [
-13,
-"Round to the nearest 10",
-[
-"3.NBT.A.1"
-]
-],
-[
-13,
-"Round to the nearest 100",
-[
-"3.NBT.A.1"
-]
-],
-[
-13,
+12,
 "Round to the nearest 10, 100 or 1,000",
 [
 "3.NBT.A.1",
@@ -4426,7 +4389,7 @@
 ]
 ],
 [
-14,
+13,
 "Add two 3-digit numbers - one exchange",
 [
 "3.NBT.A.2",
@@ -4571,7 +4534,7 @@
 ]
 ],
 [
-20,
+19,
 "Perimeter of a rectangle",
 [
 "3.MD.D.8"
@@ -4694,21 +4657,21 @@
 ]
 ],
 [
-24,
+23,
 "Hours, minutes and seconds",
 [
 "3.MD.A.1"
 ]
 ],
 [
-24,
+23,
 "Tell the time to the minute",
 [
 "3.MD.A.1"
 ]
 ],
 [
-24,
+23,
 "Convert between analogue and digital times",
 [
 "3.MD.A.1"
@@ -4804,7 +4767,7 @@
 []
 ],
 [
-27,
+28,
 "Polygons",
 [
 "3.G.A.1"
@@ -4841,18 +4804,18 @@
 ]
 ],
 [
-28,
-"Make shapes",
-[
-"3.MD.C.5",
-"3.MD.C.6"
-]
-],
-[
 29,
 "Triangles",
 [
 "3.G.A.1"
+]
+],
+[
+29,
+"Make shapes",
+[
+"3.MD.C.5",
+"3.MD.C.6"
 ]
 ],
 [
@@ -4876,13 +4839,6 @@
 ]
 ],
 [
-29,
-"What is area?",
-[
-"3.MD.C.5"
-]
-],
-[
 30,
 "Properties of multiplication: commutative, identity and distributive",
 [
@@ -4895,6 +4851,11 @@
 [
 "3.OA.D.8"
 ]
+],
+[
+30,
+"Domain exam · Operations & Algebraic Thinking",
+[]
 ],
 [
 30,
@@ -5411,7 +5372,7 @@
 ]
 ],
 [
-7,
+8,
 "Divide a 4-digit number by a 1-digit number",
 [
 "4.NBT.B.6"
@@ -5445,7 +5406,7 @@
 []
 ],
 [
-8,
+9,
 "Multiples",
 [
 "4.OA.B.4"
@@ -5480,7 +5441,7 @@
 ]
 ],
 [
-9,
+10,
 "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
 [
 "4.OA.A.2"
@@ -5509,19 +5470,14 @@
 ]
 ],
 [
-10,
-"Domain exam · Operations & Algebraic Thinking",
-[]
-],
-[
-10,
+11,
 "Find fractions equivalent to a unit fraction",
 [
 "4.NF.A.1"
 ]
 ],
 [
-10,
+11,
 "Find fractions equivalent to a non-unit fraction",
 [
 "4.NF.A.1"
@@ -5577,7 +5533,7 @@
 ]
 ],
 [
-12,
+13,
 "Add and subtract fractions with the same denominator",
 [
 "4.NF.B.3"
@@ -5612,7 +5568,7 @@
 ]
 ],
 [
-13,
+14,
 "Subtract two fractions",
 [
 "4.NF.B.3.A"
@@ -5647,7 +5603,7 @@
 ]
 ],
 [
-14,
+15,
 "Subtract from a mixed number",
 [
 "4.NF.B.3"
@@ -5675,7 +5631,7 @@
 ]
 ],
 [
-15,
+16,
 "Calculate a fraction of a quantity",
 [
 "4.NF.B.4"
@@ -5710,7 +5666,7 @@
 ]
 ],
 [
-16,
+17,
 "Tenths as decimals",
 [
 "4.NF.C.6"
@@ -5746,7 +5702,7 @@
 ]
 ],
 [
-17,
+18,
 "Hundredths on a place value chart",
 [
 "4.NF.C.6"
@@ -5781,7 +5737,7 @@
 ]
 ],
 [
-18,
+19,
 "Equivalent fractions and decimals",
 [
 "4.NF.C.6"
@@ -5844,7 +5800,7 @@
 ]
 ],
 [
-20,
+21,
 "Understand and use degrees",
 [
 "4.MD.C.6"
@@ -5904,21 +5860,21 @@
 ]
 ],
 [
-24,
+23,
 "Lines of symmetry",
 [
 "4.G.A.3"
 ]
 ],
 [
-24,
+23,
 "Lines of symmetry",
 [
 "4.G.A.3"
 ]
 ],
 [
-24,
+23,
 "Numbers to 1,000,000",
 [
 "4.NBT.A.2"
@@ -5968,14 +5924,14 @@
 ]
 ],
 [
-27,
+26,
 "Read and interpret timetables",
 [
 "4.MD.A.2"
 ]
 ],
 [
-27,
+26,
 "Two-way tables",
 [
 "4.OA.A.3"
@@ -6061,7 +6017,7 @@
 ]
 ],
 [
-30,
+29,
 "Customary length and weight - inches, feet, yards, ounces and pounds",
 [
 "4.MD.A.1"
@@ -6142,6 +6098,11 @@
 "4.OA.A.3",
 "5.NBT.B.6"
 ]
+],
+[
+32,
+"Domain exam · Operations & Algebraic Thinking",
+[]
 ],
 [
 32,
@@ -6614,7 +6575,7 @@
 ]
 ],
 [
-10,
+9,
 "Mental calculations and estimation",
 [
 "5.OA.A.2",
@@ -6630,7 +6591,7 @@
 ]
 ],
 [
-11,
+10,
 "Read and plot coordinates",
 [
 "5.G.A.1"
@@ -6650,11 +6611,6 @@
 [
 "5.G.A.2"
 ]
-],
-[
-11,
-"Domain exam · Operations & Algebraic Thinking",
-[]
 ],
 [
 12,
@@ -6851,7 +6807,7 @@
 ]
 ],
 [
-21,
+20,
 "Cubic centimeters",
 [
 "5.MD.C.3",
@@ -7007,7 +6963,7 @@
 ]
 ],
 [
-30,
+29,
 "2-step function machines",
 [
 "5.OA.A.2"
@@ -7026,6 +6982,11 @@
 [
 "5.OA.B.3"
 ]
+],
+[
+30,
+"Domain exam · Operations & Algebraic Thinking",
+[]
 ],
 [
 30,
