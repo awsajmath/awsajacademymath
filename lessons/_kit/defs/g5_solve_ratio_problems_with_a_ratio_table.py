@@ -7,7 +7,7 @@ before the table. ★: × 2, 3, 4, 5 with the known amount on the top row; ★�
 ×; ★★★: word problems and a True / False on "add the same" (the main mistake). No part-whole totals (G6 later)."""
 from lessons import BOX, _gd
 from defs._cc_b5 import frame, finish, warm_guide, N, guide, learn_guide
-from defs._g6_key import rtable, tapes, fmt
+from defs._g6_key import rtable, tapes, fmt, KEY
 from defs._area_div import side_by_side
 
 RT = lambda a, k: {"k": "ruletable", "inputs": [1, 2, 3, 4, 5], "rule": f"× {a}"}
@@ -29,7 +29,7 @@ class R:
         return [(self.a, self.b), (self.known, "?") if self.row == 0 else ("?", self.known)]
 
     def pic(self, upto=0, helper=False):
-        t = rtable(self.names, self.rows(), upto=upto, arrows=[(0, 1, f"× {self.k}" if upto is None else "× __")], ask=self.ans)
+        t = rtable(self.names, self.rows(), upto=upto, arrows=[(0, 1, f"× {self.k}" if (upto is None or KEY()) else "× __")], ask=self.ans)
         return side_by_side(tapes(self.names, self.a, self.b, groups=1), t) if helper else t
 
 
@@ -63,7 +63,7 @@ def steps(r):
 def sup(r):
     return dict(
         concrete=[f"Make one group: {r.a} blue cubes and {r.b} orange cubes.",
-                  f"Make more equal groups until you have {r.known} {r.names[r.row]}: {r.k} groups.",
+                  f"Make more of the same group until one color shows {r.known}: {r.k} groups.",
                   f"Count the other color: {fmt(r.ans)}."],
         visual=[f"Draw {r.k} groups of {r.a} and {r.b} squares.", "Write the table: one column per group, or jump with × straight away.",
                 f"Count by {(r.b, r.a)[r.row]}s: {r.k} times."],
@@ -144,7 +144,7 @@ L = dict(
         dict(stars=3, prompt="Tiny says: “2 to 3 is the same as 4 to 5. I added 2 to both.” Circle True or False. Explain.",
              svg=rtable(("red", "blue"), [(2, 3), (4, "?")], upto=1, ask=6),
              work=frame('True &nbsp; False') + frame(f'2 to 3 is the same as 4 to {BOX}'), wide=True,
-             a="False. 2 × 2 = 4, so 3 × 2 = 6: 4 to 6."),
+             a="6 (False: 2 × 2 = 4, so 3 × 2 = 6: 4 to 6)"),
     ],
     exit=[dict(P(E1), wide=False), dict(P(E2), wide=False)],
 )

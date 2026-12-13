@@ -55,9 +55,9 @@ def sup(total, pct):
     e = val(total, 100 // p)
     return dict(
         concrete=[f"Fold a paper strip into {p} equal parts. Write 100% at the end and {fmt(total)} under it.",
-                  f"Write {fmt(e)} in every part. Color {pct // (100 // p)} parts."],
+                  f"Write {fmt(e)} in every part. Shade {pct // (100 // p)} parts with a pencil."],
         visual=[f"Draw the percent bar: {p} parts on top, {fmt(total)} under it.", f"Find one part: {fmt(total)} ÷ {p}.",
-                "Count the colored parts."],
+                "Count the shaded parts."],
         say=f"“Find one part. Count the parts.”",
         tools=[BAR(total, p)])
 
@@ -132,7 +132,7 @@ L = dict(
         P(60, 20, stars=3, unit="riyals", prompt="A shirt costs QR 60. It is 20% off. How many riyals off?"),
         P(40, 75, stars=3, prompt="There are 40 students. 75% walk to school. How many students walk?", multistep=True),
         dict(stars=3, prompt="Tiny says: “10% of 50 is 10.” Circle True or False. Explain.", svg=pbar(50, 10, upto=0, ask=False),
-             work=frame('True &nbsp; False') + frame(f'10% of 50 = {BOX}'), wide=True, a="False. 10% of 50 = 5 (50 ÷ 10)."),
+             work=frame('True &nbsp; False') + frame(f'10% of 50 = {BOX}'), wide=True, a="5 (False: 10% of 50 = 50 ÷ 10 = 5)"),
     ],
     exit=[
         dict(P(90, 30), wide=False),

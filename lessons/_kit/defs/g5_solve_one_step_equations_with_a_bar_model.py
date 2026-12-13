@@ -61,7 +61,7 @@ def P(e, prompt=None, upto=0, stars=None, helper=False, **kw):
     if helper:
         pic = side_by_side(pic, steps_card([e.text(), e.inv(), f"n = {fmt(e.n)}", f"Check: {e.check()}"]))
     p = dict(prompt=prompt or f"Solve {e.text()}. Use the bar model.", svg=pic, work=frame(f'n = {BOX}'), wide=True,
-             a=f"n = {fmt(e.n)} (check: {e.check()})", **kw)
+             a=f"{fmt(e.n)} (check: {e.check()})", **kw)
     if stars:
         p["stars"] = stars
     return p
@@ -80,12 +80,15 @@ def steps(e):
 
 def sup(e):
     o = e.op
-    conc = {"+": [f"Balance: n cube and {e.a} counters on one side, {e.b} counters on the other.",
-                  f"Take {e.a} counters off both sides. The cube balances {e.n}."],
+    small = e.b <= 20 and e.n <= 20
+    conc = {"+": [f"Balance: 1 cube and {e.a} counters on one side, {e.b} counters on the other.",
+                  f"Take {e.a} counters off both sides. The cube balances {e.n}."] if small else
+                 [f"Paper strip: write {e.b} on it. Cut off a piece for {e.a}.", f"The other piece is n: {e.b} − {e.a} = {e.n}."],
             "×": [f"Balance: {e.a} cubes on one side, {e.b} counters on the other.",
-                  f"Share the counters into {e.a} equal groups: 1 cube balances {e.n}."],
+                  f"Share the counters into {e.a} equal groups: 1 cube balances {e.n}."] if small else
+                 [f"Paper strip: write {e.b} on it. Fold it into {e.a} equal parts.", f"Each part is n: {e.b} ÷ {e.a} = {e.n}."],
             "−": [f"Paper strip: cut off {e.a}. {e.b} is left.", f"Put the pieces back: {e.b} + {e.a} = {e.n}."],
-            "÷": [f"Make {e.a} equal groups of {e.b} counters.", f"Count them all: {e.n}."]}[o]
+            "÷": [f"Paper strip: fold it into {e.a} equal parts. Write {e.b} in each part.", f"The whole strip is n: {e.a} × {e.b} = {e.n}."]}[o]
     return dict(concrete=conc, visual=[f"Draw the bar: {what(e)}", f"Write the inverse: {e.inv()}."],
                 say="“Do the inverse. Check it.”", tools=[e.tool()])
 
@@ -149,7 +152,7 @@ L = dict(
            P(Y8, stars=3, multistep=True, prompt="5 boxes hold 40 pens in all. Each box holds n pens. Write the equation and solve it."),
            dict(stars=3, prompt="Tiny solves n + 6 = 10. Tiny says: “n = 16.” Circle True or False. Explain.",
                 svg=eqbar(10, ["n", 6], upto=0, ans=4), work=frame('True &nbsp; False') + frame(f'n = {BOX}'), wide=True,
-                a="False. The inverse of + 6 is − 6: n = 10 − 6 = 4.")],
+                a="4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)")],
     exit=[dict(P(X[0]), wide=False), dict(P(X[1]), wide=False)],
 )
 
@@ -191,7 +194,7 @@ L["learn_guide"] = learn_guide(
 finish(L, {
     "prereq": [
         N("We find the inverse of + 5.", "The inverse undoes it.", ["+ 5 adds 5.", "− 5 takes it away again.", "The inverse is − 5."],
-          "Frame: “The inverse of plus 5 is minus 5.”", "Number line: jump + 5, then back − 5.", "Writing × or ÷. Response: “What undoes adding?”",
+          "Frame: “The inverse of + 5 is − 5.”", "Number line: jump + 5, then back − 5.", "Writing × or ÷. Response: “What undoes adding?”",
           tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}], best=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}],
           support=dict(concrete=["Add 5 counters to 3. Take 5 away. Back to 3."], visual=["Number line: 3 → 8 → 3."], say="“Minus undoes plus.”",
                        tools=[{"k": "numberline", "from": 0, "to": 15, "step": 1, "labels": "all"}])),
@@ -207,7 +210,7 @@ finish(L, {
                        tools=[PW(14, ["?", 6])])),
     ],
     "ido": [note(I[0]), note(I[1]), note(I[2], watch="Subtracting (n = 9 − 5 = 4). Response: “Is 4 − 5 = 9? n is the whole: add the parts.”")],
-    "wedo": [note(W[0], ell="Frame: “15 is the whole. n is 15 minus 6.” Partners say the check."),
+    "wedo": [note(W[0], ell="Frame: “15 is the whole. n is 15 take away 6.” Partners say the check."),
              note(W[1]), note(W[2], tier2="Give the bar: 3 equal parts of 6. Student counts 6, 12, 18."),
              note(W[3], watch="Stuck because 25 is on the left. Response: “The = can be on either side. 25 is the whole.”")],
     "youdo": [
@@ -228,7 +231,7 @@ finish(L, {
 })
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we subtract 15 − 6.", steps=["15 − 5 = 10.", "10 − 1 = 9."], point="Back to 10, then 1 more.", ell="Frame: “15 minus 6 is 9.”",
+    _gd(intro="In this box we subtract 15 − 6.", steps=["15 − 5 = 10.", "10 − 1 = 9."], point="Back to 10, then 1 more.", ell="Frame: “15 take away 6 is 9.”",
         tier2="Number line: back 5 to 10, back 1 to 9.", watch="Writing 11. Response: “Count back 6.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 1, "labels": "all"}]),
     _gd(intro="In this box we divide 42 by 6.", steps=["6 times what is 42?", "6 × 7 = 42.", "42 ÷ 6 = 7."], point="Use the times fact.", ell="Frame: “42 divided by 6 is 7.”",
         tier2="Multiplication chart: column 6, find 42.", watch="Writing 36 (subtracts). Response: “How many 6s make 42?”", tools=[{"k": "multchart", "col": 6}]),
