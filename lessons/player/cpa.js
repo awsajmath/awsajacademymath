@@ -18,7 +18,7 @@
   if (window.AwsajCPA) return;
   const L = window.LESSON || {};
   const GRADE = String(L.grade || '').toUpperCase();
-  const ON = /^(K|G[1-5])$/.test(GRADE);
+  const ON = /^(K|G[1-5])$/.test(GRADE) && !window.AWSAJ_CPA_OFF;   // AWSAJ_CPA_OFF: the Steps tests of the Write it engine alone
   const STAGES = [
     { k: 'make', label: 'Make it', tag: 'hands-on', letter: 'M' },
     { k: 'see', label: 'See it', tag: 'picture', letter: 'S' },
@@ -116,7 +116,73 @@
     slides.forEach((sec, i) => { const m = mode(i); if (m === 'full') chips(sec, i); else if (m === 'pill') pill(sec, i); });
   }
 
-  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON };
+
+  /* ---------------------------------------------------------------- the Steps: Make it and See it before Write it
+     probsteps.js calls pre(el) when a problem's Steps open, paintPre(st) for a Make it / See it step and paintWrite(st)
+     after each Write it step. st.pre = {lines: [{stage, text}], fold: [Make it lines kept behind the line]}, st.pi = the
+     Make it / See it step shown (-1 on Write it). Pictures: the problem's own slide picture for now; each problem type
+     gets its own Make it and See it pictures (pic hook) as the types are built. */
+  const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'] };
+  const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
+  function pre(el) {
+    const c = forProblem(el); if (!c || c.mode === 'pill') return null;
+    const make = c.make.map(text => ({ stage: 'make', text })), see = c.see.map(text => ({ stage: 'see', text }));
+    if (c.mode === 'line') return { lines: see, fold: make, mode: c.mode };   // after the first We Do: "Make it if you need to"
+    return { lines: make.concat(see), fold: [], mode: c.mode };
+  }
+  function foldBtn(st, show) {
+    const box = st.box; box.querySelectorAll('.cpa-fold').forEach(x => x.remove());
+    if (!st.pre.fold.length) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'cpa-fold';
+    b.innerHTML = '<span aria-hidden="true">›</span> <b>Make it if you need to</b> <small>(tap to open)</small>';
+    b.onclick = e => { e.stopPropagation(); st.pre.lines = st.pre.fold.concat(st.pre.lines); st.pre.fold = []; st.pi = 0; paintPre(st, show); };
+    const big = box.querySelector('.ps-big'); if (big) big.insertBefore(b, big.firstChild);
+  }
+  function progH(i, N) { return N > 1 ? `<span>Step ${i + 1} of ${N}</span><span class="ps-bar">${Array.from({ length: N }, (_, j) => `<i class="${j <= i ? 'ps-on' : ''}"></i>`).join('')}</span>` : ''; }
+  function slidePic(st) {
+    const sec = st.it.el.closest('section'), src = (sec && (st.it.el.querySelector('.pvis') || sec.querySelector('.pvis'))) || st.it.el.querySelector('svg');
+    if (!src) return '';
+    const c = src.cloneNode(true); c.querySelectorAll('.answer, .jbox, .ps-btn').forEach(x => x.remove());
+    return `<div class="cpa-pic">${c.outerHTML}</div>`;
+  }
+  function paintPre(st, show) {
+    const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M;
+    if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
+    box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
+    const pic = (window.AwsajCPA.pic && window.AwsajCPA.pic(st, x, i)) || slidePic(st);
+    box.querySelector('.ps-parts').innerHTML = pic;
+    const big = box.querySelector('.ps-big');
+    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc(x.text)}</span></div>`;
+    const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
+    if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${esc(y.text)}</li>`).join('');
+    const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(i, N);
+    const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === i ? 'ps-on' : ''}"></i>`).join('');
+    box.querySelectorAll('.ps-back').forEach(b => { b.disabled = i === 0; });
+    box.querySelectorAll('.ps-next').forEach(b => { b.disabled = false; });
+    const nt = box.querySelector('.ps-stepnav .ps-nt'); if (nt) nt.textContent = 'Next step';
+    const of = box.querySelector('.ps-of'); if (of) of.textContent = `Step ${i + 1} of ${N}`;
+    const say = box.querySelector('.ps-say'); if (say) say.hidden = true;
+    box.dataset.step = String(i + 1);
+    foldBtn(st, show);
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
+  }
+  function paintWrite(st, show) {
+    const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M;
+    box.classList.add('cpa-on'); box.dataset.stage = 'write';
+    if (!P0 && !st.pre.fold.length) return;
+    const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
+    const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);
+    box.querySelectorAll('.ps-prev .ps-pn').forEach(e => { e.textContent = String(+e.textContent + P0); });
+    box.querySelectorAll('.ps-notes .ps-note .ps-n').forEach(e => { e.textContent = String(+e.closest('.ps-note').dataset.step + 1 + P0); });
+    const prog = box.querySelector('.ps-prog'); if (prog && N > 1) prog.innerHTML = progH(k + P0, N);
+    const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === k + P0 ? 'ps-on' : ''}"></i>`).join('');
+    const of = box.querySelector('.ps-of'); if (of && !/Part/.test(of.textContent)) of.textContent = `Step ${k + 1 + P0} of ${N}`;
+    if (k === 0 && P0) box.querySelectorAll('.ps-back').forEach(b => { b.disabled = false; });
+    box.dataset.step = String(k + 1 + P0);
+    foldBtn(st, show);
+  }
+
+  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON ? pre(el) : null, paintPre, paintWrite, pic: null };
 
   let tries = 0;
   (function wait() {

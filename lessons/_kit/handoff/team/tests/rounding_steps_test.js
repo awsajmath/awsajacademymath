@@ -39,7 +39,7 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
 
 (async () => {
   const b = await chromium.launch();
-  const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+  const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */;
   for (const c of CASES) {
     const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/${c.url}${c.url.includes('?') ? '&' : '?'}layout=aplus&bar=simple`, { waitUntil: 'domcontentloaded' });

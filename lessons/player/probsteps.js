@@ -3834,7 +3834,10 @@
     const st = S.open = { it, data, k: 0, mode, from: sheet ? 'sheet' : 'slides', sheetBtn: sheet ? opts.btn || null : null,
       sheetPos: sheet && sb ? [sb.scrollTop, sb.scrollLeft] : null };
     build(st);
-    show(st, opts.step != null ? opts.step : 0);
+    // Make it, See it, Write it (L6, cpa.js): the Make it and See it steps run before these steps; opts.stage opens there
+    const CPA = window.AwsajCPA; st.pre = CPA && CPA.pre ? CPA.pre(it.el) : null; st.pi = -1;
+    if (st.pre && opts.step == null && opts.stage !== 'write') { const f = opts.stage ? st.pre.lines.findIndex(x => x.stage === opts.stage) : 0; if (f >= 0 && st.pre.lines.length) st.pi = f; }
+    if (st.pi >= 0) showPre(st); else show(st, opts.step != null ? opts.step : 0);
     document.body.classList.add('ps-open');
     document.body.classList.toggle('ps-inplace', mode === 'inplace');
     return true;
@@ -3998,13 +4001,16 @@
   const saveInk = () => { try { sessionStorage.setItem(INK_K, JSON.stringify(INK)); } catch (e) { } };
   const MGC = {};                                   // Magic color: the step's picture with its colors, per problem and step
   const inkOf = st => (INK[st.it.q] = INK[st.it.q] || {});
+  const inkAt = st => st.pi >= 0 ? 'p' + st.pi : st.k;   // a Make it / See it step (cpa.js) keeps its own ink too
+  // a Make it / See it step (L6, cpa.js): drawn by cpa.js, then this step's ink
+  function showPre(st) { window.AwsajCPA.paintPre(st, show); requestAnimationFrame(() => sizeInk(st)); }
   const LW = 1000;                                  // the ink's own width (its height follows the steps' height)
   function bindStepInk(st) {
     const api = P.inkApi; if (!api || !api.bind) return;
     const sc = st.box.querySelector('.ps-scroll'), cv = document.createElement('canvas');
     cv.className = 'ps-ink'; cv.setAttribute('aria-hidden', 'true'); cv._lw = LW; cv._lh = LW;
     sc.appendChild(cv); st.cv = cv;
-    const get = () => inkOf(st)[st.k] || [], set = l => { inkOf(st)[st.k] = l; }, redraw = () => paintInk(st);
+    const get = () => inkOf(st)[inkAt(st)] || [], set = l => { inkOf(st)[inkAt(st)] = l; }, redraw = () => paintInk(st);
     try { api.bind(cv, get, set, redraw, 0.7, saveInk); } catch (e) { }
     if (api.override) api.override({ get, set, redraw, save: saveInk });
   }
@@ -4018,7 +4024,7 @@
     try { P.inkApi.size(cv); } catch (e) { }
     paintInk(st);
   }
-  function paintInk(st) { if (st && st.cv) { try { P.inkApi.paint(st.cv, inkOf(st)[st.k] || []); } catch (e) { } } }
+  function paintInk(st) { if (st && st.cv) { try { P.inkApi.paint(st.cv, inkOf(st)[inkAt(st)] || []); } catch (e) { } } }
   // the step being left: its Magic colors are kept (the picture is drawn again for each step)
   function keepColors(st) {
     if (st.shown == null || !st.box) return;
@@ -4158,6 +4164,7 @@
     sizeInk(st);
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
     if (!mg[k] && st.view !== 'all' && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
+    if (st.pre && window.AwsajCPA) window.AwsajCPA.paintWrite(st, show);
     const gl = stepGuide(data)[k] || {};
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
   }
@@ -4355,14 +4362,17 @@
     if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
   }
   function next() { const st = S.open; if (!st) return state(); const M = st.data.plan.M;
+    if (st.pi >= 0) { if (st.pi < st.pre.lines.length - 1) { st.pi++; showPre(st); } else { st.pi = -1; show(st, 0); } return state(); }   // Make it, See it (cpa.js)
     if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
     if (st.view === 'all') return state();
     if (st.k < M - 1) show(st, st.k + 1); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
   function back() { const st = S.open; if (!st) return state();
     if (st.view === 'all') { st.view = 'step'; show(st, st.data.plan.M - 1); return state(); }
+    if (st.pi >= 0) { if (st.pi > 0) { st.pi--; showPre(st); } return state(); }   // Make it, See it (cpa.js)
+    if (st.k === 0 && st.pre && st.pre.lines.length) { st.pi = st.pre.lines.length - 1; showPre(st); return state(); }
     if (st.k > 0) show(st, st.k - 1); return state(); }
-  function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; show(st, 0); } return state(); }
+  function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; if (st.pre && st.pre.lines.length) { st.pi = 0; showPre(st); return state(); } show(st, 0); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
     S.open = null; cuStop(st);
@@ -4383,7 +4393,8 @@
   function state() {
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
+    const pre = st.pre ? st.pre.lines.length : 0, stage = st.pi >= 0 ? st.pre.lines[st.pi].stage : 'write';
+    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, stage, pre: st.pi >= 0 ? st.pi + 1 : 0, preTotal: pre, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
       visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
@@ -4573,7 +4584,7 @@
     const here = S.list.filter(it => sec.contains(it.el));
     return (here.find(it => it.el === sec) || here.find(it => it.el.classList.contains('picked')) || (here.length === 1 ? here[0] : null) || {}).q || null;
   }
-  function go(k) { if (S.open) show(S.open, (+k || 1) - 1); return state(); }
+  function go(k) { if (S.open) { S.open.pi = -1; show(S.open, (+k || 1) - 1); } return state(); }
 
   window.AwsajSteps = {
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
