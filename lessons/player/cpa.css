@@ -31,3 +31,10 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 /* a type's own Make it / See it picture (cpa_types.js): as big as its half allows */
 .ps-layer .cpa-own svg{width:100%;height:100%;max-height:calc(var(--psf, 28px) * 13)}
 .ps-layer.ps-new.cpa-on .ps-parts:has(.cpa-own){align-self:stretch}
+/* the stage chips inside the Steps' head */
+.ps-head .cpa-stages{display:flex;align-items:center;gap:6px;margin:0 auto 0 12px}
+.ps-head .cpa-chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px 0 5px;border:2px solid #CBD3DD;border-radius:22px;background:#fff;color:#1d2733;font:700 calc(var(--psf, 28px) * .55)/1 Lexend,sans-serif;cursor:pointer}
+.ps-head .cpa-chip b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;font-size:15px}
+.ps-head .cpa-make b{background:#2E7D32}.ps-head .cpa-see b{background:#6A1B9A}.ps-head .cpa-write b{background:#1565C0}
+.ps-head .cpa-chip.cpa-now{border-color:#C98A00;background:#FFF6D6;box-shadow:0 0 0 2px #FFE08A}
+.ps-head .cpa-sep{font-style:normal;color:#5F6B7A}

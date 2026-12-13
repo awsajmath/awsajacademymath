@@ -4588,6 +4588,7 @@
 
   window.AwsajSteps = {
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
+    _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
     // counts from a sheet.html document (no sheet view needed): {with, without, slide, own}

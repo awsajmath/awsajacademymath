@@ -151,6 +151,24 @@
     const c = src.cloneNode(true); c.querySelectorAll('.answer, .jbox, .ps-btn').forEach(x => x.remove());
     return `<div class="cpa-pic">${c.outerHTML}</div>`;
   }
+
+  // the stage chips inside the Steps (Ana, 13 Dec: "buttons on the See it screen so you can skip the Make it"): Make it >
+  // See it > Write it in the Steps' head, the stage shown now marked; a tap goes to the first step of that stage
+  function stageRow(st, show, now) {
+    const box = st.box, head = box.querySelector('.ps-head'); if (!head) return;
+    let row = head.querySelector('.cpa-stages');
+    const has = { make: st.pre.lines.some(x => x.stage === 'make') || st.pre.fold.length > 0, see: st.pre.lines.some(x => x.stage === 'see'), write: true };
+    if (!row) { row = document.createElement('div'); row.className = 'cpa-stages'; row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Make it, See it, Write it');
+      const goal = head.querySelector('.ps-goalbar'); head.insertBefore(row, goal ? goal.nextSibling : head.firstChild);
+      row.addEventListener('click', e => { const b = e.target.closest('.cpa-chip'); if (!b) return; e.stopPropagation(); go(st, show, b.dataset.stage); }); }
+    row.innerHTML = STAGES.filter(x => has[x.k]).map((x, n) => `${n ? '<i class="cpa-sep" aria-hidden="true">›</i>' : ''}<button type="button" class="cpa-chip cpa-${x.k}${x.k === now ? ' cpa-now' : ''}" data-stage="${x.k}" aria-pressed="${x.k === now}"><b>${x.letter}</b>${esc(x.label)}</button>`).join('');
+  }
+  function go(st, show, stage) {
+    if (stage === 'write') { st.pi = -1; show(st, 0); return; }
+    if (stage === 'make' && st.pre.fold.length) { st.pre.lines = st.pre.fold.concat(st.pre.lines); st.pre.fold = []; }
+    const f = st.pre.lines.findIndex(x => x.stage === stage); if (f < 0) return;
+    st.pi = f; const S = window.AwsajSteps; if (S && S._showPre) S._showPre(); else paintPre(st, show);
+  }
   function paintPre(st, show) {
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M;
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
@@ -172,7 +190,7 @@
     const say = box.querySelector('.ps-say'); if (say) say.hidden = true;
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;   // All steps comes after the answer (Write it)
     box.dataset.step = String(i + 1);
-    foldBtn(st, show);
+    foldBtn(st, show); stageRow(st, show, x.stage);
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
   }
   function paintWrite(st, show) {
@@ -180,6 +198,7 @@
     box.classList.add('cpa-on'); box.dataset.stage = 'write';
     box.classList.remove('cpa-nopic');
     if (!P0 && !st.pre.fold.length) return;
+    stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
     const n = box.querySelector('.ps-big .ps-note .ps-n'); if (n) n.textContent = String(k + 1 + P0);
     box.querySelectorAll('.ps-prev .ps-pn').forEach(e => { e.textContent = String(+e.textContent + P0); });
