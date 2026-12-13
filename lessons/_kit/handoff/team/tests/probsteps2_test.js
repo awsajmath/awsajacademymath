@@ -51,6 +51,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/lessons/${SLUG}/index.html?layout=${lay}&bar=simple`);
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(600);
+    await p.addStyleTag({ content: '#wwnote,#wwbig{display:none!important}' });   // M15's "Where we are" note on the PDF sits over the page
 
     /* ---------------- the PDF (sheet) view */
     await p.evaluate(() => document.getElementById('modeSheet').click());
