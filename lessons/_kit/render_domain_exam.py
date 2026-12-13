@@ -43,9 +43,12 @@ TR = 'domain'
 RU.VNAME[TR] = 'All pacings'; RU.VSHORT[TR] = 'Domain'; RU.VPACE[TR] = None; RU.VCOLOR[TR] = '#1f4e8c'
 WORD_FIX = [(r'\blots of\b', 'groups of'), (r'\bLots of\b', 'Groups of'), (r'\bhopped\b', 'jumped'), (r'\bhopping\b', 'jumping'),
             (r'\bhops\b', 'jumps'), (r'\bhop\b', 'jump'), (r'\bHops\b', 'Jumps'), (r'\bHop\b', 'Jump')]
-# ELL/SPED: big blue circled question numbers (the lesson sheets' 6 mm circle made 9 mm)
-NUM_CSS = ('.qh > .num, .cband > .num { width: 9mm; height: 9mm; line-height: 9mm; font-size: 15pt; background: #1565c0; flex: none; '
-           'margin-right: 2.2mm; } .qh > .prompt { padding-top: 1.2mm; }')
+# ELL/SPED: blue circled question numbers, 7 mm on every assessment (Tim picked the middle size, 13 Dec; lesson sheets stay 6 mm)
+NUM_CSS = ('.qh > .num, .cband > .num { width: 7mm; height: 7mm; line-height: 7mm; font-size: 12pt; background: #1565c0; flex: none; '
+           'margin-right: 1.8mm; } .qh > .prompt { padding-top: 0.6mm; } .cell.calcA .cband.chead { padding-left: 11mm; }')
+# one exam form, one picture: with 7 mm numbers G1.NBT post packs into 4 pages and the tens cards in Q11 had a box
+# too short for them (layout FAIL: 48% of the free height); a taller box lets them grow to fill the cell
+EXAM_CSS = {('DOMAIN.G1.NBT', 'post'): '.cell[data-q="youdo-10"] > .vis { min-height: 25mm !important; }'}
 DOM_EXTRA = re.compile(r'\b(test|tests|intervention|reteach)\b|\blots of\b|\bhops?\b|—', re.I)
 
 
@@ -367,7 +370,7 @@ def build_form(E, form, its, P, fc, report):
     g = E['grade']; uid = E['uid']
     d = os.path.join(OUT, E['slug']); os.makedirs(d, exist_ok=True)
     cap = max(3, math.ceil(len(its) / (2 if g in ('K', 'G1', 'G2') else 2.5))); design = max(2, math.ceil(len(its) / 4))   # big K-G2 type
-    sh, kh = (RU.build_html(uid, TR, form, its, key=k).replace('</style>', NUM_CSS + '</style>', 1) for k in (False, True))
+    sh, kh = (RU.build_html(uid, TR, form, its, key=k).replace('</style>', NUM_CSS + ('' if k else EXAM_CSS.get((uid, form), '')) + '</style>', 1) for k in (False, True))
     pdf = os.path.join(d, f'{form}.pdf'); kpdf = os.path.join(d, f'{form}-key-answers.pdf')
     rep, krep, doc, kdoc = RT.print_pair(sh, kh, cap, pdf, kpdf, fc, design)
     npdf = os.path.join(d, f'{form}-key-notes.pdf')

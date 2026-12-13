@@ -20,3 +20,7 @@ Rendered with WeasyPrint and pdftoppm at 192 dpi (2x, the same as deviceScaleFac
 2. How the step check forms show on a rung (8a or 8b), and whether G4/G5 keep the two-part layout of mockup 7.
 3. The rest of mockups 1, 2, 3, 5, 6 as drawn (domain exam cards, unit pre on day 2, placement check once per strand).
 4. Later, after the domain exams are live: retire the UK termly and end-of-year papers K-5 (decision 7)?
+
+## Decisions from Tim
+
+- Dec 13: weekly quiz spot on the pacing timeline is **Option A**, a yellow "Weekly quiz" card as the last item of each week (after the STOP card when a unit ends that week), with buttons for the quiz, slides, key and key slides. Mockup: handoff/mockups/decisions/1a-weekly-quiz-card.png. Not wired yet: index.html waits for the other wiring answers.

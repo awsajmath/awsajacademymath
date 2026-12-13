@@ -1,0 +1,1526 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G4",
+ "slug": "quiz-path-measurement-g4",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g4/w01.pdf",
+     "key": "quiz-path-measurement-g4/w01-key.pdf",
+     "html": "quiz-path-measurement-g4/w01.html",
+     "key_html": "quiz-path-measurement-g4/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g4-perimeter-of-rectangles",
+       "id": "G4_Perimeter_of_rectangles",
+       "title": "Perimeter of rectangles"
+      },
+      {
+       "slug": "g4-area-of-rectangles",
+       "id": "G4_Area_of_rectangles",
+       "title": "Area of rectangles"
+      },
+      {
+       "slug": "g4-area-of-compound-shapes",
+       "id": "G4_Area_of_compound_shapes",
+       "title": "Area of compound shapes"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g4-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter of the rectangle.",
+       "form_prompt": "Find the perimeter of the rectangle. Perimeter = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "9 + 3 + 9 + 3 = 24 cm",
+       "answer_full": "9 + 3 + 9 + 3 = 24 cm",
+       "points": 1,
+       "help": "Find the perimeter of the rectangle.",
+       "read_aloud": "Find the perimeter of the rectangle.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "slug": "g4-perimeter-of-rectangles",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. Perimeter = ___ m",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "38",
+       "accept": [
+        "38"
+       ],
+       "paper_answer": "15 + 4 + 15 + 4 = 38 m",
+       "answer_full": "15 + 4 + 15 + 4 = 38 m",
+       "points": 1,
+       "help": "Find the perimeter.",
+       "read_aloud": "Find the perimeter.",
+       "model_boxes": false,
+       "answer_line": "Perimeter = ___ m",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "slug": "g4-perimeter-of-rectangles",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Each square is 1 square cm. Find the area.",
+       "form_prompt": "Each square is 1 square cm. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4; 12; 12",
+       "accept": [
+        "3; 4; 12; 12",
+        "3, 4, 12, 12"
+       ],
+       "paper_answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12. 12 square cm.",
+       "points": 1,
+       "help": "Each square is 1 square cm. Find the area. What numbers are missing in the number sentence?",
+       "read_aloud": "Each square is 1 square cm. Find the area. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ Area = ___ square cm",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "slug": "g4-area-of-rectangles",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "area"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 2; 10; 10",
+       "accept": [
+        "5; 2; 10; 10",
+        "5, 2, 10, 10"
+       ],
+       "paper_answer": "10 square cm",
+       "answer_full": "5 × 2 = 10. 10 square cm.",
+       "points": 1,
+       "help": "Find the area of the rectangle. What numbers are missing in the number sentence?",
+       "read_aloud": "Find the area of the rectangle. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ Area = ___ square cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "slug": "g4-area-of-rectangles",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Circle all the calculations that give the area of this shape.",
+       "form_prompt": "Circle all the calculations that give the area of this shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "7 × 3 + 3 × 5",
+        "7 × 8",
+        "7 × 8 − 4 × 5",
+        "3 × 8 + 4 × 3"
+       ],
+       "answer": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5",
+       "accept": [
+        "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5"
+       ],
+       "paper_answer": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5",
+       "answer_full": "3 × 8 + 4 × 3, 7 × 3 + 3 × 5, 7 × 8 − 4 × 5 (all 36)",
+       "points": 1,
+       "help": "Circle all the calculations that give the area of this shape. Is it 7 × 3 + 3 × 5, 7 × 8, 7 × 8 − 4 × 5 or 3 × 8 + 4 × 3?",
+       "read_aloud": "Circle all the calculations that give the area of this shape. Is it 7 × 3 + 3 × 5, 7 × 8, 7 × 8 − 4 × 5 or 3 × 8 + 4 × 3?",
+       "model_boxes": false,
+       "answer_line": "7 × 3 + 3 × 5 7 × 8 7 × 8 − 4 × 5 3 × 8 + 4 × 3",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "slug": "g4-area-of-compound-shapes",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
+       "form_prompt": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area. ___ m²",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "36",
+       "accept": [
+        "36"
+       ],
+       "paper_answer": "36 m²",
+       "answer_full": "36 m²",
+       "points": 1,
+       "help": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
+       "read_aloud": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
+       "model_boxes": false,
+       "answer_line": "___ m²",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "slug": "g4-area-of-compound-shapes",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g4/w02.pdf",
+     "key": "quiz-path-measurement-g4/w02-key.pdf",
+     "html": "quiz-path-measurement-g4/w02.html",
+     "key_html": "quiz-path-measurement-g4/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g4-line-plots-with-fractions",
+       "id": "G4_Line_plots_with_fractions",
+       "title": "Line plots with fractions"
+      },
+      {
+       "slug": "g4-kilograms-and-kilometres",
+       "id": "G4_Kilograms_and_kilometres",
+       "title": "Kilograms and kilometers"
+      },
+      {
+       "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+       "id": "G4_Customary_capacity",
+       "title": "Customary capacity: cups, pints, quarts and gallons"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g4-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7/8 − 3/8 = 4/8 inch",
+       "accept": [
+        "7/8 − 3/8 = 4/8 inch"
+       ],
+       "paper_answer": "7/8 − 3/8 = 4/8 inch",
+       "answer_full": "7/8 − 3/8 = 4/8 inch",
+       "points": 1,
+       "help": "Find the difference between the longest and the shortest.",
+       "read_aloud": "Find the difference between the longest and the shortest.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "slug": "g4-line-plots-with-fractions",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "diff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/8: 1 X",
+       "answer_full": "2/8: 1 X · 4/8: 3 X · 5/8: 1 X · 7/8: 1 X",
+       "points": 1,
+       "help": "Show the data on the line plot.",
+       "read_aloud": "Show the data on the line plot.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "slug": "g4-line-plots-with-fractions",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Circle the best estimate for the mass of a bag of rice.",
+       "form_prompt": "Circle the best estimate for the mass of a bag of rice.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 5 g",
+        "b) 5 kg",
+        "c) 500 kg",
+        "d) 5,000 kg"
+       ],
+       "answer": "b) 5 kg",
+       "accept": [
+        "b) 5 kg",
+        "b",
+        "5 kg"
+       ],
+       "paper_answer": "b) 5 kg",
+       "answer_full": "b) 5 kg",
+       "points": 1,
+       "help": "Circle the best estimate for the mass of a bag of rice. Is it a) 5 g, b) 5 kg, c) 500 kg or d) 5,000 kg?",
+       "read_aloud": "Circle the best estimate for the mass of a bag of rice. Is it a) 5 g, b) 5 kg, c) 500 kg or d) 5,000 kg?",
+       "model_boxes": false,
+       "answer_line": "a) 5 g b) 5 kg c) 500 kg d) 5,000 kg",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "slug": "g4-kilograms-and-kilometres",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Write 4,750 g in kg and g.",
+       "form_prompt": "Write 4,750 g in kg and g. 4,750 g = (a) ___ kg (b) ___ g Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 750",
+       "accept": [
+        "4; 750",
+        "4, 750"
+       ],
+       "paper_answer": "4 kg 750 g",
+       "answer_full": "4 kg 750 g",
+       "points": 1,
+       "help": "Write 4,750 g in kg and g.",
+       "read_aloud": "Write 4,750 g in kg and g.",
+       "model_boxes": false,
+       "answer_line": "4,750 g = ___ kg ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "slug": "g4-kilograms-and-kilometres",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Find how many pints are in 1 quart.",
+       "form_prompt": "Find how many pints are in 1 quart.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 pints",
+       "accept": [
+        "2 pints"
+       ],
+       "paper_answer": "2 pints",
+       "answer_full": "2 pints",
+       "points": 1,
+       "help": "Find how many pints are in 1 quart.",
+       "read_aloud": "Find how many pints are in 1 quart.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 4 pints to cups.",
+       "form_prompt": "Convert 4 pints to cups.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 cups",
+       "accept": [
+        "8 cups"
+       ],
+       "paper_answer": "8 cups",
+       "answer_full": "8 cups",
+       "points": 1,
+       "help": "Convert 4 pints to cups.",
+       "read_aloud": "Convert 4 pints to cups.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w02.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+        "week": "Week 2",
+        "problem": "You Do 2",
+        "helper": "eqs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g4/w03.pdf",
+     "key": "quiz-path-measurement-g4/w03-key.pdf",
+     "html": "quiz-path-measurement-g4/w03.html",
+     "key_html": "quiz-path-measurement-g4/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g4-convert-units-of-length",
+       "id": "G4_Convert_units_of_length",
+       "title": "Convert units of length"
+      },
+      {
+       "slug": "g4-convert-units-of-time",
+       "id": "G4_Convert_units_of_time",
+       "title": "Convert units of time"
+      },
+      {
+       "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+       "id": "G4_Customary_length_and_weight",
+       "title": "Customary length and weight - inches, feet, yards, ounces and pounds"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W03 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g4-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "True, False, True",
+       "answer_full": "True, False, True",
+       "points": 1,
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
+       "model_boxes": false,
+       "answer_line": "1 m = 1,000 mm True False 50 cm = 5 m True False 2 km = 2,000 m True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "slug": "g4-convert-units-of-length",
+        "week": "Week 3",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Order from shortest to longest.",
+       "form_prompt": "Order from shortest to longest. 2 m · 150 cm · 1,800 mm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "150; 1,800; 2",
+       "accept": [
+        "150; 1,800; 2",
+        "150; 1800; 2",
+        "150, 1,800, 2"
+       ],
+       "paper_answer": "150 cm, 1,800 mm, 2 m",
+       "answer_full": "150 cm, 1,800 mm, 2 m",
+       "points": 1,
+       "help": "Order from shortest to longest. What numbers are missing in the number sentence?",
+       "read_aloud": "Order from shortest to longest. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "2 m · 150 cm · 1,800 mm ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "slug": "g4-convert-units-of-length",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "What is the best estimate for a school day? Circle.",
+       "form_prompt": "What is the best estimate for a school day? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6 seconds",
+        "b) 6 minutes",
+        "c) 6 hours",
+        "d) 6 weeks"
+       ],
+       "answer": "c) 6 hours",
+       "accept": [
+        "c) 6 hours",
+        "c",
+        "6 hours"
+       ],
+       "paper_answer": "c) 6 hours",
+       "answer_full": "c) 6 hours",
+       "points": 1,
+       "help": "What is the best estimate for a school day? Circle. Is it a) 6 seconds, b) 6 minutes, c) 6 hours or d) 6 weeks?",
+       "read_aloud": "What is the best estimate for a school day? Circle. Is it a) 6 seconds, b) 6 minutes, c) 6 hours or d) 6 weeks?",
+       "model_boxes": false,
+       "answer_line": "a) 6 seconds b) 6 minutes c) 6 hours d) 6 weeks",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "slug": "g4-convert-units-of-time",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 7 minutes to seconds.",
+       "form_prompt": "Convert 7 minutes to seconds. 7 minutes = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "420",
+       "accept": [
+        "420"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420",
+       "points": 1,
+       "help": "Convert 7 minutes to seconds.",
+       "read_aloud": "Convert 7 minutes to seconds.",
+       "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "slug": "g4-convert-units-of-time",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Compare. Circle >, < or =.",
+       "form_prompt": "Compare. Circle >, < or =.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        ">",
+        "<",
+        "="
+       ],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "<",
+       "answer_full": "< (3 pounds = 48 ounces)",
+       "points": 1,
+       "help": "Compare. Circle >, < or =. Is it >, < or =?",
+       "read_aloud": "Compare. Circle >, < or =. Is it >, < or =?",
+       "model_boxes": false,
+       "answer_line": "3 pounds ○ 50 ounces > < =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Complete the table.",
+       "read_aloud": "Complete the table.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g4/w04.pdf",
+     "key": "quiz-path-measurement-g4/w04-key.pdf",
+     "html": "quiz-path-measurement-g4/w04.html",
+     "key_html": "quiz-path-measurement-g4/w04-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+       "id": "G4_Measurement_word_problems",
+       "title": "Measurement word problems: distance, time, mass, money and capacity"
+      },
+      {
+       "slug": "g4-calculate-with-timetables",
+       "id": "G4_Calculate_with_timetables",
+       "title": "Calculate with timetables"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 10,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g4 W04 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g4-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "1 apple has a mass of 150 g. Find the mass of 4 apples. How many g?",
+       "read_aloud": "1 apple has a mass of 150 g. Find the mass of 4 apples. How many g?",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "6:55",
+       "accept": [
+        "6:55"
+       ],
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
+       "points": 1,
+       "help": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "read_aloud": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
+       "form_prompt": "1 notebook costs QR 2.50. Find the cost of 3 notebooks. QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "QR 7.50",
+       "answer_full": "QR 7.50",
+       "points": 1,
+       "help": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
+       "read_aloud": "1 notebook costs QR 2.50. Find the cost of 3 notebooks.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w04.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "tag"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.",
+       "form_prompt": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is. The lesson is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "25 + 20 = 45 minutes",
+       "answer_full": "25 + 20 = 45 minutes",
+       "points": 1,
+       "help": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.",
+       "read_aloud": "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.",
+       "model_boxes": false,
+       "answer_line": "The lesson is ___ minutes.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "slug": "g4-calculate-with-timetables",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.",
+       "form_prompt": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium. The duration is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "09:50 to 10:35: 10 + 35 = 45 minutes",
+       "answer_full": "09:50 to 10:35: 10 + 35 = 45 minutes",
+       "points": 1,
+       "help": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.",
+       "read_aloud": "Use the metro timetable. Find how long Train 1 takes from Al Wakra to the Stadium.",
+       "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "slug": "g4-calculate-with-timetables",
+        "week": "Week 4",
+        "problem": "You Do 4",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g4-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 17",
+       "accept": [
+        "1; 17",
+        "1, 17"
+       ],
+       "paper_answer": "1 h 17 min",
+       "answer_full": "1 h 17 min",
+       "points": 1,
+       "help": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "read_aloud": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g4/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "slug": "g4-calculate-with-timetables",
+        "week": "Week 4",
+        "problem": "Exit ticket 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "measurement",
+ "strand_name": "Measurement",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g4-perimeter-of-rectilinear-shapes",
+  "g4-perimeter-of-polygons",
+  "g4-estimate-area",
+  "g4-millimetres-and-millilitres",
+  "g4-convert-between-metric-and-imperial-units",
+  "g4-estimate-capacity"
+ ],
+ "left_out": []
+}

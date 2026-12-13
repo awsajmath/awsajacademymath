@@ -1052,14 +1052,13 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral and parallelogram and rhombus",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
         "quadrilateral",
-        "parallelogram",
-        "rhombus"
+        "parallelogram"
        ],
-       "paper_answer": "quadrilateral and parallelogram and rhombus",
-       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
+       "paper_answer": "quadrilateral and parallelogram",
+       "answer_full": "quadrilateral and parallelogram (rectangle = any 4-sided shape is a rectangle (a parallelogram needs no right angles); rhombus = any slanted shape is a rhombus (a rhombus needs 4 equal sides); square = a square needs 4 equal sides and 4 right angles)",
        "points": 1,
        "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -1081,8 +1080,9 @@
        "numbers_changed": {},
        "multi": true,
        "mistakes": {
-        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
-        "square": "equal sides make it a square (a square also needs right angles)"
+        "rectangle": "any 4-sided shape is a rectangle (a parallelogram needs no right angles)",
+        "rhombus": "any slanted shape is a rhombus (a rhombus needs 4 equal sides)",
+        "square": "a square needs 4 equal sides and 4 right angles"
        },
        "pacings": [
         "S",

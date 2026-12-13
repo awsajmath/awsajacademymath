@@ -14,6 +14,7 @@ python3 "$S/overlay.py" "$B" "$R"
 cd "$B"
 for x in .github .gitignore .assetsignore deploy-cloudflare.bat deploy-log.txt node_modules; do [ -e "$x" ] && mv "$x" "$S/excluded-$(date +%s)-$x"; done
 find . \( -name '*.bundle' -o -name '*.lock' \) -exec mv {} "$S/" \;
+rm -rf lessons/tests/quiz-*   # weekly quizzes: in git only until Tim picks how the site serves them (file limit)
 rm -rf lessons/tests/*/img      # drawn-only Form pictures: the Forms use the paper cut-outs (lessons/tests/*/paper), so these stay in git only
 N=$(find . -type f | wc -l); echo "files $N big $(find . -type f -size +25M | wc -l)"; [ "$N" -le 19000 ] || { echo "too many files: $N"; exit 1; }
 cd /tmp && timeout 900 npx -y wrangler@4.160.0 deploy --name awsaj-math --assets "$B" --compatibility-date 2026-11-01 2>&1 | grep -E "Success|Deployed|Version ID|rror"

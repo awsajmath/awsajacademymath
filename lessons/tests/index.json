@@ -8333,7 +8333,7 @@
     "pages": {
      "pre": 2,
      "post": 2,
-     "postb": 3
+     "postb": 2
     }
    },
    {
@@ -8368,7 +8368,7 @@
      }
     },
     "pages": {
-     "pre": 5,
+     "pre": 4,
      "post": 3,
      "postb": 3
     }
@@ -8402,8 +8402,8 @@
      }
     },
     "pages": {
-     "pre": 3,
-     "post": 3,
+     "pre": 2,
+     "post": 2,
      "postb": 2
     }
    },
@@ -8440,8 +8440,8 @@
      }
     },
     "pages": {
-     "pre": 5,
-     "post": 5,
+     "pre": 4,
+     "post": 4,
      "postb": 4
     }
    },
@@ -8545,7 +8545,7 @@
     },
     "pages": {
      "pre": 3,
-     "post": 3,
+     "post": 2,
      "postb": 3
     }
    },
@@ -8619,7 +8619,7 @@
     },
     "pages": {
      "pre": 4,
-     "post": 6,
+     "post": 5,
      "postb": 5
     }
    },
@@ -8906,7 +8906,7 @@
     "pages": {
      "pre": 5,
      "post": 6,
-     "postb": 6
+     "postb": 5
     }
    },
    {
@@ -9367,8 +9367,8 @@
      }
     },
     "pages": {
-     "pre": 4,
-     "post": 4,
+     "pre": 3,
+     "post": 3,
      "postb": 4
     }
    },
@@ -9627,7 +9627,7 @@
     "pages": {
      "pre": 5,
      "post": 3,
-     "postb": 5
+     "postb": 4
     }
    },
    {
@@ -10088,39 +10088,39 @@
     "warn": 4
    },
    "counting-place-value": {
-    "pages": 7,
+    "pages": 6,
     "fail": [],
     "warn": 7
    },
    "addition-subtraction": {
     "pages": 7,
     "fail": [],
-    "warn": 5
+    "warn": 4
    },
    "multiplication-division-operations": {
-    "pages": 8,
+    "pages": 7,
     "fail": [],
-    "warn": 11
+    "warn": 6
    },
    "fractions-decimals-percentages": {
-    "pages": 6,
+    "pages": 7,
     "fail": [],
-    "warn": 1
+    "warn": 3
    },
    "geometry": {
     "pages": 6,
     "fail": [],
-    "warn": 3
+    "warn": 4
    },
    "statistics-data": {
-    "pages": 6,
+    "pages": 5,
     "fail": [],
-    "warn": 2
+    "warn": 1
    },
    "operations-algebra": {
     "pages": 6,
     "fail": [],
-    "warn": 6
+    "warn": 7
    }
   },
   "about": "Placement checks (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, 3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each strand by grade (units.json), for the unit assessment links on the pathway pages.",
@@ -10346,12 +10346,12 @@
     "slug": "counting-place-value",
     "strand": "Counting and Place Value",
     "files": {
-     "A_pages": 7,
+     "A_pages": 6,
      "A": "strand-counting-place-value/A.pdf",
      "A_key": "strand-counting-place-value/A-key.pdf",
      "A_html": "strand-counting-place-value/A.html",
      "A_key_html": "strand-counting-place-value/A-key.html",
-     "B_pages": 7,
+     "B_pages": 6,
      "B": "strand-counting-place-value/B.pdf",
      "B_key": "strand-counting-place-value/B-key.pdf",
      "B_html": "strand-counting-place-value/B.html",
@@ -10406,7 +10406,7 @@
      "A_key": "strand-multiplication-division-operations/A-key.pdf",
      "A_html": "strand-multiplication-division-operations/A.html",
      "A_key_html": "strand-multiplication-division-operations/A-key.html",
-     "B_pages": 8,
+     "B_pages": 7,
      "B": "strand-multiplication-division-operations/B.pdf",
      "B_key": "strand-multiplication-division-operations/B-key.pdf",
      "B_html": "strand-multiplication-division-operations/B.html",
@@ -10434,13 +10434,13 @@
      "A_key": "strand-fractions-decimals-percentages/A-key.pdf",
      "A_html": "strand-fractions-decimals-percentages/A.html",
      "A_key_html": "strand-fractions-decimals-percentages/A-key.html",
-     "B_pages": 6,
+     "B_pages": 7,
      "B": "strand-fractions-decimals-percentages/B.pdf",
      "B_key": "strand-fractions-decimals-percentages/B-key.pdf",
      "B_html": "strand-fractions-decimals-percentages/B.html",
      "B_key_html": "strand-fractions-decimals-percentages/B-key.html",
      "images": "strand-fractions-decimals-percentages/img/",
-     "image_count": 35,
+     "image_count": 36,
      "items": "strand-fractions-decimals-percentages/items.json"
     },
     "grades": [
@@ -10495,7 +10495,7 @@
      "B_html": "strand-geometry/B.html",
      "B_key_html": "strand-geometry/B-key.html",
      "images": "strand-geometry/img/",
-     "image_count": 40,
+     "image_count": 38,
      "items": "strand-geometry/items.json"
     },
     "grades": [
@@ -10517,7 +10517,7 @@
      "A_key": "strand-statistics-data/A-key.pdf",
      "A_html": "strand-statistics-data/A.html",
      "A_key_html": "strand-statistics-data/A-key.html",
-     "B_pages": 6,
+     "B_pages": 5,
      "B": "strand-statistics-data/B.pdf",
      "B_key": "strand-statistics-data/B-key.pdf",
      "B_html": "strand-statistics-data/B.html",

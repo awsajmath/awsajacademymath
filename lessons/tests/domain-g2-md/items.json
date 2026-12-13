@@ -350,7 +350,7 @@
      "codes": [
       "2.MD.C.8"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -364,7 +364,7 @@
      "codes": [
       "2.MD.C.8"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -700,7 +700,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Find change (riyals and dirhams)\" (G2_Find_change, W19) has no problem that makes an assessment item"
+      "msg": "\"Subtract money (riyals and dirhams)\" (G2_Subtract_money, W19) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -1369,43 +1369,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Subtract the money.",
-       "form_prompt": "Subtract the money. QR 5 and 70 dh − QR 3 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "A ball costs QR 2. You pay with a QR 10 note. How much change?",
+       "form_prompt": "A ball costs QR 2. You pay with a QR 10 note. How much change? QR 10 − QR 2 = QR ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 40",
+       "answer": "8",
        "accept": [
-        "2; 40",
-        "2, 40"
+        "8"
        ],
-       "paper_answer": "QR 2 and 40 dh",
-       "answer_full": "QR 2 and 40 dh",
+       "paper_answer": "QR 8",
+       "answer_full": "QR 8",
        "points": 1,
-       "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 70 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A ball costs QR 2. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 2 = QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A ball costs QR 2. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 2 = QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 5 and 70 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "answer_line": "QR 10 − QR 2 = QR ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-12.png",
        "source_lesson": {
-        "id": "G2_Subtract_money",
-        "title": "Subtract money (riyals and dirhams)",
-        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
         "week": "W19",
         "problem": "You Do 1",
-        "helper": "",
-        "slug": "g2-subtract-money-us-dollars-cents"
+        "helper": "shop",
+        "slug": "g2-find-change-us-dollars-cents"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3",
-        "7": "5",
-        "40": "30",
-        "90": "70",
-        "3": "2",
-        "50": "40"
+        "4": "2",
+        "6": "8"
        },
        "pacings": [
         "S",
@@ -2118,42 +2113,38 @@
        ],
        "review": false,
        "ccss_label": "2.MD.C.8",
-       "prompt": "Subtract the money.",
-       "form_prompt": "Subtract the money. QR 5 and 80 dh − QR 3 and 30 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "A ball costs QR 3. You pay with a QR 10 note. How much change?",
+       "form_prompt": "A ball costs QR 3. You pay with a QR 10 note. How much change? QR 10 − QR 3 = QR ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 50",
+       "answer": "7",
        "accept": [
-        "2; 50",
-        "2, 50"
+        "7"
        ],
-       "paper_answer": "QR 2 and 50 dh",
-       "answer_full": "QR 2 and 50 dh",
+       "paper_answer": "QR 7",
+       "answer_full": "QR 7",
        "points": 1,
-       "help": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract the money.\" Read the answer line: \"QR 5 and 80 dh − QR 3 and 30 dh = QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A ball costs QR 3. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 3 = QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A ball costs QR 3. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 3 = QR blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 5 and 80 dh − QR 3 and 30 dh = QR ___ and ___ dh",
+       "answer_line": "QR 10 − QR 3 = QR ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-12.png",
        "source_lesson": {
-        "id": "G2_Subtract_money",
-        "title": "Subtract money (riyals and dirhams)",
-        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
         "week": "W19",
         "problem": "You Do 1",
-        "helper": "",
-        "slug": "g2-subtract-money-us-dollars-cents"
+        "helper": "shop",
+        "slug": "g2-find-change-us-dollars-cents"
        },
        "how": "numbers changed",
        "numbers_changed": {
         "4": "3",
-        "7": "5",
-        "40": "30",
-        "90": "80",
-        "3": "2"
+        "6": "7"
        },
        "pacings": [
         "S",

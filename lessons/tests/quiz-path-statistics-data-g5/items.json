@@ -1,0 +1,418 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G5",
+ "slug": "quiz-path-statistics-data-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "subtitle": "Statistics and data pathway · review day",
+     "paper": "quiz-path-statistics-data-g5/w01.pdf",
+     "key": "quiz-path-statistics-data-g5/w01-key.pdf",
+     "html": "quiz-path-statistics-data-g5/w01.html",
+     "key_html": "quiz-path-statistics-data-g5/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g5-the-mean",
+       "id": "G5_The_mean",
+       "title": "The mean"
+      },
+      {
+       "slug": "g5-line-graphs",
+       "id": "G5_Line_graphs",
+       "title": "Line graphs"
+      },
+      {
+       "slug": "g5-dual-bar-charts",
+       "id": "G5_Dual_bar_charts",
+       "title": "Dual bar charts"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-path-statistics-data-g5-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 3 numbers is 21. What is their total?",
+       "form_prompt": "The mean of 3 numbers is 21. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "63",
+       "accept": [
+        "63"
+       ],
+       "paper_answer": "63",
+       "answer_full": "63",
+       "points": 1,
+       "help": "The mean of 3 numbers is 21. What is their total?",
+       "read_aloud": "The mean of 3 numbers is 21. What is their total?",
+       "model_boxes": false,
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "slug": "g5-the-mean",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "4": "3",
+        "11": "21",
+        "44": "63"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "The mean of 2 numbers is 31. What is their total?",
+       "form_prompt": "The mean of 2 numbers is 31. What is their total? Total = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "62",
+       "accept": [
+        "62"
+       ],
+       "paper_answer": "62",
+       "answer_full": "62",
+       "points": 1,
+       "help": "The mean of 2 numbers is 31. What is their total?",
+       "read_aloud": "The mean of 2 numbers is 31. What is their total?",
+       "model_boxes": false,
+       "answer_line": "Total = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "slug": "g5-the-mean",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "4": "2",
+        "11": "31",
+        "44": "62"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Circle when the tank stops losing water.",
+       "form_prompt": "Circle when the tank stops losing water.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) from 0 to 1 minute",
+        "b) from 2 to 3 minutes",
+        "c) from 4 to 5 minutes"
+       ],
+       "answer": "b) from 2 to 3 minutes",
+       "accept": [
+        "b) from 2 to 3 minutes",
+        "b",
+        "from 2 to 3 minutes"
+       ],
+       "paper_answer": "b) from 2 to 3 minutes",
+       "answer_full": "b) from 2 to 3 minutes",
+       "points": 1,
+       "help": "Circle when the tank stops losing water.",
+       "read_aloud": "Circle when the tank stops losing water.",
+       "model_boxes": false,
+       "answer_line": "a) from 0 to 1 minute b) from 2 to 3 minutes c) from 4 to 5 minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Circle the month when London is 15°C.",
+       "form_prompt": "Circle the month when London is 15°C.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) February",
+        "b) April",
+        "c) June"
+       ],
+       "answer": "b) April",
+       "accept": [
+        "b) April",
+        "b",
+        "April",
+        "b) april"
+       ],
+       "paper_answer": "b) April",
+       "answer_full": "b) April",
+       "points": 1,
+       "help": "Circle the month when London is 15°C. Is it a) February, b) April or c) June?",
+       "read_aloud": "Circle the month when London is 15°C. Is it a) February, b) April or c) June?",
+       "model_boxes": false,
+       "answer_line": "a) February b) April c) June",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Which sport did the most Grade 5 students choose? Circle one.",
+       "form_prompt": "Which sport did the most Grade 5 students choose? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Football",
+        "Basketball",
+        "Swimming",
+        "Running"
+       ],
+       "answer": "Basketball",
+       "accept": [
+        "Basketball",
+        "basketball"
+       ],
+       "paper_answer": "Basketball",
+       "answer_full": "Basketball",
+       "points": 1,
+       "help": "Which sport did the most Grade 5 students choose? Circle one. Is it Football, Basketball, Swimming or Running?",
+       "read_aloud": "Which sport did the most Grade 5 students choose? Circle one. Is it Football, Basketball, Swimming or Running?",
+       "model_boxes": false,
+       "answer_line": "Football Basketball Swimming Running",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "slug": "g5-dual-bar-charts",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "SPORT"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more Grade 4 than Grade 5 students chose swimming?",
+       "form_prompt": "How many more Grade 4 than Grade 5 students chose swimming? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (10 − 6)",
+       "points": 1,
+       "help": "How many more Grade 4 than Grade 5 students chose swimming? How many more students?",
+       "read_aloud": "How many more Grade 4 than Grade 5 students chose swimming? How many more students?",
+       "model_boxes": false,
+       "answer_line": "___ more students",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "slug": "g5-dual-bar-charts",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "SPORT"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "statistics-data",
+ "strand_name": "Statistics and Data",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

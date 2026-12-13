@@ -77,25 +77,25 @@
     "level": "WARN",
     "where": "STRAND.fractions-decimals-percentages.G1 Step A 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
+    "msg": "no number to change: You Do 3 of G1_Find_a_half as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.fractions-decimals-percentages.G1 Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G1_Unit_fractions as the lesson has it"
+    "msg": "no number to change: You Do 6 of G1_Find_a_quarter as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.fractions-decimals-percentages.G1 Step B 2",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
+    "msg": "no number to change: You Do 6 of G1_Find_a_half as the lesson has it"
    },
    {
     "level": "WARN",
     "where": "STRAND.fractions-decimals-percentages.G1 Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G1_Unit_fractions as the lesson has it"
+    "msg": "no number to change: You Do 6 of G1_Find_a_quarter as the lesson has it"
    },
    {
     "level": "WARN",
@@ -179,7 +179,7 @@
     "level": "WARN",
     "where": "STRAND.fractions-decimals-percentages.G4 Step A 3",
     "rule": "numbers",
-    "msg": "no number to change: You Do 5 of G4_Subtract_fractions as the lesson has it"
+    "msg": "no number to change: You Do 8 of G4_Add_two_mixed_numbers as the lesson has it"
    },
    {
     "level": "WARN",
@@ -191,7 +191,7 @@
     "level": "WARN",
     "where": "STRAND.fractions-decimals-percentages.G4 Step B 3",
     "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G4_Subtract_fractions as the lesson has it"
+    "msg": "no number to change: You Do 8 of G4_Add_two_mixed_numbers as the lesson has it"
    }
   ]
  },
@@ -347,30 +347,35 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
        "form": "as on paper",
-       "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "1 part colored",
-       "accept": [
-        "1 part colored"
+       "help": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one whole\", \"B. one half\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "A. one whole",
+        "B. one half",
+        "C. one quarter"
        ],
-       "paper_answer": "1 part colored",
-       "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer": "B. one half",
+       "accept": [
+        "B. one half",
+        "b. one half"
+       ],
+       "paper_answer": "B. one half",
+       "read_aloud": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one whole\", \"B. one half\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-A-2.png",
-       "step": "g1-recognise-a-quarter",
-       "step_title": "Recognize a quarter",
+       "step": "g1-find-a-half",
+       "step_title": "Find a half",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Recognise_a_quarter",
-        "title": "Recognize a quarter",
-        "url": "/lessons/g1-recognise-a-quarter/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Find_a_half",
+        "title": "Find a half",
+        "url": "/lessons/g1-find-a-half/",
+        "problem": "You Do 3"
        }
       },
       {
@@ -379,30 +384,36 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "3 equal parts. 1 part is shaded. Write the fraction.",
-       "form_prompt": "3 equal parts. 1 part is shaded. Write the fraction. 1 ___",
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
        "form": "as on paper",
-       "help": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "/3",
-       "accept": [
-        "/3"
+       "help": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one quarter\", \"B. two quarters\", \"C. one half\", \"D. one whole\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "A. one quarter",
+        "B. two quarters",
+        "C. one half",
+        "D. one whole"
        ],
-       "paper_answer": "1/3",
-       "read_aloud": "Say: \"3 equal parts. 1 part is shaded. Write the fraction.\" Point to the picture. Read the answer line: \"1 blank\". Do not read out numbers that are only in the picture.",
+       "answer": "A. one quarter",
+       "accept": [
+        "A. one quarter",
+        "a. one quarter"
+       ],
+       "paper_answer": "A. one quarter",
+       "read_aloud": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one quarter\", \"B. two quarters\", \"C. one half\", \"D. one whole\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-A-3.png",
-       "step": "g1-unit-fractions",
-       "step_title": "Unit fractions",
+       "step": "g1-find-a-quarter",
+       "step_title": "Find a quarter",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Unit_fractions",
-        "title": "Unit fractions",
-        "url": "/lessons/g1-unit-fractions/",
-        "problem": "Exit ticket 1"
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "problem": "You Do 6"
        }
       }
      ]
@@ -688,34 +699,30 @@
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "True or false?",
-       "form_prompt": "True or false?",
+       "prompt": "Find the missing mixed number.",
+       "form_prompt": "Find the missing mixed number.",
        "form": "as on paper",
-       "help": "Say: \"True or false?\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "False",
+       "help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3 2/5",
        "accept": [
-        "False",
-        "false"
+        "3 2/5"
        ],
-       "paper_answer": "False",
-       "read_aloud": "Say: \"True or false?\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "3 2/5",
+       "read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-A-3.png",
-       "step": "g4-subtract-fractions",
-       "step_title": "Subtract fractions",
+       "step": "g4-add-two-mixed-numbers",
+       "step_title": "Add two mixed numbers",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G4_Subtract_fractions",
-        "title": "Subtract fractions",
-        "url": "/lessons/g4-subtract-fractions/",
-        "problem": "You Do 5"
+        "id": "G4_Add_two_mixed_numbers",
+        "title": "Add two mixed numbers",
+        "url": "/lessons/g4-add-two-mixed-numbers/",
+        "problem": "You Do 8"
        }
       }
      ]
@@ -763,61 +770,61 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 5.3 × 5.",
-       "form_prompt": "Use the column method. Work out 5.3 × 5. 5.3 × 5 = ___",
+       "prompt": "Use the place value chart. 12.55 + 5.12 = ?",
+       "form_prompt": "Use the place value chart. 12.55 + 5.12 = ? 12.55 + 5.12 = ___",
        "form": "as on paper",
-       "help": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the place value chart. 12.55 + 5.12 = ?\" Point to the picture. Read the answer line: \"12.55 + 5.12 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "26.5",
+       "answer": "17.67",
        "accept": [
-        "26.5"
+        "17.67"
        ],
-       "paper_answer": "26.5",
-       "read_aloud": "Say: \"Use the column method. Work out 5.3 × 5.\" Point to the picture. Read the answer line: \"5.3 × 5 = blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "17.67",
+       "read_aloud": "Say: \"Use the place value chart. 12.55 + 5.12 = ?\" Point to the picture. Read the answer line: \"12.55 + 5.12 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-A-2.png",
-       "step": "g5-multiply-decimals-by-integers",
-       "step_title": "Multiply decimals by integers",
+       "step": "g5-add-and-subtract-decimals",
+       "step_title": "Add and subtract decimals",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G5_Multiply_decimals_by_integers",
-        "title": "Multiply decimals by integers",
-        "url": "/lessons/g5-multiply-decimals-by-integers/",
-        "problem": "Exit ticket 1"
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "problem": "You Do 1"
        }
       },
       {
        "id": "STRAND_fractions-decimals-percentages_G5-rung-A-3",
        "n": 18,
        "ccss": [
-        "5.NF.B.6"
+        "5.NF.B.3"
        ],
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 4/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
+       "prompt": "Write each division as a fraction.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 8 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "help": "Say: \"Find the answer.\" Read the answer line: \"4/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "1/5",
+       "answer": "3/8",
        "accept": [
-        "1/5"
+        "3/8"
        ],
-       "paper_answer": "1/5",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"4/5 ÷ 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
+       "paper_answer": "3/8",
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 8 = blank / 5 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-A-3.png",
-       "step": "g5-mixed-questions-with-fractions",
-       "step_title": "Mixed questions with fractions",
+       "step": "g5-fractions-as-division",
+       "step_title": "Fractions as division",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
         "problem": "You Do 2"
        }
       }
@@ -979,31 +986,30 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Does this show a quarter? Circle.",
-       "form_prompt": "Does this show a quarter? Circle.",
-       "form": "as on paper",
-       "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Circle all the shapes with half shaded.",
+       "form_prompt": "Circle all the shapes with half shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle all the shapes with half shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "No",
+       "answer": "1",
        "accept": [
-        "No",
-        "no"
+        "1"
        ],
-       "paper_answer": "No",
-       "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "paper_answer": "A and C",
+       "read_aloud": "Say: \"Circle all the shapes with half shaded.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-B-2.png",
-       "step": "g1-recognise-a-quarter",
-       "step_title": "Recognize a quarter",
+       "step": "g1-find-a-half",
+       "step_title": "Find a half",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Recognise_a_quarter",
-        "title": "Recognize a quarter",
-        "url": "/lessons/g1-recognise-a-quarter/",
-        "problem": "Exit ticket 2"
+        "id": "G1_Find_a_half",
+        "title": "Find a half",
+        "url": "/lessons/g1-find-a-half/",
+        "problem": "You Do 6"
        }
       },
       {
@@ -1012,30 +1018,36 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle the unit fractions.",
-       "form_prompt": "Circle the unit fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
+       "form": "as on paper",
+       "help": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one quarter\", \"B. two quarters\", \"C. one half\", \"D. one whole\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "A. one quarter",
+        "B. two quarters",
+        "C. one half",
+        "D. one whole"
        ],
-       "paper_answer": "1/2 and 1/4",
-       "read_aloud": "Say: \"Circle the unit fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "answer": "A. one quarter",
+       "accept": [
+        "A. one quarter",
+        "a. one quarter"
+       ],
+       "paper_answer": "A. one quarter",
+       "read_aloud": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one quarter\", \"B. two quarters\", \"C. one half\", \"D. one whole\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-B-3.png",
-       "step": "g1-unit-fractions",
-       "step_title": "Unit fractions",
+       "step": "g1-find-a-quarter",
+       "step_title": "Find a quarter",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G1_Unit_fractions",
-        "title": "Unit fractions",
-        "url": "/lessons/g1-unit-fractions/",
-        "problem": "Exit ticket 2"
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "problem": "You Do 6"
        }
       }
      ]
@@ -1330,31 +1342,30 @@
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Explain why 3/5 − 1/10 is not 2/5.",
-       "form_prompt": "Explain why 3/5 − 1/10 is not 2/5.",
+       "prompt": "Find the missing mixed number.",
+       "form_prompt": "Find the missing mixed number.",
        "form": "as on paper",
-       "help": "Say: \"Explain why 3/5 − 1/10 is not 2/5.\" Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "The parts are different sizes",
+       "answer": "3 2/5",
        "accept": [
-        "The parts are different sizes",
-        "the parts are different sizes"
+        "3 2/5"
        ],
-       "paper_answer": "The parts are different sizes",
-       "read_aloud": "Say: \"Explain why 3/5 − 1/10 is not 2/5.\" Do not read out numbers that are only in the picture.",
+       "paper_answer": "3 2/5",
+       "read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "step": "g4-subtract-fractions",
-       "step_title": "Subtract fractions",
+       "picture": true,
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-B-3.png",
+       "step": "g4-add-two-mixed-numbers",
+       "step_title": "Add two mixed numbers",
        "role": "critical step",
        "how": "as in the lesson, no number to change",
        "source_lesson": {
-        "id": "G4_Subtract_fractions",
-        "title": "Subtract fractions",
-        "url": "/lessons/g4-subtract-fractions/",
-        "problem": "Exit ticket 2"
+        "id": "G4_Add_two_mixed_numbers",
+        "title": "Add two mixed numbers",
+        "url": "/lessons/g4-add-two-mixed-numbers/",
+        "problem": "You Do 8"
        }
       }
      ]
@@ -1402,61 +1413,61 @@
        "ccss": [
         "5.NBT.B.7"
        ],
-       "prompt": "Use the column method. Work out 6.3 × 6.",
-       "form_prompt": "Use the column method. Work out 6.3 × 6. 6.3 × 6 = ___",
+       "prompt": "Use the place value chart. 12.25 + 5.12 = ?",
+       "form_prompt": "Use the place value chart. 12.25 + 5.12 = ? 12.25 + 5.12 = ___",
        "form": "as on paper",
-       "help": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the place value chart. 12.25 + 5.12 = ?\" Point to the picture. Read the answer line: \"12.25 + 5.12 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "37.8",
+       "answer": "17.37",
        "accept": [
-        "37.8"
+        "17.37"
        ],
-       "paper_answer": "37.8",
-       "read_aloud": "Say: \"Use the column method. Work out 6.3 × 6.\" Point to the picture. Read the answer line: \"6.3 × 6 = blank\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "17.37",
+       "read_aloud": "Say: \"Use the place value chart. 12.25 + 5.12 = ?\" Point to the picture. Read the answer line: \"12.25 + 5.12 = blank\". Do not read out numbers that are only in the picture.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-B-2.png",
-       "step": "g5-multiply-decimals-by-integers",
-       "step_title": "Multiply decimals by integers",
+       "step": "g5-add-and-subtract-decimals",
+       "step_title": "Add and subtract decimals",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G5_Multiply_decimals_by_integers",
-        "title": "Multiply decimals by integers",
-        "url": "/lessons/g5-multiply-decimals-by-integers/",
-        "problem": "Exit ticket 1"
+        "id": "G5_Add_and_subtract_decimals",
+        "title": "Add and subtract decimals",
+        "url": "/lessons/g5-add-and-subtract-decimals/",
+        "problem": "You Do 1"
        }
       },
       {
        "id": "STRAND_fractions-decimals-percentages_G5-rung-B-3",
        "n": 18,
        "ccss": [
-        "5.NF.B.6"
+        "5.NF.B.3"
        ],
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 2/3 ÷ 2 = (a) ___ / Type the answers in order, with a ; between them.",
+       "prompt": "Write each division as a fraction.",
+       "form_prompt": "Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "help": "Say: \"Find the answer.\" Read the answer line: \"2/3 ÷ 2 = blank /\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank / 6 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "1/3",
+       "answer": "3/9",
        "accept": [
-        "1/3"
+        "3/9"
        ],
-       "paper_answer": "1/3",
-       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"2/3 ÷ 2 = blank /\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
+       "paper_answer": "3/9",
+       "read_aloud": "Say: \"Write each division as a fraction.\" Read the answer line: \"3 ÷ 9 = blank / 6 ÷ 10 = blank /\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
        "picture": false,
        "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-B-3.png",
-       "step": "g5-mixed-questions-with-fractions",
-       "step_title": "Mixed questions with fractions",
+       "step": "g5-fractions-as-division",
+       "step_title": "Fractions as division",
        "role": "critical step",
        "how": "numbers changed",
        "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
         "problem": "You Do 2"
        }
       }
