@@ -1,6 +1,6 @@
 # Printable materials: to-do after the top 15
 
-Built (top 15, Ana's order): two-color counters, linking cubes, base 10 (rods, units, flats), ten frames, number line strips, number tracks, hundred / 120 chart, place value mats, part-whole mat, digit and sign cards, Qatar coins and notes, paper clock, fraction strips, 25 cm ruler strips, square tiles and grid paper. Code: `lessons/_kit/materials/printables.js`.
+Built (top 15, Ana's order): two-color counters, linking cubes, base 10 (rods, units, flats), ten frames, number line strips, number tracks, hundred / 120 chart, place value mats, part-whole mat, digit and sign cards, Qatar coins and notes, paper clock, fraction strips, 25 cm ruler strips, square tiles and grid paper. Code: `lessons/materials/printables.js`.
 
 Next, in this order (Ana's list first, then by how many lessons use it):
 
