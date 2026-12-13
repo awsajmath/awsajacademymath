@@ -248,6 +248,12 @@
     }
     return { say: say.map(x => String(x).trim()).filter(Boolean), ans: String(ans).trim() };
   }
+  function fitKnow(box, lines) {   // 3 or more lines: smaller words; then shrink until the card is inside the Steps
+    const note = box.querySelector('.ps-big .ps-note.cpa-know'); if (!note) return;
+    note.style.fontSize = lines > 3 ? '.78em' : lines > 2 ? '.88em' : '';
+    let n = 0; const room = () => { const r = note.getBoundingClientRect(), b = box.getBoundingClientRect(); return r.bottom <= b.bottom - 8; };
+    (function step() { if (!note.isConnected || n++ > 8 || room()) return; note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .9) + 'px'; requestAnimationFrame(step); })();
+  }
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
@@ -268,6 +274,7 @@
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;
     box.dataset.step = String(N);
     stageRow(st, show, 'know');
+    fitKnow(box, say.length + (ans ? 1 : 0));
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
   }
 
