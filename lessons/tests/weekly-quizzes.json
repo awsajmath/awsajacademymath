@@ -5,15 +5,15 @@
   "quizzes": 760,
   "questions": 3787,
   "week": 2601,
-  "as_is": 2920,
+  "as_is": 2915,
   "same_question": 483,
   "new_problem": 3258,
   "gate_fail": 0,
-  "gate_warn": 4248,
+  "gate_warn": 4243,
   "layout_fail": 0,
-  "layout_warn": 1335,
+  "layout_warn": 1322,
   "review": 1186,
-  "numbers": 867,
+  "numbers": 872,
   "same_problem": 46
  },
  "quizzes": [
@@ -6727,7 +6727,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -6762,7 +6762,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -7621,7 +7621,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -8459,7 +8459,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -8532,7 +8532,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },

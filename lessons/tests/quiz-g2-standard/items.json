@@ -4176,10 +4176,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 2; · 2; 2; 2; 2; 8",
+       "answer": "4; 2; 2; 2; 2; 2; 8",
        "accept": [
-        "4; 2; · 2; 2; 2; 2; 8",
-        "4, 2, · 2, 2, 2, 2, 8"
+        "4; 2; 2; 2; 2; 2; 8",
+        "4, 2, 2, 2, 2, 2, 8"
        ],
        "paper_answer": "8",
        "answer_full": "4 equal groups of 2 · 2 + 2 + 2 + 2 = 8",
@@ -5345,10 +5345,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; · about 13",
+       "answer": "5; 13",
        "accept": [
-        "5; · about 13",
-        "5, · about 13"
+        "5; 13",
+        "5, 13"
        ],
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
@@ -8606,10 +8606,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 5",
+       "answer": "8; 5",
        "accept": [
-        "8; ; 5",
-        "8, , 5"
+        "8; 5",
+        "8, 5"
        ],
        "paper_answer": "5 clay balls",
        "answer_full": "8 straws; 5 clay balls",

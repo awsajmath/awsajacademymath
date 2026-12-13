@@ -2060,10 +2060,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "20; · 2",
+       "answer": "20; 2",
        "accept": [
-        "20; · 2",
-        "20, · 2"
+        "20; 2",
+        "20, 2"
        ],
        "paper_answer": "2 tens",
        "answer_full": "20 ones · 2 tens",

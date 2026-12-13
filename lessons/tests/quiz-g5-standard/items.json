@@ -2287,7 +2287,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -2355,12 +2355,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1.44",
+       "answer": "6.15",
        "accept": [
-        "1.44"
+        "6.15"
        ],
-       "paper_answer": "1.44",
-       "answer_full": "1.44",
+       "paper_answer": "6.15",
+       "answer_full": "6.15",
        "points": 1,
        "help": "Subtract in columns.",
        "read_aloud": "Subtract in columns.",
@@ -2379,15 +2379,15 @@
         "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
         "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
         "week": "W07",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "colsub"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "3.42": "5.42",
-        "5.86": "6.86",
-        "2.44": "1.44"
+        "2.18": "1.18",
+        "7.43": "7.33",
+        "5.25": "6.15"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2457,11 +2457,13 @@
        "prompt": "Complete the chain. Then work out 6.088 × 1,000.",
        "form_prompt": "Complete the chain. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
        "accept": [
-        "6"
+        "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
+        "60.88; 608.8; 6088; 6.088; 1000; 6088; 10; 10; 10; 1000",
+        "60.88, 608.8, 6,088, 6.088, 1,000, 6,088, 10, 10, 10, 1,000"
        ],
        "paper_answer": "60.88, 608.8, 6,088",
        "answer_full": "60.88, 608.8, 6,088. 6.088 × 1,000 = 6,088 (× 10 × 10 × 10 = × 1,000).",
@@ -3739,9 +3741,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "(2, 4),",
+       "answer": "(2, 4), (2, 2), (9, 2)",
        "accept": [
-        "(2, 4),"
+        "(2, 4), (2, 2), (9, 2)"
        ],
        "paper_answer": "(2, 4),",
        "answer_full": "(2, 4), (2, 2), (9, 2)",
@@ -4751,20 +4753,20 @@
        "ccss": [
         "5.NF.A.1"
        ],
-       "prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "form_prompt": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "prompt": "Find 2/3 − 1/12 − 1/4.",
+       "form_prompt": "Find 2/3 − 1/12 − 1/4.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "accept": [
-        "9/10 − 4/10 = 5/10 = 1/2"
+        "8/12 − 1/12 − 3/12 = 4/12 = 1/3"
        ],
-       "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
-       "answer_full": "9/10 − 4/10 = 5/10 = 1/2",
+       "paper_answer": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
+       "answer_full": "8/12 − 1/12 − 3/12 = 4/12 = 1/3",
        "points": 1,
-       "help": "The whole is 9/10. One part is 2/5. Find the other part.",
-       "read_aloud": "The whole is 9/10. One part is 2/5. Find the other part.",
+       "help": "Find 2/3 − 1/12 − 1/4.",
+       "read_aloud": "Find 2/3 − 1/12 − 1/4.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4780,8 +4782,8 @@
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "slug": "g5-add-and-subtract-simple-fractions",
         "week": "W12",
-        "problem": "You Do 8",
-        "helper": "stack"
+        "problem": "You Do 7 (post)",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -5509,20 +5511,20 @@
        "ccss": [
         "5.NF.A.1"
        ],
-       "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
+       "form_prompt": "The whole is 7/8. One part is 1/4. Find the other part.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "7/8 − 2/8 = 5/8",
        "accept": [
-        "8/16 − 3/16 − 4/16 = 1/16"
+        "7/8 − 2/8 = 5/8"
        ],
-       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
-       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
+       "paper_answer": "7/8 − 2/8 = 5/8",
+       "answer_full": "7/8 − 2/8 = 5/8",
        "points": 1,
-       "help": "Find 1/2 − 3/16 − 1/4.",
-       "read_aloud": "Find 1/2 − 3/16 − 1/4.",
+       "help": "The whole is 7/8. One part is 1/4. Find the other part.",
+       "read_aloud": "The whole is 7/8. One part is 1/4. Find the other part.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5538,8 +5540,8 @@
         "url": "/lessons/g5-add-and-subtract-simple-fractions/",
         "slug": "g5-add-and-subtract-simple-fractions",
         "week": "W12",
-        "problem": "You Do 7",
-        "helper": "col"
+        "problem": "You Do 8 (post)",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",

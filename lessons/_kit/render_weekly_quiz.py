@@ -358,6 +358,16 @@ def review_pick(Q, n, k, exclude):
     return out
 
 
+def form_answer_ok(it):
+    """an online answer cut short or with an empty slot ("(2, 4)," or "8; ; 5") falls back to the full answer (13 Dec)."""
+    def broken(x):
+        return isinstance(x, str) and (re.search(r'[,;·]\s*$', x.strip()) or any(not y.strip(' ,·') for y in x.split(';')))
+    if broken(it.get('form_answer')):
+        full = it.get('answer_full') or it.get('answer')
+        it['form_answer'] = full
+        it['form_accept'] = [full] + [a for a in it.get('form_accept') or [] if not broken(a) and a != full]
+
+
 def bare_prompt(it):
     """a problem that is only a number sentence ("9 + 2 + 1 =") gets a short prompt on the student page (audit 2)."""
     if RU.plain(it.get('prompt') or '').strip(): return
@@ -394,6 +404,7 @@ def build_quiz(Q, n):
             if v not in seen: seen.add(v); break             # the same words and answer as a question already on this quiz: try another
         else: return False
         fix_words(it)
+        form_answer_ok(it)
         bare_prompt(it)
         it['read_aloud'] = say_line(it)
         ex = existing()
@@ -542,8 +553,10 @@ def gate(Q, n, its):
             if not RU.CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
             if RU.code_g(c) > RU.gnum(g): add('FAIL', w, 'ccss', f'{c} is above {g}')
         P = next((p for p in LI.problems(le.l.L) if p.label == it['source']), None) if le else None
-        if P is None: add('FAIL', w, 'source', f'{it["source"]} of {it["lesson"]} not found')
-        else:
+        # a written parallel problem (render_unit_test.PARALLEL_POST) is not in the lesson file: its source is right
+        par = P is None and bool(le) and any(k[0] == le.id and v['sibling'] == it['source'] for k, v in RU.PARALLEL_POST.items())
+        if P is None and not par: add('FAIL', w, 'source', f'{it["source"]} of {it["lesson"]} not found')
+        elif P is not None:
             e0 = [t for _x, t in LI.equations(LI.filled_text(P.orig))]
             e1 = [t for _x, t in LI.equations(LI.filled_text(it))]
             if it.get('split') and all(e1): e1 = e0

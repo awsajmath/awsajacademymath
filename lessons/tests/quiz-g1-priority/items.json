@@ -1192,7 +1192,7 @@
      "key": "quiz-g1-priority/w05-key.pdf",
      "html": "quiz-g1-priority/w05.html",
      "key_html": "quiz-g1-priority/w05-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -1221,14 +1221,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 2,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W05 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W05 3",
@@ -1243,7 +1237,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1254,23 +1248,22 @@
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Count. Use the full ten frame first.",
-       "form_prompt": "Count. Use the full ten frame first. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Subtract. Write the answer in the column.",
+       "form_prompt": "Subtract. Write the answer in the column.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1; 11",
+       "answer": "10",
        "accept": [
-        "1; 11",
-        "1, 11"
+        "10"
        ],
-       "paper_answer": "10 + 1 = 11",
-       "answer_full": "10 + 1 = 11",
+       "paper_answer": "10",
+       "answer_full": "10 (take away the 5 ones: 1 ten is left)",
        "points": 1,
-       "help": "Count. Use the full ten frame first. What numbers are missing in the number sentence?",
-       "read_aloud": "Count. Use the full ten frame first. What numbers are missing in the number sentence?",
+       "help": "Subtract. Write the answer in the column.",
+       "read_aloud": "Subtract. Write the answer in the column.",
        "model_boxes": false,
-       "answer_line": "10 + ___ = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1284,12 +1277,15 @@
         "url": "/lessons/g1-numbers-to-20/",
         "slug": "g1-numbers-to-20",
         "week": "W05",
-        "problem": "Exit ticket 1",
-        "helper": "nc"
+        "problem": "You Do 5",
+        "helper": "colsum"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "6": "5",
+        "16": "15"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2104,11 +2100,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "C ·; A ·; B",
+       "answer": "C; A; B",
        "accept": [
-        "C ·; A ·; B",
-        "C ·, A ·, B",
-        "c ·; a ·; b"
+        "C; A; B",
+        "C, A, B",
+        "c; a; b"
        ],
        "paper_answer": "46 is C",
        "answer_full": "46 is C · 53 is A · 64 is B",
@@ -3424,23 +3420,22 @@
        "ccss": [
         "1.NBT.C.4"
        ],
-       "prompt": "Count the ones. Exchange 10 ones.",
-       "form_prompt": "Count the ones. Exchange 10 ones. (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Use base 10. Find 35 + 26.",
+       "form_prompt": "Use base 10. Find 35 + 26. 35 + 26 = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1; and 2",
+       "answer": "61",
        "accept": [
-        "1; and 2",
-        "1, and 2"
+        "61"
        ],
-       "paper_answer": "1 ten and 2 ones",
-       "answer_full": "1 ten and 2 ones",
+       "paper_answer": "11 ones = 1 ten 1 one",
+       "answer_full": "11 ones = 1 ten 1 one · 61",
        "points": 1,
-       "help": "Count the ones. Exchange 10 ones. How many ten? How many ones?",
-       "read_aloud": "Count the ones. Exchange 10 ones. How many ten? How many ones?",
+       "help": "Use base 10. Find 35 + 26. What is 35 plus 26?",
+       "read_aloud": "Use base 10. Find 35 + 26. What is 35 plus 26?",
        "model_boxes": false,
-       "answer_line": "___ ten ___ ones",
+       "answer_line": "35 + 26 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3454,8 +3449,8 @@
         "url": "/lessons/g1-add-two-2-digit-numbers-across-a-10/",
         "slug": "g1-add-two-2-digit-numbers-across-a-10",
         "week": "W11",
-        "problem": "You Do 1",
-        "helper": "to_chart"
+        "problem": "Exit ticket 1",
+        "helper": "TC"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4097,10 +4092,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 ·; 5 ·; 6 ·; 5",
+       "answer": "6; 5; 6; 5",
        "accept": [
-        "6 ·; 5 ·; 6 ·; 5",
-        "6 ·, 5 ·, 6 ·, 5"
+        "6; 5; 6; 5",
+        "6, 5, 6, 5"
        ],
        "paper_answer": "A 6",
        "answer_full": "A 6 · B 5 · C 6 · D 5",

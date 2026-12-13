@@ -3785,7 +3785,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4687,10 +4687,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; · about 13",
+       "answer": "5; 13",
        "accept": [
-        "5; · about 13",
-        "5, · about 13"
+        "5; 13",
+        "5, 13"
        ],
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
