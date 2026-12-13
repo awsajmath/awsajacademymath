@@ -15,7 +15,7 @@ NL = lambda jumps: {"k": "numberline", "from": 0, "to": 60, "step": 5, "labels":
 WARM4 = [
     calc("8 × 6 =", "48", "Multiply", "fluency"),
     Wm(wq("Write the days in 2 weeks.", None, "{B} days"), "14", "How many days are in 2 weeks?", "Time", "last week"),
-    Wm(wq("Find the total.", None, "250 dh + 125 dh = {B} dh"), "375", "250 dh + 125 dh = ___ dh", "Money", "last month"),
+    Wm(wq("Find the total.", None, "QR 250 + QR 125 = QR {B}"), "375", "QR 250 + QR 125 = QR ___", "Money", "last month"),
     dict(q='<p class="big">706 − 348 =</p>', a="358", slide="706 − 348 = ___", strand="Subtract 3-digit numbers", when="last term", calc=True),
 ]
 

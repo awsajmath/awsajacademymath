@@ -49,13 +49,14 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       if (g.grid) { ok(!g.layer, `${tag} s${s}: no stems on a grid slide`); continue; }
       if (!g.area) continue;
       checked++;
-      // Students say (Tim, 11 Dec): the strip shows only when the problem has an ELL sentence; no general stem
+      // Students say (Tim, 11 Dec): the strip shows only when the problem has an ELL sentence; no general stem. Its room is
+      // kept only while it shows (Ana, 11 Dec): a slide whose sentence waits for the answer keeps its full height until then
       ok(g.layer && g.ican && (g.say || !n), `${tag} s${s}: I can and Students say shown`);
       ok(g.icanT === g.titleIcan && g.icanT.length > 3, `${tag} s${s}: the lesson's objective as I can (${g.icanT})`);
       ok(!/I know\s*because\s*\./.test(g.sayT.replace(/\s+/g, " ")), `${tag} s${s}: no general stem (${g.sayT})`);
       ok(!g.bar || g.ican.y >= g.bar.y + g.bar.h - 1, `${tag} s${s}: I can under the title bar`);
       ok((!g.say || g.say.y + g.say.h <= 900) && g.ican.y >= 0, `${tag} s${s}: inside the slide`);
-      ok(g.area.y >= g.ican.y + g.ican.h - 1 && g.area.y + g.area.h <= (g.say ? g.say.y : 900 - 14 - 74) + 1, `${tag} s${s}: the fill area leaves their room ${JSON.stringify([g.area, g.ican, g.say])}`);
+      ok(g.area.y >= g.ican.y + g.ican.h - 1 && g.area.y + g.area.h <= (g.say ? g.say.y : 900 - 14) + 1, `${tag} s${s}: the fill area leaves their room ${JSON.stringify([g.area, g.ican, g.say])}`);
       if (g.ink) {
         ok(!(g.say && meets(g.ink, g.say)) && !meets(g.ink, g.ican), `${tag} s${s}: the problem does not touch the stems`);
         const cx = g.ink.x + g.ink.w / 2, ax = g.area.x + g.area.w / 2;

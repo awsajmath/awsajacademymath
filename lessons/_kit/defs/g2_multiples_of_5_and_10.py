@@ -242,7 +242,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Pick a multiple of 10, like 60. 2. Find what is left: 65 − 60. 3. Check it ends in 5. 4. Try a different 10.",
         tell="“One number ends in 5, the other ends in 0.”",
         ell="Frame: “___ + ___ = 65.”",
-        tier2="Give 10 dh and 5 dh coins to make 65 dirhams two ways.",
+        tier2="Give QR 10 and QR 5 notes to make 65 riyals two ways.",
         watch="Using two multiples of 10, or 60 + 5 and 5 + 60 as two pairs. Response: “Find a different 10 number.”",
         reveals="Working systematically. Skip if overloaded."),
 ]): p["guide"] = g
@@ -293,7 +293,7 @@ upgrade(L, {
         ("In this problem we find the mistake in a 5s count.", None, [{"k": "numberline", "from": 455, "to": 475, "step": 5, "labels": "all"}]),
         ("In this problem we count 10 dh and 5 dh coins.", None, [{"k": "coins", "coins": [10, 10, 10, 5, 5]}]),
         ("In this problem we sort numbers by the ones digit.", None, [{"k": "sorter"}]),
-        ("In this problem we find 2 numbers that add to 65.", None, [{"k": "coins", "coins": [50, 10, 5]}]),
+        ("In this problem we find 2 numbers that add to 65.", None, [{"k": "coins", "bills": [50, 10, 5], "coins": []}]),
     ],
     "exit": [
         ("In this problem we decide if 90 is a multiple of 5 and of 10.", None, [{"k": "hundred", "end": 100, "multiples": 5}]),
@@ -363,7 +363,7 @@ _sup(L, {
                 "“Find the jump first: the same jump every time.”", {"k": "numberline", "from": 60, "to": 100, "step": 10, "labels": "all"}, {"k": "numberline", "from": 320, "to": 340, "step": 5, "labels": "all"}),
              _ones([10, 20, 25, 30, 35]), _money([10, 10, 10, 10, 5, 5, 5, 5])],
     "youdo": [_cnt(5, 5, 8), _cnt(10, 10, 8),
-              _S(["Count 5 dh coins: look at each total. Count 10 dh coins: look at each total."], ["Write the 5s and the 10s in 2 rows.", "Ring the last digit of each."],
+              _S(["Count QR 5 notes: look at each total. Count QR 10 notes: look at each total."], ["Write the 5s and the 10s in 2 rows.", "Ring the last digit of each."],
                  "“The rule comes from counting: 5s end in 5 or 0, 10s end in 0.”", {"k": "hundred", "end": 100, "multiples": 5}),
               _ones([15, 22, 40, 53, 65, 90]),
               _S(["Count in 5s from 455 with cubes in towers of 5.", "Which card is not on your count?"], ["Draw jumps of 5 from 455 to 475.", "469 is not on a jump."],
@@ -371,9 +371,9 @@ _sup(L, {
               _money([10, 10, 10, 5, 5]),
               _S(["Write each number on a card.", "Build each with rods and cubes. Sort by the loose cubes: 5, 0 or other."], ["Draw 3 boxes: 5s not 10s, both, neither.", "Look at the ones digit of each."],
                  "“0 ones: in the 5s and the 10s. 5 ones: only the 5s.”", {"k": "sorter"}, {"k": "hundred", "end": 100, "multiples": 5, "shade": [35, 60, 82, 100, 45, 17]}),
-              _S(["Make 65 dh with 10 dh and 5 dh coins.", "Put the 10s in one pile: 60. One 5 dh left: 5. So 60 + 5.", "Swap: 50 + 15, 40 + 25."],
+              _S(["Make QR 65 with QR 10 and QR 5 notes.", "Put the 10s in one pile: 60. One QR 5 left: 5. So 60 + 5.", "Swap: 50 + 15, 40 + 25."],
                  ["Draw a bar of 65. Split it: a 10s part and a part ending in 5."], "“One part ends in 0, the other ends in 5.”",
-                 {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}, {"k": "coins", "coins": [10, 10, 10, 10, 10, 10, 5]})],
+                 {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}, {"k": "coins", "bills": [10, 10, 10, 10, 10, 10, 5], "coins": []})],
     "exit": [_ones([90]), _ones([45, 52, 70, 63])],
 })
 
@@ -434,7 +434,7 @@ set_best(L, {
         [{"k": "numberline", "from": 455, "to": 475, "step": 5, "labels": "all"}, {"k": "countingstick", "step": 5, "from": 455}],
         [{"k": "coins", "coins": [10, 10, 10, 5, 5]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all"}, {"k": "hundred", "multiples": 5, "window": [1, 40]}],
         [{"k": "sorter"}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}, {"k": "hundred", "end": 100, "multiples": 5, "shade": [35, 60, 82, 100, 45, 17]}],
-        [{"k": "numberline", "from": 50, "to": 65, "step": 5, "labels": [50, 60, 65], "jumps": [[50, 60, "+10"], [60, 65, "+5"]]}, {"k": "coins", "coins": [50, 10, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}],
+        [{"k": "numberline", "from": 50, "to": 65, "step": 5, "labels": [50, 60, 65], "jumps": [[50, 60, "+10"], [60, 65, "+5"]]}, {"k": "coins", "bills": [50, 10, 5], "coins": []}, {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}],
     ],
     "exit": [
         [{"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}, {"k": "hundred", "end": 100, "multiples": 5}, {"k": "countingstick", "step": 5}],
@@ -473,7 +473,7 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 455, "to": 475, "step": 5, "labels": "all"}, [{"k": "countingstick", "step": 5, "from": 455}, {"k": "numberline", "from": 455, "to": 475, "step": 5, "labels": "all"}]),
         ({"k": "coins", "coins": [10, 10, 10, 5, 5]}, {"k": "numberline", "from": 0, "to": 40, "step": 5, "labels": "all"}),
         ({"k": "sorter"}, {"k": "hundred", "end": 100, "multiples": 5, "shade": [35, 60, 82, 100, 45, 17]}),
-        ({"k": "coins", "coins": [50, 10, 5]}, {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}),
+        ({"k": "coins", "bills": [50, 10, 5], "coins": []}, {"k": "barmodel", "mode": "partwhole", "whole": 65, "parts": [60, 5]}),
     ],
     "exit": [
         ({"k": "hundred", "end": 100, "multiples": 5, "shade": [90]}, {"k": "numberline", "from": 0, "to": 50, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"], [35, 40, "+5"], [40, 45, "+5"], [45, 50, "+5"]]}),

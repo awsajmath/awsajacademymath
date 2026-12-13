@@ -25,6 +25,8 @@
   "9d9a8cde48": "Every corner moves / the *same way*. / I use one matching corner. | [4] squares left / and [3] squares down.",
   "94bccf2645": "The way back / is the *opposite*. | The first 3 are [true]. / C to A is [3 left] / and [3 down].",
   "20e0774ab2": "Every corner moves / the *same way*. | [3] right and [2] up. / New corners [(5, 3)], / [(7, 3)] and [(6, 5)].",
-  "3ba2a6502a": "*Across* first, / then up. | [2] squares right / and [5] squares up."
+  "3ba2a6502a": "*Across* first, / then up. | [2] squares right / and [5] squares up.",
+  "90b848db7a": "I *count on* / in 15s. | 3:30, 3:45, 4:00. / That is [45] minutes.",
+  "0d5d000de8": "I count the *jumps* / from A to B. | There are [4] squares."
  }
 }

@@ -27,10 +27,10 @@
     "Warm-up 4",
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
+    "We Do (slide 11)",
     "... 17 more"
    ]
   },
@@ -61,7 +61,7 @@
    "used_in": "lesson",
    "example": "Put a counter on 6 on a hundred square.",
    "sources": [
-    "I Do (slide 7)",
+    "I Do (slide 8)",
     "Support line (Student sheet note)"
    ]
   },
@@ -92,12 +92,12 @@
    "used_in": "lesson",
    "example": "Share 54 counters into 9 cups: 6 in each.",
    "sources": [
-    "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
+    "We Do (slide 12)",
+    "You Do (slide 14)",
     "1 · ★",
     "Exit 2",
-    "You Do (slide 19)"
+    "You Do (slide 20)"
    ]
   }
  ],

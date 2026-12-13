@@ -27,6 +27,8 @@
   "9f322de8c2": "2 coins *make 100*. / 10 coins make 500. | 500 + 50 = [550]. / There are [550] dirhams.",
   "ad279baeaa": "*50 less* means take away 50. / *50 more* means add 50. | 50 less than 200 / is [150]. / 50 more than 950 is [1,000].",
   "c7bc218454": "2 fifties *make 100*. / 900 and 100 / make 1,000. | Tiny is [not right]. / After 950 / comes [1,000].",
-  "f38db372a3": "Each *step* is 50. | 500, 550, 600, 650, [700]. / The next arrow / points to [850]."
+  "f38db372a3": "Each *step* is 50. | 500, 550, 600, 650, [700]. / The next arrow / points to [850].",
+  "dc5b2e858d": "*50 more* means add 50. / *50 less* means take away 50. | 150 + 50 = [200]. / 350 + 50 = [400]. / 600 − 50 = [550].",
+  "033af88f2b": "5 tens and 5 tens / make *10 tens*. | 50 + 50 = [100]."
  }
 }

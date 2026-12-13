@@ -157,7 +157,7 @@
     const dk = AP() && $('#apdeck');
     if (dk && bar.parentElement !== dk) dk.appendChild(bar);
     root.classList.toggle('sb-foot', !!dk);
-    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec)
+    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs', 'view'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec); Slides | PDF just above it (Tim, 13 Dec)
     let h = '<div class="sb-in">';
     const hasPdf = !!(window.LESSON || {}).sheet;
     CORE.filter(it => !(dk && RAILED.includes(it.id))).forEach(it => {

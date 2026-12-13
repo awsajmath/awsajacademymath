@@ -183,7 +183,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
 
   // ---------- never over the slide card: 1366 x 768 and 1920 x 1080, the layouts, Slides and PDF, the paper player
   for (const [W, H] of [[1366, 768], [1920, 1080]]) {
-    for (const [url, tag] of [[`${LESSON}?layout=aplus&bar=simple#slide=4`, 'A+'], [`${LESSON}?layout=classic&bar=full#slide=4`, 'classic'], [`${PAPER}&layout=aplus&bar=simple`, 'paper player']]) {
+    for (const [url, tag] of [[`${LESSON}?layout=aplus&bar=simple#slide=5`, 'A+'], [`${LESSON}?layout=classic&bar=full#slide=5`, 'classic'], [`${PAPER}&layout=aplus&bar=simple`, 'paper player']]) {
       const ctx = await b.newContext({ viewport: { width: W, height: H } }); const p = await newPage(ctx, errs);
       await p.goto(url); await ready(p); await p.waitForTimeout(1500);
       const T = `${W}x${H} ${tag}`;

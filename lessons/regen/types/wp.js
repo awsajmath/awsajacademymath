@@ -16,8 +16,12 @@
  * problem's own unknown, from the hand tags in banks/wp_tags.json) is kept when the band has one. A practice page
  * (params.avoid) uses each frame once; when a band runs out, the nearest band lends one.
  * The problem carries meta.wp for the Read, Circle, Draw, Write, Solve card (lessons/player/regenview.js): the vocabulary
- * line (on screen and in the key, never on the printed student page), the rows (full on bands 0 and 1; band 2 shows only
- * the story, Write and Solve), the bar (with ?), its key copy and a blank outline.
+ * line (on screen and in the key, never on the printed student page), the rows (full Read, Circle, Draw, Write, Solve at
+ * every level; Tim, 11 Dec: no fade), the bar (with ?), its key copy and a blank outline.
+ * EDGE TIERS (wp_style.json edges; frames with "edge", 6 each, picked only by params.edge): below K within 3 and within 5,
+ * below Grade 2 Equal groups a Grade 1 style tier with pictures and a small-groups tier, above Grade 5 Grade 6 numbers and
+ * Grade 6 decimals to hundredths (dec: 2). The ladders (build_regen_matches.py wp_ladder) step into them, so every Easier
+ * and Harder from a word problem is a word problem of the same schema.
  * node reads the JSON files; the browser reads window.RegenBanks (banks/wp_banks.js, built by banks/build_wp_banks.js).
  * types/wp_solve.js checks every frame and every problem.
  */
@@ -54,7 +58,7 @@
   }
   // draw a frame's numbers: { a, b, w } (or r, d / g, e, t / k, e, t), all integers (tenths when frame.dec)
   function draw(r, type, fr) {
-    var sc = fr.dec ? 10 : 1, V = VARS[type], N = fr.nums, rule = fr.rule;
+    var sc = scale(fr), V = VARS[type], N = fr.nums, rule = fr.rule;
     for (var tries = 0; tries < 400; tries++) {
       // tenths: the measures are in tenths; a group count or a times number stays whole
       var v = {}, x = drawOne(r, N[V[0]], ADD[type] ? sc : 1, rule), y = drawOne(r, N[V[1]], sc, rule);
@@ -76,9 +80,11 @@
       if (fr.max != null && whole > fr.max * sc) continue;
       if (fr.min != null && whole < fr.min * sc) continue;
       var vals = V.map(function (k) { return v[k]; });
-      if (vals.some(function (n) { return n < 2; })) continue;            // never "1 dates": every number is 2 or more
+      // never "1 dates": every number is 2 or more (an edge frame's fr.one names a number the story writes with no unit
+      // after it, "{B} brings {b} more.", so 1 reads well there)
+      if (V.some(function (k, i) { return vals[i] < (fr.one && fr.one.indexOf(k) >= 0 ? 1 : 2); })) continue;
       if (vals[0] === vals[1] || vals[0] === vals[2] || vals[1] === vals[2]) continue;   // the answer is never a number on the page
-      if (fr.dec) {                     // tenths: every measure has a tenths digit (the group count and the times stay whole)
+      if (fr.dec) {                     // tenths (dec 1) or hundredths (dec 2): every measure has a tenths (hundredths) digit (the group count and the times stay whole)
         var meas = ADD[type] ? V : ['e', 't'];   // (g and k are whole numbers)
         if (meas.some(function (k) { return v[k] % 10 === 0; })) continue;
       }
@@ -88,7 +94,9 @@
   }
   // a number as the page shows it: a tenths frame shows its measures with one decimal place (a count or a times stays whole)
   var WHOLEVAR = { g: 1, k: 1 };
-  function show(n, fr, k) { return fr.dec && !WHOLEVAR[k] ? K.fmt((n / 10).toFixed(1)) : K.fmt(n); }
+  function show(n, fr, k) { return fr.dec && !WHOLEVAR[k] ? K.fmt((n / scale(fr)).toFixed(fr.dec)) : K.fmt(n); }
+  // a frame's numbers are whole (1), in tenths (dec 1: 10) or in hundredths (dec 2, the Grade 6 edge tier: 100)
+  function scale(fr) { return Math.pow(10, fr.dec || 0); }
 
   // ------------------------------------------------------------ names (a boy and a girl, either first: balanced)
   function names(r) {
@@ -115,30 +123,35 @@
   }
   // a label: the number, "?" (navy), the key's answer (red), or nothing (the blank outline for the student to fill)
   function lab(L, i, mode) { var s = L.text[i]; if (mode === 'blank') return ''; if (mode === 'key' && i === L.ans) return { s: L.keyText, c: KEYC }; return { s: s, c: null }; }
-  function put(x, y, l, fs) { return l ? T(x, y, l.s, fs, l.c) : ''; }
+  // a label in a box maxW wide: a long number (Grade 6: 1,234,567) gets a smaller font so it stays inside its box
+  function put(x, y, l, fs, maxW) {
+    if (!l) return '';
+    if (maxW) fs = Math.max(14, Math.min(fs, Math.floor((maxW - 10) / (0.6 * String(l.s).length))));
+    return T(x, y, l.s, fs, l.c);
+  }
   function share(x, total) { return Math.max(0.24, Math.min(0.76, x / total)); }
   // Put together, Take away: the whole on top, the two parts below (sized by value, kept readable)
   function partWhole(L, mode) {
     var W = 400, h = 58, f = share(L.v[0], L.v[0] + L.v[1]), body = '';
-    body += R(6, 6, W, h, WHOLE) + put(6 + W / 2, 6 + h / 2 + 9, lab(L, 2, mode), 28);
-    body += R(6, h + 18, W * f, h, PART) + put(6 + W * f / 2, h + 18 + h / 2 + 9, lab(L, 0, mode), 26);
-    body += R(6 + W * f, h + 18, W * (1 - f), h, L.take ? '#fde2dc' : PART) + put(6 + W * f + W * (1 - f) / 2, h + 18 + h / 2 + 9, lab(L, 1, mode), 26);
+    body += R(6, 6, W, h, WHOLE) + put(6 + W / 2, 6 + h / 2 + 9, lab(L, 2, mode), 28, W);
+    body += R(6, h + 18, W * f, h, PART) + put(6 + W * f / 2, h + 18 + h / 2 + 9, lab(L, 0, mode), 26, W * f);
+    body += R(6 + W * f, h + 18, W * (1 - f), h, L.take ? '#fde2dc' : PART) + put(6 + W * f + W * (1 - f) / 2, h + 18 + h / 2 + 9, lab(L, 1, mode), 26, W * (1 - f));
     return K.svgWrap(W + 12, 2 * h + 24, body, L.title);
   }
   // Compare: the bigger amount's bar on top, the smaller below, the gap dashed
   function compareBars(L, mode) {
     var W = 400, h = 52, f = share(L.v[1], L.v[0]), body = '';
-    body += R(6, 6, W, h, WHOLE) + put(6 + W / 2, 6 + h / 2 + 9, lab(L, 0, mode), 26);
-    body += R(6, h + 18, W * f, h, PART) + put(6 + W * f / 2, h + 18 + h / 2 + 9, lab(L, 1, mode), 26);
-    body += R(6 + W * f, h + 18, W * (1 - f), h, GAPC, true) + put(6 + W * f + W * (1 - f) / 2, h + 18 + h / 2 + 9, lab(L, 2, mode), 26);
+    body += R(6, 6, W, h, WHOLE) + put(6 + W / 2, 6 + h / 2 + 9, lab(L, 0, mode), 26, W);
+    body += R(6, h + 18, W * f, h, PART) + put(6 + W * f / 2, h + 18 + h / 2 + 9, lab(L, 1, mode), 26, W * f);
+    body += R(6 + W * f, h + 18, W * (1 - f), h, GAPC, true) + put(6 + W * f + W * (1 - f) / 2, h + 18 + h / 2 + 9, lab(L, 2, mode), 26, W * (1 - f));
     return K.svgWrap(W + 12, 2 * h + 24, body, L.title);
   }
   // equal boxes in width w (at most 10 drawn; more show as 4 ... 1)
   function boxes(x0, y, w, n, h, l, fill) {
     var out = '', i, bw;
-    if (n <= 10) { bw = w / n; for (i = 0; i < n; i++) out += R(x0 + i * bw, y, bw, h, fill) + put(x0 + (i + 0.5) * bw, y + h / 2 + 8, l, n > 6 ? 18 : 22); return out; }
+    if (n <= 10) { bw = w / n; for (i = 0; i < n; i++) out += R(x0 + i * bw, y, bw, h, fill) + put(x0 + (i + 0.5) * bw, y + h / 2 + 8, l, n > 6 ? 18 : 22, bw); return out; }
     bw = w / 6;
-    [l, l, l, l, { s: '...', c: null }, l].forEach(function (t, j) { out += (j !== 4 ? R(x0 + j * bw, y, bw, h, fill) : '') + put(x0 + (j + 0.5) * bw, y + h / 2 + 8, t, 20); });
+    [l, l, l, l, { s: '...', c: null }, l].forEach(function (t, j) { out += (j !== 4 ? R(x0 + j * bw, y, bw, h, fill) : '') + put(x0 + (j + 0.5) * bw, y + h / 2 + 8, t, 20, bw); });
     return out;
   }
   // Equal groups (the total on top, equal groups below) and Times as many (one bar, then the bar k times as long).
@@ -201,6 +214,15 @@
     }
     return K.svgWrap(Math.ceil(W), Math.ceil(H), body, 'objects');
   }
+  // the Grade 1 style Equal groups edge tier (below Grade 2): g boxes side by side, e objects in each
+  function groupPicture(kind, g, e) {
+    var s = 42, bw = e * s + 16, gap = 18, body = '';
+    for (var i = 0; i < g; i++) {
+      var x = 2 + i * (bw + gap);
+      body += '<rect x="' + x + '" y="2" width="' + bw + '" height="' + (s + 16) + '" rx="12" fill="#fff" stroke="#555" stroke-width="2.5"/>' + objRow(kind, e, x + 8, 10 + s / 2, s);
+    }
+    return K.svgWrap(Math.ceil(g * bw + (g - 1) * gap + 4), s + 20, body, 'objects');
+  }
 
   // ------------------------------------------------------------ the routine: Write, Solve, Check, Why, vocabulary, mistake
   var SCHEMA = { wp_puttogether: 'Put together', wp_takeaway: 'Take away', wp_compare: 'Compare', wp_equalgroups: 'Equal groups', wp_timesmany: 'Times as many' };
@@ -243,9 +265,9 @@
     } else {
       var tm = type === 'wp_timesmany', n = tm ? 'k' : 'g';
       if (uk === 'product') { out.eq = f(n) + ' ' + TIMES + ' ' + f('e') + ' = ' + Q; out.solve = out.eq.replace(Q, f('t')); out.check = f('t') + ' ' + DIV + ' ' + f(n) + ' = ' + f('e'); out.op = TIMES;
-        out.vocab = tm ? 'Times as many: multiply.' : 'Each: equal groups. Multiply.'; out.mistake = show(v[n] * (fr.dec ? 10 : 1) + v.e, fr) + ' = added, not multiplied.'; }
+        out.vocab = tm ? 'Times as many: multiply.' : 'Each: equal groups. Multiply.'; out.mistake = show(v[n] * scale(fr) + v.e, fr) + ' = added, not multiplied.'; }
       else if (uk === 'share' || uk === 'one') { out.eq = f('t') + ' ' + DIV + ' ' + f(n) + ' = ' + Q; out.solve = out.eq.replace(Q, f('e')); out.check = f(n) + ' ' + TIMES + ' ' + f('e') + ' = ' + f('t'); out.op = DIV;
-        out.vocab = tm ? 'Times as many: divide for one bar.' : 'Equally: share. Divide.'; out.mistake = v.t > v[n] * (fr.dec ? 10 : 1) ? show(v.t - v[n] * (fr.dec ? 10 : 1), fr) + ' = subtracted, not divided.' : show(v.t * v[n], fr) + ' = multiplied, not divided.'; }
+        out.vocab = tm ? 'Times as many: divide for one bar.' : 'Equally: share. Divide.'; out.mistake = v.t > v[n] * scale(fr) ? show(v.t - v[n] * scale(fr), fr) + ' = subtracted, not divided.' : show(v.t * v[n], fr) + ' = multiplied, not divided.'; }
       else { out.eq = f('t') + ' ' + DIV + ' ' + f('e') + ' = ' + Q; out.solve = out.eq.replace(Q, f(n)); out.check = f(n) + ' ' + TIMES + ' ' + f('e') + ' = ' + f('t'); out.op = DIV;
         out.vocab = tm ? 'How many times: divide.' : 'Groups of: divide by the group size.'; out.mistake = show(v.t - v.e, fr, fr.dec ? 'e' : 't') + ' = subtracted, not divided.'; }
       out.why = tm ? 'Why? Point to one bar.' : 'Why? Point to one group.';
@@ -285,7 +307,9 @@
     if (!bank) { if (typeof console !== 'undefined') console.warn('Regen wp: no bank ' + type); return; }
     var frames = bank.frames, byId = {}, grades = STYLE.schemas[type].grades.slice();
     frames.forEach(function (fr) { byId[fr.id] = fr; });
-    function inGrade(g) { return frames.filter(function (fr) { return fr.grade === g; }); }
+    // a grade's frames; params.edge picks an edge tier instead (wp_style.json edges: within 3 and within 5 below K, Grade 6 above
+    // Grade 5 ...), which is never part of the grade's own bands
+    function inGrade(g, edge) { return frames.filter(function (fr) { return fr.grade === g && (fr.edge || '') === (edge || ''); }); }
     function sigOf(p) { return type + '|' + p.prompt + '|' + p.frame + '|' + p.ans; }
 
     function build(v, P) {
@@ -319,14 +343,17 @@
           L.tm ? 'one bar ' + L.text[1] + ', ' + L.text[0] + ' times, total ' + L.text[2] : L.text[0] + ' groups of ' + L.text[1] + ', total ' + L.text[2];
         picture = groupBars(L); pictureKey = groupBars(L, 'key'); pictureBlank = groupBars(L, 'blank');
       }
-      if (P.grade === 'K') {               // Kindergarten: the objects are the picture (the bar comes later)
-        picture = pictureKey = kPicture(type, fr.unknown, fr.obj, fr.band === 2, nums); pictureBlank = '';
+      var pics = P.grade === 'K' || !!fr.obj;
+      if (pics) {                          // Kindergarten (and the Grade 1 style edge tier): the objects are the picture
+        picture = pictureKey = type === 'wp_equalgroups' ? groupPicture(fr.obj, nums.g, nums.e) : kPicture(type, fr.unknown, fr.obj, fr.band === 2, nums);
+        pictureBlank = '';
       }
       var echo = P.grade === 'K' || P.grade === 'G1';
+      var drawText = P.grade === 'K' ? 'Show it with counters.' : pics ? 'Show the groups with counters.' : 'Draw ' + art + ' ' + schema + ' bar.';
       var steps = [
         { text: echo ? 'Read it two times. Class echo.' : 'Read it two times.', change: '', say: echo ? 'I read a short part. You say it back.' : 'Read the story. Then read it again.' },
         { text: 'Circle ' + known[0] + ' and ' + known[1] + '.', change: known.join(', ') + ', ' + fr.unit, say: 'Circle the numbers. Circle the word ' + fr.unit + '.' },
-        { text: P.grade === 'K' ? 'Show it with counters.' : 'Draw ' + art + ' ' + schema + ' bar.', change: P.grade === 'K' ? schema : barWords, say: schema + '. ' + rt.vocab },
+        { text: drawText, change: pics ? schema : barWords, say: schema + '. ' + rt.vocab },
         { text: 'Write ' + rt.eq + (/\?$/.test(rt.eq) ? '' : '.'), change: rt.eq, say: '? is the number we find.' },
         { text: 'Solve: ' + rt.solve + '.', change: rt.change || rt.solve, say: 'Check: ' + rt.check + '.' + xch },
         { text: rt.why, change: ans + ' ' + fr.unit, say: 'The answer is ' + ans + ' ' + fr.unit + '.' }
@@ -334,9 +361,11 @@
       var core = {
         story: story, prompt: prompt, frame: '[] ' + fr.unit, picture: picture, ans: [ans], steps: steps, mistake: rt.mistake,
         meta: {
-          id: fr.id, band: fr.band, max: Math.max.apply(null, V.map(function (k) { return nums[k] / (fr.dec ? 10 : 1); })),
-          wp: { schema: schema, unknown: fr.unknown, band: fr.band, rows: fr.band >= 2 ? 'faded' : 'full', vocab: rt.vocab, eq: rt.eq,
-            eqKey: rt.eq.replace('?', ans), known: known, unit: fr.unit, grade: P.grade, readAloud: P.grade === 'K',
+          // a Grade 6 edge tier (drawn with Grade 5 params, there is no Grade 6 in the engine) says Grade 6 on the card and the page
+          gradeLabel: fr.edge && STYLE.edges[fr.edge] && STYLE.edges[fr.edge].ladderGrade === 'G6' ? 'Grade 6' : undefined,
+          id: fr.id, band: fr.band, max: Math.max.apply(null, V.map(function (k) { return nums[k] / scale(fr); })),
+          wp: { schema: schema, unknown: fr.unknown, band: fr.band, rows: 'full', vocab: rt.vocab, eq: rt.eq,
+            eqKey: rt.eq.replace('?', ans), known: known, unit: fr.unit, grade: P.grade, readAloud: P.grade === 'K', pics: pics, draw: drawText, edge: fr.edge || '',
             pictureKey: pictureKey, pictureBlank: pictureBlank, why: rt.why, solve: rt.solve }
         }
       };
@@ -349,11 +378,11 @@
       defaultTier: function () { return 1; },
       tiers: function (P) {
         var bands = [];
-        inGrade(P.grade).forEach(function (fr) { if (bands.indexOf(fr.band) < 0) bands.push(fr.band); });
+        inGrade(P.grade, P.edge).forEach(function (fr) { if (bands.indexOf(fr.band) < 0) bands.push(fr.band); });
         return bands.sort().map(function (b) { return { band: b, simple: 1 }; });
       },
       pick: function (r, t, P) {
-        var all = inGrade(P.grade), list = all.filter(function (fr) { return fr.band === t.band; });
+        var all = inGrade(P.grade, P.edge), list = all.filter(function (fr) { return fr.band === t.band; });
         if (P.frame) list = all.filter(function (fr) { return fr.id === P.frame; });       // the checker draws one frame
         if (!list.length) throw new Error(type + ': no frame for ' + P.grade + ' band ' + t.band);
         if (P.avoid && P.avoid.length) {

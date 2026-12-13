@@ -9,7 +9,10 @@ A lesson word problem gets the bank's Regenerate buttons only when its schema is
   3. the tag agrees with the wording's cue words (times as -> Times as many; more than, fewer, longer -> Compare;
      each, share, groups of -> Equal groups; left, away -> Take away or a missing part);
   4. lessons/player/regen_matches.json gives a bank type (wp_...) to tagged problems only, with the tag's own type,
-     unknown and band.
+     unknown and band;
+  5. every Easier and Harder level of a bank problem's ladder is a word problem with the same routine (Tim, 11 Dec: "This
+     does not seem to be a word problem so should not be on the Harder"): a wp_ type, 2 levels each way, and an edge tier
+     (wp_style.json edges: within 3 and 5, Grade 1 pictures, small groups, Grade 6) keeps the problem's own schema.
 
 It also lists the lesson word problems that have no tag, with the button they have now (none, or a skill type), so the
 list can be read by a person. Exit code 1 when a check fails.
@@ -92,7 +95,7 @@ def main():
         if not sc:
             fails.append(f"{key}: {t} is not a bank schema")
             continue
-        cell = [f for f in frames[t] if f["grade"] == g]
+        cell = [f for f in frames[t] if f["grade"] == g and not f.get("edge")]
         if not cell:
             fails.append(f"{key}: {t} has no {g} frames")
             continue
@@ -123,6 +126,21 @@ def main():
     for k, m in got.items():
         if m[2].startswith("wp_") and "|".join(map(str, k)) not in tags:
             fails.append(f"{'|'.join(map(str, k))}: {m[2]} in regen_matches.json with no hand tag")
+
+    # 5. the ladders of the bank problems: word problems all the way, the edge tiers in the problem's own schema
+    specs = json.loads((ROOT / "lessons/player/regen_matches.json").read_text(encoding="utf-8")).get("specs", [])
+    for k, m in got.items():
+        if not m[2].startswith("wp_") or len(m) < 6 or not m[5]:
+            continue
+        lad, key = m[5], "|".join(map(str, k))
+        if len(lad.get("p", [])) + lad.get("a", 0) < 2 or len(lad.get("e", [])) + 2 - lad.get("a", 0) < 2:
+            fails.append(f"{key}: fewer than 2 levels below or above")
+        for i in lad.get("p", []) + lad.get("e", []):
+            sp = specs[i]
+            if not sp[0].startswith("wp_"):
+                fails.append(f"{key}: a ladder level is not a word problem: {sp[0]} ({sp[3]})")
+            elif sp[1].get("edge") and (sp[0] != m[2] or sp[1]["edge"] not in style["edges"]):
+                fails.append(f"{key}: edge level {sp[0]} {sp[1]['edge']} is not this problem's schema")
 
     # the untagged lesson word problems, with the button they have now
     untagged = Counter()

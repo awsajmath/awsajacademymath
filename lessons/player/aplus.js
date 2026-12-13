@@ -50,7 +50,7 @@
     wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', redo: 'redo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
     plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
     reset: 'rotate-ccw', layout: 'layout-dashboard', trash: 'trash-2', float: 'square-arrow-out-up-right', dockin: 'square-arrow-down-left',
-    out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
+    out: 'arrow-up-right', swap: 'arrow-left-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', board: 'square-pen', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
     base: 'boxes', bars: 'rows-3', line: 'move-horizontal', grid: 'grid-3x3', clock: 'clock', coin: 'coins', shape: 'shapes', dots: 'grip', ruler: 'ruler'
   };
   const ic = n => `<svg class="ap-ic" data-lu="${ICP[n] || 'toolbox'}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${window.AwsajIcons ? window.AwsajIcons.inner(ICP[n] || 'toolbox') : ''}</svg>`;
@@ -255,6 +255,14 @@
     // the pen rail only: the old camera column at the left (boxes, + −, Focus, Page, Page up / down) is gone (Tim, 6 Dec:
     // the lesson's navigation is at the top now); + −, Focus are on the pen rail, and its space is the slide's or the page's
     const camW = () => PENW;
+    // Sides (Tim 11 Dec, option A): the pen rail and the Guide each go on the left or the right (Settings > Screen > Sides),
+    // remembered on this device; slides and the PDF view both follow. leftW / rightW: what covers each side of the stage.
+    const SD = (() => { try { const v = JSON.parse(localStorage.getItem('awsajPlayer:sides') || '{}') || {}; return { pen: v.pen === 'r' ? 'r' : 'l', deck: v.deck === 'l' ? 'l' : 'r' }; } catch (e) { return { pen: 'l', deck: 'r' }; } })();
+    const leftW = () => (SD.pen === 'l' ? camW() : 0) + (SD.deck === 'l' ? deckW() : 0);
+    const rightW = () => (SD.pen === 'r' ? camW() : 0) + (SD.deck === 'r' ? deckW() : 0);
+    const deckX = () => SD.deck === 'r' ? innerWidth - deckW() - (SD.pen === 'r' ? camW() : 0) : (SD.pen === 'l' ? camW() : 0);
+    const applySides = () => { root.classList.toggle('ap-penR', SD.pen === 'r'); root.classList.toggle('ap-deckL', SD.deck === 'l'); };
+    applySides();
     const stageW = () => W[S.stage] && W[S.stage].where === 'stage' ? S.stage : null;
     function stageBox(k, e) {
       if (!k || !e) return null;
@@ -262,15 +270,15 @@
       // a band is at least as tall as its kit tool needs to show its drawing readable, without scrolling (tool_read)
       const el = W[k] && W[k].el, pad = el && stHost.contains(el) && el.offsetHeight ? Math.max(0, stHost.offsetHeight - el.offsetHeight) : 18, want = el && el._tkWant ? (el._tkWant() || 0) + pad : 0;
       const zk = zOf(W[k]);
-      if (bandE(e)) { const hh = Math.round(Math.min(mh * Math.min(0.8, 0.62 * zk), Math.max(200, mh * f * zk, want * Math.min(zk, 0.8 / 0.62)))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
+      if (bandE(e)) { const hh = Math.round(Math.min(mh * Math.min(0.8, 0.62 * zk), Math.max(200, mh * f * zk, want * Math.min(zk, 0.8 / 0.62)))); return { e, x: leftW(), w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
       const ww = Math.round(Math.min(sw - 360, Math.max(320, sw * f * zk)));
-      return { e, y: m.y, h: mh, w: ww, x: e === 'left' ? cw : cw + sw - ww };
+      return { e, y: m.y, h: mh, w: ww, x: e === 'left' ? leftW() : leftW() + sw - ww };
     }
     const curBox = () => { const k = stageW(); return k ? stageBox(k, edgeOf(W[k].k)) : null; };
     // free area in screen coordinates (the problem goes here), avoiding floating tool windows
     function freeRect(aspect) {
       const m = mainR(), b = curBox(), g = 14;
-      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0), left: camW() + (b && b.e === 'left' ? b.w : 0), right: deckW() + (b && b.e === 'right' ? b.w : 0) };
+      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + (b && b.e === 'right' ? b.w : 0) };
       const F = { x: m.x + I.left + g, y: m.y + I.top + g, w: m.w - I.left - I.right - 2 * g, h: m.h - I.top - I.bottom - 2 * g };
       const O = Object.values(W).filter(w => w.where === 'float' && w.el.isConnected).map(w => w.el.getBoundingClientRect())
         .map(r => ({ x: r.left, y: r.top, w: r.width, h: r.height })).filter(o => o.w > 0 && inter(o, F));
@@ -687,7 +695,7 @@
       const part = (NAV.toc || []).find(p => p.slides.includes(N.cur()));
       return part ? part.title : (N.cur() === 0 ? 'Title' : 'Slide ' + (N.cur() + 1));
     }
-    const PCOL = { 'Warm-up': '#A4500E', Check: '#5B3F86', Learn: '#17706A', 'I Do': '#1F5FA8', 'We Do': '#2B6E2F', 'You Do': '#7A5A0B', Exit: '#A93226', XP: '#7E3480' };
+    const PCOL = { 'Warm-up': '#A4500E', 'Where we are': '#1F4E8C', Check: '#5B3F86', Learn: '#17706A', 'I Do': '#1F5FA8', 'We Do': '#2B6E2F', 'You Do': '#7A5A0B', Exit: '#A93226', XP: '#7E3480' };
     function partColor() {
       if (view === 'slides') { const part = (NAV.toc || []).find(p => p.slides.includes(N.cur())); return (part && PCOL[part.sec]) || '#38506B'; }
       const q = N.sheetQ(), part = q && (NAV.toc || []).find(p => p.items.some(it => it.sheet === q) || (q.q && p.pfx === q.q.split('-')[0]));
@@ -840,7 +848,7 @@
     }
     function defaultFloat(el) {
       const m = mainR(), r = el.getBoundingClientRect(), w = Math.min(r.width || 480, innerWidth * 0.4), hh = Math.min(r.height || 360, m.h * 0.7);
-      return { x: Math.max(8, innerWidth - deckW() - w - 24), y: m.y + m.h - hh - 16 - penOff };
+      return { x: Math.max(8, innerWidth - rightW() - w - 24), y: m.y + m.h - hh - 16 - penOff };
     }
     // overlay: the tool lies on the problem (see-through), centred on it
     function placeOverlay(w) {
@@ -1113,18 +1121,18 @@
       }, 0);
     }, true);
     function zoneAt(x, y) {
-      const m = mainR(), dl = innerWidth - deckW();
+      const m = mainR(), dx = deckX(), l = leftW(), rr = innerWidth - rightW();
       if (y < m.y || y > m.y + m.h) return null;
-      if (x >= dl) return 'tab';
-      const l = camW(), d = { top: y - m.y, bottom: m.y + m.h - penOff - y, left: x - l, right: dl - x };
+      if (x >= dx && x < dx + deckW()) return 'tab';
+      const d = { top: y - m.y, bottom: m.y + m.h - penOff - y, left: x - l, right: rr - x };
       const best = Object.entries(d).filter(([, v]) => v >= -40 && v < ZONE).sort((a, b) => a[1] - b[1])[0];
       return best ? best[0] : null;
     }
     function showZones(on, hot, w) {
       zonesEl.classList.toggle('on', !!on);
       if (!on) return;
-      const m = mainR(), dw = deckW(), l = camW(), sw = m.w - dw - l, hh = m.h - penOff;
-      const Z = { top: [l, 0, sw, ZONE], bottom: [l, hh - ZONE, sw, ZONE], left: [l, 0, ZONE, hh], right: [l + sw - ZONE, 0, ZONE, hh], tab: [m.w - dw, 0, dw, m.h] };
+      const m = mainR(), dw = deckW(), l = leftW(), sw = m.w - dw - camW(), hh = m.h - penOff;
+      const Z = { top: [l, 0, sw, ZONE], bottom: [l, hh - ZONE, sw, ZONE], left: [l, 0, ZONE, hh], right: [l + sw - ZONE, 0, ZONE, hh], tab: [deckX(), 0, dw, m.h] };
       $$('.zn', zonesEl).forEach(z => { const r = Z[z.dataset.z]; Object.assign(z.style, { left: r[0] + 'px', top: r[1] + 'px', width: r[2] + 'px', height: r[3] + 'px' }); z.classList.toggle('hot', z.dataset.z === hot); });
       const g = $('.zghost', zonesEl), b = hot && hot !== 'tab' && w ? stageBox(w.id, hot) : null;
       g.classList.toggle('on', !!b);
@@ -1215,11 +1223,11 @@
     })();
     $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; lessonMenu(false); render(); schedule(); save(); };
     (function () {
-      const edge = $('#apEdge'); let d = null, raf = 0;
+      const edge = $('#apEdge'); let d = null, raf = 0; const dsg = () => (SD.deck === 'l' ? -1 : 1);
       edge.addEventListener('pointerdown', e => { d = { sx: e.clientX, w0: deckW() }; if (folded()) { unfold(); S.width = RAIL + 300; d.w0 = RAIL; } edge.setPointerCapture(e.pointerId); deck.classList.add('resizing'); e.stopPropagation(); });
       edge.addEventListener('pointermove', e => { if (!d) return;
-        if (twoSide()) S.width2 = Math.round(Math.max(720, Math.min(innerWidth - 560, d.w0 - (e.clientX - d.sx))));
-        else S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - (e.clientX - d.sx))) / zTab()); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
+        if (twoSide()) S.width2 = Math.round(Math.max(720, Math.min(innerWidth - 560, d.w0 - dsg() * (e.clientX - d.sx))));
+        else S.width = Math.round(Math.max(280, Math.min(maxW(), d.w0 - dsg() * (e.clientX - d.sx))) / zTab()); cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { render(); layout(false); }); });
       const up = () => { if (!d) return; d = null; deck.classList.remove('resizing'); if (S.width < 330) { S.collapsed = true; S.width = null; } render(); layout(false); save(); setTimeout(fitHosted, 30); };
       edge.addEventListener('pointerup', up); edge.addEventListener('pointercancel', up);
     })();
@@ -1367,6 +1375,7 @@
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;
       $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
+      if (A.railRender) A.railRender();          // the rail's Slides | Sheet show the view too
       // a lesson with only a sheet PDF: its pages are pictures, so Magic answer is off on the Sheet (a note says so);
       // Magic color stays on there for the shapes drawn with the pen (S13, Tim 10 Dec)
       const noMagic = pdfOnly && view === 'sheet';
@@ -1431,9 +1440,16 @@
       const html = rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
         rb('pen', 'Pen (P). Tap again for its colours, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
         (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colours, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+        // the Board (M21, Tim 11 Dec): a blank whiteboard over the stage, same pens (board.js)
+        (window.AwsajBoard ? rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"') : '') +
         '<hr>' + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
         `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
         '<hr>' + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
+        // Slides | Sheet just above Full screen (Tim, 13 Dec: "move the pdf screen buttons to the left bar above the full screen");
+        // the bottom bar's own #apViews stays, hidden, so simplebar.js and the keys still press it
+        `<div class="ap-rviews" role="group" aria-label="View">` +
+        `<button class="ap-ib${view === 'slides' ? ' on' : ''}" type="button" data-rv="slides" aria-pressed="${view === 'slides'}" title="Slides" aria-label="Slides">${ic('slides')}<span>Slides</span></button>` +
+        `<button class="ap-ib${view === 'sheet' ? ' on' : ''}" type="button" data-rv="sheet" aria-pressed="${view === 'sheet'}" ${!hasHtmlSheet && !L.sheet ? 'disabled' : ''} title="PDF: the student sheet here in the player, with the same pens (S)" aria-label="PDF">${ic('sheet')}<span>PDF</span></button></div>` +
         // Full screen at the foot of the rail (Tim, 6 Dec: "at the bottom of the left railing"): the lesson in a new tab, full screen
         `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
         `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
@@ -1444,6 +1460,13 @@
       if (flyOpen && fl && cb) { const r = cb.getBoundingClientRect(); fl.style.top = Math.max(HDR + 4, Math.min(innerHeight - BAR - fl.offsetHeight - 4, r.top - 8)) + 'px'; }
       penPop.classList.add('on');
     }
+    A.railRender = () => penPopRender();
+    // Sides: put the rail and the Guide where SD says, then lay the stage out again (the slide or page fits the space between)
+    function setSides() {
+      try { localStorage.setItem('awsajPlayer:sides', JSON.stringify(SD)); } catch (e) { }
+      applySides(); flyOpen = null; penPopRender(); render(); layout(false); setTimeout(() => { layout(false); try { fitHosted(); } catch (e) { } }, 260);
+    }
+    A.sides = { get: () => Object.assign({}, SD), set: (k, v) => { if (k in SD) { SD[k] = v; setSides(); } } };          // board.js: its rail button shows once it has loaded, and its on state
     // a tap outside the open flyout closes it
     addEventListener('pointerdown', e => { if (flyOpen && !e.target.closest('#apPen')) { flyOpen = null; penPopRender(); } }, true);
     function slSync() {
@@ -1463,7 +1486,8 @@
       const c = e.target.closest('[data-col]'), mg = e.target.closest('[data-mgc]');
       if (c) { if (MG && MG.mode()) MG.off(); const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); if (P.tool() !== 'pen' && P.tool() !== 'hl') P.setTool('pen'); }
       if (mg && MG) { MG.setColor(mg.dataset.mgc); if (MG.mode() !== 'color') MG.set('color'); }
-      const pa = e.target.closest('[data-pa]'), k = pa && pa.dataset.pa, rk = e.target.closest('[data-rk]');
+      const pa = e.target.closest('[data-pa]'), k = pa && pa.dataset.pa, rk = e.target.closest('[data-rk]'), rv = e.target.closest('[data-rv]');
+      if (rv && !rv.disabled) { flyOpen = null; setView(rv.dataset.rv); }
       if (k === 'clear') { clearHere(); flyOpen = null; }
       else if (k === 'undo') $('#undo').click();
       else if (k === 'redo') $('#redo').click();
@@ -1477,6 +1501,7 @@
       }
       else if (k === 'zin' || k === 'zout') zoomHere(k === 'zin' ? 1.25 : 0.8);
       else if (k === 'focus') toggleFocus();
+      else if (k === 'board') { if (window.AwsajBoard) window.AwsajBoard.toggle(); }
       else if (k === 'fs') { if (window.AwsajFullLink) window.AwsajFullLink.open(); else { const f = $('#fs'); if (f) f.click(); } }
       if (rk) {
         const r = rk.dataset.rk, m = curInk();
@@ -1510,6 +1535,8 @@
           <div class="cols"><div>
             <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
               ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
+            <div class="sec ap-sides"><h4>Sides</h4>${[['pen', 'Pens'], ['deck', 'Guide']].map(([k, n]) => `<div class="ap-sd-row"><b>${n}</b><div class="ap-seg" role="group" aria-label="${n}: left or right">${[['l', 'Left', 'pleft'], ['r', 'Right', 'pright']].map(([v, t, i]) => `<button type="button" data-side="${k}" data-sv="${v}" class="${SD[k] === v ? 'on' : ''}" aria-pressed="${SD[k] === v}">${ic(i)}<span>${t}</span></button>`).join('')}</div></div>`).join('')}
+              <div class="ap-sd-row"><button type="button" class="ap-btn" data-act="swapsides">${ic('swap')}<span>Swap both</span></button><span class="hint">Slides and the PDF view both follow.</span></div></div>
             <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Always show the whole page', 'Off: the sheet opens on the whole page; tap a problem to zoom in to it.')}</div>
           </div><div>
             <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
@@ -1537,6 +1564,12 @@
         if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }
       }
       const a = e.target.closest('[data-act]'), act = a && a.dataset.act;
+      const sd = e.target.closest('[data-side]');
+      if (sd || act === 'swapsides') {
+        if (sd) SD[sd.dataset.side] = sd.dataset.sv; else { SD.pen = SD.pen === 'l' ? 'r' : 'l'; SD.deck = SD.deck === 'l' ? 'r' : 'l'; }
+        setSides();
+        $$('[data-side]', setDlg).forEach(b => { const on = SD[b.dataset.side] === b.dataset.sv; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+      }
       if (act === 'resetplaces') { try { Object.keys(localStorage).filter(x => /^awsajPlayer:aplus:(place|edge|size|float|out|ovl):/.test(x)).forEach(x => localStorage.removeItem(x)); } catch (x) { } toast('Every tool opens at its usual place again.'); a.classList.add('done'); }
       if (act === 'classic') {          // a whole-player switch: ask first, in the sheet (no browser pop-up on the board)
         $('.sh-f', setDlg).innerHTML = `${ic('layout')}<span class="hint"><b>Switch to the classic player?</b> The lesson reloads; your ink and tools stay. Switch back in the classic ⚙ Settings.</span><button type="button" class="ap-btn" data-act="keep">Cancel</button><button type="button" class="ap-btn primary" data-act="toclassic">Switch</button>`;

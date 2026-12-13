@@ -25,6 +25,7 @@
   "3e50cf635b": "Multiples of 2 / are *even*. / I start after 80. | For example, / [82], [84], [86].",
   "e4c3b5253c": "I start with / the *fact I know*, / then add the 2s left. | 10 + [2] = [12]. / 20 + [10] = [30].",
   "c926ea47bd": "A multiple of 2 / is *always even*. / 19 is odd. | 2 × 8 = 16 is [true]. / 2 × 9 = [18], not 19. / So it is [false].",
-  "283f6640b0": "The *ones digit* / tells even or odd. / 4 is even. | The ones digit is [4]. / 354 [is] a multiple of 2."
+  "283f6640b0": "The *ones digit* / tells even or odd. / 4 is even. | The ones digit is [4]. / 354 [is] a multiple of 2.",
+  "5265e1ef9b": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98."
  }
 }

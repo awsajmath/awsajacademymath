@@ -26,9 +26,10 @@
    "used_in": "lesson",
    "example": "Make 3 shapes with 4 straws each on a geoboard or with dots.",
    "sources": [
-    "We Do (slide 12)",
+    "We Do (slide 13)",
     "Exit 1",
-    "You Do (slide 19)"
+    "You Do (slide 25)",
+    "You Do (slide 27)"
    ]
   },
   {
@@ -43,7 +44,7 @@
    "used_in": "lesson",
    "example": "Sort: right angles in one hoop, 4 equal sides in the other.",
    "sources": [
-    "I Do (slide 8)"
+    "I Do (slide 9)"
    ]
   },
   {
@@ -61,12 +62,12 @@
     "Check 5",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
-    "... 5 more"
+    "We Do (slide 12)",
+    "... 7 more"
    ]
   },
   {
@@ -81,10 +82,11 @@
    "used_in": "lesson",
    "example": "Test each card: count the sides, check corners with a paper corner, measure sides with a strip, check parallel sides with 2 rulers.",
    "sources": [
-    "I Do (slide 7)",
-    "We Do (slide 9)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
     "1 · ★",
-    "You Do (slide 18)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -115,13 +117,15 @@
    "used_in": "lesson",
    "example": "Test each card: count the sides, check corners with a paper corner, measure sides with a strip, check parallel sides with 2 rulers.",
    "sources": [
-    "I Do (slide 7)",
-    "We Do (slide 9)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
+    "You Do (slide 14)",
+    "You Do (slide 17)",
     "1 · ★",
-    "3 · ★",
-    "5 · ★★★",
-    "You Do (slide 18)",
-    "Support line (Student sheet note)"
+    "4 · ★★★",
+    "You Do (slide 21)",
+    "You Do (slide 24)",
+    "... 1 more"
    ]
   },
   {
@@ -187,5 +191,5 @@
   }
  ],
  "support_line": "Paper shapes (square, rectangle, rhombus, parallelogram, trapezoid, kite), a paper corner to test right angles, a ruler.",
- "problems_scanned": 36
+ "problems_scanned": 37
 }

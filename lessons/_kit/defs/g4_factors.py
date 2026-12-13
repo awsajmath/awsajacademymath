@@ -69,7 +69,7 @@ L = dict(
              a="3 × 5 = 15, so 3 and 5 are factors of 15"),
         dict(stars=1, prompt="Fill the factor bug for 26.", svg=factor_bug("26", [(None, None)] * 2), a="1 × 26, 2 × 13. Factors: 1, 2, 13, 26"),
         dict(stars=1, prompt="Circle the factors of 35.", work=choices(["1", "3", "5", "7", "10", "35", "70"]), a="1, 5, 7 and 35"),
-        dict(stars=2, prompt="Find all the factors of 50.", work=lines(2) + LIST("Factors of 50:", 30), a="1, 2, 5, 10, 25, 50"),
+        dict(stars=2, prompt="Find all the factors of 50.", work=lines(2) + LIST("Factors of 50:", 30), a="1 × 50, 2 × 25, 5 × 10. Factors: 1, 2, 5, 10, 25, 50"),
         dict(stars=2, prompt="Is 7 a factor of 56? Explain.", work=yes_no() + f'<p class="frame">{SBOX} × {SBOX} = 56</p>', a="Yes: 7 × 8 = 56"),
         dict(stars=2, prompt="Which number has more factors, 44 or 49?", work=LIST("Factors of 44:", 26) + LIST("Factors of 49:", 26) + f'<p class="frame">{BOX} has more factors.</p>',
              a="44 (1, 2, 4, 11, 22, 44: 6 factors). 49 has 3 factors (1, 7, 49)"),
@@ -213,7 +213,9 @@ L["prereq"][1] = dict(q=f'Circle the factor pair of 14.{mc(["2 × 7", "3 × 5", 
                                 ell="Frame: “___ times ___ is 14.”", tier2="14 counters: make 2 equal rows.",
                                 watch="Circling 3 × 5 (adds to 8? or is 15). Response: “Work out each one. Which is 14?”",
                                 stuck="Gate: if this is not secure, make arrays with counters first."))
-L["youdo"][3]["work"] = f'<p class="frame">1 × 50 = 50</p><p class="frame">2 × {BOX} = 50</p><p class="frame">5 × {BOX} = 50</p><div class="wline"></div>'
+# the boxes carry their answers: read in order from "1, 2, 5, 10, 25, 50" they came out as 2 × 10 and 5 × 25 (wrong)
+L["youdo"][3]["work"] = ('<p class="frame">1 × 50 = 50</p><p class="frame">2 × <span class="box" data-an="25"></span> = 50</p>'
+                         '<p class="frame">5 × <span class="box" data-an="10"></span> = 50</p><div class="wline"></div>')
 L["youdo"][5] = dict(stars=2, wide=True, prompt="Circle True or False.",
                      work=tf_rows("3 is a factor of 27.", "5 is a factor of 32.", "8 is a factor of 48."),
                      a="True (3 × 9), False (32 ÷ 5 = 6 r 2), True (8 × 6)",

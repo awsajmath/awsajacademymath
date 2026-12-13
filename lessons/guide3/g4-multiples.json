@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find multiples of a number.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to choose an efficient way to divide, such as splitting the divisor into two steps.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the next 2 numbers in 0, 5, 10?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What are the next 2 numbers in 0, 5, 10?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What is a multiple of 3?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "The first multiple of 3 is 3, because 3 × 1 = 3.",
    "ask": "What are the first 3 multiples of 3?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Check each number with a 7 times fact.",
    "ask": "Which numbers are in the 7 times table?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Count the rows in 5s.",
    "ask": "What numbers are shown?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find the step first, then fill the track.",
    "ask": "What numbers go on the track?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Count in 2s up to 20.",
    "ask": "What are the multiples of 2 up to 20?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Check each number with a 3 times fact.",
    "ask": "Which numbers are multiples of 3?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Count in 4s from 4 and stop at 20.",
    "ask": "What are the multiples of 4 up to 20?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Multiples of 5 end in 0 or 5.",
    "ask": "Which numbers are multiples of 5?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Count in 15s and keep going past 100.",
    "ask": "What are the multiples of 15 between 100 and 160?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the first 5 multiples of 6?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Check your count with the numbers in the track.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "The first box comes before 8.",
    "ask": "What numbers are missing?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Count in 4s near 47 and check.",
    "ask": "Is 47 a multiple of 4?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Circle the one that is not a multiple.",
    "ask": "Which number is not a multiple of 8?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The number must work for Rosie and for Jack.",
    "ask": "What number could they both think of?",
    "look_for": {

@@ -71,8 +71,8 @@ L = dict(
         dict(stars=2, prompt="Circle the answer to 282 − 30.", work=big("282 − 30") + choices(["279", "252", "182"]),
              a="252"),
         dict(stars=3, prompt="Complete. Look at the tens.", work=frs("736 − 30 = {B}", "60 + 927 = {B}"), a="706 · 987"),
-        dict(stars=3, wide=True, prompt="Mona has 257 dirhams. Mona gets 20 dirhams. Then Mona spends 40 dirhams. How many dirhams now?",
-             work=fr("1. 257 + 20 = {B}") + fr("2. {B} − 40 = {B} dirhams"), a="277 · 277 − 40 = 237 dirhams"),
+        dict(stars=3, wide=True, prompt="Mona has 257 riyals. Mona gets 20 riyals. Then Mona spends 40 riyals. How many riyals now?",
+             work=fr("1. 257 + 20 = {B}") + fr("2. {B} − 40 = {B} riyals"), a="277 · 277 − 40 = 237 riyals"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=frs("523 + 40 = {B}", "368 − 50 = {B}"), a="563 · 318"),
@@ -236,10 +236,10 @@ for p, g in zip(L["youdo"], [
         watch="736 − 30 = 76. Response: “Is the hundred still there? 7 hundreds, 0 tens, 6 ones.”",
         reveals="Understands 0 as a placeholder. Skip if overloaded."),
     _gd(intro="In this problem we solve a money story in 2 steps.",
-        steps=["Step 1: Mona gets 20. 257 + 20 = 277.", "Step 2: Mona spends 40. 277 − 40 = 237.", "Write 237 dirhams."],
-        tools=[PV(257), {"k": "coins", "coins": [10, 10, 10, 10]}],
+        steps=["Step 1: Mona gets 20. 257 + 20 = 277.", "Step 2: Mona spends 40. 277 − 40 = 237.", "Write 237 riyals."],
+        tools=[PV(257), {"k": "coins", "bills": [10, 10, 10, 10], "coins": []}],
         point="★★★ Two steps: add tens, then subtract tens.", tell="“Gets means add. Take away: subtract the money spent. Do step 1 first.”",
-        ell="Pre-teach “gets” (hand in) and “spends” (hand out). Frame: “Mona has ___ dirhams.”", tier2="Act it out with 10 dh coins next to 257 on the chart.",
+        ell="Pre-teach “gets” (hand in) and “spends” (hand out). Frame: “Mona has ___ riyals.”", tier2="Act it out with QR 10 notes next to 257 on the chart.",
         watch="Subtracting first and losing track. Response: “Step 1, then step 2.”",
         reveals="Applies tens in a 2-step story. Skip if overloaded."),
 ]): p["guide"] = g
@@ -302,7 +302,7 @@ close_gaps(L, {
           "“30 is 3 tens. Take away tens.”", [PV(282)]),
         S(["Build 736. Take 3 rods: 0 rods left: 706.", "Build 927. Add 6 rods: 987."], ["Draw both on the chart.", "Change only the T column."],
           "“Look at the tens column.”", [PV(736), PV(927)]),
-        S(["Put out 257 dirhams. Add 2 tens: 277.", "Take away 4 tens: 237."], ["Draw a line: 257, 277, 237.", "Jump +20, then back −40."],
+        S(["Put out 257 riyals. Add 2 tens: 277.", "Take away 4 tens: 237."], ["Draw a line: 257, 277, 237.", "Jump +20, then back −40."],
           "“Gets means add. Take away: the money spent goes.”", [PV(257), NLJ(230, 280, 10, [[257, 277, "+20"], [277, 237, "−40"]], labels=[237, 257, 277])]),
     ],
     "exit": [
@@ -405,7 +405,7 @@ set_support_tools(L, {
         ([{"k": "base10", "a": 255, "op": "show"}, {"k": "pvchart", "digits": 255}], {"k": "pvchart", "digits": 255}),
         ([{"k": "base10", "a": 282, "b": 30, "op": "-"}, {"k": "pvchart", "digits": 282}], {"k": "pvchart", "digits": 282}),
         ([{"k": "base10", "a": 736, "op": "show"}, {"k": "pvchart", "digits": 736}], {"k": "pvchart", "digits": 736, "show": "hidden"}),
-        ({"k": "coins", "coins": [10, 10, 10, 10]}, {"k": "numberline", "from": 230, "to": 280, "step": 10, "labels": [237, 257, 277], "jumps": [[257, 277, "+20"], [277, 237, "−40"]]}),
+        ({"k": "coins", "bills": [10, 10, 10, 10], "coins": []}, {"k": "numberline", "from": 230, "to": 280, "step": 10, "labels": [237, 257, 277], "jumps": [[257, 277, "+20"], [277, 237, "−40"]]}),
     ],
     "exit": [
         ([{"k": "base10", "a": 523, "op": "show"}, {"k": "pvchart", "digits": 523}], {"k": "pvchart", "digits": 523}),
@@ -447,7 +447,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [294, 295, 296], 'answer': 295, 'card': 'number'}, {'prompt': '295 and ___.', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 295 · 70', tool={'k': 'base10', 'a': 255, 'op': 'show'}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[251, 252, 253], answer=252, correct_when='Points to or taps 252: 252', tool={'k': 'base10', 'a': 282, 'b': 30, 'op': '-'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 736 − 30 with your number cards.', choices=[705, 706, 707], answer=706, correct_when='Shows 706 (number cards, arrow cards or base ten): 706 · 987', tool={'k': 'base10', 'a': 736, 'op': 'show'}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 257 + 20 with your number cards.', choices=[276, 277, 278], answer=277, correct_when='Shows 277 (number cards, arrow cards or base ten): 277 · 277 − 40 = 237 dirhams', tool={'k': 'base10', 'a': 257, 'op': 'show'}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 257 + 20 with your number cards.', choices=[276, 277, 278], answer=277, correct_when='Shows 277 (number cards, arrow cards or base ten): 277 · 277 − 40 = 237 riyals', tool={'k': 'base10', 'a': 257, 'op': 'show'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 523 + 40 with your number cards.', choices=[562, 563, 564], answer=563, correct_when='Shows 563 (number cards, arrow cards or base ten): 563 · 318', tool={'k': 'base10', 'a': 523, 'op': 'show'}),

@@ -109,8 +109,166 @@
   }
   function addJump(s, a, b) { dropJ(s, s.shown); s.jumps = s.jumps.slice(0, s.shown); s.jumps.push({ a, b, t: '', user: true }); s.shown = s.jumps.length; s.marker = b; }
 
+  /* ---------------- the jump animation (M18, Tim 11 Dec): every jump that appears hops (tk/hop.js) */
+  function hopJ(ctx, idxs) {
+    const H = window.AwsajHop, svg = ctx.svg(); if (!H || !svg) return null;
+    const items = idxs.map(i => {
+      const g = ctx.v.box.querySelector(`.nl-jump[data-jump="${i}"]`); if (!g) return null;
+      const path = g.querySelector('.nl-arc'); if (!path) return null;
+      return { path, head: [...g.querySelectorAll('.nl-head')], show: [...g.querySelectorAll('text, [data-q]')], color: getComputedStyle(path).stroke };
+    }).filter(Boolean);
+    return items.length ? H.play(svg, items, { ms: idxs.length > 2 ? 560 : 850, bounce: idxs.length > 2 ? 420 : 650 }) : null;
+  }
+  const hopNext = (ctx, i) => { ctx._anim = () => { if (ctx.hop && ctx.hop.stop) ctx.hop.stop(); ctx.hop = hopJ(ctx, [i]); }; };
+
+  /* ---------------- Show me (M18, Tim 11 Dec; tk.js "Show me | Try it"): the problem's own numbers, 3 to 6 steps, one move
+     a step, landing on the answer and saying why. Jumps (the problem's, or made from its sum: 12 − 5 = back 2 to 10, then
+     back 3), or one "?" mark (count the steps to the arrow). Small jumps (1 to 5 on a line of ones) can hop one at a time. */
+  const C_Y = '#f5c84c', C_P = ['#e07a1f', '#1e8a4c', '#7b4fd1'], C_A = '#1857b8';
+  const SP = (c, x) => `<span class="dm-${c}">${esc(x)}</span>`;
+  const PC = ['o', 'g', 'p'];
+  function sumJumps(S, ex, grade) {
+    if (!ex || (ex.op !== '+' && ex.op !== '-')) return null;
+    const a = ex.a, r0 = ex.r, b = ex.miss === 'b' ? (Number.isFinite(r0) ? Math.abs(r0 - a) : NaN) : ex.b;
+    if (!Number.isFinite(a) || !Number.isFinite(b) || b <= 0) return null;
+    const d = ex.op === '+' ? 1 : -1, r = a + d * b;
+    if (Math.min(a, r) < S.a - 1e-9 || Math.max(a, r) > S.z + 1e-9) return null;
+    const st = stepOf(S), on = v => Math.abs(v / st - Math.round(v / st)) < 1e-6 || S.D;
+    if (!on(a) || !on(r)) return null;
+    const I = Number.isInteger(a) && Number.isInteger(b), young = /^(PK|K|G1|G2)$/.test(grade || '');
+    if (ex.miss === 'b') return [[a, r]];
+    // make a ten first (12 − 5: back 2 to 10, then back 3), the way the early grades teach it
+    if (I && young && b < 10 && a % 10) { const t = d > 0 ? Math.ceil(a / 10) * 10 : Math.floor(a / 10) * 10; if (d > 0 ? t < r : t > r) return [[a, t], [t, r]]; }
+    // tens, then ones (34 + 25: on 20 to 54, then on 5)
+    if (I && b > 10 && b < 100 && b % 10 && st <= 1) { const t = a + d * Math.floor(b / 10) * 10; return [[a, t], [t, r]]; }
+    return [[a, r]];
+  }
+  function demo(ctx, P) {
+    if (!ctx.start) return null;
+    const S0 = JSON.parse(ctx.start), ex = P.ex && P.ex.op !== '*' && P.ex.op !== '/' ? P.ex : null, F = v => fmtV(S0, v);
+    let J = (S0.jumps || []).map(j => ({ a: j.a, b: j.b, t: j.t }));
+    if (!J.length && !(S0.marks || []).some(m => m.q)) { const sj = sumJumps(S0, ex, P.grade); if (sj) J = sj.map(([a, b]) => ({ a, b, t: '' })); }
+    if (!(S0.jumps || []).length && /\bround/i.test(P.text || '')) { const rd = roundDemo(S0, P, F); if (rd) return rd; }
+    if (J.length) return jumpDemo(ctx, P, S0, J, ex, F);
+    const qm = (S0.marks || []).map((m, i) => Object.assign({ i }, m)).filter(m => m.q);
+    if (qm.length === 1) return markDemo(ctx, S0, qm[0], F);
+    const hv = Object.keys(S0.hide || {}).map(k => +k / 1e6).filter(v => v >= S0.a - 1e-9 && v <= S0.z + 1e-9).sort((x, y) => x - y);
+    if (hv.length && !qm.length && /complete|fill|missing/i.test(P.text || '')) return fillDemo(ctx, S0, hv, F);
+    return null;
+  }
+  // rounding (46,382 to the nearest 1,000): find it, the two numbers it is between, halfway, then hop to the nearer one
+  const PLACE = { ten: 10, tens: 10, hundred: 100, hundreds: 100, thousand: 1000, thousands: 1000, 'ten thousand': 1e4, 'hundred thousand': 1e5, whole: 1, 'whole number': 1, one: 1, ones: 1, tenth: 0.1, tenths: 0.1, hundredth: 0.01, hundredths: 0.01 };
+  function roundDemo(S0, P, F) {
+    const t = P.text.replace(/\s+/g, ' '), m = t.match(/nearest\s+(\d[\d,]*(?:\.\d+)?|ten thousand|hundred thousand|whole number|[a-z]+)/i);
+    if (!m) return null;
+    const pl = /^\d/.test(m[1]) ? parseNum(m[1]) : PLACE[m[1].toLowerCase()];
+    if (!(pl > 0)) return null;
+    const near = v => Math.abs(v / pl - Math.round(v / pl)) < 1e-6, fx = v => +v.toFixed(6);
+    // the number to round: a mark that is not a multiple of the place or its half (46,500 is the halfway dot)
+    const mk = (S0.marks || []).map((x, i) => Object.assign({ i }, x)).filter(x => !x.q && !near(x.v) && !near(x.v * 2));
+    if (mk.length !== 1) return null;
+    const v = mk[0].v, lo = fx(Math.floor(v / pl + 1e-9) * pl), hi = fx(lo + pl), half = fx(lo + pl / 2), up = v >= half - 1e-9, r = up ? hi : lo;
+    if (lo < S0.a - 1e-9 || hi > S0.z + 1e-9) return null;
+    const exact = Math.abs(v - half) < 1e-9;
+    const hm = (S0.marks || []).findIndex(x => Math.abs(x.v - half) < 1e-9);
+    const steps = [
+      { say: `Find ${SP('y', F(v))} on the line.`, run: S => { S.col = Object.assign({}, S.col, { ['m' + mk[0].i]: C_Y }); } },
+      { say: `It is between ${SP('o', F(lo))} and ${SP('o', F(hi))}.`, run: S => { S.col['v' + key(lo)] = C_P[0]; S.col['v' + key(hi)] = C_P[0]; S.flip = Object.assign({}, S.flip); [lo, hi].forEach(x => { if (S.hide) delete S.hide[key(x)]; }); } },
+      { say: `Halfway is ${SP('g', F(half))}.`, run: S => { S.col['v' + key(half)] = C_P[1]; if (hm >= 0) S.col['m' + hm] = C_P[1]; S.marker = half; } },
+      { say: exact ? `${F(v)} is exactly halfway. We round up to ${SP('a', F(r))}.` : `${F(v)} is ${up ? 'after' : 'before'} halfway. It is closer to ${SP('a', F(r))}.`,
+        run: S => { S.jumps = [{ a: v, b: r, t: '' }]; S.shown = 1; S.col['j0'] = C_A; S.col['v' + key(r)] = C_A; }, anim: c => hopJ(c, [0]) },
+      { say: `So ${F(v)} rounds to ${SP('a', F(r))}.`, run: S => { S.col['v' + key(r)] = C_A; } },
+    ];
+    return { eq: null, steps };
+  }
+  // a line with numbers to fill in (20, ?, 22, ?, 24): count by the line's step and say each missing number
+  function fillDemo(ctx, S0, hv, F) {
+    const st = stepOf(S0), n = Math.round((S0.z - S0.a) / st); if (!(n >= 1) || n > 24) return null;
+    const D = Array.from({ length: n }, (_, x) => ({ a: S0.a + x * st, b: S0.a + (x + 1) * st, t: '' }));
+    const steps = [
+      { say: `The line goes from ${SP('y', F(S0.a))} to ${SP('y', F(S0.z))}.`, run: S => { S.col = Object.assign({}, S.col, { ['v' + key(S0.a)]: C_Y, ['v' + key(S0.z)]: C_Y }); } },
+      { say: `Each step is ${SP('o', S0.D ? '1/' + S0.D : F(st))}. Count on.`, run: S => { S.jumps = [Object.assign({}, D[0])]; S.shown = 1; S.col['j0'] = C_P[0]; }, anim: c => hopJ(c, [0]) },
+      { say: `The missing numbers are ${hv.map(v => SP('a', F(v))).join(', ')}.`, run: S => { S.jumps = D.map(x => Object.assign({}, x)); S.shown = D.length; D.forEach((_, i) => { S.col['j' + i] = C_P[0]; }); hv.forEach(v => { S.rev['v' + key(v)] = true; S.col['v' + key(v)] = C_A; }); }, anim: c => hopJ(c, D.map((_, i) => i).slice(1)) },
+    ];
+    return { eq: null, steps };
+  }
+  function jumpDemo(ctx, P, S0, J, ex, F) {
+    const a0 = J[0].a, rEnd = J[J.length - 1].b, dir = Math.sign(rEnd - a0) || 1, sizes = J.map(j => j.b - j.a);
+    const same = sizes.every(x => Math.abs(x - sizes[0]) < 1e-9), many = J.length > 4 && same;
+    // the problem's sum, when these jumps are its working: start at a, land on its answer
+    let E = null;
+    if (ex) { const b = ex.miss === 'b' ? Math.abs(ex.r - ex.a) : ex.b, r = ex.op === '+' ? ex.a + b : ex.a - b;
+      if (Math.abs(ex.a - a0) < 1e-9 && Math.abs(r - rEnd) < 1e-9) E = { a: ex.a, b, r, op: ex.op, miss: ex.miss }; }
+    const st = stepOf(S0), unitable = !S0.D && Math.abs(st - 1) < 1e-9 && J.every(j => Number.isInteger(j.a) && Number.isInteger(j.b) && Math.abs(j.b - j.a) <= 5) && J.reduce((t, j) => t + Math.abs(j.b - j.a), 0) <= 12 && !many && J.some(j => Math.abs(j.b - j.a) > 1);
+    const unit = unitable && !!ctx.nlUnit;
+    // the jumps drawn: one per jump, or (Hops of 1) one hop of 1 for each 1
+    const D = [], of = [];
+    J.forEach((j, k) => { const L = j.t && !/^[+−-]?\s*\d/.test(j.t) ? j.t : '';
+      if (unit) { const sg = Math.sign(j.b - j.a); for (let x = j.a; x !== j.b; x += sg) { D.push({ a: x, b: x + sg, t: '' }); of.push(k); } }
+      else { D.push({ a: j.a, b: j.b, t: L || j.t || diffTxt(S0, j.b - j.a) }); of.push(k); } });
+    const ones = J.every(j => Math.abs(Math.abs(j.b - j.a) - 1) < 1e-9);
+    const split = !!E && !E.miss && !ones && J.length >= 2 && J.length <= 3 && sizes.every(x => Math.sign(x) === dir) && Math.abs(Math.abs(rEnd - a0) - E.b) < 1e-9;
+    const pc = k => split || (J.length <= 3 && !same) ? PC[k % 3] : 'o', col = k => C_P[['o', 'g', 'p'].indexOf(pc(k))];
+    const steps = [], hid = S0.hide || {};
+    const upto = k => D.reduce((n, x, i) => of[i] <= k ? i + 1 : n, 0);    // the drawn jumps up to jump k
+    const set = (S, k) => {     // the state with jumps 0..k shown (k = -1: none)
+      S.jumps = D.map(x => Object.assign({}, x)); S.shown = upto(k); S.marker = a0;
+      S.col = Object.assign({}, S.col); S.col['v' + key(a0)] = C_Y;
+      D.forEach((x, i) => { if (of[i] <= k) S.col['j' + i] = col(of[i]); });
+      for (let q = 0; q <= k; q++) { const v = J[q].b; if (hid[key(v)]) S.rev['v' + key(v)] = true; }
+    };
+    steps.push({ say: `Start at ${SP('y', F(a0))}.`, run: S => set(S, -1) });
+    const andL = a => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
+    if (split) steps.push({ say: `Split ${SP('y', F(E.b))} into ${andL(J.map((j, k) => SP(pc(k), F(Math.abs(j.b - j.a)))))}.` + (Math.abs(J[0].b / 10 - Math.round(J[0].b / 10)) < 1e-9 && J[0].b !== 0 ? ` ${F(Math.abs(sizes[0]))} takes us to ${F(J[0].b)}.` : ''), run: S => set(S, -1) });
+    const chained = J.every((j, k) => !k || Math.abs(j.a - J[k - 1].b) < 1e-9);
+    const isEnd = v => Math.abs(v - rEnd) < 1e-9, ansHit = (P.ans || []).some(v => Math.abs(v - rEnd) < 1e-9), landTxt = v => isEnd(v) && (E || (chained && ansHit)) ? SP('a', F(v)) : F(v);
+    const say1 = (j, k) => { const d = j.b - j.a, sz = F(Math.abs(d)), raw = (j.t || '').trim(), bare = raw.replace(/^[+−-]\s*/, '');
+      const lab = raw && !/^[+−-]?\s*\d[\d,]*(\.\d+)?$/.test(raw) ? bare : '';
+      const from = chained || !k ? '' : `From ${F(j.a)}, j`;
+      const hopL = unit && Math.abs(d) > 1 ? `: ${Array.from({ length: Math.abs(d) }, (_, x) => F(j.a + Math.sign(d) * (x + 1))).join(', ')}` : '';
+      const verb = (from || 'J') + 'ump';
+      if (lab && /^[A-Za-z]/.test(lab) && !/^(QR|dh|\$)/.test(lab)) return `${verb} ${SP(pc(k), lab)}. We land on ${landTxt(j.b)}.`;
+      return `${verb} ${d < 0 ? 'back' : 'on'} ${SP(pc(k), lab || sz)}${k && split && J.length === 2 ? ' more' : ''}${hopL}. We land on ${landTxt(j.b)}.`; };
+    const anim = ks => c => hopJ(c, D.map((_, i) => i).filter(i => ks.includes(of[i])));
+    if (many) {
+      steps.push({ say: say1(J[0], 0), run: S => set(S, 0), anim: anim([0]) });
+      const rest = J.slice(1).map((_, k) => k + 1);
+      steps.push({ say: `Keep jumping ${SP('o', diffTxt(S0, sizes[0]))}: ${J.slice(1).map(j => landTxt(j.b)).join(', ')}.`, run: S => set(S, J.length - 1), anim: anim(rest) });
+    } else if (J.length <= 5) J.forEach((j, k) => steps.push({ say: say1(j, k), run: S => set(S, k), anim: anim([k]) }));
+    else return null;
+    // the last step: why, then the answer (blue)
+    if (E) {
+      const parts = J.map((j, k) => SP(pc(k), F(Math.abs(j.b - j.a)))), opw = E.op === '+' ? 'on' : 'back';
+      const why = E.miss ? `The jump is ${SP('a', F(E.b))}.` : split ? `${parts.join(' + ')} = ${F(E.b)}. We jumped ${opw} ${F(E.b)}.` : ones && J.length === E.b ? `We counted ${opw} ${F(E.b)}.` : `We jumped ${opw} ${F(E.b)} from ${F(E.a)}.`;
+      const so = E.miss ? `So ${F(E.a)} ${E.op === '+' ? '+' : '−'} ${SP('a', F(E.b))} = ${F(E.r)}.` : `So ${F(E.a)} ${E.op === '+' ? '+' : '−'} ${F(E.b)} = ${SP('a', F(E.r))}.`;
+      steps.push({ say: `${why}<br>${so}`, run: S => { set(S, J.length - 1); S.col['v' + key(rEnd)] = C_A; } });
+    } else if (chained && ansHit) { const L = steps[steps.length - 1], r0 = L.run; L.say += ' That is the answer.'; L.run = S => { r0(S); S.col['v' + key(rEnd)] = C_A; }; }
+    if (steps.length > 6 && split) steps.splice(1, 1);
+    const eq = E ? done => E.miss ? `${TK.EQ.g(F(E.a))}${TK.EQ.op(E.op)}${TK.EQ.a(F(E.b), done)}<span class="eq-op">=</span>${TK.EQ.g(F(E.r))}`
+      : `${TK.EQ.g(F(E.a))}${TK.EQ.op(E.op)}${TK.EQ.g(F(E.b))}<span class="eq-op">=</span>${TK.EQ.a(F(E.r), done)}` : null;
+    return { eq, steps, opt: unitable ? { label: 'Hops of 1', on: unit, set: v => { ctx.nlUnit = v; } } : null };
+  }
+  function markDemo(ctx, S0, m, F) {
+    const st = stepOf(S0), v = m.v, ansT = m.ans != null ? String(m.ans) : F(v);
+    // count from the nearer end the line writes (or the nearest written number before the mark)
+    // a mark on an end of the line (5, 10, 15, ? on 0 to 20) is counted to from the other end
+    const fromA = Math.abs(v - S0.z) < 1e-9 ? true : Math.abs(v - S0.a) < 1e-9 ? false : v - S0.a <= S0.z - v, from = fromA ? S0.a : S0.z, k = Math.round(Math.abs(v - from) / st), sg = fromA ? 1 : -1;
+    if (!(k >= 1) || k > 400) return null;
+    const unitHops = k <= 10, D = unitHops ? Array.from({ length: k }, (_, x) => ({ a: from + sg * x * st, b: from + sg * (x + 1) * st, t: '' })) : [{ a: from, b: v, t: (sg > 0 ? '+' : '−') + F(k * st).replace('−', '') }];
+    const part = S0.D ? `Each whole has ${SP('o', S0.D)} equal parts. Each part is ${SP('o', '1/' + S0.D)}.` : `Each step is ${SP('o', F(st))}.`;
+    const steps = [
+      { say: `The line goes from ${SP('y', F(S0.a))} to ${SP('y', F(S0.z))}.`, run: S => { S.col = Object.assign({}, S.col, { ['v' + key(S0.a)]: C_Y, ['v' + key(S0.z)]: C_Y }); } },
+      { say: part, run: S => { S.jumps = [{ a: S0.a, b: S0.a + st, t: '' }]; S.shown = 1; S.col['j0'] = C_P[0]; }, anim: c => hopJ(c, [0]) },
+      { say: unitHops ? `Count ${fromA ? 'on' : 'back'} from ${F(from)}: ${D.map(x => F(x.b)).slice(0, -1).concat([SP('a', ansT)]).join(', ')}.` : `Count ${F(k)} steps ${fromA ? 'on' : 'back'} from ${F(from)}.`,
+        run: S => { S.jumps = D.map(x => Object.assign({}, x)); S.shown = D.length; D.forEach((_, i) => { S.col['j' + i] = C_P[0]; }); }, anim: c => hopJ(c, D.map((_, i) => i)) },
+      { say: `The missing number is ${SP('a', ansT)}.`, run: S => { S.rev['m' + m.i] = true; } },
+    ];
+    return { eq: null, steps };
+  }
+
   const def = {
     key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-nl',
+    demo,
     winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;
@@ -171,7 +329,7 @@
       const s = ctx.s, st = stepOf(s), L = s.jumps.length, mv = (o, why) => { if (def.range(s, o) === false) { ctx.toast(why || 'That line does not fit (up to 400 steps)'); return false; } };
       const ni = NICE.findIndex(x => Math.abs(x - s.step) < 1e-9);
       return [
-        s.shown < L ? { t: 'btn', k: 'next', label: `Next jump (${s.shown + 1} of ${L})`, ic: 'next', pri: true, run: () => { s.shown++; } } : null,
+        s.shown < L ? { t: 'btn', k: 'next', label: `Next jump (${s.shown + 1} of ${L})`, ic: 'next', pri: true, run: () => { hopNext(ctx, s.shown); s.shown++; } } : null,
         s.shown > 0 ? { t: 'btn', k: 'back', label: 'Back a jump', ic: 'back', run: () => {
           const i = s.shown - 1, j = s.jumps[i];
           if (j.user) { dropJ(s, i); s.jumps = s.jumps.slice(0, i); }
@@ -255,7 +413,7 @@
           `<line class="nl-tick" x1="${p.x}" y1="${G.lineY - t}" x2="${p.x}" y2="${G.lineY + t}" stroke-width="${t >= 22 ? 4 : 3}" pointer-events="none"/>`;
         // a "?" mark on a number the line writes (3 when the answer is 12/4): the number goes over the line
         const qm = qAt.has(p.key) && base(p) && s.marks.find(m => m.q && key(m.v) === p.key);
-        if (qm && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
+        if (qm && qm.ans != null && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
         if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - 34}" y="${G.y0 - 4}" width="68" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
         else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab">${label(s, G, p.v, p.x, G.y0)}</g>`; SH.push(fmtV(s, p.v)); }
         g += '</g>';
@@ -280,7 +438,7 @@
       G.arcs.slice().sort((p, q) => Math.abs(q.xb - q.xa) - Math.abs(p.xb - p.xa)).forEach(r => {
         const y1 = G.lineY - 4, xm = (r.xa + r.xb) / 2, cy = y1 - 2 * r.h, i = r.idx;
         if (i >= s.shown) {
-          if (i === s.shown) g += `<g class="nl-next" data-nj="1"><path class="nl-arc ghost" d="M${r.xa} ${y1} Q${xm} ${cy} ${r.xb} ${y1}" opacity=".55"/>` +
+          if (i === s.shown && ctx.mode !== 'show') g += `<g class="nl-next" data-nj="1"><path class="nl-arc ghost" d="M${r.xa} ${y1} Q${xm} ${cy} ${r.xb} ${y1}" opacity=".55"/>` +
             `<text x="${xm}" y="${y1 - r.h - 14}" font-size="${Math.round(G.fs * 0.95)}" text-anchor="middle" class="t-muted" font-weight="400">tap: next jump</text>` +
             `<rect x="${Math.min(r.xa, r.xb)}" y="${y1 - r.h - 40}" width="${Math.max(40, Math.abs(r.xb - r.xa))}" height="${r.h + 40}" fill="transparent"/></g>`;
           return;
@@ -304,7 +462,7 @@
       Object.entries(s.col).forEach(([id, c]) => {
         if (id[0] === 'j') {
           const el = v.box.querySelector(`.nl-jump[data-jump="${id.slice(1)}"]`); if (!el) return;
-          el.querySelectorAll('.nl-arc').forEach(a => { a.style.stroke = c; }); el.querySelectorAll('.nl-head').forEach(a => { a.style.fill = c; });
+          el.querySelectorAll('.nl-arc').forEach(a => { a.style.stroke = c; }); el.querySelectorAll('.nl-head').forEach(a => { a.style.fill = c; }); el.querySelectorAll('.nl-jl').forEach(a => { a.style.fill = c; });
         } else if (id[0] === 'm') {
           const el = v.box.querySelector(`.nl-mk[data-mark="${id.slice(1)}"] .nl-mark`); if (el) { el.style.fill = c; el.setAttribute('r', 14); }
         } else {
@@ -338,7 +496,7 @@
       TK.closePops(); if (!el.closest) return;
       const s = ctx.s, jp = el.closest('[data-jump]'), mk = el.closest('.nl-mk'), tk = el.closest('[data-tick]');
       const jumpTo = t => { const L = land(s); if (!s.jumps.length && s.marker == null) return ctx.act(() => { s.marker = t; ctx.toast(`Start at ${fmtV(s, t)}`); });
-        if (Math.abs(L - t) < 1e-9) return ctx.toast('You are already there'); ctx.act(() => { addJump(s, L, t); ctx.toast(`Jump ${diffTxt(s, t - L)}`); }); };
+        if (Math.abs(L - t) < 1e-9) return ctx.toast('You are already there'); ctx.act(() => { addJump(s, L, t); hopNext(ctx, s.jumps.length - 1); ctx.toast(`Jump ${diffTxt(s, t - L)}`); }); };
       if (jp) { const i = +jp.dataset.jump, j = s.jumps[i], q = j.t === '?' || s.jhide[i];
         return ctx.act(() => { if (q && !ctx.shown('j' + i)) s.rev['j' + i] = true; else { s.jhide[i] = true; s.rev['j' + i] = false; s.all = false; } }); }
       if (mk) { const i = +mk.dataset.mark, m = s.marks[i]; if (m.q) return ctx.act(() => { const on = ctx.shown('m' + i); s.rev['m' + i] = !on; if (on) s.all = false; }); return jumpTo(m.v); }
@@ -350,7 +508,7 @@
         if (e.button || !ctx.svg()) return;
         const s = ctx.s, qb = e.target.closest('[data-q]'), nj = e.target.closest('[data-nj]'), tk = e.target.closest('[data-tick]'), mk = e.target.closest('.nl-mk');
         if (qb && !ctx.shown(qb.dataset.q)) { TK.closePops(); e.preventDefault(); return ctx.act(() => { s.rev[qb.dataset.q] = true; }); }
-        if (nj && !tk) { TK.closePops(); e.preventDefault(); return ctx.act(() => { if (s.shown >= s.jumps.length) return false; s.shown++; }); }
+        if (nj && !tk) { TK.closePops(); e.preventDefault(); return ctx.act(() => { if (s.shown >= s.jumps.length) return false; hopNext(ctx, s.shown); s.shown++; }); }
         const p = svgPt(ctx.svg(), e), near = this.nearest(ctx, p[0], Math.max(30, ctx.G.u / 2 + 4));
         const startV = mk ? s.marks[+mk.dataset.mark].v : tk ? +tk.dataset.v : null;
         g = { x: e.clientX, y: e.clientY, a: startV != null ? startV : (near && Math.abs(p[1] - ctx.G.lineY) < 90 ? near.v : null), el: e.target, moved: false };
@@ -366,7 +524,7 @@
         if (!g) return; const G0 = g; g = null; ctx.preview = null; ctx.hiT = null;
         if (G0.moved && e.type === 'pointerup') {
           const nb = this.nearest(ctx, svgPt(ctx.svg(), e)[0]);
-          if (nb && Math.abs(nb.v - G0.a) > 1e-9) return ctx.act(() => { addJump(ctx.s, G0.a, nb.v); ctx.toast(`Jump ${diffTxt(ctx.s, nb.v - G0.a)}`); });
+          if (nb && Math.abs(nb.v - G0.a) > 1e-9) return ctx.act(() => { addJump(ctx.s, G0.a, nb.v); hopNext(ctx, ctx.s.jumps.length - 1); ctx.toast(`Jump ${diffTxt(ctx.s, nb.v - G0.a)}`); });
           return ctx.draw();
         }
         if (!G0.moved && e.type === 'pointerup') {

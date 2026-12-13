@@ -25,6 +25,7 @@
   "368a441be5": "A *rule* must work / for every pair. | 4 + 6 = [10], not 16. / Amal is [not right]. / The rule is [multiply by 4].",
   "08382b68d4": "Each book adds / *QR 3 more*. / Cost = books × 3. | 4 × 3 = [12], QR [12]. / 5 × 3 = [15], QR [15].",
   "fe2674c73f": "Each output is / *7 more* than its input. | The rule is [add 7]. / 7 + 7 = [14].",
-  "8029a0115b": "2 + 9 is 11, not 20. / So I try *multiply*. | The rule is [multiply by 10]. / 4 × 10 = [40]."
+  "8029a0115b": "2 + 9 is 11, not 20. / So I try *multiply*. | The rule is [multiply by 10]. / 4 × 10 = [40].",
+  "42d1e68f71": "I *count on* from 8 / to 12. | 8 and [4] more / is 12."
  }
 }

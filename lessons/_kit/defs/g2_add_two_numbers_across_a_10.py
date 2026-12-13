@@ -36,10 +36,10 @@ L = dict(
         stem="10 ones is the same as 1 ten, so I exchange.",
     ),
     ido=[
-        dict(prompt="Ali earns 138 dirhams on Sunday. Ali earns 124 dirhams on Monday. Find the total.", wide=True,
-             work=vis(model([(1, 3, 8), (1, 2, 4), (2, 5, 12)], "138", "124", kind="b", ring=[(2, 2)], signs=["", "+", "="])) + eq("138 + 124 = {B} dirhams"),
-             a="Ones: 8 + 4 = 12: exchange 10 ones for 1 ten · Tens: 3 + 2 + 1 = 6 · Hundreds: 1 + 1 = 2 · 262 dirhams",
-             notes="Ones first: 8 + 4 = 12 ones. ASK: 'Can 12 go in one box?' (No.) Ring 10 cubes, swap them for 1 rod. Write 2 in the ones, a small 1 under the tens. Tens: 3 + 2 + 1 = 6. Hundreds: 2. 262 dirhams."),
+        dict(prompt="Ali earns 138 riyals on Sunday. Ali earns 124 riyals on Monday. Find the total.", wide=True,
+             work=vis(model([(1, 3, 8), (1, 2, 4), (2, 5, 12)], "138", "124", kind="b", ring=[(2, 2)], signs=["", "+", "="])) + eq("138 + 124 = {B} riyals"),
+             a="Ones: 8 + 4 = 12: exchange 10 ones for 1 ten · Tens: 3 + 2 + 1 = 6 · Hundreds: 1 + 1 = 2 · 262 riyals",
+             notes="Ones first: 8 + 4 = 12 ones. ASK: 'Can 12 go in one box?' (No.) Ring 10 cubes, swap them for 1 rod. Write 2 in the ones, a small 1 under the tens. Tens: 3 + 2 + 1 = 6. Hundreds: 2. 262 riyals."),
         dict(prompt="Use place value counters. Work out 243 + 108.", wide=True,
              work=vis(model([(2, 4, 3), (1, 0, 8), (3, 4, 11)], "243", "108", ring=[(2, 2)], signs=["", "+", "="])) + eq("243 + 108 = {B}"),
              a="Ones: 3 + 8 = 11: exchange · Tens: 4 + 0 + 1 = 5 · Hundreds: 2 + 1 = 3 · 351",
@@ -143,9 +143,9 @@ for p, g in zip(L["prereq"], [
         stuck="Gate: if bonds within 20 are not secure, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem we add Ali's dirhams: 138 + 124.",
+    _gd(intro="In this problem we add Ali's riyals: 138 + 124.",
         steps=["Ones: 8 + 4 = 12.", "Ring 10 ones. Exchange them for 1 ten.", "Write 2 ones. Write a small 1 under the tens.", "Tens: 3 + 2 + 1 = 6. Hundreds: 1 + 1 = 2."],
-        tools=[cv(138), col_tool(138, 124), {"k": "coins", "price": "138 dirhams"}],
+        tools=[cv(138), col_tool(138, 124), {"k": "coins", "price": "138 riyals"}],
         point="12 ones is 1 ten and 2 ones, so the ten moves to the tens column.", say="“12 ones. Can 12 go in one box? 10 ones is the same as 1 ten.”",
         student="“10 ones is the same as 1 ten, so I exchange.”",
         ell="Point to the 10 ringed cubes, then the rod. Students echo “exchange”.",

@@ -873,7 +873,7 @@ async function readable(browser, W, H, theme) {
   const slug = 'g2-multiples-of-10', min = W >= 1300 ? 18 : W >= 1100 ? 16 : 14, label = `readable ${W}x${H} ${theme}`;
   if (!fs.existsSync(path.resolve(__dirname, '../../../../', slug))) return;
   for (const k of READ_TOOLS) {
-    const { ctx, p } = await open(browser, slug, W, H, theme, '#slide=8');
+    const { ctx, p } = await open(browser, slug, W, H, theme, '#slide=9');
     try {
       await p.evaluate(() => { try { localStorage.setItem('awsajPlayer:toolTips', '0'); } catch (e) { } });
       await p.evaluate(k => AwsajAplus.openTool({ k }), k); await settle(p); await p.waitForTimeout(500);

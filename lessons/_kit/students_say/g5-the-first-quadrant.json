@@ -25,6 +25,7 @@
   "10e181ea91": "*Across* first, then up. / The order matters. | T is across 2, up 5: / [(2, 5)]. / Tiny is not right: [No].",
   "0736e426bd": "A rectangle has / *4 right angles*. / I match the x and the y. | x is 3, y is 3. / The 4th corner is [(3, 3)].",
   "b11cee2499": "J and K have / the same *x*: 4. / The line is x = 4. | J (4, 2), K (4, 7). / A new point is [(4, 9)].",
-  "8bd64f9c24": "The red corner has / the same *x* as (12, 10) / and the same *y* as (4, 6). | x is [12], y is [6]. / The red corner is [(12, 6)]."
+  "8bd64f9c24": "The red corner has / the same *x* as (12, 10) / and the same *y* as (4, 6). | x is [12], y is [6]. / The red corner is [(12, 6)].",
+  "89fdd62d88": "I *add the digits*. / If the sum divides by 3, / the number divides by 3. | 4 + 2 = 6. / 7 + 5 = 12. / [42] and [75] divide by 3."
  }
 }

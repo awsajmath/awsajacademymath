@@ -30,9 +30,9 @@
     "Warm-up 4",
     "Check 6",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
+    "I Do (slide 10)",
     "... 19 more"
    ]
   },
@@ -51,9 +51,9 @@
     "Warm-up 3",
     "Check 6",
     "Check 7",
-    "I Do (slide 9)",
-    "We Do (slide 13)",
-    "You Do (slide 16)",
+    "I Do (slide 10)",
+    "We Do (slide 14)",
+    "You Do (slide 17)",
     "3 · ★★★",
     "Exit 2",
     "... 3 more"
@@ -71,11 +71,11 @@
    "used_in": "lesson",
    "example": "Count in 10s: 70 mm. Add 5 single cubes: 75.",
    "sources": [
-    "I Do (slide 9)",
-    "We Do (slide 11)",
+    "I Do (slide 10)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
+    "We Do (slide 13)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "2 · ★★",
     "3 · ★★★",
     "Exit 2",
@@ -125,12 +125,12 @@
    "example": "Put a finger on 0 of a ruler. Slide to 1 cm.",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 10)",
-    "We Do (slide 12)",
-    "You Do (slide 14)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 13)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "1 · ★",
     "... 6 more"
    ]

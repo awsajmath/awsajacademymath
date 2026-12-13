@@ -27,12 +27,12 @@
    "sources": [
     "Check 5",
     "Check 7",
-    "I Do (slide 7)",
     "I Do (slide 8)",
-    "We Do (slide 9)",
+    "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
+    "We Do (slide 13)",
     "... 13 more"
    ]
   },
@@ -93,7 +93,7 @@
    "used_in": "lesson",
    "example": "Put a ruler after 6 columns.",
    "sources": [
-    "I Do (slide 8)"
+    "I Do (slide 9)"
    ]
   },
   {

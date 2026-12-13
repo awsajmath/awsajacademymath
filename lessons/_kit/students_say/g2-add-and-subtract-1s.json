@@ -25,6 +25,9 @@
   "70523c76f7": "Each jump back / is *1 less*. | 485, 484, 483, 482, [481]. / I end on [481].",
   "390615e826": "Only the *ones digit* / should change. | 253 + 3 = 256 is true. / 647 − 4 = 643 is true. / I circle [a] and [c].",
   "0b52f3d302": "I work back. / 5 − 5 = 0. / A number ending in 0 is *even*. | Omar's number ends in [0]. / It is [even].",
-  "c55ac3e5e2": "1 − 1 = 0 ones. / The *0 holds* / the ones place. | 461 − 1 = [460]. / I circle [b]."
+  "c55ac3e5e2": "1 − 1 = 0 ones. / The *0 holds* / the ones place. | 461 − 1 = [460]. / I circle [b].",
+  "ff4676c941": "Each jump is *1 more*. / 5 jumps is 5 more. | 12 + 5 = [17]. / I end on [17].",
+  "407accd249": "Each jump is *1 more*. / Only the ones change. | 476, 477, 478, [479]. / I end on [479].",
+  "adaca2ecd3": "Each jump back / is *1 less*. | 485, 484, 483, 482, [481]. / I end on [481]."
  }
 }

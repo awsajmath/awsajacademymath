@@ -41,7 +41,7 @@
    "used_in": "lesson",
    "example": "Lay a ruler on the base: 8 cm.",
    "sources": [
-    "You Do (slide 18)"
+    "You Do (slide 22)"
    ]
   },
   {
@@ -57,14 +57,14 @@
    "example": "Make a 4 by 3 rectangle on a geoboard (or squared paper).",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "... 6 more"
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "... 8 more"
    ]
   },
   {
@@ -80,14 +80,14 @@
    "example": "Make a 4 by 3 rectangle on a geoboard (or squared paper).",
    "sources": [
     "Check 5",
-    "I Do (slide 7)",
     "I Do (slide 8)",
     "I Do (slide 9)",
-    "We Do (slide 10)",
+    "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "1 · ★",
-    "... 5 more"
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "... 7 more"
    ]
   },
   {
@@ -180,5 +180,5 @@
   }
  ],
  "support_line": "Paper triangles to cut and rearrange, set square or paper right angle, multiplication chart.",
- "problems_scanned": 34
+ "problems_scanned": 35
 }

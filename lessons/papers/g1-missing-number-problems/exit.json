@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Missing number problems",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Missing_number_problems-exit-1",
+   "n": 1,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "20 + 9 = 25 + ___",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "1.OA.D.8",
+   "source_lesson": {
+    "title": "Missing number problems",
+    "url": "lessons/g1-missing-number-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "work": "<p class=\"frame\">20 + 9 = 25 + <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find a missing number to add.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G1_Missing_number_problems-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "53 − 9 = 50 − ___",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "1.OA.D.8",
+   "source_lesson": {
+    "title": "Missing number problems",
+    "url": "lessons/g1-missing-number-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "6",
+   "answer_full": "6",
+   "work": "<p class=\"frame\">53 − 9 = 50 − <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find a missing number to take away.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

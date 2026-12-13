@@ -28,11 +28,11 @@
     "Warm-up 1",
     "Warm-up 4",
     "Check 5",
-    "I Do (slide 7)",
-    "We Do (slide 9)",
-    "You Do (slide 14)",
+    "I Do (slide 8)",
+    "We Do (slide 10)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "... 6 more"
    ]
   },
@@ -49,7 +49,7 @@
    "example": "Put 3 cubes on one pan and a leaf on the other.",
    "sources": [
     "Warm-up 2",
-    "We Do (slide 12)"
+    "We Do (slide 13)"
    ]
   },
   {
@@ -66,10 +66,10 @@
    "sources": [
     "Warm-up 4",
     "Check 5",
-    "I Do (slide 8)",
-    "You Do (slide 14)",
+    "I Do (slide 9)",
     "You Do (slide 15)",
     "You Do (slide 16)",
+    "You Do (slide 17)",
     "1 · ★",
     "2 · ★",
     "... 3 more"
@@ -87,9 +87,9 @@
    "used_in": "lesson",
    "example": "Push 10 beads across on one row.",
    "sources": [
-    "We Do (slide 10)",
     "We Do (slide 11)",
-    "You Do (slide 21)"
+    "We Do (slide 12)",
+    "You Do (slide 22)"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "used_in": "lesson",
    "example": "Put 5 counters on one plate and 5 on another.",
    "sources": [
-    "We Do (slide 9)"
+    "We Do (slide 10)"
    ]
   },
   {
@@ -119,7 +119,7 @@
    "used_in": "lesson",
    "example": "Lay number cards 1 to 10 in order.",
    "sources": [
-    "We Do (slide 13)"
+    "We Do (slide 14)"
    ]
   },
   {
