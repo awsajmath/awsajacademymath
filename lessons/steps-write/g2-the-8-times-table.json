@@ -6,7 +6,13 @@
    "That is 7 jumps.",
    "So 7 × 2 = 14."
   ],
-  "why": "7 jumps of 2 land on 14."
+  "why": "7 jumps of 2 land on 14.",
+  "say": [
+   "7 groups of 2.",
+   "Count in 2s.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
  },
  "warm-1": {
   "goal": "We find: 40 ÷ 10 = ?",
@@ -15,7 +21,13 @@
    "That is 4 jumps.",
    "So 40 ÷ 10 = 4."
   ],
-  "why": "4 × 10 = 40, so 40 is 4 tens."
+  "why": "4 × 10 = 40, so 40 is 4 tens.",
+  "say": [
+   "How many tens make 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
  },
  "warm-2": {
   "goal": "We find: 3 × 5 = ?",
@@ -24,7 +36,13 @@
    "That is 3 jumps.",
    "So 3 × 5 = 15."
   ],
-  "why": "3 jumps of 5 land on 15."
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
  },
  "warm-3": {
   "goal": "We find: 83 − 46 = ?",
@@ -35,7 +53,14 @@
    "Take away 3 more: 40 − 3 = 37.",
    "So 83 − 46 = 37."
   ],
-  "why": "Check: 37 + 46 = 83."
+  "why": "Check: 37 + 46 = 83.",
+  "say": [
+   "46 is 40, 3 and 3.",
+   "83 − 40 = 43.",
+   "43 − 3 = 40.",
+   "40 − 3 = 37."
+  ],
+  "answer": "83 − 46 = 37."
  },
  "pre-0": {
   "goal": "We find: 2 × 8 = ?",
@@ -44,7 +69,13 @@
    "That is 2 jumps.",
    "So 2 × 8 = 16."
   ],
-  "why": "2 jumps of 8 land on 16."
+  "why": "2 jumps of 8 land on 16.",
+  "say": [
+   "2 groups of 8.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
  },
  "pre-1": {
   "goal": "We find: 16 ÷ 8 = ?",
@@ -53,7 +84,13 @@
    "That is 2 jumps.",
    "So 16 ÷ 8 = 2."
   ],
-  "why": "2 × 8 = 16."
+  "why": "2 × 8 = 16.",
+  "say": [
+   "How many 8s in 16?",
+   "8, 16.",
+   "16 ÷ 8 = 2."
+  ],
+  "answer": "16 ÷ 8 = 2."
  },
  "pre-2": {
   "goal": "We find: 4 × 4 = ?",
@@ -62,7 +99,13 @@
    "That is 4 jumps.",
    "So 4 × 4 = 16."
   ],
-  "why": "4 jumps of 4 land on 16."
+  "why": "4 jumps of 4 land on 16.",
+  "say": [
+   "4 groups of 4.",
+   "4, 8, 12, 16.",
+   "4 × 4 = 16."
+  ],
+  "answer": "4 × 4 = 16."
  },
  "ido-0": {
   "goal": "We find: the missing numbers on the track when we count in 8s.",
@@ -74,7 +117,13 @@
    "Check: 4 × 8 is double 16, which is 32.",
    "So the missing numbers are 32, 40, 48, 56, 64."
   ],
-  "why": "Each jump adds 8, so the track goes up to 8 × 8 = 64."
+  "why": "Each jump adds 8, so the track goes up to 8 × 8 = 64.",
+  "say": [
+   "Add 8 each time.",
+   "24, 32, 40.",
+   "48, 56, 64."
+  ],
+  "answer": "The missing numbers are 32, 40, 48, 56, 64."
  },
  "ido-1": {
   "goal": "We find: 2 × facts and 2 ÷ facts for 3 rows of 8.",
@@ -86,7 +135,14 @@
    "24 in groups of 3 makes 8 groups. 24 ÷ 3 = 8.",
    "So 3 × 8 = 24, 8 × 3 = 24, 24 ÷ 8 = 3, 24 ÷ 3 = 8."
   ],
-  "why": "All 4 facts use the same 3 numbers: 3 rows of 8 make 24."
+  "why": "All 4 facts use the same 3 numbers: 3 rows of 8 make 24.",
+  "say": [
+   "3 × 8 = 24.",
+   "8 × 3 = 24.",
+   "24 ÷ 8 = 3.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "3 × 8 = 24, 8 × 3 = 24, 24 ÷ 8 = 3, and 24 ÷ 3 = 8."
  },
  "ido-2": {
   "goal": "We find: 7 × 8, using 5 × 8 = 40.",
@@ -97,7 +153,14 @@
    "Add: 40 + 16 = 56.",
    "So 7 × 8 = 56."
   ],
-  "why": "5 eights and 2 eights make 7 eights: 40 + 16 = 56."
+  "why": "5 eights and 2 eights make 7 eights: 40 + 16 = 56.",
+  "say": [
+   "5 × 8 = 40.",
+   "2 more 8s is 16.",
+   "40 + 16 = 56.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
  },
  "wedo-0": {
   "goal": "We find: where does Amir end after 7 jumps of 8?",
@@ -107,7 +170,13 @@
    "Count the jumps: 7.",
    "So Amir ends at 56. 7 × 8 = 56."
   ],
-  "why": "7 jumps of 8 land on 56."
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Jump 8 each time.",
+   "7 jumps from 0.",
+   "7 × 8 = 56."
+  ],
+  "answer": "Amir ends at 56."
  },
  "wedo-1": {
   "goal": "We find: 6 × 8 = ?, ? × 8 = 56, 72 ÷ 8 = ?",
@@ -117,7 +186,14 @@
    "Keep counting: 64, 72. That is 9 jumps. 72 ÷ 8 = 9.",
    "So 6 × 8 = 48, 7 × 8 = 56, 72 ÷ 8 = 9."
   ],
-  "why": "6, 7 and 9 jumps of 8 land on 48, 56 and 72."
+  "why": "6, 7 and 9 jumps of 8 land on 48, 56 and 72.",
+  "say": [
+   "Count in 8s.",
+   "6 × 8 = 48.",
+   "7 × 8 = 56.",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "6 × 8 = 48, 7 × 8 = 56, and 72 ÷ 8 = 9."
  },
  "wedo-2": {
   "goal": "We find: how many people in 5 boats with 8 in each?",
@@ -127,7 +203,13 @@
    "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
    "So there are 40 people. 5 × 8 = 40."
   ],
-  "why": "5 boats of 8 people make 40."
+  "why": "5 boats of 8 people make 40.",
+  "say": [
+   "5 boats, 8 in each.",
+   "8, 16, 24, 32, 40.",
+   "5 × 8 = 40."
+  ],
+  "answer": "There are 40 people."
  },
  "wedo-3": {
   "goal": "We decide: is Kim right that 32 is in the 4 and 8 times-tables?",
@@ -138,7 +220,14 @@
    "32 is in the 8s: 4 × 8 = 32.",
    "So Yes, Kim is right. 32 is in both tables."
   ],
-  "why": "8 × 4 = 32 and 4 × 8 = 32."
+  "why": "8 × 4 = 32 and 4 × 8 = 32.",
+  "say": [
+   "8 × 4 = 32.",
+   "4 × 8 = 32.",
+   "32 is in both tables.",
+   "Kim is right."
+  ],
+  "answer": "Yes, Kim is right, because 32 is in both tables."
  },
  "youdo-0": {
   "goal": "We find: the missing numbers when we count back in 8s.",
@@ -149,7 +238,13 @@
    "64 − 8 = 56. 56 − 8 = 48.",
    "So the missing numbers are 72, 64, 56, 48."
   ],
-  "why": "Each number is 8 less than the one before."
+  "why": "Each number is 8 less than the one before.",
+  "say": [
+   "Count back in 8s.",
+   "8 less each time.",
+   "72, 64, 56, 48."
+  ],
+  "answer": "The missing numbers are 72, 64, 56, 48."
  },
  "youdo-1": {
   "goal": "We find: 4 × 8 = ? and 8 × 8 = ?",
@@ -159,7 +254,13 @@
    "8 jumps land on 64. 8 × 8 = 64.",
    "So 4 × 8 = 32 and 8 × 8 = 64."
   ],
-  "why": "4 and 8 jumps of 8 land on 32 and 64."
+  "why": "4 and 8 jumps of 8 land on 32 and 64.",
+  "say": [
+   "Count in 8s.",
+   "4 × 8 = 32.",
+   "8 × 8 = 64."
+  ],
+  "answer": "4 × 8 = 32 and 8 × 8 = 64."
  },
  "youdo-2": {
   "goal": "We find: how many in 4 groups of 8?",
@@ -169,7 +270,13 @@
    "Count in 8s, 4 times: 8, 16, 24, 32.",
    "So there are 32. 4 × 8 = 32."
   ],
-  "why": "4 jumps of 8 land on 32."
+  "why": "4 jumps of 8 land on 32.",
+  "say": [
+   "4 groups of 8.",
+   "8, 16, 24, 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "There are 32."
  },
  "youdo-3": {
   "goal": "We find: ? ÷ 8 = 5 and 8 × ? = 80",
@@ -180,7 +287,13 @@
    "That is 10 jumps. 8 × 10 = 80.",
    "So 40 ÷ 8 = 5 and 8 × 10 = 80."
   ],
-  "why": "5 × 8 = 40, so 40 ÷ 8 = 5. 10 × 8 = 80."
+  "why": "5 × 8 = 40, so 40 ÷ 8 = 5. 10 × 8 = 80.",
+  "say": [
+   "5 groups of 8 is 40.",
+   "40 ÷ 8 = 5.",
+   "8 × 10 = 80."
+  ],
+  "answer": "40 ÷ 8 = 5 and 8 × 10 = 80."
  },
  "youdo-4": {
   "goal": "We find: how many seeds does Ali plant?",
@@ -190,7 +303,13 @@
    "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
    "So Ali plants 32 seeds. 8 × 4 = 32."
   ],
-  "why": "8 rows of 4 make 32."
+  "why": "8 rows of 4 make 32.",
+  "say": [
+   "8 rows, 4 in each.",
+   "Count in 4s.",
+   "8 × 4 = 32."
+  ],
+  "answer": "Ali plants 32 seeds."
  },
  "youdo-5": {
   "goal": "We decide: which number is in the 8 times-table? We circle 1.",
@@ -201,7 +320,13 @@
    "c) 60 is not in the count.",
    "So circle b) 48."
   ],
-  "why": "6 × 8 = 48. 36 and 60 are not in the 8s."
+  "why": "6 × 8 = 48. 36 and 60 are not in the 8s.",
+  "say": [
+   "Count in 8s.",
+   "8, 16, 24, 32, 40, 48.",
+   "Circle b, 48."
+  ],
+  "answer": "48 is in the 8 times table, so the answer is b) 48."
  },
  "youdo-6": {
   "goal": "We decide: true or false: 9 × 8 = 72, 64 ÷ 8 = 7, 6 × 8 = 8 × 6.",
@@ -211,7 +336,13 @@
    "Check 6 × 8 = 8 × 6. Same numbers turned round. True.",
    "So 9 × 8 = 72 is true. 64 ÷ 8 = 7 is false. 6 × 8 = 8 × 6 is true."
   ],
-  "why": "9 × 8 = 72, 64 ÷ 8 = 8 not 7, and turned-round facts are equal."
+  "why": "9 × 8 = 72, 64 ÷ 8 = 8 not 7, and turned-round facts are equal.",
+  "say": [
+   "Check each fact.",
+   "64 ÷ 8 = 8, not 7.",
+   "True, false, true."
+  ],
+  "answer": "9 × 8 = 72 is true, 64 ÷ 8 = 7 is false, and 6 × 8 = 8 × 6 is true."
  },
  "youdo-7": {
   "goal": "We find: how many people is that altogether?",
@@ -221,7 +352,14 @@
    "Altogether means add: 40 + 32 = 72.",
    "So that is 72 people altogether."
   ],
-  "why": "40 people in big boats and 32 in small boats make 72."
+  "why": "40 people in big boats and 32 in small boats make 72.",
+  "say": [
+   "5 × 8 = 40.",
+   "8 × 4 = 32.",
+   "40 + 32 = 72.",
+   "72 people altogether."
+  ],
+  "answer": "That is 72 people altogether."
  },
  "exit-0": {
   "goal": "We find: 8 × 6 = ? and 48 ÷ 8 = ?",
@@ -231,7 +369,13 @@
    "48 ÷ 8: that was 6 jumps of 8.",
    "So 8 × 6 = 48 and 48 ÷ 8 = 6."
   ],
-  "why": "6 jumps of 8 land on 48, so 8 × 6 = 48 and 48 ÷ 8 = 6."
+  "why": "6 jumps of 8 land on 48, so 8 × 6 = 48 and 48 ÷ 8 = 6.",
+  "say": [
+   "8 × 6 = 6 × 8.",
+   "8 × 6 = 48.",
+   "48 ÷ 8 = 6."
+  ],
+  "answer": "8 × 6 = 48 and 48 ÷ 8 = 6."
  },
  "exit-1": {
   "goal": "We find: 9 × 8, using 10 × 8 = 80. We explain.",
@@ -241,6 +385,13 @@
    "80 − 8 = 72.",
    "So 9 × 8 = 72."
   ],
-  "why": "9 eights is 10 eights take away 1 eight: 80 − 8 = 72."
+  "why": "9 eights is 10 eights take away 1 eight: 80 − 8 = 72.",
+  "say": [
+   "10 × 8 = 80.",
+   "9 × 8 is 1 fewer 8.",
+   "80 − 8 = 72.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
  }
 }

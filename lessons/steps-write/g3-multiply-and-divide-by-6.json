@@ -7,7 +7,13 @@
    "That is 4 jumps.",
    "So 4 × 3 = 12."
   ],
-  "why": "4 jumps of 3 land on 12."
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "4 groups of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
  },
  "warm-1": {
   "goal": "We find: 300 + 40 + 5 = ?",
@@ -17,7 +23,13 @@
    "5 is 5 ones.",
    "So 300 + 40 + 5 = 345."
   ],
-  "why": "3 hundreds, 4 tens and 5 ones make 345."
+  "why": "3 hundreds, 4 tens and 5 ones make 345.",
+  "say": [
+   "300 is 3 hundreds.",
+   "40 is 4 tens.",
+   "300 + 40 + 5 = 345."
+  ],
+  "answer": "300 + 40 + 5 = 345."
  },
  "warm-2": {
   "goal": "We find: 46 + 27 = ?",
@@ -28,7 +40,14 @@
    "Tens: 4 + 2 + 1 = 7.",
    "So 46 + 27 = 73."
   ],
-  "why": "13 ones is 1 ten and 3 ones, so the tens go up to 7."
+  "why": "13 ones is 1 ten and 3 ones, so the tens go up to 7.",
+  "say": [
+   "Ones: 6 + 7 = 13.",
+   "Exchange 10 ones for 1 ten.",
+   "Tens make 7.",
+   "46 + 27 = 73."
+  ],
+  "answer": "46 + 27 = 73."
  },
  "warm-3": {
   "goal": "We decide: >, < or = for 5 × 10 and 45.",
@@ -38,7 +57,13 @@
    "Compare 50 and 45. 50 is greater.",
    "So 5 × 10 > 45."
   ],
-  "why": "5 × 10 = 50, and 50 is more than 45."
+  "why": "5 × 10 = 50, and 50 is more than 45.",
+  "say": [
+   "Count in 10s, 5 times.",
+   "5 × 10 = 50.",
+   "50 is greater than 45."
+  ],
+  "answer": "5 × 10 > 45."
  },
  "pre-0": {
   "goal": "We find: 5 × 3 = ?",
@@ -47,7 +72,13 @@
    "That is 5 jumps.",
    "So 5 × 3 = 15."
   ],
-  "why": "5 jumps of 3 land on 15."
+  "why": "5 jumps of 3 land on 15.",
+  "say": [
+   "Count in 3s, 5 times.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
  },
  "pre-1": {
   "goal": "We find: 8 × 3 = ?",
@@ -57,7 +88,13 @@
    "That is 8 jumps.",
    "So 8 × 3 = 24."
   ],
-  "why": "8 jumps of 3 land on 24."
+  "why": "8 jumps of 3 land on 24.",
+  "say": [
+   "Count in 3s, 8 times.",
+   "That is 8 jumps.",
+   "8 × 3 = 24."
+  ],
+  "answer": "8 × 3 = 24."
  },
  "pre-2": {
   "goal": "We find: how many groups of 3 in 12?",
@@ -68,7 +105,13 @@
    "Count the groups: 1, 2, 3, 4.",
    "So 12 in groups of 3 is 4 groups."
   ],
-  "why": "4 × 3 = 12, so 12 makes 4 groups of 3."
+  "why": "4 × 3 = 12, so 12 makes 4 groups of 3.",
+  "say": [
+   "12 counters.",
+   "Circle groups of 3.",
+   "That makes 4 groups."
+  ],
+  "answer": "12 in groups of 3 is 4 groups."
  },
  "ido-0": {
   "goal": "We find: how many boxes, how many in each box, and how many eggs.",
@@ -78,7 +121,13 @@
    "Count in 6s, 4 times: 6, 12, 18, 24.",
    "So there are 4 boxes, 6 eggs in each. 4 × 6 = 24."
   ],
-  "why": "4 boxes of 6 eggs: 4 jumps of 6 land on 24."
+  "why": "4 boxes of 6 eggs: 4 jumps of 6 land on 24.",
+  "say": [
+   "4 boxes, 6 in each.",
+   "Count in 6s: 6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "There are 4 boxes with 6 eggs in each, so 4 × 6 = 24."
  },
  "ido-1": {
   "goal": "We find: 9 × 3, then double it to find 9 × 6.",
@@ -90,7 +139,14 @@
    "27 + 27 = 54.",
    "So 9 × 3 = 27 and 9 × 6 = 54."
   ],
-  "why": "6 is double 3, so 9 × 6 is double 27: 54."
+  "why": "6 is double 3, so 9 × 6 is double 27: 54.",
+  "say": [
+   "9 × 3 = 27.",
+   "6 is double 3.",
+   "27 + 27 = 54.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 3 = 27 and 9 × 6 = 54."
  },
  "wedo-0": {
   "goal": "We find: how many in each group?",
@@ -101,7 +157,14 @@
    "All 24 are gone. Each group has 4.",
    "So there are 4 in each group. 24 ÷ 6 = 4."
   ],
-  "why": "6 × 4 = 24, so 24 shared into 6 is 4."
+  "why": "6 × 4 = 24, so 24 shared into 6 is 4.",
+  "say": [
+   "24 in 6 equal groups.",
+   "Deal 1 to each group.",
+   "Each group has 4.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "There are 4 in each group, so 24 ÷ 6 = 4."
  },
  "wedo-1": {
   "goal": "We find: the 4 facts in the fact family for the array.",
@@ -112,7 +175,14 @@
    "Divide undoes multiply: 42 ÷ 6 = 7, 42 ÷ 7 = 6.",
    "So 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6."
   ],
-  "why": "6 rows of 7 is 42, so 42 splits back into 6 and 7."
+  "why": "6 rows of 7 is 42, so 42 splits back into 6 and 7.",
+  "say": [
+   "6 rows of 7 is 42.",
+   "7 × 6 = 42.",
+   "42 ÷ 6 = 7.",
+   "42 ÷ 7 = 6."
+  ],
+  "answer": "6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6."
  },
  "wedo-2": {
   "goal": "We decide: true or false, for each one.",
@@ -123,7 +193,14 @@
    "6 shared into 42 is not 7. False.",
    "So 3 × 6 = 6 × 3 is true. 42 ÷ 6 = 6 ÷ 42 is false."
   ],
-  "why": "× can turn around and keep 18. ÷ cannot: 42 ÷ 6 is 7, 6 ÷ 42 is not."
+  "why": "× can turn around and keep 18. ÷ cannot: 42 ÷ 6 is 7, 6 ÷ 42 is not.",
+  "say": [
+   "3 × 6 and 6 × 3.",
+   "Both are 18. True.",
+   "42 ÷ 6 is 7.",
+   "6 ÷ 42 is not. False."
+  ],
+  "answer": "3 × 6 = 6 × 3 is true, and 42 ÷ 6 = 6 ÷ 42 is false."
  },
  "youdo-0": {
   "goal": "We find: 5 × 6 = ?",
@@ -133,7 +210,13 @@
    "Count in 6s, 5 times: 6, 12, 18, 24, 30.",
    "So 5 × 6 = 30."
   ],
-  "why": "5 dice of 6 dots: 5 jumps of 6 land on 30."
+  "why": "5 dice of 6 dots: 5 jumps of 6 land on 30.",
+  "say": [
+   "5 dice, 6 dots each.",
+   "6, 12, 18, 24, 30.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30."
  },
  "youdo-1": {
   "goal": "We find: how many bags?",
@@ -144,7 +227,13 @@
    "That is 5 rings.",
    "So there are 5 bags. 30 ÷ 6 = 5."
   ],
-  "why": "5 bags of 6 is 30: 5 × 6 = 30."
+  "why": "5 bags of 6 is 30: 5 × 6 = 30.",
+  "say": [
+   "30 apples, 6 in each bag.",
+   "Count up in 6s to 30.",
+   "That is 5 bags."
+  ],
+  "answer": "There are 5 bags, so 30 ÷ 6 = 5."
  },
  "youdo-2": {
   "goal": "We find: 7 × 6 = ?",
@@ -155,7 +244,14 @@
    "Double 21: 21 + 21 = 42.",
    "So 7 × 6 = 42."
   ],
-  "why": "7 × 6 is double 7 × 3, and double 21 is 42."
+  "why": "7 × 6 is double 7 × 3, and double 21 is 42.",
+  "say": [
+   "6 is double 3.",
+   "7 × 3 = 21.",
+   "21 + 21 = 42.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
  },
  "youdo-3": {
   "goal": "We find: the 4 facts for the array.",
@@ -166,7 +262,14 @@
    "Divide undoes multiply: 24 ÷ 4 = 6, 24 ÷ 6 = 4.",
    "So 4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
   ],
-  "why": "4 rows of 6 is 24, so 24 splits back into 4 and 6."
+  "why": "4 rows of 6 is 24, so 24 splits back into 4 and 6.",
+  "say": [
+   "4 rows of 6 is 24.",
+   "6 × 4 = 24.",
+   "24 ÷ 4 = 6.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
  },
  "youdo-4": {
   "goal": "We find: which is 8 × 6? Then we circle it.",
@@ -177,7 +280,14 @@
    "Look at the choices: c) is 48.",
    "So 8 × 6 = 48. We circle c) 48."
   ],
-  "why": "8 × 6 is double 8 × 3, and double 24 is 48."
+  "why": "8 × 6 is double 8 × 3, and double 24 is 48.",
+  "say": [
+   "8 × 3 = 24.",
+   "6 is double 3.",
+   "24 + 24 = 48.",
+   "We circle c."
+  ],
+  "answer": "8 × 6 = 48, so we circle c) 48."
  },
  "youdo-5": {
   "goal": "We find: how many rows?",
@@ -188,7 +298,14 @@
    "1 more row makes 66. That is 11 rows.",
    "So there are 11 rows."
   ],
-  "why": "11 × 6 = 66, so 66 children fill 11 rows of 6."
+  "why": "11 × 6 = 66, so 66 children fill 11 rows of 6.",
+  "say": [
+   "66 children, 6 in each row.",
+   "10 rows of 6 is 60.",
+   "1 more row makes 66.",
+   "That is 11 rows."
+  ],
+  "answer": "There are 11 rows."
  },
  "youdo-6": {
   "goal": "We find: how long are the 2 ribbons together?",
@@ -199,7 +316,13 @@
    "Together: 42 + 6 = 48.",
    "So blue is 42 cm. The 2 ribbons are 48 cm together."
   ],
-  "why": "Blue is 7 × 6 = 42 cm, and 42 + 6 = 48 cm."
+  "why": "Blue is 7 × 6 = 42 cm, and 42 + 6 = 48 cm.",
+  "say": [
+   "Blue is 7 times 6 cm.",
+   "7 × 6 = 42.",
+   "42 + 6 = 48."
+  ],
+  "answer": "Blue is 42 cm, and the 2 ribbons are 48 cm together."
  },
  "youdo-7": {
   "goal": "We decide: why is Tiny wrong?",
@@ -210,7 +333,14 @@
    "6 groups of 4 use 24. 1 counter is left over.",
    "So 6 × 4 = 24 and 6 × 5 = 30. Tiny is wrong: 1 is left over."
   ],
-  "why": "25 is not in the 6 times table, so 6 equal groups leave 1 over."
+  "why": "25 is not in the 6 times table, so 6 equal groups leave 1 over.",
+  "say": [
+   "6 groups of 4 is 24.",
+   "6 groups of 5 is 30.",
+   "25 is not in the 6s.",
+   "1 is left over."
+  ],
+  "answer": "6 × 4 = 24 and 6 × 5 = 30, so Tiny is wrong: 1 is left over."
  },
  "exit-0": {
   "goal": "We find: 6 × 3, then use it to find 6 × 6.",
@@ -221,7 +351,14 @@
    "Double 18: 18 + 18 = 36.",
    "So 6 × 3 = 18 and 6 × 6 = 36."
   ],
-  "why": "6 × 6 is double 6 × 3, and double 18 is 36."
+  "why": "6 × 6 is double 6 × 3, and double 18 is 36.",
+  "say": [
+   "6 × 3 = 18.",
+   "6 is double 3.",
+   "18 + 18 = 36.",
+   "6 × 6 = 36."
+  ],
+  "answer": "6 × 3 = 18 and 6 × 6 = 36."
  },
  "exit-1": {
   "goal": "We find: 60 ÷ 6 = ?",
@@ -231,6 +368,12 @@
    "Count the jumps: 10.",
    "So 60 ÷ 6 = 10."
   ],
-  "why": "6 × 10 = 60, so 60 ÷ 6 = 10."
+  "why": "6 × 10 = 60, so 60 ÷ 6 = 10.",
+  "say": [
+   "Count up in 6s to 60.",
+   "That is 10 jumps.",
+   "60 ÷ 6 = 10."
+  ],
+  "answer": "60 ÷ 6 = 10."
  }
 }

@@ -7,7 +7,13 @@
    "That is 3 jumps.",
    "So 3 × 5 = 15."
   ],
-  "why": "3 jumps of 5 land on 15."
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
  },
  "warm-1": {
   "goal": "We find: 30 ÷ 10 = ?",
@@ -16,7 +22,13 @@
    "That is 3 jumps.",
    "So 30 ÷ 10 = 3."
   ],
-  "why": "3 × 10 = 30, so 30 is 3 tens."
+  "why": "3 × 10 = 30, so 30 is 3 tens.",
+  "say": [
+   "Count in 10s to 30.",
+   "10, 20, 30.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
  },
  "warm-2": {
   "goal": "We find: how many right angles a square has.",
@@ -26,7 +38,13 @@
    "Count the corners: 1, 2, 3, 4.",
    "So a square has 4 right angles."
   ],
-  "why": "A square has 4 corners, and each one is a right angle."
+  "why": "A square has 4 corners, and each one is a right angle.",
+  "say": [
+   "A square corner is a right angle.",
+   "Count the corners.",
+   "A square has 4 right angles."
+  ],
+  "answer": "A square has 4 right angles."
  },
  "warm-3": {
   "goal": "We find: the total of 25, 25, 10 and 5 dh.",
@@ -37,7 +55,13 @@
    "Count on 5: 65.",
    "So the total is 65 dh."
   ],
-  "why": "25 + 25 + 10 + 5 = 65."
+  "why": "25 + 25 + 10 + 5 = 65.",
+  "say": [
+   "Start with the greatest coin.",
+   "25, 50, 60, 65.",
+   "The total is 65 dirhams."
+  ],
+  "answer": "The total is 65 dirhams."
  },
  "pre-0": {
   "goal": "We find: 5 × 2 = ?",
@@ -46,7 +70,13 @@
    "That is 5 jumps.",
    "So 5 × 2 = 10."
   ],
-  "why": "5 jumps of 2 land on 10."
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "5 groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
  },
  "pre-1": {
   "goal": "We find: 6 + 6 = ?",
@@ -55,7 +85,12 @@
    "Start at 6. Count on 6: 7, 8, 9, 10, 11, 12.",
    "So 6 + 6 = 12."
   ],
-  "why": "Double 6 is 2 sixes, and 2 sixes make 12."
+  "why": "Double 6 is 2 sixes, and 2 sixes make 12.",
+  "say": [
+   "Double 6 is 6 + 6.",
+   "6 + 6 = 12."
+  ],
+  "answer": "6 + 6 = 12."
  },
  "pre-2": {
   "goal": "We find: 3 × 4 = ?",
@@ -64,7 +99,13 @@
    "That is 3 jumps.",
    "So 3 × 4 = 12."
   ],
-  "why": "3 jumps of 4 land on 12."
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
  },
  "ido-0": {
   "goal": "We find: 2 × 3, 4 × 3 and 8 × 3 from the rows of 3.",
@@ -76,7 +117,13 @@
    "Double 12 is 24. 8 × 3 = 24.",
    "So 2 × 3 = 6, 4 × 3 = 12, 8 × 3 = 24."
   ],
-  "why": "Each time the rows double, the total doubles: 6, 12, 24."
+  "why": "Each time the rows double, the total doubles: 6, 12, 24.",
+  "say": [
+   "2 × 3 = 6.",
+   "Double 6: 4 × 3 = 12.",
+   "Double 12: 8 × 3 = 24."
+  ],
+  "answer": "2 × 3 = 6, 4 × 3 = 12, and 8 × 3 = 24."
  },
  "ido-1": {
   "goal": "We find: 7 × 4 and 7 × 8, using 7 × 2 = 14.",
@@ -86,7 +133,13 @@
    "× 8 is double × 4. Double 28 is 56.",
    "So 7 × 4 = 28 and 7 × 8 = 56."
   ],
-  "why": "Double 14 is 28, and double 28 is 56."
+  "why": "Double 14 is 28, and double 28 is 56.",
+  "say": [
+   "7 × 2 = 14.",
+   "Double 14: 7 × 4 = 28.",
+   "Double 28: 7 × 8 = 56."
+  ],
+  "answer": "7 × 4 = 28 and 7 × 8 = 56."
  },
  "wedo-0": {
   "goal": "We find: 5 × 4 and 5 × 8 to complete the table.",
@@ -96,7 +149,13 @@
    "× 8 is double × 4. Double 20 is 40.",
    "So 5 × 4 = 20 and 5 × 8 = 40."
   ],
-  "why": "10 doubled is 20, and 20 doubled is 40."
+  "why": "10 doubled is 20, and 20 doubled is 40.",
+  "say": [
+   "5 × 2 = 10.",
+   "Double 10: 5 × 4 = 20.",
+   "Double 20: 5 × 8 = 40."
+  ],
+  "answer": "5 × 4 = 20 and 5 × 8 = 40."
  },
  "wedo-1": {
   "goal": "We find: 48 ÷ 8 by halving 3 times.",
@@ -106,7 +165,13 @@
    "Halve 12: 12 ÷ 2 = 6.",
    "So 48 ÷ 2 = 24, 24 ÷ 2 = 12, 12 ÷ 2 = 6, and 48 ÷ 8 = 6."
   ],
-  "why": "Halving 3 times is dividing by 8. Check: 6 × 8 = 48."
+  "why": "Halving 3 times is dividing by 8. Check: 6 × 8 = 48.",
+  "say": [
+   "÷ 8 is halve 3 times.",
+   "48, 24, 12, 6.",
+   "48 ÷ 8 = 6."
+  ],
+  "answer": "48 ÷ 8 = 6."
  },
  "wedo-2": {
   "goal": "We decide: which numbers are multiples of 8? We circle all of them.",
@@ -118,7 +183,13 @@
    "d) 36 is between 32 and 40. No.",
    "So circle a) 16 and c) 32."
   ],
-  "why": "16 = 2 × 8 and 32 = 4 × 8. 20 and 36 are not in the 8s."
+  "why": "16 = 2 × 8 and 32 = 4 × 8. 20 and 36 are not in the 8s.",
+  "say": [
+   "Count in 8s.",
+   "8, 16, 24, 32, 40.",
+   "Circle 16 and 32."
+  ],
+  "answer": "16 and 32 are multiples of 8."
  },
  "youdo-0": {
   "goal": "We find: 4 × 4 and 4 × 8, using 4 × 2 = 8.",
@@ -128,7 +199,13 @@
    "× 8 is double × 4. Double 16 is 32.",
    "So 4 × 4 = 16 and 4 × 8 = 32."
   ],
-  "why": "8 doubled is 16, and 16 doubled is 32."
+  "why": "8 doubled is 16, and 16 doubled is 32.",
+  "say": [
+   "4 × 2 = 8.",
+   "Double 8: 4 × 4 = 16.",
+   "Double 16: 4 × 8 = 32."
+  ],
+  "answer": "4 × 4 = 16 and 4 × 8 = 32."
  },
  "youdo-1": {
   "goal": "We find: 6 × 4 = ? and 9 × 8 = ?",
@@ -139,7 +216,14 @@
    "Double 36: 9 × 8 = 72.",
    "So 6 × 4 = 24 and 9 × 8 = 72."
   ],
-  "why": "6 × 4 is 12 doubled. 9 × 8 is 18 doubled twice: 36, 72."
+  "why": "6 × 4 is 12 doubled. 9 × 8 is 18 doubled twice: 36, 72.",
+  "say": [
+   "6 × 2 = 12.",
+   "Double 12: 6 × 4 = 24.",
+   "9 × 4 = 36.",
+   "Double 36: 9 × 8 = 72."
+  ],
+  "answer": "6 × 4 = 24 and 9 × 8 = 72."
  },
  "youdo-2": {
   "goal": "We find: 10 × 4 and 10 × 8 to complete the table.",
@@ -149,7 +233,13 @@
    "× 8 is double × 4. Double 40 is 80.",
    "So 10 × 4 = 40 and 10 × 8 = 80."
   ],
-  "why": "20 doubled is 40, and 40 doubled is 80."
+  "why": "20 doubled is 40, and 40 doubled is 80.",
+  "say": [
+   "10 × 2 = 20.",
+   "Double 20: 10 × 4 = 40.",
+   "Double 40: 10 × 8 = 80."
+  ],
+  "answer": "10 × 4 = 40 and 10 × 8 = 80."
  },
  "youdo-3": {
   "goal": "We decide: which fact is double 6 × 4? We circle it.",
@@ -161,7 +251,14 @@
    "d) 6 × 6? No. 6 is not double 4.",
    "So double 6 × 4 is 6 × 8. Circle b) 6 × 8."
   ],
-  "why": "8 groups of 6 is double 4 groups of 6: 24 doubled is 48."
+  "why": "8 groups of 6 is double 4 groups of 6: 24 doubled is 48.",
+  "say": [
+   "8 is double 4.",
+   "Keep the 6.",
+   "It is 6 × 8.",
+   "Circle b."
+  ],
+  "answer": "Double 6 × 4 is 6 × 8, so the answer is b) 6 × 8."
  },
  "youdo-4": {
   "goal": "We find: ? × 8 = 40 and 8 × ? = 64",
@@ -172,7 +269,13 @@
    "That is 8 jumps.",
    "So 5 × 8 = 40 and 8 × 8 = 64."
   ],
-  "why": "5 jumps of 8 land on 40, and 8 jumps of 8 land on 64."
+  "why": "5 jumps of 8 land on 40, and 8 jumps of 8 land on 64.",
+  "say": [
+   "Count in 8s.",
+   "5 jumps to 40.",
+   "8 jumps to 64."
+  ],
+  "answer": "5 × 8 = 40 and 8 × 8 = 64."
  },
  "youdo-5": {
   "goal": "We decide: true or false: 3 × 8 = 24, 7 × 4 = 24, 10 × 8 = 80.",
@@ -182,7 +285,13 @@
    "Check 10 × 8. 10 eights is 80. True.",
    "So 3 × 8 = 24 is true. 7 × 4 = 24 is false. 10 × 8 = 80 is true."
   ],
-  "why": "3 × 8 = 24, 7 × 4 = 28 not 24, and 10 × 8 = 80."
+  "why": "3 × 8 = 24, 7 × 4 = 28 not 24, and 10 × 8 = 80.",
+  "say": [
+   "Check each fact.",
+   "7 × 4 = 28, not 24.",
+   "True, false, true."
+  ],
+  "answer": "3 × 8 = 24 is true, 7 × 4 = 24 is false, and 10 × 8 = 80 is true."
  },
  "youdo-6": {
   "goal": "We find: how many stickers are left?",
@@ -193,7 +302,14 @@
    "She uses 20. Take away: 48 − 20 = 28.",
    "So 28 stickers are left."
   ],
-  "why": "6 × 8 = 48 stickers, and 48 − 20 = 28."
+  "why": "6 × 8 = 48 stickers, and 48 − 20 = 28.",
+  "say": [
+   "6 packs of 8.",
+   "6 × 8 = 48.",
+   "48 − 20 = 28.",
+   "28 stickers are left."
+  ],
+  "answer": "28 stickers are left."
  },
  "youdo-7": {
   "goal": "We decide: why is Tiny wrong that 8 × 6 = 46? We use 4 × 6.",
@@ -204,7 +320,14 @@
    "Double 24 is 48.",
    "So 4 × 6 = 24 and 8 × 6 = 48, not 46. Tiny is wrong."
   ],
-  "why": "Double 24 is 48, so 8 × 6 cannot be 46."
+  "why": "Double 24 is 48, so 8 × 6 cannot be 46.",
+  "say": [
+   "4 × 6 = 24.",
+   "Double 24 is 48.",
+   "8 × 6 = 48, not 46.",
+   "Tiny is wrong."
+  ],
+  "answer": "Tiny is wrong, because 8 × 6 = 48, not 46."
  },
  "exit-0": {
   "goal": "We find: 6 × 4 and 6 × 8, using 6 × 2 = 12.",
@@ -214,7 +337,13 @@
    "× 8 is double × 4. Double 24 is 48.",
    "So 6 × 4 = 24 and 6 × 8 = 48."
   ],
-  "why": "12 doubled is 24, and 24 doubled is 48."
+  "why": "12 doubled is 24, and 24 doubled is 48.",
+  "say": [
+   "6 × 2 = 12.",
+   "Double 12: 6 × 4 = 24.",
+   "Double 24: 6 × 8 = 48."
+  ],
+  "answer": "6 × 4 = 24 and 6 × 8 = 48."
  },
  "exit-1": {
   "goal": "We find: 5 × 8 by doubling 3 times.",
@@ -224,6 +353,13 @@
    "Double 20: 5 × 8 = 40.",
    "So 5 × 2 = 10, 5 × 4 = 20, 5 × 8 = 40."
   ],
-  "why": "5 doubled 3 times is 10, 20, 40, so 5 × 8 = 40."
+  "why": "5 doubled 3 times is 10, 20, 40, so 5 × 8 = 40.",
+  "say": [
+   "Double 3 times.",
+   "5 × 2 = 10.",
+   "5 × 4 = 20.",
+   "5 × 8 = 40."
+  ],
+  "answer": "5 × 2 = 10, 5 × 4 = 20, and 5 × 8 = 40."
  }
 }

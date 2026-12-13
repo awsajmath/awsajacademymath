@@ -8,7 +8,14 @@
    "10 + 1 = 11.",
    "So 5 + 6 = 11."
   ],
-  "why": "We made 10 first. 10 and 1 make 11."
+  "why": "We made 10 first. 10 and 1 make 11.",
+  "say": [
+   "6 needs 4 to make 10.",
+   "5 is 4 and 1.",
+   "6 + 4 = 10.",
+   "10 + 1 = 11."
+  ],
+  "answer": "5 + 6 = 11."
  },
  "warm-1": {
   "goal": "We find: which shape is the triangle.",
@@ -17,7 +24,13 @@
    "Look for the shape with 3 sides.",
    "So the triangle is the shape with 3 sides. Circle it."
   ],
-  "why": "A triangle has 3 sides."
+  "why": "A triangle has 3 sides.",
+  "say": [
+   "A triangle has 3 sides.",
+   "Find the shape with 3 sides.",
+   "I circle the triangle."
+  ],
+  "answer": "The triangle is the shape with 3 sides."
  },
  "warm-2": {
   "goal": "We find: which line is longer.",
@@ -27,7 +40,13 @@
    "The top line goes further.",
    "So the top line is longer. Circle it."
   ],
-  "why": "From the same start, the top line goes further."
+  "why": "From the same start, the top line goes further.",
+  "say": [
+   "Line up the starts.",
+   "The top line goes further.",
+   "The top line is longer."
+  ],
+  "answer": "The top line is longer."
  },
  "warm-3": {
   "goal": "We find: 58 + 10 = ?",
@@ -37,7 +56,14 @@
    "The ones stay 8.",
    "So 58 + 10 = 68."
   ],
-  "why": "6 tens and 8 ones is 68."
+  "why": "6 tens and 8 ones is 68.",
+  "say": [
+   "58 is 5 tens, 8 ones.",
+   "Add 1 ten: 6 tens.",
+   "The ones stay 8.",
+   "58 + 10 = 68."
+  ],
+  "answer": "58 + 10 = 68."
  },
  "pre-0": {
   "goal": "We find: the next number in 2, 4, 6, ?",
@@ -46,7 +72,13 @@
    "6 + 2 = 8.",
    "So the next number is 8."
   ],
-  "why": "8 is 2 more than 6."
+  "why": "8 is 2 more than 6.",
+  "say": [
+   "I count in 2s.",
+   "Each number is 2 more.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "The next number is 8."
  },
  "pre-1": {
   "goal": "We find: how many groups of 2?",
@@ -55,7 +87,13 @@
    "Touch each plate and count: 1, 2, 3, 4.",
    "So there are 4 groups of 2."
   ],
-  "why": "There are 4 plates, with 2 on each plate."
+  "why": "There are 4 plates, with 2 on each plate.",
+  "say": [
+   "Each plate is a group of 2.",
+   "Count the plates: 1, 2, 3, 4.",
+   "There are 4 groups of 2."
+  ],
+  "answer": "There are 4 groups of 2."
  },
  "pre-2": {
   "goal": "We find: 2 + 2 + 2 written with ×.",
@@ -64,7 +102,14 @@
    "That is 3 groups of 2.",
    "So 2 + 2 + 2 = 3 × 2."
   ],
-  "why": "3 twos added is 3 groups of 2."
+  "why": "3 twos added is 3 groups of 2.",
+  "say": [
+   "Multiply is equal groups.",
+   "Count the 2s: 3.",
+   "That is 3 groups of 2.",
+   "We write 3 × 2."
+  ],
+  "answer": "2 + 2 + 2 = 3 × 2."
  },
  "ido-0": {
   "goal": "We find: the fact for the plates.",
@@ -74,7 +119,14 @@
    "Count in 2s, 3 times: 2, 4, 6.",
    "So 3 × 2 = 6."
   ],
-  "why": "3 groups of 2 make 6."
+  "why": "3 groups of 2 make 6.",
+  "say": [
+   "3 plates, 2 on each.",
+   "3 groups of 2.",
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
  },
  "ido-1": {
   "goal": "We find: the fact for the array.",
@@ -84,7 +136,14 @@
    "Count in 2s, 4 times: 2, 4, 6, 8.",
    "So 4 × 2 = 8."
   ],
-  "why": "4 columns of 2 make 8."
+  "why": "4 columns of 2 make 8.",
+  "say": [
+   "Each column is a group of 2.",
+   "4 columns of 2.",
+   "2, 4, 6, 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
  },
  "wedo-0": {
   "goal": "We find: how many shoes, and the fact.",
@@ -94,7 +153,14 @@
    "Count in 2s, 7 times: 2, 4, 6, 8, 10, 12, 14.",
    "So there are 14 shoes. 7 × 2 = 14."
   ],
-  "why": "7 pairs of 2 make 14."
+  "why": "7 pairs of 2 make 14.",
+  "say": [
+   "A pair is a group of 2.",
+   "7 groups of 2.",
+   "7 × 2 = 14.",
+   "There are 14 shoes."
+  ],
+  "answer": "There are 14 shoes. 7 × 2 = 14."
  },
  "wedo-1": {
   "goal": "We find: the missing numbers on the number line.",
@@ -105,7 +171,14 @@
    "Keep jumping: 14, 16.",
    "So the missing numbers are 6, 8, 10, 14 and 16."
   ],
-  "why": "Each number is 2 more than the one before."
+  "why": "Each number is 2 more than the one before.",
+  "say": [
+   "Each jump is 2.",
+   "2, 4, 6, 8, 10.",
+   "12, 14, 16.",
+   "2s numbers are even."
+  ],
+  "answer": "The missing numbers are 6, 8, 10, 14 and 16."
  },
  "wedo-2": {
   "goal": "We find: the fact for the array.",
@@ -115,7 +188,14 @@
    "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
    "So 5 × 2 = 10."
   ],
-  "why": "5 columns of 2 make 10."
+  "why": "5 columns of 2 make 10.",
+  "say": [
+   "Each column is a group of 2.",
+   "5 columns of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
  },
  "wedo-3": {
   "goal": "We find: ? × 2 = 18",
@@ -125,7 +205,14 @@
    "Count the fingers: 9.",
    "So 9 × 2 = 18."
   ],
-  "why": "9 jumps of 2 land on 18."
+  "why": "9 jumps of 2 land on 18.",
+  "say": [
+   "I count in 2s to 18.",
+   "I count the 2s: 9.",
+   "9 groups of 2 is 18.",
+   "9 × 2 = 18."
+  ],
+  "answer": "9 × 2 = 18."
  },
  "youdo-0": {
   "goal": "We find: the fact for the plates.",
@@ -135,7 +222,14 @@
    "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
    "So 5 × 2 = 10."
   ],
-  "why": "5 groups of 2 make 10."
+  "why": "5 groups of 2 make 10.",
+  "say": [
+   "Each plate is a group of 2.",
+   "5 groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
  },
  "youdo-1": {
   "goal": "We find: 3 × 2 = ?",
@@ -144,7 +238,13 @@
    "Count in 2s, 3 times: 2, 4, 6.",
    "So 3 × 2 = 6."
   ],
-  "why": "3 columns of 2 make 6."
+  "why": "3 columns of 2 make 6.",
+  "say": [
+   "3 columns of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
  },
  "youdo-2": {
   "goal": "We find: 8 × 2 = ?",
@@ -154,7 +254,14 @@
    "That is 8 jumps.",
    "So 8 × 2 = 16."
   ],
-  "why": "8 jumps of 2 land on 16."
+  "why": "8 jumps of 2 land on 16.",
+  "say": [
+   "8 groups of 2.",
+   "Count in 2s 8 times.",
+   "That is 8 jumps.",
+   "8 × 2 = 16."
+  ],
+  "answer": "8 × 2 = 16."
  },
  "youdo-3": {
   "goal": "We find: 10 × 2 = ?",
@@ -164,7 +271,14 @@
    "That is 10 jumps.",
    "So 10 × 2 = 20."
   ],
-  "why": "10 jumps of 2 land on 20."
+  "why": "10 jumps of 2 land on 20.",
+  "say": [
+   "10 groups of 2.",
+   "Count in 2s 10 times.",
+   "That is 10 jumps.",
+   "10 × 2 = 20."
+  ],
+  "answer": "10 × 2 = 20."
  },
  "youdo-4": {
   "goal": "We find: ? × 2 = 8",
@@ -174,7 +288,14 @@
    "Count the fingers: 4.",
    "So 4 × 2 = 8."
   ],
-  "why": "4 jumps of 2 land on 8."
+  "why": "4 jumps of 2 land on 8.",
+  "say": [
+   "Count in 2s: 2, 4, 6, 8.",
+   "I count the 2s, not 8.",
+   "4 groups of 2 is 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "4 × 2 = 8."
  },
  "youdo-5": {
   "goal": "We find: which numbers are in the 2 times table.",
@@ -186,7 +307,13 @@
    "Keep counting: 18, 20. We say 20. Yes.",
    "So 12, 16 and 20 are in the 2 times table. Circle them."
   ],
-  "why": "12, 16 and 20 are even. 7 and 15 are odd."
+  "why": "12, 16 and 20 are even. 7 and 15 are odd.",
+  "say": [
+   "Count in 2s to 20.",
+   "2s numbers are even.",
+   "12, 16 and 20 are in."
+  ],
+  "answer": "12, 16 and 20 are in the 2 times table."
  },
  "youdo-6": {
   "goal": "We find: how many stickers Sara has.",
@@ -197,7 +324,14 @@
    "8 + 8 = 16.",
    "So Sara has 16 stickers."
   ],
-  "why": "2 times as many is 2 bars of 8. 8 + 8 = 16."
+  "why": "2 times as many is 2 bars of 8. 8 + 8 = 16.",
+  "say": [
+   "2 times as many is 2 bars.",
+   "2 bars of 8.",
+   "8 + 8 = 16.",
+   "Sara has 16 stickers."
+  ],
+  "answer": "Sara has 16 stickers."
  },
  "youdo-7": {
   "goal": "We find: 11 × 2. We decide: is it odd or even?",
@@ -207,7 +341,14 @@
    "Groups of 2 always make pairs.",
    "So 11 × 2 = 22. 22 is even. Circle even."
   ],
-  "why": "11 groups of 2 make 22, and 22 is all pairs."
+  "why": "11 groups of 2 make 22, and 22 is all pairs.",
+  "say": [
+   "11 groups of 2.",
+   "11 × 2 = 22.",
+   "Groups of 2 make pairs.",
+   "22 is even."
+  ],
+  "answer": "11 × 2 = 22. 22 is even."
  },
  "exit-0": {
   "goal": "We find: 6 × 2 = ?",
@@ -217,7 +358,14 @@
    "That is 6 jumps.",
    "So 6 × 2 = 12."
   ],
-  "why": "6 jumps of 2 land on 12."
+  "why": "6 jumps of 2 land on 12.",
+  "say": [
+   "6 groups of 2.",
+   "2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "6 × 2 = 12."
+  ],
+  "answer": "6 × 2 = 12."
  },
  "exit-1": {
   "goal": "We find: ? × 2 = 14",
@@ -226,6 +374,13 @@
    "Count the 2s: 7.",
    "So 7 × 2 = 14."
   ],
-  "why": "7 jumps of 2 land on 14."
+  "why": "7 jumps of 2 land on 14.",
+  "say": [
+   "I count in 2s to 14.",
+   "I count the 2s: 7.",
+   "7 groups of 2 is 14.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
  }
 }
