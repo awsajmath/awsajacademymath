@@ -1,3 +1,59 @@
+/* per-lesson data from one file per lesson: the source and notes are in lessons/player/databundles.js */
+/* databundles:start */
+(function () {
+  'use strict';
+  if (typeof window === 'undefined' || window.__awsajBundles || !window.fetch) return;
+  window.__awsajBundles = true;
+  var real = window.fetch, cache = {};
+  var G = '((?:pk|k|g[1-5])-[^/]+)';
+  var RULES = [   // [path pattern, the key in the lesson's file]
+    [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
+    [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
+    [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+  ];
+  function load(url) {
+    if (!cache[url]) cache[url] = real.call(window, url).then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { delete cache[url]; return {}; });
+    return cache[url];
+  }
+  function match(url) {
+    var u = new URL(url, location.href);
+    if (u.origin !== location.origin || u.search) return null;
+    var p = decodeURIComponent(u.pathname);
+    for (var i = 0; i < RULES.length; i++) {
+      var m = RULES[i][0].exec(p);
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.json', u.href).href, key: RULES[i][1](m) };
+    }
+    return null;
+  }
+  // the same answer for code that must read synchronously (the paper player's print view): the lesson's JSON text,
+  // or null when it is not in the lesson's file (then read the per-lesson path as before)
+  var syncCache = {};
+  window.awsajBundleText = function (url) {
+    try {
+      var t = match(url); if (!t) return null;
+      if (!(t.bundle in syncCache)) {
+        var x = new XMLHttpRequest(); x.open('GET', t.bundle, false); x.send();
+        syncCache[t.bundle] = x.status === 200 ? JSON.parse(x.responseText) : {};
+      }
+      var d = syncCache[t.bundle];
+      return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
+    } catch (e) { return null; }
+  };
+  window.fetch = function (input, init) {
+    try {
+      var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
+      if (t) return load(t.bundle).then(function (d) {
+        if (d && Object.prototype.hasOwnProperty.call(d, t.key))
+          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+        return real.apply(self, args);
+      });
+    } catch (e) { }
+    return real.apply(this, arguments);
+  };
+})();
+/* databundles:end */
 /* Paper player (Tim, 4 Dec): any paper a teacher goes over on the board (unit, rung and strand assessments, short
    pre-assessments, weekly quizzes, warm-ups, homework, review lesson sheets) opens in the lesson player, one question
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items
@@ -1216,7 +1272,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
   if (Q.get('print')) {
     const src = Q.get('src') || '', isKey = Q.get('view') === 'key';
     if (!src || /^(https?:)?\/\//i.test(src) || /\.\./.test(src)) return fail('Only papers on this website can be printed.');
-    let d; try { const x = new XMLHttpRequest(); x.open('GET', site(src), false); x.send(); if (x.status !== 200) throw new Error('not found'); d = JSON.parse(x.responseText); }
+    // a lesson's paper comes from its one lesson file on the live site (databundles block at the top of this file)
+    let d; try { const bt = window.awsajBundleText && window.awsajBundleText(site(src));
+      if (bt) d = JSON.parse(bt); else { const x = new XMLHttpRequest(); x.open('GET', site(src), false); x.send(); if (x.status !== 200) throw new Error('not found'); d = JSON.parse(x.responseText); } }
     catch (e) { return fail('The paper\'s questions were not found (' + src + ').'); }
     const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
     if (!F || !F.items.length) return fail('This paper has no questions yet.');

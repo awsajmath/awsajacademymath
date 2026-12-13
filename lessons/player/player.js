@@ -1,3 +1,59 @@
+/* per-lesson data from one file per lesson: the source and notes are in lessons/player/databundles.js */
+/* databundles:start */
+(function () {
+  'use strict';
+  if (typeof window === 'undefined' || window.__awsajBundles || !window.fetch) return;
+  window.__awsajBundles = true;
+  var real = window.fetch, cache = {};
+  var G = '((?:pk|k|g[1-5])-[^/]+)';
+  var RULES = [   // [path pattern, the key in the lesson's file]
+    [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
+    [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
+    [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+  ];
+  function load(url) {
+    if (!cache[url]) cache[url] = real.call(window, url).then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { delete cache[url]; return {}; });
+    return cache[url];
+  }
+  function match(url) {
+    var u = new URL(url, location.href);
+    if (u.origin !== location.origin || u.search) return null;
+    var p = decodeURIComponent(u.pathname);
+    for (var i = 0; i < RULES.length; i++) {
+      var m = RULES[i][0].exec(p);
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.json', u.href).href, key: RULES[i][1](m) };
+    }
+    return null;
+  }
+  // the same answer for code that must read synchronously (the paper player's print view): the lesson's JSON text,
+  // or null when it is not in the lesson's file (then read the per-lesson path as before)
+  var syncCache = {};
+  window.awsajBundleText = function (url) {
+    try {
+      var t = match(url); if (!t) return null;
+      if (!(t.bundle in syncCache)) {
+        var x = new XMLHttpRequest(); x.open('GET', t.bundle, false); x.send();
+        syncCache[t.bundle] = x.status === 200 ? JSON.parse(x.responseText) : {};
+      }
+      var d = syncCache[t.bundle];
+      return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
+    } catch (e) { return null; }
+  };
+  window.fetch = function (input, init) {
+    try {
+      var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
+      if (t) return load(t.bundle).then(function (d) {
+        if (d && Object.prototype.hasOwnProperty.call(d, t.key))
+          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+        return real.apply(self, args);
+      });
+    } catch (e) { }
+    return real.apply(this, arguments);
+  };
+})();
+/* databundles:end */
 /* Awsaj lesson player: one shared script for every customized lesson.
    A lesson page holds its slides (<section data-sec="...">) and sets window.LESSON:
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],

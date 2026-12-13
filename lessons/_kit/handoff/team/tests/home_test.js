@@ -91,7 +91,12 @@ const CLASS = { grade: 'G3', pace: 'Standard', iv: { strand: 'counting-place-val
 const noHomework = pg => pg.route('**/lessons/papers/g3-convert-to-the-24-hour-clock/parts.json', async r => {
   // with no server running (the pages are served from disk by a route shim), read the file from the repo instead
   let j; try { j = await (await r.fetch()).json(); } catch (e) { j = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../../../../..', decodeURIComponent(new URL(r.request().url()).pathname)), 'utf8')); }
-  j.parts = (j.parts || []).filter(x => x.key !== 'homework'); await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); });
+  j.parts = (j.parts || []).filter(x => x.key !== 'homework'); await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); })
+  // the live site reads it from the lesson's one data file (lessons/bundles/<slug>.json, databundles.js, 13 Dec)
+  .then(() => pg.route('**/lessons/bundles/g3-convert-to-the-24-hour-clock.json', async r => {
+    const res = await r.fetch(); if (!res.ok()) return r.fulfill({ response: res });
+    const j = await res.json(); if (j['papers/parts']) j['papers/parts'].parts = (j['papers/parts'].parts || []).filter(x => x.key !== 'homework');
+    await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }); }));
 async function withClass(b, cls, when) {
   const r = await open(b);
   if (when) await r.p.clock.setFixedTime(new Date(when));
