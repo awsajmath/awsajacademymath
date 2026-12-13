@@ -149,7 +149,7 @@
       const An = lab(s0, a), Bn = lab(s0, b), big = cb > ca ? Bn : An, steps = [];
       steps.push({ say: `The ${esc(An)} is full. The ${esc(Bn)} is empty.`, run: S => { S.lit = [a]; } });
       steps.push({ say: `Pour the ${esc(An)} into the ${esc(Bn)}.`, run: S => { pourAB(S, a, b); S.lit = []; S.arrow = [a, b]; } });
-      if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', Bn)} holds more.` + EQ.end('All the water fits, with room left.', `Room left in the ${esc(Bn)}. The ${B(Bn)} holds more.`), run: S => { S.arrow = null; } });
+      if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', Bn)} holds more.` + EQ.end(`The ${esc(An)}'s water fits. The ${esc(Bn)} still has room.`, `Room left in the ${esc(Bn)}. The ${B(Bn)} holds more.`), run: S => { S.arrow = null; } });
       else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', An)} holds more.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `Water is left over. The ${B(An)} holds more.`), run: S => { S.arrow = null; } });
       return { eq: d => `<span class="eq-op">Which holds more?</span>${EQ.a(big, d)}`, steps, hint: 'Drag one container onto the other to pour.', hidden: true };
     }

@@ -183,8 +183,10 @@
           g += `<g data-o="${i}"><rect class="w2-hit" x="${sx}" y="${sy}" width="${z}" height="${z}" rx="10" fill="#fff" stroke="${s.fin ? BLUE : C_OB}" stroke-width="${s.fin ? 4 : 3}"/>${objSVG(o, sx + z / 2, sy + z / 2, z - 10)}</g>`;
           return;
         }
-        const cx = ox + G.ow / 2, cy = oy + G.ow / 2, lit = s.look === i || s.lit.includes(i), pick = s.picked[i], isA = (s.fin && s.ask >= 0 && o.want === s.ask) || pick;
-        g += `<g data-o="${i}"><rect class="w2-hit" x="${ox}" y="${oy}" width="${G.ow}" height="${G.oh}" rx="16" fill="${lit ? C_Y : '#fff'}" stroke="${isA ? BLUE : lit ? C_YB : '#b9c2cc'}" stroke-width="${isA ? 6 : 2.5}"/>` +
+        const cx = ox + G.ow / 2, cy = oy + G.ow / 2, lit = s.look === i || s.lit.includes(i), pick = s.picked[i];
+        // one thing and one shape: the shape is the answer, so the thing stays the given (yellow, dark name)
+        const given = s.ask >= 0 && s.objs.length === 1 && (s.fin || pick), isA = !given && ((s.fin && s.ask >= 0 && o.want === s.ask) || pick);
+        g += `<g data-o="${i}"><rect class="w2-hit" x="${ox}" y="${oy}" width="${G.ow}" height="${G.oh}" rx="16" fill="${lit || given ? C_Y : '#fff'}" stroke="${isA ? BLUE : lit || given ? C_YB : '#b9c2cc'}" stroke-width="${isA ? 6 : given ? 4 : 2.5}"/>` +
           objSVG(o, cx, cy, G.ow * 0.86) + (s.ov[i] ? overlaySVG(s, o, cx, cy, G.ow * 0.86) : '') +
           `<text x="${cx}" y="${oy + G.oh - 12}" text-anchor="middle" font-size="${Math.min(22, G.ow / (o.name.length * 0.55))}" font-weight="800" fill="${isA ? BLUE : INK}" pointer-events="none">${esc(o.name)}</text></g>`;
       });

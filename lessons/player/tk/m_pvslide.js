@@ -103,7 +103,7 @@
       if (zs.length) s3 += mul ? `0 fills the empty place${zs.length > 1 ? 's' : ''}. ` : `0 goes in the ${zs.map(p => PV[p][2]).join(' and ')}. `;
       if (nd) s3 += `The 0${nd > 1 ? 's' : ''} after the point drop${nd > 1 ? '' : 's'} off. `;
       const why = `Each digit is ${fmtN(s0.by)} times ${mul ? 'bigger' : 'smaller'}.`;
-      const echo = `${mul ? 'Multiply' : 'Divide'} by ${B(fmtN(s0.by))}. Slide ${B(String(k))} place${k > 1 ? 's' : ''} ${dir}.`;
+      const echo = `${mul ? 'Multiply' : 'Divide'} by ${esc(fmtN(s0.by))}. Slide ${k} place${k > 1 ? 's' : ''} ${dir}.`;   // givens: plain
       const steps = [
         { say: s1, run: S => { S.row2 = false; S.shift = 0; S.lit = 'r1'; } },
         { say: s2, run: S => { S.row2 = true; S.shift = S.tgt; S.lit = 'r2'; }, anim: c => def.slide(c, s0.tgt) },
@@ -167,8 +167,9 @@
         if (s.shift) {
           const n = Math.abs(s.shift), t = `${plc(n)} ${s.shift > 0 ? 'left' : 'right'}`, cx = (G.x0 + G.x0 + G.C.length * cw) / 2, y = R2 + RH + 18;
           g += `<g data-z="1" pointer-events="none"><rect x="${cx - 110}" y="${y}" width="220" height="46" rx="23" fill="${C_O}" stroke="${C_OB}" stroke-width="3"/><text x="${cx}" y="${y + 25}" text-anchor="middle" dominant-baseline="middle" font-size="24" font-weight="800" fill="${INK}">${s.shift > 0 ? '← ' : ''}${t}${s.shift < 0 ? ' →' : ''}</text></g>`;
+          // the result as text (Try it only; in Show me the title shows it)
           const vx = W - 18;
-          g += `<text x="${vx}" y="${y + 25}" text-anchor="end" dominant-baseline="middle" font-size="30" font-weight="800" fill="${fin ? BLUE : INK}">= ${esc(L.txt)}</text>`;
+          if (!show) g += `<text x="${vx}" y="${y + 25}" text-anchor="end" dominant-baseline="middle" font-size="30" font-weight="800" fill="${fin ? BLUE : INK}">= ${esc(L.txt)}</text>`;
         }
       }
       if (hasPt) [R1, R2].forEach(y => { g += `<circle cx="${px}" cy="${y + RH - 14}" r="11" fill="${INK}" pointer-events="none"/>`; });

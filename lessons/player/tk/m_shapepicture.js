@@ -224,6 +224,19 @@
         return `<g pointer-events="none"><rect x="${x - w / 2}" y="${y - 18}" width="${w}" height="34" rx="12" fill="#fff" stroke="${col}" stroke-width="2.5" opacity=".95"/><text x="${x}" y="${y + 7}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${col}">${esc(t)}</text>` +
           (badge ? `<circle cx="${x + w / 2}" cy="${y - 18}" r="15" fill="#fff" stroke="${col}" stroke-width="2.5"/><text x="${x + w / 2}" y="${y - 11}" text-anchor="middle" font-size="19" font-weight="800" fill="${col}">${badge}</text>` : '') + '</g>';
       };
+      // a label next to a shape (above it, else beside it, else below), so it never hides the shape
+      const labelNear = (G0, o, p, t, col) => {
+        const [x, y] = toSvg(G0, o, p), fs = 22, w = t.length * fs * 0.6 + 22, a = (p.rot || 0) * Math.PI / 180;
+        const hw = (Math.abs(p.w * Math.cos(a)) + Math.abs(p.h * Math.sin(a))) / 2 * G.k, hh = (Math.abs(p.w * Math.sin(a)) + Math.abs(p.h * Math.cos(a))) / 2 * G.k;
+        const x0 = o[0] + 4, x1 = o[0] + G.pw - 4, y0 = o[1] + 4, y1 = o[1] + G.ph - 4;
+        let lx = x, ly = y - hh - 26;
+        if (ly - 18 < y0 || lx - w / 2 < x0 || lx + w / 2 > x1) {
+          if (x + hw + 10 + w <= x1) { lx = x + hw + 10 + w / 2; ly = y; }
+          else if (x - hw - 10 - w >= x0) { lx = x - hw - 10 - w / 2; ly = y; }
+          else { lx = Math.min(Math.max(x, x0 + w / 2), x1 - w / 2); ly = Math.min(y + hh + 26, y1 - 16); }
+        }
+        return label(G0, [o[0] + lx - x, o[1] + ly - y], p, t, col, 0);
+      };
       const badgeAt = (G0, o, p, n, col) => { const [x, y] = toSvg(G0, o, p); return `<g pointer-events="none"><circle cx="${x}" cy="${y}" r="17" fill="#fff" stroke="${col}" stroke-width="2.5"/><text x="${x}" y="${y + 7}" text-anchor="middle" font-size="20" font-weight="800" fill="${col}">${n}</text></g>`; };
       const pic = (o, parts, opt) => {
         let h = `<g transform="translate(${o[0]} ${o[1]}) scale(${G.k})">`;
@@ -270,7 +283,7 @@
           }
           // ticks on the shapes checked as the same
           Object.keys(s.tick).forEach(i => { const p = R[+i]; if (!p) return; const [x, y] = toSvg(G, G.R, p); g += `<g pointer-events="none"><circle cx="${x}" cy="${y}" r="16" fill="#fff" stroke="${INK}" stroke-width="2.5"/><path d="M${x - 8} ${y} l6 6 l10 -12" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`; });
-          if (d && fin) { const p = R[d.i] || s.parts[d.i]; g += label(G, G.R, p, d.kind === 'swapped' ? d.to : p.n, d.kind === 'swapped' ? C_OB : BLUE, 0); }
+          if (d && fin) { const p = R[d.i] || s.parts[d.i]; g += labelNear(G, G.R, p, d.kind === 'swapped' ? d.to : p.n, d.kind === 'swapped' ? C_OB : BLUE); }
         }
       }
       // the tray of loose shapes
@@ -343,6 +356,17 @@
   /* ---------------- Show me plans */
   const EQ = TK.EQ;
   // the sentence with the answer words in blue (the first time they come, or the last)
+  // top / bottom / left / right of a part among the parts with its name ('' if it is alone or not at one end)
+  function posWord(parts, i) {
+    const p = parts[i], same = parts.filter(q => q && q.n === p.n);
+    if (same.length < 2) return '';
+    const c = q => [q.x + q.w / 2, q.y + q.h / 2], [px, py] = c(p), others = same.filter(q => q !== p).map(c), T = 8;
+    if (others.every(o => o[1] > py + T)) return 'top';
+    if (others.every(o => o[1] < py - T)) return 'bottom';
+    if (others.every(o => o[0] > px + T)) return 'left';
+    if (others.every(o => o[0] < px - T)) return 'right';
+    return '';
+  }
   function hl(t, w, last) { const k = last ? t.lastIndexOf(w) : t.indexOf(w); return k < 0 ? esc(t) : esc(t.slice(0, k)) + SP('a', w) + esc(t.slice(k + w.length)); }
   function plan(s) {
     const W1 = s.pic ? PICWORD[s.pic][0] : 'picture', Ws = s.pic ? PICWORD[s.pic][1] : 'pictures';
@@ -377,8 +401,12 @@
     }
     if ((s.m === 'spot' || s.m === 'missing') && s.diff) {
       const d = s.diff, p = s.parts[d.i], part = s.grid ? p.n : p.part;
-      const last = d.kind === 'turned' ? `The ${p.n} is turned.` : d.kind === 'missing' ? `The ${p.n} is missing.` : `The ${p.n} is now ${aan(d.to)}.`;
-      const why = d.kind === 'turned' ? 'It points a different way.' : d.kind === 'missing' ? `The copy has no ${p.n}.` : 'It is a different shape.';
+      // several parts with this name (a rocket's 3 triangles): name it by where it is (the top triangle)
+      const pos = posWord(s.parts, d.i), pn = pos ? `${pos} ${p.n}` : p.n;
+      const last = d.kind === 'turned' ? `The ${pn} is turned.` : d.kind === 'missing' ? `The ${pn} is missing.` : `The ${pn} is now ${aan(d.to)}.`;
+      // the way it points now: only for a plain triangle turned to straight up, down, left or right
+      const r = ((((p.rot || 0) + 180) % 360) + 360) % 360, dir = p.n === 'triangle' && !p.right ? { 0: 'up', 90: 'right', 180: 'down', 270: 'left' }[r] : null;
+      const why = d.kind === 'turned' ? (dir ? `It points ${dir} now.` : 'It points another way now.') : d.kind === 'missing' ? `The copy has no ${p.n}.` : 'It is a different shape.';
       const qq = d.kind === 'missing' ? 'Which shape is missing?' : 'Which shape changed?';
       const lastHtml = hl(last, p.n, false);
       return { eq: dn => `<span class="eq-op">${qq}</span>${EQ.a(p.n, dn)}`, hidden: true, hint: s.tray ? 'Drag the missing shape into the copy.' : 'Tap the shape that is different.',

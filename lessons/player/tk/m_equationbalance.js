@@ -144,7 +144,7 @@
       const has = i => vals[i] === 0 && i === q ? `${cap(SIDE[i])} has no cubes yet.` : `${cap(SIDE[i])} has ${SP('y', vals[i])}.`;
       const steps = [{ say: `${has(0)} ${has(1)}`, run: Sx => { Sx.cnt = [true, true]; } }];
       steps.push({ say: a > 0 ? `Add cubes to the ${SIDE[q]}: ${countOn(K + 1, T)}.` : 'No cubes to add. The sides are the same.', run: Sx => { Sx.o[q] = a; } });
-      const qt = S[q].terms.map(x => x === '?' ? a : x), echo = qt.length > 1 ? `${andList(qt.map(x => B(x)))} make ${B(T)}.` : `${B(a)} is the same as ${B(T)}.`;
+      const qt = S[q].terms.map(x => x === '?' ? B(a) : esc(x)), echo = qt.length > 1 ? `${andList(qt)} make ${esc(T)}.` : `${B(a)} is the same as ${esc(T)}.`;
       steps.push({ say: `It balances. ${eqHTML(s0, SP('a', a), '=')}.` + EQ.end(`Both sides have ${T}.`, echo), run: () => { } });
       const strip = d => { const t = sd => sd.terms.map(x => x === '?' ? EQ.a(a, d) : EQ.g(x)).join('<span class="eq-op">+</span>'); return `${t(S[0])}<span class="eq-op">=</span>${t(S[1])}`; };
       return { eq: strip, steps, hint: 'Tap the tray to add a cube. Tap a cube to take it off.', hidden: true };
@@ -162,7 +162,7 @@
       const L = termsTxt(S[0]), R = termsTxt(S[1]);
       const steps = [{ say: desc(0), run: Sx => { Sx.cnt[0] = true; Sx.lit = [0]; } },
         { say: `${desc(1)} ` + (eq ? `Both sides have ${v[0]}. So ${eqHTML(s0, '', SP('a', '='))}.` : `${v[0]} is not equal to ${v[1]}. So ${eqHTML(s0, '', SP('a', '≠'))}.`) +
-          EQ.end(eq ? `Both sides have ${v[0]}. "=" means "the same as".` : `${v[0]} and ${v[1]} are not the same. The beam tips.`, eq ? `${B(L)} is the same as ${B(R)}.` : `${B(L)} is not the same as ${B(R)}.`),
+          EQ.end(eq ? `Both sides have ${v[0]}. "=" means "the same as".` : `${v[0]} and ${v[1]} are not the same. The beam tips.`, eq ? `${esc(L)} ${B('is the same as')} ${esc(R)}.` : `${esc(L)} ${B('is not the same as')} ${esc(R)}.`),
           run: Sx => { Sx.cnt[1] = true; Sx.lit = []; } }];
       const strip = d => { const t = sd => sd.terms.map(x => EQ.g(x)).join('<span class="eq-op">+</span>'); return `${t(S[0])}${EQ.a(sign, d)}${t(S[1])}`; };
       return { eq: strip, steps, hint: 'Tap a pan. Then tap the tray to add a cube there.', hidden: true };
@@ -207,10 +207,13 @@
       const lvl = Math.abs(a) < 0.01, sg = lvl ? '=' : fin && s.kind === 'full' ? '≠' : '';
       if (sg) { const blue = fin && s.kind === 'full'; g += `<g pointer-events="none"><rect x="${CX - 36}" y="${CY - 112}" width="72" height="68" rx="14" fill="#fff" stroke="${blue ? BLUE : INK}" stroke-width="${blue ? 5 : 3}"/><text x="${CX}" y="${CY - 62}" text-anchor="middle" font-size="52" font-weight="800" fill="${blue ? BLUE : INK}">${sg}</text></g>`; }
       // the tray of orange cubes (or 1 tiles)
+      // the last Show me step (balanced, finished): no empty tray under the scale
+      if (!(show && fin)) {
       g += `<g data-tray="1" opacity="${show ? 0.45 : 1}"><rect x="${CX - 200}" y="${TRAY}" width="400" height="84" rx="16" fill="#fff7ef" stroke="${C_OB}" stroke-width="3" stroke-dasharray="${show ? '0' : '8 6'}"/>`;
       for (let k = 0; k < 6; k++) g += s.show === 'numbers' ? `<rect x="${CX - 168 + k * 56}" y="${TRAY + 18}" width="46" height="46" rx="9" fill="${C_O}" stroke="${C_OB}" stroke-width="3"/><text x="${CX - 145 + k * 56}" y="${TRAY + 51}" text-anchor="middle" font-size="26" font-weight="800" fill="${INK}">1</text>`
         : `<rect x="${CX - 164 + k * 56}" y="${TRAY + 22}" width="40" height="40" rx="6" fill="${C_O}" stroke="${C_OB}" stroke-width="3"/>`;
       g += '</g>';
+      }
       ctx.v.box.innerHTML = `<svg viewBox="0 ${Y0} ${W} ${H}" xmlns="${NS}" role="img" aria-label="Balance: ${esc(termsTxt(s.S[0]))} and ${esc(termsTxt(s.S[1]))}">${g}</svg>`;
       size(ctx, W, H);
     },

@@ -69,13 +69,13 @@
       if (P.length <= 4) P.forEach((p, i) => steps.push({ say: say1(p), run: S => { S.plotted = P.slice(0, i + 1).map(q => q.slice()); S.lit = i; S.arw = p.slice(); }, anim: c => def.plotAnim(c) }));
       else steps.push({ say: `Plot all ${P.length} points. For each one: go across, then up.`, run: S => { S.plotted = P.map(q => q.slice()); S.lit = -2; S.arw = P[P.length - 1].slice(); } });
       if (P.length > 1) {
-        steps.push({ say: `Join the points ${P.length > 2 ? 'in order ' : ''}with ${P.length > 2 ? 'straight lines' : 'a straight line'}.` + TK.EQ.end('Across first, then up.', 'Across, then up. Join the points.'),
+        steps.push({ say: `Join the points ${P.length > 2 ? 'in order ' : ''}with ${P.length > 2 ? 'straight lines' : 'a straight line'}.` + TK.EQ.end('The first number goes across. The second goes up.', 'Across, then up. Join the points.'),
           run: S => { S.lit = -1; S.arw = null; S.line = true; S.done = true; }, anim: c => def.lineAnim(c) });
       } else {
-        const l = steps[steps.length - 1]; l.say += TK.EQ.end('Across first, then up.', `Across ${B(String(P[0][0]))}, up ${B(String(P[0][1]))}.`);
+        const l = steps[steps.length - 1]; l.say += TK.EQ.end('The first number goes across. The second goes up.', `Across ${B(String(P[0][0]))}, up ${B(String(P[0][1]))}.`);
         const r = l.run; l.run = S => { r(S); S.done = true; };
       }
-      const chips = d => P.map(p => d ? TK.EQ.a(pt(p), true) : TK.EQ.g(pt(p))).join(' ');
+      const chips = () => P.map(p => TK.EQ.g(pt(p))).join(' ');   // the points are the given (yellow); the dots and line are the answer
       return { eq: d => `<span class="eq-op">Plot</span>${chips(d)}${P.length > 1 ? '<span class="eq-op">and join.</span>' : ''}`, steps, hint: 'Tap a crossing to plot. Drag from point to point.', hidden: true };
     },
     // Show me: the across arrow draws, then the up arrow, then the point lands

@@ -63,7 +63,9 @@
   function pic(kind, x, y, s) {
     let k0 = lc(kind), cw = null; const m = k0.match(/^(\w+)\s+(.+)$/); if (m && COLW[m[1]]) { cw = COLW[m[1]]; k0 = m[2]; }
     const k = ALIAS[k0] || k0, T2 = (window.AwsajTools2 || {}).ICON || {};
-    const c = cw || (P1 && P1.kindCol ? P1.kindCol(k) : '#f28c28');
+    let c = cw || (P1 && P1.kindCol ? P1.kindCol(k) : '#f28c28');
+    // blue is the answer's color: a thing with no color word that comes out blue (a ball) is drawn red
+    if (!cw) { const h = /^#([0-9a-f]{6})$/i.exec(String(c).trim()); if (h) { const v = parseInt(h[1], 16), r = v >> 16, gg = (v >> 8) & 255, b = v & 255; if (b > r + 40 && b > gg) c = '#e53935'; } }
     const body = OWN[k] ? OWN[k](cw ? c : k === 'cat' ? '#f28c28' : k === 'dog' ? '#c98a4a' : k === 'bird' ? '#4a90e2' : c) : T2[k] ? T2[k](c) : null;
     if (body) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
     if (P1 && P1.hasKind && P1.hasKind(k)) return P1.pic(k, c, x, y, s);
@@ -122,11 +124,18 @@
   function sideSVG(ctx, s, P) {
     const show = ctx.mode === 'show', gt = P.y + P.h * (s.top ? 0.36 : 0.3), gb = P.y + P.h - 16, R = s.R, C = s.C;
     let g = `<rect x="${P.x}" y="${P.y}" width="${P.w}" height="${gt - P.y}" fill="#eef6fd"/><rect x="${P.x}" y="${gt}" width="${P.w}" height="${P.y + P.h - gt}" fill="#e4efd4"/>`;
-    g += `<text x="${P.x + 18}" y="${P.y + 32}" font-size="24" font-weight="800" fill="${GREY}">Side view${s.top ? ` (from the ${s.from})` : ''}</text>`;
+    g += `<text x="${P.x + 18}" y="${P.y + 32}" font-size="24" font-weight="800" fill="${GREY}">${cap(s.from)} view</text>`;
     const dep = it => s.from === 'front' ? it.y : R - 1 - it.y, col = it => s.from === 'front' ? it.x : C - 1 - it.x;
     const cw = (P.w - 40) / C, z0 = Math.min(cw * 0.9, P.h * 0.38, 180), mid = P.x + P.w / 2;
-    const base = d => gb - 8 - (R > 1 ? d * (gb - 8 - gt - 26) / (R - 1) : 0), sc = d => R > 1 ? 1 - 0.5 * d / (R - 1) : 1;
-    const xAt = (c, d) => { const x = P.x + 20 + (c + 0.5) * cw; return mid + (x - mid) * (R > 1 ? 1 - 0.22 * d / (R - 1) : 1); };
+    let base = d => gb - 8 - (R > 1 ? d * (gb - 8 - gt - 26) / (R - 1) : 0), sc = d => R > 1 ? 1 - 0.5 * d / (R - 1) : 1;
+    let xAt = (c, d) => { const x = P.x + 20 + (c + 0.5) * cw; return mid + (x - mid) * (R > 1 ? 1 - 0.22 * d / (R - 1) : 1); };
+    // "in front of" / "behind" (one thing behind the other): both on one ground line; the back one bigger and peeking out,
+    // the front one a bit lower, over its lower front (far up the picture would read as "on")
+    const Q0 = !s.top && question(s);
+    if (Q0 && (Q0.w === 'in front of' || Q0.w === 'behind')) {
+      const ds = [Q0.a, Q0.b].map(i => dep(s.items.find(it => it.i === i))), d0 = Math.min(...ds), d1 = Math.max(...ds), t = d => d1 > d0 ? clamp((d - d0) / (d1 - d0), 0, 1) : 0;
+      base = d => gb - 8 - t(d) * z0 * 0.2; sc = d => 0.74 + 0.26 * t(d); xAt = c => P.x + 20 + (c + 0.5) * cw;
+    }
     // the cells, far first; in a cell: a support first, the things on it after
     const cells = {}; s.items.forEach(it => { const key = it.x + '_' + it.y; (cells[key] = cells[key] || []).push(it); });
     const order = Object.values(cells).sort((A, Bc) => dep(Bc[0]) - dep(A[0]));
