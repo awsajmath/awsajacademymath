@@ -1,0 +1,27 @@
+{
+ "slug": "k-equal-parts",
+ "scripts": {
+  "93d4f8c2c8": "4 and 2 more. / I *count all*. | 4, 5, 6. / 4 + 2 = [6].",
+  "bbfef298f6": "I touch each one / *one time*. | 1, 2, 3, 4, 5, 6, 7. / There are [7].",
+  "127d6133c6": "A *square* has 4 sides. / The sides are the same. | This is the [square].",
+  "ad3190717f": "I say the *next* number. | 5, 6, 7, [8].",
+  "79fd4b3830": "1 line makes / 2 *parts*. | 1, 2. / There are [2] parts.",
+  "1fa30ae342": "I touch each date / *one time*. | 1, 2, 3, 4, 5. / There are [5].",
+  "36e9132918": "2 lines make / 4 *parts*. | 1, 2, 3, 4. / There are [4] parts.",
+  "0498e07dcd": "*Equal parts* / are the same size. | The parts are [equal]. / They are the [same size].",
+  "30eeb647e4": "I lay one part / on the other. / They *match*. | The parts are [equal].",
+  "ff5c255528": "*Equal groups* / have the same number. | 4 and 2. / The groups are [not equal].",
+  "e0ff1c4266": "I count each plate. / 5 and 3 are *not the same*. | 5 and 3. / The groups are [not equal].",
+  "8e00da3d91": "A is cut / in the *middle*. | A has [equal] parts.",
+  "d38446dc01": "3 and 3 / are the *same number*. | 3 and 3. / The groups are [equal].",
+  "b21986dbc3": "B is cut / in the *middle*. | B has [equal] parts.",
+  "186dec3823": "2 and 2 / are the *same number*. | The groups are [equal].",
+  "a96f9c558b": "A and C are cut / in the *middle*. | [A] and [C]. / [2] shapes have equal parts.",
+  "ce5a2d27df": "4 and 3 / are *not the same*. | The groups are [not equal].",
+  "e8a9afa01d": "A has 4 parts. / They are the *same size*. | [A] has 4 equal parts.",
+  "e8d5f276f3": "B is cut / in the *middle*. | B has [equal] parts.",
+  "05590a7b8c": "I draw a line / in the *middle*. | The 2 parts / are [the same size].",
+  "cc88931ad1": "I share / *1 at a time*. | 5 and 5. / One plate has [5].",
+  "cea5249a40": "4 and 4 / are the *same number*. | [Yes], the groups are equal."
+ }
+}
