@@ -24341,6 +24341,13 @@
 "ccss": "3.OA.B.6, 3.OA.C.7"
 },
 {
+"slug": "g3-one-step-multiplication-and-division-word-problems",
+"title": "One-step multiplication and division word problems",
+"kind": "core",
+"critical": true,
+"ccss": "3.OA.A.3"
+},
+{
 "slug": "g3-multiply-by-1-and-0",
 "title": "Multiply by 1 and 0",
 "kind": "optional",
@@ -24694,6 +24701,18 @@
 "id": "fractions-decimals-percentages",
 "name": "Fractions, Decimals and Percentages",
 "rungs": [
+{
+"grade": "K",
+"steps": [
+{
+"slug": "k-equal-parts",
+"title": "Equal parts",
+"kind": "core",
+"critical": true,
+"ccss": "K.G.B.6"
+}
+]
+},
 {
 "grade": "G1",
 "steps": [
@@ -26439,8 +26458,8 @@
 "ccss": "5.MD.A.1"
 },
 {
-"slug": "g5-imperial-measures",
-"title": "Imperial measures",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"title": "Convert customary units of weight and capacity",
 "kind": "core",
 "critical": true,
 "ccss": "5.MD.A.1"
@@ -27280,6 +27299,13 @@
 {
 "slug": "g3-interpret-charts",
 "title": "Interpret charts",
+"kind": "core",
+"critical": true,
+"ccss": "3.MD.B.3"
+},
+{
+"slug": "g3-draw-scaled-picture-and-bar-graphs",
+"title": "Draw scaled picture and bar graphs",
 "kind": "core",
 "critical": true,
 "ccss": "3.MD.B.3"
