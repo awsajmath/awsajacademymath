@@ -46,7 +46,7 @@ L = dict(
         stem="When the minute hand points at ___, the time is ___.",
     ),
     ido=[
-        dict(prompt="What time is it?", svg=clk(2, 30), work=HP, a="half past 2 (the minute hand points at 6)",
+        dict(prompt="What time is it?", svg=clk(2, 30), work=HP, a="half past 2",
              notes="Long hand on 6: half past. Short hand between 2 and 3: it has passed 2. Half past 2. We write 2:30."),
         dict(prompt="Draw the hands. Show 4:30.", svg=clock_digi(4, 30), a="minute hand to 6; hour hand halfway between 4 and 5",
              notes="This is an assessment question. 4:30 is half past 4. Long hand to 6. Short hand halfway between 4 and 5."),
