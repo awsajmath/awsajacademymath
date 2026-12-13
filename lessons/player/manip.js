@@ -115,7 +115,7 @@
 .mp-list h1{margin:0;font:700 20pt Lexend,sans-serif;color:#1F4E8C}.mp-sub{color:#555;margin:2mm 0 6mm}
 .mp-list table{width:100%;border-collapse:collapse}.mp-list th{text-align:left;border-bottom:2px solid #333;padding:2mm}.mp-list td{border-bottom:1px solid #ccc;padding:3mm 2mm;vertical-align:middle}
 .mp-tick{width:8mm}.mp-tick::before{content:"";display:inline-block;width:5mm;height:5mm;border:1.5px solid #333;border-radius:1mm}.mp-note{color:#555;margin-top:6mm}`;
-  /* Switch-over to the printables library (Tim 13 Dec, "library page where one exists"): when lessons/_kit/materials/printables.js
+  /* Switch-over to the printables library (Tim 13 Dec, "library page where one exists"): when lessons/materials/printables.js
      is loaded, these printouts use its pages (A4, true size, dashed cut lines). Bar model, column mat, equal groups, hundredths
      grids and dot paper keep the pages above. A set of several pages is closed and reopened in its own .mp-pg box; a landscape
      page is turned to fit the portrait box. */
@@ -131,7 +131,7 @@
     return pages.length ? pages.join('</div><div class="mp-pg">') : null;
   }
   try { if (!window.AwsajPrintables && document.currentScript) { const sc = document.createElement('script');
-    sc.src = new URL('../_kit/materials/printables.js', document.currentScript.src).href; document.head.appendChild(sc); } } catch (e) { /* old pages stay */ }
+    sc.src = new URL('../materials/printables.js', document.currentScript.src).href; document.head.appendChild(sc); } } catch (e) { /* old pages stay */ }
   const pageOf = (id, L) => T[id] ? (libPages(id, L || {}) || T[id].page(L || {})) : '';
   window.AwsajManip = { forLesson, page: pageOf, lib: id => !!LIB[id], pic: (id, L) => T[id] ? T[id].page(L || {}) : '', listPage, CSS, has: id => !!T[id] };
 })();
