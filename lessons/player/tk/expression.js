@@ -79,7 +79,7 @@
       const s = ctx.s;
       return [{ t: 'btn', k: 'clear', label: 'Start again', ic: 'rotate-ccw', clear: true, run: () => { s.k = 0; s.lit = -1; s.bad = -1; s.all = false; } }];
     },
-    shows(ctx) { const s = ctx.s, out = []; if (!s.sol) return out; s.sol.did.slice(0, s.all ? s.sol.did.length : s.k).forEach(d => out.push(fmt(d.v))); return out; },
+    shows(ctx) { const s = ctx.s, out = [s.expr]; if (!s.sol) return out; s.sol.did.slice(0, s.all ? s.sol.did.length : s.k).forEach(d => out.push(fmt(d.v))); return out; },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
     demo(ctx) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0 || !s0.sol) return null;
