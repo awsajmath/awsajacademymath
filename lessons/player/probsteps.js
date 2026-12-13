@@ -1417,7 +1417,7 @@
   // drawing and the top of the arc (for the rule label, centred on it).
   function hopArc(x1, x2, Y, col, sw, cap, extra) {
     const w = Math.abs(x2 - x1), h = Math.max(18, Math.min(cap, w / 2)), k = h * 4 / 3;
-    const a = 7 + sw * 1.6, tip = Y - 3, base = tip - a * 1.5;     // the arrowhead: as wide as the stroke allows, tip above the line
+    const a = Math.max(5, Math.min(7 + sw * 1.6, w / 5)), tip = Y - 3, base = tip - a * 1.5;     // the arrowhead: as wide as the stroke allows, tip above the line; a short hop (one unit) gets a smaller head, so the head never covers the hop (L5, 13 Dec)
     const yEnd = base + 2, ky = Math.max(0, (Y - yEnd));
     const d = `M${x1.toFixed(1)},${Y} C${x1.toFixed(1)},${(Y - k).toFixed(1)} ${x2.toFixed(1)},${(Y - k).toFixed(1)} ${x2.toFixed(1)},${(Y - ky).toFixed(1)}`;
     const head = `<path class="ps-ah" d="M${x2.toFixed(1)},${tip} L${(x2 - a).toFixed(1)},${base.toFixed(1)} L${(x2 + a).toFixed(1)},${base.toFixed(1)} Z" fill="${col}" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>`;
@@ -3325,6 +3325,12 @@
     } catch (e) { }
     return ownSrc(it);
   }
+  // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
+  // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
+  const WRITE = {};
+  function writeOf(q) { const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+    if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+    return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
     if (it.data) return it.data;
     const tnode = it.tpl ? (() => { const d = document.createElement('div'); d.appendChild(it.tpl.content.cloneNode(true)); return d; })() : it.el;
@@ -3339,6 +3345,7 @@
     // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
     const card = { el: it.el, tpl: it.tpl, ans };
     const cands = [
+      async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => ({ text: t })), type: it.m ? it.m.type : '', write: w } : null; },
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
         return p ? { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type } : null; },
       // a paper whose steps are only answer keys ("Box 1.", "The answer."; round 4) teaches nothing: the guide's steps instead
@@ -3350,7 +3357,8 @@
     let src = null, words = false; const skipped = [];
     for (const c of cands) { const x = await c(); if (!x || !x.steps || !x.steps.length) continue;
       const why = it.kind === 'sheet' ? '' : srcMisfit(x, card);
-      if (why === 'numbers') { skipped.push(x.from); continue; }
+      if (why === 'numbers' && x.from === 'write') { S.writeOdd = S.writeOdd || {}; S.writeOdd[it.q] = 1; }   // L5's steps are checked by hand against the card
+      else if (why === 'numbers') { skipped.push(x.from); continue; }
       src = x; words = why === 'picture'; break; }
     if (!src && skipped.length) { S.hidden[it.q] = skipped.join(', '); return null; }
     if (src && skipped.length) S.skipped[it.q] = skipped.join(', ');
@@ -3477,6 +3485,8 @@
           if (!L.text) L.text = ''; else if (L.text !== t0 && !/[.!?]$/.test(L.text)) L.text += '.'; }
         L.text = bare || !L.text ? so : L.text.replace(/\s*$/, '') + ' ' + so; if (L.say) L.say = bare ? so : L.say.replace(/\s*$/, '') + ' ' + so; L.so = so;
         const aT = ansShow(src.answer); if (aT && L.change && L.change.includes(aT) && nums(aT).length && has(aT) && !/\b(true|false|yes|no)\b/i.test(aT)) L.change = L.change.replace(' · ' + aT, '').replace(aT, '').trim(); } } catch (e) { }
+    // L5: the written goal and Why win; the last step already holds its So line
+    if (src.write) { if (src.write.goal) src.goal = src.write.goal; if (src.write.why) { src.why = 'Why? ' + src.write.why; const L = src.steps[src.steps.length - 1]; if (L) { L.ask = src.write.why; L.text = src.write.steps[src.write.steps.length - 1]; L.so = L.text; L.change = ''; } } }
     // a number line run never says "track" or "box" for the line it shows (round 6)
     try { if (it.data.model && it.data.model.kind === 'parts' && it.data.model.parts.some(p => p && p.vis === 'hops'))
       src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\b(take|takes)\s+(?!away\b)(?=\d)/gi, (m, w) => w + ' away ').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
@@ -4287,7 +4297,7 @@
     let t = '';
     if (words) { t = words.textContent.trim().replace(/[.:!]+$/, ''); words.remove(); }
     else if (part) t = `Part ${part}`;
-    else { const x = m.textContent; t = /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
+    else { const x = m.textContent; t = /\b(true|false)\b/i.test(x) && /^\s*so\b/i.test(x) ? 'Answer' : /\b(true|false)\b/i.test(x) || /^\s*check\b/i.test(x) ? 'Check' : /^\s*so\b/i.test(x) && m.classList.contains('ps-so') ? 'Answer' : /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
     if (t) w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`);
   }
   // the last step ends in a "So" sentence (clarity idea 9): built from the goal ("We find the area." gives "So the area is
