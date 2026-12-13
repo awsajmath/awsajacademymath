@@ -1,4 +1,4 @@
-/* Kit tool: ordercards (Order cards). New tool (Job 3, 13 Dec; design: Fable 5.2 brief, look A: big cards in a row, left to right).
+/* Kit tool: ordercards (Sequence cards; Tim 13 Dec renamed it from Order cards). New tool (Job 3, 13 Dec; design: Fable 5.2 brief, look A: big cards in a row, left to right).
    Keys the lessons write: sequencecards, seqcards, sequence (all three open this tool).
    What it does: puts things in order (what happens first, then, finally), sorts picture cards into groups (day / night),
    picks one of two pictures (Pre-K), and shows the days of the week, the months of the year and a line-up (1st, 2nd, 3rd).
@@ -153,7 +153,7 @@
     return s.items.map((it, i) => i).filter(i => !(s.gone && i === s.rem));
   }
   const def = {
-    key: 'ordercards', title: 'Order cards', icon: '🃏', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-order', ctrlAt: 'under',
+    key: 'ordercards', title: 'Sequence cards', icon: '🃏', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-order', ctrlAt: 'under',
     aliases: ['sequencecards', 'seqcards', 'sequence'],
     winW: (ctx, AW) => Math.min(AW * 0.7, 1000),
     init(cfg) { const s = parse(cfg || {}); s.rev = {}; s.sel = -1; s.lit = []; s.k = (cfg || {}).k; return s; },
@@ -185,7 +185,7 @@
     draw(ctx) {
       const s = ctx.s, G = geo(s); let g = '';
       g = (DRAW[s.m])(ctx, s, G);
-      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Order cards">${g}</svg>`;
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Sequence cards">${g}</svg>`;
       size(ctx, G.W, G.H);
     },
     parts: '[data-c], [data-slot], [data-grp], [data-it]',
@@ -430,6 +430,6 @@
   TK.define(def);
   const open = c => TK.open('ordercards', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
-    ordercards: ['🃏 Order cards', open], sequencecards: ['🃏 Order cards', open], seqcards: ['🃏 Order cards', open], sequence: ['🃏 Order cards', open],
+    ordercards: ['🃏 Sequence cards', open], sequencecards: ['🃏 Sequence cards', open], seqcards: ['🃏 Sequence cards', open], sequence: ['🃏 Sequence cards', open],
   });
 })();
