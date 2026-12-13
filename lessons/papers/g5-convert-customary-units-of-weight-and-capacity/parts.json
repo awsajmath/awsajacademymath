@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-convert-customary-units-of-weight-and-capacity",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-convert-customary-units-of-weight-and-capacity/warmup-core.json",
+    "support": "lessons/papers/g5-convert-customary-units-of-weight-and-capacity/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g5-convert-customary-units-of-weight-and-capacity/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-convert-customary-units-of-weight-and-capacity/homework-core.json",
+    "support": "lessons/papers/g5-convert-customary-units-of-weight-and-capacity/homework-support.json"
+   }
+  }
+ ]
+}

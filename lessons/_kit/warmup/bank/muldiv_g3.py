@@ -51,9 +51,10 @@ SKILLS = {
     'patterns': 'patterns on the multiplication chart: columns, odd and even products',
     'inout': 'input-output tables: the missing output or the rule',
     'twostep4': 'two-step word problems with the four operations',
+    'onestep': 'one-step × and ÷ word problems: equal groups, arrays, sharing, grouping, riyals and lengths (facts within 100)',
 }
 
-RULES = [('times-table and division facts', 'tablefacts'), ('3, 6 and 9 times', 'tablefacts'), ('multiply and divide by', 'muldivby'),
+RULES = [('one-step multiplication and division', 'onestep'), ('times-table and division facts', 'tablefacts'), ('3, 6 and 9 times', 'tablefacts'), ('multiply and divide by', 'muldivby'),
          ('multiples of', 'mult3'), ('multiply by 1 and 0', 'mul01'), ('multiply by 10', 'times10'), ('divide by 10', 'div10'),
          ('by 1 and itself', 'div1'), ('multiply three', 'mul3n'), ('properties of multiplication', 'props'),
          ('related facts', 'related'), ('informal written', 'informal'), ('multiply a 2-digit', 'mul2d'),
@@ -1107,13 +1108,77 @@ def g_twostep4(grade, level, sup, rng, title):
               calc=dict(v='g3_steps', start=a, ops=ops), focus=False)
 
 
+# ---------------------------------------------------------------- one-step × and ÷ word problems (3.OA.A.3)
+ONE_NAMES = ['Sara', 'Omar', 'Ali', 'Noor', 'Huda', 'Mariam', 'Ahmed', 'Mona']
+ONE_HOLD = [('bags', 'bag', 'dates'), ('plates', 'plate', 'dates'), ('boxes', 'box', 'pencils'), ('packs', 'pack', 'stickers'), ('bags', 'bag', 'cookies')]
+
+
+def g_onestep(grade, level, sup, rng, title):
+    """the lesson's stories: choose × or ÷, one step. g groups of e (g × e = t), facts within 100. Support: the 2, 5 and
+    10 facts and small groups, with the Equal groups bar that shows the numbers (? for the unknown)."""
+    nm = rng.choice(ONE_NAMES)
+    if sup:
+        e = rng.choice([2, 5, 10]); g = rng.randint(2, 5)
+        kind = rng.choice(['groups', 'share'])
+    else:
+        g = rng.randint(3, 9); e = rng.randint(3, 9)
+        kind = rng.choice(['groups', 'array', 'riyals', 'share', 'group', 'cut'])
+    t = g * e
+    holds, hold, thing = rng.choice(ONE_HOLD)
+    unit = prefix = None
+    if kind == 'groups':
+        op = '×'
+        pr = f'{nm} has {g} {holds}. Each {hold} has {e} {thing}. How many {thing} in all?'
+        pic, end = P.bar_equal(g, str(e), '?'), f'{t} {thing} in all.'
+    elif kind == 'array':
+        op, row_thing = '×', rng.choice(['chairs', 'eggs', 'trees', 'desks'])
+        pr = f'There are {g} rows of {row_thing}. Each row has {e} {row_thing}. How many {row_thing} are there?'
+        pic, end = '', f'{t} {row_thing}.'
+    elif kind == 'riyals':
+        op, prefix, buy = '×', 'QR', rng.choice(['packs of pens', 'books', 'boxes of dates', 'toy cars'])
+        one = {'packs of pens': 'pack', 'books': 'book', 'boxes of dates': 'box', 'toy cars': 'car'}[buy]
+        pr = f'{nm} buys {g} {buy}. Each {one} costs QR {e}. How much does {nm} pay?'
+        pic, end = '', f'{nm} pays QR {t}.'
+    elif kind == 'share':
+        op = '÷'
+        on = 'on' if hold == 'plate' else 'in'
+        pr = f'{nm} shares {t} {thing} equally {on}to {g} {holds}. How many {thing} are {on} each {hold}?'
+        pic, end = (P.bar_equal(g, '?', str(t)) if sup else ''), f'{e} {thing} {on} each {hold}.'
+    elif kind == 'group':
+        op = '÷'
+        pr = f'There are {t} {thing}. {e} {thing} go {"on" if hold == "plate" else "in"} each {hold}. How many {holds}?'
+        pic, end = '', f'{g} {holds}.'
+    else:
+        op, unit = '÷', 'cm'
+        pr = f'A ribbon is {t} cm long. {nm} cuts it into {g} equal pieces. How long is each piece?'
+        pic, end = '', f'Each piece is {e} cm long.'
+    if op == '×':
+        ans, sent, mis = t, f'{g} × {e} = {t}', f'{g + e}: added the two numbers. Equal groups: multiply.'
+        say, stuck = f'{g} equal groups of {e}. Equal groups put together: multiply.', f'Draw {g} groups of {e} dots, or count in {e}s: ' + counts(e, g) + '.'
+    else:
+        d, ans = (g, e) if kind in ('share', 'cut') else (e, g)
+        sent, mis = f'{t} ÷ {d} = {ans}', f'{t - d}: took away, not shared. {t * d}: multiplied.'
+        say = (f'{t} shared equally into {d}: divide.' if kind != 'group' else f'How many groups of {d} are in {t}? Divide.')
+        stuck = f'Share {t} counters into {d} equal groups, one at a time.' if kind != 'group' else f'Count in {d}s up to {t}: ' + counts(d, ans) + '. Count the jumps.'
+    answer = dict(dig(ans))
+    if unit: answer['unit'] = unit
+    if prefix: answer['prefix'] = prefix
+    return mk('onestep', grade, level, pr, answer, pic, mistakes=mis, say=say, stuck=stuck,
+              ell='Read the story twice. Circle the two numbers. Ask: "Put equal groups together, or share?"',
+              tier2='Act it out with counters and paper plates. Then draw the Equal groups bar.',
+              steps=[('Read. Circle the numbers.', f'{t if op == "÷" else g} and {(d if op == "÷" else e)}'),
+                     ('Equal groups together: ×.' if op == '×' else 'Shared or grouped equally: ÷.', op), ('Write and solve.', sent), (end, ans)],
+              calc=dict(v='g3_onestep', op=op), focus=bool(pic))
+
+
 def _step(x, op, k): return {'×': x * k, '÷': x // k, '+': x + k, '−': x - k}[op]
 
 
 GEN = {'tablefacts': g_tablefacts, 'muldivby': g_muldivby, 'mult3': g_mult3, 'times10': g_times10, 'div10': g_div10, 'mul01': g_mul01,
        'div1': g_div1, 'mul3n': g_mul3n, 'props': g_props, 'related': g_related, 'informal': g_informal, 'mul2d': g_mul2d,
        'mul3d': g_mul3d, 'div2d': g_div2d, 'div2dr': g_div2dr, 'div3d': g_div3d, 'corresp': g_corresp, 'efficient': g_efficient,
-       'factors': g_factors, 'usefactors': g_usefactors, 'patterns': g_patterns, 'inout': g_inout, 'twostep4': g_twostep4}
+       'factors': g_factors, 'usefactors': g_usefactors, 'patterns': g_patterns, 'inout': g_inout, 'twostep4': g_twostep4,
+       'onestep': g_onestep}
 
 
 # ---------------------------------------------------------------- solve: worked out again from calc and the picture
@@ -1147,6 +1212,12 @@ def solve_g3(it):
     c, a, pic = it['calc'], it['answer'], it.get('picture') or ''
     v = c['v']
     num = M._num
+    if v == 'g3_onestep':                                   # read the story again: its two numbers, × or ÷
+        n = [int(x) for x in re.findall(r'\d+', M.plain(it['prompt']))]
+        if len(n) != 2: return 'not two numbers'
+        if c['op'] == '×': return num(n[0] * n[1])
+        hi, lo = max(n), min(n)
+        return num(hi // lo) if hi % lo == 0 else 'not exact'
     if v == 'g3_findx':
         x = findx(c['eq']); return num(x) if x is not None else 'none'
     if v == 'g3_expr': return num(ev(c['e']))

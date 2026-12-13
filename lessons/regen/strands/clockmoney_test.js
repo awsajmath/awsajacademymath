@@ -213,6 +213,18 @@ const solve = {
       });
       H.ok(hits.length === 1, 'clock_match: exactly one clock shows the time');
       H.ok(p.choices.style === 'circle' && p.choices.items.join() === 'A,B,C', 'clock_match: circle A, B or C');
+      // the paper picture (xpsheet.js): the same card and the same 3 clocks, in one row (A, B, C left to right, one size);
+      // the paper key loops the right clock in red
+      const pp = p.meta.paperPicture, pk = p.meta.paperKeyPicture, pt0 = pp && cardT(pp);
+      H.ok(!!pt0 && pt0.H === t.H && pt0.m === t.m, 'clock_match: the paper picture shows the same card');
+      const geo = (L) => /<svg x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/.exec(H.part(pp, 'clock' + L)).slice(1).map(Number);
+      ['A', 'B', 'C'].forEach((L, i) => {
+        const a = hands(H.part(p.picture, 'clock' + L)), b = hands(H.part(pp, 'clock' + L)), g = geo(L);
+        H.ok(near(a.ha, b.ha) && near(a.ma, b.ma), 'clock_match: the paper clocks are the card\'s clocks');
+        H.ok(g[1] === geo('A')[1] && g[2] === geo('A')[2] && (i === 0 || g[0] > geo('ABC'[i - 1])[0] + g[2]), 'clock_match: the paper clocks are in one row, one size');
+      });
+      const loop = /<ellipse data-key="1" cx="([\d.]+)"/.exec(pk || ''), gr = geo('ABC'[hits[0]]);
+      H.ok(!!loop && Math.abs(+loop[1] - (gr[0] + gr[2] / 2)) < 1, 'clock_match: the paper key loops the right clock');
       out.right = hits[0]; out.answer = ['ABC'[hits[0]]];
       return out;
     }

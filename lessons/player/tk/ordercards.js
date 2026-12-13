@@ -1,0 +1,435 @@
+/* Kit tool: ordercards (Sequence cards; Tim 13 Dec renamed it from Order cards). New tool (Job 3, 13 Dec; design: Fable 5.2 brief, look A: big cards in a row, left to right).
+   Keys the lessons write: sequencecards, seqcards, sequence (all three open this tool).
+   What it does: puts things in order (what happens first, then, finally), sorts picture cards into groups (day / night),
+   picks one of two pictures (Pre-K), and shows the days of the week, the months of the year and a line-up (1st, 2nd, 3rd).
+   Why it was made: 495 lesson set-ups named these keys, and no built tool could put cards in order.
+   Set-ups (as the lessons write them):
+     order   { cards: [...], slots: ['First', 'Then', 'Finally'], order: [i, j, k] }  order = the cards' right order (default: as written;
+             number words and ordinals go smallest first)
+     sort    { mode: 'sort', cards: [...], groups: ['day', 'night'] }
+     pick    { k: 'sequence', set: 'day and night' | 'plant' | 'egg to chick' | 'house to school', ask: 'night' | 'day' | 'first' }
+     week    { mode: 'week', cards: [7 days], find: 'Tuesday' }  the found day is a "?" card
+     days / months  { set: 'days' | 'months', marker, ask: 'before' | 'after' | 'between', to, hide: [...], ring, count, answer }
+     lineup  { set: 'lineup', items: [{ kind, color }], front: 'left', marker: n | 'last' | colour | kind, ask: 'position', remove: i }
+   Touch (Try it): drag a card to a slot or a group (or tap the card, then tap the place); tap a placed card = it goes back.
+   On a strip (days, months): tap a "?" card to see it; tap a card to ring it. Line-up: tap a thing to see its place (1st, 2nd ...).
+   Show me: one card or one move a step; the answer in blue; the last step has a Why line and a Class echo. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK, P1 = window.AwsajP1, PICS = window.AwsajOrderPics; if (!TK || !P1) return;
+  const { esc, NS, HELPBTN, size } = TK.util;
+  const C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f', BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0';
+  const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const NUMW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+  const ORDW = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, '1st': 1, '2nd': 2, '3rd': 3, '4th': 4, '5th': 5 };
+  const ORD = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+  const COLS = { red: '#e53935', blue: '#3b82f6', green: '#22a559', yellow: '#f5c518', orange: '#f28c28', purple: '#8e5bd6', pink: '#ec4f9b', brown: '#9c6b3f' };
+  const SP = (c, x) => `<span class="dm-${c}">${esc(x)}</span>`;
+  const B = x => `<b>${esc(x)}</b>`;
+  const lc = w => String(w || '').trim().toLowerCase();
+  const cap = w => String(w).charAt(0).toUpperCase() + String(w).slice(1);
+  const val = w => { const k = lc(w); if (NUMW.includes(k)) return NUMW.indexOf(k); if (ORDW[k]) return ORDW[k]; return null; };
+
+  // the picture for a card word (the lesson slides' own pictures, tk/ordercards_pics.js), or null (a word card)
+  function picOf(w) {
+    if (!PICS) return null; const k = lc(w), a = PICS.alias[k] || k;
+    return PICS.pics[a] || null;
+  }
+  function picSVG(w, x, y, bw, bh) {
+    const p = picOf(w); if (!p) return '';
+    return `<svg x="${x}" y="${y}" width="${bw}" height="${bh}" viewBox="0 0 ${p[0]} ${p[1]}" preserveAspectRatio="xMidYMid meet">${p[2]}</svg>`;
+  }
+
+  // which group a card goes in (sort): the lessons' pairs; else card i goes in group i
+  const GROUP = {
+    day: ['sun', 'sun up', 'wake up', 'school', 'play', 'toys', 'playing', 'breakfast', 'lunch', 'child awake', 'noon', 'sunrise'],
+    night: ['moon', 'moon up', 'bed', 'sleep', 'sleeping', 'pajamas', 'child asleep', 'story', 'bedtime story', 'night'],
+    morning: ['breakfast', 'wake up', 'eat breakfast', 'sunrise'], afternoon: ['school', 'lunch', 'play'], evening: ['bed', 'dinner', 'story', 'pajamas', 'go to bed'],
+    'a short time': ['light toast', 'toast'], 'a long time': ['dark toast'], started: ['timer just started', 'timer full'], finished: ['timer finished'],
+  };
+  const WHYG = { day: 'We see the sun in the day.', night: 'We see the moon at night.', morning: 'We eat breakfast in the morning.',
+    evening: 'We go to bed in the evening.', 'a long time': 'Toast gets darker the longer it cooks.', 'a short time': 'Toast gets darker the longer it cooks.' };
+  function groupOf(w, groups, i) {
+    const k = lc(w); let g = groups.findIndex(G => (GROUP[lc(G)] || []).includes(k));
+    if (g < 0 && groups.length && i < groups.length && !Object.values(GROUP).some(L => L.includes(k))) g = i;
+    return g;                 // -1: it goes in no group (bread is not toast yet)
+  }
+  // why one thing comes before the next (the last Show me step)
+  const CHAIN = [
+    [['seed', 'sprout', 'flower', 'plant'], 'A seed grows into a plant.'], [['egg', 'crack', 'chick'], 'The egg cracks, then the chick comes out.'],
+    [['bread', 'cheese', 'sandwich'], 'We need the bread before the sandwich.'], [['timer just started', 'timer half way', 'timer finished', 'timer full'], 'The sand falls down as time goes by.'],
+  ];
+  function whyOrder(words) {
+    const L = words.map(lc), c = CHAIN.find(([ws]) => L.every(w => ws.includes(w)));
+    if (c) return c[1];
+    if (words.every(w => val(w) != null)) return `${cap(words[0])} is the smallest. ${cap(words[words.length - 1])} is the greatest.`;
+    return `We ${verb(words[0])} before we ${verb(words[1])}.`;
+  }
+  const VERB = { school: 'go to school', bed: 'go to bed', breakfast: 'eat breakfast', lunch: 'eat lunch', dinner: 'eat dinner', play: 'play', story: 'read a story', 'brush teeth': 'brush our teeth', 'brush my teeth': 'brush our teeth', pajamas: 'put on pajamas' };
+  const verb = w => VERB[lc(w)] || lc(w);
+
+  /* ---------------- the set-up */
+  function parse(cfg) {
+    const k = cfg.k || cfg.key, set = lc(cfg.set), mode = lc(cfg.mode);
+    if (k === 'sequence') return pickSet(cfg);
+    if (set === 'lineup') return lineup(cfg);
+    if (mode === 'week' || set === 'days' || set === 'months') return strip(cfg, mode === 'week' || set === 'days' ? DAYS : MONTHS);
+    if (mode === 'sort' && Array.isArray(cfg.groups)) {
+      const cards = (cfg.cards || []).map(String), groups = cfg.groups.map(String);
+      return { m: 'sort', cards, groups, want: cards.map((w, i) => groupOf(w, groups, i)), at: cards.map(() => -1) };
+    }
+    // order (events): the cards' right order
+    const cards = (cfg.cards || []).map(String);
+    let order = Array.isArray(cfg.order) && cfg.order.length === cards.length ? cfg.order.map(Number) : cards.map((_, i) => i);
+    if (!Array.isArray(cfg.order) && cards.length && cards.every(w => val(w) != null)) order = cards.map((_, i) => i).sort((a, b) => val(cards[a]) - val(cards[b]));
+    const slots = Array.isArray(cfg.slots) && cfg.slots.length >= cards.length ? cfg.slots.slice(0, Math.max(cards.length, 2)).map(String)
+      : cards.length === 2 ? ['First', 'Then'] : cards.length === 3 ? ['First', 'Then', 'Finally'] : cards.map((_, i) => ORD(i + 1));
+    const want = cards.map((_, i) => order.indexOf(i));
+    return { m: 'order', cards, slots, want, at: cards.map(() => -1) };
+  }
+  const PICKS = {
+    'day and night': [['sun', 'day'], ['moon', 'night']], plant: [['seed', 'first'], ['flower', 'then']],
+    'egg to chick': [['egg', 'first'], ['chick', 'then']], 'house to school': [['wake up', 'first'], ['school', 'then']],
+  };
+  function pickSet(cfg) {
+    const P = PICKS[lc(cfg.set)] || PICKS['day and night'], ask = lc(cfg.ask) || P[0][1];
+    let cards = P.map(p => p[0]); const tags = P.map(p => p[1]);
+    let want = tags.indexOf(ask); if (want < 0) want = 0;
+    // shuffled: the answer is not always on the left
+    if (lc(cfg.order) === 'shuffle') { cards = cards.slice().reverse(); want = 1 - want; tags.reverse(); }
+    return { m: 'pick', cards, tags, ask, want, set: lc(cfg.set), at: -1 };
+  }
+  function strip(cfg, ALL) {
+    const days = ALL === DAYS, find = (n) => ALL.findIndex(x => lc(x) === lc(n));
+    const hide = [].concat(cfg.hide || []).concat(cfg.find ? [cfg.find] : []).map(find).filter(i => i >= 0);
+    const mk = cfg.marker != null ? find(cfg.marker) : -1, to = cfg.to != null ? find(cfg.to) : -1;
+    const ask = lc(cfg.ask), n = ALL.length;
+    let ans = null;
+    if (mk >= 0 && ask === 'after') ans = [(mk + 1) % n];
+    else if (mk >= 0 && ask === 'before') ans = [(mk + n - 1) % n];
+    else if (mk >= 0 && to > mk + 1 && ask === 'between') ans = Array.from({ length: to - mk - 1 }, (_, j) => mk + 1 + j);
+    else if (hide.length) ans = hide.slice();
+    const counting = !!cfg.count && mk < 0 && !hide.length && !ask;
+    return { m: 'strip', days, items: ALL.slice(), mk, to, ask, hide, ans: ans || [], counting, ring: !!cfg.ring, open: {}, tap: -1, cnt: 0, mark: 0 };
+  }
+  function lineup(cfg) {
+    const items = (cfg.items || []).map(it => ({ kind: lc(it.kind) || 'cube', color: lc(it.color) }));
+    let mk = -1; const m = cfg.marker;
+    if (typeof m === 'number') mk = m - 1; else if (lc(m) === 'last') mk = items.length - 1;
+    else if (m != null) mk = items.findIndex(it => it.color === lc(m) || it.kind === lc(m));
+    const rem = cfg.remove != null && +cfg.remove >= 0 && +cfg.remove < items.length ? +cfg.remove : -1;
+    return { m: 'lineup', items, mk, rem, gone: false, ask: lc(cfg.ask), seen: {}, cnt: 0 };
+  }
+
+  /* ---------------- geometry: one layout per mode (the card row runs left to right, Fable / Tim's look A) */
+  function geo(s) {
+    if (s.m === 'order') {
+      const n = s.cards.length, W = n > 4 ? 760 : 600, cw = Math.min(150, (W - 20) / n - 18), ch = cw * (picOf(s.cards[0]) ? 1.05 : 0.62);
+      const gap = (W - n * cw) / (n + 1), y0 = 52, ty = y0 + ch + 72;
+      return { W, H: ty + ch + 18, cw, ch, slot: i => [gap + i * (cw + gap), y0], tray: i => [gap + i * (cw + gap), ty], y0, ty };
+    }
+    if (s.m === 'sort') {
+      const n = s.cards.length, ng = s.groups.length, W = 600 + (ng > 2 ? 120 : 0), cw = Math.min(118, (W - 20) / n - 14), ch = cw * 1.05;
+      const gap = (W - n * cw) / (n + 1), gy = ch + 40, gw = (W - 16 - (ng - 1) * 14) / ng, gh = Math.max(ch * 1.05 + 70, 200);
+      const inG = (g, j) => { const per = Math.max(1, Math.floor((gw - 8) / (cw * 0.72 + 6))), sc = 0.72; return [8 + g * (gw + 14) + 6 + (j % per) * (cw * sc + 6), gy + 52 + Math.floor(j / per) * (ch * sc + 6), sc]; };
+      return { W, H: gy + gh + 10, cw, ch, tray: i => [gap + i * (cw + gap), 8], gy, gw, gh, gx: g => 8 + g * (gw + 14), inG };
+    }
+    if (s.m === 'pick') { const W = 600, cw = 250, ch = 230; return { W, H: ch + 30, cw, ch, card: i => [W / 2 - cw - 20 + i * (cw + 40), 14] }; }
+    if (s.m === 'strip') {
+      const n = s.items.length;
+      if (s.ring) { const W = 760, H = 640, R = 240, cw = 132, ch = 60; return { W, H, cw, ch, at: i => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [W / 2 + R * Math.cos(a) * 1.18 - cw / 2, H / 2 + R * Math.sin(a) - ch / 2]; } }; }
+      if (s.days) { const W = 940, cw = 124, ch = 86, gap = (W - 7 * cw) / 8; return { W, H: ch + 120, cw, ch, at: i => [gap + i * (cw + gap), 40] }; }
+      const W = 940, cw = 140, ch = 76, gap = (W - 6 * cw) / 7; return { W, H: 2 * ch + 150, cw, ch, at: i => [gap + (i % 6) * (cw + gap), 40 + Math.floor(i / 6) * (ch + 48)] };
+    }
+    // lineup
+    const n = s.items.length, W = 680, sz = Math.min(110, (W - 120) / n - 16), gap = (W - 90 - n * sz) / (n + 1);
+    return { W, H: sz + 150, sz, at: i => [90 + gap + i * (sz + gap), 60] };
+  }
+
+  /* ---------------- the answer: the place of each card, the found day, the place of the marked thing */
+  const done = s => s.m === 'order' || s.m === 'sort' ? s.at.every((a, i) => a === s.want[i]) : false;
+  function lineupNow(s) {        // the things still in the line (a removed one has gone)
+    return s.items.map((it, i) => i).filter(i => !(s.gone && i === s.rem));
+  }
+  const def = {
+    key: 'ordercards', title: 'Sequence cards', icon: '🃏', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-order', ctrlAt: 'under',
+    aliases: ['sequencecards', 'seqcards', 'sequence'],
+    winW: (ctx, AW) => Math.min(AW * 0.7, 1000),
+    init(cfg) { const s = parse(cfg || {}); s.rev = {}; s.sel = -1; s.lit = []; s.k = (cfg || {}).k; return s; },
+    fix(ctx) { ctx.s.rev = ctx.s.rev || {}; ctx.s.lit = ctx.s.lit || []; },
+    hideAnswer(cfg) { return Object.assign({}, cfg); },
+    read(ctx) {
+      const s = ctx.s;
+      if (s.m === 'strip' && s.counting) return [{ k: 'n', label: `How many ${s.days ? 'days' : 'months'}?`, val: String(s.items.length), big: true }];
+      if (s.m === 'lineup' && s.mk >= 0) { const L = lineupNow(s), p = L.indexOf(s.mk); return p >= 0 ? [{ k: 'p', label: 'Its place in the line', val: ORD(p + 1), big: true }] : []; }
+      return [];
+    },
+    controls(ctx) {
+      const s = ctx.s, out = [];
+      if (s.m === 'strip') out.push({ t: 'btn', k: 'count', label: 'Count them', html: 'Count', ic: 'list-ordered', opt: true, on: !!s.cnt, run: () => { s.cnt = s.cnt ? 0 : s.items.length; } });
+      out.push({ t: 'btn', k: 'clear', label: 'Start again', ic: 'rotate-ccw', clear: true, run: () => { const n = JSON.parse(ctx.start || 'null') || def.init(Object.assign({ k: s.k }, ctx.cfg || {})); Object.keys(n).forEach(k => { if (k !== 'ink') s[k] = n[k]; }); s.all = false; } });
+      return out;
+    },
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      if (s.m === 'strip') s.items.forEach((w, i) => { if (!s.hide.includes(i) || s.open[i] || s.all) out.push(w); });
+      if (s.m === 'lineup') Object.keys(s.seen).forEach(i => out.push(ORD(lineupNow(s).indexOf(+i) + 1)));
+      return out;
+    },
+    steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
+    demo(ctx) {
+      const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null;
+      return (PLAN[s0.m] || (() => null))(s0);
+    },
+    draw(ctx) {
+      const s = ctx.s, G = geo(s); let g = '';
+      g = (DRAW[s.m])(ctx, s, G);
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Sequence cards">${g}</svg>`;
+      size(ctx, G.W, G.H);
+    },
+    parts: '[data-c], [data-slot], [data-grp], [data-it]',
+    partLabel: (ctx, el) => el.dataset.slot != null ? 'A place for a card' : el.dataset.grp != null ? 'A group' : 'A card',
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s, q = sel => el.closest && el.closest(sel);
+      const c = q('[data-c]'), sl = q('[data-slot]'), gr = q('[data-grp]'), it = q('[data-it]');
+      if (s.m === 'order' || s.m === 'sort') {
+        if (c) { const i = +c.dataset.c; if (s.at[i] >= 0) return ctx.act(() => { s.at[i] = -1; s.sel = -1; }); return ctx.act(() => { s.sel = s.sel === i ? -1 : i; }); }
+        const to = sl ? +sl.dataset.slot : gr ? +gr.dataset.grp : null;
+        if (to != null && s.sel >= 0) return ctx.act(() => def.put(s, s.sel, to));
+        return;
+      }
+      if (s.m === 'pick' && c) return ctx.act(() => { s.at = +c.dataset.c; });
+      if (s.m === 'strip' && c) { const i = +c.dataset.c; return ctx.act(() => { if (s.hide.includes(i) && !s.open[i]) s.open[i] = true; else s.tap = s.tap === i ? -1 : i; }); }
+      if (s.m === 'lineup' && it) { const i = +it.dataset.it; return ctx.act(() => { s.seen[i] = !s.seen[i]; if (!s.seen[i]) delete s.seen[i]; }); }
+    },
+    // a card to a slot (order: the slot's card goes back to the tray) or a group
+    put(s, i, to) {
+      if (s.m === 'order') s.at.forEach((a, j) => { if (a === to) s.at[j] = -1; });
+      s.at[i] = to; s.sel = -1;
+    },
+    mount(ctx) {
+      if (!window.AwsajW1 || !window.AwsajW1.gestures) return;
+      const near = p => {
+        const s = ctx.s, G = geo(s);
+        if (s.m === 'order') { let b = -1, bd = 1e9; s.slots.forEach((_, j) => { const [x, y] = G.slot(j), d = Math.hypot(p[0] - x - G.cw / 2, p[1] - y - G.ch / 2); if (d < bd) { bd = d; b = j; } }); return bd < G.cw * 1.4 ? b : -1; }
+        if (s.m === 'sort') { if (p[1] < G.gy - 10) return -1; return s.groups.findIndex((_, j) => p[0] >= G.gx(j) && p[0] <= G.gx(j) + G.gw); }
+        return -1;
+      };
+      window.AwsajW1.gestures(ctx, {
+        grab: el => { const s = ctx.s, c = el.closest && el.closest('[data-c]'); return c && (s.m === 'order' || s.m === 'sort') ? { i: +c.dataset.c } : null; },
+        over: (ref, p) => { const s = ctx.s, j = near(p); return { text: j < 0 ? '' : s.m === 'order' ? s.slots[j] : s.groups[j], go: j >= 0 }; },
+        drop: (ref, p) => { const s = ctx.s, j = near(p); if (j < 0) { if (s.at[ref.i] >= 0) return ctx.act(() => { s.at[ref.i] = -1; }); return ctx.draw(); } ctx.act(() => def.put(s, ref.i, j)); },
+        noRing: () => true,
+      });
+    },
+    summary: ctx => { const s = ctx.s; return { m: s.m, at: s.at, done: done(s) }; },
+    help: [{ demo: 'tap', say: 'Drag a card to its place. Or tap a card, then tap the place.', show: () => ({ tap: true, pts: [] }) }],
+    tips: ['Point and say: "First ..., then ..., finally ...".', 'Ask "How do you know it comes first?"'],
+    coach: [HELPBTN],
+    geo, parse,
+  };
+
+  /* ---------------- drawing */
+  function card(w, x, y, cw, ch, o = {}) {
+    const pic = picOf(w) && !o.word, fill = o.fill || '#fff', st = o.stroke || '#b9c2cc', sw = o.sw || 2.5;
+    let g = `<g data-c="${o.i}" class="oc-card"><rect class="w2-hit" x="${x - 4}" y="${y - 4}" width="${cw + 8}" height="${ch + 8}" rx="16" fill="transparent"/>` +
+      `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="14" fill="${fill}" stroke="${st}" stroke-width="${sw}"/>`;
+    if (o.q) g += `<text x="${x + cw / 2}" y="${y + ch / 2 + 16}" text-anchor="middle" font-size="${Math.min(48, ch * 0.6)}" font-weight="800" fill="${BLUE}" pointer-events="none">?</text>`;
+    else if (pic) {
+      const fs = Math.max(16, Math.min(22, cw * 0.16));
+      g += picSVG(w, x + 6, y + 6, cw - 12, ch - fs - 16) +
+        `<text x="${x + cw / 2}" y="${y + ch - 9}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${o.ink || INK}" pointer-events="none">${esc(w)}</text>`;
+    } else {
+      const fs = Math.min(o.fs || 30, (cw - 12) / (String(w).length * 0.56));
+      g += `<text x="${x + cw / 2}" y="${y + ch / 2 + fs * 0.36}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${o.ink || INK}" pointer-events="none">${esc(w)}</text>`;
+    }
+    return g + (o.badge ? `<g pointer-events="none"><circle cx="${x + cw - 4}" cy="${y + 4}" r="17" fill="#fff" stroke="${o.badgeC || INK}" stroke-width="2.5"/><text x="${x + cw - 4}" y="${y + 12}" text-anchor="middle" font-size="22" font-weight="800" fill="${o.badgeC || INK}">${esc(o.badge)}</text></g>` : '') + '</g>';
+  }
+  const pill = (x, y, w, t, on) => `<rect x="${x}" y="${y}" width="${w}" height="34" rx="17" fill="${on ? '#e8f0fc' : '#eef1f5'}"/>` +
+    `<text x="${x + w / 2}" y="${y + 25}" text-anchor="middle" font-size="22" font-weight="800" fill="${on ? BLUE : '#3a4654'}" pointer-events="none">${esc(t)}</text>`;
+  const arrow = (x1, x2, y, c = GREY) => `<path d="M${x1} ${y} H${x2}" stroke="${c}" stroke-width="4" stroke-linecap="round"/><path d="M${x2 + 2} ${y} l-14 -9 v18z" fill="${c}"/>`;
+  const DRAW = {
+    order(ctx, s, G) {
+      let g = '';
+      const all = !!s.all;
+      s.slots.forEach((t, j) => {
+        const [x, y] = G.slot(j), filled = s.at.includes(j);
+        g += pill(x + 6, y - 44, G.cw - 12, t, filled) +
+          `<g data-slot="${j}"><rect x="${x}" y="${y}" width="${G.cw}" height="${G.ch}" rx="14" fill="${s.sel >= 0 ? '#f3f8ff' : '#fafbfc'}" stroke="${s.sel >= 0 ? BLUE : '#b9c2cc'}" stroke-width="2.5" stroke-dasharray="8 7"/></g>`;
+      });
+      const [ax0] = G.slot(0), [ax1] = G.slot(s.slots.length - 1);
+      g += arrow(ax0 + 10, ax1 + G.cw - 14, G.y0 + G.ch + 28);
+      g += `<text x="12" y="${G.ty - 12}" font-size="18" font-weight="700" fill="${GREY}">Cards</text>`;
+      // the tray's order is mixed up, so the cards do not start in their right order
+      const tray = s.cards.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % 5) - ((b * 7 + 3) % 5) || a - b);
+      if (tray.every((c, k) => s.want[c] === k) && tray.length > 1) tray.reverse();
+      s.cards.forEach((w, i) => {
+        const a = all ? s.want[i] : s.at[i], [x, y] = a >= 0 ? G.slot(a) : G.tray(tray.indexOf(i)), lit = s.lit.includes(i);
+        const good = a >= 0 && a === s.want[i] && (all || s.fin);
+        g += card(w, x, y, G.cw, G.ch, { i, fill: lit ? C_Y : '#fff', stroke: s.sel === i ? BLUE : good ? BLUE : lit ? C_YB : '#b9c2cc', sw: s.sel === i || good ? 4.5 : 2.5, ink: good ? BLUE : INK });
+      });
+      return g;
+    },
+    sort(ctx, s, G) {
+      let g = '';
+      const all = !!s.all, cnt = s.groups.map(() => 0);
+      s.groups.forEach((t, j) => {
+        const x = G.gx(j), sky = /^(day|night)$/.test(lc(t)) ? picOf(lc(t) === 'day' ? 'sun' : 'moon') : null;
+        g += `<g data-grp="${j}"><rect x="${x}" y="${G.gy}" width="${G.gw}" height="${G.gh}" rx="20" fill="${s.sel >= 0 ? '#f3f8ff' : '#fafbfc'}" stroke="${lc(t) === 'night' ? '#1f2d5c' : lc(t) === 'day' ? '#f2a900' : '#9aa5b1'}" stroke-width="5"/></g>` +
+          (sky ? `<svg x="${x + 10}" y="${G.gy + 8}" width="52" height="40" viewBox="0 0 ${sky[0]} ${sky[1]}">${sky[2]}</svg>` : '') +
+          `<text x="${x + G.gw / 2 + (sky ? 20 : 0)}" y="${G.gy + 36}" text-anchor="middle" font-size="26" font-weight="800" fill="${INK}" pointer-events="none">${esc(t)}</text>`;
+      });
+      s.cards.forEach((w, i) => {
+        const a = all ? s.want[i] : s.at[i], lit = s.lit.includes(i);
+        let x, y, cw = G.cw, ch = G.ch;
+        if (a >= 0) { const [gx, gy, sc] = G.inG(a, cnt[a]++); x = gx; y = gy; cw *= sc; ch *= sc; } else [x, y] = G.tray(i);
+        const good = a >= 0 && a === s.want[i] && all;
+        g += card(w, x, y, cw, ch, { i, fill: lit ? C_Y : '#fff', stroke: s.sel === i || good ? BLUE : lit ? C_YB : '#b9c2cc', sw: s.sel === i || good ? 4.5 : 2.5, ink: good ? BLUE : INK });
+      });
+      return g;
+    },
+    pick(ctx, s, G) {
+      let g = '';
+      s.cards.forEach((w, i) => {
+        const [x, y] = G.card(i), on = (s.all ? s.want : s.at) === i, lit = s.lit.includes(i);
+        g += card(w, x, y, G.cw, G.ch, { i, fill: lit ? C_Y : '#fff', stroke: on ? BLUE : lit ? C_YB : '#b9c2cc', sw: on ? 7 : 2.5, ink: on ? BLUE : INK });
+      });
+      return g;
+    },
+    strip(ctx, s, G) {
+      let g = '';
+      if (!s.ring) {
+        const [x0, y0] = G.at(0);
+        g += `<text x="${x0}" y="${y0 - 12}" font-size="20" font-weight="700" fill="${GREY}">${s.days ? 'The week starts on Sunday' : 'The year starts in January'}</text>`;
+        if (!s.days) { const [xa, ya] = G.at(5), [xb, yb] = G.at(6); g += `<path d="M${xa + G.cw / 2} ${ya + G.ch + 4} C ${xa + G.cw / 2} ${ya + G.ch + 40}, ${xb + G.cw / 2} ${yb - 40}, ${xb + G.cw / 2} ${yb - 6}" fill="none" stroke="${GREY}" stroke-width="3" stroke-dasharray="6 6"/>`; }
+      } else g += `<circle cx="${G.W / 2}" cy="${G.H / 2}" r="150" fill="none" stroke="#e5e8ec" stroke-width="3"/><text x="${G.W / 2}" y="${G.H / 2 + 8}" text-anchor="middle" font-size="24" font-weight="800" fill="${GREY}">1 year</text>`;
+      const ans = s.all ? s.ans : [];
+      s.items.forEach((w, i) => {
+        const [x, y] = G.at(i), hid = s.hide.includes(i) && !s.open[i] && !s.all, isA = ans.includes(i) || (s.open[i] && s.ans.includes(i)) || s.lit2 === i;
+        const mk = i === s.mk || i === s.to, lit = s.lit.includes(i), tap = s.tap === i;
+        const fill = mk ? C_Y : lit ? C_O : (s.days && (i === 5 || i === 6)) ? '#fde7ef' : '#fff';
+        const stroke = isA || tap ? BLUE : mk ? C_YB : lit ? C_OB : '#b9c2cc';
+        g += card(s.days || s.ring ? w : w, x, y, G.cw, G.ch, { i, word: true, q: hid, fill, stroke, sw: isA || tap ? 5 : 2.5, ink: isA ? BLUE : INK, fs: 26,
+          badge: s.cnt && i < s.cnt ? String(i + 1) : '', badgeC: s.cnt && i === s.cnt - 1 && (s.rev.n || s.all) ? BLUE : INK });
+      });
+      // the move: an orange arrow from the marker one card on (after) or back (before)
+      if (s.mk >= 0 && (s.ask === 'after' || s.ask === 'before') && s.lit.length && !s.ring) {
+        const j = s.ans[0], [xa, ya] = G.at(s.mk), [xb, yb] = G.at(j);
+        if (ya === yb) { const y = ya + G.ch + 22, a = xa + G.cw / 2, b = xb + G.cw / 2; g += `<path d="M${a} ${y} Q ${(a + b) / 2} ${y + 34} ${b} ${y}" fill="none" stroke="${C_OB}" stroke-width="4"/><path d="M${b} ${y - 2} l${b > a ? -4 : 4} 14 l${b > a ? -10 : 10} -8z" fill="${C_OB}"/>`; }
+      }
+      return g;
+    },
+    lineup(ctx, s, G) {
+      let g = '';
+      const L = lineupNow(s), [fx] = G.at(0);
+      // the flag at the front (on the left)
+      g += `<path d="M30 ${G.sz + 70} V40" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M32 42 h44 l-12 14 l12 14 h-44z" fill="#e53935" stroke="${INK}" stroke-width="2.5"/>` +
+        `<text x="30" y="${G.sz + 98}" text-anchor="middle" font-size="20" font-weight="800" fill="${INK}">front</text>`;
+      g += `<path d="M20 ${60 + G.sz + 8} H${G.W - 16}" stroke="#c9ced6" stroke-width="4"/>`;
+      s.items.forEach((it, i) => {
+        const gone = s.gone && i === s.rem, p = L.indexOf(i), slot = s.gone ? (gone ? -1 : p) : i;
+        const [x, y] = slot >= 0 ? G.at(slot) : [G.at(i)[0], 4];
+        const mk = i === s.mk, lit = s.lit.includes(i), seen = s.seen[i] || (s.all && mk) || s.showAll;
+        const fill = COLS[it.color] || P1.kindCol(it.kind);
+        g += `<g data-it="${i}" opacity="${gone ? 0.35 : 1}"><rect class="w2-hit" x="${x - 6}" y="${y - 6}" width="${G.sz + 12}" height="${G.sz + 12}" rx="14" fill="transparent"/>` +
+          (mk || lit ? `<rect x="${x - 6}" y="${y - 6}" width="${G.sz + 12}" height="${G.sz + 12}" rx="16" fill="${mk ? C_Y : C_O}" stroke="${mk ? C_YB : C_OB}" stroke-width="3"/>` : '') +
+          P1.pic(it.kind, fill, x, y, G.sz) + (gone ? `<path d="M${x} ${y} L${x + G.sz} ${y + G.sz} M${x + G.sz} ${y} L${x} ${y + G.sz}" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>` : '') + '</g>';
+        if (!gone) {
+          const isA = s.all && mk, txt = seen ? ORD(p + 1) : '?';
+          g += `<g pointer-events="none"><rect x="${x + G.sz / 2 - 36}" y="${y + G.sz + 22}" width="72" height="44" rx="12" fill="#fff" stroke="${isA ? BLUE : '#b9c2cc'}" stroke-width="${isA ? 4 : 2.5}"/>` +
+            `<text x="${x + G.sz / 2}" y="${y + G.sz + 53}" text-anchor="middle" font-size="26" font-weight="800" fill="${isA || (seen && !s.all && s.seen[i] && mk) ? BLUE : txt === '?' ? GREY : INK}">${txt}</text></g>`;
+        }
+      });
+      return g;
+    },
+  };
+
+  /* ---------------- Show me plans (null when the set-up has no one answer) */
+  const EQ = TK.EQ;
+  const PLAN = {
+    order(s) {
+      if (s.cards.length < 2) return null;
+      const seq = s.slots.map((_, j) => s.cards[s.want.indexOf(j)]);
+      if (seq.some(x => x == null)) return null;
+      const steps = [{ say: `Look at the ${s.cards.length} cards. What happens first?`, run: S => { S.lit = S.cards.map((_, i) => i); } }];
+      seq.forEach((w, j) => {
+        const i = s.cards.indexOf(w), last = j === seq.length - 1;
+        steps.push({ say: `${s.slots[j]}: ${last ? SP('a', w) : B(w)}.` + (last ? EQ.end(whyOrder(seq), seq.map((x, k) => `${s.slots[k]} ${B(x)}.`).join(' ')) : ''),
+          run: S => { S.lit = []; S.at[i] = j; if (last) S.fin = true; } });
+      });
+      return { eq: () => '', steps, hint: 'Drag each card to its place.', hidden: true };
+    },
+    sort(s) {
+      if (s.want.some(g => g < -1) || !s.want.some(g => g >= 0)) return null;
+      const steps = [{ say: `Look at each card. Which group?`, run: S => { S.lit = S.cards.map((_, i) => i); } }];
+      s.cards.forEach((w, i) => {
+        const g = s.want[i];
+        steps.push({ say: g >= 0 ? `${cap(w)} goes in ${B(s.groups[g])}.` : `${cap(w)}: not in a group.`, run: S => { S.lit = []; S.at[i] = g; } });
+      });
+      const whys = [...new Set(s.want.filter(g => g >= 0).map(g => WHYG[lc(s.groups[g])]).filter(Boolean))].join(' ') || 'Each card matches its group.';
+      const last = steps[steps.length - 1];
+      last.say = last.say.replace(/<b>([^<]*)<\/b>\.$/, (m, x) => `${SP('a', x)}.`) + EQ.end(whys, s.cards.map((w, i) => s.want[i] >= 0 ? `${cap(w)}: ${B(s.groups[s.want[i]])}.` : '').filter(Boolean).join(' '));
+      return { eq: () => '', steps, hint: 'Drag each card to its group.', hidden: true };
+    },
+    pick(s) {
+      const w = s.cards[s.want], other = s.cards[1 - s.want];
+      const why = s.set === 'day and night' ? (s.ask === 'night' ? 'The moon and stars come out at night.' : 'The sun is out in the day.') : whyOrder([s.cards[s.tags.indexOf('first')], s.cards[s.tags.indexOf('then')]]);
+      const q = s.ask === 'first' ? 'Which comes first?' : `Which one is ${s.ask === 'night' ? 'night' : 'day'}?`;
+      const steps = [
+        { say: `Look at both pictures. ${q}`, run: S => { S.lit = [0, 1]; } },
+        { say: `This one: ${SP('a', w)}.` + EQ.end(why, s.ask === 'first' ? `First ${B(w)}. Then ${B(other)}.` : `${cap(w)} is ${B(s.ask)}.`), run: S => { S.lit = []; S.at = s.want; } },
+      ];
+      return { eq: d => `<span class="eq-op">${esc(q)}</span>${EQ.a(w, d)}`, steps, hint: 'Tap the picture.', hidden: true };
+    },
+    strip(s) {
+      const it = s.items, U = s.days ? 'day' : 'month';
+      if (s.counting) {
+        const n = it.length;
+        return { eq: d => `<span class="eq-op">${s.days ? 'Days in a week' : 'Months in a year'}</span><span class="eq-op">=</span>${EQ.a(n, d)}`, hidden: true, hint: 'Tap Count, then count the cards.',
+          steps: [{ say: `Start at ${B(it[0])}.`, run: S => { S.lit = [0]; } },
+            { say: `Count each card: 1, 2, 3 ... up to ${SP('a', n)}.` + EQ.end(`There are ${n} ${U}s, then it starts again.`, `${s.days ? 'A week' : 'A year'} has ${B(n)} ${U}s.`), run: S => { S.lit = []; S.cnt = n; S.rev.n = true; } }] };
+      }
+      if (!s.ans.length) return null;
+      const A = s.ans.map(i => it[i]);
+      if (s.mk >= 0 && (s.ask === 'after' || s.ask === 'before')) {
+        const m = it[s.mk], a = A[0], wrap = s.ask === 'after' ? s.mk === it.length - 1 : s.mk === 0;
+        return { eq: d => `<span class="eq-op">The ${U} ${s.ask}</span>${EQ.g(m)}<span class="eq-op">is</span>${EQ.a(a, d)}`, hidden: true, hint: `Find ${m}. Then tap the ${U} ${s.ask} it.`,
+          steps: [{ say: `Find ${SP('y', m)}.`, run: S => { S.lit = []; } },
+            { say: `${s.ask === 'after' ? 'Move 1 card on' : 'Move 1 card back'}${wrap ? (s.ask === 'after' ? ': the end, so start again' : ': the start, so go to the end') : ''}.`, run: S => { S.lit = [s.ans[0]]; } },
+            { say: `The ${U} ${s.ask} ${m} is ${SP('a', a)}.` + EQ.end(s.ask === 'after' ? `${a} comes next after ${m}.` : `${a} comes just before ${m}.`, `${B(a)} is ${s.ask} ${B(m)}.`), run: S => { S.lit = []; S.lit2 = s.ans[0]; } }] };
+      }
+      if (s.ask === 'between') {
+        const m = it[s.mk], t = it[s.to];
+        return { eq: d => `<span class="eq-op">Between</span>${EQ.g(m)}<span class="eq-op">and</span>${EQ.g(t)}${EQ.a(A.join(', '), d)}`, hidden: true,
+          steps: [{ say: `Find ${SP('y', m)} and ${SP('y', t)}.`, run: S => { S.lit = []; } },
+            { say: `The ${U}s in the middle: ${SP('a', A.join(', '))}.` + EQ.end(`They come after ${m} and before ${t}.`, `${A.map(B).join(', ')} are between.`), run: S => { S.lit = s.ans.slice(); } }] };
+      }
+      // the hidden cards: say the order up to the gap
+      const h = s.ans[0], from = Math.max(0, h - 2), lead = it.slice(from, h);
+      return { eq: d => `<span class="eq-op">The missing ${U}</span>${EQ.a(A.join(', '), d)}`, hidden: true, hint: `Say the ${U}s in order. Tap the ? to check.`,
+        steps: [{ say: `Start at ${B(it[0])}. Say the ${U}s in order.`, run: S => { S.lit = [0]; } },
+          ...(lead.length ? [{ say: `${lead.map(B).join(', ')}, ...`, run: S => { S.lit = lead.map((_, k) => from + k); } }] : []),
+          { say: `The missing ${U} is ${SP('a', A.join(', '))}.` + EQ.end(lead.length ? `${A[0]} comes after ${lead[lead.length - 1]}.` : `${A[0]} is the first ${U}.`, (lead.length ? `${B(lead[lead.length - 1])}, then ${B(A[0])}.` : `${B(A[0])} comes first.`)), run: S => { S.lit = []; S.open = {}; s.ans.forEach(i => { S.open[i] = true; }); } }] };
+    },
+    lineup(s) {
+      if (s.mk < 0 && s.rem < 0) return null;
+      const name = i => `${s.items[i].color ? s.items[i].color + ' ' : ''}${s.items[i].kind}`;
+      const steps = [{ say: 'Find the flag. The front is next to the flag.', run: S => { S.lit = [0]; } }];
+      if (s.rem >= 0) steps.push({ say: `The ${name(s.rem)} leaves the line. Count again from the flag.`, run: S => { S.lit = []; S.gone = true; S.seen = {}; } });
+      if (s.mk < 0) { steps.push({ say: 'Count from the front: 1st, 2nd, 3rd ...', run: S => { S.showAll = true; } }); return { eq: () => '', steps, hidden: true }; }
+      const S0 = Object.assign({}, s, { gone: s.rem >= 0 }), p = lineupNow(S0).indexOf(s.mk) + 1;
+      if (p <= 0) return null;
+      const L = lineupNow(S0);
+      steps.push({ say: `Count from the front: ${L.slice(0, p).map((_, k) => k + 1 === p ? SP('a', ORD(k + 1)) : ORD(k + 1)).join(', ')}.`, run: S => { S.lit = L.slice(0, p - 1); } });
+      steps.push({ say: `The ${name(s.mk)} is ${SP('a', ORD(p))}.` + EQ.end(`It is number ${p} from the front.`, `The ${B(name(s.mk))} is ${B(ORD(p))}.`), run: S => { S.lit = []; S.seen = {}; S.seen[s.mk] = true; } });
+      return { eq: d => `<span class="eq-op">The ${esc(name(s.mk))} is</span>${EQ.a(ORD(p), d)}`, steps, hint: 'Tap a thing to see its place.', hidden: true };
+    },
+  };
+
+  TK.define(def);
+  const open = c => TK.open('ordercards', c);
+  window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {
+    ordercards: ['🃏 Sequence cards', open], sequencecards: ['🃏 Sequence cards', open], seqcards: ['🃏 Sequence cards', open], sequence: ['🃏 Sequence cards', open],
+  });
+})();
