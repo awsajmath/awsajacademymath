@@ -1,8 +1,8 @@
-# Printable materials: to-do after the top 15
+# Printable materials: items 16 and up
 
 Built (top 15, Ana's order): two-color counters, linking cubes, base 10 (rods, units, flats), ten frames, number line strips, number tracks, hundred / 120 chart, place value mats, part-whole mat, digit and sign cards, Qatar coins and notes, paper clock, fraction strips, 25 cm ruler strips, square tiles and grid paper. Code: `lessons/_kit/materials/printables.js`.
 
-Next, in this order (Ana's list first, then by how many lessons use it):
+Items 16 and up (built 11 Dec, same file; ids are the materials-list ids, so `mapId` finds them). Order kept from the list (Ana's list first, then by how many lessons use it):
 
 | # | Item | Today | Printable stand-in to make | Lessons |
 |---|---|---|---|---|
@@ -37,3 +37,8 @@ Notes:
 - `paper_to_fold` (342 lessons): plain strips, squares and circles to fold; one page with all three.
 - PR 39 `manip.js` already draws quick pages for multiplication grid, dot paper, hundredths grid, equal groups and bar model: reuse their layout, redraw with the cut-line rules.
 - Real-only items with no stand-in stay on the list only.
+
+## Status (11 Dec)
+- Built: every row with a stand-in (22 items, 26 page sets with variants). Variants: place value counters `whole` / `decimal`; angle tools `checker` / `protractor`; word cards `days-months` / `shapes` / `blank`; bead strips `20` / `100`; sorting mat `2` / `3`. `variantFor` picks one from the lesson's grade, title and example.
+- List only, no page: string or ribbon, stickers or sticky notes, weights, sand timer or stopwatch.
+- 3D nets: edges used by one face are cut lines (gray dashes), edges shared by two faces are fold lines (blue). Cylinder and cone ends are taped on.
