@@ -1,0 +1,399 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "K",
+ "slug": "quiz-path-counting-place-value-k",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-k/w01.pdf",
+     "key": "quiz-path-counting-place-value-k/w01-key.pdf",
+     "html": "quiz-path-counting-place-value-k/w01.html",
+     "key_html": "quiz-path-counting-place-value-k/w01-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "k-count-objects",
+       "id": "K_Count_objects",
+       "title": "Count objects"
+      },
+      {
+       "slug": "k-count-objects-from-a-larger-group",
+       "id": "K_Count_objects_from_a_larger_group",
+       "title": "Count objects from a larger group"
+      },
+      {
+       "slug": "k-represent-objects",
+       "id": "K_Represent_objects",
+       "title": "Represent objects"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 0,
+      "findings": [],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-k-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "1 space is empty. How many counters?",
+       "form_prompt": "1 space is empty. How many counters? There are ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "1 space is empty. How many counters?",
+       "read_aloud": "1 space is empty. How many counters?",
+       "model_boxes": false,
+       "answer_line": "There are ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "slug": "k-count-objects",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "tf1"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "9": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the balls. Write the number.",
+       "form_prompt": "Count the balls. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Count the balls. Write the number. What number is missing in box?",
+       "read_aloud": "Count the balls. Write the number. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "slug": "k-count-objects",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "line"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle 2 balls.",
+       "form_prompt": "Circle 2 balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 balls circled; 2",
+       "answer_full": "2 balls circled; 2",
+       "points": 1,
+       "help": "Circle 2 balls.",
+       "read_aloud": "Circle 2 balls.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "slug": "k-count-objects-from-a-larger-group",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "2"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the apples. Write the number.",
+       "form_prompt": "Count the apples. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Count the apples. Write the number. What number is missing in box?",
+       "read_aloud": "Count the apples. Write the number. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "slug": "k-count-objects-from-a-larger-group",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 counter for each star.",
+       "form_prompt": "Draw 1 counter for each star. I need ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 counters: the top row",
+       "answer_full": "4 counters: the top row",
+       "points": 1,
+       "help": "Draw 1 counter for each star.",
+       "read_aloud": "Draw 1 counter for each star.",
+       "model_boxes": false,
+       "answer_line": "I need ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "slug": "k-represent-objects",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "set_and_frame"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-k-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 counter for each star.",
+       "form_prompt": "Draw 1 counter for each star. I need ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 counters: the top row",
+       "answer_full": "3 counters: the top row",
+       "points": 1,
+       "help": "Draw 1 counter for each star.",
+       "read_aloud": "Draw 1 counter for each star.",
+       "model_boxes": false,
+       "answer_line": "I need ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-k/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "slug": "k-represent-objects",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "set_and_frame"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "counting-place-value",
+ "strand_name": "Counting and Place Value",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "k-recognise-numbers-as-words",
+  "k-fewer-more-same",
+  "k-order-objects-and-numbers",
+  "k-use-a-number-line-to-20",
+  "k-estimate-on-a-number-line-to-20",
+  "k-the-number-line-to-50",
+  "k-estimate-on-a-number-line-to-50",
+  "k-the-number-line-to-100",
+  "k-sort-objects"
+ ],
+ "left_out": [
+  {
+   "lesson": "k-count-backwards-within-10",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "k-less-than-greater-than-equal-to",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "k-the-number-line",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
+}

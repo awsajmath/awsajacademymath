@@ -1,0 +1,470 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "grade",
+ "grade": "G3",
+ "slug": "quiz-g3-standard",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "forms": {
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "subtitle": "Multiplication and division",
+     "paper": "quiz-g3-standard/w03.pdf",
+     "key": "quiz-g3-standard/w03-key.pdf",
+     "html": "quiz-g3-standard/w03.html",
+     "key_html": "quiz-g3-standard/w03-key.html",
+     "pages": 3,
+     "minutes": 10,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g2-the-2-4-and-8-times-tables",
+       "id": "G2_The_2_4_and_8_times_tables",
+       "title": "The 2, 4 and 8 times-tables"
+      },
+      {
+       "slug": "g2-divide-by-4",
+       "id": "G2_Divide_by_4",
+       "title": "Divide by 4"
+      },
+      {
+       "slug": "g2-divide-by-8",
+       "id": "G2_Divide_by_8",
+       "title": "Divide by 8"
+      },
+      {
+       "slug": "g3-multiples-of-3",
+       "id": "G3_Multiples_of_3",
+       "title": "Multiples of 3"
+      },
+      {
+       "slug": "g2-divide-by-3",
+       "id": "G2_Divide_by_3",
+       "title": "Divide by 3"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-g3-standard-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.C.7"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. 10 × 4 = (a) ___ 10 × 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "80",
+       "answer_full": "40; 80",
+       "points": 1,
+       "help": "Complete the table. What numbers are missing in the number sentence?",
+       "read_aloud": "Complete the table. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "10 × 4 = ___ 10 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_The_2_4_and_8_times_tables",
+        "title": "The 2, 4 and 8 times-tables",
+        "url": "/lessons/g2-the-2-4-and-8-times-tables/",
+        "slug": "g2-the-2-4-and-8-times-tables",
+        "week": "W03",
+        "problem": "You Do 3",
+        "helper": "TAB"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "Find how many groups of 4.",
+       "form_prompt": "Find how many groups of 4. 20 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Find how many groups of 4. What is 20 divided by 4?",
+       "read_aloud": "Find how many groups of 4. What is 20 divided by 4?",
+       "model_boxes": false,
+       "answer_line": "20 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Divide_by_4",
+        "title": "Divide by 4",
+        "url": "/lessons/g2-divide-by-4/",
+        "slug": "g2-divide-by-4",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "G4"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "Share 8 onto 8 plates.",
+       "form_prompt": "Share 8 onto 8 plates. 8 ÷ 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Share 8 onto 8 plates. What is 8 divided by 8?",
+       "read_aloud": "Share 8 onto 8 plates. What is 8 divided by 8?",
+       "model_boxes": false,
+       "answer_line": "8 ÷ 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Divide_by_8",
+        "title": "Divide by 8",
+        "url": "/lessons/g2-divide-by-8/",
+        "slug": "g2-divide-by-8",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "ring_groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. True (12 × 3 = 36). False (21 × 3 = 63).",
+       "points": 1,
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
+       "model_boxes": false,
+       "answer_line": "8 × 3 = 24 True False 10 × 3 + 2 × 3 = 36 True False 21 × 3 = 60 True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiples_of_3",
+        "title": "Multiples of 3",
+        "url": "/lessons/g3-multiples-of-3/",
+        "slug": "g3-multiples-of-3",
+        "week": "W03",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.A.2",
+        "3.OA.C.7"
+       ],
+       "prompt": "Share 15 pencils into 3 pots. Draw them.",
+       "form_prompt": "Share 15 pencils into 3 pots. Draw them. There are (a) ___ pencils in each pot. 15 ÷ 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 5",
+       "accept": [
+        "5; 5",
+        "5, 5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 in each pot. 15 ÷ 3 = 5.",
+       "points": 1,
+       "help": "Share 15 pencils into 3 pots. Draw them. How many pencils in each pot? What is 15 divided by 3?",
+       "read_aloud": "Share 15 pencils into 3 pots. Draw them. How many pencils in each pot? What is 15 divided by 3?",
+       "model_boxes": false,
+       "answer_line": "There are ___ pencils in each pot. 15 ÷ 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Divide_by_3",
+        "title": "Divide by 3",
+        "url": "/lessons/g2-divide-by-3/",
+        "slug": "g2-divide-by-3",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "uniq"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G2_The_8_times_table"
+       },
+       "ccss": [
+        "3.OA.C.7",
+        "3.OA.A.3"
+       ],
+       "prompt": "How many?",
+       "form_prompt": "How many? 4 × 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "32",
+       "accept": [
+        "32"
+       ],
+       "paper_answer": "32",
+       "answer_full": "32",
+       "points": 1,
+       "help": "How many? What is 4 times 8?",
+       "read_aloud": "How many? What is 4 times 8?",
+       "model_boxes": false,
+       "answer_line": "4 × 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_The_8_times_table",
+        "title": "The 8 times-table",
+        "url": "/lessons/g2-the-8-times-table/",
+        "slug": "g2-the-8-times-table",
+        "week": "W02",
+        "problem": "You Do 3",
+        "helper": "ring_groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-standard-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G1_Make_equal_groups_grouping"
+       },
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "12 apples. 2 apples on each plate. Circle groups of 2.",
+       "form_prompt": "12 apples. 2 apples on each plate. Circle groups of 2. There are (a) ___ plates. 12 ÷ 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 6",
+       "accept": [
+        "6; 6",
+        "6, 6"
+       ],
+       "paper_answer": "6; 12 ÷ 2 = 6",
+       "answer_full": "6; 12 ÷ 2 = 6",
+       "points": 1,
+       "help": "12 apples. 2 apples on each plate. Circle groups of 2. How many plates? What is 12 divided by 2?",
+       "read_aloud": "12 apples. 2 apples on each plate. Circle groups of 2. How many plates? What is 12 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "There are ___ plates. 12 ÷ 2 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w03.html",
+        "cell": "youdo-6"
+       },
+       "source_lesson": {
+        "id": "G1_Make_equal_groups_grouping",
+        "title": "Make equal groups – grouping",
+        "url": "/lessons/g1-make-equal-groups-grouping/",
+        "slug": "g1-make-equal-groups-grouping",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "loose"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "pacing": "standard",
+ "left_out": []
+}

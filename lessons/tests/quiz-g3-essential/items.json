@@ -1,0 +1,461 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "grade",
+ "grade": "G3",
+ "slug": "quiz-g3-essential",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "essential": {
+   "name": "Essential pacing",
+   "forms": {
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "subtitle": "Multiplication and division",
+     "paper": "quiz-g3-essential/w03.pdf",
+     "key": "quiz-g3-essential/w03-key.pdf",
+     "html": "quiz-g3-essential/w03.html",
+     "key_html": "quiz-g3-essential/w03-key.html",
+     "pages": 2,
+     "minutes": 10,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "lessons": [
+      {
+       "slug": "g3-multiply-and-divide-by-6",
+       "id": "G3_Multiply_and_divide_by_6",
+       "title": "Multiply and divide by 6"
+      },
+      {
+       "slug": "g3-6-times-table-and-division-facts",
+       "id": "G3_6_times_table_and_division_facts",
+       "title": "6 times-table and division facts"
+      },
+      {
+       "slug": "g3-multiply-and-divide-by-9",
+       "id": "G3_Multiply_and_divide_by_9",
+       "title": "Multiply and divide by 9"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g3-essential-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.C.7"
+       ],
+       "prompt": "8 × 3 = 24. Which is 8 × 6? Circle.",
+       "form_prompt": "8 × 3 = 24. Which is 8 × 6? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 12",
+        "b) 30",
+        "c) 48",
+        "d) 86"
+       ],
+       "answer": "c) 48",
+       "accept": [
+        "c) 48",
+        "c",
+        "48"
+       ],
+       "paper_answer": "c) 48",
+       "answer_full": "c) 48 (double 24)",
+       "points": 1,
+       "help": "8 × 3 = 24. Which is 8 × 6? Circle. Is it a) 12, b) 30, c) 48 or d) 86?",
+       "read_aloud": "8 × 3 = 24. Which is 8 × 6? Circle. Is it a) 12, b) 30, c) 48 or d) 86?",
+       "model_boxes": false,
+       "answer_line": "a) 12 b) 30 c) 48 d) 86",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiply_and_divide_by_6",
+        "title": "Multiply and divide by 6",
+        "url": "/lessons/g3-multiply-and-divide-by-6/",
+        "slug": "g3-multiply-and-divide-by-6",
+        "week": "W03",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.C.7"
+       ],
+       "prompt": "There are 66 children. 6 children sit in each row. How many rows?",
+       "form_prompt": "There are 66 children. 6 children sit in each row. How many rows? 66 ÷ 6 = ___ rows",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11 rows",
+       "answer_full": "11 rows",
+       "points": 1,
+       "help": "There are 66 children. 6 children sit in each row. How many rows?",
+       "read_aloud": "There are 66 children. 6 children sit in each row. How many rows?",
+       "model_boxes": false,
+       "answer_line": "66 ÷ 6 = ___ rows",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiply_and_divide_by_6",
+        "title": "Multiply and divide by 6",
+        "url": "/lessons/g3-multiply-and-divide-by-6/",
+        "slug": "g3-multiply-and-divide-by-6",
+        "week": "W03",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Circle all the multiples of 6.",
+       "form_prompt": "Circle all the multiples of 6.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "12",
+        "15",
+        "24",
+        "32",
+        "36",
+        "45"
+       ],
+       "answer": "12, 24, 36",
+       "accept": [
+        "12, 24, 36"
+       ],
+       "paper_answer": "12, 24, 36",
+       "answer_full": "12, 24, 36",
+       "points": 1,
+       "help": "Circle all the multiples of 6.",
+       "read_aloud": "Circle all the multiples of 6.",
+       "model_boxes": false,
+       "answer_line": "12 15 24 32 36 45",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_6_times_table_and_division_facts",
+        "title": "6 times-table and division facts",
+        "url": "/lessons/g3-6-times-table-and-division-facts/",
+        "slug": "g3-6-times-table-and-division-facts",
+        "week": "W03",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "66",
+       "accept": [
+        "66"
+       ],
+       "paper_answer": "66",
+       "answer_full": "66",
+       "points": 1,
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
+       "model_boxes": false,
+       "answer_line": "11 × 6 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_6_times_table_and_division_facts",
+        "title": "6 times-table and division facts",
+        "url": "/lessons/g3-6-times-table-and-division-facts/",
+        "slug": "g3-6-times-table-and-division-facts",
+        "week": "W03",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.OA.B.5",
+        "3.OA.C.7"
+       ],
+       "prompt": "Count the counters. Complete the sentence.",
+       "form_prompt": "Count the counters. Complete the sentence. 2 × 9 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18",
+       "points": 1,
+       "help": "Count the counters. Complete the sentence. What is 2 times 9?",
+       "read_aloud": "Count the counters. Complete the sentence. What is 2 times 9?",
+       "model_boxes": false,
+       "answer_line": "2 × 9 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Multiply_and_divide_by_9",
+        "title": "Multiply and divide by 9",
+        "url": "/lessons/g3-multiply-and-divide-by-9/",
+        "slug": "g3-multiply-and-divide-by-9",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G3_Multiples_of_3"
+       },
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Is 27 a multiple of 3? Explain why.",
+       "form_prompt": "Is 27 a multiple of 3? Explain why. Yes No 27 = ___ × 3",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 9 × 3 = 27, none left over.",
+       "points": 1,
+       "help": "Is 27 a multiple of 3? Explain why. What number is missing in 27 equals box times 3?",
+       "read_aloud": "Is 27 a multiple of 3? Explain why. What number is missing in 27 equals box times 3?",
+       "model_boxes": false,
+       "answer_line": "Yes No 27 = ___ × 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Multiples_of_3",
+        "title": "Multiples of 3",
+        "url": "/lessons/g3-multiples-of-3/",
+        "slug": "g3-multiples-of-3",
+        "week": "W02",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g3-essential-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G1_Make_equal_groups_grouping"
+       },
+       "ccss": [
+        "3.OA.A.2"
+       ],
+       "prompt": "12 apples. 2 apples on each plate. Circle groups of 2.",
+       "form_prompt": "12 apples. 2 apples on each plate. Circle groups of 2. There are (a) ___ plates. 12 ÷ 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 6",
+       "accept": [
+        "6; 6",
+        "6, 6"
+       ],
+       "paper_answer": "6; 12 ÷ 2 = 6",
+       "answer_full": "6; 12 ÷ 2 = 6",
+       "points": 1,
+       "help": "12 apples. 2 apples on each plate. Circle groups of 2. How many plates? What is 12 divided by 2?",
+       "read_aloud": "12 apples. 2 apples on each plate. Circle groups of 2. How many plates? What is 12 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "There are ___ plates. 12 ÷ 2 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w03.html",
+        "cell": "youdo-6"
+       },
+       "source_lesson": {
+        "id": "G1_Make_equal_groups_grouping",
+        "title": "Make equal groups – grouping",
+        "url": "/lessons/g1-make-equal-groups-grouping/",
+        "slug": "g1-make-equal-groups-grouping",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "loose"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Reteach the lesson to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "pacing": "essential",
+ "left_out": []
+}
