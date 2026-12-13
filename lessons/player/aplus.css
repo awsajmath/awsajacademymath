@@ -594,7 +594,15 @@ html.aplus body.space-pan #wrap,html.aplus body.space-pan #sheet{cursor:grab}
 @media print{html.aplus #apPen{display:none!important}}
 
 /* Full screen at the foot of the pen rail (Tim, 6 Dec) */
-html.aplus #apPen .ap-rfs{margin-top:auto;flex:none}
+html.aplus #apPen .ap-rfs{margin-top:3px;flex:none}
+/* Slides | Sheet in the rail, just above Full screen (Tim, 13 Dec); the bottom bar's copy is hidden */
+html.aplus #apViews{display:none!important}
+html.aplus #apPen .ap-rviews{margin-top:auto;flex:none;display:flex;flex-direction:column;gap:2px;padding:2px;border-radius:12px;background:rgba(0,0,0,.06)}
+html.aplus[data-theme=dark] #apPen .ap-rviews{background:rgba(255,255,255,.07)}
+html.aplus #apPen .ap-rviews button{width:40px;height:38px;min-height:0;padding:0;border:0;border-radius:9px;background:transparent;color:var(--c-mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:10px;line-height:1}
+html.aplus #apPen .ap-rviews button .ap-ic{width:17px;height:17px}
+html.aplus #apPen .ap-rviews button.on{background:#FFC400;color:#1b1b1f;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+html.aplus #apPen .ap-rviews button:disabled{opacity:.4}
 /* Sides (Tim 11 Dec, option A): Settings > Screen > Sides puts the pen rail and the Guide each on the left or the right.
    aplus.js sets html.ap-penR (rail on the right) and html.ap-deckL (Guide on the left); the stage fits between them. */
 html.aplus.ap-penR #apPen.ap-rail{left:auto;right:0;border-right:0;border-left:1px solid var(--c-line)}
@@ -621,3 +629,6 @@ html.aplus #apTszPop .ticks{display:flex;justify-content:space-between;font-size
 html.aplus #apTszPop .row.tz-row{min-height:58px;justify-content:space-between}
 html.aplus #apTszPop .tz-b{flex:none;padding:0;display:grid;place-items:center}
 html.aplus #apTszPop input[type=range]{display:block;flex:none;height:28px;margin:14px 0 2px}
+/* short screens: the rail keeps every button, Slides | Sheet and Full screen in view (no scrolling) */
+@media (max-height:800px){html.aplus #apPen .ap-rb{height:41px}html.aplus #apPen hr{margin:1px 0}}
+@media (max-height:740px){html.aplus #apPen .ap-rb{height:38px}html.aplus #apPen .ap-rviews button{height:36px}}

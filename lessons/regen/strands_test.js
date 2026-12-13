@@ -94,6 +94,10 @@ function checkProblem(mod, p, what) {
     ok(p.boxes.length === 0 && p.answerDigits.length === 0 && p.line.accept.length >= 1 && p.line.accept[0] === p.answer, what + ': a line answer has no boxes and starts with the usual way');
     ok(new Set(p.line.accept).size === p.line.accept.length && p.key.answer === p.line.accept.join(' or '), what + ': the key lists every right way once');
     ok(typeof s.value === 'function' && p.line.accept.every((a) => s.value(a)), what + ': every way the key lists is right');
+  } else if (p.meta && p.meta.check === 'teacher') {
+    // a drawing (clock_match Harder: draw the hands): no boxes, nothing the app can mark; the key is a finished picture
+    // (meta.keyPicture) the teacher checks the drawing against, and the solver reads that picture on its own (s.key)
+    ok(p.boxes.length === 0 && p.answerParts.length === 0 && !!p.meta.keyPicture && typeof s.key === 'string' && s.key === p.answer, what + ': a drawing has a key picture the solver reads');
   } else ok(p.answerDigits.length === p.boxes.length && p.boxes.length === p.answerParts.length, what + ': answerDigits matches boxes');
   // joined boxes: one space per digit, commas between spaces, decimal circles only for a point
   if (!p.choices && !p.line) p.answerParts.forEach((pt, i) => {
@@ -122,7 +126,7 @@ function checkProblem(mod, p, what) {
   // steps: 2 to 6 short steps with teacher words; the last one gives the answer
   ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
   ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say && st.change != null), what + ': each step is short, with teacher words');
-  const lastAns = p.choices && p.choices.style === 'list' ? p.choices.items[p.choices.right] : s.answer[s.answer.length - 1];
+  const lastAns = p.choices && p.choices.style === 'list' ? p.choices.items[p.choices.right] : p.meta && p.meta.check === 'teacher' ? s.key : s.answer[s.answer.length - 1];
   ok(String(p.steps[p.steps.length - 1].change).indexOf(lastAns) >= 0, what + ': the last step fills the answer');
   // wording
   const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');

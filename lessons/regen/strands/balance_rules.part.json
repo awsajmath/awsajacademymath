@@ -1,0 +1,30 @@
+{
+ "strand": "measurement",
+ "about": "Coverage rules for the balance types (lessons/regen/strands/balance.js): which is heavier or lighter on a balance, and how many cubes balance an object (PK to G1). Each rule reads the words; coverage_strands._chart_ok then keeps the match only when the lesson's picture is the balance the type draws (balance_params.ok: one tipped balance or two labeled cube planks for bal_heavy; one level balance, or one plank with no label, for bal_count). First match wins; case-insensitive words.",
+ "rules": [
+  {
+   "type": "bal_heavy",
+   "grades": "PK K G1",
+   "pattern": "^(?:\\| )?(?:Circle|Find) the (?:heavier|lighter) (?:one|object)\\.(?: \\[PIC\\])*(?: \\|)?(?: (?:\\[PIC\\] )*[a-z]+ [a-z]+)?$",
+   "note": "Circle the heavier one. | can melon; Find the lighter object. (PK); Circle the heavier one. | pear crayon (two cube planks)"
+  },
+  {
+   "type": "bal_heavy",
+   "grades": "PK",
+   "pattern": "^(?:On the balance: w|W)hich is (?:heavier|lighter)\\? \\|$",
+   "note": "On the balance: which is heavier? (a balance; a child holding two things is left out by the picture check)"
+  },
+  {
+   "type": "bal_heavy",
+   "grades": "K G1",
+   "pattern": "^(?:The [a-z]+ side went down\\. )?Circle the word\\. \\| The [a-z]+ is heavier lighter than the [a-z]+\\.$|^Complete\\. Circle the word\\. \\| The [a-z]+ is ___ than the [a-z]+\\. heavier lighter$|^The [a-z]+ is ___ than the [a-z]+\\. Circle the word\\. \\| heavier lighter$",
+   "note": "Circle the word. | The car is heavier lighter than the ball.; The apple is ___ than the orange. Circle the word. | heavier lighter"
+  },
+  {
+   "type": "bal_count",
+   "grades": "PK K G1",
+   "pattern": "^(?:The scale is level\\. )?Count the cubes\\.(?: The scale is balanced\\.| Circle the number\\.)? \\|(?: cubes| The [a-z]+ balances cubes\\.)?$|^\\| (?:Count the cubes\\.|How many cubes\\?) \\[PIC\\](?: cubes)?$",
+   "note": "The scale is level. Count the cubes. | cubes; Count the cubes. | The book balances cubes.; Count the cubes. Circle the number. (PK number cards)"
+  }
+ ]
+}
