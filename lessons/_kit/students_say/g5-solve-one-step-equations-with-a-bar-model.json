@@ -17,15 +17,15 @@
   "a255a44536": "n is the whole. / Multiply *undoes* divide. | n = 6 × 3 = [18]. / Check: 18 ÷ 3 = 6.",
   "3f043ae016": "25 is the whole. / Subtract *undoes* add. | n = 25 − 9 = [16]. / Check: 16 + 9 = 25.",
   "5311fe9be6": "12 is the whole. / Subtract *undoes* add. | n = 12 − 7 = [5]. / Check: 5 + 7 = 12.",
-  "7a5ccac49a": "14 is the whole. / Divide *undoes* multiply. | n = 14 ÷ 2 = [7]. / Check: 2 × 7 = 14.",
-  "c26810324f": "40 is the whole. / Subtract *undoes* add. | n = 40 − 15 = [25]. / Check: 25 + 15 = 40.",
-  "14211a811c": "n is the whole. / Add *undoes* subtract. | n = 17 + 8 = [25]. / Check: 25 − 8 = 17.",
-  "0f4c7d33e4": "42 is the whole. / Divide *undoes* multiply. | n = 42 ÷ 6 = [7]. / Check: 6 × 7 = 42.",
-  "a4208575a8": "n is the whole. / Multiply *undoes* divide. | n = 9 × 5 = [45]. / Check: 45 ÷ 5 = 9.",
-  "f80e9d9cce": "30 is the whole. / Subtract *undoes* add. | n = 30 − 12 = [18]. / Check: 18 + 12 = 30.",
-  "1e67162495": "40 is the whole. / Divide *undoes* multiply. | n = 40 ÷ 5 = [8]. / Check: 5 × 8 = 40.",
-  "c403abaca1": "*Put it back in*. / 16 + 6 is not 10. | 10 − 6 = [4]. / Tiny is [wrong].",
-  "f258e6c0b5": "20 is the whole. / Subtract *undoes* add. | n = 20 − 9 = [11]. / Check: 11 + 9 = 20.",
-  "4b65524d9b": "56 is the whole. / Divide *undoes* multiply. | n = 56 ÷ 7 = [8]. / Check: 7 × 8 = 56."
+  "7a5ccac49a": "n is the whole. / Add *undoes* subtract. | n = 17 + 8 = [25]. / Check: 25 − 8 = 17.",
+  "c26810324f": "30 is the whole. / Subtract *undoes* add. | n = 30 − 12 = [18]. / Check: 18 + 12 = 30.",
+  "14211a811c": "20 is the whole. / Subtract *undoes* add. | n = 20 − 9 = [11]. / Check: 11 + 9 = 20.",
+  "0f4c7d33e4": "56 is the whole. / Divide *undoes* multiply. | n = 56 ÷ 7 = [8]. / Check: 7 × 8 = 56.",
+  "a4208575a8": "14 is the whole. / Divide *undoes* multiply. | n = 14 ÷ 2 = [7]. / Check: 2 × 7 = 14.",
+  "f80e9d9cce": "40 is the whole. / Subtract *undoes* add. | n = 40 − 15 = [25]. / Check: 25 + 15 = 40.",
+  "1e67162495": "42 is the whole. / Divide *undoes* multiply. | n = 42 ÷ 6 = [7]. / Check: 6 × 7 = 42.",
+  "c403abaca1": "n is the whole. / Multiply *undoes* divide. | n = 9 × 5 = [45]. / Check: 45 ÷ 5 = 9.",
+  "f258e6c0b5": "40 is the whole. / Divide *undoes* multiply. | n = 40 ÷ 5 = [8]. / Check: 5 × 8 = 40.",
+  "4b65524d9b": "*Put it back in*. / 16 + 6 is not 10. | 10 − 6 = [4]. / Tiny is [wrong]."
  }
 }

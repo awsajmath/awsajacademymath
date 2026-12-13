@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Use the ratio table on your own.",
-   "ask": "What did we do to 4 to get 20?",
+   "ask": "What did we do to 5 to get 30?",
    "look_for": {
-    "right": "35 green (× 5)",
-    "mistake": "Adds 16 to 7: writes 23."
+    "right": "36 boys (× 6)",
+    "mistake": "Adds 25 to 6: writes 31."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Let's check your answers.",
    "ask": "What did you multiply by for 20 blue?",
    "look_for": {
-    "right": "1: 20 wheels (× 5) · 2: 35 green (× 5) · 3: 12 cups of milk (× 4)",
+    "right": "1: 20 wheels (× 5) · 2: 36 boys (× 6) · 3: 12 cups of milk (× 4)",
     "mistake": "Adds 16 to 7 instead of multiplying by 5."
    }
   },
@@ -186,7 +186,7 @@
    "say": "Use the ratio table on your own.",
    "ask": "What did we do to 2 to get 6?",
    "look_for": {
-    "right": "9 blue (× 3)",
+    "right": "9 blue cubes (× 3)",
     "mistake": "Adds 4 to 3: writes 7."
    }
   },
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Use the ratio table on your own.",
-   "ask": "What did we do to 5 to get 30?",
+   "ask": "What did we do to 4 to get 20?",
    "look_for": {
-    "right": "36 boys (× 6)",
-    "mistake": "Adds 25 to 6: writes 31."
+    "right": "35 green cubes (× 5)",
+    "mistake": "Adds 16 to 7: writes 23."
    }
   },
   {

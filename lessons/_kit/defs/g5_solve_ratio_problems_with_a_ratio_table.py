@@ -28,8 +28,8 @@ class R:
     def rows(self):
         return [(self.a, self.b), (self.known, "?") if self.row == 0 else ("?", self.known)]
 
-    def pic(self, upto=0, helper=False):
-        t = rtable(self.names, self.rows(), upto=upto, arrows=[(0, 1, f"× {self.k}" if (upto is None or KEY()) else "× __")], ask=self.ans)
+    def pic(self, upto=0, helper=False, **kw):
+        t = rtable(self.names, self.rows(), upto=upto, arrows=[(0, 1, f"× {self.k}" if (upto is None or KEY()) else "× __")], ask=self.ans, **kw)
         return side_by_side(tapes(self.names, self.a, self.b, groups=1), t) if helper else t
 
 
@@ -41,9 +41,9 @@ def say(r):
     return f"For every {one(r.a, r.names[0])}, there are {one(r.b, r.names[1])}."
 
 
-def P(r, prompt=None, upto=0, stars=None, helper=False, **kw):
-    ask = f"How many {r.unit} for {r.known} {r.names[r.row]}?"
-    p = dict(prompt=prompt or f"{say(r)} {ask}", svg=r.pic(upto, helper), work=frame(f'{BOX} {r.unit}'), wide=True,
+def P(r, prompt=None, upto=0, stars=None, helper=True, cw=118, **kw):
+    ask = f"How many {r.names[1 - r.row] if r.unit == 'yellow' else r.unit} for {r.known} {r.names[r.row]}?"
+    p = dict(prompt=prompt or f"{say(r)} {ask}", svg=r.pic(upto, helper, cw=cw), work=frame(f'{BOX} {r.unit}'), wide=True,
              a=f"{fmt(r.ans)} {r.unit} (× {r.k})", **kw)
     if stars:
         p["stars"] = stars
@@ -98,11 +98,11 @@ W1 = R(4, 3, ("pencils", "erasers"), 12)
 W2 = R(5, 4, ("boys", "girls"), 20)
 W3 = R(2, 7, ("laps", "minutes"), 6)
 W4 = R(3, 2, ("cups of rice", "cups of water"), 8, row=1, unit="cups of rice")
-Y = [R(1, 4, ("cars", "wheels"), 5), R(2, 3, ("red", "blue"), 6), R(3, 5, ("apples", "oranges"), 9),
-     R(4, 7, ("blue", "green"), 20), R(6, 5, ("boys", "girls"), 30, row=1, unit="boys"), R(3, 8, ("cats", "dogs"), 21)]
+Y = [R(1, 4, ("cars", "wheels"), 5), R(2, 3, ("red cubes", "blue cubes"), 6), R(3, 5, ("apples", "oranges"), 9),
+     R(6, 5, ("boys", "girls"), 30, row=1, unit="boys"), R(4, 7, ("blue cubes", "green cubes"), 20), R(3, 8, ("cats", "dogs"), 21)]
 Y7 = R(2, 3, ("cups of flour", "cups of milk"), 8, unit="cups of milk")
 Y8 = R(2, 3, ("boys", "girls"), 12, row=1, unit="boys")
-E1 = R(3, 4, ("red", "yellow"), 15)
+E1 = R(3, 4, ("red cubes", "yellow cubes"), 15, unit="yellow")
 E2 = R(5, 2, ("stickers", "stars"), 8, row=1, unit="stickers")
 
 L = dict(
@@ -123,7 +123,7 @@ L = dict(
     ],
     prereq=[
         dict(q='<p class="big">2 × 4 =</p>', a="8", slide="2 × 4 = ___", calc=True),
-        dict(q=f'<p class="big">3 × {BOX} = 15</p>', a="5", slide="3 × ___ = 15", calc=True),
+        dict(q='<p class="big">3 × ___ = 15</p>', a="5", slide="3 × ___ = 15", calc=True),
         dict(q='<p class="big">5 × 6 =</p>', a="30", slide="5 × 6 = ___", calc=True),
     ],
     intro=dict(
@@ -131,7 +131,7 @@ L = dict(
                ("ratio table", "a table of equal ratios")],
         svg=side_by_side(tapes(("juice", "water"), 2, 3, groups=3),
                          rtable(("juice", "water"), [(2, 3), (4, 6), (6, 9)], arrows=[(0, 2, "× 3")])),
-        rule="For every 2 juice, there are 3 water. Do the same × to both rows.",
+        rule="For every 2 cups of juice, there are 3 cups of water. Do the same × to both rows.",
         stem="For every ___, there are ___. × ___ : ___.",
     ),
     ido=[P(I1, upto=None, helper=True), P(I2, upto=None, helper=True), P(I3, upto=None)],
@@ -142,11 +142,11 @@ L = dict(
         P(Y7, stars=3, prompt="A recipe uses 2 cups of flour for every 3 cups of milk. How much milk for 8 cups of flour?"),
         P(Y8, stars=3, multistep=True, prompt="In a class, for every 2 boys there are 3 girls. There are 12 girls. How many boys?"),
         dict(stars=3, prompt="Tiny says: “2 to 3 is the same as 4 to 5. I added 2 to both.” Circle True or False. Explain.",
-             svg=rtable(("red", "blue"), [(2, 3), (4, "?")], upto=1, ask=6),
+             svg=side_by_side(tapes(("red", "blue"), 2, 3, groups=1), rtable(("red cubes", "blue cubes"), [(2, 3), (4, "?")], upto=1, ask=6)),
              work=frame('True &nbsp; False') + frame(f'2 to 3 is the same as 4 to {BOX}'), wide=True,
              a="6 (False: 2 × 2 = 4, so 3 × 2 = 6: 4 to 6)"),
     ],
-    exit=[dict(P(E1), wide=False), dict(P(E2), wide=False)],
+    exit=[dict(P(E1, helper=False, cw=100), wide=False), dict(P(E2, helper=False, cw=100), wide=False)],
 )
 
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 6.RP.A.1, 6.RP.A.3a (key lesson in Grade 5)"
@@ -204,7 +204,7 @@ finish(L, {
     "youdo": [
         note(Y[0], "★", tell="“Use the cube picture.”"), note(Y[1], "★", tell="“Find the ×. Do the same to both rows.”"),
         note(Y[2], "★", tell="“Find the ×. Do the same to both rows.”"),
-        note(Y[3], "★★", tell="“4 times what is 20?”"), note(Y[4], "★★", tell="“The amount we know is on the bottom row.”"),
+        note(Y[3], "★★", tell="“The amount we know is on the bottom row.”"), note(Y[4], "★★", tell="“4 times what is 20?”"),
         note(Y[5], "★★", tell="“3 times what is 21?”"),
         note(Y7, "★★★ Read the order: flour first, then milk.", tell="“Draw the table. Name the rows.”"),
         note(Y8, "★★★ The 12 is girls: the bottom row.", tell="“Which row do you know?”",

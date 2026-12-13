@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Use the percent bar on your own.",
-   "ask": "How many 10% parts make 70%?",
+   "ask": "What is 60 ÷ 4?",
    "look_for": {
-    "right": "84",
-    "mistake": "Writes 12: stops at one part."
+    "right": "45",
+    "mistake": "Writes 6: finds 10%, not 25%."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Let's check your answers.",
    "ask": "What did you find first for 70% of 120?",
    "look_for": {
-    "right": "1: 9 · 2: 84 · 3: QR 12",
+    "right": "1: 9 · 2: 45 · 3: QR 12",
     "mistake": "Writes 12 for 70% of 120: stops at 10%."
    }
   },
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Use the percent bar on your own.",
-   "ask": "What is 60 ÷ 4?",
+   "ask": "How many 10% parts make 70%?",
    "look_for": {
-    "right": "45",
-    "mistake": "Writes 6: finds 10%, not 25%."
+    "right": "84",
+    "mistake": "Writes 12: stops at one part."
    }
   },
   {

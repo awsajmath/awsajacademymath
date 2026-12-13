@@ -42,7 +42,7 @@
    "say": "Do the 3 check problems on your own.",
    "ask": "What is the inverse of × 4?",
    "look_for": {
-    "right": "5: − · 6: ÷ · 7: 8",
+    "right": "5: − 5 · 6: ÷ 4 · 7: 8",
     "mistake": "Says − 4 for the inverse of × 4."
    }
   },
@@ -51,7 +51,7 @@
    "say": "Let's check the answers together.",
    "ask": "What is the inverse of × 4?",
    "look_for": {
-    "right": "5: − · 6: ÷ · 7: 8",
+    "right": "5: − 5 · 6: ÷ 4 · 7: 8",
     "mistake": "Says − 4 for the inverse of × 4."
    }
   },
@@ -175,15 +175,6 @@
   {
    "n": 20,
    "say": "Use the bar model on your own.",
-   "ask": "Is 25 the whole or a part?",
-   "look_for": {
-    "right": "16 (check: 16 + 9 = 25)",
-    "mistake": "Does the same operation, not the inverse: n = 34."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Use the bar model on your own.",
    "ask": "Is 14 the whole or a part?",
    "look_for": {
     "right": "7 (check: 2 × 7 = 14)",
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Use the bar model on your own.",
    "ask": "Is 40 the whole or a part?",
    "look_for": {
@@ -200,7 +191,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Use the bar model on your own.",
    "ask": "Is 42 the whole or a part?",
    "look_for": {
@@ -209,7 +200,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Use the bar model on your own.",
    "ask": "Is n the whole or a part?",
    "look_for": {
@@ -218,7 +209,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "Use the bar model on your own.",
    "ask": "Is 40 the whole or a part?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Use the bar model on your own.",
    "ask": "Is 16 + 6 = 10?",
    "look_for": {
     "right": "4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)",
     "mistake": "Circles True: does not put 16 back in."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Use the bar model on your own.",
+   "ask": "Is 25 the whole or a part?",
+   "look_for": {
+    "right": "16 (check: 16 + 9 = 25)",
+    "mistake": "Does the same operation, not the inverse: n = 34."
    }
   }
  ]

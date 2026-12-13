@@ -5,7 +5,7 @@ it, the unknown n in orange. The cube balance (defs/_yb67.abal) is the Make it o
 equations ALWAYS Make it with a cube balance). Solve with the inverse, then check by putting the answer back.
 The unknown is n (as in the other G5 lessons); "3 × n" before "3n". ★: + and × with small numbers; ★★: − and ÷
 (the unknown is the whole); ★★★: write the equation from words, and a True / False. Pictures are our own."""
-from lessons import BOX, _gd
+from lessons import BOX, _gd, choices
 from defs._cc_b5 import frame, finish, warm_guide, N, guide, learn_guide
 from defs._g6_key import eqbar, steps_card, fmt  # noqa
 from defs._yb67 import abal
@@ -48,6 +48,17 @@ class E:
             return eqbar("n", [b, a], upto=upto, ans=self.n)
         return eqbar("n", [b] * a, upto=upto, ans=self.n)
 
+    def check_frame(self):
+        """Check: put n back in (the student writes n in the box)."""
+        o, a, b = self.op, self.a, fmt(self.b)
+        return {"+": f"Check: {BOX} + {a} = {b}", "×": f"Check: {a} × {BOX} = {b}", "−": f"Check: {BOX} − {a} = {b}",
+                "÷": f"Check: {BOX} ÷ {a} = {b}"}[o]
+
+    def blanks(self):
+        """the SOLVE IT card with blanks (We Do): the inverse is named, the student fills the numbers."""
+        inv = {"+": "−", "×": "÷", "−": "+", "÷": "×"}[self.op]
+        return [self.text(), f"n = {fmt(self.b)} {inv} ___", "n = ___", "Check: put n back in."]
+
     def tool(self):
         o, a, b = self.op, self.a, self.b
         if o == "+": return PW(b, ["?", a])
@@ -56,11 +67,14 @@ class E:
         return EQ(a, b, "?")
 
 
-def P(e, prompt=None, upto=0, stars=None, helper=False, **kw):
+def P(e, prompt=None, upto=0, stars=None, helper=False, blanks=False, **kw):
     pic = e.pic(upto)
     if helper:
         pic = side_by_side(pic, steps_card([e.text(), e.inv(), f"n = {fmt(e.n)}", f"Check: {e.check()}"]))
-    p = dict(prompt=prompt or f"Solve {e.text()}. Use the bar model.", svg=pic, work=frame(f'n = {BOX}'), wide=True,
+    elif blanks:
+        pic = side_by_side(pic, steps_card(e.blanks()))
+    p = dict(prompt=prompt or f"Solve {e.text()}. Use the bar model.", svg=pic,
+             work=frame(f'n = {BOX}') + frame(e.check_frame()), wide=True,
              a=f"{fmt(e.n)} (check: {e.check()})", **kw)
     if stars:
         p["stars"] = stars
@@ -130,13 +144,13 @@ L = dict(
     warm4=[
         dict(q='<p class="big">15 − 6 =</p>', a="9", slide="15 − 6 = ___", strand="Subtract", when="fluency", calc=True),
         dict(q='<p class="big">42 ÷ 6 =</p>', a="7", slide="42 ÷ 6 = ___", strand="Divide", when="fluency", calc=True),
-        dict(q=f'<p class="big">{BOX} + 8 = 20</p>', a="12", slide="___ + 8 = 20", strand="Missing number", when="last term", calc=True),
-        dict(q='<p class="big">Input 6 → × 4 → output ___</p>', a="24", slide="Input 6, rule × 4. Output ___", strand="Function machines", when="last week", calc=True),
+        dict(q='<p class="big">___ + 8 = 20</p>', a="12", slide="___ + 8 = 20", strand="Missing number", when="last term", calc=True),
+        dict(q='<p class="big">6 → × 4 → ___</p>', a="24", slide="Input 6, rule × 4. Output ___", strand="Function machines", when="last week", calc=True),
     ],
     prereq=[
-        dict(q='<p class="big">The inverse of + 5 is</p>' + frame(f'{BOX} 5'), a="−", slide="The inverse of + 5 is ___ 5", calc=True),
-        dict(q='<p class="big">The inverse of × 4 is</p>' + frame(f'{BOX} 4'), a="÷", slide="The inverse of × 4 is ___ 4", calc=True),
-        dict(q=f'<p class="big">{BOX} + 6 = 14</p>', a="8", slide="___ + 6 = 14", calc=True),
+        dict(q=f'Circle the inverse of + 5.{choices(["+ 5", "− 5", "× 5"])}', a="− 5", slide="Circle the inverse of + 5: + 5, − 5 or × 5?"),
+        dict(q=f'Circle the inverse of × 4.{choices(["÷ 4", "− 4", "+ 4"])}', a="÷ 4", slide="Circle the inverse of × 4: ÷ 4, − 4 or + 4?"),
+        dict(q='<p class="big">___ + 6 = 14</p>', a="8", slide="___ + 6 = 14", calc=True),
     ],
     intro=dict(
         vocab=[("equation", "2 sides with =, worth the same"), ("unknown", "the number we find: n"),
@@ -146,12 +160,12 @@ L = dict(
         stem="The inverse of ___ is ___. n = ___. Check: ___.",
     ),
     ido=[P(e, upto=None, helper=True) for e in I],
-    wedo=[P(e) for e in W],
-    youdo=[P(Y[0], stars=1), P(Y[1], stars=1), P(Y[2], stars=1), P(Y[3], stars=2), P(Y[4], stars=2), P(Y[5], stars=2),
+    wedo=[P(e, blanks=True) for e in W],
+    youdo=[P(Y[0], stars=1, blanks=True), P(Y[1], stars=1, blanks=True), P(Y[2], stars=1, blanks=True), P(Y[3], stars=2), P(Y[4], stars=2), P(Y[5], stars=2),
            P(Y7, stars=3, prompt="Sara has some stickers. She gets 12 more. Now she has 30. Solve n + 12 = 30."),
            P(Y8, stars=3, multistep=True, prompt="5 boxes hold 40 pens in all. Each box holds n pens. Write the equation and solve it."),
            dict(stars=3, prompt="Tiny solves n + 6 = 10. Tiny says: “n = 16.” Circle True or False. Explain.",
-                svg=eqbar(10, ["n", 6], upto=0, ans=4), work=frame('True &nbsp; False') + frame(f'n = {BOX}'), wide=True,
+                svg=eqbar(10, ["n", 6], upto=0, ans=4), work=frame('True &nbsp; False') + frame(f'n = {BOX}') + frame(f'Check: {BOX} + 6 = 10'), wide=True,
                 a="4 (False: the inverse of + 6 is − 6, n = 10 − 6 = 4)")],
     exit=[dict(P(X[0]), wide=False), dict(P(X[1]), wide=False)],
 )

@@ -50,7 +50,7 @@ def pc_all():
     L = PC.L
     say = [a for a, _ in PC_LINES]; tier = [b for _, b in PC_LINES]
     probs = [(60, 10), (50, 40), (80, 25), (70, 20), (40, 60), (200, 90), (36, 25),
-             (90, 10), (50, 30), (120, 20), (120, 70), (60, 75), (350, 80), (60, 20), (40, 75), None, (90, 30), (60, 25)]
+             (90, 10), (50, 30), (120, 20), (60, 75), (120, 70), (350, 80), (60, 20), (40, 75), None, (90, 30), (60, 25)]
     for p in probs:
         if p is None:
             say.append("*10% is ÷ 10*. / It is not always 10. | 50 ÷ 10 = [5]. / Tiny is [wrong].")
@@ -84,7 +84,7 @@ RT_LINES = [
     ("2 *groups* of 4. | 2 × 4 = [8].", "Smaller: 4 + 4 first."),
     ("How many 3s / make 15? | 3 × [5] = 15.", "Prerequisite first: count by 3 to 15 on the multiplication chart."),
     ("5 *groups* of 6. | 5 × 6 = [30].", "Smaller: 5 × 3, then double it."),
-    ("For every 2 juice, / there are 3 water. / *Same × both rows*. | 2 × 3 = 6. / 3 × 3 = [9].", "Act it out: build 3 groups of 2 blue and 3 orange cubes. Count each color."),
+    ("For every 2 cups of juice, / there are 3 cups of water. / *Same × both rows*. | 2 × 3 = 6. / 3 × 3 = [9].", "Act it out: build 3 groups of 2 blue and 3 orange cubes. Count each color."),
 ]
 
 
@@ -137,17 +137,45 @@ def eq_all():
     return say, tier
 
 
-def write(slug, say, tier):
+def order(slug, L):
+    """the def index (warm-up, check, Learn, I Do, We Do, You Do, Exit in def order) of each problem as students_say.py
+    lists them (slide order: the You Do problems on slides come first, the rest sit on the Extra Practice slides)."""
+    import html as H, re
+    page = open(os.path.join(KIT, '..', slug, 'index.html'), encoding='utf-8').read()
+    secs = re.findall(r'<section data-sec="([^"]*)"(.*?)</section>', page, re.S)
+    prompt = lambda b: (lambda m: H.unescape(re.sub('<[^>]+>', '', m.group(1))).strip() if m else '')(re.search(r'<div class="prompt">(.*?)</div>', b))
+    base = {'warm4': 0}; k = len(L['warm4']); base['prereq'] = k; k += len(L['prereq']); base['learn'] = k; k += 1
+    lookup = {}
+    for sec in ('ido', 'wedo', 'youdo', 'exit'):
+        base[sec] = k
+        for i, d in enumerate(L[sec]):
+            lookup[re.sub(r'^★+\s*', '', d['prompt'].strip())] = k + i
+        k += len(L[sec])
+    out = []
+    for pr in S.problems(slug):
+        lab, n = pr['label'], pr['slides'][0]
+        if lab.startswith('Warm-up'): out.append(int(lab.split()[-1]) - 1)
+        elif lab.startswith('Check'): out.append(base['prereq'] + int(lab.split()[-1]) - len(L['warm4']) - 1)
+        elif lab.startswith('Exit'): out.append(base['exit'] + int(lab.split()[-1]) - 1)
+        else:
+            t = re.sub(r'^★+\s*', '', prompt(secs[n - 1][1]))
+            out.append(lookup[t] if t in lookup else base['learn'])
+    assert sorted(out) == list(range(k)), (slug, out)
+    return out
+
+
+def write(slug, say, tier, L):
     probs = list(S.problems(slug))
+    idx = order(slug, L)
     assert len(probs) == len(say) == len(tier), (slug, len(probs), len(say), len(tier))
-    json.dump({"slug": slug, "scripts": {p['key']: s for p, s in zip(probs, say)}},
+    json.dump({"slug": slug, "scripts": {p['key']: say[i] for p, i in zip(probs, idx)}},
               open(os.path.join(KIT, 'students_say', slug + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    json.dump({"slug": slug, "lines": {p['key']: t for p, t in zip(probs, tier)}},
+    json.dump({"slug": slug, "lines": {p['key']: tier[i] for p, i in zip(probs, idx)}},
               open(os.path.join(KIT, 'tier23', slug + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(slug, len(say))
 
 
 if __name__ == '__main__':
-    write(PC.L['slug'], *pc_all())
-    write(RT.L['slug'], *rt_all())
-    write(EQ.L['slug'], *eq_all())
+    write(PC.L['slug'], *pc_all(), PC.L)
+    write(RT.L['slug'], *rt_all(), RT.L)
+    write(EQ.L['slug'], *eq_all(), EQ.L)

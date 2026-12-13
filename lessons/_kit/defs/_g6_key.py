@@ -119,12 +119,13 @@ def chip(x, y, col, s=30):
     return f'<rect x="{x:.1f}" y="{y:.1f}" width="{s}" height="{s}" rx="6" fill="{col}" stroke="{INK}" stroke-width="2.5" data-cell="0"/>'
 
 
-def rtable(names, rows, upto=None, arrows=(), fs=40, cw=118, rh=82, hw=210, ask=None):
+def rtable(names, rows, upto=None, arrows=(), fs=40, cw=118, rh=82, hw=None, ask=None):
     """a ratio table: names = (top name, bottom name); rows = [(a, b), ...] column by column (a value "?" is the
     unknown: an answer box). upto: columns filled in (None = all; later columns get write-on lines; the first column
     always shows). arrows = [(from col, to col, "× 3"), ...] drawn over and under the table (same × both rows).
     The colour chips match the tape diagram (tapes())."""
     n = len(rows)
+    hw = hw or max(210, int(max(len(x) for x in names) * 15 + 80))
     full = upto is None
     upto = n if upto is None or KEY() else max(1, upto)
     top = 84 if arrows else 16
@@ -137,7 +138,7 @@ def rtable(names, rows, upto=None, arrows=(), fs=40, cw=118, rh=82, hw=210, ask=
         b += f'<rect x="4" y="{y}" width="{hw}" height="{rh}" fill="{cols[r]}" stroke="{INK}" stroke-width="4" data-cell="0"/>'
         b += chip(18, y + rh / 2 - 15, strong[r])
         nm = names[r]
-        b += T(60, y + rh / 2 + 10, nm, 28 if len(nm) < 11 else 24, anchor="start")
+        b += T(60, y + rh / 2 + 10, nm, 28 if len(nm) < 11 else 25, anchor="start")
         for c, pair in enumerate(rows):
             x = x0 + c * cw
             v = pair[r]
@@ -212,7 +213,8 @@ def eqbar(whole, parts, W=620, H=84, fs=40, upto=None, ans=None):
     b += f'<rect x="{x0}" y="{y1}" width="{W}" height="{H}" rx="4" fill="{"#ffe2bf" if wl else GREY}" stroke="{INK}" stroke-width="4" data-cell="0"/>'
     b += T(x0 + W / 2, y1 + H / 2 + fs * 0.36, (whole if wl else fmt(whole)), fs + 4, fill=ORG if wl else INK)
     if wl and show and ans is not None:
-        b += T(x0 + W - 16, y1 + H / 2 + 12, f"= {fmt(ans)}", 30, fill=BLU, anchor="end")
+        b = b.replace(T(x0 + W / 2, y1 + H / 2 + fs * 0.36, whole, fs + 4, fill=ORG), T(x0 + W / 2, y1 + H / 2 + fs * 0.36 - 14, whole, fs + 4, fill=ORG))
+        b += T(x0 + W / 2, y1 + H - 8, f"= {fmt(ans)}", 30, fill=BLU)
     x = x0
     for p, w in zip(parts, ws):
         lt = not isinstance(p, (int, float))
@@ -235,5 +237,10 @@ def steps_card(lines, fs=28, title="SOLVE IT"):
     y = 14 + rh * 0.9
     for s in lines:
         y += rh
-        b += T(20, y - rh * 0.3, s, fs, anchor="start")
+        if "___" in s:                                   # a write-on line (not a box: the answer box is the problem's own)
+            head = s.split("___")[0]
+            x = 20 + len(head) * fs * 0.55
+            b += T(20, y - rh * 0.3, head, fs, anchor="start") + _ln(x + 34, y - rh * 0.3 + 4, 60, "#555")
+        else:
+            b += T(20, y - rh * 0.3, s, fs, anchor="start")
     return svg._svg(int(w + 6), int(h + 6), b)
