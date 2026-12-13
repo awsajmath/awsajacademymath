@@ -11217,6 +11217,47 @@
        ]
       },
       {
+       "step": "g3-one-step-multiplication-and-division-word-problems",
+       "kind": "core",
+       "title": "One-step multiplication and division word problems",
+       "critical": true,
+       "ccss": "3.OA.A.3",
+       "unit": "G3.OA.2",
+       "unit_name": "Multiplication and Division A",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-12-times-table-and-division-facts"
+       ],
+       "chain": [
+        {
+         "grade": "G2",
+         "step": "g2-multiples-of-10"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-doubling-and-halving"
+        },
+        {
+         "grade": "K",
+         "step": "k-make-doubles"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-play-with-and-build-doubles"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G3_One_step_multiplication_and_division_word_problems"
+       ],
+       "level": 11,
+       "grade_of": "G3"
+      },
+      {
        "step": "g3-multiply-by-1-and-0",
        "kind": "optional",
        "title": "Multiply by 1 and 0",
@@ -11253,7 +11294,7 @@
        "lessons": [
         "G3_Multiply_by_1_and_0"
        ],
-       "level": 11,
+       "level": 12,
        "grade_of": "G3"
       },
       {
@@ -11293,7 +11334,7 @@
        "lessons": [
         "G3_Divide_a_number_by_1_and_itself"
        ],
-       "level": 12,
+       "level": 13,
        "grade_of": "G3"
       },
       {
@@ -11333,7 +11374,7 @@
        "lessons": [
         "G3_Multiply_three_numbers"
        ],
-       "level": 13,
+       "level": 14,
        "grade_of": "G3"
       },
       {
@@ -11375,7 +11416,7 @@
        "lessons": [
         "G3_Factor_pairs"
        ],
-       "level": 14,
+       "level": 15,
        "grade_of": "G3"
       },
       {
@@ -11416,7 +11457,7 @@
        "lessons": [
         "G3_Use_factor_pairs"
        ],
-       "level": 15,
+       "level": 16,
        "grade_of": "G3"
       },
       {
@@ -11456,7 +11497,7 @@
        "lessons": [
         "G3_Correspondence_problems"
        ],
-       "level": 16,
+       "level": 17,
        "grade_of": "G3",
        "builds_on": [
         {
@@ -11504,7 +11545,7 @@
        "lessons": [
         "G3_Efficient_multiplication"
        ],
-       "level": 17,
+       "level": 18,
        "grade_of": "G3"
       },
       {
@@ -11546,7 +11587,7 @@
        "lessons": [
         "G3_Multiply_by_10"
        ],
-       "level": 18,
+       "level": 19,
        "grade_of": "G3",
        "connection": true,
        "needed_for": [
@@ -11620,7 +11661,7 @@
        "lessons": [
         "G3_Related_facts_multiplication_and_division"
        ],
-       "level": 19,
+       "level": 20,
        "grade_of": "G3"
       },
       {
@@ -11662,7 +11703,7 @@
        "lessons": [
         "G3_Divide_2digit_by_1digit_1"
        ],
-       "level": 20,
+       "level": 21,
        "grade_of": "G3"
       }
      ]
@@ -13786,6 +13827,32 @@
    "about": "Equal parts, unit and non-unit fractions, equivalence, operations, decimals and percentages.",
    "rungs": [
     {
+     "grade": "K",
+     "name": "Kindergarten",
+     "steps": [
+      {
+       "step": "k-equal-parts",
+       "kind": "core",
+       "title": "Equal parts",
+       "critical": true,
+       "ccss": "K.G.B.6",
+       "unit": "K.G.1",
+       "unit_name": "Shape",
+       "pacings": [
+        "enrichment"
+       ],
+       "requires": [],
+       "chain": [],
+       "built": true,
+       "lessons": [
+        "K_Equal_parts"
+       ],
+       "level": 1,
+       "grade_of": "K"
+      }
+     ]
+    },
+    {
      "grade": "G1",
      "name": "Grade 1",
      "steps": [
@@ -13846,7 +13913,8 @@
        ],
        "requires": [
         "g1-introduction-to-parts-and-whole",
-        "pk-sharing"
+        "pk-sharing",
+        "k-equal-parts"
        ],
        "chain": [
         {
@@ -25157,9 +25225,9 @@
        ]
       },
       {
-       "step": "g5-imperial-measures",
+       "step": "g5-convert-customary-units-of-weight-and-capacity",
        "kind": "core",
-       "title": "Imperial measures",
+       "title": "Convert customary units of weight and capacity",
        "critical": true,
        "ccss": "5.MD.A.1",
        "unit": "G5.MD.1",
@@ -25202,7 +25270,7 @@
        ],
        "built": true,
        "lessons": [
-        "G5_Imperial_measures"
+        "G5_Convert_customary_units_of_weight_and_capacity"
        ],
        "level": 6,
        "grade_of": "G5",
@@ -29763,6 +29831,47 @@
        ]
       },
       {
+       "step": "g3-draw-scaled-picture-and-bar-graphs",
+       "kind": "core",
+       "title": "Draw scaled picture and bar graphs",
+       "critical": true,
+       "ccss": "3.MD.B.3",
+       "unit": "G3.MD.5",
+       "unit_name": "Statistics",
+       "pacings": [
+        "essential",
+        "priority",
+        "standard"
+       ],
+       "requires": [
+        "g3-interpret-charts"
+       ],
+       "chain": [
+        {
+         "grade": "G2",
+         "step": "g2-interpret-bar-charts"
+        },
+        {
+         "grade": "G1",
+         "step": "g1-block-diagrams"
+        },
+        {
+         "grade": "K",
+         "step": "k-sort-objects"
+        },
+        {
+         "grade": "PK",
+         "step": "pk-sort-objects-to-a-type"
+        }
+       ],
+       "built": true,
+       "lessons": [
+        "G3_Draw_scaled_picture_and_bar_graphs"
+       ],
+       "level": 2,
+       "grade_of": "G3"
+      },
+      {
        "step": "g3-comparison-sum-and-difference",
        "kind": "optional",
        "title": "Comparison, sum and difference",
@@ -29800,7 +29909,7 @@
        "lessons": [
         "G3_Comparison_sum_and_difference"
        ],
-       "level": 2,
+       "level": 3,
        "grade_of": "G3",
        "builds_on": [
         {
