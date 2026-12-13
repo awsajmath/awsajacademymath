@@ -19,8 +19,8 @@ EXCLUDE = [
     'lessons/tests/*/img',
     # Google Form cut-outs (Tim, 4 Dec): kept on GitHub, read from RAW_BASE by the Forms builder and the paper player
     'lessons/tests/*/paper',
-    # weekly quizzes (13 Dec): kept in git until Tim picks how the site serves them (the deploy is near its file limit)
-    'lessons/tests/quiz-*',
+    # weekly quizzes (Tim, 13 Dec): the site serves one PDF per week, student and key; HTML sources and items.json stay in git
+    'lessons/tests/quiz-*/*.html', 'lessons/tests/quiz-*/items.json',
     '*.bundle', '*.lock', 'README.md', '_config.yml', '.assetsignore', '.gitignore', '.nojekyll',
 ]
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here

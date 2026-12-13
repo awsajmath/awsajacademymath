@@ -22,6 +22,7 @@ numbers), problems already used by unit / domain / rung assessment items avoided
     python3 lessons/_kit/render_weekly_quiz.py --check-only            # items + gate, no PDFs
     python3 lessons/_kit/render_weekly_quiz.py quiz-g3-standard:3      # one quiz (folder:week)  or a folder, or nothing = all
     python3 lessons/_kit/render_weekly_quiz.py --jobs 4                # every folder, 4 processes
+    python3 lessons/_kit/render_weekly_quiz.py --check-pdfs            # the 2 PDFs per week the site serves: open, pages, size, gate
     python3 lessons/_kit/render_weekly_quiz.py --page                  # weekly-quizzes.html / .json and WEEKLY_QUIZ_REPORT.md
 
 Output per folder (lessons/tests/quiz-<grade>-<pacing>/ and lessons/tests/quiz-path-<strand>-<grade>/): wNN.html/.pdf
@@ -1018,8 +1019,41 @@ def plan_print(all_q):
     print('quizzes:', n)
 
 
+def check_pdfs():
+    """The site serves wNN.pdf and wNN-key.pdf for every quiz week (Tim, 13 Dec: one PDF per week, student and key).
+    FAIL: a week in items.json without both PDFs, a PDF that does not open, a page count that is not the built one
+    (student) or is fewer (key), a file over the host's 25 MiB, a gate or layout FAIL, or a PDF with no week in items.json."""
+    import pypdf
+    fails, n, size = [], 0, 0
+    for p in sorted(glob.glob(os.path.join(OUT, 'quiz-*', 'items.json'))):
+        d = json.load(open(p, encoding='utf-8'))
+        want = set()
+        for tr, v in d['versions'].items():
+            for fk, f in v['forms'].items():
+                g = f['gate']
+                if g['fail'] or g.get('layout_fail'): fails.append(f'{d["slug"]}/{fk}: gate {g["fail"]} FAIL, layout {g.get("layout_fail", 0)} FAIL')
+                pg = {}
+                for kind in ('paper', 'key'):
+                    rel = f[kind]; want.add(os.path.basename(rel)); fp = os.path.join(OUT, rel)
+                    if not os.path.isfile(fp): fails.append(f'{rel}: missing'); continue
+                    n += 1; sz = os.path.getsize(fp); size += sz
+                    if sz > 25 * 1024 * 1024: fails.append(f'{rel}: {sz / 1e6:.1f} MB, over 25 MiB')
+                    try:
+                        r = pypdf.PdfReader(fp); pg[kind] = len(r.pages)
+                        if not r.pages[0].extract_text().strip(): fails.append(f'{rel}: first page has no text')
+                    except Exception as e: fails.append(f'{rel}: does not open ({e.__class__.__name__})')
+                if 'paper' in pg and f.get('pages') and pg['paper'] != f['pages']: fails.append(f'{f["paper"]}: {pg["paper"]} pages, built {f["pages"]}')
+                if 'paper' in pg and 'key' in pg and pg['key'] < pg['paper']: fails.append(f'{f["key"]}: {pg["key"]} pages, fewer than the student {pg["paper"]}')
+        for fp in glob.glob(os.path.join(os.path.dirname(p), '*.pdf')):
+            if os.path.basename(fp) not in want: fails.append(f'{d["slug"]}/{os.path.basename(fp)}: no week in items.json')
+    for x in fails: print('FAIL', x)
+    print(f'quiz PDFs: {n} files, {size / 1e6:.1f} MB, {len(fails)} FAIL')
+    return 1 if fails else 0
+
+
 def main(argv):
     if '--page' in argv: return write_page()
+    if '--check-pdfs' in argv: return check_pdfs()
     if '--jobs' in argv: return run_jobs(int(argv[argv.index('--jobs') + 1]), [a for a in argv if a in ('--check-only',)])
     t0 = time.time()
     RU.load_lessons()
@@ -1109,8 +1143,10 @@ def write_page():
                 links.append(f'<a href="{f["paper"]}">{f["week"]}</a><a class="k" href="{f["key"]}">key</a>')
                 idx.append(dict(kind=d['quiz_of'], grade=d['grade'], pacing=tr if d['quiz_of'] == 'grade' else 'pathway',
                                 strand=d.get('strand'), week=f['week'], title=f['name'], subtitle=f.get('subtitle'),
-                                files=dict(paper=f'lessons/tests/{f["paper"]}', key=f'lessons/tests/{f["key"]}', html=f'lessons/tests/{f["html"]}',
-                                           key_html=f'lessons/tests/{f["key_html"]}', items=f'lessons/tests/{d["slug"]}/items.json'),
+                                files=dict(paper=f'lessons/tests/{f["paper"]}', key=f'lessons/tests/{f["key"]}'),
+                                # on GitHub only (the site serves the two PDFs per week: Tim, 13 Dec)
+                                git_only=dict(html=f'lessons/tests/{f["html"]}', key_html=f'lessons/tests/{f["key_html"]}',
+                                              items=f'lessons/tests/{d["slug"]}/items.json'),
                                 path=f'versions.{tr}.forms.{fk}.items', questions=len(its),
                                 review=sum(1 for it in its if it['section'] == 'review'),
                                 lessons=[x['slug'] for x in f['lessons']],
@@ -1119,7 +1155,7 @@ def write_page():
             label = (f'{d["grade"]} · {PNAME[tr]}' if d['quiz_of'] == 'grade' else f'{sname.get(d["strand"], d["strand"])} · {gname(d["grade"])} step')
             rows.append(f'<tr><td><span class="g" style="background:{RT.GRADE_COLOR[d["grade"]]}">{d["grade"]}</span></td>'
                         f'<td>{H.escape(label)}<br><span class="muted">{d["slug"]}</span></td><td>{len(v["forms"])}</td>'
-                        f'<td class="files">{" ".join(links)}<br><span class="muted"><a href="{d["slug"]}/items.json">items.json</a></span></td></tr>')
+                        f'<td class="files">{" ".join(links)}</td></tr>')
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>Weekly Quizzes Review</title><meta name="robots" content="noindex"><style>{RT.PILOT_CSS}'
             f'a.k{{font-size:.85em;margin-right:.7em;margin-left:.15em}} .files a{{white-space:nowrap}}</style></head><body><main>'
@@ -1131,7 +1167,8 @@ def write_page():
             f'</main></body></html>')
     open(os.path.join(OUT, 'weekly-quizzes.html'), 'w', encoding='utf-8').write(page)
     json.dump(dict(about='Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step '
-                         'and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet.',
+                         'and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per '
+                         'week (files); the HTML sources and items.json stay on GitHub (git_only).',
                    generated=time.strftime('%Y-%m-%d'), counts=dict(st), quizzes=idx),
               open(os.path.join(OUT, 'weekly-quizzes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     write_report(ds, st, per, thin, sampled, S)

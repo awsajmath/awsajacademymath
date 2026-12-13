@@ -8,6 +8,8 @@ exclude:
   - ".github"
   - "lessons/tests/*/img"
   - "lessons/tests/*/paper"
+  - "lessons/tests/quiz-*/*.html"
+  - "lessons/tests/quiz-*/items.json"
   - "*.bundle"
   - "*.lock"
   - "README.md"
