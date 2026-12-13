@@ -6973,6 +6973,17 @@
    "ccss": "4.OA.B.4"
   },
   {
+   "id": "G5_Find_a_percent_of_a_number_with_a_percent_bar",
+   "grade": "G5",
+   "title": "Find a percent of a number with a percent bar",
+   "path": "lessons/g5-find-a-percent-of-a-number-with-a-percent-bar/",
+   "sheet": "lessons/g5-find-a-percent-of-a-number-with-a-percent-bar/sheet.pdf",
+   "extra": "lessons/g5-find-a-percent-of-a-number-with-a-percent-bar/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · key lesson (Grade 6 content)",
+   "ccss": "6.RP.A.3c"
+  },
+  {
    "id": "G5_Find_pairs_of_values",
    "grade": "G5",
    "title": "Find pairs of values",
@@ -7748,6 +7759,17 @@
    "ccss": "4.OA.A.3"
   },
   {
+   "id": "G5_Solve_one_step_equations_with_a_bar_model",
+   "grade": "G5",
+   "title": "Solve one-step equations with a bar model",
+   "path": "lessons/g5-solve-one-step-equations-with-a-bar-model/",
+   "sheet": "lessons/g5-solve-one-step-equations-with-a-bar-model/sheet.pdf",
+   "extra": "lessons/g5-solve-one-step-equations-with-a-bar-model/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · key lesson (Grade 6 content)",
+   "ccss": "6.EE.B.7"
+  },
+  {
    "id": "G5_Solve_problems_with_coordinates",
    "grade": "G5",
    "title": "Solve problems with coordinates",
@@ -7792,6 +7814,17 @@
    "wrm": "WRM Year 6 · Spring Block 2 · Step 10",
    "ccss": "3.OA.D.8, 6.EE.B.7",
    "enrichment": true
+  },
+  {
+   "id": "G5_Solve_ratio_problems_with_a_ratio_table",
+   "grade": "G5",
+   "title": "Solve ratio problems with a ratio table",
+   "path": "lessons/g5-solve-ratio-problems-with-a-ratio-table/",
+   "sheet": "lessons/g5-solve-ratio-problems-with-a-ratio-table/sheet.pdf",
+   "extra": "lessons/g5-solve-ratio-problems-with-a-ratio-table/extra.pdf",
+   "slides": 26,
+   "wrm": "Custom CCSS lesson · key lesson (Grade 6 content)",
+   "ccss": "6.RP.A.3a"
   },
   {
    "id": "G5_Square_and_cube_numbers",
