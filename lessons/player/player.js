@@ -2877,4 +2877,6 @@
   // the lesson sequence timeline under the tool bar (seqbar.js, Tim 5 Dec): units, lessons and assessments of the pathway
   if (PLAYER_DIR && APLUS && !window.AwsajSeq) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'seqbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'seqbar.js'; document.body.appendChild(sc); }
+  // every hover hint in the black tip of the sequence bar, title in gold (tips.js, Tim 12-13 Dec); it loads its own tips.css
+  if (PLAYER_DIR && !window.AwsajTips) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tips.js'; document.body.appendChild(sc); }
 })();
