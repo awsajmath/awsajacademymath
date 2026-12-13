@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W18",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G5_Multiply_fractions_by_integers",
      "title": "Multiply fractions by integers",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.4"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Multiply_fractions_by_fractions",
      "title": "Multiply fractions by fractions",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.4"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G5_Multiplication_as_scaling",
      "title": "Multiplication as scaling",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.5",
       "5.NF.B.5.A",
@@ -61,7 +61,7 @@
     {
      "id": "G5_Area_rectangle_fractional_sides",
      "title": "Find the area of a rectangle with fractional side lengths",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.4.B"
      ],
@@ -70,7 +70,7 @@
     {
      "id": "G5_Divide_a_fraction_by_an_integer",
      "title": "Divide a fraction by an integer",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.7"
      ],
@@ -79,7 +79,7 @@
     {
      "id": "G5_Divide_any_fraction_by_an_integer",
      "title": "Divide any fraction by an integer",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.7"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "G5_Mixed_questions_with_fractions",
      "title": "Mixed questions with fractions",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.6"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "G5_Fraction_of_an_amount",
      "title": "Fraction of an amount",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.4"
      ],
@@ -106,7 +106,7 @@
     {
      "id": "G5_Fraction_of_an_amount_find_the_whole",
      "title": "Fraction of an amount - find the whole",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.4"
      ],
@@ -115,7 +115,7 @@
     {
      "id": "G5_Divide_whole_by_unit_fraction",
      "title": "Divide a whole number by a unit fraction",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.7",
       "5.NF.B.7.B",
@@ -132,7 +132,7 @@
       "level": "WARN",
       "where": "G5.NF.2 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Multiply_fractions_by_integers as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -150,7 +150,7 @@
       "level": "WARN",
       "where": "G5.NF.2 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -168,13 +168,13 @@
       "level": "WARN",
       "where": "G5.NF.2 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W16) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NF.2 Standard",
       "rule": "sampled",
-      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W18) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W16) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -183,7 +183,7 @@
      "name": "Pre-assessment",
      "paper": "g5-fractions-b/standard-pre.pdf",
      "key": "g5-fractions-b/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 8,
      "minutes": 8,
      "items": [
       {
@@ -192,33 +192,34 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Use the bars. Write the answer 2 ways.",
-       "form_prompt": "Use the bars. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5; 1 1/5",
+       "answer": "12/7 = 1 5/7",
        "accept": [
-        "6/5; 1 1/5",
-        "6/5, 1 1/5"
+        "12/7 = 1 5/7"
        ],
-       "paper_answer": "6/5 = 1 1/5",
-       "answer_full": "6/5 = 1 1/5",
+       "paper_answer": "12/7 = 1 5/7",
+       "answer_full": "12/7 = 1 5/7",
        "points": 1,
-       "help": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
         "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "week": "W16",
-        "problem": "You Do 2",
-        "helper": "BAR"
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -230,6 +231,8 @@
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form": "as on paper",
@@ -252,12 +255,12 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
-        "week": "W16",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -273,15 +276,16 @@
        "ccss": [
         "5.NF.B.4.B"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4.B",
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 3/4 = ___ square units",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/12",
+       "answer": "6/12 square units",
        "accept": [
-        "6/12",
-        "1/2"
+        "6/12 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -292,12 +296,12 @@
        "answer_line": "2/3 × 3/4 = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
         "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "area_rect"
        },
@@ -310,6 +314,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -328,12 +334,12 @@
        "answer_line": "8/41 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -350,6 +356,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -368,12 +376,12 @@
        "answer_line": "3/5 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-5.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -391,6 +399,8 @@
        "ccss": [
         "5.NF.B.6"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.6",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 2/3 ÷ 2 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -409,12 +419,12 @@
        "answer_line": "2/3 ÷ 2 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-6.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -430,6 +440,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Find 5/6 of 240 m. Use the bar.",
        "form_prompt": "Find 5/6 of 240 m. Use the bar. ___ m",
        "form": "as on paper",
@@ -448,12 +460,12 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-7.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g5-fraction-of-an-amount/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "fbar"
        },
@@ -467,8 +479,10 @@
         "5.NF.B.7",
         "5.NF.B.7.B"
        ],
-       "prompt": "Count the hops of 1/5 from 0 to 6.",
-       "form_prompt": "Count the hops of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/5 from 0 to 6.",
+       "form_prompt": "Count the jumps of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -479,18 +493,18 @@
        "paper_answer": "30",
        "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-pre-8.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -501,7 +515,9 @@
         "12": "30"
        }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -516,32 +532,33 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "12/7; 1 5/7",
+       "answer": "5 1/4",
        "accept": [
-        "12/7; 1 5/7",
-        "12/7, 1 5/7"
+        "5 1/4"
        ],
-       "paper_answer": "12/7 = 1 5/7",
-       "answer_full": "12/7 = 1 5/7",
+       "paper_answer": "5 1/4",
+       "answer_full": "5 1/4",
        "points": 1,
-       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-1.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
         "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "week": "W16",
-        "problem": "Exit ticket 1",
+        "week": "W14",
+        "problem": "Exit ticket 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -554,6 +571,8 @@
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form": "as on paper",
@@ -576,12 +595,12 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-2.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
-        "week": "W16",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -597,6 +616,8 @@
        "ccss": [
         "5.NF.B.4.B"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4.B",
        "prompt": "A card is 3/5 m long and 1/2 m wide. Find its area.",
        "form_prompt": "A card is 3/5 m long and 1/2 m wide. Find its area. ___ m²",
        "form": "as on paper",
@@ -615,12 +636,12 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-3.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
         "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "rect_sides"
        },
@@ -633,6 +654,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -651,12 +674,12 @@
        "answer_line": "8/31 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-4.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -673,6 +696,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -691,12 +716,12 @@
        "answer_line": "3/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-5.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -714,6 +739,8 @@
        "ccss": [
         "5.NF.B.6"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.6",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 5/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -732,12 +759,12 @@
        "answer_line": "5/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-6.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -753,6 +780,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Find 1/4 of 28.",
        "form_prompt": "Find 1/4 of 28. 1/4 of 28 = ___",
        "form": "as on paper",
@@ -771,12 +800,12 @@
        "answer_line": "1/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-7.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g5-fraction-of-an-amount/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "fbar"
        },
@@ -790,8 +819,10 @@
         "5.NF.B.7",
         "5.NF.B.7.B"
        ],
-       "prompt": "Count the hops of 1/4 from 0 to 5.",
-       "form_prompt": "Count the hops of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/4 from 0 to 5.",
+       "form_prompt": "Count the jumps of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -802,18 +833,18 @@
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-       "help": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "5 ÷ 1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-standard-post-8.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-standard-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -831,12 +862,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W19",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G5_Multiply_fractions_by_integers",
      "title": "Multiply fractions by integers",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.4"
      ],
@@ -845,7 +876,7 @@
     {
      "id": "G5_Multiply_fractions_by_fractions",
      "title": "Multiply fractions by fractions",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.4"
      ],
@@ -854,7 +885,7 @@
     {
      "id": "G5_Multiplication_as_scaling",
      "title": "Multiplication as scaling",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.5",
       "5.NF.B.5.A",
@@ -865,7 +896,7 @@
     {
      "id": "G5_Area_rectangle_fractional_sides",
      "title": "Find the area of a rectangle with fractional side lengths",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.4.B"
      ],
@@ -874,7 +905,7 @@
     {
      "id": "G5_Divide_a_fraction_by_an_integer",
      "title": "Divide a fraction by an integer",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.7"
      ],
@@ -883,7 +914,7 @@
     {
      "id": "G5_Divide_any_fraction_by_an_integer",
      "title": "Divide any fraction by an integer",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.7"
      ],
@@ -892,7 +923,7 @@
     {
      "id": "G5_Mixed_questions_with_fractions",
      "title": "Mixed questions with fractions",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.6"
      ],
@@ -901,7 +932,7 @@
     {
      "id": "G5_Fraction_of_an_amount",
      "title": "Fraction of an amount",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.4"
      ],
@@ -910,7 +941,7 @@
     {
      "id": "G5_Fraction_of_an_amount_find_the_whole",
      "title": "Fraction of an amount - find the whole",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.4"
      ],
@@ -919,7 +950,7 @@
     {
      "id": "G5_Divide_whole_by_unit_fraction",
      "title": "Divide a whole number by a unit fraction",
-     "week": "W19",
+     "week": "W17",
      "codes": [
       "5.NF.B.7",
       "5.NF.B.7.B",
@@ -936,7 +967,7 @@
       "level": "WARN",
       "where": "G5.NF.2 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Multiply_fractions_by_integers as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -954,7 +985,7 @@
       "level": "WARN",
       "where": "G5.NF.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -972,13 +1003,13 @@
       "level": "WARN",
       "where": "G5.NF.2 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W16) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Multiply fractions by fractions\" (G5_Multiply_fractions_by_fractions, W14) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G5.NF.2 Priority",
       "rule": "sampled",
-      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W18) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W16) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -987,7 +1018,7 @@
      "name": "Pre-assessment",
      "paper": "g5-fractions-b/priority-pre.pdf",
      "key": "g5-fractions-b/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 8,
      "minutes": 8,
      "items": [
       {
@@ -996,33 +1027,34 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Use the bars. Write the answer 2 ways.",
-       "form_prompt": "Use the bars. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5; 1 1/5",
+       "answer": "12/7 = 1 5/7",
        "accept": [
-        "6/5; 1 1/5",
-        "6/5, 1 1/5"
+        "12/7 = 1 5/7"
        ],
-       "paper_answer": "6/5 = 1 1/5",
-       "answer_full": "6/5 = 1 1/5",
+       "paper_answer": "12/7 = 1 5/7",
+       "answer_full": "12/7 = 1 5/7",
        "points": 1,
-       "help": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
         "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "week": "W16",
-        "problem": "You Do 2",
-        "helper": "BAR"
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1034,6 +1066,8 @@
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form": "as on paper",
@@ -1056,12 +1090,12 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1077,15 +1111,16 @@
        "ccss": [
         "5.NF.B.4.B"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4.B",
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 3/4 = ___ square units",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/12",
+       "answer": "6/12 square units",
        "accept": [
-        "6/12",
-        "1/2"
+        "6/12 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -1096,12 +1131,12 @@
        "answer_line": "2/3 × 3/4 = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
         "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "area_rect"
        },
@@ -1114,6 +1149,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1132,12 +1169,12 @@
        "answer_line": "8/41 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1154,6 +1191,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1172,12 +1211,12 @@
        "answer_line": "3/5 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-5.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1195,6 +1234,8 @@
        "ccss": [
         "5.NF.B.6"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.6",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 2/3 ÷ 2 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1213,12 +1254,12 @@
        "answer_line": "2/3 ÷ 2 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-6.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1234,6 +1275,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Find 5/6 of 240 m. Use the bar.",
        "form_prompt": "Find 5/6 of 240 m. Use the bar. ___ m",
        "form": "as on paper",
@@ -1252,12 +1295,12 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-7.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g5-fraction-of-an-amount/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "fbar"
        },
@@ -1271,8 +1314,10 @@
         "5.NF.B.7",
         "5.NF.B.7.B"
        ],
-       "prompt": "Count the hops of 1/5 from 0 to 6.",
-       "form_prompt": "Count the hops of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/5 from 0 to 6.",
+       "form_prompt": "Count the jumps of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1283,18 +1328,18 @@
        "paper_answer": "30",
        "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-pre-8.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -1305,7 +1350,9 @@
         "12": "30"
        }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -1320,32 +1367,33 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "12/7; 1 5/7",
+       "answer": "5 1/4",
        "accept": [
-        "12/7; 1 5/7",
-        "12/7, 1 5/7"
+        "5 1/4"
        ],
-       "paper_answer": "12/7 = 1 5/7",
-       "answer_full": "12/7 = 1 5/7",
+       "paper_answer": "5 1/4",
+       "answer_full": "5 1/4",
        "points": 1,
-       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-1.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
         "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "week": "W16",
-        "problem": "Exit ticket 1",
+        "week": "W14",
+        "problem": "Exit ticket 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -1358,6 +1406,8 @@
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form": "as on paper",
@@ -1380,12 +1430,12 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-2.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-2.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1401,6 +1451,8 @@
        "ccss": [
         "5.NF.B.4.B"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4.B",
        "prompt": "A card is 3/5 m long and 1/2 m wide. Find its area.",
        "form_prompt": "A card is 3/5 m long and 1/2 m wide. Find its area. ___ m²",
        "form": "as on paper",
@@ -1419,12 +1471,12 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-3.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-3.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
         "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "rect_sides"
        },
@@ -1437,6 +1489,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1455,12 +1509,12 @@
        "answer_line": "8/31 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-4.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-4.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1477,6 +1531,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 3/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1495,12 +1551,12 @@
        "answer_line": "3/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-5.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_any_fraction_by_an_integer",
         "title": "Divide any fraction by an integer",
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1518,6 +1574,8 @@
        "ccss": [
         "5.NF.B.6"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.6",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 5/6 ÷ 5 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1536,12 +1594,12 @@
        "answer_line": "5/6 ÷ 5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-6.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-6.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1557,6 +1615,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Find 1/4 of 28.",
        "form_prompt": "Find 1/4 of 28. 1/4 of 28 = ___",
        "form": "as on paper",
@@ -1575,12 +1635,12 @@
        "answer_line": "1/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-7.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g5-fraction-of-an-amount/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "fbar"
        },
@@ -1594,8 +1654,10 @@
         "5.NF.B.7",
         "5.NF.B.7.B"
        ],
-       "prompt": "Count the hops of 1/4 from 0 to 5.",
-       "form_prompt": "Count the hops of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/4 from 0 to 5.",
+       "form_prompt": "Count the jumps of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1606,18 +1668,18 @@
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-       "help": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "5 ÷ 1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-priority-post-8.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-priority-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W19",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -1635,12 +1697,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W18",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G5_Multiply_fractions_by_integers",
      "title": "Multiply fractions by integers",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.4"
      ],
@@ -1649,7 +1711,7 @@
     {
      "id": "G5_Multiply_fractions_by_fractions",
      "title": "Multiply fractions by fractions",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "5.NF.B.4"
      ],
@@ -1658,7 +1720,7 @@
     {
      "id": "G5_Multiplication_as_scaling",
      "title": "Multiplication as scaling",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.5",
       "5.NF.B.5.A",
@@ -1669,7 +1731,7 @@
     {
      "id": "G5_Area_rectangle_fractional_sides",
      "title": "Find the area of a rectangle with fractional side lengths",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.4.B"
      ],
@@ -1678,7 +1740,7 @@
     {
      "id": "G5_Divide_a_fraction_by_an_integer",
      "title": "Divide a fraction by an integer",
-     "week": "W17",
+     "week": "W15",
      "codes": [
       "5.NF.B.7"
      ],
@@ -1687,7 +1749,7 @@
     {
      "id": "G5_Fraction_of_an_amount",
      "title": "Fraction of an amount",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.4"
      ],
@@ -1696,7 +1758,7 @@
     {
      "id": "G5_Fraction_of_an_amount_find_the_whole",
      "title": "Fraction of an amount - find the whole",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.4"
      ],
@@ -1705,7 +1767,7 @@
     {
      "id": "G5_Divide_whole_by_unit_fraction",
      "title": "Divide a whole number by a unit fraction",
-     "week": "W18",
+     "week": "W16",
      "codes": [
       "5.NF.B.7",
       "5.NF.B.7.B",
@@ -1722,7 +1784,7 @@
       "level": "WARN",
       "where": "G5.NF.2 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Multiply_fractions_by_integers as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1752,7 +1814,7 @@
       "level": "WARN",
       "where": "G5.NF.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Multiply_fractions_by_integers as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Multiply_fractions_by_integers as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1785,7 +1847,7 @@
      "name": "Pre-assessment",
      "paper": "g5-fractions-b/essential-pre.pdf",
      "key": "g5-fractions-b/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 8,
      "minutes": 8,
      "items": [
       {
@@ -1794,33 +1856,34 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Use the bars. Write the answer 2 ways.",
-       "form_prompt": "Use the bars. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5; 1 1/5",
+       "answer": "12/7 = 1 5/7",
        "accept": [
-        "6/5; 1 1/5",
-        "6/5, 1 1/5"
+        "12/7 = 1 5/7"
        ],
-       "paper_answer": "6/5 = 1 1/5",
-       "answer_full": "6/5 = 1 1/5",
+       "paper_answer": "12/7 = 1 5/7",
+       "answer_full": "12/7 = 1 5/7",
        "points": 1,
-       "help": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bars. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-1.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
         "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "week": "W16",
-        "problem": "You Do 2",
-        "helper": "BAR"
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1831,6 +1894,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Use the grid. Find the product.",
        "form_prompt": "Use the grid. Find the product.",
        "form": "as on paper",
@@ -1849,12 +1914,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-2.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_fractions",
         "title": "Multiply fractions by fractions",
         "url": "/lessons/g5-multiply-fractions-by-fractions/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "AR"
        },
@@ -1868,6 +1933,8 @@
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form": "as on paper",
@@ -1890,12 +1957,12 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-3.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1911,15 +1978,16 @@
        "ccss": [
         "5.NF.B.4.B"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4.B",
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 3/4 = ___ square units",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/12",
+       "answer": "6/12 square units",
        "accept": [
-        "6/12",
-        "1/2"
+        "6/12 square units"
        ],
        "paper_answer": "6/12 square units",
        "answer_full": "6/12 square units (= 1/2)",
@@ -1930,12 +1998,12 @@
        "answer_line": "2/3 × 3/4 = ___ square units",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-4.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
         "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "area_rect"
        },
@@ -1948,6 +2016,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1966,12 +2036,12 @@
        "answer_line": "8/41 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-5.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1988,6 +2058,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Find 5/6 of 240 m. Use the bar.",
        "form_prompt": "Find 5/6 of 240 m. Use the bar. ___ m",
        "form": "as on paper",
@@ -2006,12 +2078,12 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-6.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g5-fraction-of-an-amount/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "fbar"
        },
@@ -2024,6 +2096,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "1/3 of an amount is 20. Find the whole.",
        "form_prompt": "1/3 of an amount is 20. Find the whole. The whole is ___",
        "form": "as on paper",
@@ -2042,12 +2116,12 @@
        "answer_line": "The whole is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-7.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount_find_the_whole",
         "title": "Fraction of an amount - find the whole",
         "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "FW"
        },
@@ -2061,8 +2135,10 @@
         "5.NF.B.7",
         "5.NF.B.7.B"
        ],
-       "prompt": "Count the hops of 1/5 from 0 to 6.",
-       "form_prompt": "Count the hops of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/5 from 0 to 6.",
+       "form_prompt": "Count the jumps of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2073,18 +2149,18 @@
        "paper_answer": "30",
        "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hops of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "6 ÷ 1/5 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-pre-8.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-pre-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -2095,7 +2171,9 @@
         "12": "30"
        }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -2110,32 +2188,33 @@
        "ccss": [
         "5.NF.B.4"
        ],
-       "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "12/7; 1 5/7",
+       "answer": "5 1/4",
        "accept": [
-        "12/7; 1 5/7",
-        "12/7, 1 5/7"
+        "5 1/4"
        ],
-       "paper_answer": "12/7 = 1 5/7",
-       "answer_full": "12/7 = 1 5/7",
+       "paper_answer": "5 1/4",
+       "answer_full": "5 1/4",
        "points": 1,
-       "help": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-1.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-1.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_integers",
         "title": "Multiply fractions by integers",
         "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "week": "W16",
-        "problem": "Exit ticket 1",
+        "week": "W14",
+        "problem": "Exit ticket 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -2147,6 +2226,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Use the grid. Find the product.",
        "form_prompt": "Use the grid. Find the product.",
        "form": "as on paper",
@@ -2165,12 +2246,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-2.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-2.png",
        "source_lesson": {
         "id": "G5_Multiply_fractions_by_fractions",
         "title": "Multiply fractions by fractions",
         "url": "/lessons/g5-multiply-fractions-by-fractions/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 3",
         "helper": "AR"
        },
@@ -2184,6 +2265,8 @@
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5 · 5.NF.B.5.A",
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
        "form": "as on paper",
@@ -2206,12 +2289,12 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-3.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-3.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
         "url": "/lessons/g5-multiplication-as-scaling/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2227,6 +2310,8 @@
        "ccss": [
         "5.NF.B.4.B"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4.B",
        "prompt": "A card is 3/5 m long and 1/2 m wide. Find its area.",
        "form_prompt": "A card is 3/5 m long and 1/2 m wide. Find its area. ___ m²",
        "form": "as on paper",
@@ -2245,12 +2330,12 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-4.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-4.png",
        "source_lesson": {
         "id": "G5_Area_rectangle_fractional_sides",
         "title": "Find the area of a rectangle with fractional side lengths",
         "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "week": "W17",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "rect_sides"
        },
@@ -2263,6 +2348,8 @@
        "ccss": [
         "5.NF.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
        "prompt": "Find the answer.",
        "form_prompt": "Find the answer. 8/31 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2281,12 +2368,12 @@
        "answer_line": "8/31 ÷ 4 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-5.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-5.png",
        "source_lesson": {
         "id": "G5_Divide_a_fraction_by_an_integer",
         "title": "Divide a fraction by an integer",
         "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "week": "W17",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2303,6 +2390,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "Find 1/4 of 28.",
        "form_prompt": "Find 1/4 of 28. 1/4 of 28 = ___",
        "form": "as on paper",
@@ -2321,12 +2410,12 @@
        "answer_line": "1/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-6.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-6.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g5-fraction-of-an-amount/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "fbar"
        },
@@ -2339,6 +2428,8 @@
        "ccss": [
         "5.NF.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
        "prompt": "4/5 of an amount is 20. Find one part. Then find the whole.",
        "form_prompt": "4/5 of an amount is 20. Find one part. Then find the whole. One part is (a) ___ The whole is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2358,12 +2449,12 @@
        "answer_line": "One part is ___ The whole is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-7.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount_find_the_whole",
         "title": "Fraction of an amount - find the whole",
         "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
-        "week": "W18",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "FW"
        },
@@ -2377,8 +2468,10 @@
         "5.NF.B.7",
         "5.NF.B.7.B"
        ],
-       "prompt": "Count the hops of 1/4 from 0 to 5.",
-       "form_prompt": "Count the hops of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
+       "review": false,
+       "ccss_label": "5.NF.B.7 · 5.NF.B.7.B",
+       "prompt": "Count the jumps of 1/4 from 0 to 5.",
+       "form_prompt": "Count the jumps of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2389,18 +2482,18 @@
        "paper_answer": "20",
        "answer_full": "20",
        "points": 1,
-       "help": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the hops of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "5 ÷ 1/4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-fractions-b/paper/G5_NF_2-essential-post-8.png",
+       "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-essential-post-8.png",
        "source_lesson": {
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W18",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -2415,5 +2508,693 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G2",
+   "G3",
+   "G4"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill.",
+  "thin": false,
+  "notes": [],
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G5_Multiply_fractions_by_integers",
+    "key_title": "Multiply fractions by integers",
+    "key_slug": "g5-multiply-fractions-by-integers",
+    "ccss": [
+     "5.NF.B.4"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-understand-the-whole",
+      "lesson": "G2_Understand_the_whole",
+      "title": "Understand the whole"
+     },
+     "G3": {
+      "slug": "g3-add-two-or-more-fractions",
+      "lesson": "G3_Add_two_or_more_fractions",
+      "title": "Add two or more fractions"
+     },
+     "G4": {
+      "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+      "lesson": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+      "title": "Multiply a non-unit fraction by an integer"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G5_Multiply_fractions_by_fractions",
+    "key_title": "Multiply fractions by fractions",
+    "key_slug": "g5-multiply-fractions-by-fractions",
+    "ccss": [
+     "5.NF.B.4"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-multiplication-equal-groups",
+      "lesson": "G2_Multiplication_equal_groups",
+      "title": "Multiplication - equal groups"
+     },
+     "G3": {
+      "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+      "lesson": "G3_Divide_2digit_by_1digit_1",
+      "title": "Divide a 2-digit number by a 1-digit number (1)"
+     },
+     "G4": {
+      "slug": "g4-calculate-a-fraction-of-a-quantity",
+      "lesson": "G4_Calculate_a_fraction_of_a_quantity",
+      "title": "Calculate a fraction of a quantity"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G5_Multiplication_as_scaling",
+    "key_title": "Multiplication as scaling",
+    "key_slug": "g5-multiplication-as-scaling",
+    "ccss": [
+     "5.NF.B.5",
+     "5.NF.B.5.A",
+     "5.NF.B.5.B"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-reasoning-about-multiplication",
+      "lesson": "G2_Reasoning_about_multiplication",
+      "title": "Reasoning about multiplication"
+     },
+     "G3": {
+      "slug": "g3-7-times-table-and-division-facts",
+      "lesson": "G3_7_times_table_and_division_facts",
+      "title": "7 times-table and division facts"
+     },
+     "G4": {
+      "slug": "g4-multiplicative-comparison-times-as-many",
+      "lesson": "G4_Multiplicative_comparison_times_as_many",
+      "title": "Multiplicative comparison: times as many"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G5_Divide_a_fraction_by_an_integer",
+    "key_title": "Divide a fraction by an integer",
+    "key_slug": "g5-divide-a-fraction-by-an-integer",
+    "ccss": [
+     "5.NF.B.7"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+      "lesson": "G2_Partition_rectangle_rows_columns_squares",
+      "title": "Partition a rectangle into rows and columns of squares"
+     },
+     "G3": {
+      "slug": "g3-equivalent-fraction-families",
+      "lesson": "G3_Equivalent_fraction_families",
+      "title": "Equivalent fraction families"
+     },
+     "G4": {
+      "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+      "lesson": "G4_Multiply_a_unit_fraction_by_an_integer",
+      "title": "Multiply a unit fraction by an integer"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 9,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G3_Add_two_or_more_fractions as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 2 of G3_7_times_table_and_division_facts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 8",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 9",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 10",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.NF.2 Part 1 12",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G5_NF_2-part1-G2-1",
+    "n": 1,
+    "ccss": [
+     "2.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.3",
+    "prompt": "All 3 parts are shaded. Complete.",
+    "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "3 thirds = 1 whole",
+    "answer_full": "3 thirds = 1 whole",
+    "points": 1,
+    "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ thirds = 1 whole",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Understand_the_whole",
+     "title": "Understand the whole",
+     "url": "/lessons/g2-understand-the-whole/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "BAR"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-understand-the-whole"
+   },
+   {
+    "id": "G5_NF_2-part1-G2-2",
+    "n": 2,
+    "ccss": [
+     "2.OA.C.4"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.C.4",
+    "prompt": "Make 6 equal groups of 5. Draw them.",
+    "form_prompt": "Make 6 equal groups of 5. Draw them. There are ___ altogether.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "30",
+    "accept": [
+     "30"
+    ],
+    "paper_answer": "5 in each circle",
+    "answer_full": "5 in each circle · 30 altogether",
+    "points": 1,
+    "help": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Make 6 equal groups of 5. Draw them.\" Point to the picture. Read the answer line: \"There are blank altogether.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "There are ___ altogether.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Multiplication_equal_groups",
+     "title": "Multiplication - equal groups",
+     "url": "/lessons/g2-multiplication-equal-groups/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "rings"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "5",
+     "4": "6",
+     "12": "30"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-multiplication-equal-groups"
+   },
+   {
+    "id": "G5_NF_2-part1-G2-3",
+    "n": 3,
+    "ccss": [
+     "2.OA.C.4"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.C.4",
+    "prompt": "Write <, > or =.",
+    "form_prompt": "Write <, > or =. 2 × 4 ___ 4 × 2",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "=",
+    "accept": [
+     "="
+    ],
+    "paper_answer": "=",
+    "answer_full": "=",
+    "points": 1,
+    "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"2 × 4 blank 4 × 2\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2 × 4 ___ 4 × 2",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G2-3.png",
+    "source_lesson": {
+     "id": "G2_Reasoning_about_multiplication",
+     "title": "Reasoning about multiplication",
+     "url": "/lessons/g2-reasoning-about-multiplication/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "roomy"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "2",
+     "6": "4"
+    },
+    "grade": "G2",
+    "skill": 3,
+    "rung": "g2-reasoning-about-multiplication"
+   },
+   {
+    "id": "G5_NF_2-part1-G2-4",
+    "n": 4,
+    "ccss": [
+     "2.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.2",
+    "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+    "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 5; 10",
+    "accept": [
+     "2; 5; 10",
+     "2, 5, 10"
+    ],
+    "paper_answer": "2 rows of 5",
+    "answer_full": "2 rows of 5 · 10 squares",
+    "points": 1,
+    "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ rows ___ in each row ___ squares",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G2-4.png",
+    "source_lesson": {
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "rect_grid"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 4,
+    "rung": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   },
+   {
+    "id": "G5_NF_2-part1-G3-1",
+    "n": 5,
+    "ccss": [
+     "3.NF.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.NF.A.1",
+    "prompt": "Add 1/5 + 2/5.",
+    "form_prompt": "Add 1/5 + 2/5.",
+    "form": "as on paper",
+    "kind": "fraction",
+    "choices": [],
+    "answer": "3/5",
+    "accept": [
+     "3/5"
+    ],
+    "paper_answer": "3/5",
+    "answer_full": "3/5",
+    "points": 1,
+    "help": "Say: \"Add 1/5 + 2/5.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Add 1/5 + 2/5.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Add_two_or_more_fractions",
+     "title": "Add two or more fractions",
+     "url": "/lessons/g3-add-two-or-more-fractions/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "pic"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-add-two-or-more-fractions"
+   },
+   {
+    "id": "G5_NF_2-part1-G3-2",
+    "n": 6,
+    "ccss": [
+     "3.OA.B.5"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.B.5",
+    "prompt": "Partition 63. Then divide by 3.",
+    "form_prompt": "Partition 63. Then divide by 3.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "60 and 3",
+    "accept": [
+     "60 and 3"
+    ],
+    "paper_answer": "60 and 3",
+    "answer_full": "60 and 3. 20 + 1 = 21",
+    "points": 1,
+    "help": "Say: \"Partition 63. Then divide by 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Partition 63. Then divide by 3.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Divide_2digit_by_1digit_1",
+     "title": "Divide a 2-digit number by a 1-digit number (1)",
+     "url": "/lessons/g3-divide-a-2-digit-number-by-a-1-digit-number-1/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pwd"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   },
+   {
+    "id": "G5_NF_2-part1-G3-3",
+    "n": 7,
+    "ccss": [
+     "3.OA.B.6",
+     "3.OA.C.7"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.B.6 · 3.OA.C.7",
+    "prompt": "Write the fact family.",
+    "form_prompt": "Write the fact family. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "35; 5; 5; 5",
+    "answer_full": "35; 5; 5; 5",
+    "points": 1,
+    "help": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Read the answer line: \"5 × 7 = blank 7 × blank = 35 35 ÷ 7 = blank 35 ÷ blank = 7\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "5 × 7 = ___ 7 × ___ = 35 35 ÷ 7 = ___ 35 ÷ ___ = 7",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G3-3.png",
+    "source_lesson": {
+     "id": "G3_7_times_table_and_division_facts",
+     "title": "7 times-table and division facts",
+     "url": "/lessons/g3-7-times-table-and-division-facts/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "num_cards"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 3,
+    "rung": "g3-7-times-table-and-division-facts"
+   },
+   {
+    "id": "G5_NF_2-part1-G3-4",
+    "n": 8,
+    "ccss": [
+     "3.NF.A.3.B"
+    ],
+    "review": false,
+    "ccss_label": "3.NF.A.3.B",
+    "prompt": "Split each third into 3 equal parts. Complete.",
+    "form_prompt": "Split each third into 3 equal parts. Complete.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "2/3 = 6/9",
+    "accept": [
+     "2/3 = 6/9"
+    ],
+    "paper_answer": "2/3 = 6/9",
+    "answer_full": "2/3 = 6/9",
+    "points": 1,
+    "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G3-4.png",
+    "source_lesson": {
+     "id": "G3_Equivalent_fraction_families",
+     "title": "Equivalent fraction families",
+     "url": "/lessons/g3-equivalent-fraction-families/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 4,
+    "rung": "g3-equivalent-fraction-families"
+   },
+   {
+    "id": "G5_NF_2-part1-G4-1",
+    "n": 9,
+    "ccss": [
+     "4.NF.B.4"
+    ],
+    "review": false,
+    "ccss_label": "4.NF.B.4",
+    "prompt": "Use the bar. Complete.",
+    "form_prompt": "Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "6/7",
+    "accept": [
+     "6/7"
+    ],
+    "paper_answer": "6/7",
+    "answer_full": "6/7",
+    "points": 1,
+    "help": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2/7 × 3 = ___ /",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G4-1.png",
+    "source_lesson": {
+     "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+     "title": "Multiply a non-unit fraction by an integer",
+     "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "frac_lots"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 1,
+    "rung": "g4-multiply-a-non-unit-fraction-by-an-integer"
+   },
+   {
+    "id": "G5_NF_2-part1-G4-2",
+    "n": 10,
+    "ccss": [
+     "4.NF.B.4"
+    ],
+    "review": false,
+    "ccss_label": "4.NF.B.4",
+    "prompt": "Find 1/3 of 18.",
+    "form_prompt": "Find 1/3 of 18. 1/3 of 18 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "6",
+    "accept": [
+     "6"
+    ],
+    "paper_answer": "6",
+    "answer_full": "6",
+    "points": 1,
+    "help": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "1/3 of 18 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G4-2.png",
+    "source_lesson": {
+     "id": "G4_Calculate_a_fraction_of_a_quantity",
+     "title": "Calculate a fraction of a quantity",
+     "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "share_bar"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 2,
+    "rung": "g4-calculate-a-fraction-of-a-quantity"
+   },
+   {
+    "id": "G5_NF_2-part1-G4-3",
+    "n": 11,
+    "ccss": [
+     "4.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "4.OA.A.1",
+    "prompt": "20 = 4 × 5. Write two sentences.",
+    "form_prompt": "20 = 4 × 5. Write two sentences. 20 is (a) ___ times as many as 5. 20 is (b) ___ times as many as 4. Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "4; 5",
+    "accept": [
+     "4; 5",
+     "4, 5"
+    ],
+    "paper_answer": "20 is 4 times as many as 5",
+    "answer_full": "20 is 4 times as many as 5. 20 is 5 times as many as 4.",
+    "points": 1,
+    "help": "Say: \"20 = 4 × 5. Write two sentences.\" Read the answer line: \"20 is blank times as many as 5. 20 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"20 = 4 × 5. Write two sentences.\" Read the answer line: \"20 is blank times as many as 5. 20 is blank times as many as 4.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "20 is ___ times as many as 5. 20 is ___ times as many as 4.",
+    "scoring": "teacher",
+    "picture": false,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G4-3.png",
+    "source_lesson": {
+     "id": "G4_Multiplicative_comparison_times_as_many",
+     "title": "Multiplicative comparison: times as many",
+     "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
+     "week": "W00",
+     "problem": "You Do 4",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "4",
+     "7": "5",
+     "42": "20"
+    },
+    "grade": "G4",
+    "skill": 3,
+    "rung": "g4-multiplicative-comparison-times-as-many"
+   },
+   {
+    "id": "G5_NF_2-part1-G4-4",
+    "n": 12,
+    "ccss": [
+     "4.NF.B.4"
+    ],
+    "review": false,
+    "ccss_label": "4.NF.B.4",
+    "prompt": "Write the multiplication.",
+    "form_prompt": "Write the multiplication.",
+    "form": "as on paper",
+    "kind": "fraction",
+    "choices": [],
+    "answer": "4/7",
+    "accept": [
+     "4/7"
+    ],
+    "paper_answer": "4/7",
+    "answer_full": "4/7",
+    "points": 1,
+    "help": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-fractions-b/img/G5_NF_2-part1-G4-4.png",
+    "source_lesson": {
+     "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+     "title": "Multiply a unit fraction by an integer",
+     "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "BAR"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 4,
+    "rung": "g4-multiply-a-unit-fraction-by-an-integer"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (1557)
+## Rephrased (1554)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -51,8 +51,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g2-oa | domain-post 5 | Is 8 odd or even? Write the doubles fact. | Is 8 odd or even? Write the doubles fact. 8 is odd even 8 = (a) ___ + (b) ___ Type the answers in order, with a ; between them. | 4; 4 |
 | domain-g2-oa | domain-post 6 | 18 is even. Write it as a doubles fact. | 18 is even. Write it as a doubles fact. 18 = (a) ___ + (b) ___ Type the answers in order, with a ; between them. | 9; 9 |
 | domain-g2-oa | domain-post 8 | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them. | 45 |
-| domain-g3-g | domain-pre 4 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
-| domain-g3-g | domain-post 4 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
+| domain-g3-g | domain-pre 5 | Circle all the triangles. | Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | A; C; E |
+| domain-g3-g | domain-post 5 | Circle all the isosceles triangles. | Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them. | A and C |
 | domain-g3-md | domain-pre 4 | Find each area. Then write <, > or =. | Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them. | 9 and 7 |
 | domain-g3-nbt | domain-pre 3 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 782 |
 | domain-g3-nbt | domain-pre 4 | Complete the column addition. | Complete the column addition. How many do you complete? Type the number. | 822 |
@@ -77,17 +77,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g4-g | domain-post 7 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
 | domain-g4-g | domain-post 8 | Complete the 2 rules for a regular polygon. | Complete the 2 rules for a regular polygon. All the sides are (a) ___ . All the angles are (b) ___ . Type the answers in order, with a ; between them. | equal; equal |
 | domain-g4-g | domain-post 9 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
-| domain-g4-md | domain-pre 1 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 5; 4; 20; 20 |
-| domain-g4-md | domain-pre 5 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
-| domain-g4-md | domain-pre 10 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 3 |
-| domain-g4-md | domain-pre 14 | Complete the table. | Complete the table. How many do you complete? Type the number. | 24 |
-| domain-g4-md | domain-pre 16 | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them. | 1; 17 |
-| domain-g4-md | domain-post 1 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 8; 5; 40; 40 |
-| domain-g4-md | domain-post 2 | Find the area. Split the shape into A and B. | Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them. | 24; 12; 36 |
-| domain-g4-md | domain-post 6 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
-| domain-g4-md | domain-post 10 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 6 |
-| domain-g4-md | domain-post 11 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 5; 4 |
-| domain-g4-md | domain-post 14 | Complete the table. | Complete the table. How many do you complete? Type the number. | 64 |
+| domain-g4-md | domain-pre 3 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 5; 4; 20; 20 |
+| domain-g4-md | domain-pre 7 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
+| domain-g4-md | domain-pre 12 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 3 |
+| domain-g4-md | domain-pre 16 | Complete the table. | Complete the table. How many do you complete? Type the number. | 24 |
+| domain-g4-md | domain-pre 18 | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them. | 1; 17 |
+| domain-g4-md | domain-post 2 | Draw the arrow after a quarter turn clockwise. | Draw the arrow after a quarter turn clockwise. Which one? Type left, middle or right. | right |
+| domain-g4-md | domain-post 3 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 8; 5; 40; 40 |
+| domain-g4-md | domain-post 4 | Find the area. Split the shape into A and B. | Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them. | 24; 12; 36 |
+| domain-g4-md | domain-post 8 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
+| domain-g4-md | domain-post 12 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 6 |
+| domain-g4-md | domain-post 13 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 5; 4 |
+| domain-g4-md | domain-post 16 | Complete the table. | Complete the table. How many do you complete? Type the number. | 64 |
 | domain-g4-nbt | domain-pre 2 | Order from smallest to greatest: 51,500 · 8,550 · 58,000 | Order from smallest to greatest: 51,500 · 8,550 · 58,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 8; 550; 51 |
 | domain-g4-nbt | domain-pre 7 | Complete the fact family. | Complete the fact family. 2,800 + 2,200 = (a) ___ 5,000 − 2,200 = (b) ___ Type the answers in order, with a ; between them. | 5,000; 2,800 |
 | domain-g4-nbt | domain-pre 13 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
@@ -115,9 +116,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g4-oa | domain-post 5 | How many times as many? | How many times as many? 42 ÷ 6 = (a) ___ 42 is (b) ___ times as many as 6. Type the answers in order, with a ; between them. | 7.; 7 |
 | domain-g4-oa | domain-post 6 | Find 11 × 99. Use 11 × 100 first. | Find 11 × 99. Use 11 × 100 first. 11 × 100 = (a) ___ (b) ___ − 11 = (c) ___ Type the answers in order, with a ; between them. | 1,100; 1,100; 1,089 |
 | domain-g4-oa | domain-post 7 | 4 children share 96 stickers. How many each? | 4 children share 96 stickers. How many each? 96 ÷ 4 = (a) ___ Answer: (b) ___ stickers Type the answers in order, with a ; between them. | 96; 24 |
-| domain-g5-g | domain-pre 2 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
-| domain-g5-g | domain-post 3 | Find how much the plant grew from week 1 to week 4. | Find how much the plant grew from week 1 to week 4. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 9; 4; 5 |
-| domain-g5-g | domain-post 5 | Complete the scale. | Complete the scale. 0, 20, 40, (a) ___ , (b) ___ , 100 Type the answers in order, with a ; between them. | 60; 80 |
+| domain-g5-g | domain-pre 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
 | domain-g5-md | domain-pre 5 | Draw a solid with a volume of 21 unit cubes. | Draw a solid with a volume of 21 unit cubes. Which one? Type top or bottom. | top |
 | domain-g5-md | domain-post 5 | Draw a solid with a volume of 31 unit cubes. | Draw a solid with a volume of 31 unit cubes. Which one? Type top or bottom. | top |
 | domain-g5-nbt | domain-pre 3 | Find 63 × 99. Use 63 × 100, then adjust. | Find 63 × 99. Use 63 × 100, then adjust. 63 × 100 = (a) ___ (b) ___ − 63 = (c) ___ Type the answers in order, with a ; between them. | 6,237 |
@@ -480,58 +479,56 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-addition-and-subtraction | priority-post 5 | Complete the fact family. | Complete the fact family. 1,600 + 1,400 = (a) ___ 3,000 − 1,400 = (b) ___ Type the answers in order, with a ; between them. | 3,000; 1,600 |
 | g4-addition-and-subtraction | priority-post 6 | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them. | 82; 41 |
 | g4-addition-and-subtraction | essential-post 5 | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. | A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left. Pages read = (a) ___ Pages left = (b) ___ Type the answers in order, with a ; between them. | 82; 41 |
+| g4-converting-units | standard-pre 1 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
 | g4-converting-units | standard-pre 3 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
-| g4-converting-units | standard-pre 5 | Complete the table. | Complete the table. What is the missing number? Type the number. | 24 |
 | g4-converting-units | standard-pre 8 | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them. | 1; 17 |
 | g4-converting-units | standard-post 4 | Convert 45 days to weeks and days. | Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them. | 6; 3 |
-| g4-converting-units | standard-post 5 | Complete the table. | Complete the table. What is the missing number? Type the number. | 64 |
+| g4-converting-units | priority-pre 1 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
 | g4-converting-units | priority-pre 3 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
-| g4-converting-units | priority-pre 5 | Complete the table. | Complete the table. What is the missing number? Type the number. | 24 |
 | g4-converting-units | priority-pre 8 | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them. | 1; 17 |
 | g4-converting-units | priority-post 4 | Convert 45 days to weeks and days. | Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them. | 6; 3 |
-| g4-converting-units | priority-post 5 | Complete the table. | Complete the table. What is the missing number? Type the number. | 64 |
-| g4-converting-units | essential-pre 3 | Write the length of the pencil. | Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them. | 6; 60 |
-| g4-converting-units | essential-pre 6 | Complete the table. | Complete the table. What is the missing number? Type the number. | 24 |
+| g4-converting-units | essential-pre 1 | Show the data on the line plot. | Show the data on the line plot. How many do you show? Type the number. | 1 |
+| g4-converting-units | essential-pre 6 | Complete the table. | Complete the table. How many do you complete? Type the number. | 24 |
 | g4-converting-units | essential-pre 8 | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them. | 1; 17 |
 | g4-converting-units | essential-post 4 | Convert 45 days to weeks and days. | Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them. | 6; 3 |
-| g4-converting-units | essential-post 6 | Complete the table. | Complete the table. What is the missing number? Type the number. | 64 |
+| g4-converting-units | essential-post 6 | Complete the table. | Complete the table. How many do you complete? Type the number. | 64 |
 | g4-decimals-tenths-and-hundredths | standard-pre 2 | Each small square is 1 hundredth. Write the shaded part as a decimal. | Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them. | 8; 0.08 |
-| g4-decimals-tenths-and-hundredths | standard-pre 5 | Write 4/100 as a decimal. Write 0.08 as a fraction. | Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 0.04; 8/100 |
+| g4-decimals-tenths-and-hundredths | standard-pre 5 | Write 4/100 as a decimal. Write 0.08 as a fraction. | Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 0.04 and 8/100 |
 | g4-decimals-tenths-and-hundredths | standard-pre 8 | Write 1/4 and 3/5 as decimals. | Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them. | 0.25; 0.6 |
-| g4-decimals-tenths-and-hundredths | standard-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them. | 0.02; 4/100 |
-| g4-decimals-tenths-and-hundredths | standard-post 7 | Complete. | Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them. | 4; 0.4 |
-| g4-decimals-tenths-and-hundredths | standard-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them. | 80; 0.8 |
+| g4-decimals-tenths-and-hundredths | standard-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them. | 0.02 and 4/100 |
+| g4-decimals-tenths-and-hundredths | standard-post 7 | Complete. | Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them. | 4/10 = 0.4 |
+| g4-decimals-tenths-and-hundredths | standard-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them. | 80/100 = 0.8 |
 | g4-decimals-tenths-and-hundredths | priority-pre 2 | Each small square is 1 hundredth. Write the shaded part as a decimal. | Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them. | 8; 0.08 |
-| g4-decimals-tenths-and-hundredths | priority-pre 5 | Write 4/100 as a decimal. Write 0.08 as a fraction. | Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 0.04; 8/100 |
+| g4-decimals-tenths-and-hundredths | priority-pre 5 | Write 4/100 as a decimal. Write 0.08 as a fraction. | Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 0.04 and 8/100 |
 | g4-decimals-tenths-and-hundredths | priority-pre 8 | Write 1/4 and 3/5 as decimals. | Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them. | 0.25; 0.6 |
-| g4-decimals-tenths-and-hundredths | priority-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them. | 0.02; 4/100 |
-| g4-decimals-tenths-and-hundredths | priority-post 7 | Complete. | Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them. | 4; 0.4 |
-| g4-decimals-tenths-and-hundredths | priority-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them. | 80; 0.8 |
+| g4-decimals-tenths-and-hundredths | priority-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them. | 0.02 and 4/100 |
+| g4-decimals-tenths-and-hundredths | priority-post 7 | Complete. | Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them. | 4/10 = 0.4 |
+| g4-decimals-tenths-and-hundredths | priority-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them. | 80/100 = 0.8 |
 | g4-decimals-tenths-and-hundredths | essential-pre 2 | Each small square is 1 hundredth. Write the shaded part as a decimal. | Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them. | 8; 0.08 |
-| g4-decimals-tenths-and-hundredths | essential-pre 5 | Write 4/100 as a decimal. Write 0.08 as a fraction. | Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 0.04; 8/100 |
+| g4-decimals-tenths-and-hundredths | essential-pre 5 | Write 4/100 as a decimal. Write 0.08 as a fraction. | Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 0.04 and 8/100 |
 | g4-decimals-tenths-and-hundredths | essential-pre 8 | Write 1/4 and 3/5 as decimals. | Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them. | 0.25; 0.6 |
-| g4-decimals-tenths-and-hundredths | essential-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them. | 0.02; 4/100 |
-| g4-decimals-tenths-and-hundredths | essential-post 7 | Complete. | Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them. | 4; 0.4 |
-| g4-decimals-tenths-and-hundredths | essential-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them. | 80; 0.8 |
+| g4-decimals-tenths-and-hundredths | essential-post 5 | Write 2/100 as a decimal. Write 0.04 as a fraction. | Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them. | 0.02 and 4/100 |
+| g4-decimals-tenths-and-hundredths | essential-post 7 | Complete. | Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them. | 4/10 = 0.4 |
+| g4-decimals-tenths-and-hundredths | essential-post 8 | Complete. | Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them. | 80/100 = 0.8 |
 | g4-fractions-b | standard-pre 2 | Use the bar. Complete. | Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them. | 6/7 |
-| g4-fractions-b | standard-pre 3 | Multiply 1 1/9 × 4. Partition first. | Multiply 1 1/9 × 4. Partition first. 1 1/9 × 4 = (a) ___ (b) ___ / Type the answers in order, with a ; between them. | 4; 4/9 |
+| g4-fractions-b | standard-pre 3 | Multiply 1 1/9 × 4. Partition first. | Multiply 1 1/9 × 4. Partition first. 1 1/9 × 4 = (a) ___ (b) ___ / Type the answers in order, with a ; between them. | 4 4/9 |
 | g4-fractions-b | standard-pre 7 | Use the bar model. Complete. | Use the bar model. Complete. 1/3 of 12 = (a) ___ 1/3 × 12 = (b) ___ Type the answers in order, with a ; between them. | 4; 4 |
 | g4-fractions-b | standard-post 2 | Multiply. | Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them. | 8/9 |
-| g4-fractions-b | standard-post 3 | Multiply 1 1/6 × 4. Partition first. | Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = (a) ___ (b) ___ / Type the answers in order, with a ; between them. | 4; 4/6 |
+| g4-fractions-b | standard-post 3 | Multiply 1 1/6 × 4. Partition first. | Multiply 1 1/6 × 4. Partition first. 1 1/6 × 4 = (a) ___ (b) ___ / Type the answers in order, with a ; between them. | 4 4/6 |
 | g4-fractions-b | standard-post 4 | Find 3/4 of 24. | Find 3/4 of 24. 1/4 of 24 = (a) ___ 3/4 of 24 = (b) ___ Type the answers in order, with a ; between them. | 6; 18 |
 | g4-fractions-b | standard-post 6 | 2/3 of a number is 30. Find the whole. | 2/3 of a number is 30. Find the whole. 1 part = (a) ___ The whole is (b) ___ Type the answers in order, with a ; between them. | 15; 45 |
 | g4-fractions-b | standard-post 7 | Use the bar model. Complete. | Use the bar model. Complete. 1/5 of 30 = (a) ___ 1/5 × 30 = (b) ___ Type the answers in order, with a ; between them. | 6; 6 |
 | g4-fractions-b | priority-pre 3 | Use the bar. Complete. | Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them. | 6/7 |
 | g4-fractions-b | priority-pre 4 | Multiply. | Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them. | 8/9 |
 | g4-fractions-b | priority-pre 6 | Find 3/4 of 24. | Find 3/4 of 24. 1/4 of 24 = (a) ___ 3/4 of 24 = (b) ___ Type the answers in order, with a ; between them. | 6; 18 |
-| g4-fractions-b | priority-post 3 | Multiply. Write a mixed number. | Multiply. Write a mixed number. 4/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 12/5; 2; 2/5 |
-| g4-fractions-b | priority-post 4 | Jump 3 times. Each jump is 3/5. Write a mixed number. | Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 9/5; 1; 4/5 |
+| g4-fractions-b | priority-post 3 | Multiply. Write a mixed number. | Multiply. Write a mixed number. 4/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 12/5 = 2 2/5 |
+| g4-fractions-b | priority-post 4 | Jump 3 times. Each jump is 3/5. Write a mixed number. | Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 9/5 = 1 4/5 |
 | g4-fractions-b | priority-post 7 | Find 4/5 of 40. | Find 4/5 of 40. 40 ÷ 5 = (a) ___ 4/5 of 40 = (b) ___ Type the answers in order, with a ; between them. | 8; 32 |
 | g4-fractions-b | essential-pre 3 | Use the bar. Complete. | Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them. | 6/7 |
 | g4-fractions-b | essential-pre 4 | Multiply. | Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them. | 8/9 |
 | g4-fractions-b | essential-pre 6 | Find 3/4 of 24. | Find 3/4 of 24. 1/4 of 24 = (a) ___ 3/4 of 24 = (b) ___ Type the answers in order, with a ; between them. | 6; 18 |
-| g4-fractions-b | essential-post 3 | Multiply. Write a mixed number. | Multiply. Write a mixed number. 4/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 12/5; 2; 2/5 |
-| g4-fractions-b | essential-post 4 | Jump 3 times. Each jump is 3/5. Write a mixed number. | Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 9/5; 1; 4/5 |
+| g4-fractions-b | essential-post 3 | Multiply. Write a mixed number. | Multiply. Write a mixed number. 4/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 12/5 = 2 2/5 |
+| g4-fractions-b | essential-post 4 | Jump 3 times. Each jump is 3/5. Write a mixed number. | Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 9/5 = 1 4/5 |
 | g4-fractions-b | essential-post 7 | Find 4/5 of 40. | Find 4/5 of 40. 40 ÷ 5 = (a) ___ 4/5 of 40 = (b) ___ Type the answers in order, with a ; between them. | 8; 32 |
 | g4-multiplication-and-division-a | standard-pre 3 | Look at the array. Complete. | Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them. | 3; 5; 3; 5 |
 | g4-multiplication-and-division-a | standard-pre 4 | Is 14 a prime number? | Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them. | 1; 2; 7; 14 |
@@ -587,9 +584,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-operations-and-algebra | essential-pre 9 | 17 children. A tent sleeps 3. How many tents are needed? | 17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them. | 17 ÷ 3 = 5 r 2 |
 | g4-operations-and-algebra | essential-post 7 | 4 children share 25 pencils. How many are left over? | 4 children share 25 pencils. How many are left over? 25 ÷ 4 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ left over Type the answers in order, with a ; between them. | 25 ÷ 4 = 6 r 1 |
 | g4-operations-and-algebra | essential-post 8 | 51 people come to a party. A table seats 6. How many tables are needed? | 51 people come to a party. A table seats 6. How many tables are needed? 51 ÷ 6 = (a) ___ Answer: (b) ___ tables Type the answers in order, with a ; between them. | 51 ÷ 6 = 8 r 3 |
-| g4-perimeter-and-area | standard-pre 4 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 6; 5; 30; 30 |
-| g4-perimeter-and-area | standard-post 4 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 8; 5; 40; 40 |
-| g4-perimeter-and-area | standard-post 5 | Find the area. Split the shape into A and B. | Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them. | 24; 12; 36 |
+| g4-perimeter-and-area | standard-pre 3 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 6; 5; 30; 30 |
+| g4-perimeter-and-area | standard-pre 4 | A garden is 10 m long and 4 m wide. Find the area. | A garden is 10 m long and 4 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them. | 10; 4; 40; 40 |
+| g4-perimeter-and-area | standard-pre 6 | Find the area. Split the shape into A and B. | Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them. | 24; 12; 36 |
+| g4-perimeter-and-area | standard-post 3 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 8; 5; 40; 40 |
+| g4-perimeter-and-area | standard-post 4 | A garden is 10 m long and 2 m wide. Find the area. | A garden is 10 m long and 2 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them. | 10; 2; 20; 20 |
+| g4-perimeter-and-area | standard-post 8 | Find the area. 2 half squares make 1 whole square. | Find the area. 2 half squares make 1 whole square. whole: (a) ___ halves: (b) ___ Area = (c) ___ cm² Type the answers in order, with a ; between them. | 3 whole squares |
 | g4-perimeter-and-area | priority-pre 3 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 6; 5; 30; 30 |
 | g4-perimeter-and-area | priority-pre 4 | A garden is 10 m long and 4 m wide. Find the area. | A garden is 10 m long and 4 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them. | 10; 4; 40; 40 |
 | g4-perimeter-and-area | priority-pre 6 | Find the area. Split the shape into A and B. | Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them. | 24; 12; 36 |
@@ -616,40 +616,34 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-place-value | essential-pre 8 | Find 3 × 20. | Find 3 × 20. 3 × 2 tens = (a) ___ tens 3 × 20 = (b) ___ Type the answers in order, with a ; between them. | 6; 60 |
 | g4-place-value | essential-post 2 | Complete. | Complete. 1,000 less than 30,417 is (a) ___ . (b) ___ is 10 less than 30,417. Type the answers in order, with a ; between them. | 29,417; 30,407 |
 | g4-place-value | essential-post 8 | Find 70 × 60. | Find 70 × 60. 7 × 6 = (a) ___ 7 tens × 6 tens = (b) ___ hundreds 70 × 60 = (c) ___ Type the answers in order, with a ; between them. | 42; 42; 4,200 |
-| g4-shape | standard-post 6 | Count the faces, edges and vertices of the triangular pyramid. | Count the faces, edges and vertices of the triangular pyramid. faces (a) ___ edges (b) ___ vertices (c) ___ Type the answers in order, with a ; between them. | 4; 6; 4 |
-| g4-shape | standard-post 7 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; 32 |
-| g4-shape | priority-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; 32 |
-| g4-shape | essential-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; 32 |
+| g4-position-and-direction | standard-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
+| g4-position-and-direction | priority-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
+| g4-position-and-direction | essential-pre 3 | Draw the line of symmetry. | Draw the line of symmetry. How many do you draw? Type the number. | 1 |
+| g4-shape | standard-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
+| g4-shape | priority-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
+| g4-shape | essential-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
 | g4-statistics | standard-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | g4-statistics | standard-pre 6 | Find a and b. | Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them. | 13; 20 |
-| g4-statistics | priority-pre 1 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
-| g4-statistics | essential-pre 1 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
+| g4-statistics | priority-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
+| g4-statistics | essential-pre 3 | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. | A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them. | 2; 16 |
 | g4-volume | standard-pre 2 | Read the jug. The jug holds 1,000 mL when full. | Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them. | 500; 1,000 |
 | g4-volume | standard-post 2 | Read the jug. The jug holds 1,000 mL when full. | Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them. | 900; 1,000 |
-| g5-area-perimeter-and-volume | standard-pre 3 | Find the area and the perimeter. | Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 28; 22 |
-| g5-area-perimeter-and-volume | standard-pre 4 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 4; 8 |
-| g5-area-perimeter-and-volume | standard-pre 6 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
-| g5-area-perimeter-and-volume | standard-post 3 | Find the area and the perimeter of the rectilinear shape. | Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 39; 28 |
-| g5-area-perimeter-and-volume | standard-post 4 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 6; 9 |
-| g5-area-perimeter-and-volume | standard-post 6 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
-| g5-area-perimeter-and-volume | priority-pre 2 | Find the area and the perimeter. | Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 28; 22 |
-| g5-area-perimeter-and-volume | priority-pre 3 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 4; 8 |
-| g5-area-perimeter-and-volume | priority-pre 5 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
-| g5-area-perimeter-and-volume | priority-post 2 | Find the area and the perimeter of the rectilinear shape. | Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 39; 28 |
-| g5-area-perimeter-and-volume | priority-post 3 | Count the squares. Find the area. | Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them. | 6; 6; 9 |
-| g5-area-perimeter-and-volume | priority-post 5 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
-| g5-area-perimeter-and-volume | essential-pre 2 | Find the area and the perimeter. | Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 28; 22 |
+| g5-area-perimeter-and-volume | standard-pre 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
+| g5-area-perimeter-and-volume | standard-post 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
+| g5-area-perimeter-and-volume | priority-pre 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
+| g5-area-perimeter-and-volume | priority-post 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
 | g5-area-perimeter-and-volume | essential-pre 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 3; 2; 5; 30 |
-| g5-area-perimeter-and-volume | essential-post 2 | Find the area and the perimeter of the rectilinear shape. | Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them. | 39; 28 |
 | g5-area-perimeter-and-volume | essential-post 4 | Find the volume. | Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them. | 10; 4; 2; 80 |
-| g5-converting-units | standard-pre 2 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
-| g5-converting-units | standard-post 2 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; 1.5 m |
+| g5-converting-units | standard-pre 3 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
+| g5-converting-units | standard-pre 4 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
+| g5-converting-units | standard-post 3 | Convert. | Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them. | 2,000; 700 |
+| g5-converting-units | standard-post 4 | Convert. | Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them. | 5,000; 3,000 |
 | g5-converting-units | priority-pre 3 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
-| g5-converting-units | priority-pre 4 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; 1.5 m |
+| g5-converting-units | priority-pre 4 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
 | g5-converting-units | priority-post 3 | Convert. | Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them. | 2,000; 700 |
 | g5-converting-units | priority-post 4 | Convert. | Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them. | 5,000; 3,000 |
 | g5-converting-units | essential-pre 1 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
-| g5-converting-units | essential-pre 2 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; 1.5 m |
+| g5-converting-units | essential-pre 2 | Which is greater: 15 cm or 1.5 m? Show how you know. | Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them. | 150; . 1.5 m |
 | g5-converting-units | essential-post 1 | Convert. | Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them. | 2,000; 700 |
 | g5-converting-units | essential-post 2 | Convert. | Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them. | 5,000; 3,000 |
 | g5-decimals | standard-pre 2 | Complete the sentences. | Complete the sentences. Tens: (a) ___ Ones: (b) ___ Tenths: (c) ___ Hundredths: (d) ___ Thousandths: (e) ___ The number is (f) ___ . Type the answers in order, with a ; between them. | 1; 4; 0; 6; 2; 14.062 |
@@ -670,24 +664,24 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-four-operations | essential-pre 6 | Use a part-whole model: 868 ÷ 4. | Use a part-whole model: 868 ÷ 4. 800 ÷ 4 = (a) ___ 68 ÷ 4 = (b) ___ 868 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 200; 17; 217 |
 | g5-four-operations | essential-post 2 | Find 73 × 99. Use 73 × 100, then adjust. | Find 73 × 99. Use 73 × 100, then adjust. 73 × 100 = (a) ___ (b) ___ − 73 = (c) ___ Type the answers in order, with a ; between them. | 7,227 |
 | g5-four-operations | essential-post 6 | Use a part-whole model: 636 ÷ 6. | Use a part-whole model: 636 ÷ 6. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
-| g5-fractions-and-decimals | standard-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ / 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 8/10; 8/100 |
-| g5-fractions-and-decimals | standard-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 53/100; 0.53 |
-| g5-fractions-and-decimals | standard-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 3/9; 6/10 |
-| g5-fractions-and-decimals | standard-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them. | 6/10; 6/100 |
-| g5-fractions-and-decimals | standard-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 13/100; 0.13 |
-| g5-fractions-and-decimals | standard-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 4/9; 5/10 |
-| g5-fractions-and-decimals | priority-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ / 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 8/10; 8/100 |
-| g5-fractions-and-decimals | priority-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 53/100; 0.53 |
-| g5-fractions-and-decimals | priority-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 3/9; 6/10 |
-| g5-fractions-and-decimals | priority-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them. | 6/10; 6/100 |
-| g5-fractions-and-decimals | priority-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 13/100; 0.13 |
-| g5-fractions-and-decimals | priority-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 4/9; 5/10 |
-| g5-fractions-and-decimals | essential-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ / 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 8/10; 8/100 |
-| g5-fractions-and-decimals | essential-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 53/100; 0.53 |
-| g5-fractions-and-decimals | essential-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 3/9; 6/10 |
-| g5-fractions-and-decimals | essential-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them. | 6/10; 6/100 |
-| g5-fractions-and-decimals | essential-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 13/100; 0.13 |
-| g5-fractions-and-decimals | essential-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 4/9; 5/10 |
+| g5-fractions-and-decimals | standard-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ / 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 8/10 |
+| g5-fractions-and-decimals | standard-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 53/100 = 0.53 |
+| g5-fractions-and-decimals | standard-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 3/9 |
+| g5-fractions-and-decimals | standard-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them. | 6/10 |
+| g5-fractions-and-decimals | standard-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 13/100 = 0.13 |
+| g5-fractions-and-decimals | standard-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 4/9 |
+| g5-fractions-and-decimals | priority-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ / 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 8/10 |
+| g5-fractions-and-decimals | priority-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 53/100 = 0.53 |
+| g5-fractions-and-decimals | priority-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 3/9 |
+| g5-fractions-and-decimals | priority-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them. | 6/10 |
+| g5-fractions-and-decimals | priority-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 13/100 = 0.13 |
+| g5-fractions-and-decimals | priority-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 4/9 |
+| g5-fractions-and-decimals | essential-pre 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.8 = (a) ___ / 0.08 = (b) ___ / Type the answers in order, with a ; between them. | 8/10 |
+| g5-fractions-and-decimals | essential-pre 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 53/100 = 0.53 |
+| g5-fractions-and-decimals | essential-pre 3 | Write each division as a fraction. | Write each division as a fraction. 3 ÷ 9 = (a) ___ / 6 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 3/9 |
+| g5-fractions-and-decimals | essential-post 1 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.6 = (a) ___ / 0.06 = (b) ___ / Type the answers in order, with a ; between them. | 6/10 |
+| g5-fractions-and-decimals | essential-post 2 | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. | Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. (a) ___ / = (b) ___ Type the answers in order, with a ; between them. | 13/100 = 0.13 |
+| g5-fractions-and-decimals | essential-post 3 | Write each division as a fraction. | Write each division as a fraction. 4 ÷ 9 = (a) ___ / 5 ÷ 10 = (b) ___ / Type the answers in order, with a ; between them. | 4/9 |
 | g5-fractions-b | standard-pre 4 | Find the answer. | Find the answer. 8/41 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them. | 2/41 |
 | g5-fractions-b | standard-pre 5 | Find the answer. | Find the answer. 3/5 ÷ 4 = (a) ___ / Type the answers in order, with a ; between them. | 3/20 |
 | g5-fractions-b | standard-pre 6 | Find the answer. | Find the answer. 2/3 ÷ 2 = (a) ___ / Type the answers in order, with a ; between them. | 1/3 |
@@ -711,6 +705,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-position-and-direction | essential-post 2 | A point is on the y-axis, 4 up. Write its coordinates. | A point is on the y-axis, 4 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 4 |
 | g5-ratio | standard-pre 2 | Link 3 and 9 in 2 ways. | Link 3 and 9 in 2 ways. 9 is (a) ___ more than 3. 9 is (b) ___ times the size of 3. Type the answers in order, with a ; between them. | 6; 3 |
 | g5-ratio | standard-post 3 | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
+| g5-shape | standard-pre 2 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
+| g5-shape | priority-pre 2 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
+| g5-shape | essential-pre 2 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
 | k-addition-and-subtraction-within-10 | standard-pre 1 | The parts are 2 and 5. Write the number sentence. | The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 5; 7 |
 | k-addition-and-subtraction-within-10 | standard-pre 7 | 7 counters. 3 are taken away. Write the subtraction. | 7 counters. 3 are taken away. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 7; 3; 4 |
 | k-addition-and-subtraction-within-10 | standard-post 1 | The parts are 2 and 3. Write the number sentence. | The parts are 2 and 3. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 2; 3; 5 |
@@ -1564,7 +1561,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-g5 | rung-pre 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 25; 10; 15 |
 | rung-statistics-data-g5 | rung-postb 4 | Find how much the plant grew from week 1 to week 4. | Find how much the plant grew from week 1 to week 4. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them. | 9; 4; 5 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1133)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1131)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1614,16 +1611,20 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | domain-g4-g | domain-post 2 | Draw 3 acute angles. | 3 angles less than a right angle |
 | domain-g4-g | domain-post 5 | Draw a 50° angle. The vertex is the red dot. | An acute angle of 50° |
 | domain-g4-g | domain-post 6 | 1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines. | Parallel: same distance apart, never meet |
-| domain-g4-md | domain-post 13 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
+| domain-g4-md | domain-pre 2 | Circle the size of the turn. | half turn |
+| domain-g4-md | domain-post 1 | Circle the direction of the turn. | clockwise |
+| domain-g4-md | domain-post 15 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
 | domain-g4-nf | domain-pre 1 | Complete the equivalent fractions. | 3/4 = 6/8 and 4/9 = 20/45 |
 | domain-g4-nf | domain-post 15 | There is QR 6 and 30 dh. Write it as a decimal. | QR 6.30 |
 | domain-g4-nf | domain-post 16 | Write QR 9 and 4 dh as a decimal. | QR 9.04 |
 | domain-g4-oa | domain-pre 2 | Show the 2 steps for 13 × 300. | 1,300, then 3,900 |
 | domain-g4-oa | domain-pre 4 | 20 = 4 × 5. Finish the sentence. | 20 is 4 times as many as 5 |
 | domain-g4-oa | domain-post 2 | Show the 2 steps for 4,200 ÷ 70. | 420, then 60 |
-| domain-g5-g | domain-pre 4 | Plot the points. Join them with a ruler. | Points |
-| domain-g5-g | domain-pre 6 | Draw a line graph of the temperature. | Points 24, 27, 30, 33, 35, 34 plotted above each time and joined |
-| domain-g5-g | domain-post 6 | Plot the plant's height for each week. Join the points. The first point is done. | Points |
+| domain-g5-g | domain-pre 1 | Plot (0, 5). Label it B. | B on the y-axis at 5 |
+| domain-g5-g | domain-pre 5 | Plot the points. Join them with a ruler. | Points |
+| domain-g5-g | domain-post 1 | Plot (0, 6). Label it B. | B on the y-axis at 6 |
+| domain-g5-g | domain-post 2 | Plot the 3 points. Label them. | D |
+| domain-g5-g | domain-post 5 | Draw a line graph of the temperature. | Points 24, 27, 30, 33, 35, 34 plotted above each time and joined |
 | domain-g5-nbt | domain-pre 7 | Circle True or False. | False |
 | domain-g5-nbt | domain-post 7 | Circle True or False. | False |
 | domain-g5-oa | domain-pre 1 | Plot (0, 5). Label it B. | B on the y-axis at 5 |
@@ -1783,9 +1784,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g3-shape | priority-post 5 | Circle the name of the shape. | parallelogram |
 | g3-time | priority-post 2 | Complete the table. | 14, 28, 42 |
 | g3-time | essential-post 2 | Complete the table. | 14, 28, 42 |
-| g4-converting-units | standard-pre 1 | Show the data on the line plot. | 1/8: 1 X |
-| g4-converting-units | priority-pre 1 | Show the data on the line plot. | 1/8: 1 X |
-| g4-converting-units | essential-pre 1 | Show the data on the line plot. | 1/8: 1 X |
+| g4-converting-units | standard-post 5 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
+| g4-converting-units | priority-post 5 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
 | g4-converting-units | essential-post 5 | Complete the table. | 2 gallons = 8 quarts; 3 gallons = 12 quarts |
 | g4-decimals-tenths-and-hundredths | standard-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
 | g4-decimals-tenths-and-hundredths | priority-pre 7 | Complete the number line. | 2/4; 0.5 and 0.75 |
@@ -1805,15 +1805,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-operations-and-algebra | standard-post 2 | Complete the table. | Step 4: 16 |
 | g4-operations-and-algebra | priority-post 2 | Complete the table. | Step 4: 16 |
 | g4-operations-and-algebra | essential-post 2 | Complete the table. | Step 4: 16 |
-| g4-position-and-direction | standard-pre 3 | Draw the line of symmetry. | 1 vertical line from the top vertex |
 | g4-position-and-direction | standard-post 2 | Shade squares to make the shape symmetrical. | The mirror image below the line: each square has a partner the same number of rows below the line |
-| g4-position-and-direction | priority-pre 3 | Draw the line of symmetry. | 1 vertical line from the top vertex |
 | g4-position-and-direction | priority-post 2 | Shade squares to make the shape symmetrical. | The mirror image below the line: each square has a partner the same number of rows below the line |
-| g4-position-and-direction | essential-pre 3 | Draw the line of symmetry. | 1 vertical line from the top vertex |
 | g4-position-and-direction | essential-post 2 | Shade squares to make the shape symmetrical. | The mirror image below the line: each square has a partner the same number of rows below the line |
 | g4-shape | standard-pre 4 | Circle all the shapes with an obtuse angle. | B, D, F and H |
 | g4-shape | standard-pre 5 | Draw a 30° angle. The vertex is the red dot. | An acute angle of 30° |
-| g4-shape | standard-pre 7 | Circle regular or irregular for this hexagon. | regular |
+| g4-shape | standard-pre 6 | Circle regular or irregular for this hexagon. | regular |
 | g4-shape | standard-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | g4-shape | standard-post 4 | Circle all the acute angles. | A and C |
 | g4-shape | standard-post 5 | Draw a 40° angle. The vertex is the red dot. | An acute angle of 40° |
@@ -1841,8 +1838,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g5-position-and-direction | priority-post 1 | Write the coordinates of a point 4 across and 6 up. | (4, 6) |
 | g5-position-and-direction | essential-pre 1 | Write the coordinates of a point 4 across and 7 up. | (4, 7) |
 | g5-position-and-direction | essential-post 1 | Write the coordinates of a point 4 across and 6 up. | (4, 6) |
-| g5-shape | standard-pre 5 | Draw a line 6 cm long. Draw an angle of 60° at one end. | A 6 cm line with a 60° angle at one end |
-| g5-shape | standard-post 5 | Draw a line 8 cm long. Draw an angle of 80° at one end. | An 8 cm line with an 80° angle at one end |
 | k-addition-and-subtraction-within-10 | standard-pre 6 | Finish the subtract facts. | 7 − 4 = 3, 7 − 3 = 4 |
 | k-addition-and-subtraction-within-10 | standard-post 6 | Finish the subtract facts. | 8 − 5 = 3, 8 − 3 = 5 |
 | k-addition-and-subtraction-within-10 | priority-pre 6 | Finish the subtract facts. | 7 − 4 = 3, 7 − 3 = 4 |

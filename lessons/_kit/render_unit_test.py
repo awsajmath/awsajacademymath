@@ -804,7 +804,11 @@ def p1_plan(uid, by):
         cs = [c for c in l.codes if CODE_RE.match(c) and on_grade(c, g)]
         keys.append(dict(lesson=l, slug=s, code=RT.base_code(cs[0]) if cs else None, codes=cs))
     notes = []
-    if not keys: notes.append('no key lesson (map tag "key" or pathway critical) among the unit\'s lessons')
+    if not keys:                      # a short unit with no key lesson: its own lessons stand for its key skills
+        notes.append('no key lesson (map tag "key" or pathway critical) among the unit\'s lessons: the unit\'s lessons used')
+        for l in ls:
+            cs = [c for c in l.codes if CODE_RE.match(c) and on_grade(c, g)]
+            keys.append(dict(lesson=l, slug=T.lesson_slug(l.L), code=RT.base_code(cs[0]) if cs else None, codes=cs))
     # each key lesson's rungs: the first candidate slug per grade that makes an item
     def rungs(k, used):
         out = {}
@@ -1165,13 +1169,17 @@ def build_test(uid, tr, form, its, by, tw, untested, fc, report, part1=None):
     RT.append_notes_to_html(os.path.join(d, f'{f}-key.html'), ndoc)
     os.remove(kpdf); os.remove(npdf)
     import assessment_space as AS                  # Tim, 6 Dec: each picture centred in its box when there is room
-    for x in (f'{f}.html', f'{f}-key.html'): AS.one(os.path.join(d, x), fc, pdf=True)
+    asr = [AS.one(os.path.join(d, x), fc, pdf=True) for x in (f'{f}.html', f'{f}-key.html')]
     import check_test_layout as CL
     all_its = (p1 or []) + list(its)
     r = CL.check_one(dict(unit=uid, test=f, pdf=pdf, html=sh, pages=rep['pages'], cap=cap, design=design, rep=rep,
                           doc=doc, kdoc=kdoc, items=len(all_its), grade=GNAME[g], its=all_its))
     for x in r['findings']:            # the lesson rule "a calculation cell is mostly grid paper" is advice on a test
         if x['rule'] == 'calc' and x['level'] == 'FAIL': x['level'] = 'WARN'; x['msg'] += ' (test: WARN)'
+    for a in asr:                      # the pages as printed (after assessment_space): no answer row out of its cell
+        for pg, over in a.get('cell_over') or []:
+            lv = 'WARN' if a['file'].endswith('-key.html') and over < 1.5 else 'FAIL'     # a key's red note by a hair: WARN
+            r['findings'].append(dict(level=lv, page=pg, label='', rule='overflow', msg=f'{a["file"]}: a problem runs {over} mm past its cell'))
     words = student_words(open(os.path.join(d, f'{f}.html'), encoding='utf-8').read())
     if words: r['findings'].append(dict(level='FAIL', page=0, label='', rule='words', msg=f'student page says {", ".join(words)}'))
     report.append(r)                   # layout result only: the printed documents are freed (memory)
