@@ -3508,7 +3508,7 @@
     if (src.write) { if (src.write.goal) src.goal = src.write.goal; if (src.write.why) { src.why = 'Why? ' + src.write.why; const L = src.steps[src.steps.length - 1]; if (L) { L.ask = src.write.why; L.text = src.write.steps[src.write.steps.length - 1]; L.so = L.text; L.change = ''; } } }
     // a number line run never says "track" or "box" for the line it shows (round 6)
     try { if (it.data.model && it.data.model.kind === 'parts' && it.data.model.parts.some(p => p && p.vis === 'hops'))
-      src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\b(take|takes)\s+(?!away\b)(?=\d)/gi, (m, w) => w + ' away ').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
+      src.steps.forEach(x => { ['text', 'say'].forEach(f => { if (x[f]) x[f] = x[f].replace(/\bnumber track\b/gi, 'number line').replace(/\b(take|takes)\s+(?!away\b)(?=\d)/gi, (m, w) => w + ' away ').replace(/\bon the track\b/gi, 'on the number line').replace(/\b(\d+) box(es)?\b/gi, (m, n) => src.write ? m : n + (n === '1' ? ' jump' : ' jumps')); }); }); } catch (e) { }
     // an improper fraction or mixed number answer: the last step shows it both ways (15/4 = 3 3/4; Tim, 10 Dec), after the
     // picture and the plan are made (they do not change)
     try { const both = src.example ? '' : bothWays(ansCore(src.answer)), L = src.steps[src.steps.length - 1];
