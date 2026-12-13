@@ -15,7 +15,7 @@ const FORM = { abc: 0, box: 1, line: 2 };
 function formOf(p) { return p.choices ? 'abc' : p.line ? 'line' : 'box'; }
 const attrs = (tag) => { const o = {}; for (const m of tag.matchAll(/([\w:-]+)="([^"]*)"/g)) o[m[1]] = m[2]; return o; };
 function texts(svg) {
-  return [...String(svg).matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)].map((m) => { const a = attrs(m[1]); return { x: +a.x, y: +a.y, fs: +a['font-size'], scale: a['data-scale'] === '1', label: a['data-label'] === '1', w: m[2].replace(/&amp;/g, '&') }; });
+  return [...String(svg).matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)].map((m) => { const a = attrs(m[1]); return { x: +a.x, y: +a.y, fs: +a['font-size'], scale: a['data-scale'] === '1', label: a['data-label'] === '1', key: a['data-keylabel'] === '1', w: m[2].replace(/&amp;/g, '&') }; });
 }
 function shoelace(pts) { let a = 0; for (let i = 0; i < pts.length; i++) { const p = pts[i], q = pts[(i + 1) % pts.length]; a += p[0] * q[1] - q[0] * p[1]; } return Math.abs(a) / 2; }
 // every pictogram icon: its centre and its area
@@ -67,6 +67,7 @@ function readChart(p, H) {
     const parts = ic.some((i) => i !== keyIcon && Math.abs(i.area / keyIcon.area - 1) > 0.02);
     return { kind: 'pict', cats, vals, k, unit: parts ? k / 4 : k };
   }
+  if (/aria-label="double bar chart"/.test(svg)) return readDbar(svg, T, labels, cats, H);
   // a bar chart or a block diagram: the scale
   const sc = T.filter((t) => t.scale).map((t) => ({ v: num(t.w), x: t.x, y: t.y - (t.fs || 20) * 0.36 }));
   H.ok(sc.length >= 3, 'chart_bar: the scale has its numbers');
@@ -92,10 +93,65 @@ function readChart(p, H) {
     const end = vert ? +b.y : +b.x + +b.width, v = (end - (vert ? zero : zero)) / per;
     return Math.round(v * 100) / 100;
   });
-  const half = /stroke-dasharray/.test(svg);
+  const half = /stroke-dasharray|data-dbar="1"/.test(svg);   // a double bar lesson's chart (1 series): a bar may end halfway, no light lines
   vals.forEach((v) => H.ok(near(v, half ? step / 2 : step), 'chart_bar: every bar ends on a scale line' + (half ? ' or halfway between two' : '')));
   return { kind: 'bar', cats, vals: vals.map((v) => Math.round(v / (half ? step / 2 : step)) * (half ? step / 2 : step)), step, unit: half ? step / 2 : step };
 }
+
+// a double bar chart (charts.js drawDbar, the lesson's _yb56.dbar): the scale from the axis numbers; the key from its
+// colored squares and the names beside them; each label's two bars (the ones over it), each read against the axis and
+// named by its color in the key
+function readDbar(svg, T, labels, cats, H) {
+  const sc = T.filter((t) => t.scale).map((t) => ({ v: num(t.w), y: t.y - t.fs * 0.36, x: t.x }));
+  H.ok(sc.length >= 3 && sc.every((s) => Math.abs(s.x - sc[0].x) < 1), 'chart_dbar: the scale numbers stand in a column');
+  const per = (sc[sc.length - 1].y - sc[0].y) / (sc[sc.length - 1].v - sc[0].v);
+  H.ok(sc.every((s) => Math.abs(s.y - (sc[0].y + per * (s.v - sc[0].v))) < 0.6), 'chart_dbar: the scale numbers are evenly spaced');
+  const step = sc[1].v - sc[0].v, zero = sc[0].y - sc[0].v * per;
+  const keyR = [...svg.matchAll(/<rect\b([^>]*data-key="1"[^>]*)>/g)].map((m) => attrs(m[1]));
+  const keyT = T.filter((t) => t.key);
+  const keys = keyR.map((r) => { const t = keyT.filter((x) => x.x > +r.x + +r.width && x.x - (+r.x + +r.width) < 20 && Math.abs(x.y - (+r.y + +r.height)) < 8)[0]; return { fill: r.fill, name: t ? t.w : null }; });
+  H.ok(keys.length === 2 && keys.every((k) => k.name) && keys[0].fill !== keys[1].fill, 'chart_dbar: the key names 2 colors');
+  const bars = [...svg.matchAll(/<rect\b([^>]*data-bar="1"[^>]*)>/g)].map((m) => attrs(m[1]));
+  const slot = labels.length > 1 ? labels[1].x - labels[0].x : 100;
+  const V = [labels.map(() => 0), labels.map(() => 0)];
+  labels.forEach((l, i) => {
+    const mine = bars.filter((b) => Math.abs(+b.x + b.width / 2 - l.x) < slot / 2).sort((a, b) => a.x - b.x);
+    H.ok(mine.length === 2, 'chart_dbar: 2 bars over every label');
+    mine.forEach((b, j) => {
+      const k = keys.findIndex((x) => x.fill === b.fill);
+      H.ok(k === j, 'chart_dbar: each bar has a key color, in the key\'s order');
+      const v = (+b.y - zero) / per;
+      H.ok(Math.abs(+b.y + +b.height - zero) < 0.6, 'chart_dbar: every bar stands on 0');
+      H.ok(near(v, step / 2), 'chart_dbar: every bar ends on a line or halfway between two');
+      if (k >= 0) V[k][i] = Math.round(v / (step / 2)) * (step / 2);
+    });
+  });
+  const light = /stroke="#e3e8ef"/.test(svg);
+  return { kind: 'dbar', cats, keys: keys.map((k) => k.name), V, step, light };
+}
+function solveDbar(p, ch, H) {
+  const q = p.prompt.replace(/ (?:Circle|Write) the answer\.$/, ''), ql = q.toLowerCase();
+  const day = [...new Set(named(q, ch.cats))];
+  H.ok(day.length === 1, 'chart_dbar: the question names one label (' + q + ')');
+  const d = day[0];
+  const sn = ch.keys.map((k, j) => ({ j, i: ql.search(new RegExp('(?<![\\w-])' + k.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w-])')) })).filter((x) => x.i >= 0).sort((a, b) => a.i - b.i).map((x) => x.j);
+  const a = (j) => ch.V[j][d];
+  let ans;
+  if (/how many (?:more|fewer)|\bdifference\b/.test(ql)) {
+    H.ok(sn.length === 2, 'chart_dbar: how many more names both series');
+    ans = Math.abs(a(0) - a(1));
+    if (/how many more/.test(ql)) H.ok(a(sn[0]) > a(sn[1]), 'chart_dbar: "how many more" names the bigger one first');
+    if (/how many fewer/.test(ql)) H.ok(a(sn[0]) < a(sn[1]), 'chart_dbar: "how many fewer" names the smaller one first');
+  } else if (/\bin all\b|altogether|in total/.test(ql)) ans = a(0) + a(1);
+  else { H.ok(sn.length === 1, 'chart_dbar: the question names one series'); ans = a(sn[0]); }
+  const A = fmtN(ans);
+  const value = (s) => { const m = /^([\d,]+)(?: [a-zA-Z -]+)?$/.exec(String(s).trim()); return m ? num(m[1]) === ans : String(s).trim() === H.R.kit.words(ans); };
+  const score = [FORM[formOf(p)]];
+  if (p.choices) { H.ok(p.choices.items.length === 3 && new Set(p.choices.items).size === 3, 'chart: Easier has 3 different choices (A, B, C)'); const i = p.choices.items.findIndex((x) => num(x) === ans); return { answer: [String.fromCharCode(65 + i)], right: i, score }; }
+  if (p.line) return { answer: [p.line.accept.find(value) || '?'], value, score };
+  return { answer: [A], score };
+}
+const fmtN = (n) => Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 // ---------------------------------------------------------- reading the question
 // a chart's short day and month names, and the full names a question uses
@@ -113,12 +169,13 @@ function named(q, cats) {
 }
 function solveChart(p, H) {
   const ch = readChart(p, H), { cats, vals } = ch;
+  if (ch.kind === 'dbar') return solveDbar(p, ch, H);
   const q = p.prompt.replace(/^The scale goes up in \d+s\. /, '').replace(/ (?:Circle|Write) the answer\.$/, ''), ql = q.toLowerCase();
   // the instruction word "Circle" (Circle. / Circle the ...) is not the category circle
   const nm = [...new Set(named(q.replace(/(^|[.?!] )Circle(?=[.]| the | all )/g, '$1~'), cats))];
   let ans = null, pick = null;
   if (ch.kind === 'marks' || /count the tally marks/.test(ql)) ans = vals[0];
-  else if (/how many (?:more|fewer)/.test(ql)) { H.ok(nm.length === 2, 'chart: how many more names two'); ans = Math.abs(vals[nm[0]] - vals[nm[1]]); }
+  else if (/how many (?:more|fewer)|\bdifference between\b/.test(ql)) { H.ok(nm.length === 2, 'chart: how many more names two'); ans = Math.abs(vals[nm[0]] - vals[nm[1]]); }
   else if (/^are there more /.test(ql)) pick = vals[nm[0]] > vals[nm[1]] ? nm[0] : nm[1];
   else if (/\b(?:most|biggest|tallest|greatest)\b/.test(ql) && !/how many/.test(ql)) pick = vals.indexOf(Math.max(...vals));
   else if (/\b(?:least|fewest|smallest)\b/.test(ql) && !/how many/.test(ql)) pick = vals.indexOf(Math.min(...vals));
@@ -140,13 +197,13 @@ function solveChart(p, H) {
     return { answer: [String.fromCharCode(65 + p.choices.items.indexOf(item))], right: p.choices.items.indexOf(item), score };
   }
   const A = String(Math.round(ans * 100) / 100);
-  const value = (s) => { const m = /^(?:(\d+) − (\d+) = )?(\d+)(?: [a-zA-Z -]+)?$/.exec(String(s).trim()); return !!m && +m[3] === +A && (!m[1] || +m[1] - +m[2] === +A); };
+  const value = (s) => { const m = /^(?:(\d+) − (\d+) = )?([\d,]+)(?: [a-zA-Z -]+)?$/.exec(String(s).trim()); if (!m) return /data-dbar/.test(p.picture) && String(s).trim() === H.R.kit.words(+A); return num(m[3]) === +A && (!m[1] || +m[1] - +m[2] === +A); };
   score = [FORM[formOf(p)]];
   if (p.choices) H.ok(p.choices.items.length === 3 && new Set(p.choices.items).size === 3, 'chart: Easier has 3 different choices (A, B, C)');
-  if (p.choices) { const i = p.choices.items.indexOf(A); return { answer: [String.fromCharCode(65 + i)], right: i, score }; }
+  if (p.choices) { const i = p.choices.items.findIndex((x) => num(x) === +A); return { answer: [String.fromCharCode(65 + i)], right: i, score }; }
   if (p.line) return { answer: [p.line.accept.find(value) || '?'], value, score };
   if (/^\[\] − \[\] = \[\]$/.test(p.frame)) { const big = nm.map((i) => vals[i]).sort((a, b) => b - a); return { answer: [String(big[0]), String(big[1]), A], score }; }
-  return { answer: [A], score };
+  return { answer: [/data-dbar/.test(p.picture) ? fmtN(+A) : A], score };
 }
 const solve = { chart_bar: solveChart, chart_pict: solveChart, chart_tally: solveChart };
 
@@ -176,6 +233,22 @@ const PICT_TRI = { f: 't', w: 452, h: 329, sym: 'triangle', k: 1, unit: 'teacher
 const PICT_R4 = { f: 'r', w: 462, h: 408, sym: 'circle', k: 4, unit: 'points', fs: 34, s: 67, lw: 150, rh: 80, col: '#5fb5ee', parts: 4, max: 4, cats: ['Team A', 'Team B', 'Team C', 'Team D'] };
 const PICT_R2 = { f: 'r', w: 626, h: 328, sym: 'circle', k: 2, unit: 'books', fs: 34, s: 67, lw: 170, rh: 80, col: '#c59be6', parts: 2, max: 5, cats: ['Sara', 'Omar', 'Huda'] };
 const PICT_RC = { f: 'r', w: 428, h: 228, sym: 'circle', k: 1, unit: 'child', fs: 26, s: 44, lw: 120, rh: 58, col: '#5fb5ee', cols: ['#e8574f', '#5aa9e6', '#8fd18b'], parts: 1, max: 6, cats: ['Red', 'Blue', 'Green'] };
+// the G5 double bar charts (_yb56.dbar, read by charts_params.read_dbar from the lesson's own pictures)
+const DB_LUNCH = { f: 'd', cats: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu'], full: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'], keys: ['School lunch', 'Home lunch'], cols: ['#2f6fd1', '#f2a33a'], step: 2, top: 16, minor: 1, ylab: 'Children', fs: 24, ph: 250, cw: 112 };
+const DB_MUSEUM = { f: 'd', cats: ['Jan', 'Feb', 'Mar', 'Apr'], full: ['January', 'February', 'March', 'April'], keys: ['Adults', 'Children'], cols: ['#2f6fd1', '#f2a33a'], step: 200, top: 1000, minor: 100, ylab: 'Visitors', fs: 24, ph: 250, cw: 140 };
+const DB_SPORT = { f: 'd', cats: ['Football', 'Basketball', 'Swimming', 'Running'], keys: ['Grade 4', 'Grade 5'], cols: ['#2f6fd1', '#f2a33a'], step: 2, top: 16, ylab: 'Students', fs: 22, ph: 210, cw: 120 };
+const DB_ONE = { f: 'd', cats: ['Apples', 'Dates', 'Grapes'], cols: ['#2f6fd1'], step: 2, top: 12, fs: 24, ph: 170, cw: 110 };
+const DBAR = [
+  { S: DB_LUNCH, ask: 'one', q: 'How many children had {slow} on {a}?', unit: 'children', af: 'box', hl: 1 },
+  { S: DB_LUNCH, ask: 'more', ser: [0, 1], q: 'How many more children had {slow} than {tlow} on {a}?', unit: 'more children', af: 'box', hl: 1 },
+  { S: DB_LUNCH, ask: 'fewer', ser: [1, 0], q: 'How many fewer children had {slow} than {tlow} on {a}?', unit: 'fewer children', af: 'box', hl: 0 },
+  { S: DB_MUSEUM, ask: 'one', q: 'How many {slow} visited the museum in {a}?', unit: '{slow}', af: 'box', hl: 0 },
+  { S: DB_MUSEUM, ask: 'diff', ser: [0, 1], q: 'Find the difference between {slow} and {tlow} in {a}.', unit: 'visitors', af: 'box', hl: 1 },
+  { S: DB_SPORT, ask: 'one', q: 'How many {s} students chose {alow}?', unit: 'students', af: 'box', hl: 0 },
+  { S: DB_SPORT, ask: 'more', ser: [0, 1], q: 'How many more {s} than {t} students chose {alow}?', unit: 'more students', af: 'box', hl: 0 },
+  { S: DB_SPORT, ask: 'total', q: 'How many students chose {alow} in all?', unit: 'students', af: 'box', hl: 1 },
+  { S: DB_ONE, ask: 'one', q: 'Read the bar for {alow}.', unit: 'children', af: 'box', hl: 0 }
+];
 const TALLY_T = { f: 't', fs: 26, head: ['Shape', 'Tally'], cats: ['square', 'triangle', 'circle'] };
 const g = (x) => ({ grades: [x] });
 const params = {
@@ -196,7 +269,7 @@ const params = {
     Object.assign(g('G1'), { S: BLOCK, ask: 'sum', q: 'Find how many children chose a {a}, a {b} or a {c}. Write the number.', nm: [0, 1, 2], af: 'box', hl: 0 }),
     Object.assign(g('G3'), { S: Object.assign({}, BAR_B, { cats: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], full: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] }), ask: 'sum', q: 'How many hours of sun on {a} and {b} in all?', nm: [0, 1], unit: 'hours', af: 'box', hl: 1 }),
     Object.assign(g('G3'), { S: Object.assign({}, BAR_B, { cats: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], full: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] }), ask: 'more', q: 'How many more hours of sun on {a} than on {b}?', nm: [0, 1], unit: 'more hours', af: 'box', hl: 0 })
-  ],
+  ].concat(DBAR.map((x) => Object.assign(g('G5'), x))),
   chart_pict: [
     Object.assign(g('G2'), { S: PICT_T, ask: 'more', q: 'Find how many more {a} cars than {b} cars.', unit: 'more', af: 'box', hl: 0 }),
     Object.assign(g('G2'), { S: PICT_STAR, ask: 'one', q: 'Find how many ice creams were sold on {a}.', af: 'box', hl: 1 }),
@@ -242,9 +315,48 @@ function extra(H) {
   H.ok(['#2f6fd1', '#f2c300', '#3f9b3a', '#d62828'].every((c2) => q.picture.indexOf(c2) >= 0) && q.picture.indexOf('Our favorite fruit') >= 0, 'chart_bar: the lesson\'s colors and title');
   // the scale numbers do not block an answer that is on the scale, but a number elsewhere does
   H.ok(!noScale(q, "", H), 'chart_bar: the scale is not a leak');
+  // the double bar charts (Tim, 12 Dec): Easier drops to 1 bar (a plain chart, no key, every bar on a labeled line, A/B/C);
+  // Same and Harder have both bars, the lesson's colors and the key; Same: light lines, the asked bar on one, number boxes;
+  // Harder: no light lines, the asked bar between two lines, a writing line, the other color's bar among the mistakes
+  DBAR.forEach((x) => {
+    const P2 = Object.assign({ grade: 'G5' }, x), two = !!x.S.keys;
+    for (let s = 1; s <= 12; s++) {
+      const e = R.generate('chart_bar', P2, 'easier', s), m = R.generate('chart_bar', P2, 'same', s), h = R.generate('chart_bar', P2, 'harder', s);
+      const tag = 'chart_dbar ' + x.ask + (two ? '' : ' (1 series)');
+      H.ok(e.choices && e.choices.items.length === 3 && m.boxes.length === 1 && !m.choices && h.line, tag + ': Easier A/B/C, Same a box, Harder a line');
+      H.ok(/aria-label="bar chart"/.test(e.picture) && !/data-key=/.test(e.picture) && !/#e3e8ef/.test(e.picture), tag + ': Easier is a plain bar chart, no key, no light lines');
+      const ce = readChart(e, H);
+      H.ok(ce.vals.every((v) => v % x.S.step === 0), tag + ': every Easier bar is on a labeled line');
+      if (!two) {
+        H.ok(/aria-label="bar chart"/.test(m.picture + h.picture) && !/data-key=/.test(m.picture + h.picture), tag + ': a 1-series lesson stays 1 series');
+        const ch = readChart(h, H), d = named(h.prompt, ch.cats)[0];
+        H.ok(ch.vals[d] % x.S.step !== 0, tag + ': Harder reads a bar between two lines');
+        continue;
+      }
+      const tq = e.prompt.toLowerCase(), title = (/<text[^>]*>([^<]*)<\/text>/.exec(e.picture.replace(/<text[^>]*data-(?:scale|label|keylabel)="1"[^>]*>[^<]*<\/text>/g, '').replace(/<text[^>]*rotate[^>]*>[^<]*<\/text>/g, '')) || [])[1] || '';
+      if (x.ask === 'one') {
+        const j = x.S.keys.findIndex((k) => tq.indexOf(k.toLowerCase()) >= 0);
+        H.ok(j >= 0 && title === x.S.keys[j] && e.picture.indexOf('fill="' + x.S.cols[j] + '"') >= 0 && e.picture.indexOf('fill="' + x.S.cols[1 - j] + '"') < 0, tag + ': Easier shows the asked series alone, in its own color, its name on top');
+      } else {
+        const lab = ce.cats.join('|');
+        H.ok(lab === x.S.keys[x.ser ? x.ser[0] : 0] + '|' + x.S.keys[x.ser ? x.ser[1] : 1] && (x.S.full || x.S.cats).some((c) => c === title), tag + ': Easier shows the asked label\'s 2 bars, the label on top');
+      }
+      [m, h].forEach((p, k) => {
+        H.ok(/aria-label="double bar chart"/.test(p.picture) && x.S.cols.every((c) => p.picture.indexOf('fill="' + c + '"') >= 0) && x.S.keys.every((kk) => p.picture.indexOf('>' + kk + '<') >= 0), tag + ': Same and Harder keep both bars, the colors and the key');
+        H.ok(/#e3e8ef/.test(p.picture) === (k === 0), tag + ': light lines on Same only');
+        const ch = readChart(p, H), d = named(p.prompt, ch.cats)[0];
+        const sn = ch.keys.map((kk, j) => ({ j, i: p.prompt.toLowerCase().indexOf(kk.toLowerCase()) })).filter((y) => y.i >= 0).map((y) => y.j);
+        const asked = x.ask === 'one' ? [ch.V[sn[0]][d]] : [ch.V[0][d], ch.V[1][d]];
+        H.ok(asked.some((v) => v % x.S.step !== 0), tag + ': the asked bar ends ' + (k ? 'between two lines' : 'on a light line'));
+        if (x.ask === 'one') H.ok(p.key.mistake.indexOf(String(ch.V[1 - sn[0]][d]).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + ' = read the ' + colorOf(x.S.cols[1 - sn[0]])) === 0, tag + ': the first mistake is the other color\'s bar');
+      });
+      H.ok(m.frame === '[] ' + m.prompt.replace(/^.*$/, '') + m.frame.slice(3) && /^\[\] [a-z ]+$/.test(m.frame), tag + ': Same keeps the printed words');
+    }
+  });
 }
+const colorOf = (c) => require('./charts.js').util.colorName(c);
 
-module.exports = { strand: 'charts', strandId: 'statistics-data', solve, params, pages, leak, extra, readChart };
+module.exports = { strand: 'charts', strandId: 'statistics-data', solve, params, pages, leak, extra, readChart, solveDbar };
 
 if (require.main === module) {
   const cp = require('child_process'), path = require('path');
