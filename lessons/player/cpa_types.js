@@ -454,13 +454,15 @@
   }
   T.push({ id: 'shapes-2d', match(t, ctx) {
     ctx = ctx || {};
+    t = t.replace(/([a-z])([b-h]\) ?[a-z])/g, '$1; $2');   // "a) triangleb) square": split the options
     if (/°|degree|perimeter|\barea\b|\bcm\b|\bmm\b|\bm\b|symmetr|reflect|half|halves|quarter|fraction|equal parts|turn|rotat|clockwise|pattern|\b(cube|cuboid|cylinder|cone|sphere|pyramid|prism|face|faces|edge|edges)\b|\d\s*[+−×÷-]\s*\d|=|coordinate|translat|angle [a-z]\b|acute|obtuse|reflex|estimate/i.test(t)) return null;
     const lid = String((window.LESSON || {}).id || '');
     if (/angle|perimeter|area|symmetr|fraction|half|quarter|turn|coordinat/i.test(lid) && !/shape|polygon|triangle|quadrilateral|parallel|perpendicular|right-angle/i.test(lid)) return null;
-    if (/3d|3-d|position|movement|direction|compose|decompos|combine|copy|pattern|partition|quarter|half|fraction|pictogram|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie/i.test(lid)) return null;
-    if (/\bparts?\b|shaded|\bfills?\b|no gaps|\b(color|colour) \d+|\b\d+ (circles|squares|triangles|rectangles)\b|\(\d+, ?\d+\)|number of squares|squares? (long|wide|tall|high)|what comes next|count the (triangles|squares|rectangles|circles|shapes)|in the (hexagon|square|rectangle|shape)/i.test(t)) return null;
+    if (/3d|3-d|position|movement|direction|compose|decompos|combine|copy|pattern|partition|quarter|half|fraction|pictogram|graph|chart|perimeter|scale|similar|area|angles-in|reflection|symmetr|pie|square-num|cube-num|hundredth|pounds|dollar|quadrant|translat|ordinal|ratio|take-away|taken-away/i.test(lid)) return null;
+    if (/\bparts?\b|shaded|\bfills?\b|no gaps|\b(color|colour) \d+|\b\d+ (circles|squares|triangles|rectangles)\b|\(\d+, ?\d+\)|number of squares|squares? (long|wide|tall|high)|what comes next|\bcount the (triangles|squares|rectangles|circles|shapes)\b|\bin the (hexagon|square|rectangle|shape|circle)|hundred square|square numbers?|small squares?|quadrant|\bsplit\b|\bQR\b|\$|¢|\bchange\b|\bbuys?\b|\bcosts?\b|\bcircles? \d+\b|squares (from|to|between)|\bratio\b|empty circles?|circle how many/i.test(t)) return null;
     const K = /^(K|PK)$/i.test(String(ctx.grade || (window.LESSON || {}).grade || ''));
-    const names = SH.filter(x => x[2].test(t)).sort((a, b) => t.search(a[2]) - t.search(b[2]));
+    const notN = /\b(draw|make)\b/i.test(t) ? /\bit is not an? (\w+)/i.exec(t) : null;   // "Draw a shape with 4 sides. It is not a square."
+    const names = SH.filter(x => x[2].test(t) && !(notN && x[2].test(notN[0]))).sort((a, b) => t.search(a[2]) - t.search(b[2]));
     const nS = /\b(\d+) (straight )?sides\b/i.exec(t), bySides = !names.length && nS ? SH.find(x => x[1] === +nS[1] && x[0] !== 'square') : null;
     if (bySides) names.push(bySides);
     const cardT = [(ctx.card || {}).tp || ''].concat((ctx.card || {}).make || [], (ctx.card || {}).see || []).join(' . ');
@@ -469,7 +471,8 @@
     const plain = byCard ? [byCard[0], cnN, null, true] : null;   // [name, sides, -, unnamed]: draw it, don't name it
     const choose = names.length >= 2 && !/\bsort\b|\bgroup\b/i.test(t);   // a choice between names: don't give the answer away
     const ex = choose ? (names.every(x => x[1] === 4) ? SH.find(x => x[0] === 'quadrilateral') : null) : null;
-    const one = choose ? ex : names[0] || plain || null, doubt = choose || /\bnot\b|true|false|tiny says|says|agree|explain|\?|is this|right\b/i.test(t);
+    const nC = choose && nS ? SH.find(x => x[1] === +nS[1] && x[0] !== 'square') : null;   // "A shape has 6 sides. Circle: pentagon, hexagon, triangle": draw it, don't name it
+    const one = choose ? (nC ? [nC[0], nC[1], null, true] : ex) : names[0] || plain || null, doubt = choose || /\bnot\b|true|false|tiny says|says|agree|explain|\?|is this|right\b/i.test(t);
     const sides = /\bsides?\b/i.test(t), verts = /\bvert(ex|ices)\b|\bcorners?\b/i.test(t), vw = /corner/i.test(t) || K ? 'corner' : 'vertex', vws = vw === 'corner' ? 'corners' : 'vertices';
     const drawFirst = /^\W*(draw|finish|complete)\b/i.test(t) && !/\bcount\b/i.test(t), par = /\bparallel\b/i.test(t), perp = /\bperpendicular\b/i.test(t), right = /right angle/i.test(t), sort = /\bsort\b|\bgroup\b/i.test(t), draw = /\bdraw\b|\bmake\b|geoboard|\bdots?\b|grid/i.test(t);
     if (!names.length && !(par || perp || (right && /shape|polygon|side/i.test(t)) || (sides || verts) && /shape|polygon/i.test(t))) return null;

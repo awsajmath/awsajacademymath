@@ -1,6 +1,6 @@
 # shapes-2d: the problems (L6 type 5)
 
-501 problems in 214 lessons, typed by their own text: name, sort and describe 2D shapes (sides, vertices or corners, right angles, parallel and perpendicular sides, drawing on dots). Many are single shape warm-ups in other lessons. Angles in degrees, perimeter, area, symmetry, fractions of shapes, 3D shapes, shape patterns and composing shapes are left to their own types. Made by the L6 thread on 14 Dec.
+421 problems in 190 lessons, typed by their own text: name, sort and describe 2D shapes (sides, vertices or corners, right angles, parallel and perpendicular sides, drawing on dots). Many are single shape warm-ups in other lessons. Angles in degrees, perimeter, area, symmetry, fractions of shapes, 3D shapes, shape patterns and composing shapes are left to their own types. Money, ratio, translation and counting cards that only use the words circle or square are left out too. Made by the L6 thread on 14 Dec.
 
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
@@ -29,18 +29,11 @@
 | g1-count-vertices-on-2d-shapes | 8 | I Do 1 | full | Circle each vertex. Count. An octagon has vertices. |
 | g1-count-vertices-on-2d-shapes | 13 | Extra Practice 8 | line | A shape has 4 vertices. Circle what it could be. |
 | g1-count-vertices-on-2d-shapes | 14 | You Do 1 ★ | line | ★Count the vertices.A pentagon has vertices. A triangle has vertices. |
-| g1-count-vertices-on-2d-shapes | 14 | You Do 3 ★★★ | line | ★★★Find a shape with more vertices than a triangle. It has fewer vertices than a hexagon.It has vertices. It c |
+| g1-count-vertices-on-2d-shapes | 14 | You Do 3 ★★★ | line | ★★★Find a shape with more vertices than a triangle. It has fewer vertices than a hexagon.It has vertices. It could be a |
 | g1-count-vertices-on-2d-shapes | 16 | Exit 1 | pill | Count the vertices. A pentagon has vertices. A hexagon has vertices. |
 | g1-count-vertices-on-2d-shapes | 20 | Extra Practice 4 ★★ | line | ★★ Circle the shapes with 4 vertices. |
 | g1-count-vertices-on-2d-shapes | 21 | Extra Practice 5 ★★ | line | ★★ Circle the shapes with 6 vertices. |
 | g1-count-vertices-on-2d-shapes | 23 | Extra Practice 7 | line | Circle each vertex. Count. This shape has vertices. |
-| g1-describe-movement | 5 | Check 5 | quick | The circle is to the left or right of the square? |
-| g1-describe-movement | 5 | Check 6 | quick | How many squares are on the track? |
-| g1-describe-movement | 8 | I Do 1 | full | The counter moves to the star. Write the squares. Circle the direction. squares left right |
-| g1-describe-movement | 10 | We Do 1 | full | The counter moves to the star. Write the squares. Circle the direction. squares up down |
-| g1-describe-movement | 13 | Extra Practice 1 | line | The counter moves to the star. Complete the moves. squares right squares up |
-| g1-describe-movement | 14 | You Do 2 ★ | line | ★The counter moves to the star. How many squares down? |
-| g1-describe-movement | 19 | Extra Practice 3 ★★ | line | ★★ The counter moves to the star. Complete the moves. squares up squares right |
 | g1-draw-2d-shapes | 5 | Check 5 | quick | Is it a square? |
 | g1-draw-2d-shapes | 5 | Check 6 | quick | How many sides does a hexagon have? |
 | g1-draw-2d-shapes | 5 | Check 7 | quick | How many vertices does a triangle have? |
@@ -61,13 +54,6 @@
 | g1-fact-families-addition-and-subtraction-bonds-within-20 | 2 | Warm-up 3 | quick | ShapesHow many sides does a triangle have? |
 | g1-introduce-the-multiplication-symbol | 2 | Warm-up 3 | quick | ShapesA triangle has sides. |
 | g1-introduction-to-parts-and-whole | 2 | Warm-up 4 | quick | ShapeCount the vertices of the shape. |
-| g1-language-of-position | 2 | Warm-up 3 | quick | 2D shapesHow many sides does a hexagon have? |
-| g1-language-of-position | 5 | Check 5 | quick | Which one is the triangle? |
-| g1-language-of-position | 8 | I Do 1 | full | Circle the shape to the left of the square. A B C D |
-| g1-language-of-position | 9 | I Do 2 | full | Circle the word. The triangle is above below the square. |
-| g1-language-of-position | 15 | You Do 3 ★★ | line | ★★Tiny says: “The circle is to the left of the square.” Circle True or False. |
-| g1-language-of-position | 20 | Extra Practice 3 ★★ | line | ★★ Draw a circle to the right of the car. |
-| g1-language-of-position | 21 | Extra Practice 4 ★★★ | line | ★★★ Find the shape. It is to the right of the circle. It is to the left of the star. ABCDE |
 | g1-measure-in-centimetres | 2 | Warm-up 2 | quick | ShapesCount the sides of the hexagon. sides |
 | g1-measure-in-metres | 2 | Warm-up 1 | quick | ShapesCount the sides of the shape. |
 | g1-order-lengths-and-heights | 2 | Warm-up 3 | quick | ShapeCount the sides of the shape. |
@@ -87,7 +73,6 @@
 | g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10 | 2 | Warm-up 2 | quick | ShapesCircle the shape with no corners. |
 | g1-the-10-times-table | 2 | Warm-up 4 | quick | ShapeHow many sides does the shape have? |
 | g1-the-2-times-table | 2 | Warm-up 2 | quick | ShapesCircle the triangle. |
-| g1-two-step-problems-us-dollars-cents | 16 | You Do 3 ★★★ | line | ★★★ Ben has QR 20. Ben buys a ball for QR 9 and a kite for QR 7. Ben says: “My change is QR 16.” Explain why B |
 | g2-add-and-subtract-100s | 2 | Warm-up 2 | quick | ShapesHow many sides does this shape have? |
 | g2-add-two-numbers-across-a-100 | 2 | Warm-up 3 | quick | ShapeA triangle has vertices. |
 | g2-compare-units-inches-feet-yards-and-centimetres | 2 | Warm-up 1 | quick | ShapesCount the sides of the hexagon. sides |
@@ -127,7 +112,7 @@
 | g2-parallel-and-perpendicular | 13 | We Do 3 | line | Tiny says the lines are not perpendicular because they do not meet. Do you agree? Explain why. Yes No because |
 | g2-parallel-and-perpendicular | 14 | You Do 1 ★ | line | ★ Circle the parallel lines. |
 | g2-parallel-and-perpendicular | 15 | You Do 2 ★★ | line | ★★ 1. Draw 2 parallel lines. 2. Draw 2 perpendicular lines. |
-| g2-parallel-and-perpendicular | 16 | You Do 3 ★★★ | line | ★★★ Amir says the lines are not parallel because they are different lengths. True or false? Explain why. True  |
+| g2-parallel-and-perpendicular | 16 | You Do 3 ★★★ | line | ★★★ Amir says the lines are not parallel because they are different lengths. True or false? Explain why. True False because |
 | g2-parallel-and-perpendicular | 18 | Exit 1 | pill | Circle the word for each pair of lines. A: parallel perpendicular B: parallel perpendicular |
 | g2-parallel-and-perpendicular | 19 | Extra Practice 1 ★ | line | ★ Circle the perpendicular lines. |
 | g2-parallel-and-perpendicular | 20 | Extra Practice 2 ★ | line | ★ Draw a line parallel to this line. |
@@ -154,7 +139,6 @@
 | g2-two-way-tables | 2 | Warm-up 2 | quick | ShapeA hexagon has sides. |
 | g2-understand-the-whole | 2 | Warm-up 4 | quick | ShapesHow many sides does a pentagon have? |
 | g3-count-beyond-1 | 2 | Warm-up 4 | quick | ShapesA shape has 4 sides. Is it a triangle, a quadrilateral or a pentagon? |
-| g3-describe-translation-on-a-grid | 5 | Check 7 | quick | Count the squares from A to B. |
 | g3-divide-a-3-digit-number-by-a-1-digit-number | 2 | Warm-up 3 | quick | ShapeA hexagon has sides. |
 | g3-divide-by-10 | 2 | Warm-up 3 | quick | ShapesHow many sides does a hexagon have? |
 | g3-divide-by-100 | 2 | Warm-up 4 | quick | ShapesHow many sides does a pentagon have? |
@@ -163,14 +147,10 @@
 | g3-draw-2-d-shapes-on-a-grid | 13 | Extra Practice 1 | line | A, B and C are 3 vertices of a square. Find D. Plot it. D ( x across , y up ) |
 | g3-draw-2-d-shapes-on-a-grid | 16 | You Do 2 ★★ | line | ★★ A, B and C are 3 vertices of a rectangle. Find D. Plot it. D ( x across , y up ) |
 | g3-draw-2-d-shapes-on-a-grid | 22 | Extra Practice 3 ★ | line | ★ Count the vertices. Name the shape. It has vertices. quadrilateralpentagonhexagon |
-| g3-draw-2-d-shapes-on-a-grid | 25 | Extra Practice 6 ★★★ | line | ★★★ Tiny says: “This is not a square. The sides do not go along the grid lines.” Circle True or False. Explain |
-| g3-hundredths-as-decimals | 17 | You Do 3 ★★ | line | ★★ Shade the hundred square to show 0.35. |
+| g3-draw-2-d-shapes-on-a-grid | 25 | Extra Practice 6 ★★★ | line | ★★★ Tiny says: “This is not a square. The sides do not go along the grid lines.” Circle True or False. Explain. True False It has 4 equal and 4 right angles. |
 | g3-make-a-whole-with-tenths | 2 | Warm-up 2 | quick | GeometryCount the sides of the shape. sides |
 | g3-measure-in-kilometres-and-metres | 2 | Warm-up 3 | quick | ShapeA pentagon has sides. |
 | g3-multiply-a-3-digit-number-by-a-1-digit-number | 2 | Warm-up 4 | quick | ShapesHow many right angles does a rectangle have? |
-| g3-multiply-by-100 | 14 | We Do 4 | line | Compare. Write the sign in the circle. |
-| g3-multiply-by-100 | 19 | Exit 2 | pill | Compare. Write the sign in the circle. |
-| g3-multiply-by-100 | 22 | Extra Practice 3 ★★ | line | ★★ Compare. Write the sign in the circle. |
 | g3-polygons | 5 | Check 5 | quick | How many sides does a hexagon have? |
 | g3-polygons | 5 | Check 7 | quick | Which shape has all sides equal? Circle. |
 | g3-polygons | 9 | I Do 2 | full | All the sides are equal. Is this shape regular? regular irregular |
@@ -179,8 +159,6 @@
 | g3-polygons | 19 | You Do 6 ★★ | line | ★★ Draw 2 different quadrilaterals. |
 | g3-polygons | 20 | You Do 7 ★★★ | line | ★★★ Draw 2 shapes that are not quadrilaterals. |
 | g3-polygons | 22 | Exit 1 | pill | This polygon has 8 straight sides. Write the name. It is an . Its sides are equal different |
-| g3-pounds-tens-ones-and-pence-us-dollars-cents | 8 | I Do 1 | full | Each hundred square is QR 1. Each small square is 1 dirham. Write the amount. QR and dh dh in all |
-| g3-pounds-tens-ones-and-pence-us-dollars-cents | 13 | You Do 1 ★ | line | ★ Each small square is 1 dirham. How many dirhams? dh |
 | g3-quadrilaterals | 5 | Check 6 | quick | How many right angles does a rectangle have? |
 | g3-quadrilaterals | 8 | I Do 1 | full | Is it a quadrilateral? Circle Yes or No. A: Yes No B: Yes No C: Yes No |
 | g3-quadrilaterals | 9 | I Do 2 | full | Circle the name of the shape. square rectangle rhombus |
@@ -196,13 +174,12 @@
 | g3-quadrilaterals | 21 | Exit 1 | pill | Circle all the rectangles, rhombuses and squares. |
 | g3-quadrilaterals | 21 | Exit 2 | pill | A shape has 4 equal sides and no right angles. Circle the name. a) squareb) rhombusc) rectangle |
 | g3-quadrilaterals | 22 | Extra Practice 1 ★★ | line | ★★ Write 2 attributes of this shape. It has sides. It has pair of parallel sides. |
-| g3-quadrilaterals | 23 | Extra Practice 2 ★★ | line | ★★ Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain. True False It is a . I |
-| g3-quadrilaterals | 24 | Extra Practice 3 ★★★ | line | ★★★ A shape has 4 sides and 4 right angles. Its sides are not all equal. Circle the name. a) squareb) rectangl |
+| g3-quadrilaterals | 23 | Extra Practice 2 ★★ | line | ★★ Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain. True False It is a . It has no right angles. |
+| g3-quadrilaterals | 24 | Extra Practice 3 ★★★ | line | ★★★ A shape has 4 sides and 4 right angles. Its sides are not all equal. Circle the name. a) squareb) rectanglec) rhombus |
 | g3-roman-numerals | 2 | Warm-up 2 | quick | GeometryCount the vertices of the shape. vertices |
 | g3-round-to-the-nearest-10 | 2 | Warm-up 2 | quick | GeometryCount the sides of the shape. sides |
 | g3-round-to-the-nearest-10-100-or-1000 | 2 | Warm-up 3 | quick | GeometryA pentagon and an octagon. How many sides in all? sides |
 | g3-subtract-from-whole-amounts | 2 | Warm-up 3 | quick | ShapesHow many sides does a pentagon have? |
-| g3-translate-on-a-grid | 5 | Check 6 | quick | How many squares from A to B? |
 | g3-triangles | 5 | Check 5 | quick | How many sides does a triangle have? |
 | g3-triangles | 5 | Check 7 | quick | How many vertices does a square have? |
 | g3-triangles | 8 | I Do 1 | full | Circle the triangle. Say why the others are not triangles. The triangle is |
@@ -232,28 +209,20 @@
 | g4-regular-and-irregular-polygons | 5 | Check 6 | quick | How many sides does a hexagon have? |
 | g4-regular-and-irregular-polygons | 9 | I Do 2 | full | This rhombus has 4 equal sides. Circle regular or irregular. Explain. regular irregular because |
 | g4-regular-and-irregular-polygons | 13 | We Do 3 | line | A triangle is always regular. Circle True or False. Explain. True False because |
-| g4-regular-and-irregular-polygons | 14 | Extra Practice 1 | line | A square and an equilateral triangle make this shape. All sides are equal. Circle regular or irregular. Explai |
+| g4-regular-and-irregular-polygons | 14 | Extra Practice 1 | line | A square and an equilateral triangle make this shape. All sides are equal. Circle regular or irregular. Explain. regular irregular because |
 | g4-regular-and-irregular-polygons | 15 | You Do 1 ★ | line | ★ Circle regular or irregular for this hexagon. regular irregular |
 | g4-regular-and-irregular-polygons | 16 | You Do 2 ★ | line | ★ Circle regular or irregular for this rectangle. regular irregular |
 | g4-regular-and-irregular-polygons | 18 | You Do 4 ★★★ | line | ★★★ Draw an irregular quadrilateral on the grid. |
 | g4-regular-and-irregular-polygons | 20 | Exit 1 | pill | Complete the 2 rules for a regular polygon. All the sides are . All the angles are . |
 | g4-regular-and-irregular-polygons | 20 | Exit 2 | pill | A shape has 5 equal sides. The angles are not all equal. Circle. regular irregular |
-| g4-regular-and-irregular-polygons | 22 | Extra Practice 2 ★ | line | ★ What makes a polygon regular? Circle the answer. a) all sides equalb) all sides equal and all angles equalc) |
-| g4-regular-and-irregular-polygons | 23 | Extra Practice 3 ★★ | line | ★★ A shape has 5 equal sides. Its angles are not all equal. Circle regular or irregular. Explain. regular irre |
+| g4-regular-and-irregular-polygons | 22 | Extra Practice 2 ★ | line | ★ What makes a polygon regular? Circle the answer. a) all sides equalb) all sides equal and all angles equalc) all angles equal |
+| g4-regular-and-irregular-polygons | 23 | Extra Practice 3 ★★ | line | ★★ A shape has 5 equal sides. Its angles are not all equal. Circle regular or irregular. Explain. regular irregular because |
 | g4-regular-and-irregular-polygons | 25 | Extra Practice 5 ★★★ | line | ★★★ Draw a shape with 4 equal sides that is not regular. |
-| g4-square-numbers | 5 | Check 7 | quick | Count the squares: 4 rows of 4. |
-| g4-square-numbers | 9 | I Do 2 | full | 12 makes these arrays. Is 12 a square number? Circle. Yes No |
-| g4-square-numbers | 11 | We Do 2 | line | Circle all the square numbers. a) 16b) 20c) 25d) 30 |
-| g4-square-numbers | 15 | You Do 3 ★ | line | ★ Complete the square numbers. 1, 4, 9, , , 36 |
-| g4-translation | 5 | Check 5 | quick | How many squares from A to B? |
-| g4-translation | 17 | You Do 3 ★ | line | ★ A moves right to B. How many squares? squares |
-| g5-angles-in-polygons | 15 | You Do 1 ★ | line | ★ Draw lines from A to split the hexagon into triangles. Write the number of triangles. triangles |
 | g5-angles-in-polygons | 16 | You Do 2 ★★ | line | ★★ A regular decagon has 10 sides. Find one angle. |
 | g5-angles-in-quadrilaterals | 19 | You Do 5 ★★★ | line | ★★★ This is a kite. The 2 angles marked x are equal. Find x. |
 | g5-circles | 8 | I Do 1 | full | Label the circle. Use the words: center, radius, diameter, circumference. |
-| g5-circles | 17 | You Do 4 ★★★ | line | ★★★ Dana says: “The diameter of a circle is always longer than the radius.” Is Dana right? Explain why. Yes No |
-| g5-circles | 22 | Extra Practice 3 ★★ | line | ★★ Circle True or False. The diameter is 2 times the radius. True False Every line across a circle is a diamet |
-| g5-classify-two-dimensional-figures-in-a-hierarchy | 5 | Check 5 | quick | Count the right angles in the rectangle. |
+| g5-circles | 17 | You Do 4 ★★★ | line | ★★★ Dana says: “The diameter of a circle is always longer than the radius.” Is Dana right? Explain why. Yes No, because |
+| g5-circles | 22 | Extra Practice 3 ★★ | line | ★★ Circle True or False. The diameter is 2 times the radius. True False Every line across a circle is a diameter. True False A radius starts at the center. True False |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 5 | Check 6 | quick | Which shape has 2 pairs of parallel sides? A or B? Circle. |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 5 | Check 7 | quick | Count the equal sides of the rhombus. |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 8 | I Do 1 | full | Circle every name for this square. quadrilateralparallelogramrectanglerhombussquare |
@@ -267,23 +236,14 @@
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 16 | You Do 3 ★★ | line | ★★ Circle True or False. All parallelograms are rectangles. TrueFalse |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 17 | You Do 4 ★★★ | line | ★★★ Sara says a square is not a rectangle. Explain why Sara is wrong. A square is a rectangle because it has |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 19 | Exit 1 | pill | Draw 3 different quadrilaterals. Write the name under each one. |
-| g5-classify-two-dimensional-figures-in-a-hierarchy | 21 | Extra Practice 2 ★ | line | ★ Count the right angles in the rectangle. |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 22 | Extra Practice 3 ★★ | line | ★★ Circle the shapes that are parallelograms. ABCDE |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 23 | Extra Practice 4 ★★ | line | ★★ Circle. A square is a rhombus because it has . 4 equal sides4 right angles |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 24 | Extra Practice 5 ★★ | line | ★★ Circle every name for this parallelogram. quadrilateralparallelogramrectanglerhombussquare |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 25 | Extra Practice 6 ★★★ | line | ★★★ I have 4 equal sides. I have no right angles. Circle my best name. squarerhombusrectangleparallelogram |
 | g5-classify-two-dimensional-figures-in-a-hierarchy | 26 | Extra Practice 7 | line | Circle True or False. All squares are rhombuses. TrueFalse |
 | g5-compare-and-order-any-integers | 2 | Warm-up 4 | quick | GeometryHow many right angles does a rectangle have? |
-| g5-introduction-to-the-ratio-symbol | 10 | We Do 1 | full | Write the ratio of circles to triangles. circles to triangles: : |
-| g5-introduction-to-the-ratio-symbol | 15 | You Do 2 ★ | line | ★ Write the ratio of stars to circles. stars to circles: : |
 | g5-reasoning-tasks | 2 | Warm-up 2 | quick | Classify shapesWhich is always a parallelogram? Circle. rhombustrapezoidkite |
 | g5-reasoning-tasks | 12 | We Do 2 | line | A rectangle is a square. Circle always, sometimes or never. alwayssometimesnever |
-| g5-square-and-cube-numbers | 11 | We Do 1 | full | Is 9 a square number? Circle Yes or No. YesNo |
-| g5-square-and-cube-numbers | 14 | We Do 4 | line | Which are square numbers? Circle all that apply. a) 1b) 8c) 36d) 50 |
-| g5-square-and-cube-numbers | 24 | Extra Practice 1 ★★★ | line | ★★★ Find the square numbers between 100 and 200. Explain how you know. |
-| g5-the-first-quadrant | 13 | We Do 4 | line | 3 corners of a rectangle are plotted. Find the 4th corner. ( x across , y up ) |
-| g5-the-first-quadrant | 24 | Extra Practice 4 ★★★ | line | ★★★ The grid is not drawn. 3 corners of a rectangle are shown. Find the red corner. red ( , ) |
-| g5-volume-counting-cubes | 5 | Check 6 | quick | Count the squares. 4 in a row, 3 rows. |
 | k-1-less | 2 | Warm-up 2 | quick | ShapeCircle the square. |
 | k-1-more | 2 | Warm-up 2 | quick | ShapeCircle the square. |
 | k-1-more-and-1-less | 2 | Warm-up 2 | quick | ShapeCircle the circle. |
@@ -313,42 +273,13 @@
 | k-count-backwards-within-10 | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
 | k-count-by-making-groups-of-tens | 2 | Warm-up 2 | quick | ShapeWhich shape is the triangle? Circle. |
 | k-count-from-50-to-100 | 2 | Warm-up 2 | quick | ShapeCircle the square. |
-| k-count-from-50-to-100 | 24 | Extra Practice 6 ★★★ | line | ★★★ Complete the hundred square. |
 | k-count-in-10s | 2 | Warm-up 2 | quick | ShapeCircle the circle. |
 | k-count-in-5s | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
 | k-count-in-coins | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
 | k-count-objects | 2 | Warm-up 2 | quick | ShapeHow many corners does a triangle have? |
 | k-count-objects-from-a-larger-group | 2 | Warm-up 2 | quick | ShapeWhich shape is the circle? |
-| k-count-objects-from-a-larger-group | 13 | Extra Practice 8 | line | Tiny must circle 5 frogs. Tiny circles 1 frog. Tiny says: “I am done.” Circle True or False. True False |
 | k-count-on-from-any-number | 2 | Warm-up 2 | quick | ShapeCircle the circle. |
 | k-count-within-20 | 2 | Warm-up 3 | quick | ShapeCircle the triangle. |
-| k-describe-position-above-and-below | 5 | Check 7 | quick | The circle is to the left or right of the square? |
-| k-describe-position-above-and-below | 8 | I Do 1 | full | The star is the square. Circle the word. above below |
-| k-describe-position-above-and-below | 9 | I Do 2 | full | The circle is the heart. Circle the word. above below |
-| k-describe-position-above-and-below | 13 | Extra Practice 1 | line | Draw a circle below the square. |
-| k-describe-position-above-and-below | 14 | You Do 1 ★ | line | ★ The triangle is the star. Circle the word. above below |
-| k-describe-position-above-and-below | 21 | Extra Practice 3 ★★ | line | ★★ Draw a star above the circle. |
-| k-describe-position-above-and-below | 22 | Extra Practice 4 ★★ | line | ★★ Look at the heart. Circle the word. The heart is the square. above behind |
-| k-describe-position-above-and-below | 24 | Extra Practice 6 ★★★ | line | ★★★ Draw a circle below the star. Draw a heart above the star. |
-| k-describe-position-above-and-below | 25 | Extra Practice 7 | line | Draw a square below the triangle. |
-| k-describe-position-forwards-and-backwards | 5 | Check 5 | quick | The circle is to the left or right of the square? |
-| k-describe-position-forwards-and-backwards | 5 | Check 6 | quick | How many squares are on the track? |
-| k-describe-position-forwards-and-backwards | 8 | I Do 1 | full | The car moves to the dot. Circle the word. Write the squares. forwards backwards squares |
-| k-describe-position-forwards-and-backwards | 9 | I Do 2 | full | The bus moves to the dot. Circle the word. Write the squares. forwards backwards squares |
-| k-describe-position-forwards-and-backwards | 10 | We Do 1 | full | The car moves to the dot. Circle the word. Write the squares. forwards backwards squares |
-| k-describe-position-forwards-and-backwards | 19 | Extra Practice 1 ★ | line | ★ The car moves forwards to the dot. How many squares? squares |
-| k-describe-position-left-and-right | 2 | Warm-up 2 | quick | ShapeHow many corners does a triangle have? |
-| k-describe-position-left-and-right | 5 | Check 5 | quick | Which shape is the square? Circle. |
-| k-describe-position-left-and-right | 5 | Check 6 | quick | How many squares are on the track? |
-| k-describe-position-left-and-right | 8 | I Do 1 | full | The triangle is to the of the circle. Circle the word. left right |
-| k-describe-position-left-and-right | 10 | We Do 1 | full | The heart is to the of the square. Circle the word. left right |
-| k-describe-position-left-and-right | 11 | We Do 2 | line | Draw a circle to the left of the triangle. |
-| k-describe-position-left-and-right | 13 | Extra Practice 1 | line | “The triangle is to the right of the circle.” Circle True or False. True False |
-| k-describe-position-left-and-right | 14 | You Do 1 ★ | line | ★ The star is to the of the circle. Circle the word. left right |
-| k-describe-position-left-and-right | 15 | You Do 2 ★ | line | ★ The square is to the of the heart. Circle the word. left right |
-| k-describe-position-left-and-right | 18 | Exit 1 | pill | The circle is to the of the square. Circle the word. left right |
-| k-describe-position-left-and-right | 20 | Extra Practice 2 ★ | line | ★ Draw a square to the right of the star. |
-| k-describe-position-left-and-right | 22 | Extra Practice 4 ★★ | line | ★★ The heart moves to the dot. How many squares does it move to the right? squares |
 | k-doubles | 2 | Warm-up 2 | quick | ShapeCircle the square. |
 | k-equal-parts | 2 | Warm-up 3 | quick | ShapeCircle the square. |
 | k-estimate-on-a-number-line-to-20 | 2 | Warm-up 1 | quick | ShapeCircle the triangle. |
@@ -369,11 +300,7 @@
 | k-near-doubles | 2 | Warm-up 2 | quick | ShapeCircle the circle. |
 | k-number-bonds-to-10 | 2 | Warm-up 4 | quick | ShapeCircle the triangle. |
 | k-order-numbers-to-20 | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
-| k-ordinal-numbers | 2 | Warm-up 2 | quick | ShapeWhich shape is the circle? |
-| k-ordinal-numbers | 22 | Extra Practice 3 ★★★ | line | ★★★ Draw the shapes. 1st: a circle. 2nd: a square. 3rd: a triangle. |
 | k-part-whole-model | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
-| k-part-whole-model | 9 | We Do 1 | full | Write the whole in the circle. |
-| k-part-whole-model | 12 | You Do 1 ★ | line | ★ 5 bees and 1 ant. Write the whole in the circle. |
 | k-recognise-and-name-2d-shapes | 5 | Check 5 | quick | Circle the flat shape. the cubethe square |
 | k-recognise-and-name-2d-shapes | 5 | Check 6 | quick | How many sides does this shape have? |
 | k-recognise-and-name-2d-shapes | 5 | Check 7 | quick | How many sides does this shape have? |
@@ -425,16 +352,11 @@
 | pk-compare-height | 2 | Warm-up 2 | quick | ShapesCircle the shape with 4 sides. |
 | pk-compare-mass-spring | 2 | Warm-up 4 | quick | ShapesCircle the triangle. |
 | pk-compare-numbers-to-10 | 2 | Warm-up 3 | quick | ShapesCircle the circle. |
-| pk-composition | 2 | Warm-up 3 | quick | ShapesCircle the rectangle. |
-| pk-composition-of-1-5 | 2 | Warm-up 3 | quick | ShapesCircle the shape with no corners. |
-| pk-composition-of-4-and-5 | 2 | Warm-up 2 | quick | ShapesColor the triangles. |
 | pk-conceptual-subitising | 2 | Warm-up 4 | quick | ShapeCircle the rectangle. |
 | pk-conceptual-subitising-to-10 | 2 | Warm-up 2 | quick | ShapesCircle the shape with 3 sides. |
 | pk-conceptual-subitising-to-5 | 2 | Warm-up 3 | quick | ShapesCircle the square. |
 | pk-create-own-maps-from-familiar-places | 2 | Warm-up 2 | quick | ShapeCircle the square. |
 | pk-deepen-understanding | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
-| pk-describe-position | 2 | Warm-up 2 | quick | ShapesCircle the triangle. |
-| pk-describe-positions | 2 | Warm-up 4 | quick | ShapeCircle the square. |
 | pk-double-to-8-find-a-double | 2 | Warm-up 4 | quick | ShapeCircle the shape with 3 corners. |
 | pk-doubles-to-10-make-a-double | 2 | Warm-up 2 | quick | ShapesCircle the triangle. |
 | pk-explain-shape-arrangements | 5 | Check 5 | quick | Circle the rectangle. |
@@ -455,7 +377,6 @@
 | pk-find-4-and-5 | 2 | Warm-up 3 | quick | ShapesCircle the circle. |
 | pk-find-a-balance | 2 | Warm-up 3 | quick | ShapesCircle the square. |
 | pk-grouping | 2 | Warm-up 2 | quick | ShapeCircle the triangle. |
-| pk-how-many-did-i-take-away | 14 | You Do 1 ★ | line | ★ Count the empty circles. Circle how many were taken away. |
 | pk-identify-and-name-circles-and-triangles | 8 | I Do 1 | full | This shape is a circle. |
 | pk-identify-and-name-circles-and-triangles | 9 | I Do 2 | full | This shape is a triangle. |
 | pk-identify-and-name-circles-and-triangles | 10 | We Do 1 | full | Find a circle in the mouse. |
@@ -480,7 +401,6 @@
 | pk-identify-and-name-shapes-with-4-sides | 19 | Extra Practice 1 ★★★ | line | ★★★ Draw a shape with 4 sides. |
 | pk-introduce-zero | 2 | Warm-up 2 | quick | ShapesCircle the rectangle. |
 | pk-make-arrangements-of-10 | 2 | Warm-up 2 | quick | ShapesCircle the triangle. |
-| pk-make-arrangements-of-10 | 20 | Extra Practice 1 ★★ | line | ★★ Count the pom-poms in the circle. Circle the number. |
 | pk-manipulate-shapes | 5 | Check 5 | quick | Circle the triangle. |
 | pk-manipulate-shapes | 10 | We Do 1 | full | Make the square. Which way must the triangle go? |
 | pk-manipulate-shapes | 12 | We Do 3 | line | Post the triangle. Which slot? |
