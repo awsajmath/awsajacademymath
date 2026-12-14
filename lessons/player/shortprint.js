@@ -100,7 +100,9 @@
           // each problem box keeps its laid out width (the folded pages draw it at that width, then scale it)
           $$('[data-q]', d).forEach(b => { const r = b.getBoundingClientRect(); b.setAttribute('data-w', Math.round(r.width)); b.setAttribute('data-h', Math.round(r.height)); });
           const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i).map(x => x.cloneNode(true));
-          const css = [...d.querySelectorAll('style')].map(x => x.textContent).join('\n');
+          // the sheet's style: inline, or the shared file it links (lessons/styles/, publish.py share_styles, Tim 14 Dec)
+          const css = (await Promise.all([...d.querySelectorAll('style, link[data-shared-style]')].map(x => x.tagName === 'STYLE' ? x.textContent
+            : fetch(x.href).then(r => (r.ok ? r.text() : '')).catch(() => '')))).join('\n');
           const pg = d.querySelector('#pages');
           const res = { css, bodyClass: d.body.className, level: pg ? pg.dataset.level || '' : '', pages, base: src };
           pages.length ? fin(ok, res) : fin(no, new Error('no pages'));
